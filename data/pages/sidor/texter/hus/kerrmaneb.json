@@ -105,7 +105,12 @@
     {
       "name": "Märtha damfrisering",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "frisersalong"
+        }
+      ]
     },
     {
       "name": "Borgaregatan",
@@ -189,6 +194,68 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Robert Ahlqvist",
+      "place": "Kerrmans gård",
+      "relation": "owned",
+      "startYear": 1858
+    },
+    {
+      "person": "Jakob Kerrman",
+      "place": "Kerrmans gård",
+      "relation": "built",
+      "startYear": 1879,
+      "endYear": 1879
+    },
+    {
+      "person": "Jakob Kerrman",
+      "place": "Kerrmans gård",
+      "relation": "owned",
+      "startYear": 1879,
+      "endYear": 1881
+    },
+    {
+      "person": "Josephine Bergh",
+      "place": "Kerrmans gård",
+      "relation": "owned",
+      "startYear": 1881
+    },
+    {
+      "person": "Emma Knutar",
+      "place": "Kerrmans gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Alf Nikonen",
+      "place": "Kerrmans gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Mirjam Tuominen",
+      "place": "Mirjam Tuominens hem",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kerrmans gård",
+        "Borgaregatan"
+      ],
+      "year": 1994
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "d3c3e4450561755144692acb20f98fb93479f477bfbdfefa1c0e79a592d80ad6",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

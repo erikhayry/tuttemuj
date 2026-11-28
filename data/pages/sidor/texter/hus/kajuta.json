@@ -39,7 +39,13 @@
       "name": "Kajutan på Nybo",
       "kind": "building",
       "alternateNames": [],
-      "description": "Gammal fartygskajuta som lekstuga på villan Nybo vid Andra sjön; huggen till ved 1969."
+      "description": "Gammal fartygskajuta som lekstuga på villan Nybo vid Andra sjön; huggen till ved 1969.",
+      "uses": [
+        {
+          "use": "lekstuga",
+          "endYear": 1969
+        }
+      ]
     },
     {
       "name": "Villa Nybo",
@@ -139,6 +145,30 @@
       "Villa Nybo"
     ]
   },
+  "pageType": "story",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kajutan på Nybo"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kajutan på Nybo"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "e67adcb35b6c7626fb24343dcc8b7d7c23bb136a9c6b1ae9f253501e25a67ccf",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

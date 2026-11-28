@@ -20,12 +20,22 @@
     {
       "name": "Lions korvkiosk",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "korvkiosk"
+        }
+      ]
     },
     {
       "name": "Idrottsgården",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "korvkiosk"
+        }
+      ]
     }
   ],
   "events": [
@@ -44,6 +54,25 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lions korvkiosk",
+        "Idrottsgården"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "2370a9355957d6415f53e4f78e7cbca8b0cc5bdff356bfa13687985712e9e34b",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

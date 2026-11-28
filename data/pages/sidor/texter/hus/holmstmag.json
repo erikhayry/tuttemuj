@@ -34,6 +34,11 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Nordväst om kyrkan på älvstranden, ungefär där ankaret finns i dag.",
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ],
       "geo": {
         "lat": 63.522933815872186,
         "lng": 22.526108845346094,
@@ -77,6 +82,31 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Sundström",
+      "place": "Holmströms magasin",
+      "relation": "built"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Holmströms magasin"
+      ],
+      "year": 1972
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "ef8c26fd47cc939675be572e0cb2d9ee71fad8f0182951c368caa955349377c7",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -92,7 +92,16 @@
         "Fiskboden",
         "Tomt 31"
       ],
-      "description": "Byggd 1910 på tomt 31 i kvarter 10 vid Bankgatan; i dag en del av daghemmet Trollebo."
+      "description": "Byggd 1910 på tomt 31 i kvarter 10 vid Bankgatan; i dag en del av daghemmet Trollebo.",
+      "uses": [
+        {
+          "use": "fiskaffär",
+          "endYear": 1980
+        },
+        {
+          "use": "daghem"
+        }
+      ]
     },
     {
       "name": "Bankgatan",
@@ -137,6 +146,11 @@
       "name": "Hotell Eden",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ],
       "geo": {
         "lat": 63.522445654003285,
         "lng": 22.531176547364193,
@@ -163,7 +177,12 @@
       "name": "Trollebo",
       "kind": "building",
       "alternateNames": [],
-      "description": "Folkhälsans daghem."
+      "description": "Folkhälsans daghem.",
+      "uses": [
+        {
+          "use": "daghem"
+        }
+      ]
     },
     {
       "name": "Begravningsplatsen vid Gallhagen",
@@ -244,6 +263,90 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gunnar Mårtens",
+      "place": "Finströms gård",
+      "relation": "worked"
+    },
+    {
+      "person": "Leif Sjöholm",
+      "place": "Finströms gård",
+      "relation": "worked"
+    },
+    {
+      "person": "Leif Sjöholm",
+      "place": "Finströms gård",
+      "relation": "ran",
+      "startYear": 1975,
+      "endYear": 1980
+    },
+    {
+      "person": "Leif Sjöholm",
+      "place": "Hotell Eden",
+      "relation": "ran"
+    },
+    {
+      "person": "Hermansson",
+      "place": "Finströms gård",
+      "relation": "built"
+    },
+    {
+      "person": "Finström",
+      "place": "Finströms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Jääskeläinen",
+      "place": "Finströms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Lisi Jakobsson",
+      "place": "Finströms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Boris Nygård",
+      "place": "Finströms gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bankgatan",
+        "Topeliusesplanaden",
+        "Finströms gård"
+      ],
+      "year": 1974
+    },
+    {
+      "image": 3,
+      "places": [
+        "Bankgatan"
+      ],
+      "year": 2018
+    },
+    {
+      "image": 4,
+      "places": [
+        "Finströms gård",
+        "Bankgatan"
+      ],
+      "year": 2012
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "c31a695d8ca9d7bee026cf1236868ae939924fb2654731058b633dee81a30aac",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -40,12 +40,22 @@
       "kind": "building",
       "alternateNames": [
         "Sundells glasskiosk"
+      ],
+      "uses": [
+        {
+          "use": "glasskiosk"
+        }
       ]
     },
     {
       "name": "Torggrillen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "grillkiosk"
+        }
+      ]
     },
     {
       "name": "Kombikiosken",
@@ -56,7 +66,12 @@
       "name": "FBF-baracken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Nordiska Föreningsbankens evakueringsbarack."
+      "description": "Nordiska Föreningsbankens evakueringsbarack.",
+      "uses": [
+        {
+          "use": "banklokal"
+        }
+      ]
     },
     {
       "name": "Torget",
@@ -101,6 +116,44 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Verna Willman",
+      "place": "Glasskiosken på torget",
+      "relation": "worked"
+    },
+    {
+      "person": "Märta Karlsson",
+      "place": "Torggrillen",
+      "relation": "worked"
+    },
+    {
+      "person": "Gösta Rak",
+      "place": "Torggrillen",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Glasskiosken på torget",
+        "Torggrillen",
+        "FBF-baracken",
+        "Torget"
+      ],
+      "year": 1974
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "a2c8665d4ac331db0fe2ddf78dbdfa0bf8caa81809ad28b9095170261e1b4d16",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

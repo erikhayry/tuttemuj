@@ -46,7 +46,17 @@
       "name": "Kombikiosken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kombinerad grill och kiosk på torget, byggd 1974; flyttad till Kampen 1999."
+      "description": "Kombinerad grill och kiosk på torget, byggd 1974; flyttad till Kampen 1999.",
+      "uses": [
+        {
+          "use": "grillkiosk",
+          "startYear": 1974
+        },
+        {
+          "use": "kiosk",
+          "startYear": 1974
+        }
+      ]
     },
     {
       "name": "Torget",
@@ -145,6 +155,73 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kombikiosken",
+        "Torget",
+        "Andelsbanken",
+        "Esso"
+      ],
+      "year": 1987
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kombikiosken"
+      ],
+      "year": 1983
+    },
+    {
+      "image": 3,
+      "places": [
+        "Kombikiosken"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Kombikiosken",
+        "Kampen"
+      ],
+      "year": 2007
+    },
+    {
+      "image": 5,
+      "places": [
+        "Kombikiosken",
+        "Kampen"
+      ],
+      "year": 2007
+    },
+    {
+      "image": 6,
+      "places": [
+        "Kombikiosken",
+        "Kampen"
+      ],
+      "year": 2007
+    },
+    {
+      "image": 7,
+      "places": [
+        "Kombikiosken",
+        "Kampen"
+      ],
+      "year": 2007
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "ed9d1e5f12525fc8f9e6798d51888ab6a156546f4c2166476d36a3b02bd39903",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -73,6 +73,14 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Bankgatan 2",
+      "uses": [
+        {
+          "use": "hönshus"
+        },
+        {
+          "use": "förråd"
+        }
+      ],
       "geo": {
         "lat": 63.52305989999999,
         "lng": 22.5271176,
@@ -160,6 +168,58 @@
       "Kyrkan"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Jernström",
+      "place": "Pensars finnstuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Edit Nylund",
+      "place": "Pensars finnstuga",
+      "relation": "worked"
+    },
+    {
+      "person": "Folke Holmström",
+      "place": "Holmströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Monika",
+      "place": "Kyrkogatan 6",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Holmströms uthus"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Holmströms uthus"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Holmströms uthus"
+      ],
+      "year": 1981
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "c4f90c35b6b711a6146778f115140903285febb3c4122c46253b82da4b1f912a",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

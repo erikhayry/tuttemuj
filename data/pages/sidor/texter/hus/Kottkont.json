@@ -150,6 +150,24 @@
       "alternateNames": [],
       "address": "Jakobstadsvägen 7",
       "description": "Köttbesiktning 1937–ca 1973, med skärmtak mot Jakobstadsvägen; senare förråd, verkstad och tekniskt museum.",
+      "uses": [
+        {
+          "use": "köttkontrollstation",
+          "startYear": 1937
+        },
+        {
+          "use": "förråd"
+        },
+        {
+          "use": "verkstad"
+        },
+        {
+          "use": "museum"
+        },
+        {
+          "use": "älgslakteri"
+        }
+      ],
       "geo": {
         "lat": 63.52777949999999,
         "lng": 22.5334864,
@@ -307,6 +325,72 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "N. von Hellens",
+      "place": "Köttkontrollen",
+      "relation": "worked",
+      "startYear": 1937
+    },
+    {
+      "person": "Birger Blomström",
+      "place": "Köttkontrollen",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Köttkontrollen"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Köttkontrollen",
+        "Jakobstadsvägen",
+        "Nykarleby museum"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Köttkontrollen"
+      ],
+      "year": 2016
+    },
+    {
+      "image": 4,
+      "places": [
+        "Köttkontrollen"
+      ]
+    },
+    {
+      "image": 7,
+      "places": [
+        "Köttkontrollen"
+      ]
+    },
+    {
+      "image": 8,
+      "places": [
+        "Elof Ohls gård",
+        "Köttkontrollen",
+        "Nykarleby museum",
+        "John Fors gård"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "3bb8b70539df5f468b7118896c189ddf8e4e8e93e944f86ebe0d32a7320b6069",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

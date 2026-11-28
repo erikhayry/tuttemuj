@@ -181,12 +181,28 @@
         "Sjöbloms gård",
         "Tomt 3"
       ],
-      "description": "Vid korsningen Gustav Adolfsgatan–Bangatan; norra hälften av tomt 3 i 2 kvarteret och 3:dje stadsdelen."
+      "description": "Vid korsningen Gustav Adolfsgatan–Bangatan; norra hälften av tomt 3 i 2 kvarteret och 3:dje stadsdelen.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "plåtslageri"
+        },
+        {
+          "use": "fotoverksamhet"
+        }
+      ]
     },
     {
       "name": "Backmans bageri",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bageri"
+        }
+      ]
     },
     {
       "name": "Frilunds",
@@ -356,6 +372,133 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "E. Backman",
+      "place": "Källströms gård",
+      "relation": "owned",
+      "startYear": 1860
+    },
+    {
+      "person": "Johan Fredrik Källström",
+      "place": "Källströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Maria Källström",
+      "place": "Källströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Alfred Fellman",
+      "place": "Källströms gård",
+      "relation": "owned",
+      "endYear": 1920
+    },
+    {
+      "person": "Alfred Fellman",
+      "place": "Källströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Hanna Fellman",
+      "place": "Källströms gård",
+      "relation": "owned",
+      "endYear": 1920
+    },
+    {
+      "person": "Joel Strandén",
+      "place": "Källströms gård",
+      "relation": "owned",
+      "startYear": 1920
+    },
+    {
+      "person": "Joel Strandén",
+      "place": "Källströms gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Tekla Strandén",
+      "place": "Källströms gård",
+      "relation": "owned",
+      "startYear": 1920
+    },
+    {
+      "person": "Torsten Strandén",
+      "place": "Källströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Ronny Sjöblom",
+      "place": "Källströms gård",
+      "relation": "lived",
+      "startYear": 1966
+    },
+    {
+      "person": "Ronny Sjöblom",
+      "place": "Källströms gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Källströms gård",
+        "Gustav Adolfsgatan",
+        "Bangatan"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Källströms gård"
+      ],
+      "year": 1914
+    },
+    {
+      "image": 6,
+      "places": [
+        "Källströms gård"
+      ],
+      "year": 1971
+    },
+    {
+      "image": 7,
+      "places": [
+        "Källströms gård"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 8,
+      "places": [
+        "Källströms gård"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 11,
+      "places": [
+        "Källströms gård"
+      ]
+    },
+    {
+      "image": 12,
+      "places": [
+        "Källströms gård"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "c52caa5d59cd221016f2da9913ac3f59eac057e235edbdbca64311a45037cf3f",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -58,7 +58,12 @@
     {
       "name": "Korsåkers kvarn",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
     },
     {
       "name": "Rajåkern",
@@ -77,6 +82,14 @@
       "name": "Jouperfabriken",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "smidesverkstad"
+        },
+        {
+          "use": "gjuteri"
+        }
+      ],
       "geo": {
         "lat": 63.51762782406637,
         "lng": 22.522706368305755,
@@ -185,6 +198,69 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "J. W. Nessler",
+      "place": "Korsåkers kvarn",
+      "relation": "owned"
+    },
+    {
+      "person": "Johan Forsbacka",
+      "place": "Korsåkers kvarn",
+      "relation": "owned",
+      "startYear": 1918,
+      "endYear": 1920
+    },
+    {
+      "person": "Johan Johansson",
+      "place": "Korsåkers kvarn",
+      "relation": "owned",
+      "startYear": 1918,
+      "endYear": 1920
+    },
+    {
+      "person": "K. J. Jouper",
+      "place": "Korsåkers kvarn",
+      "relation": "owned",
+      "startYear": 1920
+    },
+    {
+      "person": "K. J. Jouper",
+      "place": "Korsåkers kvarn",
+      "relation": "ran",
+      "startYear": 1920
+    },
+    {
+      "person": "K. J. Jouper",
+      "place": "Jouperfabriken",
+      "relation": "ran",
+      "endYear": 1931
+    },
+    {
+      "person": "John Jouper",
+      "place": "Jouperfabriken",
+      "relation": "ran",
+      "startYear": 1931
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Korsåkers kvarn",
+        "Rajåkern"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-28T19:52:20.405Z"
+    }
+  ],
   "contentHash": "acd30a7ca81c6723a36724082694e5b97f92583d54c5764ef1d7d75c37f5d6e8",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",
