@@ -56,6 +56,11 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Jakobstadsvägen 6",
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ],
       "geo": {
         "lat": 63.5277916,
         "lng": 22.5330792,
@@ -117,6 +122,41 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Olof Mårtens",
+      "place": "Mårtens gård",
+      "relation": "built",
+      "startYear": 1938,
+      "endYear": 1938
+    },
+    {
+      "person": "Aili Mårtens",
+      "place": "Mårtens gård",
+      "relation": "built",
+      "startYear": 1938,
+      "endYear": 1938
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Thulins garveri",
+        "Rolf Bomans gård",
+        "Kuddnäs"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "19909000b6770e241ab914e24b6385cb0711f2fde629110ef780cc921e161451",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -98,6 +98,11 @@
       "alternateNames": [
         "Carl Nylunds gård",
         "Gård nr 19"
+      ],
+      "uses": [
+        {
+          "use": "handelsbod"
+        }
       ]
     },
     {
@@ -194,6 +199,72 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Carl Nylund",
+      "place": "Nylundska gården",
+      "relation": "owned"
+    },
+    {
+      "person": "G. M. Hedström",
+      "place": "Laquists gård",
+      "relation": "owned"
+    },
+    {
+      "person": "C. Hj. Laquist",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1920
+    },
+    {
+      "person": "John Jouper",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1942
+    },
+    {
+      "person": "R. R. Eklund",
+      "place": "R. R. Eklunds hemgård",
+      "relation": "lived"
+    },
+    {
+      "person": "L. L. Lybeck",
+      "place": "Kisors gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Axel Kisor",
+      "place": "Kisors gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Rickard Kisor",
+      "place": "Kisors gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nylundska gården",
+        "Laquists gård",
+        "R. R. Eklunds hemgård",
+        "Kisors gård",
+        "Rådhuset",
+        "Sollefteågatan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "f1cf6b7898aa464e354ebf5f4f0d9851c1404c2ca32518ec8ad0044c1c51e0cf",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

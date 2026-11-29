@@ -32,13 +32,25 @@
     {
       "name": "Skogsparkens skola",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1974
+        }
+      ]
     },
     {
       "name": "Zacharias skola",
       "kind": "building",
       "alternateNames": [
         "Högstadiet"
+      ],
+      "uses": [
+        {
+          "use": "högstadium",
+          "startYear": 1978
+        }
       ]
     },
     {
@@ -110,6 +122,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "7d6facfc8bf37e0a765aa4c847ea1446b6b0ae17a089cdeebd25eaafd78cf9bf",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

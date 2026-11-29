@@ -28,7 +28,12 @@
       "name": "Sauna obscura",
       "kind": "building",
       "alternateNames": [],
-      "description": "Flytande kamerabastu."
+      "description": "Flytande kamerabastu.",
+      "uses": [
+        {
+          "use": "bastu"
+        }
+      ]
     },
     {
       "name": "Fontänbojen",
@@ -58,6 +63,25 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Fontänbojen",
+        "Kraftverksbron"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "47b94d66974a0d55671ff649c677cca9e3f310b25cd714f6df1624a1f7db377a",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

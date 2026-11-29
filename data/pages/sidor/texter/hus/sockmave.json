@@ -48,7 +48,12 @@
       "name": "Kronomagasinet vid Värnamo",
       "kind": "building",
       "alternateNames": [],
-      "description": "Stod ungefär där radhusets garage står i dag, på Juthbacka hemmans mark."
+      "description": "Stod ungefär där radhusets garage står i dag, på Juthbacka hemmans mark.",
+      "uses": [
+        {
+          "use": "spannmålsmagasin"
+        }
+      ]
     },
     {
       "name": "Vernamo",
@@ -127,7 +132,13 @@
     {
       "name": "Soklot ungdomshus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "föreningshus",
+          "startYear": 1929
+        }
+      ]
     },
     {
       "name": "Sundsténs gård",
@@ -204,6 +215,27 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kronomagasinet vid Värnamo",
+        "Maria Castréns gård",
+        "Vernamo",
+        "Brunnsholmarna"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "833851a68b1aac2d5ac62568e6315be585e278e475cd6c9ea2f1cb2ddec99557",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

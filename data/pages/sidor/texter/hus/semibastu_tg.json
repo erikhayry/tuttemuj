@@ -86,7 +86,12 @@
         "Seminariets badstuga",
         "Badhuset för Nykarleby seminarium"
       ],
-      "description": "Ny badstuga av tegel byggd 1918 efter att ryssarna bränt den gamla."
+      "description": "Ny badstuga av tegel byggd 1918 efter att ryssarna bränt den gamla.",
+      "uses": [
+        {
+          "use": "bastu"
+        }
+      ]
     },
     {
       "name": "Seminariet",
@@ -185,6 +190,47 @@
       "Seminariets bastu"
     ]
   },
+  "pageType": "story",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminariets bastu"
+      ],
+      "year": 1917
+    },
+    {
+      "image": 2,
+      "places": [
+        "Seminariets bastu"
+      ],
+      "year": 1917
+    },
+    {
+      "image": 3,
+      "places": [
+        "Seminariets bastu"
+      ],
+      "year": 1917
+    },
+    {
+      "image": 4,
+      "places": [
+        "Seminariets bastu",
+        "Seminariet"
+      ],
+      "year": 1948
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "4e3b8517f91cc8b942e9f2edd81cfbc918d877c1eb3eab6048cec435a1ab8d62",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

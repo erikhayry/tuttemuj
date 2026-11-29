@@ -80,7 +80,12 @@
       "name": "Scoutkåtan i Andrasjöskogen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Ca 100 m in i skogen från gamla banvallen mot Andrasjön."
+      "description": "Ca 100 m in i skogen från gamla banvallen mot Andrasjön.",
+      "uses": [
+        {
+          "use": "scoutkoja"
+        }
+      ]
     },
     {
       "name": "Andrasjöskogen",
@@ -151,6 +156,25 @@
       "Andrasjöskogen"
     ]
   },
+  "pageType": "story",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Scoutkåtan i Andrasjöskogen",
+        "Andrasjöskogen"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "acd20f5b6db81faeba44b63686740a0fd7feb5268b7357a20e4eb06567f8556a",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -103,6 +103,11 @@
       ],
       "address": "Källbackgatan 12",
       "description": "Vid korsningen med Mathesiusgatan; timrad på 1870-talet, riven på 1960-talet.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
       "geo": {
         "lat": 63.5251434,
         "lng": 22.5383668,
@@ -216,6 +221,54 @@
       "Söderlunds gård"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Börje Söderlund",
+      "place": "Söderlunds gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Selim Fröjdman",
+      "place": "Söderlunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Alexander Johan Pettersson Söderlund",
+      "place": "Kristliga folkhögskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "Jakob Sundman",
+      "place": "Frillan",
+      "relation": "died",
+      "startYear": 1932,
+      "endYear": 1932
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Söderlunds gård",
+        "Källbackgatan",
+        "Mathesiusgatan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1953
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "b03af7c77dddb97e024532d7bb7add0f42a764a87862c34f98e7adfc705b9cda",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

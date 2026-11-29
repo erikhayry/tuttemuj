@@ -79,6 +79,11 @@
       ],
       "address": "Topeliusesplanaden 25",
       "description": "Vid korsningen med Lybecksgatan; riven 1965, ersatt av första parkhuset.",
+      "uses": [
+        {
+          "use": "bageributik"
+        }
+      ],
       "geo": {
         "lat": 63.52529850000001,
         "lng": 22.5324888,
@@ -91,7 +96,16 @@
     {
       "name": "Sunds bagarstuga",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bageri"
+        },
+        {
+          "use": "sommarstuga",
+          "startYear": 1959
+        }
+      ]
     },
     {
       "name": "Andra sjön",
@@ -184,6 +198,43 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Maria Sund",
+      "place": "Sunds gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Maria Sund",
+      "place": "Sunds bagarstuga",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sunds gård",
+        "Lybecksgatan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Sunds bagarstuga",
+        "Lybecksgatan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "af91c6416b74f0441f12652f977c83803d91143b8dc8f1da9aecb0aa8391a256",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

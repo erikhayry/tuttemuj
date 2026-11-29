@@ -111,6 +111,14 @@
         "Stationshuset"
       ],
       "description": "Den smalspåriga järnvägens station vid Bangatan; revs 1986.",
+      "uses": [
+        {
+          "use": "tågstation"
+        },
+        {
+          "use": "barnträdgård"
+        }
+      ],
       "geo": {
         "lat": 63.5264,
         "lng": 22.5446,
@@ -128,7 +136,13 @@
     {
       "name": "Lokstallet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "brandstation",
+          "startYear": 1959
+        }
+      ]
     },
     {
       "name": "Karderiet",
@@ -178,13 +192,23 @@
       "name": "Munsalavägen 26",
       "kind": "building",
       "alternateNames": [],
-      "address": "Munsalavägen 26"
+      "address": "Munsalavägen 26",
+      "uses": [
+        {
+          "use": "plåtslageri"
+        }
+      ]
     },
     {
       "name": "Andrasjö strandväg 277 b",
       "kind": "building",
       "alternateNames": [],
-      "address": "Andrasjö strandväg 277 b"
+      "address": "Andrasjö strandväg 277 b",
+      "uses": [
+        {
+          "use": "sommarstuga"
+        }
+      ]
     },
     {
       "name": "Kampen",
@@ -289,6 +313,75 @@
       "Gamla stationshuset"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Emil Grön",
+      "place": "Munsalavägen 26",
+      "relation": "ran"
+    },
+    {
+      "person": "Runar Renvall",
+      "place": "Andrasjö strandväg 277 b",
+      "relation": "built"
+    },
+    {
+      "person": "Marianne Renvall",
+      "place": "Andrasjö strandväg 277 b",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bangatan",
+        "Mathesiusgatan",
+        "Rummelbacken",
+        "Karderiet",
+        "Gamla stationshuset"
+      ],
+      "year": 1973
+    },
+    {
+      "image": 2,
+      "places": [
+        "Stationsmagasinet",
+        "Gamla stationshuset"
+      ],
+      "year": 1974
+    },
+    {
+      "image": 3,
+      "places": [
+        "Stationsmagasinet",
+        "Gamla stationshuset",
+        "Lokstallet"
+      ],
+      "year": 1974
+    },
+    {
+      "image": 4,
+      "places": [
+        "Gamla stationshuset"
+      ],
+      "year": 1986
+    },
+    {
+      "image": 5,
+      "places": [
+        "Andrasjö strandväg 277 b"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "db66c14a0d4c813408ebd678fbc435aecc403e902008827b16a9b48db70dfcbd",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -61,7 +61,21 @@
     {
       "name": "Residenshusets uthus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "stall"
+        },
+        {
+          "use": "garage"
+        },
+        {
+          "use": "utedass"
+        },
+        {
+          "use": "vedlider"
+        }
+      ]
     },
     {
       "name": "Residenshuset",
@@ -81,7 +95,12 @@
     {
       "name": "SS Ägirs paviljong",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "paviljong"
+        }
+      ]
     },
     {
       "name": "Loppan",
@@ -129,6 +148,31 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Residenshusets uthus"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "SS Ägirs paviljong",
+        "Loppan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "3ec8533094180029f6e48711e819eb7a965b2be2741de5253cdadada0ee5d022",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

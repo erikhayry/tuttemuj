@@ -65,7 +65,15 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Seminariegatan 18",
-      "description": "Gård som ägdes av familjen Asplund 1957–1968."
+      "description": "Gård som ägdes av familjen Asplund 1957–1968.",
+      "uses": [
+        {
+          "use": "verkstad"
+        },
+        {
+          "use": "uthyrningsstuga"
+        }
+      ]
     }
   ],
   "events": [
@@ -117,6 +125,76 @@
       "Seminariegatan 18"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Rosa Finnström",
+      "place": "Seminariegatan 18",
+      "relation": "lived"
+    },
+    {
+      "person": "Georg Asplund",
+      "place": "Seminariegatan 18",
+      "relation": "lived",
+      "startYear": 1957,
+      "endYear": 1968
+    },
+    {
+      "person": "Elsa Asplund",
+      "place": "Seminariegatan 18",
+      "relation": "lived",
+      "startYear": 1957,
+      "endYear": 1968
+    },
+    {
+      "person": "Alf Asplund",
+      "place": "Seminariegatan 18",
+      "relation": "lived",
+      "startYear": 1957,
+      "endYear": 1968
+    },
+    {
+      "person": "Sten Pole Asplund",
+      "place": "Seminariegatan 18",
+      "relation": "ran"
+    },
+    {
+      "person": "Bo Nylund",
+      "place": "Seminariegatan 18",
+      "relation": "owned",
+      "startYear": 2004
+    },
+    {
+      "person": "Monika Sandvik-Nylund",
+      "place": "Seminariegatan 18",
+      "relation": "owned",
+      "startYear": 2004
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminariegatan 18"
+      ],
+      "year": 1963
+    },
+    {
+      "image": 2,
+      "places": [
+        "Seminariegatan 18"
+      ],
+      "year": 2025
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T15:35:51.994Z"
+    }
+  ],
   "contentHash": "5ee4de08d1324b2a2c2e441e8b2e2482975b8a4ffd56a3fb2753634535d9dd51",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
