@@ -73,7 +73,12 @@ Tests never touch production. `pnpm test:db` starts the local Supabase (`supabas
 
 The fixture (`apps/loader/src/fixture.ts`) is the places within 100 m of Torget, Storbron and Brostugan, with the pages, events, uses, relations and image facts that belong to them: about 50 places and 900 pages. Andrasjön is not in it yet, because it has no coordinates (#40).
 
-Then run the API tests with `pnpm --filter @tuttemuj/api test:api`.
+Then run the tests:
+
+- UI: `pnpm --filter @tuttemuj/web test:ui` (first time: `pnpm --filter @tuttemuj/web exec playwright install chromium`). It builds the app and starts its own servers on ports 5273 and 8788.
+- API: `pnpm --filter @tuttemuj/api test:api`.
+
+Both use only the local database from `.env.test` (never `.env`) and refuse any other address.
 
 ## Existing unit tests
 
@@ -81,4 +86,4 @@ The repo has about 20 Vitest unit test files today. They stay until the code the
 
 ## CI
 
-`.github/workflows/ci.yml` runs lint, typecheck, the API and UI feature tests and the API property tests on every PR. Bombadil runs on every PR with a short time limit (`--time-limit=1m`) and for longer on a nightly schedule.
+`.github/workflows/ci.yml` runs lint, typecheck, unit tests and the UI feature tests on every PR. The API feature and property tests will be added to it (#64). Bombadil runs on every PR with a short time limit (`--time-limit=1m`) and for longer on a nightly schedule.

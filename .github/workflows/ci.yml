@@ -17,3 +17,21 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
+  ui:
+    # UI feature tests (docs/testing.md) against a local Supabase seeded with the fixture from data/.
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+      - uses: supabase/setup-cli@v3
+        with:
+          version: 3.2.0
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @tuttemuj/web exec playwright install --with-deps chromium
+      - run: pnpm test:db
+      - run: pnpm --filter @tuttemuj/web test:ui

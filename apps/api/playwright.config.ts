@@ -1,8 +1,9 @@
 import { defineConfig } from "@playwright/test";
+import { localDbEnv } from "./tests/local-db.ts";
 
 // Playwright Test runs the API tests (docs/testing.md). It starts the v1 server itself. The server
 // needs SUPABASE_URL and SUPABASE_SECRET_KEY: `pnpm test:db` writes the local test database's values
-// to `.env.test`, which is read first. In CI they come from the environment instead.
+// to `.env.test`. In CI they come from the environment instead. Only a local database is accepted.
 const PORT = Number(process.env.PORT ?? 8787);
 
 export default defineConfig({
@@ -16,8 +17,8 @@ export default defineConfig({
   },
   webServer: {
     // Run node directly, not through pnpm, so that stopping the server also stops the process.
-    command:
-      "node --env-file-if-exists=../../.env.test --env-file-if-exists=../../.env --import tsx src/v1/server.ts",
+    command: "node --import tsx src/v1/server.ts",
+    env: { ...localDbEnv(), PORT: String(PORT) },
     // Playwright waits for this URL to answer before it runs a test. `/health` answers 204.
     url: `http://localhost:${PORT}/health`,
     reuseExistingServer: !process.env.CI,
