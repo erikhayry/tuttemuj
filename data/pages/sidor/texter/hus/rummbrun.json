@@ -23,7 +23,12 @@
     {
       "name": "Brunnarna i Rummelbacken",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "brunn"
+        }
+      ]
     },
     {
       "name": "Rummelbacken",
@@ -99,6 +104,34 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Sigfrid Bertlin",
+      "place": "Borgaregatan 24",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brunnarna i Rummelbacken",
+        "Karleborgsgatan",
+        "Sollefteågatan",
+        "Milstenen vid Rummelbacken"
+      ],
+      "year": 1975
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "06467208247870d480a986862c939e9ddea8c35ccd9f461867d3c5e62a61a94c",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

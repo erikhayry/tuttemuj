@@ -56,6 +56,11 @@
         "Öhmans gård"
       ],
       "address": "Gustav Adolfsgatan 10",
+      "uses": [
+        {
+          "use": "handarbetsaffär"
+        }
+      ],
       "geo": {
         "lat": 63.5211648,
         "lng": 22.5322224,
@@ -84,6 +89,62 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Rosa Öhman",
+      "place": "Rosa Öhmans gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Senny Kjellberg",
+      "place": "Rosa Öhmans gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Adèle Broman",
+      "place": "Rosa Öhmans gård",
+      "relation": "owned",
+      "startYear": 1962
+    },
+    {
+      "person": "Elof Broman",
+      "place": "Rosa Öhmans gård",
+      "relation": "owned",
+      "startYear": 1962
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rosa Öhmans gård"
+      ],
+      "year": 1962
+    },
+    {
+      "image": 2,
+      "places": [
+        "Rosa Öhmans gård"
+      ],
+      "year": 1962
+    },
+    {
+      "image": 3,
+      "places": [
+        "Rosa Öhmans gård"
+      ],
+      "year": 1962
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "4070985d2b34633c39ca15c59c025ff46cb548033f969ef398e983c66597bdff",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -181,6 +181,26 @@
       ],
       "address": "Bankgatan 4",
       "description": "Byggd omkring 1860; varsamt renoverad av Brage och Gunilla Nylund.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "butik"
+        },
+        {
+          "use": "frisersalong"
+        },
+        {
+          "use": "tandläkarmottagning"
+        },
+        {
+          "use": "tvättstuga"
+        },
+        {
+          "use": "handskfabrik"
+        }
+      ],
       "geo": {
         "lat": 63.5229781,
         "lng": 22.5281705,
@@ -199,7 +219,12 @@
     {
       "name": "Föreningsbankens uthus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "resebyrå"
+        }
+      ]
     },
     {
       "name": "Kyrkan",
@@ -327,6 +352,185 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "C. J. Berger",
+      "place": "Pensars gård",
+      "relation": "owned",
+      "endYear": 1876
+    },
+    {
+      "person": "I. Svedlin",
+      "place": "Pensars gård",
+      "relation": "owned",
+      "startYear": 1876,
+      "endYear": 1895
+    },
+    {
+      "person": "Nils Jaakkola",
+      "place": "Pensars gård",
+      "relation": "owned",
+      "startYear": 1895,
+      "endYear": 1900
+    },
+    {
+      "person": "K. J. Pensar",
+      "place": "Pensars gård",
+      "relation": "owned",
+      "startYear": 1913
+    },
+    {
+      "person": "Brage Nylund",
+      "place": "Pensars gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Gunilla Nylund",
+      "place": "Pensars gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Axel Pensar",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1926,
+      "endYear": 1945
+    },
+    {
+      "person": "Ida Pensar",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1938,
+      "endYear": 1945
+    },
+    {
+      "person": "Helena Pensar",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1939,
+      "endYear": 1945
+    },
+    {
+      "person": "Lars Pensar",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1940,
+      "endYear": 1945
+    },
+    {
+      "person": "Lilly Holmström",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1926,
+      "endYear": 1937
+    },
+    {
+      "person": "Edit Ringvall",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1927,
+      "endYear": 1928
+    },
+    {
+      "person": "Ragnar Lilja",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1927,
+      "endYear": 1930
+    },
+    {
+      "person": "Lydia Lindström",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1932,
+      "endYear": 1937
+    },
+    {
+      "person": "Freja Strömbäck",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1933,
+      "endYear": 1936
+    },
+    {
+      "person": "Ingvar Carlsson",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1938,
+      "endYear": 1938
+    },
+    {
+      "person": "Ivar Lindén",
+      "place": "Pensars gård",
+      "relation": "lived",
+      "startYear": 1943,
+      "endYear": 1944
+    },
+    {
+      "person": "Anneli Nyman",
+      "place": "Föreningsbankens uthus",
+      "relation": "worked"
+    },
+    {
+      "person": "Liisa Karlsson",
+      "place": "Föreningsbankens uthus",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Pensars gård",
+        "Bankgatan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Pensars gård"
+      ],
+      "year": 1928
+    },
+    {
+      "image": 3,
+      "places": [
+        "Pensars gård",
+        "Herlers Nykarleby boden"
+      ],
+      "year": 1973
+    },
+    {
+      "image": 4,
+      "places": [
+        "Pensars gård",
+        "Kyrkan"
+      ],
+      "year": 1982
+    },
+    {
+      "image": 5,
+      "places": [
+        "Föreningsbankens uthus"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Pensars gård",
+        "Kyrkogatan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "b8a02f8b3d11138505c0dad129b37ba9f9056549c76d4758d3216d4d9b2b1ee0",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

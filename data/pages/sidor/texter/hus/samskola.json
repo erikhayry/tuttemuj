@@ -118,6 +118,21 @@
       ],
       "address": "Topeliusesplanaden 12",
       "description": "Vid korsningen med Borgaregatan; byggd 1859, samskola 1920–70, riven 1983.",
+      "uses": [
+        {
+          "use": "rådhus",
+          "startYear": 1859,
+          "endYear": 1868
+        },
+        {
+          "use": "skola",
+          "startYear": 1920,
+          "endYear": 1970
+        },
+        {
+          "use": "lager"
+        }
+      ],
       "geo": {
         "lat": 63.523466,
         "lng": 22.5307663,
@@ -130,7 +145,12 @@
     {
       "name": "Axel Herlers järnaffär",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnaffär"
+        }
+      ]
     },
     {
       "name": "Prevex",
@@ -287,6 +307,100 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Theodor Häggblom",
+      "place": "Samskolan",
+      "relation": "owned",
+      "endYear": 1866
+    },
+    {
+      "person": "Alfred Häggblom",
+      "place": "Samskolan",
+      "relation": "owned",
+      "endYear": 1888
+    },
+    {
+      "person": "Albert Öberg",
+      "place": "Samskolan",
+      "relation": "owned",
+      "startYear": 1888,
+      "endYear": 1893
+    },
+    {
+      "person": "J. F. Barck",
+      "place": "Samskolan",
+      "relation": "owned",
+      "startYear": 1893,
+      "endYear": 1906
+    },
+    {
+      "person": "Axel Herler",
+      "place": "Samskolan",
+      "relation": "owned",
+      "startYear": 1906,
+      "endYear": 1915
+    },
+    {
+      "person": "J. Hermansson",
+      "place": "Samskolan",
+      "relation": "owned",
+      "startYear": 1915,
+      "endYear": 1918
+    },
+    {
+      "person": "J. Karlsson",
+      "place": "Samskolan",
+      "relation": "owned",
+      "startYear": 1918,
+      "endYear": 1919
+    },
+    {
+      "person": "Axel Herler",
+      "place": "Axel Herlers järnaffär",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Samskolan",
+        "Topeliusesplanaden"
+      ],
+      "year": 1950
+    },
+    {
+      "image": 2,
+      "places": [
+        "Samskolan",
+        "Topeliusesplanaden"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Samskolan"
+      ],
+      "year": 1983
+    },
+    {
+      "image": 4,
+      "places": [
+        "Grönhuset"
+      ],
+      "year": 1985
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "92de7700535a7c8805a5c74fb2ecd1927b48a4cb9faa616f1d191620dbc96043",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -100,19 +100,41 @@
     {
       "name": "SOWO:s snickeri",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "svarveri"
+        },
+        {
+          "use": "snickeri"
+        },
+        {
+          "use": "bostad"
+        }
+      ]
     },
     {
       "name": "Lilla byggningen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Revs ca 1959–60 och blev byggmaterial till uthuset."
+      "description": "Revs ca 1959–60 och blev byggmaterial till uthuset.",
+      "uses": [
+        {
+          "use": "bostad",
+          "endYear": 1956
+        }
+      ]
     },
     {
       "name": "Prevex",
       "kind": "building",
       "alternateNames": [],
-      "description": "Fabriksbyggnaden på Kampen där konstskolan är i dag."
+      "description": "Fabriksbyggnaden på Kampen där konstskolan är i dag.",
+      "uses": [
+        {
+          "use": "fabrik"
+        }
+      ]
     },
     {
       "name": "Kampen",
@@ -209,6 +231,110 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Solveig Sjöskog",
+      "place": "Seminariegatan 15",
+      "relation": "lived"
+    },
+    {
+      "person": "Solveig Sjöskog",
+      "place": "Lilla byggningen",
+      "relation": "lived",
+      "endYear": 1956
+    },
+    {
+      "person": "Rabbe Schauman",
+      "place": "SOWO:s snickeri",
+      "relation": "ran",
+      "endYear": 1946
+    },
+    {
+      "person": "Erik Bonäs",
+      "place": "SOWO:s snickeri",
+      "relation": "worked"
+    },
+    {
+      "person": "Rafael Riissanen",
+      "place": "SOWO:s snickeri",
+      "relation": "worked"
+    },
+    {
+      "person": "Georg Tarvos",
+      "place": "SOWO:s snickeri",
+      "relation": "lived"
+    },
+    {
+      "person": "Helena Carissis",
+      "place": "SOWO:s snickeri",
+      "relation": "lived"
+    },
+    {
+      "person": "Sven Josef Nyman",
+      "place": "Prevex",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminariegatan 15"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Seminariegatan 15"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Seminariegatan 15",
+        "Floraparken"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Seminariegatan 15"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Seminariegatan 15"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Seminariegatan 15"
+      ]
+    },
+    {
+      "image": 7,
+      "places": [
+        "Seminariegatan 15"
+      ]
+    },
+    {
+      "image": 8,
+      "places": [
+        "Seminariegatan 15"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "fbc724e8ed41fe6d812d008669f7d7e78f61a2ca77bea7e051d32bbf81b5157f",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

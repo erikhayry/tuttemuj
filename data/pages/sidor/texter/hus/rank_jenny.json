@@ -136,7 +136,12 @@
       "name": "Villa Ranken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Sommarvilla vid Kråkskärssundet på Långören, byggd av stockarna från Ranks stuga och rivningsmaterial från flera hus."
+      "description": "Sommarvilla vid Kråkskärssundet på Långören, byggd av stockarna från Ranks stuga och rivningsmaterial från flera hus.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ]
     },
     {
       "name": "Högbacka hemman",
@@ -240,7 +245,12 @@
     {
       "name": "Saarela kvarn",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
     },
     {
       "name": "Vernamo",
@@ -345,6 +355,149 @@
       "Långörn"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Ragnar Nordström",
+      "place": "Ranks stuga",
+      "relation": "lived",
+      "startYear": 1946,
+      "endYear": 1946
+    },
+    {
+      "person": "Brita Nordström",
+      "place": "Ranks stuga",
+      "relation": "lived",
+      "startYear": 1946,
+      "endYear": 1946
+    },
+    {
+      "person": "Jenny Rank",
+      "place": "Ranks stuga",
+      "relation": "owned"
+    },
+    {
+      "person": "Jenny Rank",
+      "place": "Ranks stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Bjarne Sund",
+      "place": "Villa Ranken",
+      "relation": "built"
+    },
+    {
+      "person": "Elisabet Sund",
+      "place": "Villa Ranken",
+      "relation": "built"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ranks stuga"
+      ],
+      "year": 1946
+    },
+    {
+      "image": 2,
+      "places": [
+        "Ranks stuga",
+        "Högbacka hemman",
+        "Högbackavägen",
+        "Bådasvängen"
+      ],
+      "year": 1943
+    },
+    {
+      "image": 3,
+      "places": [
+        "Ranks stuga",
+        "Willmans gård",
+        "Högbackavägen"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Ranks stuga"
+      ],
+      "year": 1983
+    },
+    {
+      "image": 6,
+      "places": [
+        "Ranks stuga"
+      ]
+    },
+    {
+      "image": 7,
+      "places": [
+        "Andrasjön",
+        "Simhuset vid Andrasjön"
+      ],
+      "year": 1984
+    },
+    {
+      "image": 8,
+      "places": [
+        "Långörn",
+        "Kråkskärssundet"
+      ]
+    },
+    {
+      "image": 9,
+      "places": [
+        "Villa Ranken"
+      ]
+    },
+    {
+      "image": 11,
+      "places": [
+        "Långörn"
+      ],
+      "year": 1984
+    },
+    {
+      "image": 12,
+      "places": [
+        "Villa Ranken"
+      ]
+    },
+    {
+      "image": 14,
+      "places": [
+        "Villa Ranken"
+      ]
+    },
+    {
+      "image": 15,
+      "places": [
+        "Villa Ranken"
+      ]
+    },
+    {
+      "image": 16,
+      "places": [
+        "Villa Ranken"
+      ]
+    },
+    {
+      "image": 17,
+      "places": [
+        "Villa Ranken"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "6548649523b6df3bba8b361b7409bfdb70d56a1265654304fc32254928eafd72",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

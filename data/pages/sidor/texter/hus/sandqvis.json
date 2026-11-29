@@ -146,6 +146,25 @@
         "Sandqvistska gården"
       ],
       "description": "Vid korsningen Bankgatan–Kyrkogatan; tomt 43, före branden 2—3. Stadens största gård.",
+      "uses": [
+        {
+          "use": "möbelaffär"
+        },
+        {
+          "use": "begravningsbyrå"
+        },
+        {
+          "use": "bokhandel"
+        },
+        {
+          "use": "bokföringsbyrå",
+          "endYear": 1978
+        },
+        {
+          "use": "tygaffär",
+          "startYear": 1978
+        }
+      ],
       "geo": {
         "lat": 63.52334137631144,
         "lng": 22.526668366978203,
@@ -159,6 +178,11 @@
       "name": "Grönhuset",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "möbelaffär"
+        }
+      ],
       "geo": {
         "lat": 63.52289328655638,
         "lng": 22.531447179848815,
@@ -388,6 +412,167 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gustav Litzberg",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "endYear": 1802
+    },
+    {
+      "person": "R. V. Litzberg",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1802,
+      "endYear": 1804
+    },
+    {
+      "person": "Reinhold Wilhelm Backman",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1804,
+      "endYear": 1824
+    },
+    {
+      "person": "Cajsa Brita Steckzen",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1810,
+      "endYear": 1810
+    },
+    {
+      "person": "Anna Steckzen",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1810,
+      "endYear": 1810
+    },
+    {
+      "person": "Gustaf Adolf Lindqvist",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1824,
+      "endYear": 1847
+    },
+    {
+      "person": "Christian Wilhelm Sundström",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1847
+    },
+    {
+      "person": "Elis Oskar Söderström",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1892,
+      "endYear": 1901
+    },
+    {
+      "person": "Herman Holstius",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1901
+    },
+    {
+      "person": "Anders Wilhelm Blomqvist",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1910,
+      "endYear": 1918
+    },
+    {
+      "person": "Victor Holmström",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1918,
+      "endYear": 1961
+    },
+    {
+      "person": "Rudolf Holmström",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1961,
+      "endYear": 1979
+    },
+    {
+      "person": "Augusta Holmström",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1979,
+      "endYear": 1984
+    },
+    {
+      "person": "Harriet Holmström",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1979,
+      "endYear": 1988
+    },
+    {
+      "person": "Folke Holmström",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1979,
+      "endYear": 1988
+    },
+    {
+      "person": "Astrid Sandqvist",
+      "place": "Sandqvists gård",
+      "relation": "owned",
+      "startYear": 1988
+    },
+    {
+      "person": "Astrid Sandqvist",
+      "place": "Sandqvists gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Astrid Sandqvist",
+      "place": "Grönhuset",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sandqvists gård",
+        "Bankgatan",
+        "Kyrkogatan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Sandqvists gård",
+        "Kyrkogatan"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 3,
+      "places": [
+        "Sandqvists gård",
+        "Josef Herlers bokhandel"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Sandqvists gård"
+      ],
+      "year": 2007
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "9763b81f4636e0470aff7f7dcd794e190184b2fdbfa42cd46c2a25becff4e5bf",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

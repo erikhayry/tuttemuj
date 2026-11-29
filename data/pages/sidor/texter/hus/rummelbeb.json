@@ -141,6 +141,15 @@
         "Koppelbacken"
       ],
       "description": "Stenbunden mark öster om staden med fattiga stugor utanför stadsplanen; allmän promenad i 1912 års plan.",
+      "uses": [
+        {
+          "use": "bostadsområde"
+        },
+        {
+          "use": "promenadområde",
+          "startYear": 1912
+        }
+      ],
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -159,7 +168,12 @@
     {
       "name": "Prostas-Jutts stuga",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
     },
     {
       "name": "Järnvägsstationen",
@@ -321,6 +335,67 @@
       "Rummelbacken"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Henelius",
+      "place": "Rummelbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Sofia Broo",
+      "place": "Rummelbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Jakob Nylund",
+      "place": "Rummelbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Mattsson",
+      "place": "Prostas-Jutts stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Broo",
+      "place": "Rummelbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Erik Andersson",
+      "place": "Rummelbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Lovisa Björklund",
+      "place": "Rummelbacken",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rummelbacken",
+        "Storstein"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Rummelbacken"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "778d3434ca7005e40adaf903e77ea868b2605d73ab1d223279afb98b29de72f1",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

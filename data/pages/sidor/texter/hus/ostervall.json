@@ -56,7 +56,13 @@
       "name": "Östervall",
       "kind": "building",
       "alternateNames": [],
-      "description": "Landskommunens åldringshem byggt 1934 när Kuddnäs blev museum; nu Yrkesträningsskolan."
+      "description": "Landskommunens åldringshem byggt 1934 när Kuddnäs blev museum; nu Yrkesträningsskolan.",
+      "uses": [
+        {
+          "use": "åldringshem",
+          "startYear": 1934
+        }
+      ]
     },
     {
       "name": "Dårhuset",
@@ -64,12 +70,26 @@
       "alternateNames": [
         "Fattiggården"
       ],
-      "description": "Ockragul träbyggnad norr om Kuddnäs, byggd 1909–10 som fattiggård."
+      "description": "Ockragul träbyggnad norr om Kuddnäs, byggd 1909–10 som fattiggård.",
+      "uses": [
+        {
+          "use": "fattiggård"
+        },
+        {
+          "use": "sinnessjukhus",
+          "startYear": 1934
+        }
+      ]
     },
     {
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "fattiggård"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -82,7 +102,12 @@
     {
       "name": "Yrkesträningsskolan",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
   "events": [
@@ -126,6 +151,37 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Evi Gunnars",
+      "place": "Östervall",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Dårhuset"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Östervall",
+        "Yrkesträningsskolan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "1f85ccc8feee10ce2a2de6515a3b995848460fb57d5cf07ed1baf5dd319942f2",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

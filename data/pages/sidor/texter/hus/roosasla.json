@@ -37,6 +37,14 @@
       "kind": "building",
       "alternateNames": [
         "Roosas lado"
+      ],
+      "uses": [
+        {
+          "use": "lada"
+        },
+        {
+          "use": "förråd"
+        }
       ]
     },
     {
@@ -48,7 +56,12 @@
       "name": "Fagerholms rävfarm",
       "kind": "farm",
       "alternateNames": [],
-      "address": "Pälsvägen 7"
+      "address": "Pälsvägen 7",
+      "uses": [
+        {
+          "use": "pälsfarm"
+        }
+      ]
     },
     {
       "name": "Pälsvägen",
@@ -103,6 +116,46 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Erik Fagerholm",
+      "place": "Fagerholms rävfarm",
+      "relation": "ran"
+    },
+    {
+      "person": "Gösta Fagerholm",
+      "place": "Fagerholms rävfarm",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ladan på Roosas lindo",
+        "Roosas lindo"
+      ],
+      "year": 1981
+    },
+    {
+      "image": 2,
+      "places": [
+        "Ladan på Roosas lindo",
+        "Fagerholms rävfarm",
+        "Pälsvägen"
+      ],
+      "year": 2005
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "54907228fe4f622fdb919ce59be9dbab8a2651f6ede54f8374c9d8a5f7dc402f",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

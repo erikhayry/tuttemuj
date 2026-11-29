@@ -45,6 +45,13 @@
       "alternateNames": [],
       "address": "Topeliusesplanaden 4",
       "description": "Vid korsningen med Bangatan; Nesslers tryckeri 1899–1968; riven 1984.",
+      "uses": [
+        {
+          "use": "tryckeri",
+          "startYear": 1899,
+          "endYear": 1968
+        }
+      ],
       "geo": {
         "lat": 63.52102180000001,
         "lng": 22.529587,
@@ -128,6 +135,39 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "E. A. Henelius",
+      "place": "Nesslerska gården",
+      "relation": "owned",
+      "startYear": 1859
+    },
+    {
+      "person": "Johan Eriksson Boman",
+      "place": "Nesslerska gården",
+      "relation": "owned",
+      "startYear": 1873
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nesslerska gården",
+        "Bangatan"
+      ],
+      "year": 1973
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "96f0ef4068794eb5815e139b6d6b2c4f5846cdf99a6ffd6913246bd8f58904b4",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -29,6 +29,11 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Topeliusesplanaden 13",
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ],
       "geo": {
         "lat": 63.52311510000001,
         "lng": 22.5314284,
@@ -91,6 +96,33 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Hagfors",
+      "place": "Hagfors gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "R-Kiosken",
+        "Gleisners",
+        "Bergfeldtska gården"
+      ],
+      "year": 1987
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "74f8fc2d7bcd77bc17f4f8a1eb9f6b01f04de1fb8662b44812346545fba2b0c5",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

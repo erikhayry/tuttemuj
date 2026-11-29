@@ -42,6 +42,14 @@
         "Nordlings gård"
       ],
       "address": "Topeliusesplanaden 6",
+      "uses": [
+        {
+          "use": "plastaffär"
+        },
+        {
+          "use": "urmakeriaffär"
+        }
+      ],
       "geo": {
         "lat": 63.5215507,
         "lng": 22.5298476,
@@ -93,6 +101,42 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Elvi Bergfeldt",
+      "place": "Nylundska gården",
+      "relation": "ran",
+      "startYear": 1949
+    },
+    {
+      "person": "Torrkulla",
+      "place": "Nylundska gården",
+      "relation": "ran"
+    },
+    {
+      "person": "Anders Rudnäs",
+      "place": "Nylundska gården",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nylundska gården"
+      ],
+      "year": 1973
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "719dbcd69bd11090706c31327d822e531ddf1b118950cb426aa88dfab612df67",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

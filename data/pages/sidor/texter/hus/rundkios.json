@@ -82,12 +82,29 @@
         "Esplanadkiosken",
         "Grundkiosken"
       ],
-      "description": "Vid korsningen Topeliusesplanaden–Bankgatan; byggd 1958, sedan 1980-talet i Socklot."
+      "description": "Vid korsningen Topeliusesplanaden–Bankgatan; byggd 1958, sedan 1980-talet i Socklot.",
+      "uses": [
+        {
+          "use": "kiosk",
+          "startYear": 1958
+        },
+        {
+          "use": "servicehus",
+          "startYear": 1975
+        }
+      ],
+      "nameOrigin": "Smeknamnet Grundkiosken kom av att ungdomar brukade ”grunda” där med läsk uppblandad med brännvin innan de gick på dans."
     },
     {
       "name": "Kombikiosken",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kiosk",
+          "startYear": 1974
+        }
+      ]
     },
     {
       "name": "Lövhyddan",
@@ -227,6 +244,91 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gurli Sund",
+      "place": "Runda kiosken",
+      "relation": "ran"
+    },
+    {
+      "person": "Nils Widdas",
+      "place": "Runda kiosken",
+      "relation": "owned",
+      "startYear": 1975
+    },
+    {
+      "person": "Gudrun Nyman",
+      "place": "Runda kiosken",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Runda kiosken",
+        "Socklotvägen 144"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Runda kiosken"
+      ],
+      "year": 2026
+    },
+    {
+      "image": 4,
+      "places": [
+        "Runda kiosken"
+      ],
+      "year": 2026
+    },
+    {
+      "image": 5,
+      "places": [
+        "Runda kiosken"
+      ],
+      "year": 2026
+    },
+    {
+      "image": 6,
+      "places": [
+        "Runda kiosken"
+      ],
+      "year": 2026
+    },
+    {
+      "image": 7,
+      "places": [
+        "Runda kiosken"
+      ],
+      "year": 2026
+    },
+    {
+      "image": 8,
+      "places": [
+        "Runda kiosken"
+      ],
+      "year": 2026
+    },
+    {
+      "image": 9,
+      "places": [
+        "Runda kiosken"
+      ],
+      "year": 2026
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "559c77667eae7116e149b1c59ef9c9494b0a94bd77fbbe660458d2b66e86b8a9",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

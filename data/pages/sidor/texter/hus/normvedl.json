@@ -30,7 +30,21 @@
     {
       "name": "Normalskolans vedlider",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "vedlider",
+          "startYear": 1927
+        },
+        {
+          "use": "lager",
+          "startYear": 1973
+        },
+        {
+          "use": "verkstad",
+          "startYear": 1973
+        }
+      ]
     },
     {
       "name": "Normen",
@@ -50,7 +64,12 @@
     {
       "name": "Vaktmästarbostaden vid Normen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "vaktmästarbostad"
+        }
+      ]
     },
     {
       "name": "Kampen",
@@ -132,6 +151,48 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Normalskolans vedlider",
+        "Vaktmästarbostaden vid Normen",
+        "Sollefteågatan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Normalskolans vedlider",
+        "Sollefteågatan"
+      ],
+      "year": 1972
+    },
+    {
+      "image": 3,
+      "places": [
+        "Sollefteågatan"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Normalskolans vedlider",
+        "Kampen"
+      ],
+      "year": 2005
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T12:35:34.883Z"
+    }
+  ],
   "contentHash": "81cda597480cfcc528cd97b474c1c73b95022c74df813f2cbf666ad1f8a50e32",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",
