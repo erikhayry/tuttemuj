@@ -75,13 +75,24 @@
       "name": "Levhemsbackan",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Kälkbacke uppkallad efter samskolans elevhem."
+      "description": "Kälkbacke uppkallad efter samskolans elevhem.",
+      "uses": [
+        {
+          "use": "kälkbacke"
+        }
+      ],
+      "nameOrigin": "Backen har fått sitt namn efter samskolans elevhem, som fanns i den före detta Synnerbergska gården nere vid esplanaden."
     },
     {
       "name": "Backlons bärji",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Stenblock som var lek- och samlingsplats."
+      "description": "Stenblock som var lek- och samlingsplats.",
+      "uses": [
+        {
+          "use": "lekplats"
+        }
+      ]
     },
     {
       "name": "Ahlskogs gård",
@@ -99,6 +110,11 @@
       "alternateNames": [
         "Samskolans elevhem",
         "Synnerbergs"
+      ],
+      "uses": [
+        {
+          "use": "elevhem"
+        }
       ]
     },
     {
@@ -159,6 +175,60 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "K. J. Ahlskog",
+      "place": "Ahlskogs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Mia Ahlskog",
+      "place": "Ahlskogs gård",
+      "relation": "owned",
+      "startYear": 1937
+    },
+    {
+      "person": "Johan Ahlstrand",
+      "place": "Ahlskogs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Östen Engström",
+      "place": "Ahlskogs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Joh. Fellman",
+      "place": "Fellmans gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Levhemsbackan",
+        "Ahlskogs gård",
+        "Fellmans gård",
+        "Backlons bärji"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Levhemsbackan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "5bbb87158eeb2047ca34ccb7904946162649ee67aa3267bde4da9cacf8676881",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

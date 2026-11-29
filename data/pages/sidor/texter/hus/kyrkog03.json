@@ -117,12 +117,22 @@
       "name": "Sjökapten Lundqvists lillstuga",
       "kind": "building",
       "alternateNames": [],
-      "description": "Med ovanlig fönstersättning; tidigare blomsteraffär."
+      "description": "Med ovanlig fönstersättning; tidigare blomsteraffär.",
+      "uses": [
+        {
+          "use": "blomsteraffär"
+        }
+      ]
     },
     {
       "name": "Posten",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "postkontor"
+        }
+      ],
       "geo": {
         "lat": 63.52378507413313,
         "lng": 22.528341672141377,
@@ -173,6 +183,70 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Brage Nylund",
+      "place": "Brage Nylunds finnstuga",
+      "relation": "owned"
+    },
+    {
+      "person": "Lundqvist",
+      "place": "Sjökapten Lundqvists lillstuga",
+      "relation": "owned"
+    },
+    {
+      "person": "Waldemar Bergman",
+      "place": "Sjökapten Lundqvists lillstuga",
+      "relation": "ran"
+    },
+    {
+      "person": "Nyström",
+      "place": "Sjökapten Lundqvists lillstuga",
+      "relation": "ran"
+    },
+    {
+      "person": "Blomster-Amanda",
+      "place": "Sjökapten Lundqvists lillstuga",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkogatan",
+        "Bankgatan",
+        "Brage Nylunds finnstuga"
+      ],
+      "year": 2003
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kyrkogatan",
+        "Bankgatan",
+        "Sjökapten Lundqvists lillstuga"
+      ],
+      "year": 2003
+    },
+    {
+      "image": 3,
+      "places": [
+        "Kyrkogatan",
+        "Posten"
+      ],
+      "year": 2003
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "f21705bc1327354bce14192a9df19c0e22fbcd4eba0903192150a4d897e8db22",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -43,7 +43,12 @@
     {
       "name": "Essos uthus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "förråd"
+        }
+      ]
     },
     {
       "name": "Esso",
@@ -89,6 +94,33 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Essos uthus",
+        "Sparvboet"
+      ],
+      "year": 2005
+    },
+    {
+      "image": 2,
+      "places": [
+        "Essos uthus"
+      ],
+      "year": 2008
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "5b4fab848949581613cb31a79c990007e2fb9402125e1f42937697c2136511fb",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

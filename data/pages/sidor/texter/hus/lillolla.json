@@ -69,6 +69,11 @@
       ],
       "address": "Bankgatan 20",
       "description": "Kaplansgården från Lillollas i Forsby, flyttad till Bankgatan 20 omkring 1931.",
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ],
       "geo": {
         "lat": 63.5222247,
         "lng": 22.5357795,
@@ -90,6 +95,12 @@
       "kind": "building",
       "alternateNames": [
         "Värnamo"
+      ],
+      "uses": [
+        {
+          "use": "kaplansgård",
+          "startYear": 1926
+        }
       ],
       "geo": {
         "lat": 63.51745045615829,
@@ -198,6 +209,55 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Fanny Lundberg",
+      "place": "Lillollas kaplansbol",
+      "relation": "owned",
+      "startYear": 1928
+    },
+    {
+      "person": "Hugo Gleisner",
+      "place": "Lillollas kaplansbol",
+      "relation": "owned"
+    },
+    {
+      "person": "Hugo Gleisner",
+      "place": "Lillollas kaplansbol",
+      "relation": "lived"
+    },
+    {
+      "person": "Kjell Blomberg",
+      "place": "Lillollas kaplansbol",
+      "relation": "owned",
+      "startYear": 1994
+    },
+    {
+      "person": "Henrik Frilund",
+      "place": "Lillollas kaplansbol",
+      "relation": "owned",
+      "startYear": 2018
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lillollas kaplansbol",
+        "Bankgatan"
+      ],
+      "year": 2004
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "9224814bee6d712ac7dbffa8f5ae417ffee6d163a86564304e96debc8c978c26",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

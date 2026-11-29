@@ -65,7 +65,12 @@
       "name": "Lundqvists korvkiosk",
       "kind": "building",
       "alternateNames": [],
-      "description": "Mobil korvkiosk på torgets nordöstra hörn."
+      "description": "Mobil korvkiosk på torgets nordöstra hörn.",
+      "uses": [
+        {
+          "use": "korvkiosk"
+        }
+      ]
     },
     {
       "name": "Torget",
@@ -165,6 +170,73 @@
       "Torget"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Birger Lundqvist",
+      "place": "Lundqvists korvkiosk",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lundqvists korvkiosk"
+      ],
+      "year": 1958
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1947
+    },
+    {
+      "image": 3,
+      "places": [
+        "Lundqvists korvkiosk",
+        "Gulfs verkstad"
+      ],
+      "year": 2009
+    },
+    {
+      "image": 4,
+      "places": [
+        "Lundqvists korvkiosk"
+      ],
+      "year": 2009
+    },
+    {
+      "image": 6,
+      "places": [
+        "Lundqvists korvkiosk"
+      ],
+      "year": 1960
+    },
+    {
+      "image": 7,
+      "places": [
+        "Lundqvists korvkiosk"
+      ],
+      "year": 2008
+    },
+    {
+      "image": 8,
+      "places": [
+        "Lybecksgatan",
+        "Borgaregatan"
+      ],
+      "year": 2008
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "71e1097642cb9faf9a6e3b1747d5def1a7efee72b75326d19cdaa0bd04e611ef",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -76,6 +76,11 @@
       ],
       "address": "Badhusstigen 1",
       "description": "Huset stod tidigare vid Koski bryggeri på älvstranden; rivet 1974.",
+      "uses": [
+        {
+          "use": "bostadshus"
+        }
+      ],
       "geo": {
         "lat": 63.52143030000001,
         "lng": 22.5220712,
@@ -124,7 +129,12 @@
     {
       "name": "Sandströms magasin vid Juthasvägen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
     }
   ],
   "events": [
@@ -156,6 +166,52 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Börje Haglund",
+      "place": "Mannfors",
+      "relation": "owned",
+      "endYear": 1974
+    },
+    {
+      "person": "Elsa Kronqvist",
+      "place": "Elsa Kronqvists hus",
+      "relation": "owned"
+    },
+    {
+      "person": "Sandström",
+      "place": "Sandströms magasin vid Juthasvägen",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Mannfors",
+        "Badhusstigen",
+        "Juthasvägen"
+      ],
+      "year": 1973
+    },
+    {
+      "image": 2,
+      "places": [
+        "Mannfors",
+        "Badhusstigen"
+      ],
+      "year": 1973
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "47fa01ac162db2c4a6347533d9ccb56a7de68fe335299332585eb57aca71baee",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

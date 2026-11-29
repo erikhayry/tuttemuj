@@ -63,7 +63,12 @@
       "alternateNames": [
         "Sista styvern"
       ],
-      "description": "Rådman Lindqvists villa på Alörn."
+      "description": "Rådman Lindqvists villa på Alörn.",
+      "uses": [
+        {
+          "use": "villa"
+        }
+      ]
     },
     {
       "name": "Alörn",
@@ -110,6 +115,36 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Lindqvist",
+      "place": "Myggan",
+      "relation": "owned"
+    },
+    {
+      "person": "Sarlin",
+      "place": "Myggan",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Myggan",
+        "Alörn"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "1e93fa7d9ee7c963de2437e4e3071343f27091414a7d006832e5fa61d0a7ce9b",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

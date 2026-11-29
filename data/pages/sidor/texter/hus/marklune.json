@@ -74,6 +74,11 @@
       ],
       "address": "Gustav Adolfsgatan 27",
       "description": "Byggd 1856 av fiskaren Matts Boman på tomt 104; klarade stadsbranden och flyttades hit.",
+      "uses": [
+        {
+          "use": "sommarbostad"
+        }
+      ],
       "geo": {
         "lat": 63.5243061,
         "lng": 22.5341452,
@@ -179,6 +184,80 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Matts Boman",
+      "place": "Marklunds stuga",
+      "relation": "built",
+      "startYear": 1856,
+      "endYear": 1856
+    },
+    {
+      "person": "Matts Boman",
+      "place": "Marklunds stuga",
+      "relation": "owned"
+    },
+    {
+      "person": "Lydia Sundström",
+      "place": "Marklunds stuga",
+      "relation": "owned",
+      "endYear": 1934
+    },
+    {
+      "person": "Axel Henriksson",
+      "place": "Marklunds stuga",
+      "relation": "owned",
+      "startYear": 1934
+    },
+    {
+      "person": "Ellen Backman",
+      "place": "Marklunds stuga",
+      "relation": "owned",
+      "endYear": 1940
+    },
+    {
+      "person": "August Bergstén",
+      "place": "Marklunds stuga",
+      "relation": "owned",
+      "startYear": 1940,
+      "endYear": 1966
+    },
+    {
+      "person": "Edvin Marklund",
+      "place": "Marklunds stuga",
+      "relation": "owned",
+      "startYear": 1966
+    },
+    {
+      "person": "Hans Marklund",
+      "place": "Marklunds stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Ros-Maj Marklund",
+      "place": "Marklunds stuga",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Marklunds stuga",
+        "Lybecksgatan"
+      ],
+      "year": 2005
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "ec971f26327f1404774a8bcbdce1aa3fd823246d44c77ad7783e5303cac0ba68",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

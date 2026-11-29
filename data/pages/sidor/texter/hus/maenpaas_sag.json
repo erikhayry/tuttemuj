@@ -31,7 +31,12 @@
       "name": "Mäenpääs såg",
       "kind": "building",
       "alternateNames": [],
-      "description": "Litet sågverk granne till gamla stationshuset och karderiet, upp mot Frihemmet."
+      "description": "Litet sågverk granne till gamla stationshuset och karderiet, upp mot Frihemmet.",
+      "uses": [
+        {
+          "use": "sågverk"
+        }
+      ]
     },
     {
       "name": "Gamla stationshuset",
@@ -42,7 +47,15 @@
       "name": "Lokstallet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggdes om till brandstation 1959."
+      "description": "Byggdes om till brandstation 1959.",
+      "uses": [
+        {
+          "use": "lokstall"
+        },
+        {
+          "use": "brandstation"
+        }
+      ]
     },
     {
       "name": "Karderiet",
@@ -99,6 +112,43 @@
       "Karderiet"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Mäenpää",
+      "place": "Mäenpääs såg",
+      "relation": "owned"
+    },
+    {
+      "person": "Mäenpää",
+      "place": "Westerlunds såg",
+      "relation": "built"
+    },
+    {
+      "person": "Leif Söderlund",
+      "place": "Gamla stationshuset",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gamla stationshuset",
+        "Lokstallet",
+        "Mäenpääs såg"
+      ],
+      "year": 1957
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "46237c74b2790cba6dd299ac06eda0bd57da87811ffd5482a448a35c95d42542",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

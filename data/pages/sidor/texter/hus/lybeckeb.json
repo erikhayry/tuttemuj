@@ -118,6 +118,15 @@
       ],
       "address": "Bankgatan 8",
       "description": "Vid korsningen med Topeliusesplanaden; byggt 1861, bank sedan 1898.",
+      "uses": [
+        {
+          "use": "boningshus"
+        },
+        {
+          "use": "bankkontor",
+          "startYear": 1898
+        }
+      ],
       "geo": {
         "lat": 63.5227979,
         "lng": 22.5301319,
@@ -263,6 +272,71 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Sofia Lybeck",
+      "place": "Helsingfors Aktiebanks hus",
+      "relation": "owned",
+      "startYear": 1858,
+      "endYear": 1859
+    },
+    {
+      "person": "P. Aug. Lybeck",
+      "place": "Helsingfors Aktiebanks hus",
+      "relation": "owned",
+      "startYear": 1859
+    },
+    {
+      "person": "P. Aug. Lybeck",
+      "place": "Helsingfors Aktiebanks hus",
+      "relation": "built",
+      "startYear": 1861,
+      "endYear": 1861
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Helsingfors Aktiebanks hus",
+        "Bankgatan",
+        "Topeliusesplanaden"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Helsingfors Aktiebanks hus"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Helsingfors Aktiebanks hus"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Helsingfors Aktiebanks hus"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Helsingfors Aktiebanks hus"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "18ff4ee4119610c0832d9f9fd6ce9f0f59d41e40707c49bc6f9c17238e7ba99a",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

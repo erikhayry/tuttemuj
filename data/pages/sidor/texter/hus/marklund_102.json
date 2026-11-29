@@ -47,6 +47,11 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Källbackgatan 3",
+      "uses": [
+        {
+          "use": "bagarstuga"
+        }
+      ],
       "geo": {
         "lat": 63.52522889999999,
         "lng": 22.5354757,
@@ -97,6 +102,54 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Johan Flén den äldre",
+      "place": "Grev Tottatan 15",
+      "relation": "owned",
+      "startYear": 1859
+    },
+    {
+      "person": "Alfons Marklund",
+      "place": "Källbackgatan 3",
+      "relation": "lived",
+      "startYear": 1953,
+      "endYear": 1953
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Grev Tottatan 15",
+        "Mathesiusgatan",
+        "Sunds gård"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Grev Tottatan 15"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 3,
+      "places": [
+        "Grev Tottatan 15"
+      ],
+      "year": 2025
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "5961cb4681edae32d68e15141f3b93b425532e0421cbf9af8be8341a8c1dd4d9",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

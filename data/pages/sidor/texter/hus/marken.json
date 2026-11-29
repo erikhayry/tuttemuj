@@ -134,6 +134,11 @@
       ],
       "address": "Topeliusesplanaden 2",
       "description": "Vid korsningen med Bangatan; tomt 1 i 1:sta kvarteret och 1:sta stadsdelen. Riven i slutet av 1990-talet.",
+      "uses": [
+        {
+          "use": "bostadshus"
+        }
+      ],
       "geo": {
         "lat": 63.5201857,
         "lng": 22.5292272,
@@ -147,19 +152,34 @@
       "name": "Utjämningsreservoaren",
       "kind": "building",
       "alternateNames": [],
-      "description": "För dricksvatten, byggd i mitten av 1980-talet."
+      "description": "För dricksvatten, byggd i mitten av 1980-talet.",
+      "uses": [
+        {
+          "use": "vattenreservoar"
+        }
+      ]
     },
     {
       "name": "Rudnäs uraffär",
       "kind": "building",
       "alternateNames": [],
-      "description": "I Nordlings gård, i flygeln mot esplanaden."
+      "description": "I Nordlings gård, i flygeln mot esplanaden.",
+      "uses": [
+        {
+          "use": "uraffär"
+        }
+      ]
     },
     {
       "name": "Nylundska gården",
       "kind": "building",
       "alternateNames": [
         "Nordlings gård"
+      ],
+      "uses": [
+        {
+          "use": "uraffär"
+        }
       ],
       "geo": {
         "lat": 63.52166921690244,
@@ -300,6 +320,118 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Kajsa Stina Eklund",
+      "place": "Markénska gården",
+      "relation": "built"
+    },
+    {
+      "person": "Kajsa Stina Eklund",
+      "place": "Markénska gården",
+      "relation": "owned"
+    },
+    {
+      "person": "Lax",
+      "place": "Markénska gården",
+      "relation": "owned"
+    },
+    {
+      "person": "Anders Markén",
+      "place": "Markénska gården",
+      "relation": "owned",
+      "startYear": 1884,
+      "endYear": 1902
+    },
+    {
+      "person": "J. Eriksson",
+      "place": "Markénska gården",
+      "relation": "owned",
+      "startYear": 1902
+    },
+    {
+      "person": "Mårten Zachris",
+      "place": "Markénska gården",
+      "relation": "owned",
+      "startYear": 1912
+    },
+    {
+      "person": "Sofia Zachris",
+      "place": "Markénska gården",
+      "relation": "owned",
+      "endYear": 1938
+    },
+    {
+      "person": "Anders Rudnäs",
+      "place": "Markénska gården",
+      "relation": "owned",
+      "startYear": 1938
+    },
+    {
+      "person": "Vilhelm Marklund",
+      "place": "Markénska gården",
+      "relation": "owned",
+      "startYear": 1938
+    },
+    {
+      "person": "Anders Rudnäs",
+      "place": "Rudnäs uraffär",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Markénska gården",
+        "Bangatan",
+        "Utjämningsreservoaren"
+      ],
+      "year": 1995
+    },
+    {
+      "image": 2,
+      "places": [
+        "Markénska gården"
+      ],
+      "year": 1995
+    },
+    {
+      "image": 3,
+      "places": [
+        "Markénska gården"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Rudnäs uraffär",
+        "Nylundska gården"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Rudnäs uraffär"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Markénska gården"
+      ],
+      "year": 1999
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "ca397c35926049672528d6c8a9ced96f189b3be3b85a39752f53c742688c9818",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -89,7 +89,12 @@
       "name": "Villa Muisto",
       "kind": "building",
       "alternateNames": [],
-      "description": "Von Essens stora villa vid Andra sjön med glasveranda; brann ned."
+      "description": "Von Essens stora villa vid Andra sjön med glasveranda; brann ned.",
+      "uses": [
+        {
+          "use": "villa"
+        }
+      ]
     },
     {
       "name": "Andrasjön",
@@ -110,7 +115,12 @@
       "name": "Kiitola",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Hemman i Jeppo; knutpunkt för Jeppo-etappen i jägarrörelsen."
+      "description": "Hemman i Jeppo; knutpunkt för Jeppo-etappen i jägarrörelsen.",
+      "uses": [
+        {
+          "use": "jägaretapp"
+        }
+      ]
     },
     {
       "name": "Jeppo ullspinneri",
@@ -174,6 +184,44 @@
       "Kiitola"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Carl Jonathan von Essen",
+      "place": "Kiitola",
+      "relation": "lived"
+    },
+    {
+      "person": "Carl Jonathan von Essen",
+      "place": "Jeppo ullspinneri",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Villa Muisto",
+        "Andrasjön"
+      ],
+      "year": 1915
+    },
+    {
+      "image": 3,
+      "places": [
+        "Villa Muisto"
+      ],
+      "year": 1918
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-29T03:39:19.818Z"
+    }
+  ],
   "contentHash": "0b7936a60f034aeed8fc14e289c405ed3bab33b7ada0b7bcd44aaea8477ccfc7",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",
