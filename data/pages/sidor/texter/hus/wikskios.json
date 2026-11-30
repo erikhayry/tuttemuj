@@ -74,12 +74,22 @@
     {
       "name": "Schaumans kiosk",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
     },
     {
       "name": "Tomtebo",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "lekstuga"
+        }
+      ]
     },
     {
       "name": "Wiks hotell",
@@ -140,6 +150,55 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Greta Sundholm",
+      "place": "Sundells glasskärra",
+      "relation": "worked"
+    },
+    {
+      "person": "Hill",
+      "place": "Sundells glasskärra",
+      "relation": "worked"
+    },
+    {
+      "person": "Elise Lahtinen",
+      "place": "Sundells glasskärra",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sundells glasskärra",
+        "Schaumans kiosk",
+        "Topeliusesplanaden"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Schaumans kiosk"
+      ],
+      "year": 1954
+    },
+    {
+      "image": 3,
+      "places": [
+        "Schaumans kiosk"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "e8299abe2ec113d8592788bc09a52bbe0f5526385e6857f3c93fec4b5ed41439",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

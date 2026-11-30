@@ -46,6 +46,14 @@
       "name": "Residensbyggnaden",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "direktorsbostad"
+        },
+        {
+          "use": "internat"
+        }
+      ],
       "geo": {
         "lat": 63.526066698514065,
         "lng": 22.52407032468966,
@@ -84,6 +92,25 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminariets trädgårdsmästarbostad",
+        "Högbacka hemman"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "52470d91b86aadecf3407192ced0c3108dadac6667b999869183e6ba757f5c03",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

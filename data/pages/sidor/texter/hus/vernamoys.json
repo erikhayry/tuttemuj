@@ -41,6 +41,11 @@
         "Värnamo kaplansboställe"
       ],
       "description": "Kaplansboställe vid Juthasvägen med stadens längsta veranda.",
+      "uses": [
+        {
+          "use": "kaplansboställe"
+        }
+      ],
       "geo": {
         "lat": 63.51745045615829,
         "lng": 22.514660378336742,
@@ -53,6 +58,30 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Vernamo"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Vernamo"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "cf82697d84e071218e0dcdfeab092778a646fec68ef39628eb82794c0cb76b47",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

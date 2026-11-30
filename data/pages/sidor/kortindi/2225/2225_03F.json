@@ -30,6 +30,14 @@
       "kind": "farm",
       "alternateNames": [],
       "description": "Mangård som senare blev internat och daghem.",
+      "uses": [
+        {
+          "use": "internat"
+        },
+        {
+          "use": "daghem"
+        }
+      ],
       "geo": {
         "lat": 63.52983378196397,
         "lng": 22.523736715946278,
@@ -97,6 +105,31 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kristliga folkhögskolan",
+        "Smedsbacka"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kristliga folkhögskolan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "0a957650fa0a08c245452205e80d595c770f730873bca58f0ac6e44bed9787a1",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

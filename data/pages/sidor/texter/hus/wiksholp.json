@@ -106,6 +106,25 @@
       ],
       "address": "Topeliusesplanaden 11",
       "description": "Vid korsningen med Bankgatan; ombyggt till affärer 1955, rivet 1966.",
+      "uses": [
+        {
+          "use": "café",
+          "startYear": 1926,
+          "endYear": 1926
+        },
+        {
+          "use": "hotell",
+          "startYear": 1920
+        },
+        {
+          "use": "restaurang",
+          "startYear": 1932
+        },
+        {
+          "use": "affärslokal",
+          "startYear": 1955
+        }
+      ],
       "geo": {
         "lat": 63.5227604,
         "lng": 22.531258,
@@ -118,7 +137,13 @@
     {
       "name": "Torggrillen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "grill",
+          "endYear": 1974
+        }
+      ]
     },
     {
       "name": "Herlers bokhandel",
@@ -279,6 +304,126 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "J. W. Lundqvist",
+      "place": "Wiks hotell",
+      "relation": "owned",
+      "endYear": 1868
+    },
+    {
+      "person": "Maria Lundqvist",
+      "place": "Wiks hotell",
+      "relation": "owned",
+      "startYear": 1868,
+      "endYear": 1888
+    },
+    {
+      "person": "S. Liljeqvist",
+      "place": "Wiks hotell",
+      "relation": "owned",
+      "startYear": 1888,
+      "endYear": 1910
+    },
+    {
+      "person": "W. Sigfrids",
+      "place": "Wiks hotell",
+      "relation": "owned",
+      "startYear": 1910,
+      "endYear": 1917
+    },
+    {
+      "person": "H. Wik",
+      "place": "Wiks hotell",
+      "relation": "owned",
+      "startYear": 1920,
+      "endYear": 1946
+    },
+    {
+      "person": "Lovisa Wik",
+      "place": "Wiks hotell",
+      "relation": "owned",
+      "startYear": 1920,
+      "endYear": 1946
+    },
+    {
+      "person": "H. Wik",
+      "place": "Wiks hotell",
+      "relation": "ran",
+      "startYear": 1920
+    },
+    {
+      "person": "Lovisa Wik",
+      "place": "Wiks hotell",
+      "relation": "ran",
+      "startYear": 1920
+    },
+    {
+      "person": "R. Schauman",
+      "place": "Wiks hotell",
+      "relation": "owned",
+      "startYear": 1946
+    },
+    {
+      "person": "Armas Pihlainen",
+      "place": "Wiks hotell",
+      "relation": "owned",
+      "startYear": 1955
+    },
+    {
+      "person": "Artur Liljedahl",
+      "place": "Liljedahls affärshus",
+      "relation": "built"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Wiks hotell",
+        "Bankgatan"
+      ],
+      "year": 1937
+    },
+    {
+      "image": 2,
+      "places": [
+        "Wiks hotell"
+      ],
+      "year": 1926
+    },
+    {
+      "image": 3,
+      "places": [
+        "Wiks hotell",
+        "Bankgatan"
+      ],
+      "year": 1953
+    },
+    {
+      "image": 4,
+      "places": [
+        "Wiks hotell",
+        "Bankgatan"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Wiks hotell",
+        "Bankgatan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "4f3d08f5d3743aeeffbe8e814599900ee88b6fbb8888c25c18ca10ec75c6103b",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

@@ -59,7 +59,12 @@
       "name": "Bostads Ab Ebba Brahe",
       "kind": "building",
       "alternateNames": [],
-      "description": "Uppfört på tomtens södra del 2004–05."
+      "description": "Uppfört på tomtens södra del 2004–05.",
+      "uses": [
+        {
+          "use": "bostadshus"
+        }
+      ]
     }
   ],
   "events": [
@@ -106,6 +111,31 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Älvbranten"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Älvbranten",
+        "Brunnsholmen"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "02851ae5458084e69748011c66957c4ab699b78d47d76e2b655dc5329dd49b34",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

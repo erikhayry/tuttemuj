@@ -159,7 +159,15 @@
     {
       "name": "Esso",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bilservicestation"
+        },
+        {
+          "use": "barservering"
+        }
+      ]
     },
     {
       "name": "Minnesstenen över R. R. Eklund",
@@ -297,6 +305,117 @@
       "Minnesstenen över R. R. Eklund"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "R. R. Eklund",
+      "place": "R. R. Eklunds barndomshem",
+      "relation": "born"
+    },
+    {
+      "person": "R. R. Eklund",
+      "place": "R. R. Eklunds barndomshem",
+      "relation": "lived"
+    },
+    {
+      "person": "G. M. Hedström",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1860,
+      "endYear": 1878
+    },
+    {
+      "person": "G. M. Hedström",
+      "place": "Laquists gård",
+      "relation": "built",
+      "startYear": 1860,
+      "endYear": 1860
+    },
+    {
+      "person": "G. Hedström",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1878
+    },
+    {
+      "person": "P. Blomqvist",
+      "place": "Laquists gård",
+      "relation": "owned"
+    },
+    {
+      "person": "A. M. Gyllenberg",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1896,
+      "endYear": 1902
+    },
+    {
+      "person": "J. W. Nessler",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1902
+    },
+    {
+      "person": "H. Halme",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1909,
+      "endYear": 1912
+    },
+    {
+      "person": "C. Hj. Laquist",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1920
+    },
+    {
+      "person": "John Jouper",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1942
+    },
+    {
+      "person": "Alma Jouper",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1942
+    },
+    {
+      "person": "V. Kavander",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1958
+    },
+    {
+      "person": "S. Sundqvist",
+      "place": "Laquists gård",
+      "relation": "owned",
+      "startYear": 1958
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "R. R. Eklunds barndomshem",
+        "Sollefteågatan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "R. R. Eklunds barndomshem"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "5cf4988b6faaa9fb8ebdd6959c82bd675cf2949315ab830cc8873d26dd9990d5",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

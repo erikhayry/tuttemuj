@@ -142,7 +142,12 @@
       "name": "Wahlbergs färgeri",
       "kind": "building",
       "alternateNames": [],
-      "description": "På Norrtullstranden; stod kvar i början av 1930-talet."
+      "description": "På Norrtullstranden; stod kvar i början av 1930-talet.",
+      "uses": [
+        {
+          "use": "färgeri"
+        }
+      ]
     },
     {
       "name": "Norrtull",
@@ -250,6 +255,145 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Magnus Wahlberg",
+      "place": "Wahlbergs gård",
+      "relation": "owned",
+      "startYear": 1858,
+      "endYear": 1874
+    },
+    {
+      "person": "Magnus Wahlberg",
+      "place": "Wahlbergs gård",
+      "relation": "built",
+      "startYear": 1859,
+      "endYear": 1859
+    },
+    {
+      "person": "Magnus Wahlberg",
+      "place": "Wahlbergs färgeri",
+      "relation": "ran"
+    },
+    {
+      "person": "Lena Lovisa Wahlberg",
+      "place": "Wahlbergs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Agnes Augusta Silvast",
+      "place": "Wahlbergs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Emilia Lybeck",
+      "place": "Wahlbergs gård",
+      "relation": "owned",
+      "startYear": 1902,
+      "endYear": 1905
+    },
+    {
+      "person": "Elias Wiik",
+      "place": "Wahlbergs gård",
+      "relation": "owned",
+      "startYear": 1905,
+      "endYear": 1913
+    },
+    {
+      "person": "Johan Wiik",
+      "place": "Wahlbergs gård",
+      "relation": "owned",
+      "startYear": 1913
+    },
+    {
+      "person": "Selim Westerlund",
+      "place": "Wahlbergs gård",
+      "relation": "owned",
+      "startYear": 1916
+    },
+    {
+      "person": "Johanna Westerlund",
+      "place": "Wahlbergs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Åke Åström",
+      "place": "Wahlbergs gård",
+      "relation": "owned",
+      "startYear": 1950,
+      "endYear": 1966
+    },
+    {
+      "person": "Åke Åström",
+      "place": "Wahlbergs gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Holger Haglund",
+      "place": "Wahlbergs gård",
+      "relation": "owned",
+      "startYear": 1966
+    },
+    {
+      "person": "Holger Haglund",
+      "place": "Wahlbergs gård",
+      "relation": "lived",
+      "startYear": 1966,
+      "endYear": 2006
+    },
+    {
+      "person": "Kim Finne",
+      "place": "Wahlbergs gård",
+      "relation": "owned",
+      "startYear": 2006
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Wahlbergs gård",
+        "Nybrobacken"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Wahlbergs gård"
+      ],
+      "year": 2007
+    },
+    {
+      "image": 3,
+      "places": [
+        "Wahlbergs gård"
+      ],
+      "year": 1949
+    },
+    {
+      "image": 4,
+      "places": [
+        "Wahlbergs gård"
+      ],
+      "year": 2020
+    },
+    {
+      "image": 5,
+      "places": [
+        "Wahlbergs gård"
+      ],
+      "year": 2020
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "cb9e8be1fe23841d4b3edbf1f99a9a47b32def2db2758c57c286c053d2cc04bc",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

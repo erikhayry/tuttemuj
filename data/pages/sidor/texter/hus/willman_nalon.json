@@ -134,7 +134,31 @@
         "Farm-Frys"
       ],
       "address": "Åminnevägen 24",
-      "description": "Verkstad, minkfarm och fryseri vid älvstranden; såld till Farm-Frys 1965."
+      "description": "Verkstad, minkfarm och fryseri vid älvstranden; såld till Farm-Frys 1965.",
+      "uses": [
+        {
+          "use": "minkfarm"
+        },
+        {
+          "use": "verkstad"
+        },
+        {
+          "use": "cementgjuteri"
+        },
+        {
+          "use": "foderkök"
+        },
+        {
+          "use": "kycklingkläckeri"
+        },
+        {
+          "use": "fryseri",
+          "startYear": 1962
+        },
+        {
+          "use": "fabrik"
+        }
+      ]
     },
     {
       "name": "Nålörn",
@@ -156,12 +180,23 @@
       "kind": "building",
       "alternateNames": [
         "Nålö ångsåg"
+      ],
+      "uses": [
+        {
+          "use": "ångsåg",
+          "endYear": 1926
+        }
       ]
     },
     {
       "name": "Förmansbyggnaden på Nålön",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
     },
     {
       "name": "Paul Hägglunds minkfarm",
@@ -182,12 +217,28 @@
     {
       "name": "Bloms cementgjuteri",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "cementgjuteri",
+          "startYear": 1958,
+          "endYear": 2021
+        }
+      ]
     },
     {
       "name": "Øvergaards snickeri",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "snickeri"
+        },
+        {
+          "use": "fabrik",
+          "startYear": 1958
+        }
+      ]
     },
     {
       "name": "Grisselören",
@@ -369,6 +420,155 @@
       "Willmans anläggning på Nålön"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gustaf Höglund",
+      "place": "Nålörssågen",
+      "relation": "ran"
+    },
+    {
+      "person": "Gunnar Willman",
+      "place": "Willmans anläggning på Nålön",
+      "relation": "ran",
+      "endYear": 1965
+    },
+    {
+      "person": "Gunnar Willman",
+      "place": "Förmansbyggnaden på Nålön",
+      "relation": "lived",
+      "startYear": 1958
+    },
+    {
+      "person": "Gunnar Willman",
+      "place": "Gustav Adolfsgatan 17",
+      "relation": "lived",
+      "endYear": 1971
+    },
+    {
+      "person": "Anna Willman",
+      "place": "Gustav Adolfsgatan 17",
+      "relation": "lived",
+      "endYear": 1971
+    },
+    {
+      "person": "Georg Vendes",
+      "place": "Förmansbyggnaden på Nålön",
+      "relation": "lived"
+    },
+    {
+      "person": "Torsten Johnson",
+      "place": "Willmans anläggning på Nålön",
+      "relation": "built"
+    },
+    {
+      "person": "Torsten Johnson",
+      "place": "Willmans anläggning på Nålön",
+      "relation": "worked"
+    },
+    {
+      "person": "Karl Forsman",
+      "place": "Willmans anläggning på Nålön",
+      "relation": "worked"
+    },
+    {
+      "person": "Ragnar Ekström",
+      "place": "Willmans anläggning på Nålön",
+      "relation": "lived"
+    },
+    {
+      "person": "Ragnar Ekström",
+      "place": "Willmans anläggning på Nålön",
+      "relation": "worked"
+    },
+    {
+      "person": "Stig Blom",
+      "place": "Bloms cementgjuteri",
+      "relation": "ran",
+      "startYear": 1958
+    },
+    {
+      "person": "Magda Blom",
+      "place": "Bloms cementgjuteri",
+      "relation": "ran",
+      "startYear": 1958
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Willmans anläggning på Nålön"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Willmans anläggning på Nålön"
+      ],
+      "year": 2021
+    },
+    {
+      "image": 3,
+      "places": [
+        "Willmans anläggning på Nålön",
+        "Paul Hägglunds minkfarm",
+        "Torsten Johnsons gård"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Förmansbyggnaden på Nålön"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Willmans anläggning på Nålön"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Willmans anläggning på Nålön"
+      ]
+    },
+    {
+      "image": 7,
+      "places": [
+        "Willmans anläggning på Nålön"
+      ]
+    },
+    {
+      "image": 8,
+      "places": [
+        "Willmans anläggning på Nålön"
+      ]
+    },
+    {
+      "image": 9,
+      "places": [
+        "Willmans anläggning på Nålön"
+      ],
+      "year": 2022
+    },
+    {
+      "image": 10,
+      "places": [
+        "Willmans anläggning på Nålön"
+      ],
+      "year": 2022
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "c7f0e10a564cb483fb3b5410dfdb3569e86cb03b7b653a5dfbd5da3696413f41",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",

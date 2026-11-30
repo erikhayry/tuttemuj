@@ -90,7 +90,12 @@
       "alternateNames": [
         "cyk-ra"
       ],
-      "description": "Sport S. Markkulas verksamhet, som brann i mars 1971."
+      "description": "Sport S. Markkulas verksamhet, som brann i mars 1971.",
+      "uses": [
+        {
+          "use": "sportaffär"
+        }
+      ]
     }
   ],
   "events": [
@@ -136,6 +141,38 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Borgaregatan",
+        "Gustav Adolfsgatan",
+        "Gleisners gård",
+        "Fougstedts gård",
+        "Bogdanoffs gård",
+        "Artur Liljedahls lager"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Stadsbrunnshuset",
+        "Storbron",
+        "CYK-RA"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "3da1ceddee069e7254e6d466013452564c34744d8f0a436dd294892aced662ab",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

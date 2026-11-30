@@ -57,7 +57,13 @@
       "name": "Ytterjeppo hängbro",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Gångbro över älven i Ytterjeppo, byggd av August Eklund."
+      "description": "Gångbro över älven i Ytterjeppo, byggd av August Eklund.",
+      "uses": [
+        {
+          "use": "gångbro",
+          "startYear": 1928
+        }
+      ]
     },
     {
       "name": "Ytterjeppo",
@@ -130,6 +136,45 @@
       "Ytterjeppo hängbro"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "August Eklund",
+      "place": "Ytterjeppo hängbro",
+      "relation": "built"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ytterjeppo hängbro"
+      ],
+      "year": 1928
+    },
+    {
+      "image": 2,
+      "places": [
+        "Ytterjeppo hängbro"
+      ],
+      "year": 1928
+    },
+    {
+      "image": 3,
+      "places": [
+        "Ytterjeppo hängbro"
+      ],
+      "year": 1928
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-sonnet-5-5",
+      "enrichedAt": "2026-11-30T03:33:37.482Z"
+    }
+  ],
   "contentHash": "906bfeded7eed80c953bbd89e8937b33f96de12988fc5d26ff56e368c392e687",
   "extractionVersion": 1,
   "model": "claude-opus-5-5",
