@@ -63,6 +63,15 @@
         "Floraparken"
       ],
       "description": "Apotekets trädgård. Öppnades för allmänheten och kallades senare Floraparken.",
+      "uses": [
+        {
+          "use": "trädgård"
+        },
+        {
+          "use": "park"
+        }
+      ],
+      "nameOrigin": "Parken började kallas Floraparken sedan en kopia av en staty av Victor Malmberg ställts upp där.",
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -79,6 +88,11 @@
         "De gamlas hem"
       ],
       "description": "Byggnaden används i dag som åldringshem.",
+      "uses": [
+        {
+          "use": "åldringshem"
+        }
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -114,6 +128,26 @@
     ],
     "places": []
   },
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nybroforsen",
+        "Kyrkogatan",
+        "Fåfängan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-01T03:24:57.702Z"
+    }
+  ],
   "contentHash": "fe62b98ad2f61deaec49e72211380fda4a7ef421aafd58842a7115826ccdd96b",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

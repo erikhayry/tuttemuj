@@ -38,7 +38,13 @@
       "name": "Tvättinrättningen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggdes bakom kraftverket efter 1950."
+      "description": "Byggdes bakom kraftverket efter 1950.",
+      "uses": [
+        {
+          "use": "tvätteri",
+          "startYear": 1950
+        }
+      ]
     }
   ],
   "events": [
@@ -83,6 +89,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kraftverket"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-01T03:24:57.702Z"
+    }
+  ],
   "contentHash": "95c5b9562697ba44138606f7f5569591def6d63938c44bd0338ea634722d37ce",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
