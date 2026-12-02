@@ -15,7 +15,18 @@
       "name": "Wernamo",
       "kind": "building",
       "alternateNames": [],
-      "description": "Huset som revs 1978."
+      "description": "Huset som revs 1978.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "skola"
+        },
+        {
+          "use": "lager"
+        }
+      ]
     }
   ],
   "events": [
@@ -34,6 +45,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Wernamo"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-02T03:25:22.394Z"
+    }
+  ],
   "contentHash": "abdd6e6ce63f87ca0857a34b7475b707ea8318d2f8a6a7f6b698b67dd26f512f",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

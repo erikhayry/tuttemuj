@@ -30,6 +30,11 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Kvarnen vid kvarndammen.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -56,6 +61,26 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brunnsholmarna",
+        "Stadskvarnen",
+        "Storbron"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-02T03:25:22.394Z"
+    }
+  ],
   "contentHash": "42cba224538989ad50be5aaeccd36bb1bcec299287c379e9943f363a01f0f978",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

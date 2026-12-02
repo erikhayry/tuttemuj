@@ -13,7 +13,13 @@
       "name": "Telegrafstationen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Fick fri lokal från den 1 juni 1923."
+      "description": "Fick fri lokal från den 1 juni 1923.",
+      "uses": [
+        {
+          "use": "telegrafstation",
+          "startYear": 1869
+        }
+      ]
     }
   ],
   "events": [
@@ -45,6 +51,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-02T03:25:22.394Z"
+    }
+  ],
   "contentHash": "8fdb30174de32cb3393c38b00c93ca2f6d54c64a408dbfe180fe86a4e156487a",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

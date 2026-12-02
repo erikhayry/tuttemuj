@@ -25,6 +25,11 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Topelius sommarvilla.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ],
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -57,6 +62,26 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Majniemi",
+        "Kuddnäs",
+        "Lusthuset på Kuddnäs"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-02T03:25:22.394Z"
+    }
+  ],
   "contentHash": "a4c89b310bd7ce6db6a26b0a05f418d35ca3e172dcb4c1b932e96b6e9b916a97",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
