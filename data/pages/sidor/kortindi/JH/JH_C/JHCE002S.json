@@ -48,11 +48,37 @@
       "name": "Viks hotell",
       "kind": "building",
       "alternateNames": [],
-      "description": "Det som senare blev hotellet ligger till höger."
+      "description": "Det som senare blev hotellet ligger till höger.",
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topeliusesplanaden",
+        "Bankgatan",
+        "Wasa Aktiebank",
+        "Viks hotell"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-03T03:29:05.766Z"
+    }
+  ],
   "contentHash": "f933b78924e133b3971f0138075d48725b6f4e185b1f1729698763a19c97476e",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

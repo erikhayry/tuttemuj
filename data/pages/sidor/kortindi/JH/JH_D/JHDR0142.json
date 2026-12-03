@@ -20,13 +20,23 @@
       "name": "Engs tellblocksfabrik",
       "kind": "building",
       "alternateNames": [],
-      "description": "Tillverkade betonghålblock i den gamla bryggerikällaren."
+      "description": "Tillverkade betonghålblock i den gamla bryggerikällaren.",
+      "uses": [
+        {
+          "use": "blockfabrik"
+        }
+      ]
     },
     {
       "name": "Garveriet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Det gamla garveriet, där de färdiga blocken lagrades."
+      "description": "Det gamla garveriet, där de färdiga blocken lagrades.",
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ]
     }
   ],
   "events": [
@@ -45,6 +55,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Stadsfjärden"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-03T03:29:05.766Z"
+    }
+  ],
   "contentHash": "0af112a533747e6684e02d352f869bed1c3adde1c486bbc0423d58cd707dd60d",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

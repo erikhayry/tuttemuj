@@ -15,6 +15,11 @@
       "kind": "farm",
       "alternateNames": [],
       "description": "Brygga och uthus på kortet.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -28,13 +33,23 @@
       "name": "Östervall",
       "kind": "building",
       "alternateNames": [],
-      "description": "Åldringshem. Uthuset till vänster hörde ursprungligen till det."
+      "description": "Åldringshem. Uthuset till vänster hörde ursprungligen till det.",
+      "uses": [
+        {
+          "use": "åldringshem"
+        }
+      ]
     },
     {
       "name": "Hagalund",
       "kind": "building",
       "alternateNames": [],
       "description": "Pensionärscentret som byggdes mitt emot prästgården.",
+      "uses": [
+        {
+          "use": "pensionärscenter"
+        }
+      ],
       "geo": {
         "lat": 63.519185566198,
         "lng": 22.531305293375013,
@@ -61,6 +76,25 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs"
+      ],
+      "year": 2002
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-03T03:29:05.766Z"
+    }
+  ],
   "contentHash": "8e1f64621402bbd33a12c45b13287d5ed3643c0c9bdef9cc8f84da5fe162f90f",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

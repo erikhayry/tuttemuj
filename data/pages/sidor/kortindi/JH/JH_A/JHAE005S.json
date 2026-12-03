@@ -40,7 +40,8 @@
       "alternateNames": [
         "Synnerbergs backen"
       ],
-      "description": "Backen som kallades Synnerbergs backen förr."
+      "description": "Backen som kallades Synnerbergs backen förr.",
+      "nameOrigin": "Backen fick namnet efter elevhemmet för seminarister som låg i det Synnerbergska huset."
     },
     {
       "name": "Topeliusparken",
@@ -60,7 +61,12 @@
       "name": "Synnerbergska huset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Huset där seminaristernas elevhem fanns. Revs i slutet av 1960-talet."
+      "description": "Huset där seminaristernas elevhem fanns. Revs i slutet av 1960-talet.",
+      "uses": [
+        {
+          "use": "elevhem"
+        }
+      ]
     },
     {
       "name": "Källbackgatan",
@@ -95,6 +101,26 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Esplanaden",
+        "Källbackgatan",
+        "Topeliusparken"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-03T03:29:05.766Z"
+    }
+  ],
   "contentHash": "620c43cdde6357d5dff02a07084411d1af98b2c4a0fec65e856fd36235b91346",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

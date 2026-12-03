@@ -21,7 +21,12 @@
       "name": "Utfallssänkan",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Platsen på kortet. I dag en del av lekparken."
+      "description": "Platsen på kortet. I dag en del av lekparken.",
+      "uses": [
+        {
+          "use": "lekpark"
+        }
+      ]
     },
     {
       "name": "Smedsbacka daghem",
@@ -48,6 +53,30 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Utfallssänkan"
+      ],
+      "year": 2002
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 2006
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-03T03:29:05.766Z"
+    }
+  ],
   "contentHash": "ffcdbef527bde5bbd9a2e62a8da3ac57bb0be986930d708060d7ddcf56718806",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

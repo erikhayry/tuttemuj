@@ -14,7 +14,12 @@
       "name": "Smedjan i Rummelbacken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Smedjan där kärrhjulen bandades."
+      "description": "Smedjan där kärrhjulen bandades.",
+      "uses": [
+        {
+          "use": "smedja"
+        }
+      ]
     },
     {
       "name": "Rummelbacken",
@@ -33,6 +38,24 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Smedjan i Rummelbacken"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-03T03:29:05.766Z"
+    }
+  ],
   "contentHash": "cbe0fe536867c099b96febe81db1fa252a8e0811c81dcd947c5c9dd80e2faffe",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
