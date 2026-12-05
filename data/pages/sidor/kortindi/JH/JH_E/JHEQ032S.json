@@ -12,7 +12,12 @@
     {
       "name": "Kuddnäs fattiggård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fattiggård"
+        }
+      ]
     },
     {
       "name": "Kuddnäs",
@@ -30,6 +35,25 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs fattiggård",
+        "Kuddnäs"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-05T03:32:28.753Z"
+    }
+  ],
   "contentHash": "9b74f5595fc0d8de203ce0dc9b766253ddaaf5d17c62ca14747baac52c7fe5bd",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

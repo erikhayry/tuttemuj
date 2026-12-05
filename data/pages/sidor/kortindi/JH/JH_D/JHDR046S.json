@@ -28,6 +28,11 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Ibland kallat Holmen.",
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
       "geo": {
         "lat": 63.51849194746259,
         "lng": 22.521803964142805,
@@ -40,6 +45,25 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brunnsholmarna",
+        "Värdshuset på Brunnsholmarna"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-05T03:32:28.753Z"
+    }
+  ],
   "contentHash": "453c36d4af2499ab841fb8b5b7a13b17bca7a5f3de8104b49eeabc3fdff9c7e9",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

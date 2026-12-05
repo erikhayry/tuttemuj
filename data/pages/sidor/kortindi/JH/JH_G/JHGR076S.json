@@ -13,6 +13,14 @@
       "name": "Folkhögskolan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "internat"
+        },
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.527452,
         "lng": 22.5269353,
@@ -26,7 +34,12 @@
       "name": "Folkhögskolans bastu",
       "kind": "building",
       "alternateNames": [],
-      "description": "Nere vid älvstranden."
+      "description": "Nere vid älvstranden.",
+      "uses": [
+        {
+          "use": "bastu"
+        }
+      ]
     },
     {
       "name": "Topeliusparken",
@@ -44,6 +57,25 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Folkhögskolan",
+        "Folkhögskolans bastu"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-05T03:32:28.753Z"
+    }
+  ],
   "contentHash": "a8bc71a626c988a8c398508b5efbc312e8f489d692d4f1d82917860da9420963",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

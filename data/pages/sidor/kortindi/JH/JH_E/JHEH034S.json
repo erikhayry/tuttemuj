@@ -13,6 +13,11 @@
       "name": "Sjukhuset",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
       "geo": {
         "lat": 63.52275674593732,
         "lng": 22.53856439306395,
@@ -25,6 +30,24 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sjukhuset"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-05T03:32:28.753Z"
+    }
+  ],
   "contentHash": "f9cff5edaf0f8ae97ad15edc0d4ad4a78b920f7aec15e61901e83c5c88ba295d",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

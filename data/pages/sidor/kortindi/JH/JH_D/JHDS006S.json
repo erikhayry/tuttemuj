@@ -14,6 +14,11 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Huvudbyggnaden på kortet.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -40,6 +45,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminariet"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-05T03:32:28.753Z"
+    }
+  ],
   "contentHash": "f94719b6943a2766811f48133bacc008e01ba6d05c0683d8a60f73c4d58b1d12",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
