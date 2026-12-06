@@ -67,6 +67,11 @@
       "alternateNames": [],
       "address": "Topeliusesplanaden 1b",
       "description": "Nuvarande Topeliusesplanaden 1b.",
+      "uses": [
+        {
+          "use": "fotoateljé"
+        }
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -119,7 +124,12 @@
       "name": "Sport & Maskin Johan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Finns i huset på andra sidan Bangatan i dag."
+      "description": "Finns i huset på andra sidan Bangatan i dag.",
+      "uses": [
+        {
+          "use": "handelsbod"
+        }
+      ]
     }
   ],
   "events": [
@@ -151,6 +161,62 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Josef Herler d.ä.",
+      "place": "Sport & Maskin Johan",
+      "relation": "owned"
+    },
+    {
+      "person": "Alfred Herler",
+      "place": "Sport & Maskin Johan",
+      "relation": "owned"
+    },
+    {
+      "person": "W. Fagerholm",
+      "place": "Sport & Maskin Johan",
+      "relation": "owned"
+    },
+    {
+      "person": "Hugo Caséns",
+      "place": "Sport & Maskin Johan",
+      "relation": "owned"
+    },
+    {
+      "person": "Bror Ceder",
+      "place": "Sport & Maskin Johan",
+      "relation": "owned"
+    },
+    {
+      "person": "Bror Ceder",
+      "place": "Sport & Maskin Johan",
+      "relation": "ran"
+    },
+    {
+      "person": "Rolf Backman",
+      "place": "Sport & Maskin Johan",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "De gamlas hem",
+        "Bangatan",
+        "Esplanaden"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-06T03:24:30.809Z"
+    }
+  ],
   "contentHash": "52612e57ece9c1f5b86eb1b78e20408007740a1d8eb08ee5460b2eb3dedecfd0",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

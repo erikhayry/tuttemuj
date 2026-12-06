@@ -22,6 +22,32 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Strax söder om kyrkan.",
+      "uses": [
+        {
+          "use": "mjölkbutik"
+        },
+        {
+          "use": "kafé"
+        },
+        {
+          "use": "elaffär"
+        },
+        {
+          "use": "frisersalong"
+        },
+        {
+          "use": "klädbutik"
+        },
+        {
+          "use": "blomsteraffär"
+        },
+        {
+          "use": "tandläkarmottagning",
+          "startYear": 2003,
+          "endYear": 2003
+        }
+      ],
+      "nameOrigin": "Huset bär von Döbelns namn eftersom han sägs ha legat sjuk där under kriget 1808.",
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -64,6 +90,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Döbelns hus"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-06T03:24:30.809Z"
+    }
+  ],
   "contentHash": "5c9fdde815b8388c4e9d26ac72fe9feceaadbf3c3770b1637421b68e348e8c51",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

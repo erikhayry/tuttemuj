@@ -34,6 +34,11 @@
       "kind": "building",
       "alternateNames": [],
       "description": "På östra älvstranden söder om Storbron.",
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ],
       "geo": {
         "lat": 63.52100957579514,
         "lng": 22.525061657401842,
@@ -89,6 +94,38 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Anders Gustav Jakobsson",
+      "place": "Bryggeriet",
+      "relation": "worked",
+      "startYear": 1920,
+      "endYear": 1935
+    },
+    {
+      "person": "Carl Hjalmar Laqvist",
+      "place": "Bryggeriet",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bryggeriet",
+        "Stadskvarnen"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-06T03:24:30.809Z"
+    }
+  ],
   "contentHash": "4db3d1ae63fcc01d03447e4ba71e5f45a56a15c0689342bff5781829727a65c1",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

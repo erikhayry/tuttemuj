@@ -37,6 +37,11 @@
         "Det gamla tullhuset"
       ],
       "description": "Kallas även det gamla tullhuset.",
+      "uses": [
+        {
+          "use": "tullhus"
+        }
+      ],
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -49,6 +54,25 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Döbelnsgränd",
+        "Döbelns gård"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-06T03:24:30.809Z"
+    }
+  ],
   "contentHash": "a3636d63ada1be6a20379173c38dafeeaf15a092cd280ff0ca594a44fbacd4d9",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

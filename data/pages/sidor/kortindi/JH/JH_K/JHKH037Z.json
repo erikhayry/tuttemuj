@@ -21,7 +21,14 @@
     {
       "name": "Axel Herlers karamellfabrik",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "karamellfabrik",
+          "startYear": 1898,
+          "endYear": 1899
+        }
+      ]
     },
     {
       "name": "Juthas",
@@ -56,6 +63,32 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Axel Herler",
+      "place": "Axel Herlers karamellfabrik",
+      "relation": "ran",
+      "startYear": 1898,
+      "endYear": 1899
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Juthas"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-06T03:24:30.809Z"
+    }
+  ],
   "contentHash": "0b34356e838a6caf68a9d6f006d10fc35dd49b86448c1d1f6559df6c38e4f97f",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

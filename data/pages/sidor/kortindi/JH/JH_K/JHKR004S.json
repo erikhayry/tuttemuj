@@ -40,7 +40,16 @@
         "Juthbacka kvarn",
         "Saarela kvarn"
       ],
-      "description": "Nedanför Värnamo."
+      "description": "Nedanför Värnamo.",
+      "uses": [
+        {
+          "use": "kvarn",
+          "startYear": 1878
+        },
+        {
+          "use": "plåtverkstad"
+        }
+      ]
     },
     {
       "name": "Värnamo",
@@ -116,6 +125,42 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Victor Holmström",
+      "place": "Värnamo kvarn",
+      "relation": "owned",
+      "endYear": 1927
+    },
+    {
+      "person": "Joel Nilsson",
+      "place": "Värnamo kvarn",
+      "relation": "owned",
+      "endYear": 1927
+    },
+    {
+      "person": "Höglund",
+      "place": "Värnamo kvarn",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Värnamo kvarn"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-06T03:24:30.809Z"
+    }
+  ],
   "contentHash": "230ed2f0f95f8b15e7c56b416d18e6ab825e9e1a7143fb7c198ae41166d1c114",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
