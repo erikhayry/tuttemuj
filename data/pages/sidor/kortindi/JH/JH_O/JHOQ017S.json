@@ -21,6 +21,11 @@
       "kind": "landmark",
       "alternateNames": [],
       "description": "Topelius sommarstuga.",
+      "uses": [
+        {
+          "use": "sommarstuga"
+        }
+      ],
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -33,6 +38,30 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Majniemi"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-07T06:50:06.437Z"
+    }
+  ],
   "contentHash": "c6366c67ef1410c9d29d69ee8b79299878d56d2f81743598e27de58cb509b12e",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

@@ -41,11 +41,35 @@
       "name": "Lokstallet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Användes senare som brandstation."
+      "description": "Användes senare som brandstation.",
+      "uses": [
+        {
+          "use": "brandstation"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby järnvägsstation",
+        "Lokstallet"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-07T06:50:06.437Z"
+    }
+  ],
   "contentHash": "c4103d920ca1a0f74fdd868b8a2b16c67a6d84aed72598fb1726b7af2c0b89b0",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

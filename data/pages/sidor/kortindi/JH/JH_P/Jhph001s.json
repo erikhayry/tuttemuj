@@ -25,6 +25,58 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Byggt 1729, ursprungligen för den lägre elementarskolan.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "rektorsbostad"
+        },
+        {
+          "use": "kyrka"
+        },
+        {
+          "use": "rådhus"
+        },
+        {
+          "use": "biograf"
+        },
+        {
+          "use": "sparbank"
+        },
+        {
+          "use": "festlokal"
+        },
+        {
+          "use": "bibliotek"
+        },
+        {
+          "use": "telefoncentral"
+        },
+        {
+          "use": "samskola"
+        },
+        {
+          "use": "vallokal"
+        },
+        {
+          "use": "bageri"
+        },
+        {
+          "use": "stadskansli",
+          "endYear": 1981
+        },
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "café"
+        },
+        {
+          "use": "kulturhus",
+          "startYear": 1989
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -90,6 +142,31 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Johan Fredrik Grenman",
+      "place": "Rådhuset",
+      "relation": "worked",
+      "endYear": 1908
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rådhuset"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-07T06:50:06.437Z"
+    }
+  ],
   "contentHash": "f929e960304ec353226222a91266439918130cc24e03388a3b8be021d8b7b363",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
