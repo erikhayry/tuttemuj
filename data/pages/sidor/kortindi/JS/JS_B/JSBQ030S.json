@@ -22,6 +22,14 @@
       "kind": "farm",
       "alternateNames": [],
       "description": "Topelius barndomshem.",
+      "uses": [
+        {
+          "use": "fattiggård"
+        },
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -50,6 +58,30 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-08T03:29:25.175Z"
+    }
+  ],
   "contentHash": "5d39a567ee267a3cad3409364d933c7967330ed636db8b5f8c47825f61cba7ed",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
