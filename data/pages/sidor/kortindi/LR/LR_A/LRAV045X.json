@@ -53,7 +53,12 @@
     {
       "name": "Kommunalgården",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kommunalgård"
+        }
+      ]
     }
   ],
   "events": [
@@ -72,6 +77,27 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkogatan",
+        "Heikelska gården",
+        "Kommunalgården"
+      ],
+      "year": 2002
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-09T06:49:51.154Z"
+    }
+  ],
   "contentHash": "73ad258ef467475bb8d17665cd7bedc1dd3ed93843cef6e05249e362faf10913",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

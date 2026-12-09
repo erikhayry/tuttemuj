@@ -50,6 +50,11 @@
       "name": "Rummelbacken",
       "kind": "district",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "smedja"
+        }
+      ],
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -66,6 +71,7 @@
         "Köpmansgatan",
         "Karleborgsgatan"
       ],
+      "nameOrigin": "Gatan fick namn efter vänorten Sollefteå i Sverige, som tack för stödet under andra världskriget.",
       "geo": {
         "lat": 63.52178359999999,
         "lng": 22.5301266,
@@ -93,6 +99,11 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Gamla brandkårshuset, nu ägt av missionsförsamlingen.",
+      "uses": [
+        {
+          "use": "brandstation"
+        }
+      ],
       "geo": {
         "lat": 63.52168882172475,
         "lng": 22.532311417528305,
@@ -138,6 +149,34 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "J. Karlsson",
+      "place": "Rummelbacken",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Södra Torggatan",
+        "Rummelbacken",
+        "Sollefteågatan",
+        "Östra långgatan",
+        "Brandkårshuset"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-09T06:49:51.154Z"
+    }
+  ],
   "contentHash": "ac71f1f41ab1dc14956d09d3a69e8b4386dd7a6fb534c2d0c19101b9359108b7",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

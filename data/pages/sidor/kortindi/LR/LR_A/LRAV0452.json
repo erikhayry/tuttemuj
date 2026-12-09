@@ -27,6 +27,12 @@
       "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1926
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -40,6 +46,11 @@
       "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -66,6 +77,25 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkogatan"
+      ],
+      "year": 2002
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-09T06:49:51.154Z"
+    }
+  ],
   "contentHash": "a6a7e842a3dac09d350e708cb3ac158b019895cde0fdfb82f28c9a6acfc34fe1",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
