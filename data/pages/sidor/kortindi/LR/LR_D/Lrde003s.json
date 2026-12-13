@@ -53,13 +53,19 @@
       "name": "Rundkiosken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Oval kiosk vid Bankgatan, flyttad till Frillmossen."
+      "description": "Oval kiosk vid Bankgatan, flyttad till Frillmossen.",
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
     },
     {
       "name": "Erik Bergmans plats",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Torghörnet som döptes efter kompositören Erik Bergman."
+      "description": "Torghörnet som döptes efter kompositören Erik Bergman.",
+      "nameOrigin": "Torghörnet fick sitt namn för att hedra kompositören Erik Bergman, en av stadens kända söner."
     },
     {
       "name": "Wiks hotell",
@@ -104,6 +110,27 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topeliusesplanaden",
+        "Bankgatan",
+        "Wiks hotell",
+        "Erik Bergmans plats"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-13T03:28:01.265Z"
+    }
+  ],
   "contentHash": "975ba99ebd7ae10efbda00970c493d898babffc3e923a01e4397250510a799a8",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

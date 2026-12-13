@@ -56,7 +56,12 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Juthasvägen 2",
-      "description": "Villan är f.d. Lybecks sommarvilla."
+      "description": "Villan är f.d. Lybecks sommarvilla.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ]
     },
     {
       "name": "Forsvik",
@@ -110,6 +115,57 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Petter August Lybeck",
+      "place": "Juthasvägen 2",
+      "relation": "owned"
+    },
+    {
+      "person": "Aline Lybeck",
+      "place": "Juthasvägen 2",
+      "relation": "owned"
+    },
+    {
+      "person": "Henrik Wik",
+      "place": "Juthasvägen 2",
+      "relation": "owned",
+      "startYear": 1945
+    },
+    {
+      "person": "Lovisa Wik",
+      "place": "Juthasvägen 2",
+      "relation": "owned",
+      "startYear": 1945
+    },
+    {
+      "person": "Paavo Tyni",
+      "place": "Juthasvägen 2",
+      "relation": "owned"
+    },
+    {
+      "person": "Erik Gustavsson",
+      "place": "Juthasvägen 2",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Juthasvägen 2"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-13T03:28:01.265Z"
+    }
+  ],
   "contentHash": "267bc1389ddca430d78198ac2f2fa2bc1aab58964259d292ffc41573ec431f56",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

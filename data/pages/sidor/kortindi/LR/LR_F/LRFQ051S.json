@@ -26,7 +26,17 @@
     {
       "name": "Mangården på Kuddnäs",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fattiggård",
+          "endYear": 1934
+        },
+        {
+          "use": "museum",
+          "startYear": 1934
+        }
+      ]
     }
   ],
   "events": [
@@ -45,6 +55,25 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs",
+        "Mangården på Kuddnäs"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-13T03:28:01.265Z"
+    }
+  ],
   "contentHash": "a9c034f865b20b041f795bfe4f54111f7731c9f6bbb7a35ce515d7385436f33b",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

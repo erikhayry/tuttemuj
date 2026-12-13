@@ -30,6 +30,43 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Byggdes 1898, revs 1986 eller 1987.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        },
+        {
+          "use": "leksaksfabrik"
+        },
+        {
+          "use": "telegrafstation"
+        },
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "scoutlokal"
+        },
+        {
+          "use": "snickeri"
+        },
+        {
+          "use": "lekskola"
+        },
+        {
+          "use": "metallverkstad"
+        },
+        {
+          "use": "plåtslageri"
+        },
+        {
+          "use": "veterinärmottagning"
+        },
+        {
+          "use": "epidemisjukhus",
+          "startYear": 1928,
+          "endYear": 1928
+        }
+      ],
       "geo": {
         "lat": 63.5264,
         "lng": 22.5446,
@@ -43,7 +80,12 @@
       "name": "Lokstallet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Användes sist som brandstation."
+      "description": "Användes sist som brandstation.",
+      "uses": [
+        {
+          "use": "brandstation"
+        }
+      ]
     },
     {
       "name": "Kovjokivägen",
@@ -101,6 +143,30 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Nybäck",
+      "place": "Stationshuset",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Stationshuset"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-13T03:28:01.265Z"
+    }
+  ],
   "contentHash": "40aa5e31fdac188e367229541294e51eeadc68e56a79fe23fcb675cb24ac3aac",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

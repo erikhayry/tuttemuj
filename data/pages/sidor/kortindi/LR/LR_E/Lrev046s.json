@@ -59,6 +59,25 @@
         "Bergers gård"
       ],
       "description": "Handelsgården som nu kallas Nylunds, tidigare Pensars.",
+      "uses": [
+        {
+          "use": "handelsgård"
+        },
+        {
+          "use": "bank"
+        },
+        {
+          "use": "butik",
+          "startYear": 1915
+        },
+        {
+          "use": "textilindustri"
+        },
+        {
+          "use": "kafé",
+          "endYear": 2002
+        }
+      ],
       "geo": {
         "lat": 63.52300251896424,
         "lng": 22.528289334287365,
@@ -71,7 +90,12 @@
     {
       "name": "Sundströms gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
     },
     {
       "name": "Josef Herlers bokhandel",
@@ -97,6 +121,49 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Karl Johan Pensar",
+      "place": "Berger-gården",
+      "relation": "owned",
+      "startYear": 1915
+    },
+    {
+      "person": "Karl Johan Pensar",
+      "place": "Berger-gården",
+      "relation": "ran",
+      "startYear": 1915
+    },
+    {
+      "person": "Axel Pensar",
+      "place": "Berger-gården",
+      "relation": "ran"
+    },
+    {
+      "person": "Brage Nylund",
+      "place": "Berger-gården",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkogatan",
+        "Sundströms gård",
+        "Berger-gården"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-13T03:28:01.265Z"
+    }
+  ],
   "contentHash": "faebe36aa7ce451850a055fe187a05635f97ed2d107074e8919e792036a7e368",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

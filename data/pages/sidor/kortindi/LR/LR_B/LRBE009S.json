@@ -23,6 +23,12 @@
       "name": "Samskolan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnhandel",
+          "startYear": 1908
+        }
+      ],
       "geo": {
         "lat": 63.52368880279052,
         "lng": 22.530872162678012,
@@ -50,12 +56,22 @@
     {
       "name": "Bergfeldts matvaruaffär",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "matvaruaffär"
+        }
+      ]
     },
     {
       "name": "Sportmagasinet Mattsson",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "sportaffär"
+        }
+      ]
     },
     {
       "name": "Fors järn och glas",
@@ -107,6 +123,33 @@
     ],
     "places": []
   },
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Axel Herler",
+      "place": "Samskolan",
+      "relation": "ran",
+      "startYear": 1908
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rådhusboulevarden",
+        "Samskolan",
+        "Bergfeldts matvaruaffär"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-13T03:28:01.265Z"
+    }
+  ],
   "contentHash": "18cd471a9d98bb1dd58e343dd1066386bfafdce49e32778172116167b0b2a57e",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

@@ -46,7 +46,23 @@
       "alternateNames": [
         "Holstius gård"
       ],
-      "description": "Gården strax norr om kyrkan."
+      "description": "Gården strax norr om kyrkan.",
+      "uses": [
+        {
+          "use": "tygaffär",
+          "startYear": 1918
+        },
+        {
+          "use": "pappershandel"
+        },
+        {
+          "use": "bokhandel"
+        },
+        {
+          "use": "möbelaffär",
+          "endYear": 2007
+        }
+      ]
     },
     {
       "name": "Kyrkan",
@@ -112,6 +128,61 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "C. W. Sundström",
+      "place": "Sundströms gård",
+      "relation": "owned",
+      "startYear": 1858
+    },
+    {
+      "person": "C. W. Sundström",
+      "place": "Sundströms gård",
+      "relation": "built"
+    },
+    {
+      "person": "J. H. Holstius",
+      "place": "Sundströms gård",
+      "relation": "owned",
+      "endYear": 1909
+    },
+    {
+      "person": "Anders W. Blomqvist",
+      "place": "Sundströms gård",
+      "relation": "owned",
+      "startYear": 1909
+    },
+    {
+      "person": "V. Holmström",
+      "place": "Sundströms gård",
+      "relation": "owned",
+      "startYear": 1918
+    },
+    {
+      "person": "V. Holmström",
+      "place": "Sundströms gård",
+      "relation": "ran",
+      "startYear": 1918
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sundströms gård",
+        "Kyrkan"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-13T03:28:01.265Z"
+    }
+  ],
   "contentHash": "fb8bef0a1d38e564eca1b5368b4dfd2d07df217930c71f2fae68f333eaddf255",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",

@@ -22,6 +22,16 @@
       "kind": "farm",
       "alternateNames": [],
       "description": "Topelius barndomshem.",
+      "uses": [
+        {
+          "use": "fattiggård",
+          "endYear": 1934
+        },
+        {
+          "use": "museum",
+          "startYear": 1934
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -48,6 +58,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 1,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-13T03:28:01.265Z"
+    }
+  ],
   "contentHash": "e42ebd82387e9186b11881d5d285d176dd8afaf67dceaf1b1041588a26aadf33",
   "extractionVersion": 1,
   "model": "claude-haiku-5-5",
