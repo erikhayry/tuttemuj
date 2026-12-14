@@ -8,6 +8,7 @@ import {
   PersonPlaceRelation,
   PlaceUse,
 } from "./entities.ts";
+import { needsModelRedo } from "./extraction-model.ts";
 import { NO_CONTENT_PAGE_TYPES } from "./no-content.ts";
 import { SourceUrl } from "./source.ts";
 
@@ -60,10 +61,12 @@ export const isEnriched = (page: Pick<PageExtraction, "enrichments">): boolean =
  * Should `/enrich-pages` do this page? Yes when it has no v1 fields yet (no `pageType`: it was
  * extracted before v1) or an older enrichment. A page with a `pageType` and no stamp came from a
  * full v1-aware extraction and already has everything. Empty pages and menus have nothing to add.
+ * A page that `/extract-pages` will redo with a stronger model (`needsModelRedo`) is left to it.
  */
 export const needsEnrichment = (
-  page: Pick<PageExtraction, "pageType" | "enrichments">,
+  page: Pick<PageExtraction, "pageType" | "enrichments" | "model">,
 ): boolean => {
+  if (needsModelRedo(page)) return false;
   if (page.pageType !== undefined && NO_CONTENT_PAGE_TYPES.has(page.pageType)) return false;
   if (isEnriched(page)) return false;
   return page.pageType === undefined || (page.enrichments?.length ?? 0) > 0;
