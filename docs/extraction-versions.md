@@ -4,6 +4,10 @@
 
 `pnpm --filter @tuttemuj/crawler extract:next` picks pages that have no extraction, whose content changed, or whose `extractionVersion` is lower than the current one. So bumping the version queues every older page, and old data can be redone a version at a time (`extract:next <count>`). Pages with `pageType` `empty` or `menu` are the exception: they are only redone when their content changes, never for a version bump.
 
+## Redo by model
+
+`extract:next` also picks pages whose extraction, or any `/enrich-pages` pass on them, was done by a model family in `REDO_MODEL_FAMILIES` (`packages/schema/src/extraction-model.ts`, today `haiku` and `sonnet`). They are redone in full with the current version, empty pages and menus included, and `/enrich-pages` leaves them alone. This is not a version bump: the instructions did not change, only the model that follows them. The nightly job runs the skills with Opus (`CLAUDE_MODEL`).
+
 ## When to bump
 
 Bump when the instructions or the draft schema change in a way that makes old pages worth redoing: new fields, a different way of writing summaries, a new rule for dates. Do not bump for typo fixes or for changes that old pages can simply live without. Bump the skill's `version` and `EXTRACTION_VERSION` together, then add a section below.

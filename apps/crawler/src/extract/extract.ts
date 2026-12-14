@@ -7,6 +7,7 @@ import {
   isEnriched,
   NO_CONTENT_PAGE_TYPES,
   needsEnrichment,
+  needsModelRedo,
   noContentPageType,
   PageExtraction,
   PageExtractionDraft,
@@ -23,11 +24,16 @@ import { referenceErrors } from "./references.ts";
 
 type Paths = ReturnType<typeof extractionPaths>;
 
-/** A fetched page needs analysis if it has none, its content changed, or the extraction version is old. */
+/**
+ * A fetched page needs analysis if it has none, its content changed, a lower-tier model did it, or
+ * the extraction version is old.
+ */
 async function needsExtraction(entry: FrontierEntry, paths: Paths): Promise<boolean> {
   if (entry.status !== "fetched" || !entry.contentHash) return false;
   const existing = safeDecode(PageExtraction)(await readJson(paths.page(entry.url)));
   if (!existing.success || existing.data.contentHash !== entry.contentHash) return true;
+  // Redone in full with a stronger model, whatever its type or version (see REDO_MODEL_FAMILIES).
+  if (needsModelRedo(existing.data)) return true;
   // An empty page or a menu is not worth redoing for a new version; only if its content changes.
   const { pageType } = existing.data;
   if (pageType !== undefined && NO_CONTENT_PAGE_TYPES.has(pageType)) return false;

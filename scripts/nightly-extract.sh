@@ -3,11 +3,15 @@
 # Supabase (sync) and Voyage (embed). Runs in the same dedicated clone as nightly.sh.
 #
 # Two passes, each with its own batch size (0 skips a pass):
-#   /extract-pages  EXTRACT_COUNT (default 100): new pages and changed pages. Since version 2 the
-#                   skill writes the v1 fields too, so a new page is done in one pass.
+#   /extract-pages  EXTRACT_COUNT (default 1000): new pages, changed pages, and pages a lower-tier
+#                   model did (REDO_MODEL_FAMILIES in packages/schema), redone in full. Since
+#                   version 2 the skill writes the v1 fields too, so a page is done in one pass.
+#                   Run as sessions of EXTRACT_BATCH pages (default 100), so no session runs out of
+#                   context; it stops at the first session that fails or saves nothing.
 #   /enrich-pages   ENRICH_COUNT (default 50): adds the v1 fields to pages already extracted,
 #                   until that backlog is done. Then it finds nothing and costs nothing.
-# Each pass is stopped after CLAUDE_TIME_LIMIT seconds (default 5400). Whatever a pass saved is
+# Every session uses CLAUDE_MODEL (default claude-opus-5-5) and is stopped after CLAUDE_TIME_LIMIT
+# seconds (default 5400). Whatever a pass saved is
 # still committed, even if it was stopped or failed.
 #
 # Uses the Claude Code subscription (no Anthropic API key). The skills never publish; this script does.
@@ -20,12 +24,15 @@ for cmd in pnpm claude perl; do
   command -v "$cmd" >/dev/null || { echo "$cmd not found on PATH ($PATH)" >&2; exit 1; }
 done
 
-EXTRACT_COUNT="${EXTRACT_COUNT:-100}"
+EXTRACT_COUNT="${EXTRACT_COUNT:-1000}"
+EXTRACT_BATCH="${EXTRACT_BATCH:-100}"
 ENRICH_COUNT="${ENRICH_COUNT:-50}"
 CLAUDE_TIME_LIMIT="${CLAUDE_TIME_LIMIT:-5400}"
-for n in "$EXTRACT_COUNT" "$ENRICH_COUNT" "$CLAUDE_TIME_LIMIT"; do
-  [[ "$n" =~ ^[0-9]+$ ]] || { echo "EXTRACT_COUNT, ENRICH_COUNT and CLAUDE_TIME_LIMIT must be numbers." >&2; exit 1; }
+CLAUDE_MODEL="${CLAUDE_MODEL:-claude-opus-5-5}"
+for n in "$EXTRACT_COUNT" "$EXTRACT_BATCH" "$ENRICH_COUNT" "$CLAUDE_TIME_LIMIT"; do
+  [[ "$n" =~ ^[0-9]+$ ]] || { echo "EXTRACT_COUNT, EXTRACT_BATCH, ENRICH_COUNT and CLAUDE_TIME_LIMIT must be numbers." >&2; exit 1; }
 done
+(( EXTRACT_BATCH > 0 )) || { echo "EXTRACT_BATCH must be above 0." >&2; exit 1; }
 
 [[ "$(git rev-parse --abbrev-ref HEAD)" == "main" ]] || { echo "Refusing to run: not on main." >&2; exit 1; }
 if [[ -n "$(git status --porcelain -- . ':!data')" ]]; then
@@ -44,21 +51,35 @@ pnpm install --frozen-lockfile --silent
 # Returns non-zero when the skill failed or hit the time limit; the caller carries on.
 run_skill() {
   local skill="$1" count="$2"
-  echo "== $(date -u +%FT%TZ) /$skill $count pages (limit ${CLAUDE_TIME_LIMIT}s)"
+  echo "== $(date -u +%FT%TZ) /$skill $count pages ($CLAUDE_MODEL, limit ${CLAUDE_TIME_LIMIT}s)"
   # perl's alarm stops claude after the time limit (macOS has no timeout command).
-  env -u ANTHROPIC_API_KEY perl -e 'alarm shift; exec @ARGV' "$CLAUDE_TIME_LIMIT" claude -p \
+  env -u ANTHROPIC_API_KEY perl -e 'alarm shift; exec @ARGV' "$CLAUDE_TIME_LIMIT" claude -p --model "$CLAUDE_MODEL" \
     "/$skill $count. This is an unattended run: do not ask questions, and do not run data:publish (the wrapper script does that)." \
     --permission-mode acceptEdits \
     --allowedTools "Read" "Write" "Edit" "Bash(pnpm:*)" \
     --disallowedTools "Bash(pnpm data:publish:*)" "Bash(pnpm * sync*)" "Bash(pnpm * embed*)" "Bash(git push:*)"
 }
 
+# Page files in data/pages that differ from the last commit (new, changed or redone).
+changed_pages() { git status --porcelain --untracked-files=all -- data/pages | wc -l | tr -d ' '; }
+
 passes=()
 if (( EXTRACT_COUNT > 0 )); then
-  if run_skill extract-pages "$EXTRACT_COUNT"; then passes+=("extract"); else
-    echo "/extract-pages stopped or failed (exit $?); committing what it saved." >&2
-    passes+=("extract (incomplete)")
-  fi
+  remaining="$EXTRACT_COUNT"
+  status="extract"
+  while (( remaining > 0 )); do
+    n=$(( remaining < EXTRACT_BATCH ? remaining : EXTRACT_BATCH ))
+    before="$(changed_pages)"
+    if ! run_skill extract-pages "$n"; then
+      echo "/extract-pages stopped or failed (exit $?); committing what it saved." >&2
+      status="extract (incomplete)"
+      break
+    fi
+    # Nothing saved: the queue is empty (or the session did no work), so don't start another one.
+    (( $(changed_pages) > before )) || break
+    remaining=$(( remaining - n ))
+  done
+  passes+=("$status")
 fi
 if (( ENRICH_COUNT > 0 )); then
   if run_skill enrich-pages "$ENRICH_COUNT"; then passes+=("enrich"); else

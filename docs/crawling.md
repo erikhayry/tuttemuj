@@ -54,13 +54,15 @@ To run the same job now, use `/crawl` in Claude Code (`.claude/skills/crawl/SKIL
 A second job, `tuttemuj.extract`, runs at 04:00 (the crawl may still be running) and does what you would do by hand:
 
 1. Runs the data skills headless with `claude -p`, on your Claude Code subscription (`ANTHROPIC_API_KEY` is unset for them), one pass after the other:
-   - `/extract-pages` for `EXTRACT_COUNT` pages (default 100): new pages and changed pages. Since version 2 the skill writes the v1 fields too, so a new page is done in one pass. Pages from before v1 are left to `/enrich-pages`.
+   - `/extract-pages` for `EXTRACT_COUNT` pages (default 1000), in sessions of `EXTRACT_BATCH` pages (default 100) so no session runs out of context: new pages, changed pages, and pages that a lower-tier model analysed or enriched (`REDO_MODEL_FAMILIES` in `packages/schema/src/extraction-model.ts`, today Haiku and Sonnet), which are redone in full. Since version 2 the skill writes the v1 fields too, so a page is done in one pass. It stops at the first session that fails (e.g. a usage limit) or saves nothing. Other pages from before v1 are left to `/enrich-pages`.
    - `/enrich-pages` for `ENRICH_COUNT` pages (default 50): adds the v1 fields to pages already extracted, until that backlog is done. After that it finds no pages and costs almost nothing.
    - Set a count to `0` to skip that pass. Each pass is stopped after `CLAUDE_TIME_LIMIT` seconds (default 5400, i.e. 90 minutes), so one bad run can't use your subscription all night.
 2. Commits and pushes `data/` (`data: nightly extract <date>`, listing the passes that ran). Pages a pass saved are committed even if the pass was stopped or failed.
 3. Runs `pnpm data:publish`: rebuilds the derived files, syncs to Supabase and embeds the new pages with Voyage.
 
 To change the counts or the time limit, add them under `EnvironmentVariables` in `~/Library/LaunchAgents/tuttemuj.extract.plist` and reload the job, or set them when running the script by hand (`EXTRACT_COUNT=20 scripts/nightly-extract.sh`).
+
+Every session runs with `CLAUDE_MODEL` (default `claude-opus-5-5`).
 
 It needs the clone's `.env` (`SUPABASE_URL`, `SUPABASE_SECRET_KEY`, `VOYAGE_API_KEY`) and Claude Code logged in on that machine. It refuses to run if there are changes outside `data/` or if it isn't on `main`. It can overlap with the crawl: it never commits `frontier.jsonl` or `runs.jsonl`, which the crawl owns. The log is `.cache/nightly-extract.log`. Run it now with `launchctl kickstart gui/$(id -u)/tuttemuj.extract`.
 
