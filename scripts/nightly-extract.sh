@@ -3,7 +3,7 @@
 # Supabase (sync) and Voyage (embed). Runs in the same dedicated clone as nightly.sh.
 #
 # Two passes, each with its own batch size (0 skips a pass):
-#   /extract-pages  EXTRACT_COUNT (default 1000): new pages, changed pages, and pages a lower-tier
+#   /extract-pages  EXTRACT_COUNT (default 500): new pages, changed pages, and pages a lower-tier
 #                   model did (REDO_MODEL_FAMILIES in packages/schema), redone in full. Since
 #                   version 2 the skill writes the v1 fields too, so a page is done in one pass.
 #                   Run as sessions of EXTRACT_BATCH pages (default 100), so no session runs out of
@@ -24,7 +24,7 @@ for cmd in pnpm claude perl; do
   command -v "$cmd" >/dev/null || { echo "$cmd not found on PATH ($PATH)" >&2; exit 1; }
 done
 
-EXTRACT_COUNT="${EXTRACT_COUNT:-1000}"
+EXTRACT_COUNT="${EXTRACT_COUNT:-500}"
 EXTRACT_BATCH="${EXTRACT_BATCH:-100}"
 ENRICH_COUNT="${ENRICH_COUNT:-50}"
 CLAUDE_TIME_LIMIT="${CLAUDE_TIME_LIMIT:-5400}"
