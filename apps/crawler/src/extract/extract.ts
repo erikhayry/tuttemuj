@@ -17,9 +17,11 @@ import { Schema } from "effect";
 import type { PageCache } from "../cache.ts";
 import type { Frontier } from "../frontier.ts";
 import type { Gazetteer } from "../gazetteer/geocode.ts";
+import { appendJsonl } from "../jsonl.ts";
 import { parsePage } from "../parse.ts";
 import { readJson, writeJson } from "./json.ts";
 import type { extractionPaths } from "./paths.ts";
+import { loadReviewedKeys, redoReview, reviewKey } from "./redo-guard.ts";
 import { referenceErrors } from "./references.ts";
 
 type Paths = ReturnType<typeof extractionPaths>;
@@ -28,12 +30,17 @@ type Paths = ReturnType<typeof extractionPaths>;
  * A fetched page needs analysis if it has none, its content changed, a lower-tier model did it, or
  * the extraction version is old.
  */
-async function needsExtraction(entry: FrontierEntry, paths: Paths): Promise<boolean> {
+async function needsExtraction(
+  entry: FrontierEntry,
+  paths: Paths,
+  reviewed: ReadonlySet<string>,
+): Promise<boolean> {
   if (entry.status !== "fetched" || !entry.contentHash) return false;
   const existing = safeDecode(PageExtraction)(await readJson(paths.page(entry.url)));
   if (!existing.success || existing.data.contentHash !== entry.contentHash) return true;
-  // Redone in full with a stronger model, whatever its type or version (see REDO_MODEL_FAMILIES).
-  if (needsModelRedo(existing.data)) return true;
+  // Redone in full with a stronger model, whatever its type or version (see REDO_MODEL_FAMILIES),
+  // unless an earlier redo lost too many facts and the page waits on the todo list.
+  if (needsModelRedo(existing.data)) return !reviewed.has(reviewKey(entry.url, entry.contentHash));
   // An empty page or a menu is not worth redoing for a new version; only if its content changes.
   const { pageType } = existing.data;
   if (pageType !== undefined && NO_CONTENT_PAGE_TYPES.has(pageType)) return false;
@@ -52,9 +59,10 @@ export async function prepareBatch(opts: {
 }): Promise<ExtractionTask[]> {
   const { frontier, cache, paths, limit } = opts;
   const tasks: ExtractionTask[] = [];
+  const reviewed = await loadReviewedKeys(paths.review);
   for (const entry of frontier.byPriority("fetched")) {
     if (tasks.length >= limit) break;
-    if (!(await needsExtraction(entry, paths))) continue;
+    if (!(await needsExtraction(entry, paths, reviewed))) continue;
     const html = await cache.read(entry.url);
     if (!html || !entry.contentHash) continue; // Cache missing (e.g. other machine); skip.
     const page = parsePage(html, entry.url);
@@ -84,19 +92,22 @@ export type SaveResult = {
   invalid: Array<{ url: string; error: string }>;
 };
 
+/** `extract:save` also reports redos that lost too many facts (old page kept, page on the todo list). */
+export type ExtractSaveResult = SaveResult & { flagged: string[] };
+
 /** Validate drafts for the current batch, stamp bookkeeping fields, geocode and write them to data/pages. */
 export async function saveDrafts(opts: {
   paths: Paths;
   now?: Date;
   /** When given, places get coordinates from the gazetteer. */
   gazetteer?: Gazetteer;
-}): Promise<SaveResult> {
+}): Promise<ExtractSaveResult> {
   const { paths } = opts;
   const now = (opts.now ?? new Date()).toISOString();
   const tasks = Schema.decodeUnknownSync(Schema.Array(ExtractionTask))(
     (await readJson(paths.batch)) ?? [],
   );
-  const result: SaveResult = { saved: [], missing: [], invalid: [] };
+  const result: ExtractSaveResult = { saved: [], flagged: [], missing: [], invalid: [] };
 
   for (const task of tasks) {
     let raw: unknown;
@@ -130,6 +141,20 @@ export async function saveDrafts(opts: {
     );
     if (errors.length) {
       result.invalid.push({ url: task.sourceUrl, error: errors.join("\n") });
+      continue;
+    }
+    // Redo guard: keep the old page and note it for a person, so the night's run carries on.
+    const existing = safeDecode(PageExtraction)(await readJson(paths.page(task.sourceUrl)));
+    const review = redoReview(
+      existing.success ? existing.data : undefined,
+      draft.data,
+      task.contentHash,
+      now,
+    );
+    if (review) {
+      await appendJsonl(paths.review, review);
+      await rm(task.draftPath);
+      result.flagged.push(task.sourceUrl);
       continue;
     }
     // A page the analyst typed as content but with no facts and a "no content" summary is still

@@ -60,8 +60,14 @@ run_skill() {
     --disallowedTools "Bash(pnpm data:publish:*)" "Bash(pnpm * sync*)" "Bash(pnpm * embed*)" "Bash(git push:*)"
 }
 
-# Page files in data/pages that differ from the last commit (new, changed or redone).
-changed_pages() { git status --porcelain --untracked-files=all -- data/pages | wc -l | tr -d ' '; }
+# Pages handled since the last commit: page files new, changed or redone in data/pages, plus redos
+# set aside on the todo list (data/extract-review.jsonl, see the redo guard in apps/crawler).
+changed_pages() {
+  local files reviews=0
+  files="$(git status --porcelain --untracked-files=all -- data/pages | wc -l | tr -d ' ')"
+  [[ -f data/extract-review.jsonl ]] && reviews="$(wc -l < data/extract-review.jsonl | tr -d ' ')"
+  echo $(( files + reviews ))
+}
 
 passes=()
 if (( EXTRACT_COUNT > 0 )); then

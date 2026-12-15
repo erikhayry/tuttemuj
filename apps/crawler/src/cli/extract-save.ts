@@ -12,9 +12,13 @@ const result = await saveDrafts({
 });
 
 for (const url of result.saved) console.log(`✓ ${url}`);
+for (const url of result.flagged)
+  console.log(
+    `⚠ ${url} (redo lost too many facts: old page kept, added to data/extract-review.jsonl)`,
+  );
 for (const url of result.missing) console.log(`… ${url} (no draft yet)`);
 for (const { url, error } of result.invalid) console.log(`✗ ${url}\n${error}\n`);
 console.log(
-  `Saved ${result.saved.length}, missing ${result.missing.length}, invalid ${result.invalid.length}.`,
+  `Saved ${result.saved.length}, kept old ${result.flagged.length}, missing ${result.missing.length}, invalid ${result.invalid.length}.`,
 );
 if (result.invalid.length) process.exit(1);

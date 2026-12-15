@@ -6,7 +6,15 @@
 
 ## Redo by model
 
-`extract:next` also picks pages whose extraction, or any `/enrich-pages` pass on them, was done by a model family in `REDO_MODEL_FAMILIES` (`packages/schema/src/extraction-model.ts`, today `haiku` and `sonnet`). They are redone in full with the current version, empty pages and menus included, and `/enrich-pages` leaves them alone. This is not a version bump: the instructions did not change, only the model that follows them. The nightly job runs the skills with Opus (`CLAUDE_MODEL`).
+`extract:next` also picks pages whose extraction was done by a model family in `REDO_MODEL_FAMILIES` (`packages/schema/src/extraction-model.ts`, today `haiku` and `sonnet`). They are redone in full with the current version, empty pages and menus included, and `/enrich-pages` leaves them alone. This is not a version bump: the instructions did not change, only the model that follows them. The nightly job runs the skills with Opus (`CLAUDE_MODEL`).
+
+A page that Opus extracted but a lower-tier model enriched is only enriched again by `/enrich-pages`, never redone in full: on 2026-12-15 full redos of such pages lost most of the entries on long list pages (Tema Gårdsköp went from 173 events to 2, all of them on the page).
+
+### Redo guard
+
+`extract:save` will not let a redo replace a lower-tier page with far fewer facts (people, places, events and relations): under half of the old count, on a page with at least 10. It keeps the old page, deletes the draft and adds a row to `data/extract-review.jsonl` (`ExtractReview`), so the nightly run carries on. `extract:next` skips a page on that list until its content changes.
+
+The list is a todo for a person: compare the kept page with the page text and fix it by hand if needed. Removing a row lets the nightly job try the redo again (the guard still applies).
 
 ## When to bump
 
