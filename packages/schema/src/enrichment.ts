@@ -8,7 +8,7 @@ import {
   PersonPlaceRelation,
   PlaceUse,
 } from "./entities.ts";
-import { needsModelRedo } from "./extraction-model.ts";
+import { isRedoModel, needsModelRedo } from "./extraction-model.ts";
 import { NO_CONTENT_PAGE_TYPES } from "./no-content.ts";
 import { SourceUrl } from "./source.ts";
 
@@ -53,9 +53,14 @@ export const EnrichmentTask = Schema.Struct({
 });
 export type EnrichmentTask = typeof EnrichmentTask.Type;
 
-/** Has `/enrich-pages` run on this page with the current (or a newer) version? */
+/**
+ * Has `/enrich-pages` run on this page with the current (or a newer) version, by a model that is not
+ * in `REDO_MODEL_FAMILIES`? A lower-tier enrichment counts as not done, so it is redone.
+ */
 export const isEnriched = (page: Pick<PageExtraction, "enrichments">): boolean =>
-  page.enrichments?.some((e) => e.skill === "enrich-pages" && e.version >= ENRICH_VERSION) ?? false;
+  page.enrichments?.some(
+    (e) => e.skill === "enrich-pages" && e.version >= ENRICH_VERSION && !isRedoModel(e.model),
+  ) ?? false;
 
 /**
  * Should `/enrich-pages` do this page? Yes when it has no v1 fields yet (no `pageType`: it was

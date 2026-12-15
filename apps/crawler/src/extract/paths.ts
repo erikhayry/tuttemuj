@@ -13,6 +13,8 @@ export const extractionPaths = (dataDir: string, cacheDir: string) => ({
   text: (url: SourceUrl) => join(cacheDir, "extract", "text", `${pageId(url)}.txt`),
   draft: (url: SourceUrl) => join(cacheDir, "extract", "drafts", `${pageId(url)}.json`),
   page: (url: SourceUrl) => join(dataDir, "pages", `${pageId(url)}.json`),
+  /** Todo list of redos that lost too many facts (see redo-guard.ts). */
+  review: join(dataDir, "extract-review.jsonl"),
 });
 
 /** Where `/enrich-pages` keeps its batch, texts and drafts. Pages are the same `data/pages` files. */
