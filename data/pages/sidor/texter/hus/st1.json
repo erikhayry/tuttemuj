@@ -1,9 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/st1.html",
-  "title": "st1 och seo",
-  "summary": "Bensinstationen som var Esso, blev St1 2007–08 med ny tvätthall och Gulf-skylt för oljorna 2017, och sedan seo 2023.",
+  "title": "st1 och seo.",
+  "summary": "Stadens Esso-station blev St1 i december 2007 och fick ny skylt och tvätthall 2008. År 2017 dök en Gulf-skylt upp för oljor, och 2023 hade stationen blivit seo. med Matkahuolto-ombud.",
   "topics": [
-    "bensinstation"
+    "bensinstationer",
+    "handel",
+    "2000-talet"
   ],
   "people": [
     {
@@ -12,42 +14,43 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "F. L.",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
     }
   ],
   "places": [
     {
-      "name": "Esso",
+      "name": "St1",
       "kind": "building",
       "alternateNames": [
-        "St 1",
-        "seo"
+        "Esso",
+        "seo."
       ],
       "uses": [
         {
           "use": "bensinstation"
+        },
+        {
+          "use": "biltvätt"
+        },
+        {
+          "use": "paketombud"
         }
       ]
+    },
+    {
+      "name": "Busstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
-    {
-      "title": "SOK köper Esso",
-      "date": {
-        "year": 2006,
-        "month": 12,
-        "circa": false,
-        "text": "i december 2006"
-      },
-      "people": [],
-      "places": []
-    },
     {
       "title": "Esso blir St1",
       "date": {
@@ -56,13 +59,14 @@
         "circa": false,
         "text": "I december 2007"
       },
+      "description": "Esso-stationen i Nykarleby övergick till St1, och i juni 2008 var omskyltningen klar.",
       "people": [],
       "places": [
-        "Esso"
+        "St1"
       ]
     },
     {
-      "title": "Omskyltningen klar",
+      "title": "Ny tvätthall byggs",
       "date": {
         "year": 2008,
         "month": 6,
@@ -70,22 +74,24 @@
         "circa": false,
         "text": "den 14 juni 2008"
       },
+      "description": "En ny tvätthall byggdes vid St1-stationen i samband med en invändig renovering.",
       "people": [],
       "places": [
-        "Esso"
+        "St1"
       ]
     },
     {
-      "title": "Ny drivmedelskedja seo",
+      "title": "Stationen blir seo.",
       "date": {
         "year": 2023,
         "month": 7,
         "circa": false,
         "text": "juli 2023"
       },
+      "description": "Bensinstationen hade bytt till kedjan seo. och fått en Matkahuolto-ombudsskylt.",
       "people": [],
       "places": [
-        "Esso"
+        "St1"
       ]
     }
   ],
@@ -96,49 +102,41 @@
     {
       "image": 1,
       "places": [
-        "Esso"
+        "St1"
       ],
       "year": 2008
     },
     {
       "image": 2,
       "places": [
-        "Esso"
+        "St1"
       ],
       "year": 2017
     },
     {
       "image": 3,
       "places": [
-        "Esso"
+        "St1"
       ],
       "year": 2017
     },
     {
       "image": 4,
       "places": [
-        "Esso"
+        "St1"
       ],
       "year": 2023
     },
     {
       "image": 5,
       "places": [
-        "Esso"
+        "St1"
       ],
       "year": 2023
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "1071faa8f1259c989649186a1e18ba229b7816cbe2ad5c9732cbd054e7ef6c39",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:46:59.145Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

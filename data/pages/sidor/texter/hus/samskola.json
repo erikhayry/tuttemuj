@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/samskola.htm",
   "title": "Samskolan 1950 och på 1970-talet",
-  "summary": "Gården på Topeliusesplanaden 12 vid Borgaregatan, byggd 1859 av handlandena Häggblom, där rådhusrätten och magistraten hyrde rum till 1868. Nykarleby samskola köpte den 1919 och verkade där 1920–70; därefter blev den lager åt Prevex och revs 1983.",
+  "summary": "Gården vid Topeliusesplanaden 12, hörnet av Borgaregatan, byggdes 1859 av handlandena Häggblom och rymde först rådhusrätt och magistrat. Nykarleby samskola verkade här 1920–70, och gården revs omkring 1983 när Bröderna Sjöholm byggde ett affärshus.",
   "topics": [
     "skola",
     "rådhusrätt",
-    "ägarlängd",
+    "handel",
     "rivna hus"
   ],
   "people": [
@@ -45,10 +45,13 @@
       ]
     },
     {
-      "name": "J. Hermansson",
-      "alternateNames": [],
+      "name": "John Hermansson",
+      "alternateNames": [
+        "J. Hermansson"
+      ],
       "roles": [
-        "handlande"
+        "handlande",
+        "velocipedhandlare"
       ]
     },
     {
@@ -73,38 +76,8 @@
     {
       "name": "H. Nurmela",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Grandell",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
-    },
-    {
-      "name": "Pehr Tonberg",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Åhman",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Från Mörtmark."
     }
   ],
   "places": [
@@ -113,16 +86,18 @@
       "kind": "building",
       "alternateNames": [
         "Nykarleby samskola",
-        "Häggbloms hus",
-        "Tomt 47"
+        "Häggbloms hus"
       ],
       "address": "Topeliusesplanaden 12",
-      "description": "Vid korsningen med Borgaregatan; byggd 1859, samskola 1920–70, riven 1983.",
+      "description": "Gård på tomt nr 47, byggd 1859 och tillbyggd 1937; riven omkring 1983.",
       "uses": [
         {
-          "use": "rådhus",
+          "use": "rådhusrätt",
           "startYear": 1859,
           "endYear": 1868
+        },
+        {
+          "use": "järnaffär"
         },
         {
           "use": "skola",
@@ -143,19 +118,53 @@
       }
     },
     {
-      "name": "Axel Herlers järnaffär",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "järnaffär"
-        }
-      ]
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [
+        "Rådhusboulevarden",
+        "Esplanadgatan",
+        "Vestra Esplanadgatan"
+      ],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Prevex",
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Koskimies gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Gård vid Östra Esplanadgatan."
+    },
+    {
+      "name": "Östra Esplanadgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52383125976564,
+        "lng": 22.531867828384666,
+        "match": "name",
+        "gazetteerName": "östra esplanaden",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
     },
     {
       "name": "Grönhuset",
@@ -171,25 +180,9 @@
       }
     },
     {
-      "name": "Bröderna Sjöholms affärs- och bostadshus",
+      "name": "Bröderna Sjöholms affärshus",
       "kind": "building",
       "alternateNames": []
-    },
-    {
-      "name": "Topeliusesplanaden",
-      "kind": "street",
-      "alternateNames": [
-        "Rådhusboulevarden",
-        "Esplanadgatan"
-      ],
-      "geo": {
-        "lat": 63.523653,
-        "lng": 22.531456,
-        "match": "name",
-        "gazetteerName": "topeliusesplanaden",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [
@@ -200,34 +193,29 @@
         "circa": false,
         "text": "byggt 1859"
       },
-      "people": [],
+      "description": "Handlandena Theodor och Alfred Häggblom byggde huset på tomt nr 47, där rådhusrätten och magistraten hyrde rum till 1868.",
+      "people": [
+        "Theodor Häggblom",
+        "Alfred Häggblom"
+      ],
       "places": [
         "Samskolan"
       ]
     },
     {
-      "title": "Rådhusrätten och magistraten hyr rum i gården",
-      "date": {
-        "year": 1859,
-        "circa": false,
-        "text": "1859—1868"
-      },
-      "people": [],
-      "places": [
-        "Samskolan"
-      ]
-    },
-    {
-      "title": "Albert Öberg ropar in gården på konkursauktion",
+      "title": "Konkursauktion",
       "date": {
         "year": 1888,
         "circa": false,
         "text": "1888"
       },
+      "description": "Tullförvaltare Albert Öberg ropade in Häggbloms gård på konkursauktion 1888.",
       "people": [
         "Albert Öberg"
       ],
-      "places": []
+      "places": [
+        "Samskolan"
+      ]
     },
     {
       "title": "Axel Herler köper gården",
@@ -236,24 +224,31 @@
         "circa": false,
         "text": "1906"
       },
+      "description": "Handlanden Axel Herler köpte gården vid esplanaden 1906 och drev järnaffär där.",
       "people": [
-        "Axel Herler"
+        "Axel Herler",
+        "J. F. Barck"
       ],
-      "places": []
+      "places": [
+        "Samskolan"
+      ]
     },
     {
-      "title": "J. Karlsson köper gården",
+      "title": "Gården säljs till folkskollärare",
       "date": {
         "year": 1918,
         "month": 9,
         "circa": false,
         "text": "20.09.1918"
       },
+      "description": "Velocipedhandlaren John Hermansson sålde sin gård vid Vestra Esplanadgatan till folkskolläraren J. Karlsson för 52 000 mark.",
       "people": [
-        "J. Karlsson",
-        "J. Hermansson"
+        "John Hermansson",
+        "J. Karlsson"
       ],
-      "places": []
+      "places": [
+        "Samskolan"
+      ]
     },
     {
       "title": "Samskolan köper gården",
@@ -262,19 +257,7 @@
         "circa": false,
         "text": "1919"
       },
-      "people": [],
-      "places": [
-        "Samskolan"
-      ]
-    },
-    {
-      "title": "Samskolan verkar i gården",
-      "date": {
-        "year": 1920,
-        "endYear": 1970,
-        "circa": false,
-        "text": "1920–70"
-      },
+      "description": "Nykarleby samskola köpte gården vid esplanaden 1919 och hade skola där 1920–70.",
       "people": [],
       "places": [
         "Samskolan"
@@ -285,8 +268,9 @@
       "date": {
         "year": 1937,
         "circa": false,
-        "text": "från 1937"
+        "text": "1937"
       },
+      "description": "Samskolan vid Topeliusesplanaden fick en tillbyggnad 1937.",
       "people": [],
       "places": [
         "Samskolan"
@@ -297,28 +281,39 @@
       "date": {
         "year": 1983,
         "month": 1,
-        "circa": false,
+        "circa": true,
         "text": "i januari 1983 (?)"
       },
+      "description": "Den gamla samskolan revs när Bröderna Sjöholm skulle bygga sitt kontors-, bostads- och affärshus.",
       "people": [],
       "places": [
-        "Samskolan"
+        "Samskolan",
+        "Bröderna Sjöholms affärshus"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Theodor Häggblom",
       "place": "Samskolan",
-      "relation": "owned",
-      "endYear": 1866
+      "relation": "built",
+      "startYear": 1859,
+      "endYear": 1859
+    },
+    {
+      "person": "Alfred Häggblom",
+      "place": "Samskolan",
+      "relation": "built",
+      "startYear": 1859,
+      "endYear": 1859
     },
     {
       "person": "Alfred Häggblom",
       "place": "Samskolan",
       "relation": "owned",
+      "startYear": 1866,
       "endYear": 1888
     },
     {
@@ -343,7 +338,12 @@
       "endYear": 1915
     },
     {
-      "person": "J. Hermansson",
+      "person": "Axel Herler",
+      "place": "Samskolan",
+      "relation": "ran"
+    },
+    {
+      "person": "John Hermansson",
       "place": "Samskolan",
       "relation": "owned",
       "startYear": 1915,
@@ -357,9 +357,21 @@
       "endYear": 1919
     },
     {
-      "person": "Axel Herler",
-      "place": "Axel Herlers järnaffär",
-      "relation": "ran"
+      "person": "Koskimies",
+      "place": "Koskimies gård",
+      "relation": "owned"
+    },
+    {
+      "person": "J. Rosenback",
+      "place": "Koskimies gård",
+      "relation": "owned",
+      "endYear": 1918
+    },
+    {
+      "person": "H. Nurmela",
+      "place": "Koskimies gård",
+      "relation": "owned",
+      "startYear": 1918
     }
   ],
   "images": [
@@ -367,7 +379,8 @@
       "image": 1,
       "places": [
         "Samskolan",
-        "Topeliusesplanaden"
+        "Topeliusesplanaden",
+        "Borgaregatan"
       ],
       "year": 1950
     },
@@ -375,7 +388,8 @@
       "image": 2,
       "places": [
         "Samskolan",
-        "Topeliusesplanaden"
+        "Topeliusesplanaden",
+        "Borgaregatan"
       ]
     },
     {
@@ -388,21 +402,14 @@
     {
       "image": 4,
       "places": [
+        "Samskolan",
+        "Borgaregatan",
         "Grönhuset"
-      ],
-      "year": 1985
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
+      ]
     }
   ],
   "contentHash": "92de7700535a7c8805a5c74fb2ecd1927b48a4cb9faa616f1d191620dbc96043",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1895liewendahl.html",
   "title": "Fritiof Liewendahls kartor 1895",
-  "summary": "Seminaristen Fritiof Liewendahls kartritningsövningar från 1895, nu i Ålands landskapsarkiv: ett klassrum på seminariet med 22 pulpeter, en plan över seminarieområdet, en stadsplan med gatunamnen från före 1912 och en karta över stadens omgivning med villor vid Andrasjön och på Långörn.",
+  "summary": "Seminaristen Fritiof Liewendahl ritade 1895 kartor som övningar på Nykarleby seminarium: ett klassrum, seminariets tomt, staden och dess omgivning. Kartorna finns i Ålands landskapsarkiv och visar bland annat direktorsbostaden, normalskolan, trädgårdarna och gatunamnen före 1912 års stadsplan.",
   "topics": [
-    "seminariet",
     "kartor",
+    "seminariet",
+    "skola",
     "1800-talet"
   ],
   "people": [
@@ -19,12 +20,7 @@
       "name": "Ann-Charlotte Sundblom",
       "alternateNames": [],
       "roles": [],
-      "description": "Fritiof Liewendahls sondotter; donerade kartorna."
-    },
-    {
-      "name": "Karin",
-      "alternateNames": [],
-      "roles": []
+      "description": "Fritiof Liewendahls sondotter."
     },
     {
       "name": "Åke Söderlund",
@@ -43,16 +39,12 @@
     {
       "name": "Johannes Nylund",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     },
     {
       "name": "Linnéa Backman",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     },
     {
       "name": "J. L. Birck",
@@ -64,7 +56,14 @@
     {
       "name": "Seminariet",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby seminarium"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -75,29 +74,20 @@
       }
     },
     {
-      "name": "Seminariets odlingar",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
       "name": "Trädgårdsmästarbostaden",
       "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bostad"
-        }
+      "alternateNames": [
+        "Trädgårdmästarbostaden"
       ]
     },
     {
-      "name": "Residenshuset",
+      "name": "Direktorsbostaden",
       "kind": "building",
-      "alternateNames": [
-        "Direktorsbostaden"
-      ],
+      "alternateNames": [],
+      "description": "Med internat i bottenvåningen.",
       "uses": [
         {
-          "use": "direktorsbostad"
+          "use": "bostad"
         },
         {
           "use": "internat"
@@ -113,16 +103,10 @@
       }
     },
     {
-      "name": "Seminariets kosthåll",
+      "name": "Kosthållet",
       "kind": "building",
-      "alternateNames": [
-        "Kosthållet"
-      ],
-      "uses": [
-        {
-          "use": "kosthåll"
-        }
-      ],
+      "alternateNames": [],
+      "description": "Rivet.",
       "geo": {
         "lat": 63.526229379193424,
         "lng": 22.525960855692333,
@@ -133,21 +117,27 @@
       }
     },
     {
-      "name": "Seminariets huvudbyggnad",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Seminariets verkstadsbyggnad",
+      "name": "Huvudbyggnaden",
       "kind": "building",
       "alternateNames": [
-        "Verkstadsbyggnaden"
+        "seminariets huvudbyggnad"
       ]
     },
     {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Verkstadsbyggnaden",
+        "Normen"
+      ],
+      "uses": [
+        {
+          "use": "verkstad"
+        },
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -158,15 +148,41 @@
       }
     },
     {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Bådabyttan",
       "kind": "waterbody",
-      "alternateNames": [],
-      "description": "Förbindelsen till älven grundades upp och en kanal grävdes."
+      "alternateNames": []
     },
     {
       "name": "Frillmossavägen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Den gamla infarten från Kovjoki gick delvis här.",
       "geo": {
         "lat": 63.5291159,
         "lng": 22.5510306,
@@ -198,7 +214,7 @@
     },
     {
       "name": "Andrasjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
       "geo": {
         "lat": 63.5202693,
@@ -223,57 +239,36 @@
       }
     },
     {
-      "name": "Harald",
-      "kind": "farm",
-      "alternateNames": [],
+      "name": "Soklot",
+      "kind": "village",
+      "alternateNames": [
+        "Socklot"
+      ],
       "geo": {
-        "lat": 63.4766530878393,
-        "lng": 22.537315932150378,
+        "lat": 63.5756575,
+        "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "harald",
-        "gazetteerKind": "farm",
+        "gazetteerName": "soklot",
+        "gazetteerKind": "village",
         "source": "manual"
-      }
-    },
-    {
-      "name": "Gustav Adolfsgatan 41",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Gustav Adolfsgatan 41",
-      "geo": {
-        "lat": 63.52667,
-        "lng": 22.5352688,
-        "match": "address",
-        "gazetteerName": "gustav adolfsgatan 41",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Liewendahl ritar kartor på seminariet",
+      "title": "Liewendahls kartövningar",
       "date": {
         "year": 1895,
         "circa": false,
         "text": "1895"
       },
+      "description": "Seminaristen Fritiof Liewendahl ritade 1895 kartor över ett klassrum, seminariet, Nykarleby stad och dess omgivning.",
       "people": [
         "Fritiof Liewendahl"
       ],
       "places": [
         "Seminariet"
       ]
-    },
-    {
-      "title": "Finland antar metersystemet",
-      "date": {
-        "year": 1892,
-        "circa": false,
-        "text": "1892"
-      },
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": null,
@@ -291,13 +286,9 @@
       "image": 2,
       "places": [
         "Seminariet",
-        "Seminariets odlingar",
-        "Trädgårdsmästarbostaden",
-        "Residenshuset",
-        "Seminariets kosthåll",
-        "Seminariets huvudbyggnad",
-        "Seminariets verkstadsbyggnad",
-        "Normalskolan"
+        "Direktorsbostaden",
+        "Normalskolan",
+        "Huvudbyggnaden"
       ],
       "year": 1895
     },
@@ -310,26 +301,15 @@
       "image": 4,
       "places": [
         "Bådabyttan",
-        "Frillmossavägen",
-        "Bonäsvägen",
-        "Lojlaxviken",
         "Andrasjön",
         "Långörn",
-        "Harald"
+        "Soklot"
       ],
       "year": 1895
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "d5ae14971e42d59ce5beaa4c2ac9ee8efa587051354e7c36232f8a54eda0b316",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:43.626Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

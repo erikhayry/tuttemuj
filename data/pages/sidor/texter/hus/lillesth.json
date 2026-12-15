@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/lillesth.htm",
   "title": "Hugo Liljeström",
-  "summary": "Porträtt av Hugo Liljeström – Äppel-Hugo – som levde på att skotta snö, hugga ved och beskära fruktträd och odlade potatis i snörräta rader på Hugos lindo. Hans hem på Gustav Adolfsgatan 33 byggdes 1861, och i vindsfönstret satt två engelska porslinshundar som enligt sjömanstraditionen visade om sjömannen var hemma.",
+  "summary": "Hugo Liljeström, kallad Äppel-Hugo, bodde i sin hemgård vid Gustav Adolfsgatan 33, byggd 1861 strax efter stadsbranden. Han levde enkelt av att skotta snö, hugga ved och beskära fruktträd, odlade potatis vid Hugos lindo och var alltid klädd i gummistövlar och keps.",
   "topics": [
-    "porträtt",
+    "gårdar",
+    "personporträtt",
     "källbacken",
-    "minnen",
-    "trädgård"
+    "sjöfart"
   ],
   "people": [
     {
@@ -45,7 +45,9 @@
     },
     {
       "name": "Anders Jacobsson",
-      "alternateNames": [],
+      "alternateNames": [
+        "Anders Jakobsson"
+      ],
       "roles": [
         "lots"
       ]
@@ -55,8 +57,7 @@
       "alternateNames": [],
       "roles": [
         "handelsman"
-      ],
-      "description": "Lät röja Hugos lindo under hungeråren 1867–68."
+      ]
     },
     {
       "name": "Knut Björklund",
@@ -67,6 +68,13 @@
       "name": "Jim Björklund",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Bror Sandström",
+      "alternateNames": [],
+      "roles": [
+        "auktionsutropare"
+      ]
     },
     {
       "name": "Åke Björklund",
@@ -82,75 +90,22 @@
       "name": "Else Bonns",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Per-Erik Willman",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Mauritz Blom",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Pehr Tonberg",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Bror Sandström",
-      "alternateNames": [],
-      "roles": [
-        "auktionsutropare"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Kenneth Frostdahl",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Maud Granvik",
-      "alternateNames": [],
-      "roles": [
-        "konstnär"
-      ]
-    },
-    {
-      "name": "Karl O. J. Wenelius",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Anita Wikman",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
     }
   ],
   "places": [
     {
-      "name": "Hugo Liljeströms gård",
+      "name": "Liljeströms gård",
       "kind": "building",
       "alternateNames": [
-        "Anders Jakobssons gård",
-        "Tomt 82"
+        "Anders Jakobssons gård"
       ],
       "address": "Gustav Adolfsgatan 33",
-      "description": "Byggd 1861; vid korsningen med Källbackgatan.",
+      "description": "Gård på tomt nr 82 vid korsningen med Källbackgatan, byggd 1861 med valmat tegeltak.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
       "geo": {
         "lat": 63.5255153,
         "lng": 22.534709,
@@ -159,35 +114,6 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Hugos lindo",
-      "kind": "farm",
-      "alternateNames": [],
-      "description": "Äga öster om Källbacken omgärdad av gråstensmurar.",
-      "uses": [
-        {
-          "use": "potatisland"
-        }
-      ],
-      "geo": {
-        "lat": 63.52634160989474,
-        "lng": 22.539925921630843,
-        "match": "name",
-        "gazetteerName": "hugos lindo",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Wedins gård",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Tallgrens",
-      "kind": "building",
-      "alternateNames": []
     },
     {
       "name": "Gustav Adolfsgatan",
@@ -229,6 +155,43 @@
       }
     },
     {
+      "name": "Wedins gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Tallgrens gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Hugos lindo",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Äga öster om Källbacken omgärdad av gråstensmurar, där Hugo hade sitt potatisland.",
+      "geo": {
+        "lat": 63.52634160989474,
+        "lng": 22.539925921630843,
+        "match": "name",
+        "gazetteerName": "hugos lindo",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Långören",
       "kind": "island",
       "alternateNames": [],
@@ -240,11 +203,44 @@
         "gazetteerKind": "island",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Olaussen",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Kyrkogatan 5",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kyrkogatan 5",
+      "geo": {
+        "lat": 63.5231872,
+        "lng": 22.5279703,
+        "match": "address",
+        "gazetteerName": "kyrkogatan 5",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kyrkogatan 7",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kyrkogatan 7",
+      "geo": {
+        "lat": 63.5237259,
+        "lng": 22.5282357,
+        "match": "address",
+        "gazetteerName": "kyrkogatan 7",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Lotsen Anders Jacobsson ropar in tomt 82",
+      "title": "Tomt 82 ropas in",
       "date": {
         "year": 1861,
         "month": 8,
@@ -252,21 +248,23 @@
         "circa": false,
         "text": "den 15 augusti 1861"
       },
+      "description": "Lotsen Anders Jacobsson ropade in tomt nr 82 vid Gustav Adolfsgatan, och gården byggdes samma år.",
       "people": [
         "Anders Jacobsson"
       ],
       "places": [
-        "Hugo Liljeströms gård"
+        "Liljeströms gård"
       ]
     },
     {
-      "title": "Hugos lindo röjs under hungeråren",
+      "title": "Hugos lindo röjs",
       "date": {
         "year": 1867,
         "endYear": 1868,
         "circa": false,
         "text": "under hungeråren 1867–68"
       },
+      "description": "Under hungeråren 1867–68 lät handelsman Roos röja ägan öster om Källbacken som senare kallades Hugos lindo.",
       "people": [
         "Roos"
       ],
@@ -281,11 +279,13 @@
         "circa": false,
         "text": "sommaren 1990"
       },
+      "description": "Sommaren 1990 hölls auktion efter Hugo Liljeström vid hans gård på Gustav Adolfsgatan 33.",
       "people": [
+        "Hugo Liljeström",
         "Bror Sandström"
       ],
       "places": [
-        "Hugo Liljeströms gård"
+        "Liljeströms gård"
       ]
     },
     {
@@ -296,115 +296,113 @@
         "circa": false,
         "text": "I juni 2025"
       },
+      "description": "Den stora granen vid Liljeströms gård, som Hugo hämtat som planta från Långören, fälldes i juni 2025.",
       "people": [],
       "places": [
-        "Hugo Liljeströms gård"
+        "Liljeströms gård",
+        "Långören"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Äppel-Hugo går genom Källbacken i gummistövlar och keps, med gräftan på axeln och skrapelkärran efter sig, och stannar alltid för att prata med grannens hund. När han inte är hemma står en träspade framför den olåsta dörren – medan två porslinshundar i vindsfönstret vaktar huset.",
-    "reason": "En kär originalfigur med tydliga attribut och rutiner gör en lugn men levande vardagsserie.",
+    "potential": "medium",
+    "pitch": "Äppel-Hugo i gummistövlar och keps går med lie på axeln till sin potatisåker vid Källbacken och stannar alltid för att prata med grannens hund. När han inte är hemma står en träspade framför den olåsta dörren, medan porslinshundarna i vindsfönstret minner om sjöfartstidens hemliga signaler.",
+    "reason": "Ett ömsint porträtt av en egensinnig stadsoriginal med många visuella detaljer.",
     "characters": [
       "Hugo Liljeström"
     ],
     "places": [
-      "Hugo Liljeströms gård",
+      "Liljeströms gård",
       "Hugos lindo"
     ]
   },
   "pageType": "story",
   "relations": [
     {
-      "person": "Hugo Liljeström",
-      "place": "Hugo Liljeströms gård",
-      "relation": "lived"
-    },
-    {
-      "person": "Karl Liljeström",
-      "place": "Hugo Liljeströms gård",
-      "relation": "lived"
-    },
-    {
       "person": "Anders Jacobsson",
-      "place": "Hugo Liljeströms gård",
+      "place": "Liljeströms gård",
       "relation": "owned",
       "startYear": 1861
     },
     {
+      "person": "Hugo Liljeström",
+      "place": "Liljeströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Karl Liljeström",
+      "place": "Liljeströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Fredrik Liljeström",
+      "place": "Liljeströms gård",
+      "relation": "lived"
+    },
+    {
       "person": "Knut Björklund",
-      "place": "Hugo Liljeströms gård",
+      "place": "Liljeströms gård",
       "relation": "owned"
     },
     {
       "person": "Jim Björklund",
-      "place": "Hugo Liljeströms gård",
+      "place": "Liljeströms gård",
       "relation": "owned"
+    },
+    {
+      "person": "Hugo Liljeström",
+      "place": "Hugos lindo",
+      "relation": "worked"
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
+        "Liljeströms gård",
         "Gustav Adolfsgatan",
         "Källbackgatan",
-        "Grev Tottgatan",
-        "Hugo Liljeströms gård",
         "Wedins gård",
-        "Tallgrens"
+        "Tallgrens gård"
       ]
-    },
-    {
-      "image": 3,
-      "places": [],
-      "year": 2024
     },
     {
       "image": 4,
       "places": [
-        "Hugo Liljeströms gård",
-        "Gustav Adolfsgatan"
+        "Liljeströms gård"
       ],
       "year": 1981
     },
     {
       "image": 6,
       "places": [
-        "Hugo Liljeströms gård"
+        "Liljeströms gård",
+        "Olaussen"
       ]
     },
     {
       "image": 7,
       "places": [
-        "Hugo Liljeströms gård"
+        "Liljeströms gård"
       ],
       "year": 1990
     },
     {
       "image": 8,
       "places": [
-        "Hugo Liljeströms gård"
+        "Liljeströms gård"
       ],
       "year": 2010
     },
     {
       "image": 9,
       "places": [
-        "Hugo Liljeströms gård"
+        "Liljeströms gård"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "d6710ba74e32757f4e1ad1a8cf2a51164a8d437f36648010a26f8e17042148b8",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

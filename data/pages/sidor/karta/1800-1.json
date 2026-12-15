@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1800-1.htm",
   "title": "Plan över Nykarleby, Laxön",
-  "summary": "Delkarta över Laxön i Nykarlebys skärgård ur en okänd karta från 1800-talet, med öar och grund som Lamalot, Tornskär och Äggskär. Här fanns fiskaren Jarl Blomqvists ”huvudkvarter” och ett minnesmärke över jägaretappstationen.",
+  "summary": "Utsnitt av en 1800-talskarta över Nykarleby skärgård kring Laxön, med Lamalot, Tornskär och Äggskär. Sidan länkar till fiskaren Jarl Blomqvist, som hade sitt huvudkvarter på Laxön, fiskeläget på Lamalot och minnesmärket över jägaretappstationen.",
   "topics": [
+    "kartor",
     "skärgård",
-    "karta",
     "fiske",
     "jägarrörelsen"
   ],
@@ -14,22 +14,20 @@
       "alternateNames": [],
       "roles": [
         "fiskare"
-      ],
-      "description": "Hade sitt ”huvudkvarter” på Laxön."
+      ]
     }
   ],
   "places": [
     {
       "name": "Laxön",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Ö i skärgården med minnesmärke över jägaretappstationen."
+      "alternateNames": []
     },
     {
       "name": "Lamalot",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": [],
-      "description": "Fiskeläge.",
+      "description": "Här fanns ett fiskeläge.",
       "uses": [
         {
           "use": "fiskeläge"
@@ -37,26 +35,20 @@
       ]
     },
     {
-      "name": "Minnesmärket över jägaretappstationen",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "På Laxön."
-    },
-    {
       "name": "Hummelholmen",
       "kind": "island",
       "alternateNames": [
-        "Hummelholmen vid Laxön"
+        "hummelholmen vid laxön"
       ]
     },
     {
       "name": "Lillbådan",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": []
     },
     {
       "name": "Storstensbådan",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": []
     },
     {
@@ -100,28 +92,12 @@
     {
       "image": 1,
       "places": [
-        "Laxön",
-        "Lamalot",
-        "Hummelholmen",
-        "Lillbådan",
-        "Storstensbådan",
-        "Storträsket",
-        "Tankarholmen",
-        "Tornskär",
-        "Äggskär"
+        "Laxön"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T07:07:54.610Z"
-    }
-  ],
   "contentHash": "61ec0cbbe246de89cde66b3ec4c7a661a779dfd7d3ed03626f1f7f0339374bc0",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-14T23:19:35.071Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

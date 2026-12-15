@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/sparbank.htm",
   "title": "Sparbanken före 1967",
-  "summary": "Huset på Bankgatan 12 där Strandbergs kolonialvaror och Gleisners köttbod låg på 1940-talet, Liljedahl hade affär till 1958, Sparbanken verkade till 1967 och sedan Herlers bokhandel; nuvarande hus är från 1984.",
+  "summary": "Huset vid Bankgatan 12 mellan Topeliusesplanaden och Gustav Adolfsgatan rymde Sparbanken från 1958 till 1967, då banken flyttade till Grönhuset. Tidigare fanns här kolonialvaror, köttbod och Liljedahls affär, senare Herlers bokhandel, och dagens hus byggdes 1984.",
   "topics": [
     "bank",
     "handel",
-    "bokhandel"
+    "bokhandel",
+    "rivna hus"
   ],
   "people": [
     {
@@ -18,15 +19,17 @@
     {
       "name": "Strandberg",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev kolonialvarubutik."
     },
     {
       "name": "Hugo Gleisner",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev köttaffär."
     },
     {
-      "name": "Artur Liljedahl",
+      "name": "Liljedahl",
       "alternateNames": [],
       "roles": []
     },
@@ -41,25 +44,17 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Bo Kronqvist",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Robert Åsbacka",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Sparbankens hus",
+      "name": "Sparbankshuset på Bankgatan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Sparbanken"
+      ],
       "address": "Bankgatan 12",
-      "description": "Mellan Topeliusesplanaden och Gustav Adolfsgatan; nytt hus 1984.",
+      "description": "Ersatt av ett nytt hus 1984.",
       "uses": [
         {
           "use": "kolonialvarubutik"
@@ -86,9 +81,43 @@
       }
     },
     {
-      "name": "Strandbergs kolonialvarubutik",
-      "kind": "building",
-      "alternateNames": []
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Grönhuset",
@@ -110,25 +139,16 @@
       }
     },
     {
-      "name": "Herlers bokhandel",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5234,
-        "lng": 22.5306,
-        "match": "name",
-        "gazetteerName": "herlers bokhandel",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Liljedahls affärshus",
       "kind": "building",
       "alternateNames": [],
+      "description": "Byggt 1958 på andra sidan Bankgatan; postlokal tills Posten flyttade till ämbetshuset.",
       "uses": [
         {
           "use": "postkontor"
+        },
+        {
+          "use": "bokhandel"
         }
       ],
       "geo": {
@@ -139,6 +159,26 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andelskassan",
+      "kind": "building",
+      "alternateNames": [
+        "Nylunds-Nordlings-Andelskassan"
+      ]
     },
     {
       "name": "Ämbetshuset",
@@ -152,24 +192,6 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Rådhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bank"
-        }
-      ],
-      "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
-        "match": "name",
-        "gazetteerName": "rådhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
@@ -180,32 +202,27 @@
         "circa": false,
         "text": "grundad 1874"
       },
+      "description": "Sparbanken i Nykarleby grundades 1874 och verkade först i Rådhuset.",
       "people": [],
-      "places": []
+      "places": [
+        "Rådhuset"
+      ]
     },
     {
-      "title": "Sparbanken flyttar in",
+      "title": "Liljedahl bygger affärshus",
       "date": {
         "year": 1958,
         "circa": false,
         "text": "1958"
       },
-      "people": [],
-      "places": [
-        "Sparbankens hus"
-      ]
-    },
-    {
-      "title": "Ragnvald Thors tar över Herlers bokhandel",
-      "date": {
-        "year": 1964,
-        "circa": false,
-        "text": "1964"
-      },
+      "description": "Liljedahl flyttade från Bankgatan 12 till ett nytt affärshus på andra sidan gatan, och Sparbanken flyttade in.",
       "people": [
-        "Ragnvald Thors"
+        "Liljedahl"
       ],
-      "places": []
+      "places": [
+        "Sparbankshuset på Bankgatan",
+        "Liljedahls affärshus"
+      ]
     },
     {
       "title": "Sparbanken flyttar till Grönhuset",
@@ -214,8 +231,10 @@
         "circa": false,
         "text": "1967"
       },
+      "description": "Sparbanken flyttade 1967 från Bankgatan 12 till det nybyggda Grönhuset.",
       "people": [],
       "places": [
+        "Sparbankshuset på Bankgatan",
         "Grönhuset"
       ]
     },
@@ -226,33 +245,34 @@
         "circa": false,
         "text": "1984"
       },
+      "description": "Det nuvarande huset vid Bankgatan 12 byggdes 1984.",
       "people": [],
       "places": [
-        "Sparbankens hus"
+        "Sparbankshuset på Bankgatan"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Strandberg",
-      "place": "Strandbergs kolonialvarubutik",
+      "place": "Sparbankshuset på Bankgatan",
       "relation": "ran"
     },
     {
       "person": "Hugo Gleisner",
-      "place": "Sparbankens hus",
+      "place": "Sparbankshuset på Bankgatan",
       "relation": "ran"
     },
     {
-      "person": "Artur Liljedahl",
-      "place": "Sparbankens hus",
+      "person": "Liljedahl",
+      "place": "Sparbankshuset på Bankgatan",
       "relation": "ran",
       "endYear": 1958
     },
     {
-      "person": "Artur Liljedahl",
+      "person": "Liljedahl",
       "place": "Liljedahls affärshus",
       "relation": "built",
       "startYear": 1958,
@@ -260,47 +280,38 @@
     },
     {
       "person": "Ragnvald Thors",
-      "place": "Herlers bokhandel",
-      "relation": "ran",
-      "startYear": 1964
+      "place": "Sparbankshuset på Bankgatan",
+      "relation": "ran"
+    },
+    {
+      "person": "Ragnvald Thors",
+      "place": "Liljedahls affärshus",
+      "relation": "ran"
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Sparbankens hus"
+        "Sparbankshuset på Bankgatan",
+        "Bankgatan"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Sparbankens hus"
-      ]
-    },
-    {
-      "image": 3,
-      "places": [
-        "Sparbankens hus"
+        "Sparbankshuset på Bankgatan"
       ]
     },
     {
       "image": 4,
       "places": [
-        "Sparbankens hus"
+        "Sparbankshuset på Bankgatan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "ff7237ca58f624e4a03d91b19442edd763354f5683e6ab51da3283b9259fe17a",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:46:59.145Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

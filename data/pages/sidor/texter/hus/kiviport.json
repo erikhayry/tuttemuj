@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kiviport.htm",
   "title": "Heikelska gårdens port vintern 1953–54",
-  "summary": "Jorma Metsos bild från vintern 1953–54 vid Heikelska gårdens port, och minnet av ingenjören från Joupers som ordnade hans första sommarjobb på gjuteriet 1959.",
+  "summary": "Jorma Metso på skidtur vid Heikelska gårdens port vintern 1953–54. I husets södra ände bodde en ingenjör från Joupers, som ordnade sommarjobb åt Jorma på Joupers gjuteri 1959.",
   "topics": [
     "portar",
-    "barndom",
-    "industri"
+    "barndomsminnen",
+    "vinter"
   ],
   "people": [
     {
@@ -16,7 +16,8 @@
     {
       "name": "Håkan",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Son till ingenjören från Joupers."
     }
   ],
   "places": [
@@ -24,6 +25,11 @@
       "name": "Heikelska gården",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
       "geo": {
         "lat": 63.52168176762176,
         "lng": 22.525897480773796,
@@ -34,29 +40,24 @@
       }
     },
     {
-      "name": "Heikelska gårdens port",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Jouperfabriken",
+      "name": "Joupers gjuteri",
       "kind": "building",
-      "alternateNames": [
-        "Joupers gjuteri"
-      ],
-      "geo": {
-        "lat": 63.51762782406637,
-        "lng": 22.522706368305755,
-        "match": "name",
-        "gazetteerName": "jouperfabriken",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gjuteri"
+        }
+      ]
     },
     {
       "name": "Herlers bokhandel",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ],
       "geo": {
         "lat": 63.5234,
         "lng": 22.5306,
@@ -67,51 +68,13 @@
       }
     }
   ],
-  "events": [
-    {
-      "title": "Jorma på skidtur vid porten",
-      "date": {
-        "year": 1953,
-        "endYear": 1954,
-        "circa": false,
-        "text": "vintern 1953-54"
-      },
-      "people": [],
-      "places": [
-        "Heikelska gårdens port"
-      ]
-    },
-    {
-      "title": "Sommarjobb på Joupers gjuteri",
-      "date": {
-        "year": 1959,
-        "circa": false,
-        "text": "sommaren 59"
-      },
-      "people": [
-        "Jorma Metso"
-      ],
-      "places": [
-        "Jouperfabriken"
-      ]
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
-  "pageType": "story",
+  "pageType": "photo",
   "relations": [
     {
-      "person": "Håkan",
-      "place": "Heikelska gården",
-      "relation": "lived"
-    },
-    {
-      "person": "Håkan",
-      "place": "Herlers bokhandel",
-      "relation": "lived"
-    },
-    {
       "person": "Jorma Metso",
-      "place": "Jouperfabriken",
+      "place": "Joupers gjuteri",
       "relation": "worked",
       "startYear": 1959,
       "endYear": 1959
@@ -121,21 +84,12 @@
     {
       "image": 1,
       "places": [
-        "Heikelska gårdens port",
         "Heikelska gården"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "342d296b822e83c6c9a38f46021fcd5e3c09543026f53663408f62baf31de680",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

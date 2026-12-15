@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kappas.htm",
   "title": "F.d. KAP-PAS",
-  "summary": "Huset på Gustav Adolfsgatan 7 där konfektionsföretaget KAP-PAS sydde regnkappor av plast, och som John Jouper köpte i början av 1950-talet som bostad åt sina anställda. Karl Wenelius minns hur han och Ernst Jouper turades om att skyffla koks i pannan, hur vattnet måste hämtas i tunna och den första privata TV:n i staden.",
+  "summary": "KAP-PAS-huset vid Gustav Adolfsgatan 7 rymde ett konfektionsföretag som sydde regnkappor innan fabrikören John Jouper gjorde om det till bostäder i början av 1950-talet. Karl Wenelius minns livet där, med koksugn, dåligt brunnsvatten och kanske stadens första privata tv.",
   "topics": [
-    "hus",
     "industri",
     "konfektion",
-    "minnen"
+    "bostäder",
+    "minnen",
+    "rivna hus"
   ],
   "people": [
     {
@@ -31,7 +32,9 @@
     {
       "name": "Bruno Lahtinen",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "skräddare"
+      ]
     },
     {
       "name": "John Jouper",
@@ -57,10 +60,17 @@
     {
       "name": "Ragnar Forsström",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "teknisk ledare"
+      ]
     },
     {
       "name": "Torkel Rajander",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Joel Finnström",
       "alternateNames": [],
       "roles": []
     },
@@ -69,7 +79,9 @@
       "alternateNames": [
         "Saga Mårtens"
       ],
-      "roles": []
+      "roles": [
+        "kontorist"
+      ]
     },
     {
       "name": "Katri Lassus",
@@ -102,17 +114,20 @@
       "name": "KAP-PAS",
       "kind": "building",
       "alternateNames": [
-        "Kappas",
-        "KAP-PAS-huset"
+        "Kap-Pas-huset",
+        "Kappas"
       ],
       "address": "Gustav Adolfsgatan 7",
-      "description": "På församlingshemmets nuvarande gårdsplan; revs i början av 1980-talet.",
+      "description": "Hus på församlingshemmets nuvarande gårdsplan, rivet troligen i början av 1980-talet.",
       "uses": [
+        {
+          "use": "skrädderi"
+        },
         {
           "use": "konfektionsfabrik"
         },
         {
-          "use": "hyreshus"
+          "use": "bostad"
         }
       ],
       "geo": {
@@ -121,6 +136,19 @@
         "match": "address",
         "gazetteerName": "gustav adolfsgatan 7",
         "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
         "source": "nkby-2018"
       }
     },
@@ -139,7 +167,7 @@
     },
     {
       "name": "Vattentornet",
-      "kind": "building",
+      "kind": "landmark",
       "alternateNames": [],
       "geo": {
         "lat": 63.524336,
@@ -151,9 +179,36 @@
       }
     },
     {
-      "name": "Jouperfabriken",
+      "name": "Torkel Rajanders hus",
       "kind": "building",
+      "alternateNames": [
+        "Joel Finnströms hus"
+      ]
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
       "alternateNames": [],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Joupers",
+      "kind": "building",
+      "alternateNames": [
+        "Jouperfabriken"
+      ],
+      "uses": [
+        {
+          "use": "fabrik"
+        }
+      ],
       "geo": {
         "lat": 63.51762782406637,
         "lng": 22.522706368305755,
@@ -162,34 +217,17 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Joel Finnströms hus",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Torkel Rajanders hus vid Bankgatan."
     }
   ],
   "events": [
     {
-      "title": "KAP-PAS inleder verksamheten",
-      "date": {
-        "year": 1945,
-        "circa": true,
-        "text": "i slutet på 1940-talet (?)"
-      },
-      "people": [],
-      "places": [
-        "KAP-PAS"
-      ]
-    },
-    {
-      "title": "John Jouper köper huset och bygger om det till bostäder",
+      "title": "Jouper köper KAP-PAS-huset",
       "date": {
         "year": 1950,
-        "circa": true,
+        "circa": false,
         "text": "I början av 1950-talet"
       },
+      "description": "I början av 1950-talet köpte fabrikören John Jouper KAP-PAS-huset vid Gustav Adolfsgatan och gjorde om båda våningarna till bostäder.",
       "people": [
         "John Jouper"
       ],
@@ -198,56 +236,25 @@
       ]
     },
     {
-      "title": "Fordringsägarna tar över Joupers fabriker",
+      "title": "Oy Jouper Ab går på obestånd",
       "date": {
         "year": 1960,
         "month": 4,
         "circa": false,
-        "text": "april 1960"
+        "text": "i april 1960"
       },
+      "description": "I april 1960 tog fordringsägarna över Joupers fabriker, och Ernst Jouper flyttade genast till Sverige.",
       "people": [
         "Ernst Jouper"
       ],
       "places": [
-        "Jouperfabriken"
-      ]
-    },
-    {
-      "title": "Huset rivs",
-      "date": {
-        "year": 1980,
-        "circa": true,
-        "text": "i början på 1980-talet (?)"
-      },
-      "people": [],
-      "places": [
-        "KAP-PAS"
+        "Joupers"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "story",
   "relations": [
-    {
-      "person": "Barbro Hjort",
-      "place": "KAP-PAS",
-      "relation": "lived"
-    },
-    {
-      "person": "Karl Wenelius",
-      "place": "KAP-PAS",
-      "relation": "lived"
-    },
-    {
-      "person": "Karl Wenelius",
-      "place": "Joel Finnströms hus",
-      "relation": "lived"
-    },
-    {
-      "person": "Karl Wenelius",
-      "place": "Jouperfabriken",
-      "relation": "worked"
-    },
     {
       "person": "Bruno Lahtinen",
       "place": "KAP-PAS",
@@ -259,19 +266,14 @@
       "relation": "owned"
     },
     {
-      "person": "John Jouper",
-      "place": "Jouperfabriken",
-      "relation": "owned"
-    },
-    {
       "person": "Lars Ingman",
       "place": "KAP-PAS",
       "relation": "lived"
     },
     {
-      "person": "Lars Ingman",
-      "place": "Jouperfabriken",
-      "relation": "worked"
+      "person": "Karl Wenelius",
+      "place": "KAP-PAS",
+      "relation": "lived"
     },
     {
       "person": "Ernst Jouper",
@@ -280,30 +282,34 @@
       "endYear": 1960
     },
     {
-      "person": "Ernst Jouper",
-      "place": "Jouperfabriken",
-      "relation": "ran",
-      "endYear": 1960
-    },
-    {
       "person": "Ragnar Forsström",
       "place": "KAP-PAS",
       "relation": "lived"
     },
     {
-      "person": "Ragnar Forsström",
-      "place": "Jouperfabriken",
+      "person": "Barbro Hjort",
+      "place": "KAP-PAS",
+      "relation": "lived"
+    },
+    {
+      "person": "Karl Wenelius",
+      "place": "Torkel Rajanders hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Karl Wenelius",
+      "place": "Joupers",
       "relation": "worked"
     },
     {
       "person": "Saga Höglund",
-      "place": "Jouperfabriken",
+      "place": "Joupers",
       "relation": "worked"
     },
     {
-      "person": "Torkel Rajander",
-      "place": "Joel Finnströms hus",
-      "relation": "owned"
+      "person": "Ragnar Forsström",
+      "place": "Joupers",
+      "relation": "worked"
     }
   ],
   "images": [
@@ -311,21 +317,13 @@
       "image": 1,
       "places": [
         "KAP-PAS",
-        "Församlingshemmet",
+        "Gustav Adolfsgatan",
         "Vattentornet"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "45590757e710ca22a9507ed38f016e001fc2b1bd6731c72504a2583a77b66f65",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

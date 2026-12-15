@@ -1,27 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/maenpaas_sag.html",
   "title": "Mäenpääs såg 1957",
-  "summary": "Mäenpääs lilla såg intill gamla stationshuset på 1950-talet, och Leif Söderlunds barndomsminnen från sågspånshögarna och brädstaplarna där barnen gömde sig och retades med frihemmets gamla, samlade videbark åt karderiet och jagade flygblad från dubbeldäckare.",
+  "summary": "Ett foto från 1957 vid Kyrkogatan visar Mäenpääs lilla sågverk bredvid gamla stationshuset. Leif Söderlund minns brädstaplarna och sågspånshögen som lekplats, videbarken till karderiet och flygblad som släpptes över stan.",
   "topics": [
     "såg",
-    "barndom",
-    "lek",
-    "minnen"
+    "industri",
+    "barndomsminnen",
+    "1950-talet"
   ],
   "people": [
     {
       "name": "Mäenpää",
       "alternateNames": [],
-      "roles": [],
-      "description": "Ägde sågen."
+      "roles": [
+        "sågägare"
+      ]
     },
     {
-      "name": "Holger Haglund",
+      "name": "Leif Söderlund",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Leif Söderlund",
+      "name": "Holger Haglund",
       "alternateNames": [],
       "roles": []
     }
@@ -30,8 +31,10 @@
     {
       "name": "Mäenpääs såg",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Litet sågverk granne till gamla stationshuset och karderiet, upp mot Frihemmet.",
+      "alternateNames": [
+        "Westerlunds såg"
+      ],
+      "description": "Litet sågverk öster om gamla stationshuset, granne till karderiet.",
       "uses": [
         {
           "use": "sågverk"
@@ -39,21 +42,61 @@
       ]
     },
     {
-      "name": "Gamla stationshuset",
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stationshuset",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "På tomten finns nu barnträdgården.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "barnträdgård"
+        }
+      ],
+      "geo": {
+        "lat": 63.5264,
+        "lng": 22.5446,
+        "match": "name",
+        "gazetteerName": "nykarleby järnvägsstation",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Lokstallet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggdes om till brandstation 1959.",
       "uses": [
         {
-          "use": "lokstall"
-        },
-        {
-          "use": "brandstation"
+          "use": "brandstation",
+          "startYear": 1959
         }
       ]
     },
@@ -66,50 +109,21 @@
       "name": "Frihemmet",
       "kind": "building",
       "alternateNames": []
-    },
-    {
-      "name": "Westerlunds såg",
-      "kind": "building",
-      "alternateNames": []
     }
   ],
-  "events": [
-    {
-      "title": "Fotografi av sågen",
-      "date": {
-        "year": 1957,
-        "circa": false,
-        "text": "1957"
-      },
-      "people": [],
-      "places": [
-        "Mäenpääs såg"
-      ]
-    },
-    {
-      "title": "Lokstallet byggs om till brandstation",
-      "date": {
-        "year": 1959,
-        "circa": false,
-        "text": "två år senare"
-      },
-      "people": [],
-      "places": [
-        "Lokstallet"
-      ]
-    }
-  ],
+  "events": [],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Småungarna leker i Mäenpääs sågspånshögar och kryper in i brädstaplarnas håligheter för att ropa retsamheter åt de gamla på Frihemmet. Om våren samlar de videbark åt karderiet för några slantar, och när små dubbeldäckare flyger över staden och kastar flygblad blir det en vild jakt.",
-    "reason": "Lekfulla barndomsminnen med farliga lekplatser och överraskande inslag ger flera scener.",
+    "pitch": "Ungarna i gamla stationshuset kryper in i sågens brädstaplar och ropar retfulla tillrop åt Frihemmets tanter och gubbar. Om våren samlar de videbark åt karderiet, och när dubbeldäckade plan släpper flygblad över stan springer alla efter lapparna.",
+    "reason": "Livfulla barndomsminnen med lek, bus och en dramatisk himmel full av flygblad.",
     "characters": [
       "Leif Söderlund"
     ],
     "places": [
       "Mäenpääs såg",
-      "Frihemmet",
-      "Karderiet"
+      "Stationshuset",
+      "Karderiet",
+      "Frihemmet"
     ]
   },
   "pageType": "story",
@@ -121,12 +135,12 @@
     },
     {
       "person": "Mäenpää",
-      "place": "Westerlunds såg",
+      "place": "Mäenpääs såg",
       "relation": "built"
     },
     {
       "person": "Leif Söderlund",
-      "place": "Gamla stationshuset",
+      "place": "Stationshuset",
       "relation": "lived"
     }
   ],
@@ -134,23 +148,16 @@
     {
       "image": 1,
       "places": [
-        "Gamla stationshuset",
+        "Kyrkogatan",
+        "Stationshuset",
         "Lokstallet",
         "Mäenpääs såg"
       ],
       "year": 1957
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "46237c74b2790cba6dd299ac06eda0bd57da87811ffd5482a448a35c95d42542",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

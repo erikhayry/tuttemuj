@@ -1,50 +1,33 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1943sp.html",
   "title": "Stadsplan 1943",
-  "summary": "Stadsplanen över Nykarleby i kartboken SUOMI-Finland, tryckt 1943 mitt under fortsättningskriget. Mats Blomqvist pekar på kartans fadäser: den smalspåriga järnvägen som försvunnit långt tidigare är kvar, medan kraftverket saknas.",
+  "summary": "Stadsplan över Nykarleby ur kartboken SUOMI-Finland, tryckt 1943 under fortsättningskriget. Mats Blomqvist påpekar att kartan fortfarande visar den smalspåriga järnvägen, som försvunnit många år tidigare.",
   "topics": [
+    "kartor",
     "stadsplan",
-    "järnvägen",
-    "fortsättningskriget",
-    "1940-talet"
+    "järnväg",
+    "fortsättningskriget"
   ],
   "people": [
     {
       "name": "Mats Blomqvist",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll och kommenterade kartan."
+      "roles": [
+        "bidragsgivare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Hotellet",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Posten",
-      "kind": "building",
+      "name": "Nykarleby",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
-        "lat": 63.52378507413313,
-        "lng": 22.528341672141377,
+        "lat": 63.5217598,
+        "lng": 22.5303558,
         "match": "name",
-        "gazetteerName": "posten",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Apoteket",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5241233,
-        "lng": 22.5285013,
-        "match": "name",
-        "gazetteerName": "apoteket",
-        "gazetteerKind": "building",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
         "source": "manual"
       }
     },
@@ -57,39 +40,9 @@
       "name": "Kuddnäsvägen",
       "kind": "street",
       "alternateNames": []
-    },
-    {
-      "name": "Den smalspåriga järnvägen",
-      "kind": "other",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52536667468017,
-        "lng": 22.54687224014678,
-        "match": "name",
-        "gazetteerName": "nykarleby järnväg",
-        "gazetteerKind": "other",
-        "source": "manual"
-      }
     }
   ],
-  "events": [
-    {
-      "title": "Kartboken SUOMI-Finland trycks",
-      "date": {
-        "year": 1943,
-        "circa": false,
-        "text": "tryckt 1943"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Staden får normalspårig järnväg",
-      "description": "Drygt sex år efter att kartboken trycktes 1943 (årtal anges inte).",
-      "people": [],
-      "places": []
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "map",
   "relations": [],
@@ -97,26 +50,13 @@
     {
       "image": 1,
       "places": [
-        "Hotellet",
-        "Posten",
-        "Apoteket",
-        "Esplanadgatan",
-        "Kuddnäsvägen",
-        "Den smalspåriga järnvägen"
+        "Nykarleby"
       ],
       "year": 1943
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "333c823cdc7468bf9a0f14c3fe453504bb86d9f81afa9e3b0f5b15eb5da6c106",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

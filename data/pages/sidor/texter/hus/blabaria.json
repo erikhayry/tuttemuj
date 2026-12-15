@@ -1,19 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/blabaria.htm",
   "title": "Blåbäri Aina av Gösta Fagerholm",
-  "summary": "Gösta Fagerholm minns grannen Aina Jakobsson, Blåbäri-Aina, som bodde i en stuga på tio kvadratmeter vid Karleborgsgatan och sålde bär, blommor och grönsaker från dragkärran på torget. Som barn hade hon varit det sista barnet som auktionerades ut i Nykarleby, och när folkpensionen kom på 1950-talet grät hon av glädje.",
+  "summary": "Gösta Fagerholm minns Blåbäri-Aina, Aina Jakobsson, som bodde i en pytteliten stuga på Karleborgsgatan 34 och drog sina grönsaker, blommor och bär till torget. Hon var det sista barnet som såldes på barnauktion i Nykarleby, och när folkpensionen kom grät hon av glädje.",
   "topics": [
-    "minnen",
+    "barnauktion",
     "fattigdom",
+    "torghandel",
     "källbacken",
-    "barnauktion"
+    "folkpension"
   ],
   "people": [
     {
       "name": "Aina Jakobsson",
       "alternateNames": [
         "Blåbäri-Aina",
-        "Blåbäri Aina"
+        "Båbäri Aina"
       ],
       "birthYear": 1883,
       "deathYear": 1961,
@@ -22,12 +23,15 @@
     {
       "name": "Gösta Fagerholm",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     },
     {
       "name": "Lovisa Söderlund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Erik Sund",
       "alternateNames": [],
       "roles": []
     },
@@ -52,25 +56,6 @@
       "roles": [
         "författare"
       ]
-    },
-    {
-      "name": "Anita Wikman",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
-    },
-    {
-      "name": "Erik Sund",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
@@ -79,7 +64,7 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Karleborgsgatan 34",
-      "description": "Ca 10–11 m² stor; ritningen godkändes 1879.",
+      "description": "Omkring 10–11 m² stor.",
       "geo": {
         "lat": 63.5254237,
         "lng": 22.5364653,
@@ -88,74 +73,6 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Langraden",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Ragnörsforsen",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Ragnöforsen"
-      ],
-      "geo": {
-        "lat": 63.5358546,
-        "lng": 22.5325748,
-        "match": "name",
-        "gazetteerName": "ragnörsforsen",
-        "gazetteerKind": "waterbody",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Torget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Högbacka hemman",
-      "kind": "farm",
-      "alternateNames": [
-        "Högbacka"
-      ],
-      "geo": {
-        "lat": 63.5329078,
-        "lng": 22.5301899,
-        "match": "name",
-        "gazetteerName": "högbacka hemman",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Juthas",
-      "kind": "other",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Norra tull",
-      "kind": "district",
-      "alternateNames": [
-        "Norra Tullen"
-      ]
     },
     {
       "name": "Karleborgsgatan",
@@ -171,6 +88,47 @@
       }
     },
     {
+      "name": "Langraden",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Ragnöforsen",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Högbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5329078,
+        "lng": 22.5301899,
+        "match": "name",
+        "gazetteerName": "högbacka hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Ahlströms uthus",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
       "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
@@ -182,16 +140,40 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Juthas",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra Tullen",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Gården Nr 91",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Ritningen för stugan godkänns",
+      "title": "Ritning för stugan godkänns",
       "date": {
         "year": 1879,
         "circa": false,
         "text": "1879"
       },
+      "description": "Ritningen för stugan på Karleborgsgatan 34 godkändes för Lovisa Söderlund.",
       "people": [
         "Lovisa Söderlund"
       ],
@@ -200,14 +182,15 @@
       ]
     },
     {
-      "title": "Aina Jakobsson föds på Juthas",
+      "title": "Aina Jakobsson föds",
       "date": {
         "year": 1883,
         "month": 7,
         "day": 1,
         "circa": false,
-        "text": "1.7.1883"
+        "text": "född på Juthas 1.7.1883"
       },
+      "description": "Aina Jakobsson, senare kallad Blåbäri-Aina, föddes på Juthas.",
       "people": [
         "Aina Jakobsson"
       ],
@@ -216,42 +199,30 @@
       ]
     },
     {
-      "title": "Aina far till Viborg",
+      "title": "Nykarleby 300 år",
       "date": {
-        "year": 1899,
-        "month": 10,
-        "day": 30,
+        "year": 1920,
+        "month": 9,
+        "day": 7,
         "circa": false,
-        "text": "30.10.1899"
+        "text": "300 årsdagen av Nyk:by den 7/9=20"
       },
+      "description": "Aina Jakobsson fotograferades vid firandet av Nykarlebys 300-årsdag.",
       "people": [
         "Aina Jakobsson"
       ],
       "places": []
     },
     {
-      "title": "Aina kommer tillbaka från Vasa",
-      "date": {
-        "year": 1915,
-        "month": 4,
-        "day": 10,
-        "circa": false,
-        "text": "10.4.1915"
-      },
-      "people": [
-        "Aina Jakobsson"
-      ],
-      "places": []
-    },
-    {
-      "title": "Aina dör",
+      "title": "Blåbäri-Aina dör",
       "date": {
         "year": 1961,
         "month": 12,
         "day": 13,
         "circa": false,
-        "text": "13.12.1961"
+        "text": "Hon dör 13.12.1961"
       },
+      "description": "Aina Jakobsson, känd som Blåbäri-Aina, dog.",
       "people": [
         "Aina Jakobsson"
       ],
@@ -260,8 +231,8 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Aina, det sista barnet som auktionerades ut i Nykarleby, lever i en stuga på tio kvadratmeter och drar varje morgon sin kärra med bär och blommor till torget. Grannpojken sparkar en fotboll genom hennes drivbänk och får be om förlåtelse – och när folkpensionen till slut kommer gråter hon av glädje.",
-    "reason": "En stark huvudperson med ett hårt öde, värme, humor och ett rörande slut.",
+    "pitch": "Som barn auktioneras Aina bort till lägstbjudande fosterföräldrar. Som gammal bor hon i en tio kvadratmeter stor stuga, drar sin kärra med bär och blommor till torget och skäller på pojkarna vars fotboll krossar drivbänkarna, och den dag folkpensionen kommer gråter hon av glädje.",
+    "reason": "Ett helt livsöde med orättvisa, envishet och en rörande vändpunkt ryms i några starka scener.",
     "characters": [
       "Aina Jakobsson",
       "Gösta Fagerholm"
@@ -287,32 +258,29 @@
     {
       "person": "Aina Jakobsson",
       "place": "Juthas",
-      "relation": "born",
-      "startYear": 1883,
-      "endYear": 1883
+      "relation": "born"
     },
     {
       "person": "Aina Jakobsson",
-      "place": "Juthas",
-      "relation": "lived",
-      "startYear": 1915,
-      "endYear": 1915
-    },
-    {
-      "person": "Aina Jakobsson",
-      "place": "Norra tull",
-      "relation": "lived",
-      "startYear": 1915
-    },
-    {
-      "person": "Aina Jakobsson",
-      "place": "Högbacka hemman",
+      "place": "Högbacka",
       "relation": "worked"
+    },
+    {
+      "person": "Aina Jakobsson",
+      "place": "Gården Nr 91",
+      "relation": "lived",
+      "startYear": 1928,
+      "endYear": 1928
     },
     {
       "person": "Gösta Fagerholm",
       "place": "Langraden",
       "relation": "lived"
+    },
+    {
+      "person": "Erik Sund",
+      "place": "Blåbäri-Ainas stuga",
+      "relation": "owned"
     }
   ],
   "images": [
@@ -320,7 +288,6 @@
       "image": 1,
       "places": [
         "Blåbäri-Ainas stuga",
-        "Karleborgsgatan",
         "Langraden"
       ]
     },
@@ -328,7 +295,8 @@
       "image": 2,
       "places": [
         "Blåbäri-Ainas stuga",
-        "Karleborgsgatan"
+        "Karleborgsgatan",
+        "Ahlströms uthus"
       ]
     },
     {
@@ -342,16 +310,8 @@
       "year": 1928
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "f8330a94d91b2061a317cc32028a5c9a08fea8118f1562e7b6508605053ce817",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

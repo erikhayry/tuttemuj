@@ -1,17 +1,98 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1972grundkarta.html",
-  "title": "Grundkarta 1972 över Nykarleby",
-  "summary": "En grundkarta från 1972 som visar Nykarleby stads utbredning före kommunsammanslagningen 1975. Sidan listar också stadens områden i skärgården.",
+  "title": "Grundkarta 1972 – Nykarleby och Nykarleby landskommun",
+  "summary": "Lantmäteriets grundkartor från 1972, sammanställda för att visa Nykarleby stad och landskommun före kommunsammanslagningen 1975. Sidan visar också stadens samfällda områden i skärgården och nämner fiskare som höll till på holmarna.",
   "topics": [
-    "karta",
-    "1972",
-    "skärgården",
-    "kommunsammanslagning"
+    "kartor",
+    "grundkarta",
+    "kommunsammanslagning",
+    "skärgård",
+    "samfällighet",
+    "fiske"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Susanne Liljeström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mats Östman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Jarl Blomqvist",
+      "alternateNames": [],
+      "roles": [
+        "fiskare"
+      ]
+    },
+    {
+      "name": "Olof Mårtens",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Erik Boman",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Djupstens skatan",
+      "kind": "island",
+      "alternateNames": [
+        "Djupsten"
+      ],
+      "geo": {
+        "lat": 63.5677881,
+        "lng": 22.4825295,
+        "match": "name",
+        "gazetteerName": "djupsten",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Frillholmen",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Krankborg",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Kubban",
       "kind": "island",
       "alternateNames": []
     },
@@ -34,59 +115,117 @@
       }
     },
     {
-      "name": "Krankborg",
-      "kind": "island",
-      "alternateNames": []
-    },
-    {
-      "name": "Kubban",
-      "kind": "island",
-      "alternateNames": []
-    },
-    {
       "name": "Glasmästaren",
       "kind": "island",
       "alternateNames": []
     },
     {
-      "name": "Djupstens skatan",
+      "name": "Laxören",
       "kind": "island",
-      "alternateNames": []
-    }
-  ],
-  "events": [],
-  "comicCandidate": null,
-  "pageType": "map",
-  "relations": [],
-  "images": [
-    {
-      "image": 1,
-      "places": [],
-      "year": 1972
+      "alternateNames": [],
+      "description": "På Frösöns nordvästra udde."
     },
     {
-      "image": 3,
+      "name": "Frösön",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Kyrkoby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "name",
+        "gazetteerName": "kyrkoby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Forsby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.49979843502178,
+        "lng": 22.54475819706958,
+        "match": "name",
+        "gazetteerName": "forsby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": "Grundkartorna trycks",
+      "date": {
+        "year": 1972,
+        "circa": false,
+        "text": "år 1972"
+      },
+      "description": "Lantmäteristyrelsens grundkartor över Nykarlebytrakten trycktes i Helsingfors 1972.",
+      "people": [],
       "places": [
-        "Djupstens skatan",
-        "Frillholmen",
-        "Krankborg",
-        "Kubban",
-        "Granskär",
-        "Tornskär",
-        "Glasmästaren"
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Kommunsammanslagningen",
+      "date": {
+        "year": 1975,
+        "circa": false,
+        "text": "1975"
+      },
+      "description": "Nykarleby stad och landskommun slogs samman 1975.",
+      "people": [],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Nyskifte i skärgården",
+      "date": {
+        "year": 1951,
+        "endYear": 1991,
+        "circa": false,
+        "text": "begärdes 1951 och avslutades 1991"
+      },
+      "description": "Nyskiftet som gav Nykarleby stad mer mark i skärgården begärdes 1951 och avslutades 1991.",
+      "people": [],
+      "places": [
+        "Nykarleby"
       ]
     }
   ],
-  "enrichments": [
+  "comicCandidate": null,
+  "pageType": "map",
+  "relations": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
+      "person": "Jarl Blomqvist",
+      "place": "Krankborg",
+      "relation": "worked"
+    },
+    {
+      "person": "Jarl Blomqvist",
+      "place": "Laxören",
+      "relation": "worked"
+    },
+    {
+      "person": "Olof Mårtens",
+      "place": "Kubban",
+      "relation": "worked"
+    },
+    {
+      "person": "Erik Boman",
+      "place": "Tornskär",
+      "relation": "worked"
     }
   ],
+  "images": [],
   "contentHash": "389a29c8979a94f8456d65f2b16abd245499ec358c5113f720f1583562d95c13",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

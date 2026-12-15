@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1900ra-4.htm",
-  "title": "Nystaden och älven, början av 1900-talet",
-  "summary": "Detalj av en stadsplan från början av 1900-talet över Nystaden längs älven, med Arbetaregatan, Badhusstigen, Jutasvägen och Döbelns gränd, Strandliden och kyrkan.",
+  "title": "Nystaden och älven",
+  "summary": "Utsnitt av en anonym stadsplan från början av 1900-talet över Nystaden vid älven, med Arbetaregatan, Bergstigen, Badhusstigen, Jutasvägen, Döbelns gränd, Strandliden och kyrkan.",
   "topics": [
-    "stadsplan",
-    "älven",
-    "gatunamn",
-    "1900-talet"
+    "kartor",
+    "gator",
+    "älven"
   ],
   "people": [],
   "places": [
@@ -21,24 +20,6 @@
         "gazetteerName": "nystaden",
         "gazetteerKind": "district",
         "source": "manual"
-      }
-    },
-    {
-      "name": "Strandliden",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Kyrkan",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
       }
     },
     {
@@ -81,9 +62,19 @@
       }
     },
     {
-      "name": "Jutasvägen",
+      "name": "Juthasvägen",
       "kind": "street",
-      "alternateNames": []
+      "alternateNames": [
+        "Jutasvägen"
+      ],
+      "geo": {
+        "lat": 63.5058416,
+        "lng": 22.5287879,
+        "match": "name",
+        "gazetteerName": "juthasvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Östra Vattugränd",
@@ -102,6 +93,24 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
+    },
+    {
+      "name": "Strandliden",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [],
@@ -113,27 +122,13 @@
       "image": 1,
       "places": [
         "Nystaden",
-        "Strandliden",
         "Kyrkan",
-        "Arbetaregatan",
-        "Bergstigen",
-        "Badhusstigen",
-        "Jutasvägen",
-        "Östra Vattugränd",
-        "Döbelns gränd"
+        "Strandliden"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "e2de7eeddeecd3a5bd17f90ebe466ea1dd7b0b85732be9d04be42c67cbb2d894",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

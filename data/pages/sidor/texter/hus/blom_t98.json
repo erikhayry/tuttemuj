@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/blom_t98.html",
   "title": "Gården 98",
-  "summary": "Den förfallande gården på tomt 98 vid Grev Tottgatan, ropad in av en sjöman 1858 och obebodd i flera decennier innan den såldes 2025, med en gammal emaljskylt för GREF TOTTGATAN. Sidan försöker också reda ut var stadens första bibliotek och Fattigsmåbarnsskolan låg.",
+  "summary": "Gården på tomt 98 vid Grev Tottgatan, fotograferad i juli 2025 efter flera decennier utan invånare och med rasat innertak. Texten listar ägarna sedan 1858 och försöker reda ut i vilken gård Fattigsmåbarnsskolan och det första biblioteket fanns.",
   "topics": [
-    "hus",
     "ägarlängd",
     "skola",
-    "bibliotek"
+    "bibliotek",
+    "förfall",
+    "källbacken"
   ],
   "people": [
     {
@@ -44,12 +45,12 @@
       "roles": []
     },
     {
-      "name": "Gösta Fagerholm",
+      "name": "Stefan Fors",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Stefan Fors",
+      "name": "Gösta Fagerholm",
       "alternateNames": [],
       "roles": []
     },
@@ -66,18 +67,6 @@
       "roles": [
         "styrmansänka"
       ]
-    },
-    {
-      "name": "G. Hedström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
     }
   ],
   "places": [
@@ -85,55 +74,9 @@
       "name": "Gården 98",
       "kind": "building",
       "alternateNames": [
-        "Tomt 98",
-        "Bloms"
-      ],
-      "description": "I sydöstra hörnet av korsningen Gustav Adolfsgatan–Grev Tottgatan."
-    },
-    {
-      "name": "Fattigsmåbarnsskolan",
-      "kind": "building",
-      "alternateNames": [
-        "Backlunds skola"
-      ],
-      "uses": [
-        {
-          "use": "skola",
-          "startYear": 1859
-        }
+        "Bloms",
+        "Tomt 98"
       ]
-    },
-    {
-      "name": "Gyllenbergska gården",
-      "kind": "building",
-      "alternateNames": [
-        "Gård nr 101"
-      ],
-      "uses": [
-        {
-          "use": "skola",
-          "startYear": 1860,
-          "endYear": 1871
-        }
-      ]
-    },
-    {
-      "name": "Gård nr 53",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Stadsbiblioteket",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.523042627586705,
-        "lng": 22.53046318427079,
-        "match": "name",
-        "gazetteerName": "stadsbiblioteket",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     },
     {
       "name": "Grev Tottgatan",
@@ -149,11 +92,78 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gården 94",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Gården nr 101",
+      "kind": "building",
+      "alternateNames": [
+        "Gyllenbergska gården"
+      ],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1860,
+          "endYear": 1871
+        }
+      ]
+    },
+    {
+      "name": "Gården nr 53",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Fattigsmåbarnsskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Backlunds skola"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Fredrik Flén ropar in tomten",
+      "title": "Tomt 98 ropas in",
       "date": {
         "year": 1858,
         "month": 7,
@@ -161,6 +171,7 @@
         "circa": false,
         "text": "den 28 juli 1858"
       },
+      "description": "Sjömannen Fredrik Flén ropade in tomt 98 vid Grev Tottgatan på auktion för 23 rubel.",
       "people": [
         "Fredrik Flén"
       ],
@@ -169,39 +180,31 @@
       ]
     },
     {
-      "title": "Fattigsmåbarnsskolan börjar undervisa",
+      "title": "Fattigsmåbarnsskolan i Brunbergs gård",
       "date": {
-        "year": 1859,
+        "year": 1860,
+        "endYear": 1871,
         "circa": false,
-        "text": "redan 1859"
+        "text": "från 1860 t.o.m. vårterminen 1871"
       },
-      "people": [],
-      "places": [
-        "Fattigsmåbarnsskolan"
-      ]
-    },
-    {
-      "title": "Karl och Marta Blom köper gården",
-      "date": {
-        "year": 1970,
-        "circa": true,
-        "text": "kring 1970"
-      },
+      "description": "Fattigsmåbarnsskolan hyrde lokal hos skepparänkan Caisa Brunberg i gård nr 101 på Källbacken.",
       "people": [
-        "Karl Blom",
-        "Marta Blom"
+        "Caisa Brunberg"
       ],
       "places": [
-        "Gården 98"
+        "Fattigsmåbarnsskolan",
+        "Gården nr 101",
+        "Källbacken"
       ]
     },
     {
-      "title": "Gården säljs efter flera decennier obebodd",
+      "title": "Gården 98 säljs",
       "date": {
         "year": 2025,
         "circa": false,
         "text": "2025"
       },
+      "description": "Arvingarna efter Karl och Marta Blom sålde gården på tomt 98 efter att den stått obebodd i flera decennier.",
       "people": [],
       "places": [
         "Gården 98"
@@ -238,21 +241,23 @@
     {
       "person": "Karl Blom",
       "place": "Gården 98",
-      "relation": "owned"
+      "relation": "owned",
+      "startYear": 1970
     },
     {
       "person": "Marta Blom",
       "place": "Gården 98",
-      "relation": "owned"
+      "relation": "owned",
+      "startYear": 1970
     },
     {
       "person": "Caisa Brunberg",
-      "place": "Gyllenbergska gården",
+      "place": "Gården nr 101",
       "relation": "owned"
     },
     {
       "person": "Maria Brunberg",
-      "place": "Gård nr 53",
+      "place": "Gården nr 53",
       "relation": "lived"
     }
   ],
@@ -266,16 +271,8 @@
       "year": 2025
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "5e0801401f919b1b7234b1868d06257a504ab14d5dce965d1de6b9a3533e2f45",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

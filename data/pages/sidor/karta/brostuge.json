@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/brostuge.htm",
   "title": "Brostugan – The Bridge Cottage",
-  "summary": "Engelsk bildtext om Brostugan, brovaktarens bostad som byggdes samtidigt med en ny bro 1817. Brovaktaren tog upp broavgift av alla som inte bodde i staden; i dag är stugan ett sommarkafé känt för Gunnar Clements väggmålningar från 1941.",
+  "summary": "Brostugan byggdes 1817 samtidigt med en ny bro över älven och var bevakarens bostad, där brovakten tog ut avgift av alla som inte bodde i staden. I dag ägs den av staden, rymmer ett sommarkafé och är känd för Gunnar Clements väggmålningar från 1941.",
   "topics": [
-    "broar",
+    "brostugan",
+    "broavgift",
     "kafé",
-    "konst",
-    "byggnader"
+    "väggmålningar"
   ],
   "people": [
     {
@@ -14,8 +14,7 @@
       "alternateNames": [],
       "roles": [
         "konstnär"
-      ],
-      "description": "Målade väggmålningarna i Brostugan 1941."
+      ]
     }
   ],
   "places": [
@@ -23,13 +22,12 @@
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Brovaktarens bostad; i dag sommarkafé i stadens ägo, känt för sina väggmålningar.",
       "uses": [
         {
           "use": "brovaktarbostad"
         },
         {
-          "use": "sommarcafé"
+          "use": "kafé"
         }
       ],
       "geo": {
@@ -42,10 +40,10 @@
       }
     },
     {
-      "name": "Bron över älven",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Ny bro byggd 1817.",
+      "description": "Bron över älven, byggd ny 1817.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -58,25 +56,27 @@
   ],
   "events": [
     {
-      "title": "Brostugan och en ny bro över älven byggs",
+      "title": "Brostugan och ny bro byggs",
       "date": {
         "year": 1817,
         "circa": false,
         "text": "in 1817"
       },
+      "description": "Brostugan byggdes 1817 samtidigt som en ny bro byggdes över älven i Nykarleby.",
       "people": [],
       "places": [
         "Brostugan",
-        "Bron över älven"
+        "Storbron"
       ]
     },
     {
-      "title": "Gunnar Clement målar väggmålningarna i Brostugan",
+      "title": "Väggmålningar i Brostugan",
       "date": {
         "year": 1941,
         "circa": false,
         "text": "in 1941"
       },
+      "description": "Gunnar Clement målade 1941 väggmålningar med motiv ur stadens historia i Brostugan.",
       "people": [
         "Gunnar Clement"
       ],
@@ -87,35 +87,34 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "I Brostugan, byggd vid den nya bron 1817, bodde brovaktaren som skulle ta upp broavgift av alla som inte bodde i staden innan de fick gå över.",
-    "reason": "En vardaglig men konfliktfylld roll vid stadens port – brovaktaren möter alla som kommer till staden.",
+    "pitch": "Vid bron över älven bor brovakten i Brostugan och kräver avgift av varje främling som vill in i staden. Vem försöker smita förbi utan att betala?",
+    "reason": "En vaktpost vid en bro ger naturliga möten och konflikter.",
     "characters": [],
     "places": [
       "Brostugan",
-      "Bron över älven"
+      "Storbron"
     ]
   },
   "pageType": "photo",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Gunnar Clement",
+      "place": "Brostugan",
+      "relation": "worked",
+      "startYear": 1941,
+      "endYear": 1941
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Brostugan",
-        "Bron över älven"
+        "Brostugan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
   "contentHash": "7f06f81593dff3e9f71b97442813fb3d0437771b240a70c04f89a3d938fc1acc",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:23:05.595Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

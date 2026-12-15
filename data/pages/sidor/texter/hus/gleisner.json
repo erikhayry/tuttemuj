@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/gleisner.htm",
   "title": "Gleisners 1988",
-  "summary": "Gården på Borgaregatan 10 med Gleisners köttaffär och, från 1937, stadens Alko. 1968–69 var den klassrum för samlyceets första gymnasieklass, där eleverna låste ute matteläraren – som klättrade in genom fönstret.",
+  "summary": "Gleisners gård på Borgaregatan 10 i hörnet av Gustav Adolfsgatan, med Gleisners köttaffär och stadens Alko 1937–1962/63. Läsare minns gymnasieklassen som höll till där 1968–69 och lekstugan som följde familjen Gleisner; gården revs runt 1990.",
   "topics": [
-    "hus",
-    "handel",
+    "köttaffär",
     "alko",
     "skola",
-    "rivna hus"
+    "rivning",
+    "lekstuga"
   ],
   "people": [
     {
@@ -27,9 +27,7 @@
     {
       "name": "Hugo Gleisner",
       "alternateNames": [],
-      "roles": [
-        "slaktare"
-      ]
+      "roles": []
     },
     {
       "name": "Göran Gleisner",
@@ -56,7 +54,7 @@
       "name": "Lars Käld",
       "alternateNames": [],
       "roles": [
-        "lärare"
+        "mattelärare"
       ]
     },
     {
@@ -88,40 +86,30 @@
       "name": "Peter Gullback",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Kerstin Åström",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
     }
   ],
   "places": [
     {
-      "name": "Gleisners",
+      "name": "Gleisners gård",
       "kind": "building",
       "alternateNames": [
-        "Alkogården",
-        "Tomt 58"
+        "Tomt nr 58",
+        "Alkogården"
       ],
       "address": "Borgaregatan 10",
-      "description": "Vid korsningen med Gustav Adolfsgatan; riven kring 1990.",
       "uses": [
         {
           "use": "köttaffär"
         },
         {
           "use": "alkoholbutik",
-          "startYear": 1937
+          "startYear": 1937,
+          "endYear": 1963
         },
         {
-          "use": "klassrum",
+          "use": "skola",
           "startYear": 1968,
           "endYear": 1969
-        },
-        {
-          "use": "bostad"
         }
       ],
       "geo": {
@@ -132,64 +120,6 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Gleisners köttaffär",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Alko",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Kisors gård",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "alkoholbutik",
-          "startYear": 1932,
-          "endYear": 1937
-        }
-      ]
-    },
-    {
-      "name": "Holmströms lekstuga",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "lekstuga"
-        }
-      ]
-    },
-    {
-      "name": "Bankgatan 2",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Bankgatan 2",
-      "geo": {
-        "lat": 63.52305989999999,
-        "lng": 22.5271176,
-        "match": "address",
-        "gazetteerName": "bankgatan 2",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Mathesiusgatan 3",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Mathesiusgatan 3"
-    },
-    {
-      "name": "Bangatan 25",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Bangatan 25"
     },
     {
       "name": "Borgaregatan",
@@ -216,11 +146,72 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Kisors gård",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "alkoholbutik",
+          "startYear": 1932,
+          "endYear": 1937
+        }
+      ]
+    },
+    {
+      "name": "Holmströms lekstuga",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Holmströms gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 2",
+      "geo": {
+        "lat": 63.52305989999999,
+        "lng": 22.5271176,
+        "match": "address",
+        "gazetteerName": "bankgatan 2",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Mathesiusgatan 3",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Mathesiusgatan 3"
+    },
+    {
+      "name": "Bangatan 25",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bangatan 25"
+    },
+    {
+      "name": "Frälsningsarmén",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Karl Hammarlund ropar in tomt 58",
+      "title": "Tomt 58 ropas in",
       "date": {
         "year": 1860,
         "month": 4,
@@ -228,125 +219,101 @@
         "circa": false,
         "text": "den 16 april 1860"
       },
+      "description": "Före detta postiljonen Karl Hammarlund ropade in tomt 58 vid Borgaregatan på auktion för 78 rubel.",
       "people": [
         "Karl Hammarlund"
       ],
       "places": [
-        "Gleisners"
+        "Gleisners gård"
       ]
     },
     {
-      "title": "Stadens första Alko öppnar i Kisors gård",
+      "title": "Stadens första Alko öppnar",
       "date": {
         "year": 1932,
         "circa": false,
         "text": "1932"
       },
+      "description": "Nykarlebys första Alko öppnades i Kisors gård.",
       "people": [],
       "places": [
         "Kisors gård"
       ]
     },
     {
-      "title": "Alko flyttar till Gleisners",
+      "title": "Alko flyttar till Gleisners gård",
       "date": {
         "year": 1937,
         "circa": false,
         "text": "År 1937"
       },
+      "description": "Alko flyttade till Gleisners gård på Borgaregatan 10 och stannade där till 1962 eller 1963.",
       "people": [],
       "places": [
-        "Gleisners"
+        "Gleisners gård"
       ]
     },
     {
-      "title": "Alko flyttar till grannhuset",
-      "date": {
-        "year": 1962,
-        "circa": true,
-        "text": "1962 eller 1963"
-      },
-      "people": [],
-      "places": [
-        "Alko"
-      ]
-    },
-    {
-      "title": "Samlyceets klass har klassrum i gården",
+      "title": "Gymnasieklass i Gleisners gård",
       "date": {
         "year": 1968,
+        "endYear": 1969,
         "circa": false,
         "text": "året 68–69"
       },
+      "description": "Samlyceets första gymnasieklass hade sitt klassrum i Gleisners gård, där eleverna en gång låste ut matteläraren som klättrade in genom fönstret.",
       "people": [
         "Alf Renvall",
         "Lars Käld"
       ],
       "places": [
-        "Gleisners"
-      ]
-    },
-    {
-      "title": "Gården rivs",
-      "date": {
-        "year": 1990,
-        "circa": true,
-        "text": "i slutet på 1980- eller början på 1990-talet"
-      },
-      "people": [],
-      "places": [
-        "Gleisners"
+        "Gleisners gård"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Läsåret 1968–69 håller stadens första gymnasieklass till i gamla Alkogården på Borgaregatan. En dag låser eleverna ute den unge matteläraren Lars Käld – som utan vidare klättrar in genom fönstret.",
-    "reason": "En lustig skolscen i ett hus med många liv: köttaffär, Alko och klassrum.",
+    "pitch": "Läsåret 1968–69 har gymnasieklassen sitt klassrum i en gammal gård där Alko nyss legat. Eleverna låser ute den unga mattläraren, men han klättrar helt enkelt in genom fönstret.",
+    "reason": "En kort och rolig skolscen med en tydlig poäng och en ovanlig miljö.",
     "characters": [
       "Lars Käld",
       "Alf Renvall"
     ],
     "places": [
-      "Gleisners"
+      "Gleisners gård"
     ]
   },
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Karl Hammarlund",
-      "place": "Gleisners",
+      "place": "Gleisners gård",
       "relation": "owned",
       "startYear": 1860
     },
     {
       "person": "Hugo Gleisner",
-      "place": "Gleisners köttaffär",
+      "place": "Gleisners gård",
       "relation": "ran"
     },
     {
       "person": "Göran Gleisner",
-      "place": "Gleisners köttaffär",
+      "place": "Gleisners gård",
       "relation": "ran"
     },
     {
       "person": "Göran Gleisner",
-      "place": "Gleisners",
+      "place": "Gleisners gård",
       "relation": "lived"
     },
     {
       "person": "Harriet Gleisner",
-      "place": "Gleisners",
+      "place": "Gleisners gård",
       "relation": "lived"
     },
     {
       "person": "Göran Gleisner",
-      "place": "Bankgatan 2",
-      "relation": "lived"
-    },
-    {
-      "person": "Harriet Gleisner",
-      "place": "Bankgatan 2",
+      "place": "Holmströms gård",
       "relation": "lived"
     },
     {
@@ -355,9 +322,11 @@
       "relation": "lived"
     },
     {
-      "person": "Harriet Gleisner",
-      "place": "Mathesiusgatan 3",
-      "relation": "lived"
+      "person": "Lars Käld",
+      "place": "Gleisners gård",
+      "relation": "worked",
+      "startYear": 1968,
+      "endYear": 1969
     },
     {
       "person": "Johannes Syynimaa",
@@ -369,7 +338,7 @@
     {
       "image": 1,
       "places": [
-        "Gleisners",
+        "Gleisners gård",
         "Borgaregatan",
         "Gustav Adolfsgatan"
       ],
@@ -397,16 +366,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
-    }
-  ],
   "contentHash": "63508851e77e7d077d195c43414271b8e403fa043506ff451ea7c3a5f460599c",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

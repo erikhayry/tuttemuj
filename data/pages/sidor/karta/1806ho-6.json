@@ -1,29 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1806ho-6.htm",
   "title": "Gravgården, detalj ur Holms karta 1806",
-  "summary": "Detalj av Holms karta från 1806 där stadens gamla begravningsplats, anlagd efter ett beslut 1797, syns för första gången. Den låg öster om nuvarande torget där restaurang von Döbeln och Ämbetshuset senare fanns, skild från bebyggelsen av repslagarbanan, kryddgårdar och kålland.",
+  "summary": "Utsnitt av Holms stadskarta från 1806 där stadens gamla begravningsplats, anlagd efter beslut 1797, syns för första gången. Den låg öster om dagens torg där restaurang v. Döbeln och Ämbetshuset senare stod, skild från bebyggelsen av Repslagarbanan och kålland.",
   "topics": [
+    "kartor",
     "begravningsplats",
-    "stadsplan",
     "1700-talet",
     "1800-talet"
   ],
   "people": [
     {
-      "name": "Abrah. H. Holm",
-      "alternateNames": [
-        "Abraham H. Holm",
-        "Holm"
-      ],
-      "roles": [
-        "lantmätare"
-      ]
-    },
-    {
       "name": "Erik Birck",
       "alternateNames": [],
       "roles": [
-        "historiker"
+        "författare"
       ]
     },
     {
@@ -42,7 +32,7 @@
         "Begrafnings plats",
         "Gravgården"
       ],
-      "description": "Ca 52x72 m, öster om nuvarande torget där bl.a. restaurang v. Döbeln och poliskammaren (Ämbetshuset) senare låg.",
+      "description": "Cirka 52 x 72 meter, öster om dagens torg.",
       "uses": [
         {
           "use": "begravningsplats",
@@ -59,10 +49,13 @@
       }
     },
     {
-      "name": "Restaurang von Döbeln",
+      "name": "Restaurang v. Döbeln",
       "kind": "building",
-      "alternateNames": [
-        "restaurang v. Döbeln"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "restaurang"
+        }
       ],
       "geo": {
         "lat": 63.522418769115106,
@@ -77,7 +70,12 @@
       "name": "Ämbetshuset",
       "kind": "building",
       "alternateNames": [
-        "poliskammaren"
+        "Poliskammaren"
+      ],
+      "uses": [
+        {
+          "use": "poliskammare"
+        }
       ],
       "geo": {
         "lat": 63.5221649,
@@ -137,7 +135,7 @@
   ],
   "events": [
     {
-      "title": "Beslut om att anlägga ny begravningsplats",
+      "title": "Beslut om ny begravningsplats",
       "date": {
         "year": 1797,
         "month": 12,
@@ -145,22 +143,11 @@
         "circa": false,
         "text": "den 17 dec. 1797"
       },
+      "description": "Den 17 december 1797 beslutades att anlägga en ny begravningsplats öster om stadsområdet i Nykarleby.",
       "people": [],
       "places": [
         "Gamla begravningsplatsen"
       ]
-    },
-    {
-      "title": "Holms stadskarta",
-      "date": {
-        "year": 1806,
-        "circa": false,
-        "text": "1806"
-      },
-      "people": [
-        "Abrah. H. Holm"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
@@ -171,25 +158,13 @@
       "image": 1,
       "places": [
         "Gamla begravningsplatsen",
-        "Repslagarbanan",
-        "Storgatan",
-        "Östra gatan",
-        "Norra Torggatan",
-        "Södra Torggatan",
-        "Södra gatan"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T07:07:54.610Z"
+        "Repslagarbanan"
+      ],
+      "year": 1806
     }
   ],
   "contentHash": "d96afffc4696823854bfe17d4f7b3a598c1ddae342c6fc09d9fda6fd8b3d9222",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-14T23:19:35.071Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

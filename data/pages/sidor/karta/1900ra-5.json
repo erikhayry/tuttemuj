@@ -1,62 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1900ra-5.htm",
-  "title": "Centrum, början av 1900-talet",
-  "summary": "Detalj av stadens centrum på en plan från början av 1900-talet, med torget, Normalskolan och Nylunds/Nordlings gård – och Jeansborgsgatan, som aldrig blev anlagd.",
+  "title": "Centrum",
+  "summary": "Utsnitt av en anonym stadsplan från början av 1900-talet över Nykarleby centrum, med torget, normalskolan och Nylunds eller Nordlings gård. Här finns också Jeansborgsgatan, som aldrig blev anlagd.",
   "topics": [
-    "stadsplan",
-    "centrum",
-    "skola",
-    "gatunamn",
-    "1900-talet"
+    "kartor",
+    "gator",
+    "centrum"
   ],
   "people": [],
   "places": [
     {
-      "name": "Torget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Normalskolan",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
-        "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Nylunds/Nordlings gård",
-      "kind": "building",
-      "alternateNames": [
-        "Nylunds gård",
-        "Nordlings gård"
-      ],
-      "geo": {
-        "lat": 63.52166921690244,
-        "lng": 22.529908755695946,
-        "match": "name",
-        "gazetteerName": "nylunds/nordlings gård",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Borgaregatan",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Borgargatan"
+      ],
       "geo": {
         "lat": 63.5232479,
         "lng": 22.5356973,
@@ -93,11 +51,15 @@
       }
     },
     {
+      "name": "Jeansborgsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Blev aldrig anlagd."
+    },
+    {
       "name": "Östra Esplanaden",
       "kind": "street",
-      "alternateNames": [
-        "Östra Esplanad"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.52383125976564,
         "lng": 22.531867828384666,
@@ -110,16 +72,12 @@
     {
       "name": "Västra Esplanaden",
       "kind": "street",
-      "alternateNames": [
-        "Vestra Esplanad"
-      ]
+      "alternateNames": []
     },
     {
       "name": "Gustav Adolfsgatan",
       "kind": "street",
-      "alternateNames": [
-        "Gustaf Adolfsgatan"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.5234563,
         "lng": 22.5335698,
@@ -130,15 +88,47 @@
       }
     },
     {
-      "name": "Jeansborgsgatan",
-      "kind": "street",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Planerad gata som aldrig anlades.",
-      "uses": [
-        {
-          "use": "planerad gata"
-        }
-      ]
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Normen"
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nylunds gård",
+      "kind": "building",
+      "alternateNames": [
+        "Nordlings gård"
+      ],
+      "geo": {
+        "lat": 63.52166921690244,
+        "lng": 22.529908755695946,
+        "match": "name",
+        "gazetteerName": "nylunds/nordlings gård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
@@ -151,27 +141,12 @@
       "places": [
         "Torget",
         "Normalskolan",
-        "Nylunds/Nordlings gård",
-        "Borgaregatan",
-        "Bankgatan",
-        "Köpmansgatan",
-        "Östra Esplanaden",
-        "Västra Esplanaden",
-        "Gustav Adolfsgatan",
-        "Jeansborgsgatan"
+        "Nylunds gård"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "28090456e64938301115881931cb0a3c9e3c8f71b2f4c01a84921d6d58486319",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

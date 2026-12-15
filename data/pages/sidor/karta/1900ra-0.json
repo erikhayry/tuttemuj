@@ -1,32 +1,47 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1900ra-0.htm",
-  "title": "Plan av Nykarleby stad, okänd från början av 1900-talet",
-  "summary": "Anonym stadsplan för försäkringsärenden, byggd på Heikels plan från 1907 med stadsdelsgränser. Att järnvägen saknas men kraftverket och dammen är inritade i efterhand tyder på att den är från mellan 1916 och 1926.",
+  "title": "Plan av Nykarleby Stad. Okänd, början av 1900-talet",
+  "summary": "En anonym plan av Nykarleby gjord för försäkringsärenden, byggd på Heikels stadsplan från 1907 som fastställdes 1912. Järnvägen saknas men stationsområdet finns, så kartan är troligen gjord efter 1916, och senast 1926 då kraftverket ritades in.",
   "topics": [
+    "kartor",
     "stadsplan",
     "försäkring",
-    "järnvägen",
-    "kraftverk",
     "1900-talet"
   ],
   "people": [
     {
       "name": "Heikel",
       "alternateNames": [],
-      "roles": [],
-      "description": "Gjorde stadsplanen 1907."
+      "roles": [
+        "stadsplanerare"
+      ]
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
     {
       "name": "Stationsområdet",
       "kind": "district",
       "alternateNames": []
     },
     {
-      "name": "Kraftverket",
+      "name": "Nykarleby kraftverk",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kraftverket"
+      ],
       "uses": [
         {
           "use": "kraftverk"
@@ -40,32 +55,6 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Dammen",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5255386,
-        "lng": 22.5281527,
-        "match": "name",
-        "gazetteerName": "kraftverksdammen",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Järnvägen",
-      "kind": "other",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52536667468017,
-        "lng": 22.54687224014678,
-        "match": "name",
-        "gazetteerName": "nykarleby järnväg",
-        "gazetteerKind": "other",
-        "source": "manual"
-      }
     }
   ],
   "events": [
@@ -76,31 +65,38 @@
         "circa": false,
         "text": "Heikels stadsplan av år 1907"
       },
+      "description": "Heikel gjorde 1907 en stadsplan för Nykarleby.",
       "people": [
         "Heikel"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     },
     {
-      "title": "Heikels stadsplan stadfästs",
+      "title": "Stadsplanen fastställs",
       "date": {
         "year": 1912,
         "circa": false,
         "text": "stadfäst 1912"
       },
+      "description": "Heikels stadsplan för Nykarleby fastställdes 1912.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     },
     {
       "title": "Järnvägen säljs",
       "date": {
         "year": 1916,
         "circa": false,
-        "text": "1916"
+        "text": "1916 när järnvägen såldes"
       },
+      "description": "Nykarlebys järnväg såldes 1916.",
       "people": [],
       "places": [
-        "Järnvägen"
+        "Stationsområdet"
       ]
     }
   ],
@@ -111,22 +107,12 @@
     {
       "image": 1,
       "places": [
-        "Stationsområdet",
-        "Kraftverket",
-        "Dammen"
+        "Nykarleby"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "129462254ef2dc75a014c86a55cad822bf2a61db64ae50686f919b5bab1b404c",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

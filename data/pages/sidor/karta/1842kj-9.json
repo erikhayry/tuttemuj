@@ -1,37 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1842kj-9.htm",
-  "title": "Kyrkobacken i Kjellmans stadsplan 1842",
-  "summary": "Detalj av Kjellmans stadsplan från 1842 kring Kyrkobacken, med en brunn vid klockstapeln, Jufvasbacken och vägarna till stadens kvarn och kyrkoherdebolet.",
+  "title": "Kyrckobacken i O. W. Kjellmans stadsplan över Nykarleby från 1842",
+  "summary": "Utsnitt av Kjellmans stadsplan från 1842 över Kyrkobacken, med en brunn vid klockstapeln, Jufvasbacken och vägarna till stadskvarnen och kyrkoherdebolet.",
   "topics": [
-    "stadsplan",
+    "kartor",
     "kyrka",
-    "vägar",
     "1800-talet"
   ],
-  "people": [
-    {
-      "name": "O. W. Kjellman",
-      "alternateNames": [
-        "Kjellman"
-      ],
-      "roles": [
-        "lantmäterieauskultant"
-      ]
-    }
-  ],
+  "people": [],
   "places": [
     {
       "name": "Kyrkobacken",
       "kind": "district",
       "alternateNames": [
         "Kyrckobacken"
-      ]
-    },
-    {
-      "name": "Brunnen vid klockstapeln",
-      "kind": "landmark",
-      "alternateNames": [
-        "Brunn"
       ]
     },
     {
@@ -48,18 +30,20 @@
       }
     },
     {
-      "name": "Jufvasbacken",
+      "name": "Brunnen vid klockstapeln",
       "kind": "landmark",
-      "alternateNames": [
-        "Jufvas backen"
-      ],
-      "description": "Till höger om tomt 56 på kartan 1842."
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "brunn"
+        }
+      ]
     },
     {
-      "name": "Vägen till stadskvarnen",
-      "kind": "street",
+      "name": "Jufvasbacken",
+      "kind": "other",
       "alternateNames": [
-        "Wäg till Stads Qvarn"
+        "Jufvas backen"
       ]
     },
     {
@@ -67,6 +51,11 @@
       "kind": "building",
       "alternateNames": [
         "Stads Qvarn"
+      ],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
       ],
       "geo": {
         "lat": 63.5209475,
@@ -78,27 +67,23 @@
       }
     },
     {
-      "name": "Vägen till kyrkoherdebolet",
-      "kind": "street",
+      "name": "Kyrkoherdebolet",
+      "kind": "farm",
       "alternateNames": [
-        "Wäg till Kyrkoherde bohl"
-      ]
-    }
-  ],
-  "events": [
-    {
-      "title": "Kjellman renoverar stadsplanen och lägger in nya gårdstomter",
-      "date": {
-        "year": 1842,
-        "circa": false,
-        "text": "År 1842"
-      },
-      "people": [
-        "O. W. Kjellman"
+        "Kyrkoherde bohl",
+        "Prästgården"
       ],
-      "places": []
+      "geo": {
+        "lat": 63.51948831716835,
+        "lng": 22.5306269771368,
+        "match": "name",
+        "gazetteerName": "prästgården",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "map",
   "relations": [],
@@ -107,25 +92,14 @@
       "image": 1,
       "places": [
         "Kyrkobacken",
-        "Brunnen vid klockstapeln",
         "Klockstapeln",
-        "Jufvasbacken",
-        "Vägen till stadskvarnen",
-        "Vägen till kyrkoherdebolet"
+        "Jufvasbacken"
       ],
       "year": 1842
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "42715822b50dc319b715e8affdd8202969fb6eb04e121334fbe1fec108014b87",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

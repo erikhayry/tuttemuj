@@ -1,35 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1800-4.htm",
   "title": "Plan över Nykarleby, Frösön",
-  "summary": "Delkarta över Frösön med omgivande holmar ur en okänd 1800-talskarta. Här finns bland annat en sjöbod från 1789 på Grundön, familjen Wangels sommarvilla på Kotaskär, stenrösen vid Skutsund och platsen där ett flygplan störtade 1943.",
+  "summary": "Utsnitt av en 1800-talskarta kring Frösön i Nykarleby skärgård, med Kotaskär, Grundön, Domarbacka och Skutsunden. Sidan pekar på familjen Wangels sommarvilla på Kotaskär, en sjöboda från 1789 på Grundön och platsen där ett flygplan störtade 1943.",
   "topics": [
+    "kartor",
     "skärgård",
-    "karta",
-    "villor",
-    "flygolycka"
+    "sommarvillor",
+    "flygolyckor"
   ],
   "people": [
-    {
-      "name": "Wangel",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Familjen har tillbringat somrarna på Kotaskär sedan 1920-talet."
-    },
     {
       "name": "Hilda Olson",
       "alternateNames": [],
       "roles": [
         "författare"
-      ],
-      "description": "Skrev Minnen från barnaåren i Nykarleby."
+      ]
     },
     {
       "name": "Sundius",
       "alternateNames": [],
       "roles": [
         "lagman"
-      ],
-      "description": "Bodde på Domarbacka."
+      ]
     }
   ],
   "places": [
@@ -44,36 +36,54 @@
       "name": "Kotaskär",
       "kind": "island",
       "alternateNames": [],
-      "description": "Villa där familjen Wangel tillbringat somrarna."
-    },
-    {
-      "name": "Sjöbodan på Grundön",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Sjöbod från 1789.",
-      "uses": [
-        {
-          "use": "sjöbod",
-          "startYear": 1789
-        }
-      ]
+      "description": "Här ligger familjen Wangels sommarvilla, använd sedan 1920-talet."
     },
     {
       "name": "Grundön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här finns en sjöboda från 1789."
     },
     {
       "name": "Domarbacka",
       "kind": "farm",
-      "alternateNames": [],
-      "description": "Lagman Sundius hem."
+      "alternateNames": []
     },
     {
       "name": "Skutsund",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Vid f.d. Skutsund finns stenrösen."
+      "description": "Vid före detta Skutsund finns stenrösen."
+    },
+    {
+      "name": "Alholmen",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Alholmsbådan",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Djupön",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Enholmen",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Fåfängskär",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Gäddviken",
+      "kind": "waterbody",
+      "alternateNames": []
     },
     {
       "name": "Henriksnäs",
@@ -81,7 +91,32 @@
       "alternateNames": []
     },
     {
-      "name": "Djupön",
+      "name": "Herrfjärdsträsk",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Majgrundet",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Norrskutsundet",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Sandviksträsket",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Sinöhr",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Skattön",
       "kind": "island",
       "alternateNames": []
     },
@@ -91,45 +126,33 @@
       "alternateNames": []
     },
     {
-      "name": "Skattön",
-      "kind": "island",
+      "name": "Söderskutsundet",
+      "kind": "waterbody",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Sjöboden på Grundön byggs",
+      "title": "Sjöbodan på Grundön",
       "date": {
         "year": 1789,
         "circa": false,
-        "text": "från 1789"
+        "text": "Sjöboda från 1789"
       },
+      "description": "En sjöboda på Grundön i Nykarleby skärgård är från 1789.",
       "people": [],
       "places": [
-        "Sjöbodan på Grundön"
+        "Grundön"
       ]
     },
     {
-      "title": "Familjen Wangel börjar tillbringa somrarna på Kotaskär",
-      "date": {
-        "year": 1920,
-        "circa": true,
-        "text": "sedan 1920-talet"
-      },
-      "people": [
-        "Wangel"
-      ],
-      "places": [
-        "Kotaskär"
-      ]
-    },
-    {
-      "title": "Flygplan störtar vid Frösön",
+      "title": "Flygplan störtar",
       "date": {
         "year": 1943,
         "circa": false,
         "text": "1943"
       },
+      "description": "Ett flygplan störtade 1943 i skärgården vid Frösön.",
       "people": [],
       "places": [
         "Frösön"
@@ -138,32 +161,23 @@
   ],
   "comicCandidate": null,
   "pageType": "map",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Sundius",
+      "place": "Domarbacka",
+      "relation": "lived"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Frösön",
-        "Kotaskär",
-        "Grundön",
-        "Domarbacka",
-        "Henriksnäs",
-        "Djupön",
-        "Svensön",
-        "Skattön"
+        "Frösön"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T07:07:54.610Z"
-    }
-  ],
   "contentHash": "9e5e0f1c2e938bcb49c6bea1d92e93f26fdfdbcf67879b465c56cf31bf4585e8",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-14T23:19:35.071Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

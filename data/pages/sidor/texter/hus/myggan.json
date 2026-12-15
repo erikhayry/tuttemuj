@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/myggan.htm",
   "title": "Myggan eller Sista styvern",
-  "summary": "Rådman Lindqvists villa Myggan, även kallad Sista styvern, på Alörn, avbildad i akvarell, och Zacharias Topelius dagboksanteckning från den 10 augusti 1837 om ett glatt besök där med kaffe och ungdomliga utflykter.",
+  "summary": "Rådman Lindqvists villa Myggan, även kallad Sista styvern, på Alörn, avbildad i en akvarell. Ett dagboksutdrag från augusti 1837 skildrar ett ungdomligt kaffekalas i stugan, och bildens upphovsman är omstridd.",
   "topics": [
     "villor",
-    "topelius",
-    "skärgård"
+    "konst",
+    "dagbok",
+    "1800-talet"
   ],
   "people": [
     {
@@ -14,6 +15,12 @@
       "roles": [
         "rådman"
       ]
+    },
+    {
+      "name": "Emmy",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Värdinna som serverade kaffe."
     },
     {
       "name": "Emelie Lindqvist",
@@ -32,21 +39,7 @@
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Emmy",
-      "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Paul Nyberg",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
     },
     {
       "name": "Sarlin",
@@ -68,7 +61,8 @@
         {
           "use": "villa"
         }
-      ]
+      ],
+      "nameOrigin": "Namnet Sista styvern anspelar på styvern, ett silvermynt av låg valör."
     },
     {
       "name": "Alörn",
@@ -82,11 +76,16 @@
         "gazetteerKind": "island",
         "source": "manual"
       }
+    },
+    {
+      "name": "Träprofessorn",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Topelius besöker Myggan",
+      "title": "Kaffekalas på Myggan",
       "date": {
         "year": 1837,
         "month": 8,
@@ -94,27 +93,44 @@
         "circa": false,
         "text": "10. 8. 1837"
       },
+      "description": "Ett sällskap unga reste till Lindqvists villa Myggan på Alörn, drack kaffe och strövade sedan ut i naturen.",
       "people": [
-        "Zacharias Topelius"
+        "Emmy"
       ],
       "places": [
         "Myggan"
       ]
     },
     {
-      "title": "Myggan till salu",
+      "title": "Kapten Sarlin bor på Myggan",
       "date": {
         "year": 1879,
         "circa": false,
         "text": "1879"
       },
-      "people": [],
+      "description": "Kapten Sarlin bodde på Myggan när Träprofessorn byggdes.",
+      "people": [
+        "Sarlin"
+      ],
       "places": [
-        "Myggan"
+        "Myggan",
+        "Träprofessorn"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En sommardag 1837 åker ett glatt ungdomssällskap ut till rådman Lindqvists villa Myggan på Alörn, dricker kaffe och flickorna fnissar i smyg innan alla ger sig ut i ängarna.",
+    "reason": "Dagboksscenen ger en livfull bild av ungdomsliv och sommarnöjen på 1830-talet.",
+    "characters": [
+      "Emmy",
+      "Lindqvist"
+    ],
+    "places": [
+      "Myggan",
+      "Alörn"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
@@ -125,7 +141,9 @@
     {
       "person": "Sarlin",
       "place": "Myggan",
-      "relation": "lived"
+      "relation": "lived",
+      "startYear": 1879,
+      "endYear": 1879
     }
   ],
   "images": [
@@ -137,16 +155,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "1e93fa7d9ee7c963de2437e4e3071343f27091414a7d006832e5fa61d0a7ce9b",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

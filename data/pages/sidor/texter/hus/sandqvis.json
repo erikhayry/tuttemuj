@@ -1,26 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/sandqvis.htm",
   "title": "Holmströms/Sandqvists gård",
-  "summary": "En ägarlängd från 1802 för gården vid Bankgatan–Kyrkogatan, som brann vid stadsbranden 1858 och sedan blev tomt 43, en av stadens dyraste. Gården ägdes bland annat av kronolänsman Söderström, handlande Victor Holmström och hans arvingar och från 1988 av Astrid Sandqvists möbelaffär, innan den 2011 byggdes om till bostäder.",
+  "summary": "Holmströms eller Sandqvists gård vid korsningen Bankgatan–Kyrkogatan, en av stadens största gårdar, med en ägarlängd från 1802 till 2011. Gården brann vid stadsbranden 1858, byggdes upp igen och var möbelaffär i nästan 20 år innan den gjordes om till bostäder.",
   "topics": [
-    "hus",
+    "gårdar",
     "ägarlängd",
     "handel",
-    "stadsbranden 1858"
+    "stadsbranden 1858",
+    "möbelaffär"
   ],
   "people": [
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Woldemar Backman",
-      "alternateNames": [],
-      "roles": []
-    },
     {
       "name": "R. V. Litzberg",
       "alternateNames": [],
@@ -76,15 +65,20 @@
     },
     {
       "name": "Herman Holstius",
-      "alternateNames": [],
+      "alternateNames": [
+        "J. H. Holstius"
+      ],
       "roles": [
         "fabrikör"
       ]
     },
     {
       "name": "Anders Wilhelm Blomqvist",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "A. W. Blomqvist"
+      ],
+      "roles": [],
+      "description": "Från Kovjoki."
     },
     {
       "name": "Victor Holmström",
@@ -114,17 +108,10 @@
     {
       "name": "Folke Holmström",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Astrid Sandqvist",
-      "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Stefan Nyman",
+      "name": "Astrid Sandqvist",
       "alternateNames": [],
       "roles": []
     },
@@ -138,31 +125,37 @@
   ],
   "places": [
     {
-      "name": "Sandqvists gård",
+      "name": "Sandqvistska gården",
       "kind": "building",
       "alternateNames": [
         "Holmströms gård",
-        "Tomt 43",
-        "Sandqvistska gården"
+        "Sandqvists gård",
+        "Holmströms"
       ],
-      "description": "Vid korsningen Bankgatan–Kyrkogatan; tomt 43, före branden 2—3. Stadens största gård.",
+      "description": "Gård på tomt nr 43 (före branden 2—3) vid korsningen Bankgatan–Kyrkogatan; ombyggd till bostäder från 2011.",
       "uses": [
-        {
-          "use": "möbelaffär"
-        },
-        {
-          "use": "begravningsbyrå"
-        },
         {
           "use": "bokhandel"
         },
         {
-          "use": "bokföringsbyrå",
+          "use": "byrå",
           "endYear": 1978
         },
         {
           "use": "tygaffär",
           "startYear": 1978
+        },
+        {
+          "use": "möbelaffär",
+          "startYear": 1988
+        },
+        {
+          "use": "begravningsbyrå",
+          "startYear": 1988
+        },
+        {
+          "use": "bostäder",
+          "startYear": 2011
         }
       ],
       "geo": {
@@ -173,34 +166,6 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Grönhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "möbelaffär"
-        }
-      ],
-      "geo": {
-        "lat": 63.52289328655638,
-        "lng": 22.531447179848815,
-        "match": "name",
-        "gazetteerName": "gröna huset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Josef Herlers bokhandel",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Lilla Ågatan",
-      "kind": "street",
-      "alternateNames": []
     },
     {
       "name": "Bankgatan",
@@ -227,134 +192,123 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Lilla Ågatan",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Grönhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52289328655638,
+        "lng": 22.531447179848815,
+        "match": "name",
+        "gazetteerName": "gröna huset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "R. V. Litzberg ärver gården",
-      "date": {
-        "year": 1802,
-        "circa": false,
-        "text": "1802"
-      },
-      "people": [
-        "R. V. Litzberg"
-      ],
-      "places": []
-    },
-    {
-      "title": "Reinhold Wilhelm Backman köper gården",
+      "title": "Handlande köper gården",
       "date": {
         "year": 1804,
         "month": 4,
         "day": 30,
         "circa": false,
-        "text": "30/4 1804"
+        "text": "1804 30/4"
       },
+      "description": "Handlande Reinhold Wilhelm Backman köpte gården nr 2—3 vid nuvarande Bankgatan–Kyrkogatan.",
       "people": [
         "Reinhold Wilhelm Backman"
       ],
-      "places": []
+      "places": [
+        "Sandqvistska gården"
+      ]
     },
     {
-      "title": "Gustaf Adolf Lindqvist köper gården",
+      "title": "Rådman Lindqvist köper gården",
       "date": {
         "year": 1824,
         "month": 5,
         "day": 14,
         "circa": false,
-        "text": "14/5 1824"
+        "text": "1824 14/5"
       },
+      "description": "Rådmannen och handlanden Gustaf Adolf Lindqvist köpte gården.",
       "people": [
         "Gustaf Adolf Lindqvist"
       ],
-      "places": []
+      "places": [
+        "Sandqvistska gården"
+      ]
     },
     {
-      "title": "Christian Wilhelm Sundström köper gården",
-      "date": {
-        "year": 1847,
-        "month": 4,
-        "day": 7,
-        "circa": false,
-        "text": "7/4 1847"
-      },
-      "people": [
-        "Christian Wilhelm Sundström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Byggnaderna brinner ned i stadsbranden",
+      "title": "Gården brinner i stadsbranden",
       "date": {
         "year": 1858,
         "month": 1,
         "day": 12,
         "circa": false,
-        "text": "12—13/1 1858"
+        "text": "1858 12—13/1"
       },
+      "description": "Byggnaderna på gården vid Bankgatan–Kyrkogatan brann ner i stadsbranden 1858.",
       "people": [],
       "places": [
-        "Sandqvists gård"
+        "Sandqvistska gården"
       ]
     },
     {
-      "title": "C. W. Sundström köper tomt 43 på auktion",
+      "title": "Tomt 43 auktioneras",
       "date": {
         "year": 1858,
         "month": 7,
         "day": 28,
         "circa": false,
-        "text": "28/7 1858"
+        "text": "1858 28/7"
       },
+      "description": "C. W. Sundström köpte tomt nr 43 i kvarter 16 på auktion för 855 rubel.",
       "people": [
         "Christian Wilhelm Sundström"
       ],
       "places": [
-        "Sandqvists gård"
+        "Sandqvistska gården"
       ]
     },
     {
-      "title": "Elis Oskar Söderström köper gården",
-      "date": {
-        "year": 1892,
-        "month": 8,
-        "day": 29,
-        "circa": false,
-        "text": "29/8 1892"
-      },
-      "people": [
-        "Elis Oskar Söderström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Herman Holstius köper gården",
-      "date": {
-        "year": 1901,
-        "month": 9,
-        "day": 11,
-        "circa": false,
-        "text": "11/9 1901"
-      },
-      "people": [
-        "Herman Holstius"
-      ],
-      "places": []
-    },
-    {
-      "title": "A. W. Blomqvist köper stadens största gård",
+      "title": "Stadens största gård säljs",
       "date": {
         "year": 1910,
         "month": 2,
         "day": 21,
         "circa": false,
-        "text": "21/2 1910"
+        "text": "1910 21/2"
       },
+      "description": "A. W. Blomqvist från Kovjoki köpte Holstius arvingars gård, den största i Nykarleby, för 34 000 mark.",
       "people": [
-        "Anders Wilhelm Blomqvist"
+        "Anders Wilhelm Blomqvist",
+        "Herman Holstius"
       ],
-      "places": []
+      "places": [
+        "Sandqvistska gården"
+      ]
     },
     {
       "title": "Victor Holmström köper gården",
@@ -363,12 +317,15 @@
         "month": 10,
         "day": 7,
         "circa": false,
-        "text": "7/10 1918"
+        "text": "1918 7/10"
       },
+      "description": "Handlanden Victor Holmström köpte gården, som sedan stannade i familjen till 1988.",
       "people": [
         "Victor Holmström"
       ],
-      "places": []
+      "places": [
+        "Sandqvistska gården"
+      ]
     },
     {
       "title": "Uthuset brinner",
@@ -377,11 +334,12 @@
         "month": 12,
         "day": 7,
         "circa": false,
-        "text": "7/12 1987"
+        "text": "1987 7/12 Uthuset brann natten till den 8."
       },
+      "description": "Uthuset på Holmströms gård vid Bankgatan brann natten till den 8 december 1987.",
       "people": [],
       "places": [
-        "Sandqvists gård"
+        "Sandqvistska gården"
       ]
     },
     {
@@ -391,145 +349,140 @@
         "month": 7,
         "day": 22,
         "circa": false,
-        "text": "22/7 1988"
+        "text": "1988 22/7"
       },
+      "description": "Astrid Sandqvist köpte gården och flyttade dit sin möbelaffär och begravningsbyrå från Grönhuset.",
       "people": [
         "Astrid Sandqvist"
       ],
-      "places": []
+      "places": [
+        "Sandqvistska gården",
+        "Grönhuset"
+      ]
     },
     {
-      "title": "Gården byggs om till bostäder",
+      "title": "NKL-partners köper gården",
       "date": {
-        "year": 2011,
+        "year": 2007,
         "circa": false,
-        "text": "2011"
+        "text": "2007"
       },
+      "description": "NKL-partners köpte den Sandqvistska gården vid Bankgatan–Kyrkogatan.",
       "people": [],
       "places": [
-        "Sandqvists gård"
+        "Sandqvistska gården"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "list",
   "relations": [
     {
       "person": "Gustav Litzberg",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "endYear": 1802
     },
     {
       "person": "R. V. Litzberg",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1802,
       "endYear": 1804
     },
     {
       "person": "Reinhold Wilhelm Backman",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1804,
       "endYear": 1824
     },
     {
-      "person": "Cajsa Brita Steckzen",
-      "place": "Sandqvists gård",
-      "relation": "owned",
-      "startYear": 1810,
-      "endYear": 1810
-    },
-    {
-      "person": "Anna Steckzen",
-      "place": "Sandqvists gård",
-      "relation": "owned",
-      "startYear": 1810,
-      "endYear": 1810
-    },
-    {
       "person": "Gustaf Adolf Lindqvist",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1824,
       "endYear": 1847
     },
     {
       "person": "Christian Wilhelm Sundström",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
-      "startYear": 1847
+      "startYear": 1847,
+      "endYear": 1892
     },
     {
       "person": "Elis Oskar Söderström",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1892,
       "endYear": 1901
     },
     {
       "person": "Herman Holstius",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
-      "startYear": 1901
+      "startYear": 1901,
+      "endYear": 1910
     },
     {
       "person": "Anders Wilhelm Blomqvist",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1910,
       "endYear": 1918
     },
     {
       "person": "Victor Holmström",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1918,
       "endYear": 1961
     },
     {
       "person": "Rudolf Holmström",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1961,
       "endYear": 1979
     },
     {
       "person": "Augusta Holmström",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1979,
       "endYear": 1984
     },
     {
       "person": "Harriet Holmström",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1979,
       "endYear": 1988
     },
     {
       "person": "Folke Holmström",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
       "startYear": 1979,
       "endYear": 1988
     },
     {
       "person": "Astrid Sandqvist",
-      "place": "Sandqvists gård",
+      "place": "Sandqvistska gården",
       "relation": "owned",
+      "startYear": 1988,
+      "endYear": 2007
+    },
+    {
+      "person": "Astrid Sandqvist",
+      "place": "Sandqvistska gården",
+      "relation": "ran",
       "startYear": 1988
     },
     {
-      "person": "Astrid Sandqvist",
-      "place": "Sandqvists gård",
-      "relation": "ran"
-    },
-    {
-      "person": "Astrid Sandqvist",
-      "place": "Grönhuset",
+      "person": "Josef Herler",
+      "place": "Sandqvistska gården",
       "relation": "ran"
     }
   ],
@@ -537,7 +490,7 @@
     {
       "image": 1,
       "places": [
-        "Sandqvists gård",
+        "Sandqvistska gården",
         "Bankgatan",
         "Kyrkogatan"
       ]
@@ -545,36 +498,26 @@
     {
       "image": 2,
       "places": [
-        "Sandqvists gård",
-        "Kyrkogatan"
+        "Sandqvistska gården"
       ],
       "year": 2013
     },
     {
       "image": 3,
       "places": [
-        "Sandqvists gård",
-        "Josef Herlers bokhandel"
+        "Sandqvistska gården"
       ]
     },
     {
       "image": 4,
       "places": [
-        "Sandqvists gård"
+        "Sandqvistska gården"
       ],
       "year": 2007
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "9763b81f4636e0470aff7f7dcd794e190184b2fdbfa42cd46c2a25becff4e5bf",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

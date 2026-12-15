@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/apotkava.htm",
-  "title": "F.d. apoteket – apotekstomten – Bostads Ab Apotekaren",
-  "summary": "Fotoserie som följer apotekstomten från ruinerna efter branden i november 1995 till rivningen av uthuset 2001, kulturlagren i schaktet och bygget av Bostads Ab Apotekaren 2003.",
+  "title": "F.d. Apoteket – apotekstomten – Bostads Ab Apotekaren",
+  "summary": "Bildserie från apotekstomten, från ruinerna efter branden i november 1995 till det nya bostadshuset Bostads Ab Apotekaren 2003. Uthuset revs 2001 och vid schaktningen syntes tydliga kulturlager.",
   "topics": [
     "apotek",
     "brand",
     "nybygge",
-    "arkeologi"
+    "kulturlager"
   ],
   "people": [
     {
@@ -28,8 +28,15 @@
     {
       "name": "Apoteket",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Det gamla apoteket vid Kyrkogatan; brann 1995.",
+      "alternateNames": [
+        "F.d. Apoteket",
+        "Apoteksruinen"
+      ],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -48,12 +55,12 @@
       "name": "Bostads Ab Apotekaren",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggt på apotekstomten 2002–03."
-    },
-    {
-      "name": "Apotekets uthus",
-      "kind": "building",
-      "alternateNames": []
+      "uses": [
+        {
+          "use": "bostad",
+          "startYear": 2003
+        }
+      ]
     }
   ],
   "events": [
@@ -65,49 +72,39 @@
         "circa": false,
         "text": "i slutet på november 1995"
       },
+      "description": "Före detta apoteket brann, och ruinerna stod kvar på tomten i flera år.",
       "people": [],
       "places": [
         "Apoteket"
       ]
     },
     {
-      "title": "Ruinerna står kvar",
-      "date": {
-        "year": 1997,
-        "month": 5,
-        "day": 23,
-        "circa": false,
-        "text": "23 maj 1997"
-      },
-      "people": [],
-      "places": [
-        "Apoteket"
-      ]
-    },
-    {
-      "title": "Apotekets uthus rivs",
+      "title": "Uthuset på apotekstomten rivs",
       "date": {
         "year": 2001,
         "month": 11,
         "circa": false,
-        "text": "i november 2001"
+        "text": "november 2001"
       },
+      "description": "Uthuset på apotekstomten revs inför nybygget.",
       "people": [],
       "places": [
-        "Apotekets uthus"
+        "Apotekstomten"
       ]
     },
     {
       "title": "Bostads Ab Apotekaren byggs",
       "date": {
-        "year": 2003,
-        "month": 1,
+        "year": 2002,
+        "endYear": 2003,
         "circa": false,
-        "text": "januari 2003"
+        "text": "2002 … 2003"
       },
+      "description": "Bostadshuset Bostads Ab Apotekaren byggdes på den före detta apotekstomten.",
       "people": [],
       "places": [
-        "Bostads Ab Apotekaren"
+        "Bostads Ab Apotekaren",
+        "Apotekstomten"
       ]
     }
   ],
@@ -150,16 +147,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "46f5c4bd88c1ffd7a95d7b88ea12ccf011e41d93de19780428d5e9da999ec1cd",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

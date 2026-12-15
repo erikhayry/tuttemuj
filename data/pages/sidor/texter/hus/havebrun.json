@@ -1,20 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/havebrun.htm",
   "title": "Kyrkbrunnen 1957",
-  "summary": "Fotografi från 1957 av stadsbrunnen vid Kyrkogatan mitt emot klockstapeln, som då användes som anslagstavla och nästan förstördes i sommarstormen den 16 juli 1957.",
+  "summary": "Stadsbrunnen vid Kyrkogatan mittemot klockstapeln, fotograferad 1957. Sommarstormen den 16 juli 1957 höll på att förstöra brunnen, som då också fungerade som anslagstavla.",
   "topics": [
     "brunnar",
-    "storm",
-    "fotografi"
+    "oväder",
+    "kyrkan"
   ],
   "people": [
     {
       "name": "Rafael Sjöblom",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Johan Pensar",
       "alternateNames": [],
       "roles": []
     }
@@ -26,6 +21,7 @@
       "alternateNames": [
         "Kyrkbrunnen"
       ],
+      "description": "Brunn vid Kyrkogatan mittemot klockstapeln, användes även som anslagstavla.",
       "uses": [
         {
           "use": "brunn"
@@ -44,19 +40,6 @@
       }
     },
     {
-      "name": "Klockstapeln",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5228438,
-        "lng": 22.527364,
-        "match": "name",
-        "gazetteerName": "klockstapeln",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Kyrkogatan",
       "kind": "street",
       "alternateNames": [],
@@ -68,11 +51,24 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Sommarstorm nästan förstör stadsbrunnen",
+      "title": "Sommarstorm skadar stadsbrunnen",
       "date": {
         "year": 1957,
         "month": 7,
@@ -80,9 +76,11 @@
         "circa": false,
         "text": "den 16 juli 1957"
       },
+      "description": "Sommarstormen den 16 juli 1957 var nära att förstöra stadsbrunnen vid Kyrkogatan.",
       "people": [],
       "places": [
-        "Stadsbrunnen"
+        "Stadsbrunnen",
+        "Kyrkogatan"
       ]
     }
   ],
@@ -94,22 +92,14 @@
       "image": 1,
       "places": [
         "Stadsbrunnen",
-        "Klockstapeln",
-        "Kyrkogatan"
+        "Kyrkogatan",
+        "Klockstapeln"
       ],
       "year": 1957
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
-    }
-  ],
   "contentHash": "6eb045cc49e2aa4ee77ec3e420bac17fc2932d72fd93a68f95b4c62b87979a4a",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

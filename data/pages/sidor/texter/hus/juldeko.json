@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/juldeko.htm",
   "title": "Juldekorationer 1974",
-  "summary": "Fotografi av Bankgatans juldekorationer 1974 – en gul tjärtunna med röda lågor, GOD HELG och röda klockor som lärare Erik Reipsar ritat – och historien om fiskboden i Finströms gård, där Leif Sjöholm bjöd kunderna på norska räkor när han öppnade 1975. Vid grundgrävningen för gården 1910 hittades rester av begravda.",
+  "summary": "Stadens juldekorationer över Bankgatan 1974: en gul tjärtunna med röda lågor och texten GOD HELG, troligen ritade av Erik Reipsar och tända första gången omkring 1966. Till vänster låg Fiskboden i Finströms gård, där Leif Sjöholm drev fiskaffär 1975–1980.",
   "topics": [
     "jul",
     "handel",
-    "fisk",
-    "begravningsplats"
+    "fiskaffär",
+    "gårdar"
   ],
   "people": [
     {
@@ -21,42 +21,53 @@
       "alternateNames": [],
       "deathYear": 1975,
       "roles": [
-        "skolföreståndare"
+        "skolföreståndare",
+        "lärare"
       ]
     },
     {
       "name": "Ragnar Westerlund",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handlare"
+      ]
     },
     {
       "name": "Gunnar Mårtens",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "fiskhandlare"
+      ]
     },
     {
       "name": "Leif Sjöholm",
       "alternateNames": [],
-      "roles": [],
-      "description": "Drev Nykarleby Fiskaffär 1975–80 och Hotell Eden."
+      "roles": [
+        "fiskhandlare",
+        "hotellägare"
+      ]
     },
     {
       "name": "Bengt Gästgivars",
       "alternateNames": [
-        "Benkku Gästgivars"
+        "Benkku"
       ],
       "roles": [
         "fotograf"
       ]
     },
     {
-      "name": "Finström",
-      "alternateNames": [],
+      "name": "Finnström",
+      "alternateNames": [
+        "Finström"
+      ],
       "roles": []
     },
     {
-      "name": "Hermansson",
-      "alternateNames": [],
+      "name": "Herrmansson",
+      "alternateNames": [
+        "Hermansson"
+      ],
       "roles": []
     },
     {
@@ -80,29 +91,10 @@
       "name": "Rosa Finnström",
       "alternateNames": [],
       "roles": [],
-      "description": "Lånade staden 100 000 mark 1933."
+      "description": "Amerikahemvändare som 1933 lånade staden 100 000 mark."
     }
   ],
   "places": [
-    {
-      "name": "Finströms gård",
-      "kind": "building",
-      "alternateNames": [
-        "Finströms",
-        "Fiskboden",
-        "Tomt 31"
-      ],
-      "description": "Byggd 1910 på tomt 31 i kvarter 10 vid Bankgatan; i dag en del av daghemmet Trollebo.",
-      "uses": [
-        {
-          "use": "fiskaffär",
-          "endYear": 1980
-        },
-        {
-          "use": "daghem"
-        }
-      ]
-    },
     {
       "name": "Bankgatan",
       "kind": "street",
@@ -119,12 +111,75 @@
     {
       "name": "Topeliusesplanaden",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Esplanaden"
+      ],
       "geo": {
         "lat": 63.523653,
         "lng": 22.531456,
         "match": "name",
         "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [
+        "normen"
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Finströms gård",
+      "kind": "building",
+      "alternateNames": [
+        "Fiskboden"
+      ],
+      "description": "Gård på tomt 31 i kvarter 10, byggd 1910. Västra delen är idag daghem i Folkhälsans Trollebo.",
+      "uses": [
+        {
+          "use": "fiskaffär",
+          "endYear": 1980
+        },
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "daghem"
+        }
+      ]
+    },
+    {
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
@@ -146,6 +201,7 @@
       "name": "Hotell Eden",
       "kind": "building",
       "alternateNames": [],
+      "description": "I Liljedahls affärshus.",
       "uses": [
         {
           "use": "hotell"
@@ -177,7 +233,6 @@
       "name": "Trollebo",
       "kind": "building",
       "alternateNames": [],
-      "description": "Folkhälsans daghem.",
       "uses": [
         {
           "use": "daghem"
@@ -185,61 +240,91 @@
       ]
     },
     {
-      "name": "Begravningsplatsen vid Gallhagen",
+      "name": "Gallhagen",
       "kind": "landmark",
-      "alternateNames": [
-        "Gallhagen"
-      ]
+      "alternateNames": []
+    },
+    {
+      "name": "Nystan",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5221564,
+        "lng": 22.5200469,
+        "match": "name",
+        "gazetteerName": "nystan",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Finströms gård byggs och rester av begravda hittas",
-      "date": {
-        "year": 1910,
-        "circa": false,
-        "text": "byggdes 1910"
-      },
-      "people": [],
-      "places": [
-        "Finströms gård",
-        "Begravningsplatsen vid Gallhagen"
-      ]
-    },
-    {
-      "title": "Rosa Finnström lånar ut pengar till staden",
-      "date": {
-        "year": 1933,
-        "circa": false,
-        "text": "år 1933"
-      },
-      "people": [
-        "Rosa Finnström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Juldekorationerna lyser för första gången",
+      "title": "Juldekorationerna tänds första gången",
       "date": {
         "year": 1966,
         "circa": true,
         "text": "troligen 1966"
       },
+      "description": "Stadens juldekorationer med tjärtunna och GOD HELG över Bankgatan lyste troligen första gången 1966.",
       "people": [
-        "Erik Reipsar"
+        "Erik Reipsar",
+        "Ragnar Westerlund"
       ],
       "places": [
         "Bankgatan"
       ]
     },
     {
-      "title": "Leif Sjöholm öppnar Nykarleby Fiskaffär",
+      "title": "Finströms gård byggs",
+      "date": {
+        "year": 1910,
+        "circa": false,
+        "text": "1910"
+      },
+      "description": "Finströms gård vid Bankgatan byggdes 1910, och vid grundgrävningen hittades rester av begravda.",
+      "people": [
+        "Finnström"
+      ],
+      "places": [
+        "Finströms gård",
+        "Gallhagen"
+      ]
+    },
+    {
+      "title": "Rosa Finnström lånar staden pengar",
+      "date": {
+        "year": 1933,
+        "circa": false,
+        "text": "år 1933"
+      },
+      "description": "Amerikahemvändaren Rosa Finnström lånade 1933 ut 100 000 mark till Nykarleby stad.",
+      "people": [
+        "Rosa Finnström"
+      ],
+      "places": []
+    },
+    {
+      "title": "Nykarleby Fiskaffär öppnar",
       "date": {
         "year": 1975,
-        "month": 12,
         "circa": false,
         "text": "kring lillajul 1975"
       },
+      "description": "Leif Sjöholm öppnade Nykarleby Fiskaffär i Fiskboden vid Bankgatan kring lillajul 1975 och bjöd kunderna på räkor.",
       "people": [
         "Leif Sjöholm"
       ],
@@ -248,7 +333,7 @@
       ]
     },
     {
-      "title": "Fiskhandeln upphör",
+      "title": "Fiskaffären stänger",
       "date": {
         "year": 1980,
         "month": 11,
@@ -256,22 +341,25 @@
         "circa": false,
         "text": "den 13 november 1980"
       },
+      "description": "Leif Sjöholms fiskaffär i Fiskboden vid Bankgatan stängde den 13 november 1980.",
       "people": [
         "Leif Sjöholm"
       ],
-      "places": []
+      "places": [
+        "Finströms gård"
+      ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
-      "person": "Gunnar Mårtens",
-      "place": "Finströms gård",
+      "person": "Erik Reipsar",
+      "place": "Normalskolan",
       "relation": "worked"
     },
     {
-      "person": "Leif Sjöholm",
+      "person": "Gunnar Mårtens",
       "place": "Finströms gård",
       "relation": "worked"
     },
@@ -288,22 +376,7 @@
       "relation": "ran"
     },
     {
-      "person": "Hermansson",
-      "place": "Finströms gård",
-      "relation": "built"
-    },
-    {
-      "person": "Finström",
-      "place": "Finströms gård",
-      "relation": "owned"
-    },
-    {
-      "person": "Jääskeläinen",
-      "place": "Finströms gård",
-      "relation": "owned"
-    },
-    {
-      "person": "Lisi Jakobsson",
+      "person": "Finnström",
       "place": "Finströms gård",
       "relation": "owned"
     },
@@ -311,6 +384,11 @@
       "person": "Boris Nygård",
       "place": "Finströms gård",
       "relation": "owned"
+    },
+    {
+      "person": "Rosa Finnström",
+      "place": "Nystan",
+      "relation": "lived"
     }
   ],
   "images": [
@@ -322,6 +400,12 @@
         "Finströms gård"
       ],
       "year": 1974
+    },
+    {
+      "image": 2,
+      "places": [
+        "Liljedahls affärshus"
+      ]
     },
     {
       "image": 3,
@@ -339,16 +423,8 @@
       "year": 2012
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "c31a695d8ca9d7bee026cf1236868ae939924fb2654731058b633dee81a30aac",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

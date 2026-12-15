@@ -1,25 +1,40 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/lillollao.htm",
   "title": "Lillollas kaplansbol i Forsby",
-  "summary": "Bild av Lillollas kaplansbol på sin ursprungliga plats i Forsby, med länk till gården i dag.",
+  "summary": "Ett foto av Lillollas kaplansbol i Forsby, på sin ursprungliga plats innan prästgården flyttades till staden.",
   "topics": [
-    "prästgård",
-    "fotografi"
+    "prästgård"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Lillollas i forsby",
-      "kind": "farm",
-      "alternateNames": []
+      "name": "Lillollas kaplansbol",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ]
+    },
+    {
+      "name": "Forsby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.49979843502178,
+        "lng": 22.54475819706958,
+        "match": "name",
+        "gazetteerName": "forsby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
@@ -30,20 +45,12 @@
     {
       "image": 1,
       "places": [
-        "Lillollas i forsby"
+        "Lillollas kaplansbol"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "dce179d84cfa25c4c377afd0a519f74ab06b66280d75517ccb19f506bba62fc8",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

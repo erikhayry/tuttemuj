@@ -1,18 +1,16 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kyrkfros.htm",
   "title": "Kyrkan och klockstapeln från nordost",
-  "summary": "Fotografi av kyrkan och klockstapeln från stenhustomten, taget mellan 1889 och 1901.",
+  "summary": "Ett gammalt foto av klockstapeln och kyrkan sett från stenhustomten i öster. Tornuret och de saknade kättingarna runt kyrkogården daterar bilden till mellan 1889 och 1901.",
   "topics": [
     "kyrka",
-    "fotografi"
+    "datering"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -48,19 +46,60 @@
       "name": "Stenhustomten",
       "kind": "other",
       "alternateNames": []
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Fotografi av kyrkan från stenhustomten",
+      "title": "Tornuret monteras",
       "date": {
         "year": 1889,
-        "circa": true,
-        "text": "mellan 1889 ... och 1907"
+        "circa": false,
+        "text": "1889"
       },
+      "description": "Tornuret på Nykarleby kyrka monterades 1889.",
       "people": [],
       "places": [
         "Kyrkan"
+      ]
+    },
+    {
+      "title": "Normalskolan börjar byggas",
+      "date": {
+        "year": 1907,
+        "circa": false,
+        "text": "1907"
+      },
+      "description": "Normalskolan började byggas 1907 på stenhustomten öster om kyrkan.",
+      "people": [],
+      "places": [
+        "Normalskolan",
+        "Stenhustomten"
       ]
     }
   ],
@@ -76,16 +115,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "78dc80f7108d99115e66b0136eb1728674f7781b5b674a65a9b6587a7d38f76d",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

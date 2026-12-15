@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/ghkyrkog.htm",
   "title": "De gamlas hem 1972",
-  "summary": "Fotografi från 1972 av De gamlas hem vid Kyrkogatan 11 och Lybecksgatan, med det timrade uthuset och lillstugan som revs i augusti 1973 för en tillbyggnad av åldringshemmet.",
+  "summary": "De gamlas hem på Kyrkogatan 11 i hörnet av Lybecksgatan 1972, med gråstenskanter och präktiga grindstolpar. Det timrade uthuset och lillstugan revs i augusti 1973 för en tillbyggnad av åldringshemmet.",
   "topics": [
     "åldringshem",
     "uthus",
-    "rivna hus"
+    "rivning"
   ],
   "people": [
     {
@@ -14,25 +14,6 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
-    },
-    {
-      "name": "J. L. Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Lindqvist",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
@@ -43,7 +24,7 @@
       "address": "Kyrkogatan 11",
       "uses": [
         {
-          "use": "ålderdomshem"
+          "use": "åldringshem"
         }
       ],
       "geo": {
@@ -56,9 +37,23 @@
       }
     },
     {
-      "name": "Apotekets uthus",
+      "name": "De gamlas hems uthus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Timrat uthus med tegeltak."
+    },
+    {
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Lybecksgatan",
@@ -74,17 +69,9 @@
       }
     },
     {
-      "name": "Kyrkogatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52292689999999,
-        "lng": 22.5276398,
-        "match": "name",
-        "gazetteerName": "kyrkogatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "name": "Apotekets uthus",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
@@ -94,10 +81,12 @@
         "year": 1973,
         "month": 8,
         "circa": false,
-        "text": "i augusti 1973"
+        "text": "augusti 1973"
       },
+      "description": "Uthuset och lillstugan vid De gamlas hem på Kyrkogatan revs för en tillbyggnad av åldringshemmet.",
       "people": [],
       "places": [
+        "De gamlas hems uthus",
         "De gamlas hem"
       ]
     },
@@ -106,8 +95,9 @@
       "date": {
         "year": 2001,
         "circa": false,
-        "text": "2001"
+        "text": "revs 2001"
       },
+      "description": "Apotekets uthus vid Kyrkogatan revs.",
       "people": [],
       "places": [
         "Apotekets uthus"
@@ -122,6 +112,7 @@
       "image": 1,
       "places": [
         "De gamlas hem",
+        "De gamlas hems uthus",
         "Kyrkogatan",
         "Lybecksgatan",
         "Apotekets uthus"
@@ -129,16 +120,8 @@
       "year": 1972
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
-    }
-  ],
   "contentHash": "e266b2fc16f053f5ae9fa167ab9d3b2c83dab30b824b7b2ae4978d107888b5c8",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

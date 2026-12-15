@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/sarli94.htm",
-  "title": "Von Schantzka gården augusti 1994",
-  "summary": "Fotografi från augusti 1994 av Sarlinska gården i djupt förfall, med flagnande puts och genomrostat tak; trappan hade byggts för Hans Herlers skoaffär Sko-boden.",
+  "title": "von Schantzka gården augusti 1994",
+  "summary": "Von Schantzka gården vid Borgaregatan 4 i augusti 1994, långt gången i förfall med flagnande puts och rostigt tak. Ingången byggdes när Hans Herler öppnade skoaffären Sko-boden här kring 1980, innan den flyttade till Bröderna Sjöholms affärshus.",
   "topics": [
+    "gårdar",
     "förfall",
-    "fotografi"
+    "skoaffär"
   ],
   "people": [
     {
@@ -22,14 +23,12 @@
   ],
   "places": [
     {
-      "name": "Sarlinska gården",
+      "name": "von Schantzka gården",
       "kind": "building",
       "alternateNames": [
-        "von Schantzka gården",
-        "Tomt 61"
+        "Sarlinska gården"
       ],
       "address": "Borgaregatan 4",
-      "description": "Byggd av skräddarmästare Anders Forssell efter 1858; förföll men grundrenoverades 2001–2002.",
       "uses": [
         {
           "use": "skoaffär"
@@ -45,52 +44,57 @@
       }
     },
     {
-      "name": "Sko-boden",
-      "kind": "building",
+      "name": "Borgaregatan",
+      "kind": "street",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "skoaffär"
-        }
-      ]
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Bröderna Sjöholms affärs- och bostadshus",
+      "name": "Schantzka palatset",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Pensars gård",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "skoaffär"
-        }
-      ]
+      "geo": {
+        "lat": 63.52300251896424,
+        "lng": 22.528289334287365,
+        "match": "name",
+        "gazetteerName": "pensars gård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bröderna Sjöholms affärshus",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Gården i djupt förfall",
+      "title": "Sko-boden öppnar",
       "date": {
-        "year": 1994,
-        "month": 8,
-        "circa": false,
-        "text": "augusti 1994"
-      },
-      "people": [],
-      "places": [
-        "Sarlinska gården"
-      ]
-    },
-    {
-      "title": "Sko-boden öppnar i gården",
-      "date": {
-        "year": 1980,
+        "year": 1977,
+        "endYear": 1982,
         "circa": true,
         "text": "i slutet på 1970- eller i början på 1980-talet"
       },
+      "description": "Hans Herler öppnade skoaffären Sko-boden i von Schantzka gården vid Borgaregatan 4 och byggde en ny ingång med trappa och skärmtak.",
       "people": [
         "Hans Herler"
       ],
       "places": [
-        "Sko-boden"
+        "von Schantzka gården"
       ]
     }
   ],
@@ -99,12 +103,7 @@
   "relations": [
     {
       "person": "Hans Herler",
-      "place": "Sko-boden",
-      "relation": "ran"
-    },
-    {
-      "person": "Hans Herler",
-      "place": "Sarlinska gården",
+      "place": "von Schantzka gården",
       "relation": "ran"
     }
   ],
@@ -112,21 +111,14 @@
     {
       "image": 1,
       "places": [
-        "Sarlinska gården"
+        "von Schantzka gården",
+        "Borgaregatan"
       ],
       "year": 1994
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "472ce585bff1287094a19ec1d71cda173bc887e0f2bf1c3453635bd914519cea",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

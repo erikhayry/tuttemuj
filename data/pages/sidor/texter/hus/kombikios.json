@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kombikios.htm",
   "title": "Kombikiosken 1983, 1987 och 2007",
-  "summary": "Fotografier av Kombikiosken på torget, byggd sommaren 1974 och flyttad till Kampen när torget gjordes om och trädplanterades under stora protester 1999; där var den halvt riven 2007.",
+  "summary": "Kombikiosken på torget var både grill och vanlig kiosk och byggdes sommaren 1974. När torget byggdes om och planterades med träd 1999, under stora protester, flyttades den till Kampen, där den var halvt riven sommaren 2007.",
   "topics": [
     "kiosker",
     "torget"
@@ -32,13 +32,6 @@
       "name": "Peter Gullback",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "F. L.",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
     }
   ],
   "places": [
@@ -46,7 +39,7 @@
       "name": "Kombikiosken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kombinerad grill och kiosk på torget, byggd 1974; flyttad till Kampen 1999.",
+      "description": "Kombinerad grill och kiosk på torget, flyttad till Kampen 1999.",
       "uses": [
         {
           "use": "grillkiosk",
@@ -56,7 +49,8 @@
           "use": "kiosk",
           "startYear": 1974
         }
-      ]
+      ],
+      "nameOrigin": "Kiosken fick troligen sitt namn för att den var en kombinerad grill och vanlig kiosk."
     },
     {
       "name": "Torget",
@@ -73,7 +67,7 @@
     },
     {
       "name": "Kampen",
-      "kind": "other",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
         "lat": 63.5313258,
@@ -85,19 +79,19 @@
       }
     },
     {
-      "name": "Andelsbanken",
+      "name": "Andelsbankens hus",
       "kind": "building",
       "alternateNames": []
     },
     {
       "name": "Esso",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Torggrillen",
-      "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
+      ]
     }
   ],
   "events": [
@@ -108,49 +102,26 @@
         "circa": false,
         "text": "sommaren 1974"
       },
+      "description": "Kombikiosken på torget i Nykarleby byggdes sommaren 1974.",
       "people": [],
       "places": [
-        "Kombikiosken"
+        "Kombikiosken",
+        "Torget"
       ]
     },
     {
-      "title": "Esso byggs",
-      "date": {
-        "year": 1959,
-        "circa": false,
-        "text": "från 1959"
-      },
-      "people": [],
-      "places": [
-        "Esso"
-      ]
-    },
-    {
-      "title": "Torget görs om och kiosken flyttas till Kampen",
+      "title": "Torget byggs om",
       "date": {
         "year": 1999,
         "circa": false,
         "text": "1999"
       },
+      "description": "Torget byggdes om och planterades med träd 1999 under stora protester, och Kombikiosken flyttades till Kampen.",
       "people": [],
       "places": [
         "Torget",
         "Kombikiosken",
         "Kampen"
-      ]
-    },
-    {
-      "title": "Kiosken halvt riven på Kampen",
-      "date": {
-        "year": 2007,
-        "month": 7,
-        "day": 8,
-        "circa": false,
-        "text": "den 8 juli 2007"
-      },
-      "people": [],
-      "places": [
-        "Kombikiosken"
       ]
     }
   ],
@@ -163,7 +134,7 @@
       "places": [
         "Kombikiosken",
         "Torget",
-        "Andelsbanken",
+        "Andelsbankens hus",
         "Esso"
       ],
       "year": 1987
@@ -214,16 +185,8 @@
       "year": 2007
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "ed9d1e5f12525fc8f9e6798d51888ab6a156546f4c2166476d36a3b02bd39903",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

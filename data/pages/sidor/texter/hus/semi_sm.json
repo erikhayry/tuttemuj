@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/semi_sm.html",
   "title": "Seminariets byggnader",
-  "summary": "Bilder från 1940- och 1950-talen av seminariets huvudbyggnad från 1875, direktorsbostaden med internat från 1882, verkstadsbyggnaden och kosthållet från 1873, och renoveringen av huvudbyggnaden 2022.",
+  "summary": "Bilder av seminariets byggnader på 1940- och 50-talet ur Finlands svenska skolmuseums samlingar: huvudbyggnaden från 1875, direktorsbostaden och internatet från 1882 samt verkstaden och kosthållet. Hösten 2022 täcktes den gamla huvudbyggnaden in inför en stor renovering.",
   "topics": [
     "seminariet",
-    "byggnader"
+    "skola",
+    "renovering"
   ],
   "people": [
     {
@@ -19,14 +20,19 @@
     {
       "name": "Seminariets huvudbyggnad",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Byggd 1875, renoverad från 2022.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ]
     },
     {
-      "name": "Residenshuset",
+      "name": "Direktorsbostaden",
       "kind": "building",
-      "alternateNames": [
-        "Direktorsbostaden"
-      ],
+      "alternateNames": [],
+      "description": "Byggd 1882 tillsammans med internatet.",
       "geo": {
         "lat": 63.526066698514065,
         "lng": 22.52407032468966,
@@ -37,21 +43,40 @@
       }
     },
     {
-      "name": "Seminariets verkstadsbyggnad",
+      "name": "Seminariets internat",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggd 1873 som Normalskola.",
       "uses": [
         {
-          "use": "skola",
-          "startYear": 1873
+          "use": "internat"
         }
       ]
     },
     {
-      "name": "Seminariets kosthåll",
+      "name": "Verkstadsbyggnaden",
       "kind": "building",
       "alternateNames": [],
+      "description": "Byggd 1873 som normalskola.",
+      "uses": [
+        {
+          "use": "normalskola",
+          "startYear": 1873
+        },
+        {
+          "use": "verkstad"
+        }
+      ]
+    },
+    {
+      "name": "Kosthållet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt 1873, senare rivet.",
+      "uses": [
+        {
+          "use": "matsal"
+        }
+      ],
       "geo": {
         "lat": 63.526229379193424,
         "lng": 22.525960855692333,
@@ -64,25 +89,13 @@
   ],
   "events": [
     {
-      "title": "Kosthållet och verkstadsbyggnaden byggs",
-      "date": {
-        "year": 1873,
-        "circa": false,
-        "text": "1873"
-      },
-      "people": [],
-      "places": [
-        "Seminariets kosthåll",
-        "Seminariets verkstadsbyggnad"
-      ]
-    },
-    {
       "title": "Huvudbyggnaden byggs",
       "date": {
         "year": 1875,
         "circa": false,
-        "text": "1875"
+        "text": "Byggd 1875"
       },
+      "description": "Seminariets huvudbyggnad byggdes 1875.",
       "people": [],
       "places": [
         "Seminariets huvudbyggnad"
@@ -93,15 +106,31 @@
       "date": {
         "year": 1882,
         "circa": false,
-        "text": "1882"
+        "text": "Byggd 1882"
       },
+      "description": "Seminariets direktorsbostad och internat byggdes 1882.",
       "people": [],
       "places": [
-        "Residenshuset"
+        "Direktorsbostaden",
+        "Seminariets internat"
       ]
     },
     {
-      "title": "Stor renovering av huvudbyggnaden påbörjas",
+      "title": "Normalskola och kosthåll byggs",
+      "date": {
+        "year": 1873,
+        "circa": false,
+        "text": "Byggd 1873"
+      },
+      "description": "Seminariets verkstadsbyggnad byggdes 1873 som normalskola, och kosthållet byggdes samma år.",
+      "people": [],
+      "places": [
+        "Verkstadsbyggnaden",
+        "Kosthållet"
+      ]
+    },
+    {
+      "title": "Huvudbyggnaden renoveras",
       "date": {
         "year": 2022,
         "month": 10,
@@ -109,6 +138,7 @@
         "circa": false,
         "text": "den 7 oktober"
       },
+      "description": "Den gamla huvudbyggnaden vid seminariet täcktes in inför vinterns renoveringsarbeten 2022.",
       "people": [],
       "places": [
         "Seminariets huvudbyggnad"
@@ -143,22 +173,23 @@
     {
       "image": 4,
       "places": [
-        "Residenshuset"
+        "Direktorsbostaden",
+        "Seminariets internat"
       ],
       "year": 1947
     },
     {
       "image": 5,
       "places": [
-        "Seminariets verkstadsbyggnad",
-        "Seminariets kosthåll"
+        "Verkstadsbyggnaden",
+        "Kosthållet"
       ],
       "year": 1947
     },
     {
       "image": 6,
       "places": [
-        "Seminariets kosthåll"
+        "Kosthållet"
       ],
       "year": 1957
     },
@@ -177,16 +208,8 @@
       "year": 2022
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:59.843Z"
-    }
-  ],
   "contentHash": "cf89ded40a3d7e980d91c5b12c9bf2f51dc538d1bf5b251e584c23a77b55843c",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

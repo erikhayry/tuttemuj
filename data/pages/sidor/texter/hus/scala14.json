@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/scala14.html",
   "title": "Takläggning på Scala i mars 2014",
-  "summary": "När Bio Scala fick nytt plåttak 2014 mindes Lars Pensar hur han som sexåring såg bygget efter kriget, de första filmerna – Pauligs reklamfilm, Snövit och Rännstensungar – och den första cinemascopefilmen 1957.",
+  "summary": "Bio Scala får nytt plåttak i mars 2014, och Lars Pensar minns hur han som sexåring såg den nya biografen byggas efter kriget. Han berättar också om de första filmerna han såg där och om ombyggnaden som gav plats för cinemascope 1957.",
   "topics": [
-    "bio",
-    "minnen",
-    "byggarbeten"
+    "biograf",
+    "film",
+    "barndomsminnen",
+    "renovering"
   ],
   "people": [
     {
@@ -18,27 +19,21 @@
     {
       "name": "Folke",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Gick på bio med berättaren."
     },
     {
       "name": "Hugo Casén",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
     }
   ],
   "places": [
     {
-      "name": "Bio Scala",
+      "name": "Scala",
       "kind": "building",
       "alternateNames": [
-        "Scala"
+        "Bio Scala"
       ],
       "uses": [
         {
@@ -55,35 +50,37 @@
       "name": "Folkhögskolans internat",
       "kind": "building",
       "alternateNames": []
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Bio Scala byggs",
-      "date": {
-        "year": 1946,
-        "circa": true,
-        "text": "knappt sex år"
-      },
-      "people": [],
-      "places": [
-        "Bio Scala"
-      ]
-    },
-    {
-      "title": "Första cinemascopefilmen",
+      "title": "Cinemascope på Scala",
       "date": {
         "year": 1957,
         "circa": false,
         "text": "1957"
       },
+      "description": "Efter att bio Scala byggts om visades en cinemascopefilm där 1957.",
       "people": [],
       "places": [
-        "Bio Scala"
+        "Scala"
       ]
     },
     {
-      "title": "Scala får nytt tak",
+      "title": "Nytt tak på Scala",
       "date": {
         "year": 2014,
         "month": 3,
@@ -91,20 +88,31 @@
         "circa": false,
         "text": "den 26 mars 2014"
       },
+      "description": "Bio Scala fick nytt plåttak våren 2014 efter ett längre avbrott i arbetet.",
       "people": [],
       "places": [
-        "Bio Scala"
+        "Scala"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En sexåring följer med sin pappa till bygget av nya bio Scala efter kriget och ser en svarthårig man klättra högt uppe i takstolarna och ropa order. Snart sitter pojken i salongen och ser reklamfilmer, Snövit och svenska filmer.",
+    "reason": "Barnets häpnad inför bygget och bioupplevelsen fångar efterkrigstidens framtidstro i en liten stad.",
+    "characters": [
+      "Lars Pensar"
+    ],
+    "places": [
+      "Scala"
+    ]
+  },
   "pageType": "story",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Bio Scala",
+        "Scala",
         "Hugo Caséns gård"
       ],
       "year": 2014
@@ -112,21 +120,13 @@
     {
       "image": 2,
       "places": [
-        "Bio Scala"
+        "Scala"
       ],
       "year": 2014
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "3aa64211084785c8da1ec166d1cfd8043936475f7b99ddab51a507e0080e96d3",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

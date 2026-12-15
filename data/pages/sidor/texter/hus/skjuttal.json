@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/skjuttal.htm",
   "title": "Torget i slutet på 1950-talet",
-  "summary": "Fotografi av torget i slutet av 1950-talet med ett skjutbanetält för luftgevärsskytte och burkkastning och bilar som Ford Thames, Pobeda och Opel Rekord; esplanaden enkelriktades 1955.",
+  "summary": "Torget och Normalskolan i slutet av 1950-talet, med ett skjutbanetält där man sköt luftgevär och kastade boll på burkar några somrar. Bilarna på bilden är från omkring 1956, och esplanaden enkelriktades 1955.",
   "topics": [
     "torget",
     "nöjen",
@@ -11,13 +11,6 @@
   "people": [
     {
       "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Kim Söderström",
       "alternateNames": [],
       "roles": []
     }
@@ -37,14 +30,48 @@
       }
     },
     {
-      "name": "Skjutbanetältet på torget",
-      "kind": "landmark",
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Normen"
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Skjutbanetältet",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Tält på torget några somrar med luftgevärsskytte och bollkastning.",
       "uses": [
         {
           "use": "skjutbana"
         }
       ]
+    },
+    {
+      "name": "Handelslagshörnet",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Poliskammaren",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5221649,
+        "lng": 22.5310114,
+        "match": "name",
+        "gazetteerName": "ämbetshuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Topeliusesplanaden",
@@ -60,19 +87,6 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Poliskammaren",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5221649,
-        "lng": 22.5310114,
-        "match": "name",
-        "gazetteerName": "ämbetshuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
@@ -83,21 +97,11 @@
         "circa": false,
         "text": "1955"
       },
+      "description": "Esplanaden enkelriktades 1955, och samtidigt flyttades kiosken väster om gamla poliskammaren bort.",
       "people": [],
       "places": [
-        "Topeliusesplanaden"
-      ]
-    },
-    {
-      "title": "Skjutbanetältet på torget",
-      "date": {
-        "year": 1958,
-        "circa": true,
-        "text": "i slutet på 1950-talet"
-      },
-      "people": [],
-      "places": [
-        "Skjutbanetältet på torget"
+        "Topeliusesplanaden",
+        "Poliskammaren"
       ]
     }
   ],
@@ -109,20 +113,13 @@
       "image": 1,
       "places": [
         "Torget",
-        "Skjutbanetältet på torget"
+        "Normalskolan",
+        "Skjutbanetältet"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "2f7304711ae333c32256108f1168c12bf756ef9c30dc2ae3e220f5340b04351d",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:46:59.145Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

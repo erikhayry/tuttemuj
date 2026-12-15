@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/lindfors.htm",
-  "title": "Lindfors",
-  "summary": "Leo Lindfors gula hus Bergelund vid Andrasjövägen, som han själv timrade av virke från tändsticksfabriken, och familjen med sex barn som spreds till Sverige och Kanada. Huset revs senast 1985 när Skogsvallen byggdes.",
+  "title": "Lindfors 1970- eller 80-tal",
+  "summary": "Leo Lindfors timrade själv sitt gula hus Bergelund vid Andrasjövägen av timmer från tändsticksfabriken. Huset var sista utposten längs vägen och revs senast när Skogsvallen började byggas 1985; ungefär där står idag biljettkiosken.",
   "topics": [
-    "hus",
-    "familj",
-    "emigration",
-    "rivna hus"
+    "gårdar",
+    "rivna hus",
+    "familj"
   ],
   "people": [
     {
@@ -47,10 +46,8 @@
       "roles": []
     },
     {
-      "name": "Greta Åberg",
-      "alternateNames": [
-        "Greta Lindfors"
-      ],
+      "name": "Greta Lindfors",
+      "alternateNames": [],
       "roles": []
     },
     {
@@ -66,37 +63,22 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Woldemar Backman",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Lindfors",
+      "name": "Bergelund",
       "kind": "building",
       "alternateNames": [
-        "Bergelund"
+        "Lindfors"
       ],
-      "address": "Andrasjövägen",
-      "description": "Leo Lindfors gula hus, timrat av virke från tändsticksfabriken; rivet senast 1985 när Skogsvallen byggdes.",
-      "geo": {
-        "lat": 63.5219692,
-        "lng": 22.4894431,
-        "match": "address",
-        "gazetteerName": "andrasjövägen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "address": "Bergelund, Andrasjövägen",
+      "description": "Gulmålat timmerhus vid Andrasjövägen, rivet senast 1985.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
     },
     {
       "name": "Andrasjövägen",
@@ -112,12 +94,36 @@
       }
     },
     {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Skogsvallen",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "idrottsplan",
+          "startYear": 1985
+        }
+      ]
     },
     {
       "name": "Tändsticksfabriken",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby Pälsningscentral",
       "kind": "building",
       "alternateNames": []
     },
@@ -136,37 +142,23 @@
     },
     {
       "name": "Kärras",
-      "kind": "farm",
+      "kind": "village",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Familjefoto vid Bergelund",
-      "date": {
-        "year": 1944,
-        "circa": true,
-        "text": "1944 eller -45"
-      },
-      "people": [
-        "Leo Lindfors",
-        "Elin Lindfors"
-      ],
-      "places": [
-        "Lindfors"
-      ]
-    },
-    {
-      "title": "Huset rivs när Skogsvallen byggs",
+      "title": "Skogsvallen börjar byggas",
       "date": {
         "year": 1985,
         "circa": false,
-        "text": "senast när Skogsvallen började byggas 1985"
+        "text": "1985"
       },
+      "description": "Skogsvallen vid Andrasjövägen började byggas 1985, och Leo Lindfors hus Bergelund revs senast då.",
       "people": [],
       "places": [
-        "Lindfors",
-        "Skogsvallen"
+        "Skogsvallen",
+        "Bergelund"
       ]
     }
   ],
@@ -175,39 +167,53 @@
   "relations": [
     {
       "person": "Leo Lindfors",
-      "place": "Lindfors",
+      "place": "Bergelund",
       "relation": "built"
     },
     {
       "person": "Leo Lindfors",
-      "place": "Lindfors",
-      "relation": "owned"
+      "place": "Bergelund",
+      "relation": "lived"
+    },
+    {
+      "person": "Elin Lindfors",
+      "place": "Bergelund",
+      "relation": "lived"
+    },
+    {
+      "person": "Elin Lindfors",
+      "place": "Forsbacka",
+      "relation": "born"
+    },
+    {
+      "person": "Leo Lindfors",
+      "place": "Kärras",
+      "relation": "born"
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Lindfors"
+        "Bergelund"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Lindfors"
+        "Bergelund",
+        "Andrasjön"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Bergelund"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "b8b41dcdde77a3981dc6000d21be4ba99b5e191a64da42803431562d439e88fe",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

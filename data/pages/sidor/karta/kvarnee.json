@@ -1,22 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/kvarnee.htm",
   "title": "Stadskvarnen – Town mill",
-  "summary": "Engelsk bildtext om stadskvarnen vid Juthforsen, där det funnits vattenkvarn åtminstone sedan 1660. Kvarnen på bilden byggdes 1759 och revs 1984; till vänster syns sommarvärdshuset på Brunnsholmarna.",
+  "summary": "Engelskspråkig bildsida ur serie 1900-1 om stadskvarnen vid Juthforsen, där det funnits vattenkvarn sedan åtminstone 1660. Kvarnen på bilden byggdes 1759 och revs 1984; till vänster syns sommarvärdshuset Brunnsholmarna.",
   "topics": [
     "kvarn",
-    "älven",
-    "fotografi"
+    "forsen",
+    "värdshus"
   ],
   "people": [],
   "places": [
     {
       "name": "Stadskvarnen",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Vattenkvarn vid Juthforsen.",
+      "alternateNames": [
+        "Kvarnen"
+      ],
       "uses": [
         {
-          "use": "vattenkvarn",
+          "use": "kvarn",
           "startYear": 1759,
           "endYear": 1984
         }
@@ -34,7 +35,7 @@
       "name": "Juthforsen",
       "kind": "waterbody",
       "alternateNames": [
-        "Juth-rapid"
+        "Juth-forsen"
       ],
       "geo": {
         "lat": 63.52084241328539,
@@ -49,7 +50,6 @@
       "name": "Brunnsholmarna",
       "kind": "island",
       "alternateNames": [],
-      "description": "Sommarvärdshus.",
       "uses": [
         {
           "use": "sommarvärdshus"
@@ -67,12 +67,13 @@
   ],
   "events": [
     {
-      "title": "Vattenkvarn vid Juthforsen omnämns",
+      "title": "Vattenkvarn vid Juthforsen",
       "date": {
         "year": 1660,
         "circa": false,
         "text": "At least since 1660"
       },
+      "description": "Det har funnits en vattenkvarn vid Juthforsen i Nykarleby åtminstone sedan 1660.",
       "people": [],
       "places": [
         "Juthforsen"
@@ -85,6 +86,7 @@
         "circa": false,
         "text": "built in 1759"
       },
+      "description": "Stadskvarnen vid Juthforsen byggdes 1759.",
       "people": [],
       "places": [
         "Stadskvarnen"
@@ -97,6 +99,7 @@
         "circa": false,
         "text": "demolished in 1984"
       },
+      "description": "Stadskvarnen vid Juthforsen revs 1984.",
       "people": [],
       "places": [
         "Stadskvarnen"
@@ -111,21 +114,12 @@
       "image": 1,
       "places": [
         "Stadskvarnen",
-        "Brunnsholmarna",
-        "Juthforsen"
+        "Brunnsholmarna"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
   "contentHash": "68ea7bb12ace56b01a4619cc8e5939e74dce74488abed8f35731be59a5df1cce",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:23:05.595Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

@@ -1,25 +1,16 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kyrkobyskola.html",
   "title": "F.d. Kyrkoby skola 2017",
-  "summary": "Kyrkoby skola, timrad av virket från den förra prostgården och öppnad 1923, som var folkskola, finsk skola och arbetscentral innan den revs i oktober 2017.",
+  "summary": "Kyrkoby skola timrades av virke från den förra prostgården och öppnade den 29 augusti 1923. Den var folkskola till 1964 och finsk skola till 1997, och revs den 6 oktober 2017 när arbetscentralen flyttat till ett nybygge intill.",
   "topics": [
     "skola",
-    "rivna hus"
+    "rivning"
   ],
   "people": [
     {
       "name": "Ture Granqvist",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "F. L.",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     },
     {
       "name": "Lars Pensar",
@@ -37,8 +28,7 @@
         "Kyrkoby folkskola",
         "Uudenkaarlepyyn suomalainen koulu"
       ],
-      "address": "Joupersgatan 2",
-      "description": "Timrad 1923 av virke från förra prostgården på Jeansborgs mark; riven 2017.",
+      "description": "Timrad skola på Jeansborgs bröståkers mark, riven 2017.",
       "uses": [
         {
           "use": "folkskola",
@@ -55,12 +45,12 @@
         }
       ],
       "geo": {
-        "lat": 63.5175827,
-        "lng": 22.5271513,
-        "match": "address",
-        "gazetteerName": "joupersgatan 2",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
+        "lat": 63.51835179085641,
+        "lng": 22.527190709333077,
+        "match": "name",
+        "gazetteerName": "kyrkoby skola",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     },
     {
@@ -78,13 +68,40 @@
     },
     {
       "name": "Prostgården",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": []
     },
     {
       "name": "Nyboda arbetscentral",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Joupersgatan 2",
+      "uses": [
+        {
+          "use": "arbetscentral"
+        }
+      ],
+      "geo": {
+        "lat": 63.5175827,
+        "lng": 22.5271513,
+        "match": "address",
+        "gazetteerName": "joupersgatan 2",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kyrkoby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "name",
+        "gazetteerName": "kyrkoby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -97,22 +114,11 @@
         "circa": false,
         "text": "den 29 aug. 1923"
       },
+      "description": "Kyrkoby skola, timrad av virke från den förra prostgården, öppnade för elever den 29 augusti 1923.",
       "people": [],
       "places": [
-        "Kyrkoby skola"
-      ]
-    },
-    {
-      "title": "Skolan blir finsk skola",
-      "date": {
-        "year": 1964,
-        "endYear": 1997,
-        "circa": false,
-        "text": "1964–1997"
-      },
-      "people": [],
-      "places": [
-        "Kyrkoby skola"
+        "Kyrkoby skola",
+        "Prostgården"
       ]
     },
     {
@@ -124,6 +130,7 @@
         "circa": false,
         "text": "den 6 oktober 2017"
       },
+      "description": "Den 94 år gamla Kyrkoby skola revs den 6 oktober 2017.",
       "people": [],
       "places": [
         "Kyrkoby skola"
@@ -142,59 +149,10 @@
       "year": 2017
     },
     {
-      "image": 2,
-      "places": [
-        "Kyrkoby skola"
-      ],
-      "year": 2017
-    },
-    {
-      "image": 3,
-      "places": [
-        "Kyrkoby skola"
-      ],
-      "year": 2017
-    },
-    {
-      "image": 4,
-      "places": [
-        "Kyrkoby skola"
-      ],
-      "year": 2017
-    },
-    {
-      "image": 5,
-      "places": [
-        "Kyrkoby skola"
-      ],
-      "year": 2017
-    },
-    {
-      "image": 6,
-      "places": [
-        "Kyrkoby skola"
-      ],
-      "year": 2017
-    },
-    {
-      "image": 7,
-      "places": [
-        "Kyrkoby skola"
-      ],
-      "year": 2017
-    },
-    {
       "image": 8,
       "places": [
         "Kyrkoby skola",
         "Nyboda arbetscentral"
-      ],
-      "year": 2017
-    },
-    {
-      "image": 9,
-      "places": [
-        "Kyrkoby skola"
       ],
       "year": 2017
     },
@@ -220,16 +178,8 @@
       "year": 2017
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "db5e43a2e38ab8fa7e6dc279fdbef03e63c4fdc770559881839f4580cdc85816",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

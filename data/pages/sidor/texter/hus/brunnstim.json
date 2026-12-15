@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/brunnstim.htm",
   "title": "Brunnstimra 2003",
-  "summary": "Resterna av en timrad brunn som kom fram vid grundrenoveringen av Kyrkogatan sommaren 2003 i korsningen med Bankgatan, nära kyrkbrunnen.",
+  "summary": "När Kyrkogatan grundrenoverades sommaren 2003 dök resterna av vad som kan ha varit en timrad brunn upp i korsningen med Bankgatan, nära Kyrkbrunnen.",
   "topics": [
     "brunnar",
-    "arkeologi"
+    "gatuarbete",
+    "fynd"
   ],
   "people": [
     {
@@ -20,22 +21,11 @@
       "name": "Brunnstimran vid Kyrkogatan",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Rester av en timrad brunn vid korsningen Kyrkogatan–Bankgatan."
-    },
-    {
-      "name": "Stadsbrunnen",
-      "kind": "landmark",
-      "alternateNames": [
-        "Kyrkbrunnen"
-      ],
-      "geo": {
-        "lat": 63.52286476510718,
-        "lng": 22.52744791504833,
-        "match": "name",
-        "gazetteerName": "stadsbrunnen",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "brunn"
+        }
+      ]
     },
     {
       "name": "Kyrkogatan",
@@ -62,19 +52,35 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Kyrkbrunnen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52281787172463,
+        "lng": 22.527306701582177,
+        "match": "name",
+        "gazetteerName": "kyrkbrunnen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Timrad brunn hittas vid grundrenoveringen av Kyrkogatan",
+      "title": "Timrad brunn hittas",
       "date": {
         "year": 2003,
         "circa": false,
         "text": "sommaren 2003"
       },
+      "description": "Vid grundrenoveringen av Kyrkogatan hittades resterna av en möjlig timrad brunn i korsningen med Bankgatan.",
       "people": [],
       "places": [
-        "Brunnstimran vid Kyrkogatan"
+        "Brunnstimran vid Kyrkogatan",
+        "Kyrkogatan",
+        "Bankgatan"
       ]
     }
   ],
@@ -88,21 +94,13 @@
         "Brunnstimran vid Kyrkogatan",
         "Kyrkogatan",
         "Bankgatan",
-        "Stadsbrunnen"
+        "Kyrkbrunnen"
       ],
       "year": 2003
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "3dcd69d9ca05da1c90676820ecb115e3d6af0fce358a2b0e04bf17c592a535c0",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

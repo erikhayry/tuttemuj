@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/blomstro.htm",
   "title": "Blomströmska gården",
-  "summary": "Gården på Gustav Adolfsgatan 9 där tre generationer Blomström drev stadens äldsta affär, ett urmakeri, från 1892 till omkring 1970. Tomten ropades in av en f.d. lots 1860, huset revs på 1980-talet och blev till slut parkering för församlingshemmet.",
+  "summary": "Blomströmska gården på Gustav Adolfsgatan 9 rymde urmakeriet som Isak Blomström grundade 1892 och som tre generationer drev till omkring 1970. Gården revs troligen i början av 1980-talet, och 2006 blev tomten parkering för församlingshemmet.",
   "topics": [
-    "hus",
     "urmakare",
-    "handel",
-    "rivna hus",
-    "ägarlängd"
+    "ägarlängd",
+    "rivning",
+    "handel"
   ],
   "people": [
     {
@@ -18,9 +17,16 @@
       ]
     },
     {
-      "name": "Karl Erik Halein",
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Carl Halein",
       "alternateNames": [
-        "Carl Halein"
+        "Karl Erik Halein"
       ],
       "birthYear": 1840,
       "deathYear": 1883,
@@ -58,25 +64,7 @@
       ]
     },
     {
-      "name": "Rudolf Olson",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
       "name": "Möbel-Kalle",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Drev möbelaffär i gården."
-    },
-    {
-      "name": "Robert Åsbacka",
       "alternateNames": [],
       "roles": []
     },
@@ -86,25 +74,6 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Håkan Anttila",
-      "alternateNames": [],
-      "roles": [
-        "journalist"
-      ]
-    },
-    {
-      "name": "Stefan Fors",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
     }
   ],
   "places": [
@@ -112,17 +81,23 @@
       "name": "Blomströmska gården",
       "kind": "building",
       "alternateNames": [
-        "Blomströms",
-        "Tomt 22"
+        "Blomströms gård",
+        "Tomt nr 22"
       ],
       "address": "Gustav Adolfsgatan 9",
-      "description": "Vid korsningen med Sollefteågatan; urmakeri 1892–ca 1970, riven i början av 1980-talet.",
       "uses": [
+        {
+          "use": "urmakeri",
+          "startYear": 1892
+        },
+        {
+          "use": "glasmästeri"
+        },
         {
           "use": "möbelaffär"
         },
         {
-          "use": "glasfirma"
+          "use": "fotoateljé"
         },
         {
           "use": "parkeringsplats",
@@ -136,30 +111,6 @@
         "gazetteerName": "gustav adolfsgatan 9",
         "gazetteerKind": "address",
         "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Salemförsamlingens bönehus",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Revs i mitten av 1970-talet.",
-      "uses": [
-        {
-          "use": "bönehus"
-        }
-      ]
-    },
-    {
-      "name": "Församlingshemmet",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.520578859366424,
-        "lng": 22.53289007604204,
-        "match": "name",
-        "gazetteerName": "församlingshemmet",
-        "gazetteerKind": "building",
-        "source": "manual"
       }
     },
     {
@@ -187,11 +138,34 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Församlingshemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.520578859366424,
+        "lng": 22.53289007604204,
+        "match": "name",
+        "gazetteerName": "församlingshemmet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Salemförsamlingens bönehus",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bönehus"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Carl Broman ropar in tomt 22",
+      "title": "Tomt 22 ropas in",
       "date": {
         "year": 1860,
         "month": 1,
@@ -199,6 +173,7 @@
         "circa": false,
         "text": "den 11 januari 1860"
       },
+      "description": "Före detta lotsen Carl Broman ropade in tomt 22 vid Gustav Adolfsgatan på auktion för 90 rubel.",
       "people": [
         "Carl Broman"
       ],
@@ -207,12 +182,13 @@
       ]
     },
     {
-      "title": "Isak Blomström grundar urmakeri",
+      "title": "Blomströms urmakeri grundas",
       "date": {
         "year": 1892,
         "circa": false,
         "text": "År 1892"
       },
+      "description": "Isak Blomström grundade urmakeriet i Blomströmska gården på Gustav Adolfsgatan 9.",
       "people": [
         "Isak Blomström"
       ],
@@ -227,31 +203,10 @@
         "circa": false,
         "text": "1896"
       },
+      "description": "Urmakeriet i Blomströmska gården togs över av Isak Blomströms son A. J. Blomström.",
       "people": [
         "A. J. Blomström"
       ],
-      "places": []
-    },
-    {
-      "title": "A. J. Blomström råkar ut för en olyckshändelse",
-      "date": {
-        "year": 1913,
-        "circa": false,
-        "text": "1913"
-      },
-      "people": [
-        "A. J. Blomström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Uthus brinner",
-      "date": {
-        "year": 1928,
-        "circa": false,
-        "text": "1928"
-      },
-      "people": [],
       "places": [
         "Blomströmska gården"
       ]
@@ -263,45 +218,26 @@
         "circa": false,
         "text": "från 1947"
       },
+      "description": "Sonsonen Lennart Blomström tog över urmakeriet och drev det till omkring 1970.",
       "people": [
         "Lennart Blomström"
       ],
-      "places": []
-    },
-    {
-      "title": "Urmakeriet upphör",
-      "date": {
-        "year": 1970,
-        "circa": true,
-        "text": "omkring 1970"
-      },
-      "people": [],
       "places": [
         "Blomströmska gården"
       ]
     },
     {
-      "title": "Gården rivs",
-      "date": {
-        "year": 1980,
-        "circa": true,
-        "text": "i början på åttiotalet (?)"
-      },
-      "people": [],
-      "places": [
-        "Blomströmska gården"
-      ]
-    },
-    {
-      "title": "Parkeringsplats anläggs på tomten",
+      "title": "Parkeringsplats anläggs",
       "date": {
         "year": 2006,
         "circa": false,
         "text": "sommaren 2006"
       },
+      "description": "På den tomma tomten efter Blomströmska gården anlades en parkeringsplats för församlingshemmet.",
       "people": [],
       "places": [
-        "Blomströmska gården"
+        "Blomströmska gården",
+        "Församlingshemmet"
       ]
     }
   ],
@@ -315,9 +251,30 @@
       "startYear": 1860
     },
     {
-      "person": "Karl Erik Halein",
+      "person": "Carl Halein",
       "place": "Blomströmska gården",
       "relation": "lived"
+    },
+    {
+      "person": "Isak Blomström",
+      "place": "Blomströmska gården",
+      "relation": "ran",
+      "startYear": 1892,
+      "endYear": 1896
+    },
+    {
+      "person": "A. J. Blomström",
+      "place": "Blomströmska gården",
+      "relation": "ran",
+      "startYear": 1896,
+      "endYear": 1947
+    },
+    {
+      "person": "Lennart Blomström",
+      "place": "Blomströmska gården",
+      "relation": "ran",
+      "startYear": 1947,
+      "endYear": 1970
     },
     {
       "person": "Möbel-Kalle",
@@ -331,7 +288,8 @@
       "places": [
         "Blomströmska gården",
         "Gustav Adolfsgatan",
-        "Sollefteågatan"
+        "Sollefteågatan",
+        "Salemförsamlingens bönehus"
       ],
       "year": 1973
     },
@@ -349,16 +307,8 @@
       "year": 2004
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "304e2b98d23816c6232565295ac49847c33d8e398e9fceb78fb13935f6010538",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

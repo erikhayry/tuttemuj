@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/janssons.htm",
   "title": "Janssons gård",
-  "summary": "Huset på Källbackgatan 10 med sin snickarglädje sägs vara det gamla kronomagasinet från Norrtull, som snickaren Karl Uno Sarlin flyttade och byggde upp 1907. Fortfarande kan man känna smak av salt under stockarna i potatiskällaren.",
+  "summary": "Huset vid Källbackgatan 10 sägs vara det gamla kronomagasinet från Norrtull, som snickaren Karl Uno Sarlin flyttade hit 1907. Än idag smakar stockarna i potatiskällaren salt. Fotot med snickarglädje är taget den 7 mars 2006.",
   "topics": [
-    "hus",
+    "gårdar",
     "flyttade hus",
-    "kronomagasin"
+    "magasin"
   ],
   "people": [
     {
@@ -63,11 +63,18 @@
     {
       "name": "Janssons gård",
       "kind": "building",
-      "alternateNames": [
-        "Tomt 89"
-      ],
+      "alternateNames": [],
       "address": "Källbackgatan 10",
-      "description": "Huset sägs vara det gamla kronomagasinet från Norrtull, flyttat hit 1907.",
+      "description": "Hus på tomt nr 89, enligt uppgift det gamla kronomagasinet från Norrtull, flyttat 1907. Norra delen tillbyggd 1978.",
+      "uses": [
+        {
+          "use": "magasin"
+        },
+        {
+          "use": "bostad",
+          "startYear": 1907
+        }
+      ],
       "geo": {
         "lat": 63.5252101,
         "lng": 22.5376656,
@@ -78,29 +85,37 @@
       }
     },
     {
-      "name": "Kronomagasinet vid Norrtull",
-      "kind": "building",
+      "name": "Källbackgatan",
+      "kind": "street",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "magasin"
-        }
-      ]
+      "geo": {
+        "lat": 63.52501299999999,
+        "lng": 22.5386757,
+        "match": "name",
+        "gazetteerName": "källbackgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Norrtull",
+      "kind": "landmark",
+      "alternateNames": []
     },
     {
       "name": "Liima-Jannes snickeri",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Norrtull",
-      "kind": "district",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "snickeri"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Anna Hjelt ropar in tomt 89",
+      "title": "Tomt 89 ropas in",
       "date": {
         "year": 1859,
         "month": 9,
@@ -108,6 +123,7 @@
         "circa": false,
         "text": "den 13 september 1859"
       },
+      "description": "Skräddaränkan Anna Hjelt ropade in tomt nr 89 vid Källbackgatan för 20 rubel.",
       "people": [
         "Anna Hjelt"
       ],
@@ -116,60 +132,37 @@
       ]
     },
     {
-      "title": "Kronomagasinet flyttas och byggs upp på Källbackgatan",
+      "title": "Kronomagasinet flyttas till Källbackgatan",
       "date": {
         "year": 1907,
         "circa": false,
         "text": "år 1907"
       },
+      "description": "Snickaren Karl Uno Sarlin flyttade 1907 det gamla kronomagasinet från Norrtull och byggde upp det som bostadshus vid Källbackgatan 10.",
       "people": [
         "Karl Uno Sarlin"
       ],
       "places": [
         "Janssons gård",
-        "Kronomagasinet vid Norrtull"
+        "Norrtull"
       ]
     },
     {
-      "title": "Rolf och Sylvi Jansson köper gården",
-      "date": {
-        "year": 1967,
-        "circa": true,
-        "text": "1967 eller -68"
-      },
-      "people": [
-        "Rolf Jansson",
-        "Sylvi Jansson"
-      ],
-      "places": []
-    },
-    {
-      "title": "Norra delen byggs till",
+      "title": "Huset byggs till",
       "date": {
         "year": 1978,
         "circa": false,
         "text": "år 1978"
       },
+      "description": "Den norra delen av huset vid Källbackgatan 10 byggdes till 1978.",
       "people": [],
       "places": [
         "Janssons gård"
       ]
-    },
-    {
-      "title": "Aki Björklund blir ägare",
-      "date": {
-        "year": 2021,
-        "circa": false,
-        "text": "Sedan 2021"
-      },
-      "people": [
-        "Aki Björklund"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Anna Hjelt",
@@ -193,11 +186,6 @@
       "person": "August Nyberg",
       "place": "Janssons gård",
       "relation": "owned"
-    },
-    {
-      "person": "August Nyberg",
-      "place": "Janssons gård",
-      "relation": "lived"
     },
     {
       "person": "Rolf Jansson",
@@ -225,21 +213,14 @@
     {
       "image": 1,
       "places": [
-        "Janssons gård"
+        "Janssons gård",
+        "Källbackgatan"
       ],
       "year": 2006
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "8ffc558902ae4e8e6f093de053d4830e854ff56f0afb6282d7621eafb97cb56a",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:14:10.036Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

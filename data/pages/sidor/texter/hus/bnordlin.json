@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/bnordlin.htm",
   "title": "Nykarleby Andelskassas gård",
-  "summary": "Rådman Carl Nylunds ståtliga handelsgård vid torget från 1860-talet, senare handlande Nordlings, Österbottens Kötts butik och Andelskassans bank, tills den revs 1978 för ett mörkt tegelhus. Sidan har minnen från ÖK-butiken 1946 och bilder från gården strax före rivningen.",
+  "summary": "Rådman Carl Nylunds ståtliga handelsgård vid torget på Sollefteågatan 9, byggd i början av 1860-talet, ägdes senare av handlanden Joel Nordling, Österbottens Kött och Nykarleby Andelskassa. Huset revs 1978 och ersattes av Vasa Andelsbanks bank- och affärshus i mörkt tegel.",
   "topics": [
-    "hus",
-    "handel",
+    "handelsgård",
     "bank",
     "torget",
-    "rivna hus"
+    "rivning",
+    "handel"
   ],
   "people": [
     {
@@ -17,13 +17,6 @@
       ],
       "roles": [
         "rådman",
-        "handelsman"
-      ]
-    },
-    {
-      "name": "J. P. Holmström",
-      "alternateNames": [],
-      "roles": [
         "handlande"
       ]
     },
@@ -35,16 +28,19 @@
       ]
     },
     {
-      "name": "Erik Birck",
+      "name": "J. P. Holmström",
       "alternateNames": [],
       "roles": [
-        "historiker"
+        "handlande"
       ]
     },
     {
-      "name": "J. L. Birck",
+      "name": "Erik Birck",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "fotograf",
+        "historiker"
+      ]
     },
     {
       "name": "Ragnar Nordström",
@@ -104,62 +100,76 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "U. Lindström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Oscar Nikula",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "John Nylund",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Nylundska gården",
+      "name": "Nylunds gård",
       "kind": "building",
       "alternateNames": [
         "Nykarleby Andelskassas gård",
-        "Rådman Carl Nylunds gård",
-        "Tomt 19",
+        "Tomt nr 19",
         "Nordlings gård"
       ],
-      "address": "tomt nr 19 vid S. Torggatan",
-      "description": "Sollefteågatan 9 vid korsningen med Topeliusesplanaden, mot torget; byggd i början av 1860-talet, riven 1978.",
+      "address": "Sollefteågatan 9",
       "uses": [
         {
-          "use": "köttaffär"
+          "use": "handelsgård"
         },
         {
-          "use": "andelsbank",
-          "startYear": 1958
+          "use": "köttbutik",
+          "startYear": 1952,
+          "endYear": 1958
+        },
+        {
+          "use": "bank",
+          "startYear": 1958,
+          "endYear": 1978
         },
         {
           "use": "elaffär"
-        },
-        {
-          "use": "bönelokal"
-        },
-        {
-          "use": "tygaffär"
         }
       ],
       "geo": {
-        "lat": 63.52166921690244,
-        "lng": 22.529908755695946,
+        "lat": 63.52169910000001,
+        "lng": 22.5299288,
+        "match": "address",
+        "gazetteerName": "sollefteågatan 9",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sollefteågatan",
+      "kind": "street",
+      "alternateNames": [
+        "S. Torggatan",
+        "Södra Torggatan",
+        "Köpmansgatan"
+      ],
+      "geo": {
+        "lat": 63.52178359999999,
+        "lng": 22.5301266,
         "match": "name",
-        "gazetteerName": "nylunds/nordlings gård",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [
+        "Västra Esplanadgatan",
+        "V. Esplanadgatan"
+      ],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
@@ -176,26 +186,15 @@
       }
     },
     {
-      "name": "Lybeckska huset",
+      "name": "Torghallen",
       "kind": "building",
-      "alternateNames": [
-        "Nordea"
-      ]
-    },
-    {
-      "name": "Esso",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bensinstation"
-        }
-      ]
+      "alternateNames": []
     },
     {
       "name": "Andelsbanken",
       "kind": "building",
       "alternateNames": [],
+      "description": "Bank- och affärshus i mörkt tegel, inflyttningsklart 1979.",
       "uses": [
         {
           "use": "bank",
@@ -204,14 +203,11 @@
       ]
     },
     {
-      "name": "Torghallen",
+      "name": "Lybeckska huset",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Florina",
-      "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Nordea"
+      ]
     },
     {
       "name": "De gamlas hem",
@@ -227,14 +223,19 @@
       }
     },
     {
-      "name": "Grönhuset",
+      "name": "Esso",
       "kind": "building",
       "alternateNames": [],
       "uses": [
         {
-          "use": "elaffär"
+          "use": "bensinstation"
         }
-      ],
+      ]
+    },
+    {
+      "name": "Grönhuset",
+      "kind": "building",
+      "alternateNames": [],
       "geo": {
         "lat": 63.52289328655638,
         "lng": 22.531447179848815,
@@ -242,6 +243,35 @@
         "gazetteerName": "gröna huset",
         "gazetteerKind": "building",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden 23",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Topeliusesplanaden 23",
+      "geo": {
+        "lat": 63.52488229999999,
+        "lng": 22.5323009,
+        "match": "address",
+        "gazetteerName": "topeliusesplanaden 23",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [
+        "Normalskolan"
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
       }
     },
     {
@@ -269,106 +299,38 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Normen",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
-        "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Sollefteågatan",
-      "kind": "street",
-      "alternateNames": [
-        "S. Torggatan",
-        "Köpmansgatan"
-      ],
-      "geo": {
-        "lat": 63.52178359999999,
-        "lng": 22.5301266,
-        "match": "name",
-        "gazetteerName": "sollefteågatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Västra Esplanadgatan",
-      "kind": "street",
-      "alternateNames": [
-        "V. Esplanadgatan",
-        "Topeliusesplanaden"
-      ],
-      "geo": {
-        "lat": 63.52218544975374,
-        "lng": 22.530324736737978,
-        "match": "name",
-        "gazetteerName": "västra esplanadgatan",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Topeliusesplanaden 23",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Topeliusesplanaden 23",
-      "geo": {
-        "lat": 63.52488229999999,
-        "lng": 22.5323009,
-        "match": "address",
-        "gazetteerName": "topeliusesplanaden 23",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Bankgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5222074,
-        "lng": 22.5351597,
-        "match": "name",
-        "gazetteerName": "bankgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [
     {
-      "title": "Carl Nylund bygger gården",
+      "title": "Nylunds gård byggs",
       "date": {
         "year": 1860,
-        "circa": true,
+        "circa": false,
         "text": "i början på 1860-talet"
       },
+      "description": "Rådmannen och handlanden Carl Nylund byggde en ståtlig handelsgård på tomt 19 vid torget.",
       "people": [
         "Carl Nylund"
       ],
       "places": [
-        "Nylundska gården"
+        "Nylunds gård"
       ]
     },
     {
-      "title": "Gården säljs till J. P. Holmström",
+      "title": "Gården säljs till Holmström",
       "date": {
         "year": 1906,
         "circa": false,
         "text": "1906"
       },
+      "description": "Nylunds gård vid torget såldes till handlanden J. P. Holmström.",
       "people": [
         "J. P. Holmström"
       ],
-      "places": []
+      "places": [
+        "Nylunds gård"
+      ]
     },
     {
       "title": "Joel Nordling köper gården",
@@ -376,137 +338,84 @@
         "year": 1911,
         "month": 2,
         "circa": false,
-        "text": "17.02.1911"
+        "text": "Österbottniska Posten, 17.02.1911"
       },
+      "description": "Handlanden Joel Nordling från Jakobstad köpte gården och affären vid torget av J. P. Holmström.",
       "people": [
         "Joel Nordling",
         "J. P. Holmström"
       ],
       "places": [
-        "Nylundska gården"
+        "Nylunds gård"
       ]
     },
     {
-      "title": "Österbottens Kött tar över",
-      "date": {
-        "year": 1952,
-        "circa": false,
-        "text": "Från 1952"
-      },
-      "people": [],
-      "places": [
-        "Nylundska gården"
-      ]
-    },
-    {
-      "title": "Nykarleby Andelskassa blir ägare",
+      "title": "Andelskassan blir ägare",
       "date": {
         "year": 1958,
         "circa": false,
         "text": "från 1958"
       },
+      "description": "Nykarleby Andelskassa köpte gården vid torget och ersatte fönsterraden mot torget med en glasvägg.",
       "people": [],
       "places": [
-        "Nylundska gården"
+        "Nylunds gård"
       ]
     },
     {
-      "title": "Banken fusioneras med Vasa Andelsbank",
-      "date": {
-        "year": 1975,
-        "circa": false,
-        "text": "1975"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Gården rivs och nytt bank- och affärshus påbörjas",
+      "title": "Nylunds gård rivs",
       "date": {
         "year": 1978,
         "circa": false,
-        "text": "1978"
+        "text": "Huset revs 1978"
       },
+      "description": "Den gamla handelsgården vid torget revs och Vasa Andelsbank började bygga ett bank- och affärshus i tre våningar.",
       "people": [],
       "places": [
-        "Nylundska gården"
-      ]
-    },
-    {
-      "title": "Nya huset inflyttningsklart",
-      "date": {
-        "year": 1979,
-        "circa": false,
-        "text": "1979"
-      },
-      "people": [],
-      "places": [
+        "Nylunds gård",
         "Andelsbanken"
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Hemkommen från fronten 1944 lovar Ragnar Nordström sin gamla chef att komma tillbaka – och blir föreståndare för ÖK:s köttbutik vid torget, där djuren styckades i butiken och han och Brita bodde i rummet ovanför.",
-    "reason": "Ett personligt efterkrigsöde i en butik med tydlig miljö vid torget.",
-    "characters": [
-      "Ragnar Nordström",
-      "Brita Nordström"
-    ],
-    "places": [
-      "Nylundska gården",
-      "Torget"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "article",
   "relations": [
     {
       "person": "Carl Nylund",
-      "place": "Nylundska gården",
+      "place": "Nylunds gård",
       "relation": "built"
     },
     {
       "person": "Carl Nylund",
-      "place": "Nylundska gården",
-      "relation": "owned",
-      "endYear": 1906
+      "place": "Nylunds gård",
+      "relation": "owned"
     },
     {
       "person": "J. P. Holmström",
-      "place": "Nylundska gården",
+      "place": "Nylunds gård",
       "relation": "owned",
       "startYear": 1906,
       "endYear": 1911
     },
     {
-      "person": "J. P. Holmström",
-      "place": "Nylundska gården",
-      "relation": "ran",
-      "endYear": 1911
-    },
-    {
       "person": "Joel Nordling",
-      "place": "Nylundska gården",
-      "relation": "owned"
-    },
-    {
-      "person": "Joel Nordling",
-      "place": "Nylundska gården",
-      "relation": "ran"
+      "place": "Nylunds gård",
+      "relation": "owned",
+      "startYear": 1911
     },
     {
       "person": "Ragnar Nordström",
-      "place": "Nylundska gården",
+      "place": "Nylunds gård",
       "relation": "worked"
     },
     {
       "person": "Ragnar Nordström",
-      "place": "Nylundska gården",
+      "place": "Nylunds gård",
       "relation": "lived"
     },
     {
       "person": "Brita Nordström",
-      "place": "Nylundska gården",
+      "place": "Nylunds gård",
       "relation": "lived"
     }
   ],
@@ -514,22 +423,23 @@
     {
       "image": 1,
       "places": [
-        "Nylundska gården",
-        "Sollefteågatan"
-      ],
-      "year": 1970
+        "Nylunds gård",
+        "Sollefteågatan",
+        "Topeliusesplanaden",
+        "De gamlas hem"
+      ]
     },
     {
       "image": 2,
       "places": [
-        "Nylundska gården"
+        "Nylunds gård"
       ],
       "year": 1946
     },
     {
       "image": 3,
       "places": [
-        "Nylundska gården",
+        "Nylunds gård",
         "Torget"
       ],
       "year": 1975
@@ -537,7 +447,7 @@
     {
       "image": 4,
       "places": [
-        "Nylundska gården",
+        "Nylunds gård",
         "Torget"
       ],
       "year": 1978
@@ -545,52 +455,52 @@
     {
       "image": 5,
       "places": [
-        "Nylundska gården"
+        "Nylunds gård"
       ],
       "year": 1978
     },
     {
       "image": 6,
       "places": [
-        "Nylundska gården"
+        "Nylunds gård"
       ],
       "year": 1978
     },
     {
       "image": 7,
       "places": [
-        "Nylundska gården"
+        "Nylunds gård"
       ],
       "year": 1978
     },
     {
       "image": 8,
       "places": [
-        "Nylundska gården",
-        "Västra Esplanadgatan"
+        "Nylunds gård",
+        "Topeliusesplanaden"
       ],
       "year": 1978
     },
     {
       "image": 9,
       "places": [
-        "Nylundska gården",
-        "Västra Esplanadgatan"
+        "Nylunds gård",
+        "Topeliusesplanaden"
       ],
       "year": 1978
     },
     {
       "image": 10,
       "places": [
-        "Nylundska gården",
-        "Västra Esplanadgatan"
+        "Nylunds gård",
+        "Topeliusesplanaden"
       ],
       "year": 1978
     },
     {
       "image": 11,
       "places": [
-        "Västra Esplanadgatan",
+        "Topeliusesplanaden",
         "Normen"
       ],
       "year": 1978
@@ -598,8 +508,8 @@
     {
       "image": 12,
       "places": [
-        "Nylundska gården",
-        "Västra Esplanadgatan",
+        "Nylunds gård",
+        "Topeliusesplanaden",
         "Sollefteågatan"
       ],
       "year": 1978
@@ -607,7 +517,7 @@
     {
       "image": 13,
       "places": [
-        "Nylundska gården",
+        "Nylunds gård",
         "Sollefteågatan",
         "Lövhyddan",
         "Rådhuset"
@@ -617,21 +527,13 @@
     {
       "image": 14,
       "places": [
-        "Nylundska gården"
+        "Nylunds gård"
       ],
       "year": 1978
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "e45967d6269d2228f4aa47f6c012bcc53cd91fd43607a82c1f5de8a9198957d2",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/knaperbo.html",
   "title": "Knaperbo",
-  "summary": "Den lilla stugan Knaperbo mellan Seminariegatan 1 och Kärleksstigen, där Mauritz Siegfrids bodde i mitten av 1940-talet, och som kanske målades av Torsten Korsström.",
+  "summary": "Knaperbo var en liten stuga mellan Seminariegatan 1 och Kärleksstigen där Mauritz Siegfrids bodde i mitten av 1940-talet. Namnet kom troligen av att den var så liten. En trappa ledde ner till stigen, och bodan på tomten finns kvar.",
   "topics": [
-    "hus",
-    "stugor"
+    "stugor",
+    "bostäder"
   ],
   "people": [
     {
@@ -25,7 +25,8 @@
     {
       "name": "Helander",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Fru Helander."
     },
     {
       "name": "Torsten Korsström",
@@ -57,7 +58,26 @@
       "name": "Knaperbo",
       "kind": "building",
       "alternateNames": [],
-      "description": "Mellan Seminariegatan 1 och Kärleksstigen."
+      "description": "Liten stuga mellan Seminariegatan 1 och Kärleksstigen, på tomten där Swels senare byggde hus.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
+      "nameOrigin": "Stugan fick troligen sitt namn för att den var så knapert tilltagen."
+    },
+    {
+      "name": "Seminariegatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Kärleksstigen",
@@ -71,63 +91,24 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
-    },
-    {
-      "name": "Seminariegatan 1",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Seminariegatan 1",
-      "geo": {
-        "lat": 63.5230543,
-        "lng": 22.5237741,
-        "match": "address",
-        "gazetteerName": "seminariegatan 1",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Swels hus",
-      "kind": "building",
-      "alternateNames": []
     }
   ],
-  "events": [
-    {
-      "title": "Mauritz Siegfrids bor i Knaperbo",
-      "date": {
-        "year": 1945,
-        "circa": true,
-        "text": "i mitten av 1940-talet"
-      },
-      "people": [
-        "Mauritz Siegfrids"
-      ],
-      "places": [
-        "Knaperbo"
-      ]
-    },
-    {
-      "title": "Elna och Mauritz framför Knaperbo",
-      "date": {
-        "year": 1948,
-        "circa": false,
-        "text": "1948"
-      },
-      "people": [
-        "Elna Siegfrids",
-        "Mauritz Siegfrids"
-      ],
-      "places": [
-        "Knaperbo"
-      ]
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "story",
   "relations": [
     {
       "person": "Mauritz Siegfrids",
+      "place": "Knaperbo",
+      "relation": "lived"
+    },
+    {
+      "person": "Elna Siegfrids",
+      "place": "Knaperbo",
+      "relation": "lived"
+    },
+    {
+      "person": "Gunnar Nybond",
       "place": "Knaperbo",
       "relation": "lived"
     }
@@ -136,9 +117,7 @@
     {
       "image": 1,
       "places": [
-        "Knaperbo",
-        "Seminariegatan 1",
-        "Kärleksstigen"
+        "Knaperbo"
       ]
     },
     {
@@ -155,16 +134,8 @@
       "year": 1948
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "b14ed915fb43806c3b9598d35badc7475ad0a2a5e4a17ecf4e823747791bac18",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

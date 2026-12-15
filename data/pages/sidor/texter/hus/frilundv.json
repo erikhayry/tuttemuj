@@ -1,16 +1,16 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/frilundv.html",
   "title": "Frilunds 1970",
-  "summary": "Gården på Gustav Adolfsgatan där en brand bröt ut i takfyllningen den 18 mars 1970 – samma dag som Johan Frilunds far Valdemar dog i en hjärtinfarkt. Johan berättar också familjens emigranthistoria, med farfar som dog i minarsjuka efter gruvarbete i Sydafrika och syskon som spreds till Amerika, Kanada och Australien.",
+  "summary": "Den 18 mars 1970 började det brinna i taket på familjen Frilunds hem på Gustav Adolfsgatan, samma dag som Valdemar Frilund dött av en hjärtinfarkt på väg till postlådan. Sonen Johan berättar om släktens vandringar mellan Monå, Wisconsin, Australien och Nykarleby.",
   "topics": [
     "brand",
     "emigration",
-    "släkt",
-    "hus"
+    "släkthistoria",
+    "bostadshus"
   ],
   "people": [
     {
-      "name": "Johan Frilund",
+      "name": "Margite Enlund",
       "alternateNames": [],
       "roles": []
     },
@@ -18,8 +18,12 @@
       "name": "Valdemar Frilund",
       "alternateNames": [],
       "deathYear": 1970,
-      "roles": [],
-      "description": "Född i Wisconsin; bodde elva år i Australien."
+      "roles": []
+    },
+    {
+      "name": "Johan Frilund",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Anna-Lovisa Frilund",
@@ -33,12 +37,7 @@
       "alternateNames": [],
       "deathYear": 1910,
       "roles": [],
-      "description": "Dog i minarsjuka efter gruvarbete i Sydafrika."
-    },
-    {
-      "name": "Alma Frilund",
-      "alternateNames": [],
-      "roles": []
+      "description": "Dog i minsjukan efter gruvarbete i Sydafrika."
     },
     {
       "name": "Lena Frilund",
@@ -48,27 +47,19 @@
       "roles": []
     },
     {
-      "name": "Laaksoharju",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Margite Enlund",
+      "name": "Alma Frilund",
       "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
     {
-      "name": "Frilunds",
+      "name": "Frilunds gård",
       "kind": "building",
-      "alternateNames": [],
-      "address": "Gustav Adolfsgatan 2",
-      "uses": [
-        {
-          "use": "bostad"
-        }
+      "alternateNames": [
+        "Frilunds hem"
       ],
+      "address": "Gustav Adolfsgatan 2",
       "geo": {
         "lat": 63.52004090000001,
         "lng": 22.5316655,
@@ -79,10 +70,38 @@
       }
     },
     {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Gustaf Adolfsgatan"
+      ],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Ryss hemman",
       "kind": "farm",
       "alternateNames": [],
       "description": "I Monå."
+    },
+    {
+      "name": "Monå",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.38986419999999,
+        "lng": 22.3625299,
+        "match": "name",
+        "gazetteerName": "monå",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Knock",
@@ -102,33 +121,40 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Monå",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.38986419999999,
-        "lng": 22.3625299,
-        "match": "name",
-        "gazetteerName": "monå",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [
     {
-      "title": "Henrik Frilund Ryss dör",
+      "title": "Brand hos Frilunds",
       "date": {
-        "year": 1910,
+        "year": 1970,
+        "month": 3,
+        "day": 18,
         "circa": false,
-        "text": "från 1910"
+        "text": "den 18 mars 1970"
       },
+      "description": "Fyllningen under taket på Frilunds egnahemsgård på Gustav Adolfsgatan fattade eld, och huset fick stora vattenskador vid släckningen.",
+      "people": [],
+      "places": [
+        "Frilunds gård"
+      ]
+    },
+    {
+      "title": "Valdemar Frilund dör",
+      "date": {
+        "year": 1970,
+        "month": 3,
+        "day": 18,
+        "circa": false,
+        "text": "Samma dag på förmiddagen"
+      },
+      "description": "Valdemar Frilund dog av en hjärtinfarkt på väg till postlådan, samma dag som det brann i hans hem på Gustav Adolfsgatan.",
       "people": [
-        "Henrik Frilund Ryss"
+        "Valdemar Frilund"
       ],
-      "places": []
+      "places": [
+        "Frilunds gård"
+      ]
     },
     {
       "title": "Anna-Lovisa Frilund köper gården",
@@ -137,93 +163,62 @@
         "circa": false,
         "text": "1925"
       },
+      "description": "Änkan Anna-Lovisa Frilund sålde hemmanet i Ytterjeppo och köpte gården på Gustav Adolfsgatan.",
       "people": [
         "Anna-Lovisa Frilund"
       ],
       "places": [
-        "Frilunds"
-      ]
-    },
-    {
-      "title": "Gårdsbrand och Valdemar Frilunds död",
-      "date": {
-        "year": 1970,
-        "month": 3,
-        "day": 18,
-        "circa": false,
-        "text": "den 18 mars 1970"
-      },
-      "people": [
-        "Valdemar Frilund"
-      ],
-      "places": [
-        "Frilunds"
-      ]
-    },
-    {
-      "title": "Gården säljs till familjen Laaksoharju",
-      "date": {
-        "year": 1985,
-        "circa": false,
-        "text": "1985"
-      },
-      "people": [],
-      "places": [
-        "Frilunds"
+        "Frilunds gård",
+        "Knock"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Samma dag i mars 1970 som Valdemar Frilund dör av en hjärtinfarkt på väg till postlådan börjar det brinna i takfyllningen på familjens hus. Bakom huset finns en släktsaga om en farfar som dog efter gruvarbete i Sydafrika och barn som spreds över världen.",
-    "reason": "En dramatisk dag kopplad till en vidsträckt emigrantberättelse.",
+    "pitch": "En marsdag 1970 dör Valdemar Frilund på väg till postlådan, och samma kväll står taket på hans hus i brand. Bakom huset ligger en släkthistoria om gruvarbete i Sydafrika, emigration till Amerika och en änka med sex små barn.",
+    "reason": "En dubbel tragedi på en enda dag och en släkt som spridits över världen ger stark dramatik.",
     "characters": [
       "Valdemar Frilund",
+      "Anna-Lovisa Frilund",
       "Johan Frilund"
     ],
     "places": [
-      "Frilunds"
+      "Frilunds gård"
     ]
   },
   "pageType": "story",
   "relations": [
     {
       "person": "Anna-Lovisa Frilund",
-      "place": "Frilunds",
+      "place": "Frilunds gård",
       "relation": "owned",
       "startYear": 1925
     },
     {
       "person": "Valdemar Frilund",
-      "place": "Frilunds",
-      "relation": "owned"
+      "place": "Frilunds gård",
+      "relation": "owned",
+      "endYear": 1970
     },
     {
-      "person": "Alma Frilund",
-      "place": "Frilunds",
-      "relation": "owned",
-      "endYear": 1982
-    },
-    {
-      "person": "Laaksoharju",
-      "place": "Frilunds",
-      "relation": "owned",
-      "startYear": 1985
+      "person": "Valdemar Frilund",
+      "place": "Frilunds gård",
+      "relation": "lived"
     },
     {
       "person": "Johan Frilund",
-      "place": "Frilunds",
+      "place": "Frilunds gård",
       "relation": "lived"
     },
     {
       "person": "Henrik Frilund Ryss",
-      "place": "Monå",
+      "place": "Ryss hemman",
       "relation": "lived"
     },
     {
       "person": "Anna-Lovisa Frilund",
-      "place": "Monå",
-      "relation": "lived"
+      "place": "Ryss hemman",
+      "relation": "owned"
     },
     {
       "person": "Anna-Lovisa Frilund",
@@ -236,21 +231,13 @@
     {
       "image": 1,
       "places": [
-        "Frilunds"
+        "Frilunds gård"
       ],
       "year": 1970
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
-    }
-  ],
   "contentHash": "a03cbc7dff427e7b57e84da44d41f0c90f5acd0b179d64a4ceb83e0c6927083d",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

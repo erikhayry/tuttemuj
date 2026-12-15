@@ -1,78 +1,92 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/nkbybyni.htm",
   "title": "Nykarleby by night i slutet på 1960-talet",
-  "summary": "Kvällsbilder från slutet av 1960-talet med neonskyltarna på Astahuset, Andelsringen och Sparbankshuset – skoaffärer, blomsteraffären Asta, Udds Ram & Husgeråd, Sy-Tex, Haglunds bageri, Källar-Grillen och Halpa-Halli – och berättelsen om Andelsringens rivningsrea 1967.",
+  "summary": "Kvällsbilder från slutet av 1960-talet av neonskyltarna längs Topeliusesplanaden: affärshuset på nummer 10, Andelsringen på nummer 5 och Sparbankshuset på nummer 11. Texterna berättar vilka butiker som fanns i lokalerna och vad som kom efter.",
   "topics": [
     "handel",
+    "butiker",
     "neonskyltar",
     "1960-talet"
   ],
   "people": [
     {
-      "name": "Slotte",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Eila Asplund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev blomsteraffären Asta."
     },
     {
       "name": "Rolf Asplund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev blomsteraffären Asta."
     },
     {
       "name": "Kurt Udd",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev Udd Ram & Husgeråd; bodde på Källbacken."
     },
     {
       "name": "Greta Sundholm",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev sybehörsaffären Sy-Tex."
     },
     {
       "name": "Dan Nygren",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Ledde försäkringsbolaget Fennia-Patria."
     },
     {
       "name": "Armas Pihlainen",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev skoaffären SKO-KENKÄ."
     },
     {
       "name": "Hjördis Nordling",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev modeaffären MODE-MUOTI."
     },
     {
       "name": "Carita Nygren",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Rafael Sjöblom",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Monica Enqvist",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev Källar-Grillen."
     }
   ],
   "places": [
     {
       "name": "Astahuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Affärshuset på Topeliusesplanaden 10"
+      ],
       "address": "Topeliusesplanaden 10",
-      "description": "Byggt 1966.",
+      "description": "Affärshus byggt 1966, köpt av staden 2013; förberedelser för nya biblioteket inleddes i november 2014.",
+      "uses": [
+        {
+          "use": "skoaffär"
+        },
+        {
+          "use": "blomsteraffär"
+        },
+        {
+          "use": "järnhandel"
+        },
+        {
+          "use": "sybehörsaffär"
+        },
+        {
+          "use": "försäkringskontor"
+        },
+        {
+          "use": "bageri"
+        }
+      ],
       "geo": {
         "lat": 63.5229453,
         "lng": 22.5305088,
@@ -87,10 +101,11 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Topeliusesplanaden 5",
-      "description": "Byggt 1967.",
+      "description": "Affärsbyggnad byggd 1967 i stället för gården där affären verkat sedan 1917.",
       "uses": [
         {
-          "use": "affär"
+          "use": "varuhus",
+          "startYear": 1917
         }
       ],
       "geo": {
@@ -115,22 +130,11 @@
           "use": "modeaffär"
         },
         {
-          "use": "pizzeria"
-        },
-        {
-          "use": "kafé"
-        },
-        {
-          "use": "kiosk"
-        },
-        {
-          "use": "begravningsbyrå"
-        },
-        {
-          "use": "klädaffär"
+          "use": "grill"
         },
         {
           "use": "bibliotek",
+          "startYear": 1974,
           "endYear": 1981
         },
         {
@@ -148,101 +152,140 @@
       }
     },
     {
-      "name": "Haglunds bageri",
-      "kind": "building",
+      "name": "Topeliusesplanaden",
+      "kind": "street",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "bageri"
-        }
-      ]
-    },
-    {
-      "name": "Källargrillen",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "grill"
-        }
-      ]
-    },
-    {
-      "name": "Halpa-Halli",
-      "kind": "building",
-      "alternateNames": []
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Torghallshuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Söder om torget; blomsteraffären Asta flyttade hit i maj 2011."
+    },
+    {
+      "name": "Ämbetshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Nybyggt 1981 då biblioteket flyttade dit.",
       "uses": [
         {
-          "use": "blomsteraffär",
-          "startYear": 2011
+          "use": "bibliotek",
+          "startYear": 1981
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5221649,
+        "lng": 22.5310114,
+        "match": "name",
+        "gazetteerName": "ämbetshuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Pihlainens skobutik",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 12",
+      "description": "Andelsringen flyttade hit tillfälligt i maj 1967.",
+      "geo": {
+        "lat": 63.52261249999999,
+        "lng": 22.5324447,
+        "match": "address",
+        "gazetteerName": "bankgatan 12",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Astahuset byggs",
+      "title": "Affärshuset byggs",
       "date": {
         "year": 1966,
         "circa": false,
         "text": "byggt 1966"
       },
+      "description": "Affärshuset på Topeliusesplanaden 10 byggdes 1966.",
       "people": [],
       "places": [
         "Astahuset"
       ]
     },
     {
-      "title": "Andelsringen håller rivningsrea och flyttar",
+      "title": "Rivningsrealisation och flytt",
       "date": {
         "year": 1967,
         "month": 5,
+        "day": 8,
         "circa": false,
         "text": "8. 5—11. 5"
       },
+      "description": "Andelsringen höll rivningsrealisation och flyttade sedan tillfälligt till Bankgatan 12 innan den gamla gården revs.",
       "people": [],
       "places": [
-        "Andelsringen"
+        "Andelsringen",
+        "Pihlainens skobutik"
       ]
     },
     {
-      "title": "Nya Andelsringen invigs",
+      "title": "Andelsringens nya hus invigs",
       "date": {
         "year": 1967,
         "month": 11,
         "day": 22,
         "circa": false,
-        "text": "den 22 november"
+        "text": "den 22 november samma år"
       },
+      "description": "Andelsringens nya affärshus på Topeliusesplanaden 5 invigdes.",
       "people": [],
       "places": [
         "Andelsringen"
       ]
     },
     {
-      "title": "Biblioteket flyttar in i Sparbankshuset",
+      "title": "Biblioteket flyttar till ämbetshuset",
       "date": {
-        "year": 1974,
-        "circa": true,
-        "text": "ca 1974"
+        "year": 1981,
+        "circa": false,
+        "text": "1981"
       },
+      "description": "Biblioteket flyttade från Sparbankshuset till det nybyggda ämbetshuset och Sandqvists möbelaffär tog över lokalen.",
       "people": [],
       "places": [
-        "Sparbankshuset"
+        "Sparbankshuset",
+        "Ämbetshuset"
       ]
     },
     {
-      "title": "Staden köper Astahuset",
+      "title": "Staden köper affärshuset",
       "date": {
         "year": 2013,
         "circa": false,
         "text": "2013"
       },
+      "description": "Staden köpte affärshuset på Topeliusesplanaden 10 år 2013.",
       "people": [],
       "places": [
         "Astahuset"
@@ -252,6 +295,36 @@
   "comicCandidate": null,
   "pageType": "photo",
   "relations": [
+    {
+      "person": "Eila Asplund",
+      "place": "Astahuset",
+      "relation": "ran"
+    },
+    {
+      "person": "Rolf Asplund",
+      "place": "Astahuset",
+      "relation": "ran"
+    },
+    {
+      "person": "Kurt Udd",
+      "place": "Astahuset",
+      "relation": "ran"
+    },
+    {
+      "person": "Kurt Udd",
+      "place": "Källbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Greta Sundholm",
+      "place": "Astahuset",
+      "relation": "ran"
+    },
+    {
+      "person": "Dan Nygren",
+      "place": "Astahuset",
+      "relation": "ran"
+    },
     {
       "person": "Armas Pihlainen",
       "place": "Sparbankshuset",
@@ -264,7 +337,7 @@
     },
     {
       "person": "Carita Nygren",
-      "place": "Källargrillen",
+      "place": "Sparbankshuset",
       "relation": "ran"
     }
   ],
@@ -272,32 +345,27 @@
     {
       "image": 1,
       "places": [
-        "Haglunds bageri"
+        "Astahuset",
+        "Topeliusesplanaden"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Andelsringen"
+        "Andelsringen",
+        "Topeliusesplanaden"
       ]
     },
     {
       "image": 3,
       "places": [
-        "Sparbankshuset"
+        "Sparbankshuset",
+        "Topeliusesplanaden"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "fcef7cd4643e8199c4f2f2a17b916db6ddf52f79c1e009dbdedf348caccae9ee",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

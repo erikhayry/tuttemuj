@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/jutheh.htm",
   "title": "Juthes gård nr 41 i Nykarleby",
-  "summary": "En odaterad planteckning över gård nr 41 och grannhusen, troligen gjord för brandförsäkring mellan 1844 och 1858. Den förbryllande tomtnumreringen förklaras av att alla tomter numrerades om i 1844 års stadsplan; kartan visar också kyrkan, klockstapeln, spruthuset och en brunn där brunnshuset senare byggdes.",
+  "summary": "Osignerad planritning över gård nr 41 mellan Rådhusgatan och Östra gatan, troligen gjord för brandförsäkring mellan 1844 och 1858. Ritningen visar grannhus, kyrkan, klockstapeln, ett spruthus och en brunn, och den förbryllande tomtnumreringen förklaras av en ny numrering 1844.",
   "topics": [
+    "kartor",
     "tomter",
     "brandförsäkring",
     "stadsplan",
-    "1800-talet"
+    "brunnar"
   ],
   "people": [
     {
@@ -17,34 +18,31 @@
       "roles": [
         "rådman",
         "handelsman"
-      ],
-      "description": "Namnet är skrivet med blyerts på kartan, men noteringen är förmodligen oriktig."
+      ]
     },
     {
       "name": "Woldemar Backman",
       "alternateNames": [],
       "roles": [
         "författare"
-      ],
-      "description": "Skrev om den forna stadsplanen och gårdsägarna 1775–1858."
+      ]
     },
     {
       "name": "Erik Birck",
       "alternateNames": [],
       "roles": [
-        "historiker"
+        "författare"
       ]
     }
   ],
   "places": [
     {
       "name": "Gård nr 41",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [
+        "Tomt 41",
         "Juthes gård"
-      ],
-      "address": "gård No 41 i Nykarleby Stad",
-      "description": "Mellan Rådhusgatan i öster och Östra gatan i väster."
+      ]
     },
     {
       "name": "Rådhusgatan",
@@ -59,7 +57,9 @@
     {
       "name": "Kyrkan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -85,8 +85,11 @@
     {
       "name": "Spruthuset",
       "kind": "building",
-      "alternateNames": [
-        "Spruthus"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "spruthus"
+        }
       ],
       "geo": {
         "lat": 63.52279294332854,
@@ -98,37 +101,10 @@
       }
     },
     {
-      "name": "Brunnen",
-      "kind": "landmark",
-      "alternateNames": [
-        "Brun"
-      ],
-      "description": "Låg där brunnshuset uppfördes i början av 1840-talet."
-    },
-    {
       "name": "Brunnshuset",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "brunnshus"
-        }
-      ]
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Ny-Karleby Elf"
-      ],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
+      "description": "Uppfördes i början av 1840-talet där det tidigare tycks ha funnits en brunn."
     },
     {
       "name": "Nystaden",
@@ -142,44 +118,47 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Ny stadsplan stadfästs med ny numrering av alla tomter",
+      "title": "Ny stadsplan fastställs",
       "date": {
         "year": 1844,
         "month": 4,
         "day": 29,
         "circa": false,
-        "text": "stadfästes 29/4 1844"
+        "text": "29/4 1844"
       },
+      "description": "En justerad stadsplan för Nykarleby fastställdes den 29 april 1844, och alla tomter fick då nya nummer.",
+      "people": [],
+      "places": [
+        "Nystaden"
+      ]
+    },
+    {
+      "title": "Branden",
+      "date": {
+        "year": 1858,
+        "circa": false,
+        "text": "branden (1858)"
+      },
+      "description": "Nykarleby drabbades av en stadsbrand 1858.",
       "people": [],
       "places": []
-    },
-    {
-      "title": "Brunnshuset uppförs",
-      "date": {
-        "year": 1840,
-        "circa": true,
-        "text": "i början på 1840-talet"
-      },
-      "people": [],
-      "places": [
-        "Brunnshuset"
-      ]
-    },
-    {
-      "title": "Planteckningen över gård nr 41 görs, troligen för brandförsäkring",
-      "date": {
-        "year": 1844,
-        "circa": true,
-        "text": "någon gång mellan 1844 och 1858"
-      },
-      "people": [],
-      "places": [
-        "Gård nr 41"
-      ]
     }
   ],
   "comicCandidate": null,
@@ -189,31 +168,23 @@
     {
       "image": 1,
       "places": [
-        "Gård nr 41",
-        "Rådhusgatan",
-        "Östra gatan"
+        "Gård nr 41"
       ]
     },
     {
       "image": 2,
       "places": [
+        "Gård nr 41",
+        "Rådhusgatan",
+        "Östra gatan",
         "Kyrkan",
         "Klockstapeln",
-        "Spruthuset",
-        "Brunnen"
+        "Spruthuset"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
   "contentHash": "0f6d7b2077fceabcf7d5b51a5b0f51d1990d8a92f279dfd558cd39e23984009c",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:23:05.595Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

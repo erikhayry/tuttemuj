@@ -1,10 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/sparasuthus.html",
   "title": "Mattssons/Spåras uthus brinner 1957",
-  "summary": "Fotografi från sommaren 1957 när Mattssons uthus vid Bangatan–Karleborgsgatan brann, där kanadahemvändaren Olof Spåra drev en lanthandel med spannmål.",
+  "summary": "Uthuset på Matts Mattssons stora gård vid korsningen Bangatan–Karleborgsgatan brann sommaren 1957. Gården hyrdes då av Olof Spåra, som kom från Kanada och drev lanthandel, och Mattsson byggde senare ett mindre uthus på samma plats.",
   "topics": [
-    "brand",
-    "handel"
+    "bränder",
+    "handel",
+    "emigration",
+    "1950-talet"
   ],
   "people": [
     {
@@ -15,9 +17,8 @@
     {
       "name": "Olof Spåra",
       "alternateNames": [],
-      "roles": [
-        "lanthandlare"
-      ]
+      "roles": [],
+      "description": "Kom från Kanada och drev lanthandel med främst spannmålsprodukter."
     },
     {
       "name": "Matts Mattsson",
@@ -40,21 +41,16 @@
       "name": "Ulla Ruusulehto",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
     }
   ],
   "places": [
     {
       "name": "Mattssons gård",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Vid korsningen Bangatan–Karleborgsgatan.",
+      "alternateNames": [
+        "Spåras gård"
+      ],
+      "description": "Stor stadsgård vid korsningen Karleborgsgatan–Bangatan.",
       "uses": [
         {
           "use": "lanthandel"
@@ -62,12 +58,33 @@
       ]
     },
     {
-      "name": "Spåras uthus",
-      "kind": "building",
-      "alternateNames": []
+      "name": "Bangatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5196402,
+        "lng": 22.5392551,
+        "match": "name",
+        "gazetteerName": "bangatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Blomströmska gården",
+      "name": "Karleborgsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Blomströms uthus",
       "kind": "building",
       "alternateNames": []
     },
@@ -82,12 +99,17 @@
       "alternateNames": []
     },
     {
-      "name": "Granbergs gård",
+      "name": "Granbergs",
       "kind": "building",
       "alternateNames": []
     },
     {
-      "name": "Juthasvägen 13",
+      "name": "Kisors",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Mattssons nya gård",
       "kind": "building",
       "alternateNames": [],
       "address": "Juthasvägen 13"
@@ -95,26 +117,22 @@
   ],
   "events": [
     {
-      "title": "Spåras uthus brinner",
+      "title": "Uthuset brinner",
       "date": {
         "year": 1957,
         "circa": false,
         "text": "sommaren 1957"
       },
+      "description": "Uthuset på Mattssons gård vid korsningen Bangatan–Karleborgsgatan brann sommaren 1957.",
       "people": [],
       "places": [
-        "Spåras uthus"
+        "Mattssons gård"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "story",
+  "pageType": "photo",
   "relations": [
-    {
-      "person": "Olof Spåra",
-      "place": "Mattssons gård",
-      "relation": "ran"
-    },
     {
       "person": "Matts Mattsson",
       "place": "Mattssons gård",
@@ -122,8 +140,23 @@
     },
     {
       "person": "Matts Mattsson",
-      "place": "Juthasvägen 13",
+      "place": "Mattssons gård",
+      "relation": "built"
+    },
+    {
+      "person": "Matts Mattsson",
+      "place": "Mattssons nya gård",
       "relation": "lived"
+    },
+    {
+      "person": "Olof Spåra",
+      "place": "Mattssons gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Olof Spåra",
+      "place": "Kisors",
+      "relation": "worked"
     },
     {
       "person": "Hilding Hoffman",
@@ -134,31 +167,27 @@
       "person": "Hilding Haglund",
       "place": "Mattssons gård",
       "relation": "owned"
+    },
+    {
+      "person": "Ulla Ruusulehto",
+      "place": "Mattssons gård",
+      "relation": "owned"
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Spåras uthus",
-        "Blomströmska gården",
+        "Mattssons gård",
+        "Blomströms uthus",
         "KAP-PAS",
-        "Bönehuset",
-        "Granbergs gård"
+        "Bönehuset"
       ],
       "year": 1957
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "3ea56c8933377da6f7f4d0c3f66b3a8135b44c4f64beec4a0be7ed345c6c73cd",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:46:59.145Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

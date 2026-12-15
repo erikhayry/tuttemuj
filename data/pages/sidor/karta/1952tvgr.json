@@ -1,31 +1,33 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1952tvgr.htm",
   "title": "Stadsplan över Nykarleby i Två österbottniska grannstäder",
-  "summary": "Stadsplanen i turistboken Två österbottniska grannstäder, Jakobstad, Nykarleby, som visar planen som överdirektör Edelfeldt gjorde efter branden, senare omarbetad av Hilding Ekelund. Platsen för dagens ämbetshus kallas Plantering – under krigsåren odlades potatis och grönsaker på varje ledig markbit.",
+  "summary": "Stadsplan över Nykarleby ur Turistfrämjandets bok om Jakobstad och Nykarleby. Planen gjordes efter branden av A. Edefeldt och omarbetades senare av Hilding Ekelund; under krigsåren odlades potatis på den plantering som låg öster om torget.",
   "topics": [
+    "kartor",
     "stadsplan",
-    "parker",
     "krigsåren",
-    "1950-talet"
+    "parker"
   ],
   "people": [
     {
-      "name": "A. Edelfeldt",
-      "alternateNames": [
-        "A. Edefeldt"
-      ],
+      "name": "A. Edefeldt",
+      "alternateNames": [],
       "roles": [
         "överdirektör"
       ],
-      "description": "Albert Edelfeldts far; gjorde stadsplanen efter branden."
+      "description": "Albert Edefeldts far; gjorde stadsplanen efter branden."
+    },
+    {
+      "name": "Albert Edefeldt",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Hilding Ekelund",
       "alternateNames": [],
       "roles": [
         "professor"
-      ],
-      "description": "Omarbetade och utvidgade stadsplanen."
+      ]
     }
   ],
   "places": [
@@ -33,8 +35,7 @@
       "name": "Fåfängan",
       "kind": "landmark",
       "alternateNames": [
-        "Floraparken",
-        "Park"
+        "Floraparken"
       ],
       "geo": {
         "lat": 63.5242424,
@@ -48,9 +49,7 @@
     {
       "name": "Topeliusparken",
       "kind": "landmark",
-      "alternateNames": [
-        "Parken"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -59,14 +58,6 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
-    },
-    {
-      "name": "Ämbetshustomten",
-      "kind": "other",
-      "alternateNames": [
-        "Plantering"
-      ],
-      "description": "Öster om torget."
     },
     {
       "name": "Torget",
@@ -80,43 +71,26 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Turistfrämjandet i Jakobstad ger ut boken",
-      "date": {
-        "year": 1951,
-        "circa": false,
-        "text": "(1951)"
-      },
-      "people": [],
-      "places": []
-    }
-  ],
-  "comicCandidate": null,
-  "pageType": "map",
-  "relations": [],
-  "images": [
-    {
-      "image": 1,
-      "places": [
-        "Fåfängan",
-        "Topeliusparken",
-        "Ämbetshustomten"
+      "name": "Ämbetshustomten",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Tomten öster om torget, på kartan kallad Plantering.",
+      "uses": [
+        {
+          "use": "odling"
+        }
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "map",
+  "relations": [],
+  "images": [],
   "contentHash": "a50ec127f1ad8c445034aa33c097129b7109aa0145d54897ec93ee5c7fe375a5",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

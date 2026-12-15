@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/mannfek.htm",
   "title": "Elsa Kronqvist",
-  "summary": "Lärarinnan Elsa Kronqvist framför sitt hus kring 1960; huset blev mycket modernt efter renoveringen, och grannarna samlades där för att se kungabröllopet i Grekland på TV 1964.",
+  "summary": "Ett foto av lärarinnan Elsa Kronqvist framför sitt hus. Peter Karlberg minns hur hon moderniserade huset i början av 1960-talet och hur grannarna samlades där för att se tv.",
   "topics": [
-    "porträtt",
+    "minnen",
     "tv",
-    "minnen"
+    "1960-talet"
   ],
   "people": [
     {
@@ -25,40 +25,52 @@
     {
       "name": "Elsa Kronqvists hus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Grannhus till Badhusstigen 1, grundrenoverat i början av 1960-talet.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Elsa Kronqvist renoverar sitt hus",
-      "date": {
-        "year": 1960,
-        "circa": true,
-        "text": "under 1960-talets första år"
-      },
-      "people": [
-        "Elsa Kronqvist"
-      ],
-      "places": [
-        "Elsa Kronqvists hus"
-      ]
-    },
-    {
-      "title": "Grannarna ser kungabröllopet på TV",
+      "title": "Kungabröllop på tv hos Elsa Kronqvist",
       "date": {
         "year": 1964,
         "circa": false,
-        "text": "1964"
+        "text": "året var visst 1964"
       },
-      "people": [],
+      "description": "Grannarna samlades 1964 hos lärarinnan Elsa Kronqvist för att se ett kungligt bröllop på hennes tv.",
+      "people": [
+        "Elsa Kronqvist",
+        "Peter Karlberg"
+      ],
       "places": [
         "Elsa Kronqvists hus"
       ]
     }
   ],
-  "comicCandidate": null,
-  "pageType": "story",
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "När lärarinnan Elsa Kronqvist får det modernaste huset i grannskapet, med vatten, wc och tv, samlas alla i hennes stuga för att se ett kungligt bröllop.",
+    "reason": "En varm scen där tv:ns ankomst förenar grannskapet.",
+    "characters": [
+      "Elsa Kronqvist",
+      "Peter Karlberg"
+    ],
+    "places": [
+      "Elsa Kronqvists hus"
+    ]
+  },
+  "pageType": "photo",
   "relations": [
+    {
+      "person": "Elsa Kronqvist",
+      "place": "Elsa Kronqvists hus",
+      "relation": "lived"
+    },
     {
       "person": "Elsa Kronqvist",
       "place": "Elsa Kronqvists hus",
@@ -73,16 +85,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "98e53a86934bf2d59f1146e02c79c1e6d4af737fe759d709d015cd64fd0ff811",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

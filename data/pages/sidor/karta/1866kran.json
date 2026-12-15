@@ -1,21 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1866kran.htm",
   "title": "Plan över Nykarleby av K. J. Krank 1866",
-  "summary": "K. J. Kranks karta från 1866, gjord för en planerad väg rakt till Brunnsholmarna som aldrig byggdes. Den ger en detaljerad bild av brunnsområdet och av byggnader som gamla kyrkan, Wahlbergs karaktärsbyggnad och Nygårds ölbryggeri.",
+  "summary": "K. J. Kranks karta från 1866 gjordes för en planerad väg från dagens Rajåkersvägen rakt till Brunnsholmarna, en väg som aldrig byggdes. Den visar bland annat gamla kyrkan, stadskvarnen, brunnshuset, fabrikör Th. Wahlbergs gård, rådman J. Lybecks ria och Nygårds ölbryggeri.",
   "topics": [
-    "brunnsort",
+    "kartor",
+    "brunnsholmarna",
     "vägar",
-    "karta",
-    "1800-talet"
+    "bryggeri"
   ],
   "people": [
     {
       "name": "K. J. Krank",
-      "alternateNames": [
-        "Krank"
-      ],
+      "alternateNames": [],
       "roles": [
-        "vice lantmätare"
+        "vicelantmätare"
       ]
     },
     {
@@ -43,7 +41,7 @@
       "name": "Erik Birck",
       "alternateNames": [],
       "roles": [
-        "historiker"
+        "författare"
       ]
     }
   ],
@@ -64,12 +62,45 @@
       }
     },
     {
-      "name": "Surbrunnen",
-      "kind": "landmark",
+      "name": "Rajåkersvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5149339,
+        "lng": 22.5313058,
+        "match": "name",
+        "gazetteerName": "rajåkersvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
       "alternateNames": [
-        "Källa"
+        "Gammal Kyrka"
       ],
-      "description": "Inritad i efterhand med blyerts."
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Stadskvarnen",
@@ -92,90 +123,33 @@
       }
     },
     {
-      "name": "Kvarndammen",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Stenarna mellan norra udden och kvarnen."
-    },
-    {
-      "name": "Kägelbanan",
-      "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "kägelbana"
-        }
-      ]
-    },
-    {
-      "name": "Brunnsholmen",
-      "kind": "island",
-      "alternateNames": [
-        "Brunns holmen"
-      ],
-      "geo": {
-        "lat": 63.51789660647075,
-        "lng": 22.521220181493575,
-        "match": "name",
-        "gazetteerName": "brunnsholmen",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Brunnshuset",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Den projekterade vägen till Brunnsholmarna",
-      "kind": "street",
       "alternateNames": [],
-      "description": "Planerad väg som aldrig byggdes.",
       "uses": [
         {
-          "use": "planerad väg"
+          "use": "brunnshus"
         }
       ]
     },
     {
-      "name": "Gamla kyrkan",
-      "kind": "building",
-      "alternateNames": [
-        "Gammal Kyrka"
-      ]
-    },
-    {
-      "name": "Klockstapeln",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5228438,
-        "lng": 22.527364,
-        "match": "name",
-        "gazetteerName": "klockstapeln",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Promenadplatserna",
-      "kind": "landmark",
-      "alternateNames": [
-        "Promenade platser"
-      ]
-    },
-    {
-      "name": "Th. Wahlbergs karaktärsbyggnad",
+      "name": "Wahlbergs karaktärsbyggnad",
       "kind": "building",
       "alternateNames": [
         "Fabrikör Th. Wahlbergs karaktersbyggnad"
       ]
     },
     {
-      "name": "Rådman J. Lybecks ria",
+      "name": "Lybecks ria",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Rådmannen J. Lybecks ria"
+      ],
+      "uses": [
+        {
+          "use": "ria"
+        }
+      ]
     },
     {
       "name": "Nygårds ölbryggeri",
@@ -190,90 +164,64 @@
       ]
     },
     {
-      "name": "Fabrikör Engs åker",
+      "name": "Engs åker",
       "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Rajåkersvägen",
-      "kind": "street",
-      "alternateNames": [],
-      "description": "Den planerade vägen skulle utgå härifrån.",
-      "geo": {
-        "lat": 63.5149339,
-        "lng": 22.5313058,
-        "match": "name",
-        "gazetteerName": "rajåkersvägen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "alternateNames": [
+        "Fabrikör Engs åker"
+      ]
     }
   ],
   "events": [
     {
-      "title": "Krank mäter upp Brunnsholmarna och en del av staden",
+      "title": "Krank mäter upp Brunnsholmarna",
       "date": {
         "year": 1866,
         "circa": false,
-        "text": "Afmätte år 1866"
+        "text": "år 1866"
       },
+      "description": "K. J. Krank mätte 1866 upp Brunnsholmarna inför en planerad väg dit, som aldrig byggdes.",
       "people": [
         "K. J. Krank"
       ],
       "places": [
-        "Brunnsholmarna"
-      ]
-    },
-    {
-      "title": "Planerad väg till Brunnsholmarna byggs aldrig",
-      "date": {
-        "year": 1866,
-        "circa": false,
-        "text": "1866"
-      },
-      "people": [],
-      "places": [
-        "Den projekterade vägen till Brunnsholmarna"
+        "Brunnsholmarna",
+        "Rajåkersvägen"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "map",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Th. Wahlberg",
+      "place": "Wahlbergs karaktärsbyggnad",
+      "relation": "owned"
+    },
+    {
+      "person": "J. Lybeck",
+      "place": "Lybecks ria",
+      "relation": "owned"
+    },
+    {
+      "person": "Eng",
+      "place": "Engs åker",
+      "relation": "owned"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
         "Brunnsholmarna",
-        "Surbrunnen",
+        "Kyrkan",
         "Stadskvarnen",
-        "Kvarndammen",
-        "Kägelbanan",
-        "Brunnsholmen",
-        "Brunnshuset",
-        "Den projekterade vägen till Brunnsholmarna",
-        "Gamla kyrkan",
-        "Klockstapeln",
-        "Promenadplatserna",
-        "Th. Wahlbergs karaktärsbyggnad",
-        "Rådman J. Lybecks ria",
-        "Nygårds ölbryggeri",
-        "Fabrikör Engs åker",
-        "Rajåkersvägen"
+        "Nygårds ölbryggeri"
       ],
       "year": 1866
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "db018f69d5b31a20f30b01c9cfbd71a5a4466dd925c3327f78b24442adf81175",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

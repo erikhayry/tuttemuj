@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/damberg.html",
   "title": "Dambergs",
-  "summary": "Familjen Dambergs hus på Karleborgsgatan 32 på platsen Harapåttin, där fiskaren Wilhelm Damberg bott. Mia Damberg minns familjens collies och moderns frisersalong på vinden i Granbergs gård.",
+  "summary": "Familjen Dambergs hus på Karleborgsgatan 32 byggdes runt 1959–60 på platsen Harapåttin, där fiskaren Wilhelm Damberg hade bott. Familjen födde upp collies på tomten och sålde huset i slutet av 1990-talet.",
   "topics": [
-    "hus",
+    "bostadshus",
     "hundar",
-    "minnen"
+    "källbacken"
   ],
   "people": [
     {
@@ -62,16 +62,31 @@
       "address": "Karleborgsgatan 32",
       "uses": [
         {
-          "use": "bostad"
-        },
-        {
-          "use": "kennel"
+          "use": "hundkennel"
         }
       ]
     },
     {
+      "name": "Karleborgsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Langraden",
       "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Tomt 85",
+      "kind": "other",
       "alternateNames": []
     },
     {
@@ -83,45 +98,26 @@
           "use": "frisersalong"
         }
       ]
-    },
-    {
-      "name": "Tomt 85",
-      "kind": "other",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Dambergs hus blir färdigt",
+      "title": "Dambergs hus byggs",
       "date": {
         "year": 1959,
         "endYear": 1960,
         "circa": true,
         "text": "kanske 1959–60"
       },
+      "description": "Ragnar och Inga Damberg byggde sitt hus på Karleborgsgatan 32, på platsen kallad Harapåttin.",
       "people": [],
-      "places": [
-        "Dambergs"
-      ]
-    },
-    {
-      "title": "Huset säljs till Patrik Isaksson",
-      "date": {
-        "year": 1996,
-        "endYear": 1997,
-        "circa": true,
-        "text": "1996–1997"
-      },
-      "people": [
-        "Patrik Isaksson"
-      ],
       "places": [
         "Dambergs"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "story",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Wilhelm Damberg",
@@ -129,14 +125,14 @@
       "relation": "lived"
     },
     {
-      "person": "Ragnar Damberg",
+      "person": "Mia Damberg",
       "place": "Dambergs",
-      "relation": "built"
+      "relation": "lived"
     },
     {
       "person": "Inga Damberg",
-      "place": "Dambergs",
-      "relation": "built"
+      "place": "Granbergs gård",
+      "relation": "ran"
     },
     {
       "person": "Patrik Isaksson",
@@ -144,9 +140,9 @@
       "relation": "owned"
     },
     {
-      "person": "Inga Damberg",
-      "place": "Granbergs gård",
-      "relation": "ran"
+      "person": "Gun-Helen Isaksson",
+      "place": "Langraden",
+      "relation": "lived"
     }
   ],
   "images": [
@@ -154,6 +150,7 @@
       "image": 1,
       "places": [
         "Dambergs",
+        "Karleborgsgatan",
         "Langraden"
       ]
     },
@@ -165,16 +162,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
-    }
-  ],
   "contentHash": "5ad3ad11b02ea8916a01e5a330574f89cf3b9f93a6c076bc717985d15f43a38d",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

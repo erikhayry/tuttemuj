@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/jvgstati.htm",
-  "title": "Nya järnvägsstationen 1973",
-  "summary": "Fotografi, troligen från 1973, av nya järnvägsstationen med ett magasin som flyttats från Kovjoki station; godset var mest plaströr från Prevex.",
+  "title": "Nya järnvägsstationen 1973?",
+  "summary": "Nykarlebys nya järnvägsstation, troligen fotograferad 1973. Magasinet flyttades hit från Kovjoki station, och på 1970-talet var det mesta godset som skickades härifrån plaströr från Prevex.",
   "topics": [
-    "järnvägen",
-    "industri",
-    "fotografi"
+    "järnväg",
+    "gods",
+    "industri"
   ],
   "people": [
     {
@@ -20,41 +20,36 @@
     {
       "name": "Nya järnvägsstationen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ]
     },
     {
-      "name": "Kovjoki station",
+      "name": "Magasinet vid järnvägsstationen",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5240598,
-        "lng": 22.6970429,
-        "match": "name",
-        "gazetteerName": "kovjoki station",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Flyttat från Kovjoki station.",
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
     },
     {
       "name": "Prevex",
       "kind": "building",
-      "alternateNames": []
-    }
-  ],
-  "events": [
-    {
-      "title": "Fotografi av nya järnvägsstationen",
-      "date": {
-        "year": 1973,
-        "circa": true,
-        "text": "1973?"
-      },
-      "people": [],
-      "places": [
-        "Nya järnvägsstationen"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fabrik"
+        }
       ]
     }
   ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "photo",
   "relations": [],
@@ -62,20 +57,13 @@
     {
       "image": 1,
       "places": [
-        "Nya järnvägsstationen"
+        "Nya järnvägsstationen",
+        "Magasinet vid järnvägsstationen"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "d43ec0e0a0b3d641a62452bdb739a20583f5a077882dabe7f29e39cf5e943b49",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

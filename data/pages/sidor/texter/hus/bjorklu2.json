@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/bjorklu2.htm",
   "title": "Granholm 1978",
-  "summary": "Gården på Karleborgsgatan 1, tomt 6, som uppfattades som Frälsningsarméns eftersom soldater hyrde där. Ägaren Helga Nyfors gav halva tomten till armens lokal, dagens Marthagården, byggd av byggmästare Björklund.",
+  "summary": "Gården på Karleborgsgatan 1 uppfattades länge som Frälsningsarméns, men ägdes av Helga Nyfors och sedan systrarna Granholm. Helga lät halva tomten användas till Frälsningsarméns lokal, nuvarande Marthagården, och familjen Bäck bodde sist i gården innan den revs.",
   "topics": [
-    "hus",
     "frälsningsarmén",
-    "ägarlängd"
+    "ägarlängd",
+    "rivning"
   ],
   "people": [
     {
@@ -23,9 +23,11 @@
       ]
     },
     {
-      "name": "Granholm",
+      "name": "Björklund",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "byggmästare"
+      ]
     },
     {
       "name": "Rakel Granholm",
@@ -35,29 +37,12 @@
     {
       "name": "Ruth Granholm",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "K. A. Björklund",
-      "alternateNames": [
-        "Björklund"
-      ],
-      "roles": [
-        "byggmästare"
-      ]
+      "roles": []
     },
     {
       "name": "Gunnar Willman",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Bäck",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Sista familjen i gården."
     }
   ],
   "places": [
@@ -65,7 +50,7 @@
       "name": "Granholms gård",
       "kind": "building",
       "alternateNames": [
-        "Tomt 6"
+        "Tomt nr 6"
       ],
       "address": "Karleborgsgatan 1",
       "geo": {
@@ -78,15 +63,17 @@
       }
     },
     {
-      "name": "Marthagården",
-      "kind": "building",
+      "name": "Karleborgsgatan",
+      "kind": "street",
       "alternateNames": [],
-      "description": "Byggd som Frälsningsarméns lokal.",
-      "uses": [
-        {
-          "use": "frälsningsarmélokal"
-        }
-      ]
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Scala",
@@ -94,10 +81,21 @@
       "alternateNames": []
     },
     {
+      "name": "Marthagården",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "frälsningsarméns lokal"
+        }
+      ]
+    },
+    {
       "name": "Sundsténs gård",
       "kind": "building",
       "alternateNames": [],
       "address": "Kyrkogatan 12",
+      "description": "Vid Floraparken.",
       "geo": {
         "lat": 63.5238519,
         "lng": 22.5278865,
@@ -121,37 +119,35 @@
       }
     },
     {
-      "name": "Frälsningsarméns hus vid Esplanaden",
-      "kind": "building",
-      "alternateNames": []
-    }
-  ],
-  "events": [
-    {
-      "title": "Fotografi av Granholms gård",
-      "date": {
-        "year": 1978,
-        "circa": false,
-        "text": "1978"
-      },
-      "people": [],
-      "places": [
-        "Granholms gård"
-      ]
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     },
     {
-      "title": "Frälsningsarméns söndagsskola",
-      "date": {
-        "year": 1954,
-        "circa": false,
-        "text": "1954"
-      },
-      "people": [],
-      "places": []
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
-  "pageType": "story",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Helga Nyfors",
@@ -159,19 +155,14 @@
       "relation": "owned"
     },
     {
-      "person": "K. A. Björklund",
+      "person": "Björklund",
       "place": "Marthagården",
       "relation": "built"
     },
     {
-      "person": "K. A. Björklund",
+      "person": "Björklund",
       "place": "Sundsténs gård",
       "relation": "built"
-    },
-    {
-      "person": "Granholm",
-      "place": "Granholms gård",
-      "relation": "owned"
     },
     {
       "person": "Rakel Granholm",
@@ -184,14 +175,9 @@
       "relation": "owned"
     },
     {
-      "person": "Bäck",
+      "person": "Rakel Granholm",
       "place": "Granholms gård",
-      "relation": "lived"
-    },
-    {
-      "person": "Gunnar Willman",
-      "place": "Frälsningsarméns hus vid Esplanaden",
-      "relation": "owned"
+      "relation": "built"
     }
   ],
   "images": [
@@ -199,21 +185,14 @@
       "image": 1,
       "places": [
         "Granholms gård",
+        "Karleborgsgatan",
         "Scala"
       ],
       "year": 1978
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "24251477ae49f5d0f2a69ebf3a9dffe6cbd6e8511dc254c0d5b761aeaa71d024",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

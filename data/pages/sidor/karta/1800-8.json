@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1800-8.htm",
   "title": "Plan över Nykarleby, Kyrkoby",
-  "summary": "Delkarta över Nykarleby Kyrkoby ur en okänd 1800-talskarta med gårdar som Juthas, Juthbacka och Drakabacka. Här sågs en varg 1891, och enligt en berättelse begravdes en munk på Munkgrund.",
+  "summary": "Utsnitt av en 1800-talskarta över Nykarleby Kyrkoby med hemman som Bonäs, Juthbacka, Mickelsbacka och Yrjäs. År 1891 sågs en varg vid Stenisträsk, och Munkgrund har fått sitt namn efter en munk som enligt en berättelse begravdes där.",
   "topics": [
-    "by",
-    "karta",
-    "gårdar",
-    "varg"
+    "kartor",
+    "byar",
+    "hemman"
   ],
   "people": [
     {
@@ -28,15 +27,16 @@
       "alternateNames": [],
       "roles": [
         "seminarielektor"
-      ],
-      "description": "Bodde en tid på Vipplustig."
+      ]
     }
   ],
   "places": [
     {
       "name": "Kyrkoby",
       "kind": "village",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby Kyrkoby"
+      ],
       "geo": {
         "lat": 63.52242678353371,
         "lng": 22.529290896854878,
@@ -55,9 +55,9 @@
     },
     {
       "name": "Munkgrund",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": [],
-      "description": "En munk ska enligt en berättelse ha begravts här."
+      "description": "Enligt en berättelse begravdes en munk här."
     },
     {
       "name": "Vipplustig",
@@ -67,8 +67,58 @@
       ]
     },
     {
-      "name": "Juthas",
+      "name": "Bonäs",
       "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.42140101603979,
+        "lng": 22.262697788821946,
+        "match": "name",
+        "gazetteerName": "bonäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bro",
+      "kind": "farm",
+      "alternateNames": [
+        "bro i kyrkoby"
+      ]
+    },
+    {
+      "name": "Bäck",
+      "kind": "farm",
+      "alternateNames": [
+        "bäck i forsby"
+      ]
+    },
+    {
+      "name": "Drakabacka",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Forsbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51043758248433,
+        "lng": 22.530463770389918,
+        "match": "name",
+        "gazetteerName": "forsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Isakas",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Juthas",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
         "lat": 63.4965492,
@@ -93,26 +143,25 @@
       }
     },
     {
-      "name": "Drakabacka",
+      "name": "Klockars",
+      "kind": "farm",
+      "alternateNames": [
+        "klockars i kyrkoby"
+      ]
+    },
+    {
+      "name": "Kärr",
       "kind": "farm",
       "alternateNames": []
     },
     {
-      "name": "Bonäs",
+      "name": "Lillollas",
       "kind": "farm",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.42140101603979,
-        "lng": 22.262697788821946,
-        "match": "name",
-        "gazetteerName": "bonäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
+      "alternateNames": []
     },
     {
       "name": "Loilax",
-      "kind": "village",
+      "kind": "other",
       "alternateNames": []
     },
     {
@@ -136,30 +185,33 @@
       }
     },
     {
-      "name": "Forsbacka",
+      "name": "Ohls",
       "kind": "farm",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.51043758248433,
-        "lng": 22.530463770389918,
-        "match": "name",
-        "gazetteerName": "forsbacka",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
+      "alternateNames": [
+        "ohls i kyrkoby"
+      ]
+    },
+    {
+      "name": "Yrjäs",
+      "kind": "farm",
+      "alternateNames": [
+        "yrjäs i forsby"
+      ]
     }
   ],
   "events": [
     {
-      "title": "Varg ses vid Stenis träsk",
+      "title": "Varg i Kyrkoby",
       "date": {
         "year": 1891,
         "circa": false,
         "text": "År 1891"
       },
+      "description": "År 1891 rörde sig en varg i trakterna kring Nykarleby Kyrkoby och sågs bland annat vid Stenisträsk.",
       "people": [],
       "places": [
-        "Stenisträsk"
+        "Stenisträsk",
+        "Kyrkoby"
       ]
     }
   ],
@@ -176,31 +228,12 @@
     {
       "image": 1,
       "places": [
-        "Kyrkoby",
-        "Stenisträsk",
-        "Munkgrund",
-        "Vipplustig",
-        "Juthas",
-        "Juthbacka",
-        "Drakabacka",
-        "Bonäs",
-        "Loilax",
-        "Loilaxviken",
-        "Mickelsbacka",
-        "Forsbacka"
+        "Kyrkoby"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T07:07:54.610Z"
-    }
-  ],
   "contentHash": "c1ba7680ea64461ea15147d2bd87039a66c9e2900eaec706449eec1a45128417",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-14T23:19:35.071Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

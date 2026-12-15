@@ -1,19 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/laquistut.htm",
   "title": "Essos uthus",
-  "summary": "Det timrade uthuset vid Esso, fotograferat 2005 och rivet i april 2008 för en tvätthall – därmed hade ännu ett kvarter förlorat alla sina ursprungliga byggnader.",
+  "summary": "Essos timrade uthus användes som förråd och revs i april 2008 av Fredrik och Mikael Eng för att ge plats åt en tvätthall. Därmed förlorade ännu ett kvarter alla sina ursprungliga byggnader.",
   "topics": [
     "uthus",
-    "rivna hus"
+    "rivning",
+    "bensinstation"
   ],
   "people": [
-    {
-      "name": "F. L.",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
     {
       "name": "Fredrik Eng",
       "alternateNames": [],
@@ -30,13 +24,6 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
     }
   ],
   "places": [
@@ -44,52 +31,76 @@
       "name": "Essos uthus",
       "kind": "building",
       "alternateNames": [],
+      "description": "Timrat uthus, rivet 2008.",
       "uses": [
         {
-          "use": "förråd"
+          "use": "förråd",
+          "endYear": 2008
         }
       ]
     },
     {
       "name": "Esso",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bensinstation"
+        },
+        {
+          "use": "tvätthall",
+          "startYear": 2008
+        }
+      ]
     },
     {
       "name": "Sparvboet",
       "kind": "building",
       "alternateNames": []
+    },
+    {
+      "name": "Grönhus-kvarteret",
+      "kind": "district",
+      "alternateNames": []
+    },
+    {
+      "name": "Bergfeldts",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Revs 2005."
     }
   ],
   "events": [
     {
-      "title": "Fotografi av uthuset",
-      "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 24,
-        "circa": false,
-        "text": "den 24 juli 2005"
-      },
-      "people": [],
-      "places": [
-        "Essos uthus"
-      ]
-    },
-    {
-      "title": "Uthuset rivs för en tvätthall",
+      "title": "Essos uthus rivs",
       "date": {
         "year": 2008,
         "month": 4,
         "circa": false,
         "text": "I april 2008"
       },
+      "description": "I april 2008 revs Essos timrade uthus av Fredrik och Mikael Eng för att ge plats åt en tvätthall.",
       "people": [
         "Fredrik Eng",
         "Mikael Eng"
       ],
       "places": [
-        "Essos uthus"
+        "Essos uthus",
+        "Esso"
+      ]
+    },
+    {
+      "title": "Bergfeldts rivs",
+      "date": {
+        "year": 2005,
+        "circa": false,
+        "text": "2005"
+      },
+      "description": "Bergfeldts gård i Grönhus-kvarteret revs 2005.",
+      "people": [],
+      "places": [
+        "Bergfeldts",
+        "Grönhus-kvarteret"
       ]
     }
   ],
@@ -113,16 +124,8 @@
       "year": 2008
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "5b4fab848949581613cb31a79c990007e2fb9402125e1f42937697c2136511fb",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

@@ -1,25 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1806ho-1.htm",
   "title": "Norrtull, detalj ur Holms karta 1806",
-  "summary": "Detalj av Holms stadskarta från 1806 över Norrtull, med Storgatan, Källbackgatan och Tullgatan. Här låg tullporten och tullhuset – det som i dag är Nykarleby museum.",
+  "summary": "Utsnitt av Holms stadskarta från 1806 kring Norrtull, med Storgatan, Källbackgatan och Tullgatan. Tullhuset vid tullporten är dagens Nykarleby museum, och stadsbäckens mynning låg ungefär där Grev Tottgatan skulle nå älven.",
   "topics": [
-    "stadsplan",
+    "kartor",
     "tull",
-    "museum",
     "1800-talet"
   ],
-  "people": [
-    {
-      "name": "Abrah. H. Holm",
-      "alternateNames": [
-        "Abraham H. Holm",
-        "Holm"
-      ],
-      "roles": [
-        "lantmätare"
-      ]
-    }
-  ],
+  "people": [],
   "places": [
     {
       "name": "Norrtull",
@@ -60,9 +48,18 @@
       "name": "Tullhuset",
       "kind": "building",
       "alternateNames": [
-        "Tullhus"
+        "Tullhus",
+        "Nykarleby museum"
       ],
-      "description": "Nuvarande Nykarleby museum.",
+      "description": "Norra tullhuset, i dag Nykarleby museum.",
+      "uses": [
+        {
+          "use": "tullhus"
+        },
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -75,8 +72,7 @@
     {
       "name": "Stadsbäcken",
       "kind": "waterbody",
-      "alternateNames": [],
-      "description": "Mynnade ungefär vid Grev Tottgatans tänkta förlängning mot älven."
+      "alternateNames": []
     },
     {
       "name": "Grev Tottgatan",
@@ -92,20 +88,7 @@
       }
     }
   ],
-  "events": [
-    {
-      "title": "Holms stadskarta",
-      "date": {
-        "year": 1806,
-        "circa": false,
-        "text": "1806"
-      },
-      "people": [
-        "Abrah. H. Holm"
-      ],
-      "places": []
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "map",
   "relations": [],
@@ -117,22 +100,13 @@
         "Storgatan",
         "Källbackgatan",
         "Tullgatan",
-        "Tullporten",
-        "Tullhuset",
-        "Stadsbäcken"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T07:07:54.610Z"
+        "Tullhuset"
+      ],
+      "year": 1806
     }
   ],
   "contentHash": "782ecff5a9393442ddb171d87530d5ced7505e8ba951c19d6b92cd17726d0906",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-14T23:19:35.071Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/lippjarvvag.html",
   "title": "Namnen längs vägen Nykarleby–Lippjärv",
-  "summary": "Poeten Gösta Ågren vandrar i text längs vägen från Nykarleby till Lippjärv och räddar backarnas, mossarnas och bergens namn från glömskan – från Kalbärgsbackan och Ritjilmosan till Storbärg och Bykrötjin, några av dem namngivna av honom själv och Anna-Lisa.",
+  "summary": "Gösta Ågren räknar upp de gamla namnen på backar, berg och mossar längs vägen från Nykarleby till Lippjärv, med egna tolkningar av vad de betyder. Två av namnen gav han och Anna-Lisa själva åt sträckor som tidigare saknade namn.",
   "topics": [
     "ortnamn",
     "vägar",
-    "minnen",
-    "lippjärv"
+    "lippjärv",
+    "barndomsminnen"
   ],
   "people": [
     {
@@ -19,77 +19,72 @@
     {
       "name": "Anna-Lisa",
       "alternateNames": [],
-      "roles": [],
-      "description": "Namngav Månräton och Bykrötjin tillsammans med Gösta Ågren."
+      "roles": []
     },
     {
       "name": "Erik Birck",
       "alternateNames": [],
       "roles": [
-        "historiker"
+        "författare"
       ]
     }
   ],
   "places": [
     {
-      "name": "Vägen Nykarleby–Lippjärv",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
       "name": "Kalbärgsbackan",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Backe där stadscentrum upphör på vägen mot Lippjärv."
     },
     {
       "name": "Ritjilmosan",
-      "kind": "other",
+      "kind": "landmark",
       "alternateNames": [],
-      "uses": [],
-      "nameOrigin": "Namnet sägs komma av ordet ri för vatten och kil i betydelsen havsvik, samt mossa eftersom mossen kom när havet drog sig undan."
+      "nameOrigin": "Ågren tolkar namnet som ett gammalt vattenord och ett ord för havsvik, med mossa tillagt när mossen ersatte havet."
     },
     {
       "name": "Matapallbackan",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "nameOrigin": "Backen stiger i tre avsatser som liknar en matpall."
     },
     {
       "name": "Månräton",
       "kind": "street",
       "alternateNames": [],
-      "uses": [],
-      "nameOrigin": "Författaren och Anna-Lisa gav raksträckan namnet när de såg månen glimma över den i öster."
+      "description": "Raksträcka på vägen mot Lippjärv.",
+      "nameOrigin": "Gösta Ågren och Anna-Lisa gav raksträckan namnet när de såg månen skina över den."
     },
     {
       "name": "Lillbärg",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Berg söder om vägen, under ett stort avfallsberg."
     },
     {
       "name": "Brannbärg",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Granitvägg på vägens sydsida."
+      "description": "Granitvägg söder om vägen."
     },
     {
       "name": "Langrapan",
-      "kind": "other",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Lång sankmark.",
-      "uses": [],
       "nameOrigin": "Namnet betyder lång sankmark."
     },
     {
       "name": "Storbärg",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Vägens högsta punkt, ca 35 m ö.h."
+      "description": "Vägens högsta punkt, omkring 35 meter över havet."
     },
     {
       "name": "Bykrötjin",
       "kind": "street",
       "alternateNames": [],
-      "description": "S-formad kurva ned mot byn."
+      "description": "S-formad kurva ned mot Lippjärv by.",
+      "nameOrigin": "Gösta Ågren och Anna-Lisa döpte den tidigare namnlösa kurvan."
     },
     {
       "name": "Lippjärv",
@@ -103,11 +98,6 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Triangelmätningstornet vid Kovjokivägen",
-      "kind": "landmark",
-      "alternateNames": []
     },
     {
       "name": "Kovjokivägen",
@@ -125,42 +115,24 @@
   ],
   "events": [],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Poeten Gösta Ågren går vägen från Nykarleby till Lippjärv, där bybarnen frusit och drömt, och ger varje backe, mosse och berg dess namn – några av dem namngivna av honom själv och Anna-Lisa en kväll när månen sken över raksträckan.",
-    "reason": "En vandring längs en verklig väg ger en naturlig följd av rutor, med minnen som en vild röd räv och namn som föds på plats.",
+    "potential": "medium",
+    "pitch": "En vandring längs vägen till Lippjärv, där varje backe har ett namn och ett minne, som räven som störtade förbi vid Lillbärg eller månen över Månräton.",
+    "reason": "En barndomsväg med namn och små minnen kan bli en stämningsfull bildsvit.",
     "characters": [
       "Gösta Ågren",
       "Anna-Lisa"
     ],
     "places": [
-      "Vägen Nykarleby–Lippjärv",
-      "Månräton",
       "Lillbärg",
-      "Storbärg",
-      "Bykrötjin",
+      "Månräton",
       "Lippjärv"
     ]
   },
   "pageType": "article",
   "relations": [],
-  "images": [
-    {
-      "image": 1,
-      "places": [
-        "Vägen Nykarleby–Lippjärv"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
+  "images": [],
   "contentHash": "0b87ef674ed6050be4654c5be141cb2c5cb395b6dc2044788a8858b4ce76ff40",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:23:05.595Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

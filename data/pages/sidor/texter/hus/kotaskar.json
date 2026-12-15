@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kotaskar.htm",
   "title": "Kåtaskär",
-  "summary": "Holmen Kåtaskär söder om Frösön i Vexala, där Karl Fredrik Spolander byggde en villa med ekorrdekorationer kring sekelskiftet 1900. Villan såldes till lektor Iivari Koskimies och sedan till släkten Wangel, som ägt den sedan 1924.",
+  "summary": "Kåtaskär är en holme strax söder om Frösön i Vexala, där Karl Fredrik Spolander byggde en villa med ekorrdekorationer omkring sekelskiftet 1900. Villan såldes vidare och har sedan 1924 stannat inom släkten Wangel.",
   "topics": [
     "villor",
-    "skärgård",
-    "sommarnöjen"
+    "skärgården",
+    "sommarliv"
   ],
   "people": [
     {
@@ -28,11 +28,10 @@
       ]
     },
     {
-      "name": "Linus Eliel Wangel",
+      "name": "Wangel",
       "alternateNames": [],
-      "roles": [
-        "apotekare"
-      ]
+      "roles": [],
+      "description": "Möjligen apotekaren Linus Eliel Wangel."
     },
     {
       "name": "Anna Wangel",
@@ -42,33 +41,31 @@
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     },
     {
       "name": "Magnus Wangel",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Kotaskär",
+      "name": "Kåtaskär",
       "kind": "island",
       "alternateNames": [
-        "Kåtaskär"
-      ]
+        "Kotaskär"
+      ],
+      "description": "Holme ett par hundra meter söder om Frösön i Vexala."
     },
     {
-      "name": "Spolanders villa på Kåtaskär",
+      "name": "Villan på Kåtaskär",
       "kind": "building",
       "alternateNames": [],
+      "description": "Villa med ekorrdekorationer och takterrass.",
       "uses": [
         {
-          "use": "villa"
+          "use": "sommarvilla"
         }
       ]
     },
@@ -104,37 +101,44 @@
         "circa": true,
         "text": "omkring sekelskiftet"
       },
+      "description": "Karl Fredrik Spolander byggde omkring år 1900 en villa med ekorrdekorationer på holmen Kåtaskär i Vexala.",
       "people": [
         "Karl Fredrik Spolander"
       ],
       "places": [
-        "Spolanders villa på Kåtaskär"
+        "Villan på Kåtaskär",
+        "Kåtaskär"
       ]
     },
     {
-      "title": "Koskimies säljer villan till Wangel",
+      "title": "Koskimies säljer villan",
       "date": {
         "year": 1917,
         "circa": false,
         "text": "1917"
       },
+      "description": "Lektor Iivari Koskimies flyttade från orten 1917 och sålde villan på Kåtaskär till Wangel.",
       "people": [
-        "Iivari Koskimies"
+        "Iivari Koskimies",
+        "Wangel"
       ],
-      "places": []
+      "places": [
+        "Villan på Kåtaskär"
+      ]
     },
     {
-      "title": "Villan säljs inom släkten Wangel",
+      "title": "Villan säljs inom släkten",
       "date": {
         "year": 1924,
         "circa": false,
         "text": "år 1924"
       },
+      "description": "Änkan Anna Wangel sålde 1924 villan på Kåtaskär inom släkten, där den sedan dess stannat.",
       "people": [
         "Anna Wangel"
       ],
       "places": [
-        "Spolanders villa på Kåtaskär"
+        "Villan på Kåtaskär"
       ]
     }
   ],
@@ -143,22 +147,29 @@
   "relations": [
     {
       "person": "Karl Fredrik Spolander",
-      "place": "Spolanders villa på Kåtaskär",
+      "place": "Villan på Kåtaskär",
       "relation": "built"
     },
     {
       "person": "Karl Fredrik Spolander",
-      "place": "Spolanders villa på Kåtaskär",
+      "place": "Villan på Kåtaskär",
       "relation": "owned"
     },
     {
       "person": "Iivari Koskimies",
-      "place": "Spolanders villa på Kåtaskär",
-      "relation": "owned"
+      "place": "Villan på Kåtaskär",
+      "relation": "owned",
+      "endYear": 1917
+    },
+    {
+      "person": "Wangel",
+      "place": "Villan på Kåtaskär",
+      "relation": "owned",
+      "startYear": 1917
     },
     {
       "person": "Anna Wangel",
-      "place": "Spolanders villa på Kåtaskär",
+      "place": "Villan på Kåtaskär",
       "relation": "owned",
       "endYear": 1924
     }
@@ -167,38 +178,30 @@
     {
       "image": 1,
       "places": [
-        "Kotaskär"
+        "Villan på Kåtaskär"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Kotaskär"
+        "Villan på Kåtaskär"
       ]
     },
     {
       "image": 3,
       "places": [
-        "Kotaskär"
+        "Villan på Kåtaskär"
       ]
     },
     {
       "image": 4,
       "places": [
-        "Kotaskär"
+        "Villan på Kåtaskär"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "7a932813d3f58b76afcfb6b9c3cf962129db75077ce7678140065d589016e755",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

@@ -1,8 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1858_edelfeldt3.html",
-  "title": "Edelfelts stadsplan av år 1858 – noteringar",
-  "summary": "Noteringar till Albert Edelfelts stadsplan som reglerade Nykarleby efter branden 1858: vilka hemman som är utmärkta, att alla gator skulle trädplanteras, att texterna översatts till ryska och att stenhustomten och rådhustomten bebyggdes först många decennier senare.",
+  "title": "Edelfelts stadsplan av år 1858",
+  "summary": "En skarpare version av Albert Edelfelts plan för Nykarleby efter branden den 12 januari 1858, fastställd av kejsaren hösten 1858. Sidan noterar detaljer som att alla gator skulle trädplanteras, att ett vattenuppfordringsverk låg vid Borgaregatan och att det tog 120 år innan Rådhustomten bebyggdes.",
   "topics": [
+    "kartor",
     "stadsplan",
     "stadsbranden 1858",
     "1800-talet"
@@ -10,11 +11,9 @@
   "people": [
     {
       "name": "Albert Edelfelt",
-      "alternateNames": [
-        "Albert Edelfeldt"
-      ],
+      "alternateNames": [],
       "roles": [
-        "länsarkitekt"
+        "arkitekt"
       ]
     },
     {
@@ -33,17 +32,15 @@
       "name": "Erik Birck",
       "alternateNames": [],
       "roles": [
-        "historiker"
+        "författare"
       ]
     }
   ],
   "places": [
     {
-      "name": "Smedsbacka hemman",
+      "name": "Smedsbacka",
       "kind": "farm",
-      "alternateNames": [
-        "Smedsbacka"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.52983378196397,
         "lng": 22.523736715946278,
@@ -54,14 +51,12 @@
       }
     },
     {
-      "name": "Nybacka hemman",
+      "name": "Nybacka",
       "kind": "farm",
-      "alternateNames": [
-        "Nybacka"
-      ]
+      "alternateNames": []
     },
     {
-      "name": "Nygårds hemman",
+      "name": "Nygård",
       "kind": "farm",
       "alternateNames": [],
       "geo": {
@@ -92,6 +87,7 @@
       "name": "Nybroforsen",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "På en liten holme i forsen fanns en byggrätt.",
       "geo": {
         "lat": 63.5263351,
         "lng": 22.5294738,
@@ -120,7 +116,6 @@
       "alternateNames": [
         "Stortorg"
       ],
-      "nameOrigin": "På kartan kallas torget Stortorg.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -134,9 +129,9 @@
       "name": "Vattenuppfordringsverket",
       "kind": "building",
       "alternateNames": [
-        "Wattenuppfordringsverket"
+        "Wattenuppfordringsverk"
       ],
-      "description": "Vid Borgaregatans västra ände.",
+      "description": "Låg vid Borgaregatans västra ände.",
       "uses": [
         {
           "use": "vattenverk"
@@ -144,24 +139,31 @@
       ]
     },
     {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [
+        "Borgargatan"
+      ],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Stenhustomten",
       "kind": "other",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "obebyggd tomt"
-        }
-      ]
+      "description": "Vid torget, bebyggdes först nästan femtio år senare."
     },
     {
       "name": "Rådhustomten",
       "kind": "other",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "obebyggd tomt"
-        }
-      ],
+      "description": "Bebyggdes först 120 år senare.",
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -169,6 +171,26 @@
         "gazetteerName": "rådhustomten",
         "gazetteerKind": "other",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Stadshuset",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Skolgatan"
+      ],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
@@ -185,23 +207,19 @@
       }
     },
     {
-      "name": "Brostuguberget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Redan 1858 fanns planer på att spränga bort det.",
-      "geo": {
-        "lat": 63.522469,
-        "lng": 22.5233788,
-        "match": "name",
-        "gazetteerName": "brostuguberget",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Gamla kyrkan",
+      "name": "Kyrkan",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Gammal Kyrka"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Klockstapeln",
@@ -215,11 +233,38 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Brostuguberget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Redan 1858 fanns planer på att spränga bort berget.",
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostuguberget",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lybecksgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "name",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Stadsplanen reglerad efter branden",
+      "title": "Stadsbranden",
       "date": {
         "year": 1858,
         "month": 1,
@@ -227,24 +272,14 @@
         "circa": false,
         "text": "Den 12 januari 1858"
       },
+      "description": "Nykarleby brann den 12 januari 1858, och staden reglerades sedan efter en ny plan.",
       "people": [],
-      "places": []
+      "places": [
+        "Torget"
+      ]
     },
     {
-      "title": "Edelfelt ritar stadsplanen",
-      "date": {
-        "year": 1858,
-        "month": 5,
-        "circa": false,
-        "text": "i Maj 1858"
-      },
-      "people": [
-        "Albert Edelfelt"
-      ],
-      "places": []
-    },
-    {
-      "title": "Kejsaren fastställer stadsplanen",
+      "title": "Stadsplanen fastställs",
       "date": {
         "year": 1858,
         "month": 10,
@@ -252,11 +287,14 @@
         "circa": false,
         "text": "den 27 sept./8 oktober 1858"
       },
-      "people": [],
+      "description": "Kejsaren fastställde den 27 september/8 oktober 1858 Edelfelts nya plan för Nykarleby stad.",
+      "people": [
+        "Albert Edelfelt"
+      ],
       "places": []
     },
     {
-      "title": "Överstyrelsen för lantmäteriet bestyrker planen",
+      "title": "Planen bestyrks av lantmäteriöverstyrelsen",
       "date": {
         "year": 1858,
         "month": 12,
@@ -264,6 +302,7 @@
         "circa": false,
         "text": "den 1 December 1858"
       },
+      "description": "Överstyrelsen för lantmäteriet bestyrkte den 1 december 1858 den fastställda planen för Nykarleby, undertecknad av J. Hellman.",
       "people": [
         "J. Hellman"
       ],
@@ -280,16 +319,8 @@
       "year": 1858
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "a45c5faed346d7cb9890b4e81bb02323030a1dada33205517a99501927e0cc48",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

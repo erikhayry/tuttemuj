@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/backstrom.html",
   "title": "Gården med den höga stenfoten",
-  "summary": "Gården vid Juthasvägen nära Storbron, bebyggd sedan 1740-talet, och dess långa ägarkedja: sockenadjunkt, sjökapten, apotekarfru, lektorskan Rosa Backman och Lotte Dyhr, vars kvarlåtenskap auktionerades 1934. Under gården finns en stor källare från tiden före branden, och en källåder rinner under huset.",
+  "summary": "Gården med den höga stenfoten vid Juthasvägen nära Storbron har stått på tomt 104 sedan 1740-talet. Sidan följer ägarna från sockneadjunkter, sjökaptener och lektorer till Ruben Lillqvists ättlingar, och visar en källare som troligen är äldre än stadsbranden.",
   "topics": [
-    "hus",
     "ägarlängd",
     "nystaden",
+    "bostadshus",
     "källare"
   ],
   "people": [
@@ -35,15 +35,13 @@
     {
       "name": "Anna Lisa Synnerström",
       "alternateNames": [],
-      "roles": [
-        "mamsell"
-      ]
+      "roles": []
     },
     {
       "name": "Jakob Wilhelm Ahlqvist",
       "alternateNames": [],
       "roles": [
-        "sockenadjunkt",
+        "sockneadjunkt",
         "magister"
       ]
     },
@@ -74,7 +72,8 @@
     {
       "name": "Augusta Wilhelmina von Bentzelstjerna",
       "alternateNames": [
-        "Augusta Wilhelmina Becker"
+        "Augusta Wilhelmina Becker",
+        "fru Bentzelstjerna"
       ],
       "roles": []
     },
@@ -104,26 +103,9 @@
       ]
     },
     {
-      "name": "Albert Dyhr",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Mathilda Dyhr",
-      "alternateNames": [
-        "Mathilda Lithén"
-      ],
-      "roles": []
-    },
-    {
       "name": "Lotte Dyhr",
       "alternateNames": [],
       "deathYear": 1933,
-      "roles": []
-    },
-    {
-      "name": "Hildegard Jessberg",
-      "alternateNames": [],
       "roles": []
     },
     {
@@ -192,21 +174,6 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Einar Hedström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Mikael Schalin",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
@@ -214,37 +181,22 @@
       "name": "Gården med den höga stenfoten",
       "kind": "building",
       "alternateNames": [
+        "Tomt 104",
+        "Tomt 131",
         "Benzelstjernas gård",
-        "Bentzelstjernas gård",
-        "Tomt 104"
+        "Backströms gård"
       ],
-      "address": "gården och tomten N:o 104 vid Jutas-vägen",
-      "description": "Tomt 131, senare 104, på västra älvstranden vid Storbron; bebyggd sedan 1740-talet."
+      "address": "Jutas-vägen, N:o 104"
     },
     {
-      "name": "Lektor Holmqvists gård",
+      "name": "Café Brostugan",
       "kind": "building",
       "alternateNames": [
-        "Pumpen Holmqvists gård"
-      ]
-    },
-    {
-      "name": "Salins stuga",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Bläckhornet",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Brostugan",
-      "kind": "building",
-      "alternateNames": [],
+        "Brostugan"
+      ],
       "uses": [
         {
-          "use": "kafé"
+          "use": "café"
         }
       ],
       "geo": {
@@ -270,6 +222,14 @@
       }
     },
     {
+      "name": "Holmqvists gård",
+      "kind": "building",
+      "alternateNames": [
+        "Pumpen Holmqvists gård",
+        "Mattbäcks"
+      ]
+    },
+    {
       "name": "Juthasvägen",
       "kind": "street",
       "alternateNames": [
@@ -285,31 +245,31 @@
       }
     },
     {
-      "name": "Källaren under gården med den höga stenfoten",
+      "name": "Salins stuga",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Ca 20 m² med över två meter tjocka gråstensmurar, troligen från före branden.",
-      "uses": [
-        {
-          "use": "potatiskällare"
-        }
-      ]
-    },
-    {
-      "name": "Källådern i Nystaden",
-      "kind": "waterbody",
       "alternateNames": []
     },
     {
-      "name": "Brostugubacken",
-      "kind": "landmark",
+      "name": "Bläckhornet",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Yrjäs åkrar",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "I Forsby."
+    },
+    {
+      "name": "Forsby",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
-        "lat": 63.522469,
-        "lng": 22.5233788,
+        "lat": 63.49979843502178,
+        "lng": 22.54475819706958,
         "match": "name",
-        "gazetteerName": "brostugubacken",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "forsby",
+        "gazetteerKind": "village",
         "source": "manual"
       }
     },
@@ -327,33 +287,41 @@
       }
     },
     {
-      "name": "Yrjäs i forsby",
-      "kind": "farm",
-      "alternateNames": [
-        "Yrjäs"
-      ]
+      "name": "Brostugubacken",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugubacken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kraftverksdammen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5255386,
+        "lng": 22.5281527,
+        "match": "name",
+        "gazetteerName": "kraftverksdammen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Tomten bebyggs",
-      "date": {
-        "year": 1740,
-        "circa": true,
-        "text": "sedan 1740-talet"
-      },
-      "people": [],
-      "places": [
-        "Gården med den höga stenfoten"
-      ]
-    },
-    {
-      "title": "Anna Lisa Synnerström säljer gården till Jakob Wilhelm Ahlqvist",
+      "title": "Gården säljs till Jakob Wilhelm Ahlqvist",
       "date": {
         "year": 1812,
         "circa": false,
         "text": "År 1812"
       },
+      "description": "Mamsell Anna Lisa Synnerström sålde gården vid älven till sockneadjunkten Jakob Wilhelm Ahlqvist för 360 riksdaler.",
       "people": [
         "Anna Lisa Synnerström",
         "Jakob Wilhelm Ahlqvist"
@@ -363,29 +331,21 @@
       ]
     },
     {
-      "title": "Kjellman ropar in gården",
-      "date": {
-        "year": 1838,
-        "circa": false,
-        "text": "År 1838"
-      },
-      "people": [
-        "Kjellman"
-      ],
-      "places": []
-    },
-    {
       "title": "Jakob och Regina Öhlund köper gården",
       "date": {
         "year": 1839,
         "circa": false,
         "text": "följande år"
       },
+      "description": "Häradsskrivaren Kjellman sålde gården vid Storbron till sjökaptenen Jakob Öhlund och hans hustru Regina.",
       "people": [
+        "Kjellman",
         "Jakob Öhlund",
         "Regina Öhlund"
       ],
-      "places": []
+      "places": [
+        "Gården med den höga stenfoten"
+      ]
     },
     {
       "title": "Rosa Backman köper gården",
@@ -394,21 +354,24 @@
         "circa": false,
         "text": "1892"
       },
+      "description": "Änkan fru Bentzelstjerna sålde gården vid Storbron till lektorskan Rosa Backman.",
       "people": [
-        "Rosa Backman",
-        "Augusta Wilhelmina von Bentzelstjerna"
+        "Augusta Wilhelmina von Bentzelstjerna",
+        "Rosa Backman"
       ],
-      "places": []
+      "places": [
+        "Gården med den höga stenfoten"
+      ]
     },
     {
       "title": "Auktion på Lotte Dyhrs kvarlåtenskap",
       "date": {
         "year": 1934,
         "month": 4,
-        "day": 26,
         "circa": false,
-        "text": "den 26, 27 och 28 april"
+        "text": "den 26 … 28 innevarande april"
       },
+      "description": "Gården vid Juthasvägen och Lotte Dyhrs bohag såldes på auktion efter hennes död.",
       "people": [
         "Lotte Dyhr",
         "Joel Nilsson"
@@ -418,53 +381,19 @@
       ]
     },
     {
-      "title": "Joel Brown bosätter sig i gården",
-      "date": {
-        "year": 1938,
-        "circa": false,
-        "text": "1938"
-      },
-      "people": [
-        "Joel Brown"
-      ],
-      "places": []
-    },
-    {
-      "title": "Ingmar Jouper köper gården",
-      "date": {
-        "year": 1951,
-        "circa": false,
-        "text": "År 1951"
-      },
-      "people": [
-        "Ingmar Jouper"
-      ],
-      "places": []
-    },
-    {
       "title": "Ruben Lillqvist köper gården",
       "date": {
         "year": 1962,
         "circa": false,
         "text": "År 1962"
       },
+      "description": "Ruben Lillqvist från Forsby köpte gården vid Storbron av Ingmar Jouper, och den ägs fortfarande av hans ättlingar.",
       "people": [
-        "Ruben Lillqvist"
-      ],
-      "places": []
-    },
-    {
-      "title": "Lektor Holmqvists gård ropas in av Ture Nordlund",
-      "date": {
-        "year": 1966,
-        "circa": false,
-        "text": "1966"
-      },
-      "people": [
-        "Ture Nordlund"
+        "Ruben Lillqvist",
+        "Ingmar Jouper"
       ],
       "places": [
-        "Lektor Holmqvists gård"
+        "Gården med den höga stenfoten"
       ]
     }
   ],
@@ -487,23 +416,28 @@
       "person": "Kjellman",
       "place": "Gården med den höga stenfoten",
       "relation": "owned",
-      "startYear": 1838
+      "startYear": 1838,
+      "endYear": 1839
     },
     {
       "person": "Jakob Öhlund",
       "place": "Gården med den höga stenfoten",
-      "relation": "owned"
+      "relation": "owned",
+      "startYear": 1839,
+      "endYear": 1853
     },
     {
       "person": "Regina Öhlund",
       "place": "Gården med den höga stenfoten",
       "relation": "owned",
+      "startYear": 1839,
       "endYear": 1867
     },
     {
       "person": "Augusta Wilhelmina von Bentzelstjerna",
       "place": "Gården med den höga stenfoten",
       "relation": "owned",
+      "startYear": 1867,
       "endYear": 1892
     },
     {
@@ -562,34 +496,29 @@
       "relation": "owned"
     },
     {
-      "person": "Kåre",
-      "place": "Salins stuga",
-      "relation": "owned"
-    },
-    {
       "person": "Berit Mattbäck",
       "place": "Bläckhornet",
       "relation": "owned"
     },
     {
-      "person": "Ture Nordlund",
-      "place": "Lektor Holmqvists gård",
-      "relation": "owned",
-      "startYear": 1966
-    },
-    {
       "person": "Mårten Mattbäck",
-      "place": "Lektor Holmqvists gård",
+      "place": "Holmqvists gård",
       "relation": "owned"
     },
     {
       "person": "Kajsa Mattbäck",
-      "place": "Lektor Holmqvists gård",
+      "place": "Holmqvists gård",
       "relation": "owned"
     },
     {
-      "person": "Ruben Lillqvist",
-      "place": "Yrjäs i forsby",
+      "person": "Ture Nordlund",
+      "place": "Holmqvists gård",
+      "relation": "owned",
+      "startYear": 1966
+    },
+    {
+      "person": "Holmqvist",
+      "place": "Holmqvists gård",
       "relation": "owned"
     }
   ],
@@ -598,7 +527,7 @@
       "image": 1,
       "places": [
         "Gården med den höga stenfoten",
-        "Brostugan",
+        "Café Brostugan",
         "Storbron"
       ],
       "year": 1936
@@ -618,7 +547,7 @@
     {
       "image": 4,
       "places": [
-        "Lektor Holmqvists gård"
+        "Holmqvists gård"
       ],
       "year": 2004
     },
@@ -632,15 +561,13 @@
     {
       "image": 6,
       "places": [
-        "Gården med den höga stenfoten",
-        "Källaren under gården med den höga stenfoten"
+        "Gården med den höga stenfoten"
       ],
       "year": 2006
     },
     {
       "image": 7,
       "places": [
-        "Källådern i Nystaden",
         "Gården med den höga stenfoten"
       ]
     },
@@ -652,16 +579,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "e8196b899180ae49bffa0b87acbe34f823f50fe3faacdcea487a1680c3a569c6",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

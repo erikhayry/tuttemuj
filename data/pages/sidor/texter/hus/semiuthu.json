@@ -1,19 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/semiuthu.htm",
   "title": "Om Residenshusets uthus",
-  "summary": "Hur Residenshusets uthus med stall, slaskhus, utedasset Övre sexan och vedlider revs 1977–78 när högstadiet byggdes och i stället för skolmuseet hamnade hos Segelsällskapet Ägir, som byggde sin paviljong på Loppan av timret.",
+  "summary": "Residenshusets uthus på seminarieområdet revs när högstadiet byggdes 1977–78, och timret blev Segelsällskapet Ägirs paviljong på Loppan. Uthuset rymde stall och garage, ett slaskhus, ett utedass kallat Övre sexan och ett vedlider.",
   "topics": [
     "seminariet",
+    "uthus",
     "flyttade hus",
-    "återbruk"
+    "segling"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     },
     {
       "name": "Pehr Tonberg",
@@ -24,6 +23,12 @@
       "name": "Christer Tonberg",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "I. Berg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Byggnadsbyrå från Kvevlax."
     },
     {
       "name": "Inger Luoma",
@@ -50,11 +55,6 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Solveig Sjöskog",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
@@ -62,12 +62,16 @@
       "name": "Residenshusets uthus",
       "kind": "building",
       "alternateNames": [],
+      "description": "Uthuslänga med stall och garage, slaskhus, utedass och vedlider; riven 1977–78.",
       "uses": [
         {
           "use": "stall"
         },
         {
           "use": "garage"
+        },
+        {
+          "use": "slaskhus"
         },
         {
           "use": "utedass"
@@ -93,14 +97,15 @@
       }
     },
     {
-      "name": "SS Ägirs paviljong",
+      "name": "Högstadiet",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Ägirs paviljong",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "paviljong"
-        }
-      ]
+      "description": "Segelsällskapet Ägirs paviljong, byggd av timret från Residenshusets uthus."
     },
     {
       "name": "Loppan",
@@ -124,32 +129,57 @@
   ],
   "events": [
     {
-      "title": "Uthuset rivs när högstadiet byggs",
+      "title": "Högstadiet byggs och uthuset rivs",
       "date": {
         "year": 1977,
         "endYear": 1978,
         "circa": false,
         "text": "1977–78"
       },
-      "people": [],
+      "description": "När högstadiet byggdes revs Residenshusets uthus, och timret gick via skolmuseet till Segelsällskapet Ägir.",
+      "people": [
+        "Christer Tonberg",
+        "Inger Luoma"
+      ],
       "places": [
-        "Residenshusets uthus"
+        "Residenshusets uthus",
+        "Högstadiet"
       ]
     },
     {
-      "title": "Dynamitfynd",
+      "title": "Ägirs paviljong byggs",
       "date": {
-        "year": 1908,
-        "circa": false,
-        "text": "1908"
+        "year": 1978,
+        "circa": true,
+        "text": "1977–78"
       },
-      "people": [],
-      "places": []
+      "description": "Timret från uthuset hyvlades och kapades enligt Anja Wahlbergs ritning till Segelsällskapet Ägirs paviljong på Loppan.",
+      "people": [
+        "Kaitajärvi",
+        "Anja Wahlberg"
+      ],
+      "places": [
+        "Ägirs paviljong",
+        "Loppan"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "I. Berg",
+      "place": "Högstadiet",
+      "relation": "built",
+      "startYear": 1977,
+      "endYear": 1978
+    },
+    {
+      "person": "I. Berg",
+      "place": "Residenshusets uthus",
+      "relation": "owned"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -160,21 +190,13 @@
     {
       "image": 2,
       "places": [
-        "SS Ägirs paviljong",
+        "Ägirs paviljong",
         "Loppan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "3ec8533094180029f6e48711e819eb7a965b2be2741de5253cdadada0ee5d022",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

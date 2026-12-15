@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/majnieke.htm",
-  "title": "Majniemi (engelsk bildtext)",
-  "summary": "Engelsk bildtext ur bildserien 1900-2 som visar Topelius sommarstuga Majniemi på Alörn, Kuddnäs gård och lusthuset i Kuddnäs park.",
+  "title": "Majniemi",
+  "summary": "Engelskspråkig bildsida ur serie 1900-2 med Zacharias Topelius sommarstuga Majniemi på Alörn, samt Kuddnäs gård och lusthuset i dess park.",
   "topics": [
     "topelius",
     "sommarstuga",
-    "fotografi"
+    "kuddnäs",
+    "skärgård"
   ],
   "people": [
     {
@@ -22,6 +23,11 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Zacharias Topelius sommarstuga på Alörn.",
+      "uses": [
+        {
+          "use": "sommarstuga"
+        }
+      ],
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -58,7 +64,7 @@
       }
     },
     {
-      "name": "Lusthuset på Kuddnäs",
+      "name": "Kuddnäs lusthus",
       "kind": "building",
       "alternateNames": []
     }
@@ -72,22 +78,13 @@
       "image": 1,
       "places": [
         "Majniemi",
-        "Alörn",
         "Kuddnäs",
-        "Lusthuset på Kuddnäs"
+        "Kuddnäs lusthus"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
   "contentHash": "cccdc87ab982101ea88cc30686a622e5d121fb4bc7f42c22362e02951d7e637c",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:23:05.595Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

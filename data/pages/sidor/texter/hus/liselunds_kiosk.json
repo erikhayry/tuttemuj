@@ -1,29 +1,33 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/liselunds_kiosk.html",
   "title": "Liselunds glass- och mustkiosk",
-  "summary": "Liselunds glass- och mustkiosk som öppnade den 1 maj 2024 vid Topeliusparkens norra ände och Ljusparken, i en kiosk som tidigare använts vid Klobbskat.",
+  "summary": "Liselunds glass- och mustkiosk öppnade den 1 maj 2024 vid Topeliusparkens norra ände, vid Ljusparkens entré. Kiosken användes tidigare vid Klobbskat och drivs av familjen Wingren från Socklot.",
   "topics": [
     "kiosker",
     "glass"
   ],
   "people": [
     {
+      "name": "Fanny",
+      "alternateNames": [],
+      "roles": [
+        "kioskbiträde"
+      ]
+    },
+    {
       "name": "Johan Willman",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Wingren",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Familjen från Socklot som driver Liselund."
     }
   ],
   "places": [
     {
       "name": "Liselunds kiosk",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Klobbskatkiosken"
+      ],
+      "description": "Glass- och mustkiosk vid Topeliusparkens norra ände, tidigare använd vid Klobbskat.",
       "uses": [
         {
           "use": "glasskiosk",
@@ -48,6 +52,29 @@
       "name": "Ljusparken",
       "kind": "landmark",
       "alternateNames": []
+    },
+    {
+      "name": "Klobbskat",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Liselund",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -58,22 +85,25 @@
         "month": 5,
         "day": 1,
         "circa": false,
-        "text": "den första maj"
+        "text": "den 1 maj 2024"
       },
+      "description": "Den 1 maj 2024 öppnade Liselunds glass- och mustkiosk vid Topeliusparkens norra ände.",
       "people": [],
       "places": [
-        "Liselunds kiosk"
+        "Liselunds kiosk",
+        "Topeliusparken"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
-      "person": "Wingren",
+      "person": "Fanny",
       "place": "Liselunds kiosk",
-      "relation": "ran",
-      "startYear": 2024
+      "relation": "worked",
+      "startYear": 2024,
+      "endYear": 2024
     }
   ],
   "images": [
@@ -85,16 +115,8 @@
       "year": 2024
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "86e30bea381d8ac20879dec41dac3df80a2d228dcb3a18babf434c61d51736dd",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

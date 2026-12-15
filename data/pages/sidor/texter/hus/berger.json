@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/berger.htm",
   "title": "Bergerska gården",
-  "summary": "Historiken över Vitahuset på Klockarbacken, ett vitrappat stockhus som vaccinatören Johan Petter Ehnqvist, grundaren av Sandnäs glasbruk, byggde färdigt på 1850-talet. Gården har sedan ägts av rådmän, en borgmästare, en postförvaltare och familjen Berger, som vårdade den som sin oas i över femtio år.",
+  "summary": "Bergerska gården, kallad Vitahuset, är ett långt vitrappat stockhus på Klockarbacken som vaccinatören Johan Petter Ehnqvist byggde färdigt efter 1851. Sidan följer ägarna från 1700-talet via rådmän, borgmästare och postförvaltare till familjen Berger, som ägde gården 1939–2009.",
   "topics": [
-    "hus",
     "ägarlängd",
     "nystaden",
-    "glasbruk"
+    "bostadshus",
+    "byggnadsskydd"
   ],
   "people": [
     {
@@ -72,7 +72,8 @@
       "roles": [
         "handlande",
         "rådman",
-        "kyrkvärd"
+        "kyrkvärd",
+        "skeppsredare"
       ]
     },
     {
@@ -106,6 +107,7 @@
     {
       "name": "Wilhelm Heurlin",
       "alternateNames": [],
+      "deathYear": 1930,
       "roles": [
         "postförvaltare"
       ]
@@ -126,7 +128,8 @@
       "roles": [
         "vicehäradshövding",
         "borgmästare",
-        "stadsdirektör"
+        "stadsdirektör",
+        "bankdirektör"
       ]
     },
     {
@@ -187,25 +190,6 @@
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Woldemar Backman",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Einar Hedström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
       "roles": []
     }
   ],
@@ -215,28 +199,52 @@
       "kind": "building",
       "alternateNames": [
         "Vitahuset",
-        "Vitahuset på Klockarbacken",
         "Sandströms gård"
       ],
-      "description": "Långt vitrappat stockhus i Nystaden, byggt i etapper på 1850-talet; skyddat."
+      "description": "Långt vitrappat stockhus byggt i minst tre etapper; får inte rivas eller förvanskas."
     },
     {
       "name": "Klockarbacken",
-      "kind": "district",
-      "alternateNames": [],
-      "description": "På 1700-talet en enda tomt kring Vitahuset."
+      "kind": "other",
+      "alternateNames": []
     },
     {
       "name": "Sandnäs glasbruk",
       "kind": "building",
       "alternateNames": [],
-      "description": "I Vexala, startat 1847.",
+      "description": "I Vexala.",
       "uses": [
         {
           "use": "glasbruk",
           "startYear": 1847
         }
       ]
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nystaden",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5223479,
+        "lng": 22.5198902,
+        "match": "name",
+        "gazetteerName": "nystaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     },
     {
       "name": "Bankgatan 6",
@@ -269,29 +277,17 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Nystaden",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5223479,
-        "lng": 22.5198902,
-        "match": "name",
-        "gazetteerName": "nystaden",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Helena Lindblom säljer södra delen av Klockarbacken",
+      "title": "Klockarbacken delas",
       "date": {
         "year": 1764,
         "circa": false,
         "text": "1764"
       },
+      "description": "Klockaränkan Helena Lindblom sålde södra delen av Klockarbacken till åkaren Johan Harberg.",
       "people": [
         "Helena Lindblom",
         "Johan Harberg"
@@ -301,21 +297,7 @@
       ]
     },
     {
-      "title": "Ehnqvist startar Sandnäs glasbruk",
-      "date": {
-        "year": 1847,
-        "circa": false,
-        "text": "1847"
-      },
-      "people": [
-        "Johan Petter Ehnqvist"
-      ],
-      "places": [
-        "Sandnäs glasbruk"
-      ]
-    },
-    {
-      "title": "Michael Falck säljer gården till Johan Petter Ehnqvist",
+      "title": "Ehnqvist köper gården",
       "date": {
         "year": 1851,
         "month": 5,
@@ -323,6 +305,7 @@
         "circa": false,
         "text": "den 19 maj 1851"
       },
+      "description": "Slaktaren Michael Falck sålde gården i Nystaden för 100 rubel silver till vaccinatören Johan Petter Ehnqvist, som byggde färdigt det vitrappade Vitahuset.",
       "people": [
         "Michael Falck",
         "Johan Petter Ehnqvist"
@@ -332,13 +315,15 @@
       ]
     },
     {
-      "title": "Mats Sandström köper gården strax efter branden",
+      "title": "Mats Sandström köper gården",
       "date": {
         "year": 1858,
         "circa": false,
         "text": "Kort efter stadens brand 1858"
       },
+      "description": "Ehnqvist sålde Vitahuset för 825 rubel silver till handlanden och rådmannen Mats Sandström.",
       "people": [
+        "Johan Petter Ehnqvist",
         "Mats Sandström"
       ],
       "places": [
@@ -346,7 +331,7 @@
       ]
     },
     {
-      "title": "Johanna Sundström ropar in gården",
+      "title": "Sandströms gård på auktion",
       "date": {
         "year": 1870,
         "month": 10,
@@ -354,51 +339,13 @@
         "circa": false,
         "text": "4 oktober 1870"
       },
+      "description": "Sandströms gård såldes på offentlig auktion och ropades in av rådmanskan Johanna Sundström för 5000 mark.",
       "people": [
         "Johanna Sundström"
       ],
-      "places": []
-    },
-    {
-      "title": "Theodor Wilander köper gården",
-      "date": {
-        "year": 1872,
-        "month": 1,
-        "day": 15,
-        "circa": false,
-        "text": "den 15 januari 1872"
-      },
-      "people": [
-        "Theodor Wilander"
-      ],
-      "places": []
-    },
-    {
-      "title": "Emil Sundell köper gården",
-      "date": {
-        "year": 1892,
-        "month": 1,
-        "day": 20,
-        "circa": false,
-        "text": "den 20 januari 1892"
-      },
-      "people": [
-        "Emil Sundell"
-      ],
-      "places": []
-    },
-    {
-      "title": "Wilhelm och Olga Heurlin köper Hedströms andel",
-      "date": {
-        "year": 1904,
-        "circa": false,
-        "text": "1904"
-      },
-      "people": [
-        "Wilhelm Heurlin",
-        "Olga Heurlin"
-      ],
-      "places": []
+      "places": [
+        "Bergerska gården"
+      ]
     },
     {
       "title": "Sven Adolf Berger köper gården",
@@ -407,6 +354,7 @@
         "circa": false,
         "text": "1939"
       },
+      "description": "Vicehäradshövding Sven Adolf Berger köpte Vitahuset för 65 000 mark sedan han utsetts till borgmästare och stadsdirektör i Nykarleby.",
       "people": [
         "Sven Adolf Berger"
       ],
@@ -415,18 +363,21 @@
       ]
     },
     {
-      "title": "Familjen Wargh tar över Vitahuset",
+      "title": "Familjen Wargh köper Vitahuset",
       "date": {
         "year": 2009,
         "month": 2,
         "circa": false,
         "text": "i februari 2009"
       },
+      "description": "Vitahuset gick över till familjen Tomas och Anna-Lena Wargh, som planerade att rusta upp gården.",
       "people": [
         "Tomas Wargh",
         "Anna-Lena Wargh"
       ],
-      "places": []
+      "places": [
+        "Bergerska gården"
+      ]
     },
     {
       "title": "Familjen Linqvist köper gården",
@@ -437,8 +388,10 @@
         "circa": false,
         "text": "den 13 maj 2022"
       },
+      "description": "Familjen Linqvist köpte Bergerska gården.",
       "people": [
-        "Tommy Linqvist"
+        "Tommy Linqvist",
+        "Jenna Linqvist"
       ],
       "places": [
         "Bergerska gården"
@@ -452,18 +405,19 @@
       "person": "Helena Lindblom",
       "place": "Klockarbacken",
       "relation": "owned",
-      "startYear": 1764
+      "startYear": 1764,
+      "endYear": 1764
     },
     {
       "person": "Johan Lindblom",
-      "place": "Bergerska gården",
+      "place": "Klockarbacken",
       "relation": "owned",
       "startYear": 1771,
       "endYear": 1804
     },
     {
       "person": "Johan Saarman",
-      "place": "Bergerska gården",
+      "place": "Klockarbacken",
       "relation": "owned",
       "startYear": 1804
     },
@@ -483,7 +437,8 @@
       "person": "Johan Petter Ehnqvist",
       "place": "Bergerska gården",
       "relation": "owned",
-      "startYear": 1851
+      "startYear": 1851,
+      "endYear": 1858
     },
     {
       "person": "Johan Petter Ehnqvist",
@@ -500,6 +455,7 @@
       "person": "Mats Sandström",
       "place": "Bergerska gården",
       "relation": "owned",
+      "startYear": 1858,
       "endYear": 1870
     },
     {
@@ -520,7 +476,8 @@
       "person": "Emil Sundell",
       "place": "Bergerska gården",
       "relation": "owned",
-      "startYear": 1892
+      "startYear": 1892,
+      "endYear": 1897
     },
     {
       "person": "Gustaf Hedström",
@@ -547,13 +504,8 @@
       "person": "Sven Adolf Berger",
       "place": "Bergerska gården",
       "relation": "owned",
-      "startYear": 1939
-    },
-    {
-      "person": "Sven Adolf Berger",
-      "place": "Bergerska gården",
-      "relation": "lived",
-      "endYear": 1944
+      "startYear": 1939,
+      "endYear": 1947
     },
     {
       "person": "Sven Adolf Berger",
@@ -567,6 +519,12 @@
       "relation": "lived"
     },
     {
+      "person": "Carin Berger",
+      "place": "Bergerska gården",
+      "relation": "owned",
+      "endYear": 1995
+    },
+    {
       "person": "Tomas Wargh",
       "place": "Bergerska gården",
       "relation": "owned",
@@ -581,32 +539,16 @@
       "endYear": 2022
     },
     {
-      "person": "Tomas Wargh",
-      "place": "Jeansborg",
-      "relation": "owned",
-      "startYear": 2022
-    },
-    {
-      "person": "Anna-Lena Wargh",
-      "place": "Jeansborg",
-      "relation": "owned",
-      "startYear": 2022
-    },
-    {
       "person": "Tommy Linqvist",
       "place": "Bergerska gården",
-      "relation": "owned",
+      "relation": "lived",
       "startYear": 2022
-    },
-    {
-      "person": "Tommy Linqvist",
-      "place": "Bergerska gården",
-      "relation": "lived"
     },
     {
       "person": "Jenna Linqvist",
       "place": "Bergerska gården",
-      "relation": "lived"
+      "relation": "lived",
+      "startYear": 2022
     }
   ],
   "images": [
@@ -623,16 +565,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "6d8726fde32cac702fb474b2610e1797bb638f3cb3c494a384515a1da7c85d73",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

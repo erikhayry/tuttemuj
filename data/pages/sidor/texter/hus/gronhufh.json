@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/gronhufh.htm",
   "title": "Husen nordost om torget 1967",
-  "summary": "Folke Holmströms bild från 1967 av det nya Grönhuset nordost om torget – i dag minst lika intressant för allt annat som kom med: rundkiosken mitt på esplanaden, HAB:s varma trappa där ungdomarna samlades, Källargrillen och riksväg 8 genom staden. Sidan bjuder också på en födelsehistoria från 1963.",
+  "summary": "Torgets nordöstra hörn 1967, fotograferat för att visa det nya Grönhuset som byggmästare Arne Jungerstam byggt. Bilden fångar också rundkiosken, HAB:s trappa där ungdomar samlades, Källargrillen och huset som brann 1971 och lämnade Brända tomten.",
   "topics": [
     "torget",
-    "handel",
-    "ungdom",
-    "1960-talet",
-    "minnen"
+    "esplanaden",
+    "affärshus",
+    "ungdomar",
+    "handel"
   ],
   "people": [
     {
@@ -57,11 +57,15 @@
     {
       "name": "Arthur Liljedahl",
       "alternateNames": [],
-      "roles": [],
-      "description": "Byggde det grå våningshuset 1958."
+      "roles": []
     },
     {
       "name": "Hjördis Nordling",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Carita Nygren",
       "alternateNames": [],
       "roles": []
     },
@@ -73,36 +77,44 @@
       ]
     },
     {
-      "name": "Carita Nygren",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Drev Källargrillen."
-    },
-    {
       "name": "Rafael Sjöblom",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "fotograf"
+      ]
     },
     {
       "name": "Robert Åsbacka",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Grönhuset",
       "kind": "building",
-      "alternateNames": [
-        "Gröna huset"
-      ],
-      "description": "Affärs- och bostadshus nordost om torget, byggt 1967 av Arne Jungerstam.",
+      "alternateNames": [],
       "uses": [
+        {
+          "use": "sparbank"
+        },
         {
           "use": "bibliotek",
           "endYear": 1981
+        },
+        {
+          "use": "skoaffär"
+        },
+        {
+          "use": "klädaffär"
+        },
+        {
+          "use": "grill"
+        },
+        {
+          "use": "elaffär",
+          "startYear": 1977,
+          "endYear": 2016
         }
       ],
       "geo": {
@@ -128,16 +140,27 @@
       }
     },
     {
-      "name": "Topeliusesplanaden",
+      "name": "Esplanaden",
       "kind": "street",
-      "alternateNames": [
-        "Esplanaden"
-      ],
+      "alternateNames": [],
       "geo": {
-        "lat": 63.523653,
-        "lng": 22.531456,
+        "lat": 63.5222646,
+        "lng": 22.5305322,
         "match": "name",
-        "gazetteerName": "topeliusesplanaden",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
@@ -145,15 +168,12 @@
     {
       "name": "Brända tomten",
       "kind": "other",
-      "alternateNames": [],
-      "nameOrigin": "Platsen fick namnet sedan det vita huset som stod där hade brunnit våren 1971."
+      "alternateNames": []
     },
     {
-      "name": "Runda kiosken",
+      "name": "Rundkiosken",
       "kind": "building",
-      "alternateNames": [
-        "Rundkiosken"
-      ],
+      "alternateNames": [],
       "uses": [
         {
           "use": "kiosk"
@@ -166,25 +186,18 @@
       "alternateNames": []
     },
     {
-      "name": "Sparbanken",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52386396181246,
-        "lng": 22.53077221380886,
-        "match": "name",
-        "gazetteerName": "sparbanken",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Pihlainens skoaffär",
+      "name": "Källargrillen",
       "kind": "building",
       "alternateNames": [],
       "uses": [
         {
-          "use": "skoaffär"
+          "use": "grill"
+        },
+        {
+          "use": "café"
+        },
+        {
+          "use": "matservering"
         }
       ]
     },
@@ -196,42 +209,44 @@
       ],
       "uses": [
         {
-          "use": "beklädnadsaffär"
+          "use": "klädaffär"
         }
       ]
     },
     {
-      "name": "Källargrillen",
+      "name": "Liljedahls våningshus",
       "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "grill"
-        },
-        {
-          "use": "kafé"
-        },
-        {
-          "use": "matservering"
-        }
-      ]
+      "alternateNames": []
     },
     {
-      "name": "Liljedahls affärshus",
+      "name": "Lybecksgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "name",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Ämbetshuset",
       "kind": "building",
       "alternateNames": [],
       "geo": {
-        "lat": 63.522441186534955,
-        "lng": 22.531521938766957,
+        "lat": 63.5221649,
+        "lng": 22.5310114,
         "match": "name",
-        "gazetteerName": "liljedahls affärshus",
+        "gazetteerName": "ämbetshuset",
         "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
       "name": "Vattentornet",
-      "kind": "building",
+      "kind": "landmark",
       "alternateNames": [],
       "geo": {
         "lat": 63.524336,
@@ -254,84 +269,48 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Ämbetshuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bibliotek",
-          "startYear": 1981
-        }
-      ],
-      "geo": {
-        "lat": 63.5221649,
-        "lng": 22.5310114,
-        "match": "name",
-        "gazetteerName": "ämbetshuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Bankgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5222074,
-        "lng": 22.5351597,
-        "match": "name",
-        "gazetteerName": "bankgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [
     {
-      "title": "Grönhuset står färdigt",
+      "title": "Grönhuset står klart",
       "date": {
         "year": 1967,
         "circa": false,
-        "text": "1967"
+        "text": "stod färdigt 1967"
       },
+      "description": "Byggmästare Arne Jungerstam byggde det nya affärs- och bostadshuset Grönhuset vid torgets nordöstra hörn.",
       "people": [
         "Arne Jungerstam"
       ],
       "places": [
-        "Grönhuset"
-      ]
-    },
-    {
-      "title": "Esplanaden asfalteras",
-      "date": {
-        "year": 1967,
-        "circa": false,
-        "text": "senare samma år"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Torget asfalteras",
-      "date": {
-        "year": 1969,
-        "circa": false,
-        "text": "1969"
-      },
-      "people": [],
-      "places": [
+        "Grönhuset",
         "Torget"
       ]
     },
     {
-      "title": "Det vita huset intill Grönhuset brinner",
+      "title": "Esplanaden och torget asfalteras",
+      "date": {
+        "year": 1967,
+        "endYear": 1969,
+        "circa": false,
+        "text": "senare samma år och torget 1969"
+      },
+      "description": "Esplanaden asfalterades 1967 och torget 1969.",
+      "people": [],
+      "places": [
+        "Esplanaden",
+        "Torget"
+      ]
+    },
+    {
+      "title": "Huset intill Grönhuset brinner",
       "date": {
         "year": 1971,
         "circa": false,
         "text": "våren 1971"
       },
+      "description": "Det vita huset bredvid Grönhuset brann, och platsen kallades Brända tomten ända till 2007.",
       "people": [],
       "places": [
         "Brända tomten"
@@ -346,24 +325,11 @@
         "circa": false,
         "text": "den 11 juli"
       },
+      "description": "En stor del av stadens män drog en elkabel från kraftverket till vattentornet som då byggdes.",
       "people": [],
       "places": [
         "Kraftverket",
         "Vattentornet"
-      ]
-    },
-    {
-      "title": "Liljedahls våningshus byggs",
-      "date": {
-        "year": 1958,
-        "circa": false,
-        "text": "1958"
-      },
-      "people": [
-        "Arthur Liljedahl"
-      ],
-      "places": [
-        "Liljedahls affärshus"
       ]
     },
     {
@@ -373,46 +339,46 @@
         "circa": false,
         "text": "1981"
       },
+      "description": "Stadsbiblioteket flyttade från Grönhuset till Ämbetshuset.",
       "people": [],
       "places": [
+        "Grönhuset",
         "Ämbetshuset"
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Juli 1963: medan nästan alla män i staden drar en elkabel från kraftverket till det nya vattentornet kör skohandlaren Raimo en blivande mamma till BB i Jakobstad. Han lovar att det blir en pojke – han har ju kört två gånger förut och båda gångerna blev det söner.",
-    "reason": "En humoristisk och varm scen med en tydlig replik och en hel stad i rörelse i bakgrunden.",
-    "characters": [
-      "Raimo Virtanen"
-    ],
-    "places": [
-      "Vattentornet",
-      "Kraftverket"
-    ]
-  },
-  "pageType": "article",
+  "comicCandidate": null,
+  "pageType": "photo",
   "relations": [
     {
       "person": "Arne Jungerstam",
       "place": "Grönhuset",
       "relation": "built",
+      "startYear": 1967,
       "endYear": 1967
     },
     {
       "person": "Gurli Sund",
-      "place": "Runda kiosken",
+      "place": "Rundkiosken",
       "relation": "ran"
     },
     {
       "person": "Armas Pihlainen",
-      "place": "Pihlainens skoaffär",
+      "place": "Grönhuset",
       "relation": "ran"
     },
     {
       "person": "Meri Virtanen",
-      "place": "Pihlainens skoaffär",
-      "relation": "ran"
+      "place": "Grönhuset",
+      "relation": "ran",
+      "startYear": 1975
+    },
+    {
+      "person": "Arthur Liljedahl",
+      "place": "Liljedahls våningshus",
+      "relation": "built",
+      "startYear": 1958,
+      "endYear": 1958
     },
     {
       "person": "Hjördis Nordling",
@@ -429,20 +395,19 @@
     {
       "image": 1,
       "places": [
-        "Torget",
         "Grönhuset",
-        "Topeliusesplanaden",
-        "Runda kiosken",
+        "Torget",
+        "Esplanaden",
+        "Rundkiosken",
+        "Brända tomten",
         "HAB:s trappa",
-        "Sparbanken",
-        "Pihlainens skoaffär"
+        "Liljedahls våningshus"
       ],
       "year": 1967
     },
     {
       "image": 2,
       "places": [
-        "Grönhuset",
         "Modeaffären"
       ],
       "year": 1975
@@ -454,16 +419,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
-    }
-  ],
   "contentHash": "84512f77f370565c83e2982994d665fbedf7b4f3351b92a2e07ac58e7062b6c5",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

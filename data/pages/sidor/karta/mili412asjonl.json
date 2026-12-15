@@ -1,25 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/mili412asjonl.html",
-  "title": "Militärkarta Andrasjön – staden 1941–42",
-  "summary": "Militärkarta i skala 1:8000 från 1941–42 över området mellan Andrasjön och staden, med stengärdesgårdar, skjutbanor, de få Andrasjövillorna och Gånge Rolfs gård, som då var epidemisjukhus. Kartan bär troligen major Palmqvists namnteckning – han som nämns på Brostugans vägg.",
+  "title": "Militärkarta Andrasjön – staden",
+  "summary": "Militärkarta i skala 1:8000 över området mellan Andrasjön och staden, gjord 1941–42. Lars Pensar pekar ut stengärdsgårdar, skjutbanor, Gånge Rolfs gård som var epidemisjukhus och de få villorna vid Andrasjön.",
   "topics": [
-    "militärkarta",
+    "kartor",
+    "militär",
     "fortsättningskriget",
-    "andrasjön",
-    "1940-talet"
+    "andrasjön"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll kartan."
-    },
-    {
-      "name": "Palmqvist",
-      "alternateNames": [],
       "roles": [
-        "major"
+        "bidragsgivare"
       ]
     },
     {
@@ -30,16 +24,17 @@
       ]
     },
     {
-      "name": "Gånge Rolf",
+      "name": "Palmqvist",
       "alternateNames": [],
-      "roles": [],
-      "description": "Hans gård var epidemisjukhus."
+      "roles": [
+        "major"
+      ]
     }
   ],
   "places": [
     {
       "name": "Andrasjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
       "geo": {
         "lat": 63.5202693,
@@ -52,9 +47,8 @@
     },
     {
       "name": "Gånge Rolfs gård",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Var epidemisjukhus.",
       "uses": [
         {
           "use": "epidemisjukhus"
@@ -62,18 +56,8 @@
       ]
     },
     {
-      "name": "Skjutbanorna",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Klippan",
       "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Andrasjövillorna",
-      "kind": "building",
       "alternateNames": []
     },
     {
@@ -92,15 +76,18 @@
   ],
   "events": [
     {
-      "title": "Militärkartan i skala 1:8000 görs",
+      "title": "Militärkartan görs",
       "date": {
         "year": 1941,
         "endYear": 1942,
         "circa": false,
-        "text": "uppgjord 1941–42"
+        "text": "1941–42"
       },
+      "description": "En militärkarta i skala 1:8000 över området mellan Andrasjön och Nykarleby stad gjordes 1941–42.",
       "people": [],
-      "places": []
+      "places": [
+        "Andrasjön"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -110,24 +97,12 @@
     {
       "image": 1,
       "places": [
-        "Andrasjön",
-        "Gånge Rolfs gård",
-        "Skjutbanorna",
-        "Klippan",
-        "Andrasjövillorna"
+        "Andrasjön"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
   "contentHash": "9ff7a4f6061748e090b88262671d88d33a6755a895670b525cbcf44664a03194",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:23:05.595Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

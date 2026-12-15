@@ -1,20 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/juthbabr.htm",
-  "title": "Juthbackabron byggs 1985–86",
-  "summary": "Fotografier av bygget av Juthbackabron som började i november 1985, då Kalle Anderssons hemgård flyttades hel på trailer till Kolonivägen och Juthbacka teaters läktare revs.",
+  "title": "Juthbackabron byggs 1985–1986",
+  "summary": "Juthbackabron började byggas i november 1985 efter förberedelser under sommaren. Inför bygget flyttades Kalle Anderssons hemgård hel på trailer till Kolonivägen, och Juthbacka teaters läktare revs.",
   "topics": [
     "broar",
-    "flyttade hus",
-    "byggarbeten"
+    "byggen",
+    "flyttade hus"
   ],
   "people": [
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
     {
       "name": "Kalle Andersson",
       "alternateNames": [],
@@ -23,7 +16,15 @@
     {
       "name": "Syynimaa",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Flyttade Kalle Anderssons hemgård."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     },
     {
       "name": "Holger Haglund",
@@ -36,26 +37,34 @@
       "name": "Elisabet Sund",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Bertel Widjeskog",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
     }
   ],
   "places": [
     {
       "name": "Juthbackabron",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [
+        "Nybron"
+      ],
+      "geo": {
+        "lat": 63.51643660255903,
+        "lng": 22.526813782591933,
+        "match": "name",
+        "gazetteerName": "nybron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     },
     {
       "name": "Kalle Anderssons hemgård",
       "kind": "building",
       "alternateNames": [],
-      "description": "Flyttad hel till östra änden av Kolonivägen."
+      "description": "Flyttades hel på trailer till östra änden av Kolonivägen.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
     },
     {
       "name": "Kolonivägen",
@@ -74,6 +83,12 @@
       "name": "Juthbacka teater",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Läktaren revs när bron byggdes.",
+      "uses": [
+        {
+          "use": "teater"
+        }
+      ],
       "geo": {
         "lat": 63.51989683887683,
         "lng": 22.534423189947866,
@@ -84,28 +99,29 @@
       }
     },
     {
-      "name": "Nybron",
-      "kind": "landmark",
+      "name": "Kraftverket",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
-        "lat": 63.51643660255903,
-        "lng": 22.526813782591933,
+        "lat": 63.5253938,
+        "lng": 22.528767,
         "match": "name",
-        "gazetteerName": "nybron",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Bygget av Juthbackabron påbörjas",
+      "title": "Bygget av Juthbackabron börjar",
       "date": {
         "year": 1985,
         "month": 11,
         "circa": false,
         "text": "november 1985"
       },
+      "description": "Bygget av Juthbackabron började i november 1985 efter förberedande arbeten sedan augusti.",
       "people": [],
       "places": [
         "Juthbackabron"
@@ -118,21 +134,14 @@
         "circa": false,
         "text": "1985"
       },
-      "people": [],
+      "description": "Inför bygget av Juthbackabron flyttades Kalle Anderssons hemgård hel på trailer till östra änden av Kolonivägen.",
+      "people": [
+        "Kalle Andersson",
+        "Syynimaa"
+      ],
       "places": [
-        "Kalle Anderssons hemgård"
-      ]
-    },
-    {
-      "title": "Juthbackabron gjuts",
-      "date": {
-        "year": 1986,
-        "circa": false,
-        "text": "våren 1986"
-      },
-      "people": [],
-      "places": [
-        "Juthbackabron"
+        "Kalle Anderssons hemgård",
+        "Kolonivägen"
       ]
     }
   ],
@@ -177,16 +186,8 @@
       "year": 1986
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "4e754ea2bd38a883bb38c999e78037aa8473edbcb3a790038d1a9c29813f2fe3",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

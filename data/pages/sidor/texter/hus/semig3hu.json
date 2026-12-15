@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/semig3hu.htm",
   "title": "Några hus vid Seminariegatan av Leif Sjöholm",
-  "summary": "De karaktäristiska trapp-trull-husen på Seminariegatan 12–24 med Leif Sjöholms akvarell från 2004 och ägarlängder för varje gård, bland annat Alina Rönnlunds mangel på nummer 16 och huset där Sven Bertlin föddes.",
+  "summary": "De så kallade tripp-trapp-trull-husen vid Seminariegatan 12–24 är ett omtyckt motiv, här i en akvarell av Leif Sjöholm från 2004. Sidan går gård för gård och berättar vilka som ägt och bott i husen, från fröknarna Nylunds hemgård till Alina Rönnlunds mangel.",
   "topics": [
-    "hus",
-    "ägarlängd",
+    "gårdar",
     "konst",
-    "nystaden"
+    "akvarell",
+    "boende"
   ],
   "people": [
     {
@@ -17,14 +17,17 @@
       ]
     },
     {
-      "name": "Lars Pensar",
+      "name": "Lars Edman",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     },
     {
-      "name": "Lars Edman",
+      "name": "Gustav Björkstrand",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Bo Nylund",
       "alternateNames": [],
       "roles": []
     },
@@ -39,7 +42,7 @@
       "roles": []
     },
     {
-      "name": "Bo Nylund",
+      "name": "Icki Haglund",
       "alternateNames": [],
       "roles": []
     },
@@ -56,17 +59,17 @@
       "roles": []
     },
     {
+      "name": "Lindve Hauta-aho",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
       "name": "Elvi Bergfeldt",
       "alternateNames": [],
       "roles": []
     },
     {
       "name": "Gustav Bergfeldt",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Peter Bergfeldt",
       "alternateNames": [],
       "roles": []
     },
@@ -78,7 +81,8 @@
     {
       "name": "Alina Rönnlund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Född på Högbacka."
     },
     {
       "name": "Linnéa Rönnlund",
@@ -91,16 +95,6 @@
       "roles": [
         "vaktmästare"
       ]
-    },
-    {
-      "name": "Alf Asplund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Inger Hägg",
-      "alternateNames": [],
-      "roles": []
     },
     {
       "name": "J. A. Hagen",
@@ -153,28 +147,54 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Gustav Björkstrand",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Mats Björkstrand",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Seminariegatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariegatan 12",
+      "kind": "building",
+      "alternateNames": [
+        "Fröknarna Nylunds hemgård"
+      ],
+      "address": "Seminariegatan 12",
+      "geo": {
+        "lat": 63.5236013,
+        "lng": 22.5234225,
+        "match": "address",
+        "gazetteerName": "seminariegatan 12",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariegatan 14",
+      "kind": "building",
+      "alternateNames": [
+        "Rajanders"
+      ],
+      "address": "Seminariegatan 14"
+    },
     {
       "name": "Seminariegatan 16",
       "kind": "building",
       "alternateNames": [],
       "address": "Seminariegatan 16",
-      "description": "Alina Rönnlunds mangel.",
       "uses": [
         {
-          "use": "mangelstuga"
+          "use": "mangel"
         }
       ],
       "geo": {
@@ -205,27 +225,6 @@
       "address": "Seminariegatan 22"
     },
     {
-      "name": "Seminariegatan 12",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Seminariegatan 12",
-      "description": "Fröknarna Nylunds hemgård.",
-      "geo": {
-        "lat": 63.5236013,
-        "lng": 22.5234225,
-        "match": "address",
-        "gazetteerName": "seminariegatan 12",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Seminariegatan 14",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Seminariegatan 14"
-    },
-    {
       "name": "Residensgatan 2",
       "kind": "building",
       "alternateNames": [],
@@ -243,30 +242,51 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Högbacka",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5329078,
+        "lng": 22.5301899,
+        "match": "name",
+        "gazetteerName": "högbacka hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariets vaktmästarbostad",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Alina Rönnlund ropar in Seminariegatan 16",
+      "title": "Alina Rönnlund ropar in gården",
       "date": {
         "year": 1925,
         "circa": false,
         "text": "1925"
       },
+      "description": "Alina Rönnlund ropade in Katarina Sundqvists sterbhus vid Seminariegatan 16 och hade mangel där.",
       "people": [
-        "Alina Rönnlund"
+        "Alina Rönnlund",
+        "Katarina Sundqvist"
       ],
       "places": [
         "Seminariegatan 16"
       ]
     },
     {
-      "title": "J. A. Hagen säljer Seminariegatan 22 till Kalle Ahonen",
+      "title": "Hagen säljer nr 22",
       "date": {
         "year": 1923,
         "circa": false,
         "text": "1923"
       },
+      "description": "J. A. Hagen sålde gården vid Seminariegatan 22 till Kalle Ahonen.",
       "people": [
         "J. A. Hagen",
         "Kalle Ahonen"
@@ -276,24 +296,28 @@
       ]
     },
     {
-      "title": "Leif Sjöholm målar akvarellen",
+      "title": "Akvarell av Seminariegatan",
       "date": {
         "year": 2004,
         "circa": false,
         "text": "(2004)"
       },
+      "description": "Leif Sjöholm målade husen vid Seminariegatan 16–24 i en akvarell som kom med i stadens kalender för 2005.",
       "people": [
         "Leif Sjöholm"
       ],
-      "places": []
+      "places": [
+        "Seminariegatan"
+      ]
     },
     {
-      "title": "Jonas Haglund köper Seminariegatan 16",
+      "title": "Jonas Haglund köper nr 16",
       "date": {
         "year": 2009,
         "circa": false,
         "text": "2009"
       },
+      "description": "Jonas Haglund köpte och renoverade gården vid Seminariegatan 16.",
       "people": [
         "Jonas Haglund"
       ],
@@ -306,17 +330,17 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "Gustav Björkstrand",
-      "place": "Seminariegatan 20",
-      "relation": "owned"
-    },
-    {
-      "person": "Bo Nylund",
-      "place": "Seminariegatan 20",
-      "relation": "owned"
+      "person": "Carl Nylund",
+      "place": "Seminariegatan 12",
+      "relation": "lived"
     },
     {
       "person": "Viljo Hauta-aho",
+      "place": "Seminariegatan 12",
+      "relation": "lived"
+    },
+    {
+      "person": "Lindve Hauta-aho",
       "place": "Seminariegatan 12",
       "relation": "lived"
     },
@@ -331,11 +355,6 @@
       "relation": "owned"
     },
     {
-      "person": "Peter Bergfeldt",
-      "place": "Seminariegatan 14",
-      "relation": "owned"
-    },
-    {
       "person": "Alina Rönnlund",
       "place": "Seminariegatan 16",
       "relation": "owned",
@@ -345,6 +364,11 @@
       "person": "Alina Rönnlund",
       "place": "Seminariegatan 16",
       "relation": "ran"
+    },
+    {
+      "person": "Alina Rönnlund",
+      "place": "Högbacka",
+      "relation": "born"
     },
     {
       "person": "Linnéa Rönnlund",
@@ -368,6 +392,21 @@
       "relation": "owned"
     },
     {
+      "person": "Icki Haglund",
+      "place": "Seminariegatan 16",
+      "relation": "owned"
+    },
+    {
+      "person": "Gustav Björkstrand",
+      "place": "Seminariegatan 20",
+      "relation": "owned"
+    },
+    {
+      "person": "Bo Nylund",
+      "place": "Seminariegatan 20",
+      "relation": "owned"
+    },
+    {
       "person": "J. A. Hagen",
       "place": "Seminariegatan 22",
       "relation": "owned",
@@ -385,6 +424,11 @@
       "relation": "owned"
     },
     {
+      "person": "Allan Ahonen",
+      "place": "Seminariets vaktmästarbostad",
+      "relation": "lived"
+    },
+    {
       "person": "Sigfrid Bertlin",
       "place": "Seminariegatan 22",
       "relation": "lived"
@@ -398,6 +442,11 @@
       "person": "Lars Edman",
       "place": "Seminariegatan 22",
       "relation": "built"
+    },
+    {
+      "person": "Svea Forsbacka",
+      "place": "Seminariegatan 22",
+      "relation": "owned"
     },
     {
       "person": "Lasse Wiklund",
@@ -419,6 +468,7 @@
     {
       "image": 1,
       "places": [
+        "Seminariegatan",
         "Seminariegatan 16",
         "Seminariegatan 18",
         "Seminariegatan 20",
@@ -438,16 +488,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "826b06d53189b0ecc9be066e38a2c6fdc85df75fb62dab5d6f3cf97000ad8a6d",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

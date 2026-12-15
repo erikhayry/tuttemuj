@@ -1,18 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/lofholm.html",
   "title": "Tomten 66",
-  "summary": "Gården på Topeliusesplanaden 21 vid Lybecksgatan, byggd av arbetskarlen Matts Löfholm på 1860-talet, med en lång lista över ägare och hyresgäster från mantalslängderna 1875–1920. Här låg Fruntimmersskolan, nykterhetsföreningens lokal och omkring 1915 en kasern för ryska soldater, och senare bodde stadsläkaren Sourander här.",
+  "summary": "Gården på tomt 66 vid Topeliusesplanaden 21 och Lybecksgatan ägdes av arbetskarlen Matts Löfholm från 1860-talet och sedan av folkskolläraren Froste. Här fanns fruntimmersskola, nykterhetsföreningens lokal och kring 1915 ryska soldater, och huset är en av de sista ursprungliga gårdarna vid esplanaden.",
   "topics": [
-    "hus",
-    "ägarlängd",
-    "mantalslängder",
+    "gårdar",
+    "hyresgäster",
     "skola",
-    "ryska soldater"
+    "ryska tiden"
   ],
   "people": [
     {
       "name": "Matts Löfholm",
-      "alternateNames": [],
+      "alternateNames": [
+        "Mats Löfholm"
+      ],
       "roles": [
         "arbetskarl",
         "arbetsledare"
@@ -34,30 +35,6 @@
       "roles": [
         "stadsfogde"
       ]
-    },
-    {
-      "name": "Kajsa Frill",
-      "alternateNames": [],
-      "roles": [
-        "sjömansänka"
-      ]
-    },
-    {
-      "name": "Paulina Fagerlund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Oskar Häggblom",
-      "alternateNames": [],
-      "roles": [
-        "forman"
-      ]
-    },
-    {
-      "name": "Jakob Julius Flén",
-      "alternateNames": [],
-      "roles": []
     },
     {
       "name": "Karl Spolander",
@@ -82,22 +59,18 @@
     },
     {
       "name": "Matts Villiam Froste",
-      "alternateNames": [],
+      "alternateNames": [
+        "M. W. Froste",
+        "William Froste"
+      ],
       "roles": [
         "folkskollärare"
-      ],
-      "description": "Lärare vid Fruntimmersskolan 1884–1915."
+      ]
     },
     {
       "name": "Ellen Froste",
       "alternateNames": [],
       "birthYear": 1890,
-      "roles": []
-    },
-    {
-      "name": "Åke Froste",
-      "alternateNames": [],
-      "birthYear": 1892,
       "roles": []
     },
     {
@@ -115,11 +88,6 @@
       ]
     },
     {
-      "name": "Majlis Sourander",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Kaj Lytts",
       "alternateNames": [],
       "roles": []
@@ -130,18 +98,9 @@
       "roles": []
     },
     {
-      "name": "Sven Almqvist",
-      "alternateNames": [],
-      "roles": [
-        "stadsläkare"
-      ]
-    },
-    {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -149,19 +108,21 @@
       "name": "Frostes gård",
       "kind": "building",
       "alternateNames": [
-        "Tomt 66",
         "Löfholms gård",
-        "Souranders"
+        "Tomten 66"
       ],
       "address": "Topeliusesplanaden 21",
-      "description": "Vid korsningen med Lybecksgatan; tomt 66 i 18:de kvarteret av 4:de stadsdelen. En av två kvarvarande ursprungliga gårdar vid esplanaden.",
+      "description": "Gård på tomt nr 66 i 18 kvarteret vid korsningen med Lybecksgatan, en av de sista ursprungliga gårdarna vid esplanaden.",
       "uses": [
         {
-          "use": "skola",
+          "use": "bostad"
+        },
+        {
+          "use": "fruntimmersskola",
           "endYear": 1891
         },
         {
-          "use": "föreningslokal",
+          "use": "nykterhetsförening",
           "startYear": 1910,
           "endYear": 1917
         },
@@ -180,16 +141,6 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Fruntimmersskolan",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Bogdanoffs gård",
-      "kind": "building",
-      "alternateNames": []
     },
     {
       "name": "Topeliusesplanaden",
@@ -218,18 +169,76 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Ritning till karaktärsbyggnad och uthus godkänns",
+      "title": "Löfholm köper tomt 37",
+      "date": {
+        "year": 1860,
+        "month": 7,
+        "day": 9,
+        "circa": false,
+        "text": "Den 9 juli 1860"
+      },
+      "description": "Arbetskarlen Matts Löfholm köpte den 9 juli 1860 tomt nr 37 vid Bankgatan och Gustav Adolfsgatan för 75 rubel.",
+      "people": [
+        "Matts Löfholm"
+      ],
+      "places": [
+        "Bankgatan",
+        "Gustav Adolfsgatan"
+      ]
+    },
+    {
+      "title": "Uthusritning godkänns",
       "date": {
         "year": 1865,
         "month": 7,
         "day": 7,
         "circa": false,
-        "text": "Godkänd den 7 juli 1865"
+        "text": "den 7 juli 1865"
       },
+      "description": "En ritning till ett uthus på Matts Löfholms tomt nr 66 vid esplanaden godkändes den 7 juli 1865.",
       "people": [
         "Matts Löfholm"
       ],
@@ -238,82 +247,32 @@
       ]
     },
     {
-      "title": "Matts Villiam Froste blir lärare vid Fruntimmersskolan",
-      "date": {
-        "year": 1884,
-        "month": 11,
-        "day": 1,
-        "circa": false,
-        "text": "den 1 nov. 1884"
-      },
-      "people": [
-        "Matts Villiam Froste"
-      ],
-      "places": []
-    },
-    {
-      "title": "Fruntimmersskolan inryms i gården",
-      "date": {
-        "year": 1888,
-        "circa": true,
-        "text": "Från slutet av 1880-talet till hösten 1891"
-      },
-      "people": [],
-      "places": [
-        "Fruntimmersskolan",
-        "Frostes gård"
-      ]
-    },
-    {
-      "title": "Nykterhetsföreningens samlingslokal i gården",
-      "date": {
-        "year": 1910,
-        "endYear": 1917,
-        "circa": false,
-        "text": "1910–1917"
-      },
-      "people": [],
-      "places": [
-        "Frostes gård"
-      ]
-    },
-    {
-      "title": "Gården fungerar som kasern för ryska soldater",
+      "title": "Ryska soldater i gården",
       "date": {
         "year": 1915,
         "circa": false,
         "text": "1915"
       },
+      "description": "Kring 1915 användes Frostes gård vid esplanaden som kasern för ryska soldater.",
       "people": [],
       "places": [
         "Frostes gård"
       ]
     },
     {
-      "title": "Bröderna Fagerholm renoverar gården för Sourander",
+      "title": "Gården renoveras för Sourander",
       "date": {
         "year": 1956,
         "circa": false,
         "text": "Våren 1956"
       },
-      "people": [],
-      "places": [
-        "Frostes gård"
-      ]
-    },
-    {
-      "title": "Torsten Sourander blir förste stadsläkare",
-      "date": {
-        "year": 1962,
-        "month": 5,
-        "day": 8,
-        "circa": false,
-        "text": "Den 8 maj 1962"
-      },
+      "description": "Våren 1956 renoverade bröderna Fagerholm gården vid Topeliusesplanaden 21 åt stadsläkare Sourander.",
       "people": [
         "C. Torsten Sourander"
       ],
-      "places": []
+      "places": [
+        "Frostes gård"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -335,45 +294,11 @@
       "relation": "lived"
     },
     {
-      "person": "Greta Helena Bogdanoff",
-      "place": "Bogdanoffs gård",
-      "relation": "owned",
-      "startYear": 1863
-    },
-    {
       "person": "J. Grenman",
       "place": "Frostes gård",
       "relation": "lived",
       "startYear": 1875,
       "endYear": 1875
-    },
-    {
-      "person": "Kajsa Frill",
-      "place": "Frostes gård",
-      "relation": "lived",
-      "startYear": 1875,
-      "endYear": 1875
-    },
-    {
-      "person": "Paulina Fagerlund",
-      "place": "Frostes gård",
-      "relation": "lived",
-      "startYear": 1880,
-      "endYear": 1880
-    },
-    {
-      "person": "Oskar Häggblom",
-      "place": "Frostes gård",
-      "relation": "lived",
-      "startYear": 1880,
-      "endYear": 1880
-    },
-    {
-      "person": "Jakob Julius Flén",
-      "place": "Frostes gård",
-      "relation": "lived",
-      "startYear": 1885,
-      "endYear": 1885
     },
     {
       "person": "Karl Spolander",
@@ -397,14 +322,12 @@
       "endYear": 1905
     },
     {
-      "person": "Valdemar Westberg",
+      "person": "Matts Villiam Froste",
       "place": "Frostes gård",
-      "relation": "lived",
-      "startYear": 1920,
-      "endYear": 1920
+      "relation": "lived"
     },
     {
-      "person": "Matts Villiam Froste",
+      "person": "Valdemar Westberg",
       "place": "Frostes gård",
       "relation": "lived",
       "startYear": 1920,
@@ -416,38 +339,9 @@
       "relation": "lived"
     },
     {
-      "person": "Åke Froste",
-      "place": "Frostes gård",
-      "relation": "lived",
-      "startYear": 1920,
-      "endYear": 1920
-    },
-    {
-      "person": "Matts Villiam Froste",
-      "place": "Fruntimmersskolan",
-      "relation": "worked",
-      "startYear": 1884,
-      "endYear": 1915
-    },
-    {
       "person": "C. Torsten Sourander",
       "place": "Frostes gård",
       "relation": "owned"
-    },
-    {
-      "person": "C. Torsten Sourander",
-      "place": "Frostes gård",
-      "relation": "lived"
-    },
-    {
-      "person": "Majlis Sourander",
-      "place": "Frostes gård",
-      "relation": "owned"
-    },
-    {
-      "person": "Majlis Sourander",
-      "place": "Frostes gård",
-      "relation": "lived"
     },
     {
       "person": "Kaj Kronqvist",
@@ -472,8 +366,7 @@
     {
       "image": 3,
       "places": [
-        "Frostes gård",
-        "Topeliusesplanaden"
+        "Frostes gård"
       ],
       "year": 2012
     },
@@ -485,16 +378,8 @@
       "year": 2012
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "cee7f6d0805b9d9b5a3c1f1774b012ce446e2cb272686db148c18d1c4d32a24d",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

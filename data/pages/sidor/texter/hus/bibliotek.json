@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/bibliotek.html",
-  "title": "Tillkomsten av biblioteket vid Topeliusesplanaden 10, 2013–2016",
-  "summary": "Fotodagbok över hur staden 2013 köpte en gammal bankfastighet, lät Museiverket göra en arkeologisk undersökning, rev Astahuset och byggde det nya stadsbiblioteket som invigdes den 10 juni 2016 – billigare än beräknat. Biblioteket hade sedan 1981 legat i Ämbetshuset.",
+  "title": "Tillkomsten av Biblioteket vid Topeliusesplanaden",
+  "summary": "Dagbok i bilder över hur Nykarlebys nya stadsbibliotek byggdes på Topeliusesplanaden 10 åren 2013–2016. Staden köpte den gamla affärsfastigheten, Museiverket grävde, Astahuset revs våren 2015 och biblioteket invigdes den 10 juni 2016.",
   "topics": [
     "bibliotek",
     "nybygge",
-    "rivna hus",
-    "arkeologi"
+    "rivning",
+    "arkeologi",
+    "esplanaden"
   ],
   "people": [
     {
@@ -38,8 +39,9 @@
     {
       "name": "Stefan Östman",
       "alternateNames": [],
-      "roles": [],
-      "description": "Körde rivningsgrävmaskinen."
+      "roles": [
+        "grävmaskinsförare"
+      ]
     },
     {
       "name": "Gösta Willman",
@@ -58,15 +60,14 @@
     {
       "name": "Monica Enqvist",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     },
     {
       "name": "Bo Kronqvist",
       "alternateNames": [],
-      "roles": [],
-      "description": "Stadsfullmäktiges förste viceordförande."
+      "roles": [
+        "stadsfullmäktiges viceordförande"
+      ]
     },
     {
       "name": "Greta Näs",
@@ -85,8 +86,7 @@
       "alternateNames": [],
       "roles": [
         "trädgårdsmästare"
-      ],
-      "description": "Ägde affären Asta."
+      ]
     },
     {
       "name": "Leif Sjöholm",
@@ -109,13 +109,6 @@
         "idéhistoriker",
         "författare"
       ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
     }
   ],
   "places": [
@@ -124,7 +117,7 @@
       "kind": "building",
       "alternateNames": [
         "Nykarleby bibliotek",
-        "Biblioteket vid Topeliusesplanaden"
+        "Biblioteket"
       ],
       "address": "Topeliusesplanaden 10",
       "uses": [
@@ -146,11 +139,8 @@
       "name": "Astahuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Affärshus från 1960-talet med Haglunds bageri, Asplunds blomsteraffär Asta, Udds leksaksaffär och Slottes skoaffär; rivet 2015.",
+      "description": "Affärsbyggnad från 1960-talet av betong och tegel; revs 2015.",
       "uses": [
-        {
-          "use": "affärshus"
-        },
         {
           "use": "bageri"
         },
@@ -167,7 +157,7 @@
           "use": "pizzeria"
         },
         {
-          "use": "loppmarknad"
+          "use": "loppis"
         }
       ]
     },
@@ -175,11 +165,11 @@
       "name": "Ämbetshuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Stadsbiblioteket låg här 1981–2016.",
       "uses": [
         {
           "use": "bibliotek",
-          "startYear": 1981
+          "startYear": 1981,
+          "endYear": 2016
         }
       ],
       "geo": {
@@ -190,41 +180,6 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Haglunds bageri",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bageri"
-        }
-      ]
-    },
-    {
-      "name": "Asta",
-      "kind": "building",
-      "alternateNames": [
-        "Asplunds blomsteraffär"
-      ],
-      "uses": [
-        {
-          "use": "blomsteraffär"
-        }
-      ]
-    },
-    {
-      "name": "Bröderna Sjöholms affärs- och bostadshus",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "affärshus"
-        },
-        {
-          "use": "bostadshus"
-        }
-      ]
     },
     {
       "name": "Topeliusesplanaden",
@@ -253,6 +208,34 @@
       }
     },
     {
+      "name": "Bröderna Sjöholms affärs- och bostadshus",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Haglunds bageri",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bageri"
+        }
+      ]
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Juthbacka",
       "kind": "farm",
       "alternateNames": [],
@@ -268,38 +251,31 @@
     {
       "name": "Lillkungs",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bageri"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Stadsbiblioteket flyttar in i Ämbetshuset",
-      "date": {
-        "year": 1981,
-        "circa": false,
-        "text": "sedan 1981"
-      },
-      "people": [],
-      "places": [
-        "Ämbetshuset"
-      ]
-    },
-    {
       "title": "Staden köper bankfastigheten",
       "date": {
         "year": 2013,
-        "month": 5,
-        "day": 9,
         "circa": false,
-        "text": "9/5 2013"
+        "text": "9/5 2013 … I september 2013"
       },
+      "description": "Nykarleby stad köpte den gamla affärs- och bankfastigheten vid Topeliusesplanaden som tomt för ett nytt bibliotek.",
       "people": [],
       "places": [
-        "Stadsbiblioteket"
+        "Astahuset",
+        "Topeliusesplanaden"
       ]
     },
     {
-      "title": "Museiverket gör arkeologisk undersökning",
+      "title": "Arkeologisk undersökning",
       "date": {
         "year": 2014,
         "month": 11,
@@ -307,6 +283,7 @@
         "circa": false,
         "text": "11 november 2014"
       },
+      "description": "Museiverket gjorde en arkeologisk undersökning på tomten inför biblioteksbygget vid Topeliusesplanaden.",
       "people": [],
       "places": [
         "Stadsbiblioteket"
@@ -317,10 +294,10 @@
       "date": {
         "year": 2015,
         "month": 3,
-        "day": 3,
         "circa": false,
-        "text": "3 mars 2015"
+        "text": "2 mars … 11 mars 2015"
       },
+      "description": "Affärsbyggnaden Astahuset vid Topeliusesplanaden revs av Sundström AB för att ge plats åt det nya biblioteket.",
       "people": [
         "Stefan Östman"
       ],
@@ -335,27 +312,16 @@
         "month": 6,
         "day": 16,
         "circa": false,
-        "text": "16 juni 2015"
+        "text": "den 16 juni klockan 6.53"
       },
+      "description": "Det första väggelementet till det nya biblioteket på Topeliusesplanaden monterades.",
       "people": [],
       "places": [
         "Stadsbiblioteket"
       ]
     },
     {
-      "title": "Bröderna Sjöholms hus börjar byggas",
-      "date": {
-        "year": 1982,
-        "circa": false,
-        "text": "hösten 1982"
-      },
-      "people": [],
-      "places": [
-        "Bröderna Sjöholms affärs- och bostadshus"
-      ]
-    },
-    {
-      "title": "Nya stadsbiblioteket invigs",
+      "title": "Nya biblioteket invigs",
       "date": {
         "year": 2016,
         "month": 6,
@@ -363,6 +329,7 @@
         "circa": false,
         "text": "Invigning den 10 juni 2016"
       },
+      "description": "Nykarlebys nya stadsbibliotek på Topeliusesplanaden 10 invigdes med kaffe och Nykarlebybakelse.",
       "people": [
         "Bo Kronqvist",
         "Gösta Willman"
@@ -377,66 +344,18 @@
   "relations": [
     {
       "person": "Rolf Asplund",
-      "place": "Asta",
+      "place": "Astahuset",
       "relation": "owned"
+    },
+    {
+      "person": "Stefan Östman",
+      "place": "Astahuset",
+      "relation": "worked",
+      "startYear": 2015,
+      "endYear": 2015
     }
   ],
   "images": [
-    {
-      "image": 1,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 2,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 3,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 4,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 5,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 6,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 7,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 8,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 9,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 10,
-      "places": [],
-      "year": 2014
-    },
-    {
-      "image": 11,
-      "places": [],
-      "year": 2014
-    },
     {
       "image": 12,
       "places": [
@@ -453,27 +372,36 @@
     },
     {
       "image": 14,
-      "places": [],
+      "places": [
+        "Astahuset"
+      ],
       "year": 2015
     },
     {
       "image": 15,
-      "places": [],
+      "places": [
+        "Astahuset"
+      ],
       "year": 2015
     },
     {
       "image": 16,
-      "places": [],
+      "places": [
+        "Astahuset"
+      ],
       "year": 2015
     },
     {
       "image": 17,
-      "places": [],
+      "places": [
+        "Astahuset"
+      ],
       "year": 2015
     },
     {
       "image": 18,
       "places": [
+        "Astahuset",
         "Bröderna Sjöholms affärs- och bostadshus"
       ],
       "year": 2015
@@ -486,31 +414,9 @@
       "year": 2015
     },
     {
-      "image": 20,
-      "places": [
-        "Astahuset"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 21,
-      "places": [
-        "Astahuset"
-      ],
-      "year": 2015
-    },
-    {
       "image": 22,
       "places": [
-        "Astahuset",
         "Haglunds bageri"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 23,
-      "places": [
-        "Astahuset"
       ],
       "year": 2015
     },
@@ -522,65 +428,10 @@
       "year": 2015
     },
     {
-      "image": 25,
-      "places": [
-        "Astahuset"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 26,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 27,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 28,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 29,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 30,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 31,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 32,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 33,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 34,
-      "places": [],
-      "year": 2015
-    },
-    {
-      "image": 35,
-      "places": [],
-      "year": 2015
-    },
-    {
       "image": 36,
-      "places": [],
+      "places": [
+        "Andrasjön"
+      ],
       "year": 2015
     },
     {
@@ -598,34 +449,6 @@
       "year": 2015
     },
     {
-      "image": 39,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 40,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 41,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 42,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2015
-    },
-    {
       "image": 43,
       "places": [
         "Stadsbiblioteket"
@@ -633,35 +456,7 @@
       "year": 2015
     },
     {
-      "image": 44,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 45,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2015
-    },
-    {
       "image": 46,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 47,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2015
-    },
-    {
-      "image": 48,
       "places": [
         "Stadsbiblioteket"
       ],
@@ -694,102 +489,10 @@
         "Stadsbiblioteket"
       ],
       "year": 2016
-    },
-    {
-      "image": 53,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 54,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 55,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 56,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 57,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 58,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 59,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 60,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 61,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 62,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 63,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    },
-    {
-      "image": 64,
-      "places": [
-        "Stadsbiblioteket"
-      ],
-      "year": 2016
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
     }
   ],
   "contentHash": "08442e91f9ac2754e9d4ea66f448fc9af3fd2f288508fa4935313fd2c528a6d1",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

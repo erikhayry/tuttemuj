@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/hopptorn.htm",
   "title": "Hopptornet vid Andrasjön",
-  "summary": "Bild av hopptornet vid Andrasjöns simanläggning som invigdes i augusti 1946; nioårige Magnus Hedenborg invigde den och fick därför lemonad och gris gratis.",
+  "summary": "Hopptornet vid Andrasjön invigdes i augusti 1946. Magnus Hedenborg, nästan tio år gammal, dök vid invigningen och fick gratis lemonad som tack, och knappt tio år senare hoppade nya pojkar från trampolinen.",
   "topics": [
     "simning",
     "andrasjön",
@@ -11,7 +11,8 @@
     {
       "name": "Magnus Hedenborg",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Dök från hopptornet vid invigningen 1946."
     },
     {
       "name": "Jorma Metso",
@@ -23,17 +24,18 @@
     {
       "name": "Hopptornet vid Andrasjön",
       "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Simhuset vid Andrasjön",
-      "kind": "building",
       "alternateNames": [],
-      "description": "Spolades bort av orkanen 1959."
+      "description": "Hopptorn med trampolin vid siminrättningen.",
+      "uses": [
+        {
+          "use": "hopptorn",
+          "startYear": 1946
+        }
+      ]
     },
     {
       "name": "Andrasjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
       "geo": {
         "lat": 63.5202693,
@@ -43,41 +45,37 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Simhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Spolades bort av orkanen 1959."
     }
   ],
   "events": [
     {
-      "title": "Simanläggningen vid Andrasjön invigs",
+      "title": "Hopptornet vid Andrasjön invigs",
       "date": {
         "year": 1946,
         "month": 8,
         "circa": false,
         "text": "i augusti 1946"
       },
+      "description": "I augusti 1946 invigdes hopptornet och siminrättningen vid Andrasjön, och Magnus Hedenborg dök vid invigningen.",
       "people": [
         "Magnus Hedenborg"
       ],
       "places": [
-        "Hopptornet vid Andrasjön"
-      ]
-    },
-    {
-      "title": "Simhuset spolas bort av orkanen",
-      "date": {
-        "year": 1959,
-        "circa": false,
-        "text": "1959"
-      },
-      "people": [],
-      "places": [
-        "Simhuset vid Andrasjön"
+        "Hopptornet vid Andrasjön",
+        "Andrasjön"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "När simanläggningen vid Andrasjön invigs i augusti 1946 dyker nioårige Magnus från trampolinen och till och med från högsta avsatsen – och när han sedan ska köpa rödlemonad och gris får han allt gratis, eftersom det var han som invigde siminrättningen.",
-    "reason": "En glad sommarscen med ett barn i centrum och en tydlig poäng.",
+    "pitch": "En nioårig pojke dyker från det nya hopptornet vid Andrasjön på invigningen 1946. När han sedan vill köpa lemonad och en gris säger försäljaren att den som invigt siminrättningen inte behöver betala.",
+    "reason": "Ett litet, varmt barndomsögonblick med en tydlig poäng.",
     "characters": [
       "Magnus Hedenborg"
     ],
@@ -91,20 +89,13 @@
     {
       "image": 1,
       "places": [
-        "Hopptornet vid Andrasjön"
+        "Hopptornet vid Andrasjön",
+        "Andrasjön"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "f5545fb9922f6dcbd198df17b65e0e7af6c2f7ea5f7e23a47cdb42d463a4f6d7",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

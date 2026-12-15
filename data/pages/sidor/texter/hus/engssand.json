@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/engssand.htm",
   "title": "Del av f.d. Bröderna Engs tellblockfabrik 1997",
-  "summary": "Fotografier av den kvarvarande delen av Bröderna Engs tellblockfabrik i den gamla bryggerikällaren vid Döbelns gränd, där sanden tippades in och rann ned till gjuteriet, från 1997 till rivningen i juli 2005.",
+  "summary": "En del av Bröderna Engs före detta tellblockfabrik vid Döbelnsgränds södra ände, fotograferad 1997. Betonghålsten göts i den gamla bryggerikällaren, och byggnaden revs i juli 2005.",
   "topics": [
     "industri",
-    "rivna hus",
-    "fotografi"
+    "betong",
+    "bryggeri",
+    "rivning"
   ],
   "people": [
     {
@@ -14,19 +15,16 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Guido Nylander",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Hade verkstad."
     }
   ],
   "places": [
     {
       "name": "Bröderna Engs tellblockfabrik",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Bröderna Engs tellblockgjuteri"
+      ],
+      "description": "I den gamla bryggerikällaren.",
       "uses": [
         {
           "use": "gjuteri"
@@ -34,48 +32,44 @@
       ]
     },
     {
-      "name": "Döbelns gränd",
+      "name": "Döbelnsgränd",
       "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Bryggeriet",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5220775087621,
-        "lng": 22.525682630490916,
+        "lat": 63.52100957579514,
+        "lng": 22.525061657401842,
         "match": "name",
-        "gazetteerName": "döbelns gränd",
-        "gazetteerKind": "street",
+        "gazetteerName": "bryggeriet",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
       "name": "Guido Nylanders verkstad",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "verkstad"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Fotografi av fabriksbyggnaden",
-      "date": {
-        "year": 1997,
-        "month": 9,
-        "day": 2,
-        "circa": false,
-        "text": "den 2 september 1997"
-      },
-      "people": [],
-      "places": [
-        "Bröderna Engs tellblockfabrik"
-      ]
-    },
-    {
-      "title": "Fabriksbyggnaden rivs",
+      "title": "Tellblockfabriken rivs",
       "date": {
         "year": 2005,
         "month": 7,
-        "day": 8,
         "circa": false,
-        "text": "Den 8 juli 2005"
+        "text": "Den 8 juli 2005 … den 19"
       },
+      "description": "Den sista delen av Bröderna Engs före detta tellblockfabrik vid Döbelnsgränd revs.",
       "people": [],
       "places": [
         "Bröderna Engs tellblockfabrik"
@@ -90,7 +84,7 @@
       "image": 1,
       "places": [
         "Bröderna Engs tellblockfabrik",
-        "Döbelns gränd"
+        "Döbelnsgränd"
       ],
       "year": 1997
     },
@@ -109,16 +103,8 @@
       "year": 2005
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
-    }
-  ],
   "contentHash": "5f769627fbe0ec682c6355ce868f17926e3075a21ae8365b85355b8c64d517fd",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

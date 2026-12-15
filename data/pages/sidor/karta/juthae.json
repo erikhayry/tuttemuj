@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/juthae.htm",
-  "title": "Juthas – Döbelnmonumentet",
-  "summary": "Engelsk bildtext om monumentet vid Juthas över generalmajor Georg Carl von Döbeln, som ledde slaget den 13 september 1808 då ryssarna slogs tillbaka – ett slag som blev känt genom Runebergs dikt Döbeln vid Jutas.",
+  "title": "Juthas – The monument of G.C. von Döbeln",
+  "summary": "Engelskspråkig bildsida ur serie 1900-1 om Döbelnmonumentet vid Juthas, ungefär 3 km utanför staden. Det minner om slaget den 13 september 1808 då Georg Carl von Döbeln slog tillbaka ryssarna, ett slag som blev känt genom Runebergs dikt.",
   "topics": [
     "1808–09 års krig",
-    "slag",
-    "monument",
-    "runeberg"
+    "minnesmärken",
+    "slaget vid juthas"
   ],
   "people": [
     {
@@ -20,7 +19,7 @@
       ]
     },
     {
-      "name": "Johan Ludvig Runeberg",
+      "name": "J. L. Runeberg",
       "alternateNames": [
         "J.L Runeberg"
       ],
@@ -31,18 +30,33 @@
   ],
   "places": [
     {
-      "name": "Döbelnmonumentet vid Juthas",
+      "name": "Döbelnmonumentet",
       "kind": "landmark",
       "alternateNames": [
-        "Döbelnmonumentet"
+        "Döbelns monument"
       ],
-      "description": "Vid slagfältet ca 3 km utanför staden.",
+      "description": "Minnesmärke på slagfältet cirka 3 km utanför staden.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
         "match": "name",
         "gazetteerName": "döbelnmonumentet vid juthas",
         "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthas",
+      "kind": "district",
+      "alternateNames": [
+        "Jutas"
+      ],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     }
@@ -55,25 +69,26 @@
         "month": 9,
         "day": 13,
         "circa": false,
-        "text": "on 13th September 1808"
+        "text": "13th September 1808"
       },
+      "description": "Den 13 september 1808 ledde Georg Carl von Döbeln slaget vid Juthas, där den ryska armén slogs tillbaka.",
       "people": [
         "Georg Carl von Döbeln"
       ],
       "places": [
-        "Döbelnmonumentet vid Juthas"
+        "Juthas"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Den 13 september 1808 leder generalmajor Georg Carl von Döbeln slaget vid Juthas, där den ryska armén slås tillbaka – ett slag som Runeberg sedan gjorde odödligt.",
-    "reason": "Ett avgörande slag med en känd huvudperson, även om sidan själv bara ger grunddragen.",
+    "pitch": "I september 1808 leder Döbeln sina trupper vid Juthas och slår tillbaka den ryska armén strax utanför Nykarleby.",
+    "reason": "Ett känt slag med en färgstark ledare ger dramatik, men sidan har bara några rader.",
     "characters": [
       "Georg Carl von Döbeln"
     ],
     "places": [
-      "Döbelnmonumentet vid Juthas"
+      "Juthas"
     ]
   },
   "pageType": "photo",
@@ -82,20 +97,12 @@
     {
       "image": 1,
       "places": [
-        "Döbelnmonumentet vid Juthas"
+        "Döbelnmonumentet"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
   "contentHash": "7937d0b1a4fc3d990f82a19a2dc57e85d772796c6d4b9bac74a04de74d29b413",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:23:05.595Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/bircksba.htm",
-  "title": "Bircks bastu 1935",
-  "summary": "Fotografi från 1935 av Bircks röda bastu på Tullstranden nedanför Jakobstadsvägen 6; den stod klar 1930, badhuset öppnade 1931 och den såldes för rivning på 1970-talet för 200 mark.",
+  "title": "Bircks bastu",
+  "summary": "Bircks röda bastu med brutet tak stod på Tullstranden nedanför Jakobstadsvägen 6, här 1935. Den blev klar i januari 1930, badhuset öppnade våren 1931 och bastun såldes senare för rivning för 200 mark.",
   "topics": [
     "bastu",
-    "älven",
-    "rivna hus"
+    "badhus",
+    "tullstranden"
   ],
   "people": [
     {
@@ -17,18 +17,6 @@
       "name": "Stig Haglund",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
-    },
-    {
-      "name": "Vieno Birck",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
@@ -36,7 +24,6 @@
       "name": "Bircks bastu",
       "kind": "building",
       "alternateNames": [],
-      "description": "Röd bastu med brutet tak på älvstranden nedanför Jakobstadsvägen 6.",
       "uses": [
         {
           "use": "bastu",
@@ -50,7 +37,7 @@
     },
     {
       "name": "Tullstranden",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
         "lat": 63.5278562,
@@ -64,7 +51,9 @@
     {
       "name": "Marjamäki",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Jakobstadsvägen 6"
+      ],
       "address": "Jakobstadsvägen 6",
       "geo": {
         "lat": 63.5277916,
@@ -74,44 +63,48 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Jakobstadsvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5661983,
+        "lng": 22.5711643,
+        "match": "name",
+        "gazetteerName": "jakobstadsvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Bircks bastu står färdig",
+      "title": "Bircks bastu blir klar",
       "date": {
         "year": 1930,
         "month": 1,
         "circa": false,
-        "text": "januari 1930"
+        "text": "i januari 1930"
       },
+      "description": "Den röda bastun på älvstranden nedanför Jakobstadsvägen 6 stod färdig.",
       "people": [],
       "places": [
         "Bircks bastu"
       ]
     },
     {
-      "title": "Badhuset öppnas",
+      "title": "Badhuset öppnar",
       "date": {
         "year": 1931,
         "circa": false,
         "text": "våren 1931"
       },
+      "description": "Badhuset i Bircks bastu på Tullstranden öppnades.",
       "people": [],
       "places": [
-        "Bircks bastu"
-      ]
-    },
-    {
-      "title": "Bastun säljs för rivning",
-      "date": {
-        "year": 1970,
-        "circa": true,
-        "text": "år 197X"
-      },
-      "people": [],
-      "places": [
-        "Bircks bastu"
+        "Bircks bastu",
+        "Tullstranden"
       ]
     }
   ],
@@ -128,16 +121,8 @@
       "year": 1935
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "60a79c0c9e1d809deaad6ecdde349889ba865c46ae8be8c8a03ad8fc3e5a4503",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

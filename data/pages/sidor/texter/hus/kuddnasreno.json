@@ -1,19 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kuddnasreno.html",
   "title": "Kuddnäs renoveras",
-  "summary": "Fotografier från renoveringen av Kuddnäs 2016–18 inför 200-årsminnet av Zacharias Topelius födelse, med timmermannen Yngve Häger och puts av hästdynga, halm och lera.",
+  "summary": "Inför jubileumsåret 2018, 200 år efter Zacharias Topelius födelse, renoverades Kuddnäs grundligt från 2016 med Yngve Häger som timmerman. Bilderna från 2017 visar lerputs av hästdynga och halm, en ny ramp och allén.",
   "topics": [
-    "topelius",
     "renovering",
+    "kuddnäs",
+    "topelius",
     "museum"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     },
     {
       "name": "Yngve Häger",
@@ -21,6 +20,16 @@
       "roles": [
         "timmerman"
       ]
+    },
+    {
+      "name": "Hannes Nylund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Rosa Nylund",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Stig Haglund",
@@ -35,16 +44,6 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Hannes Nylund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Rosa Nylund",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
@@ -52,6 +51,11 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -60,29 +64,26 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kuddnäs mangård",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Renoveringen av Kuddnäs inleds",
+      "title": "Kuddnäs renoveras",
       "date": {
         "year": 2016,
+        "endYear": 2018,
         "circa": false,
         "text": "2016"
       },
-      "people": [],
-      "places": [
-        "Kuddnäs"
-      ]
-    },
-    {
-      "title": "Kuddnäs öppnar igen för 200-årsjubileet",
-      "date": {
-        "year": 2018,
-        "circa": false,
-        "text": "jubileumsåret 2018"
-      },
-      "people": [],
+      "description": "Från 2016 renoverades Kuddnäs grundligt inför Topeliusåret 2018, med lerputs och handikappanpassning.",
+      "people": [
+        "Yngve Häger"
+      ],
       "places": [
         "Kuddnäs"
       ]
@@ -90,7 +91,23 @@
   ],
   "comicCandidate": null,
   "pageType": "photo",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Yngve Häger",
+      "place": "Kuddnäs",
+      "relation": "worked"
+    },
+    {
+      "person": "Hannes Nylund",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Rosa Nylund",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -135,13 +152,6 @@
       "year": 2017
     },
     {
-      "image": 7,
-      "places": [
-        "Kuddnäs"
-      ],
-      "year": 2017
-    },
-    {
       "image": 8,
       "places": [
         "Kuddnäs"
@@ -151,21 +161,13 @@
     {
       "image": 9,
       "places": [
-        "Kuddnäs"
+        "Kuddnäs mangård"
       ],
       "year": 2017
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "54df852c092fdb1abd30db027234969fc73bba9755cc901b71b3a854606a0ca4",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

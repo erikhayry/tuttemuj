@@ -1,19 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/rkioske.htm",
   "title": "R-kiosken i december 1987",
-  "summary": "Fotografi från december 1987 av R-kiosken på Topeliusesplanaden 13 norr om Grönhuset – på tomten där lektor Hagfors en gång bodde.",
+  "summary": "R-kiosken vid Topeliusesplanaden 13 i december 1987, på en tomt norr om Grönhuset där det tidigare stått ett hus som lektor Hagfors bodde i. Tomten hade kiosker och en stockstuga i flera omgångar innan den bebyggdes 2006–2007.",
   "topics": [
     "kiosker",
-    "fotografi"
+    "handel",
+    "tomter",
+    "1980-talet"
   ],
   "people": [
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
     {
       "name": "Hagfors",
       "alternateNames": [],
@@ -25,10 +20,11 @@
   ],
   "places": [
     {
-      "name": "R-Kiosken",
+      "name": "R-kiosken",
       "kind": "building",
       "alternateNames": [],
       "address": "Topeliusesplanaden 13",
+      "description": "Kiosk på tomten norr om Grönhuset under några år; tomten bebyggdes 2006–2007.",
       "uses": [
         {
           "use": "kiosk"
@@ -40,6 +36,19 @@
         "match": "address",
         "gazetteerName": "topeliusesplanaden 13",
         "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
         "source": "nkby-2018"
       }
     },
@@ -57,41 +66,52 @@
       }
     },
     {
-      "name": "Hagfors gård",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Gleisners",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Bergfeldtska gården",
+      "name": "Direktorsbostaden",
       "kind": "building",
       "alternateNames": [],
+      "description": "På seminarieområdet.",
       "geo": {
-        "lat": 63.52078640189076,
-        "lng": 22.530357843479386,
+        "lat": 63.526066698514065,
+        "lng": 22.52407032468966,
         "match": "name",
-        "gazetteerName": "bergfeldtska gården",
+        "gazetteerName": "residenshuset",
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Gleisners hus",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Borgaregatan 10",
+      "geo": {
+        "lat": 63.5236019,
+        "lng": 22.5330942,
+        "match": "address",
+        "gazetteerName": "borgaregatan 10",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bergfeldts gård",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Fotografi av R-kiosken",
+      "title": "Tomten bebyggs",
       "date": {
-        "year": 1987,
-        "month": 12,
+        "year": 2006,
+        "endYear": 2007,
         "circa": false,
-        "text": "december 1987"
+        "text": "2006—2007"
       },
+      "description": "Tomten vid Topeliusesplanaden 13, där R-kiosken och sedan en glasskiosk stått, bebyggdes 2006–2007.",
       "people": [],
       "places": [
-        "R-Kiosken"
+        "R-kiosken"
       ]
     }
   ],
@@ -100,7 +120,12 @@
   "relations": [
     {
       "person": "Hagfors",
-      "place": "Hagfors gård",
+      "place": "R-kiosken",
+      "relation": "lived"
+    },
+    {
+      "person": "Hagfors",
+      "place": "Direktorsbostaden",
       "relation": "lived"
     }
   ],
@@ -108,23 +133,16 @@
     {
       "image": 1,
       "places": [
-        "R-Kiosken",
-        "Gleisners",
-        "Bergfeldtska gården"
+        "R-kiosken",
+        "Topeliusesplanaden",
+        "Gleisners hus",
+        "Bergfeldts gård"
       ],
       "year": 1987
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "74f8fc2d7bcd77bc17f4f8a1eb9f6b01f04de1fb8662b44812346545fba2b0c5",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

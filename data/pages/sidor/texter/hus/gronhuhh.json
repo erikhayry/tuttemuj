@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/gronhuhh.html",
-  "title": "Husen nordost om torget, våren 1973",
-  "summary": "Färglagt fotografi, troligen från våren 1973, av torgets nordöstra del med HAB, Grönhuset, rundkiosken, Torggrillen och Göran Gleisners livsmedelsaffär.",
+  "title": "Husen nordost om torget gissningsvis våren 1973",
+  "summary": "Ett kolorerat foto från omkring 1973 av husen nordost om torget, sett från Normen. Där syns Grönhuset, Rundkiosken, Torggrillen och skylten till Göran Gleisners livsmedelsaffär. Fotot togs av Holger Haglund.",
   "topics": [
     "torget",
-    "handel",
-    "fotografi",
-    "1970-talet"
+    "affärer",
+    "stadsbild"
   ],
   "people": [
     {
@@ -17,27 +16,44 @@
       ]
     },
     {
-      "name": "Elisabet Sund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Bjarne Fors",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade en verkstad vars bil kan synas på bilden."
     },
     {
       "name": "Meri Virtanen",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade möjligen en skoaffär i Grönhuset."
     },
     {
       "name": "Göran Gleisner",
+      "alternateNames": [],
+      "roles": [
+        "handlare"
+      ]
+    },
+    {
+      "name": "Elisabet Sund",
       "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Grönhuset",
       "kind": "building",
@@ -52,14 +68,25 @@
       }
     },
     {
-      "name": "HAB",
+      "name": "Pihlainens",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Affär i Grönhuset.",
+      "uses": [
+        {
+          "use": "affär"
+        }
+      ]
     },
     {
-      "name": "Runda kiosken",
+      "name": "Rundkiosken",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
     },
     {
       "name": "Torggrillen",
@@ -67,12 +94,18 @@
       "alternateNames": [],
       "uses": [
         {
-          "use": "grillkiosk"
+          "use": "grill"
         }
       ]
     },
     {
-      "name": "Gleisners livsmedelsaffär",
+      "name": "Bokhandeln",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I bokhandelns källare fanns ett förråd."
+    },
+    {
+      "name": "Göran Gleisners livsmedelsaffär",
       "kind": "building",
       "alternateNames": [],
       "uses": [
@@ -82,49 +115,31 @@
       ]
     },
     {
-      "name": "Bokhandeln",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bokhandel"
-        }
-      ]
-    },
-    {
-      "name": "Normen",
-      "kind": "building",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
       "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
+        "lat": 63.522438,
+        "lng": 22.528594,
         "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
       }
     }
   ],
-  "events": [
-    {
-      "title": "Fotografi av husen nordost om torget",
-      "date": {
-        "year": 1973,
-        "circa": true,
-        "text": "gissningsvis våren 1973"
-      },
-      "people": [],
-      "places": [
-        "Grönhuset"
-      ]
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "photo",
   "relations": [
     {
       "person": "Göran Gleisner",
-      "place": "Gleisners livsmedelsaffär",
+      "place": "Göran Gleisners livsmedelsaffär",
+      "relation": "ran"
+    },
+    {
+      "person": "Meri Virtanen",
+      "place": "Grönhuset",
       "relation": "ran"
     }
   ],
@@ -132,25 +147,15 @@
     {
       "image": 1,
       "places": [
-        "HAB",
         "Grönhuset",
-        "Runda kiosken",
+        "Rundkiosken",
         "Torggrillen",
-        "Gleisners livsmedelsaffär",
-        "Bokhandeln"
+        "Torget"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
-    }
-  ],
   "contentHash": "7f6ecc699a4642a8f414696024efd7049affd82011e8677d1efa3487cce90124",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T13:19:35.993Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

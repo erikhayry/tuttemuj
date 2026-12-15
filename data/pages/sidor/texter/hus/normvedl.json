@@ -1,25 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/normvedl.htm",
   "title": "Normalskolans vedlider 1972",
-  "summary": "Normalskolans vedlider från 1927, som kapades i element och flyttades till Kampen 1973 för att användas som lager och verkstad när skolan gick över till oljeeldning; vaktmästarbostaden byggdes 1911.",
+  "summary": "Normalskolans vedlider byggdes 1927 på skoltomten mot Sollefteågatan. När skolan gick över till oljeeldning flyttades lidret i delar 1973 till Kampen, där Kraftverket och Byggnadskontoret använde det som lager och verkstad.",
   "topics": [
     "skola",
+    "uthus",
     "flyttade hus",
-    "uthus"
+    "uppvärmning"
   ],
   "people": [
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "F. L.",
-      "alternateNames": [],
-      "roles": []
-    },
     {
       "name": "Stig Haglund",
       "alternateNames": [],
@@ -31,10 +20,12 @@
       "name": "Normalskolans vedlider",
       "kind": "building",
       "alternateNames": [],
+      "description": "Byggt 1927, flyttat 1973 till Kampen.",
       "uses": [
         {
           "use": "vedlider",
-          "startYear": 1927
+          "startYear": 1927,
+          "endYear": 1973
         },
         {
           "use": "lager",
@@ -47,10 +38,15 @@
       ]
     },
     {
-      "name": "Normen",
+      "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [
-        "Normalskolan"
+        "Normen"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
       ],
       "geo": {
         "lat": 63.52274980000001,
@@ -62,27 +58,10 @@
       }
     },
     {
-      "name": "Vaktmästarbostaden vid Normen",
+      "name": "Vaktmästarbostaden",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "vaktmästarbostad"
-        }
-      ]
-    },
-    {
-      "name": "Kampen",
-      "kind": "other",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5313258,
-        "lng": 22.5384526,
-        "match": "name",
-        "gazetteerName": "kampen",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Byggd 1911 på Normalskoltomten."
     },
     {
       "name": "Sollefteågatan",
@@ -93,6 +72,46 @@
         "lng": 22.5301266,
         "match": "name",
         "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kampen",
+      "kind": "district",
+      "alternateNames": [],
+      "address": "Gustav Adolfsgatan 20",
+      "geo": {
+        "lat": 63.52321939999999,
+        "lng": 22.5332481,
+        "match": "address",
+        "gazetteerName": "gustav adolfsgatan 20",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
@@ -109,21 +128,53 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Grev Tottgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5260036,
+        "lng": 22.5362541,
+        "match": "name",
+        "gazetteerName": "grev tottgatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bönehuset",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Församlingshemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.520578859366424,
+        "lng": 22.53289007604204,
+        "match": "name",
+        "gazetteerName": "församlingshemmet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
-    {
-      "title": "Vaktmästarbostaden byggs",
-      "date": {
-        "year": 1911,
-        "circa": false,
-        "text": "1911"
-      },
-      "people": [],
-      "places": [
-        "Vaktmästarbostaden vid Normen"
-      ]
-    },
     {
       "title": "Vedlidret byggs",
       "date": {
@@ -131,9 +182,23 @@
         "circa": false,
         "text": "1927"
       },
+      "description": "Normalskolans vedlider byggdes 1927.",
       "people": [],
       "places": [
         "Normalskolans vedlider"
+      ]
+    },
+    {
+      "title": "Vaktmästarbostaden byggs",
+      "date": {
+        "year": 1911,
+        "circa": false,
+        "text": "1911"
+      },
+      "description": "Vaktmästarbostaden på Normalskoltomten byggdes 1911.",
+      "people": [],
+      "places": [
+        "Vaktmästarbostaden"
       ]
     },
     {
@@ -143,6 +208,7 @@
         "circa": false,
         "text": "1973"
       },
+      "description": "När vedeldningen ersattes med olja kapades vedlidret i delar och flyttades till Kampen för att bli lager och verkstad.",
       "people": [],
       "places": [
         "Normalskolans vedlider",
@@ -151,14 +217,14 @@
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
         "Normalskolans vedlider",
-        "Vaktmästarbostaden vid Normen",
+        "Vaktmästarbostaden",
         "Sollefteågatan"
       ]
     },
@@ -180,21 +246,14 @@
       "image": 4,
       "places": [
         "Normalskolans vedlider",
-        "Kampen"
+        "Gustav Adolfsgatan",
+        "Borgaregatan"
       ],
       "year": 2005
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "81cda597480cfcc528cd97b474c1c73b95022c74df813f2cbf666ad1f8a50e32",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

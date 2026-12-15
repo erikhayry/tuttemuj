@@ -1,20 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/marklune.htm",
   "title": "Marklund juli 2005",
-  "summary": "Stugan på Gustav Adolfsgatan 27 vid Lybecksgatan, byggd 1856 av fiskaren Matts Boman, som klarade stadsbranden 1858 och flyttades hit från tomt 104; gården har haft många ägare och bebos nu sommartid.",
+  "summary": "Marklunds stuga i hörnet av Gustav Adolfsgatan 27 och Lybecksgatan byggdes 1856 av fiskaren Matts Boman och klarade stadsbranden 1858. Boman flyttade den till tomt 68, och sedan dess har gården bytt ägare flera gånger fram till Edvin Marklund 1966.",
   "topics": [
-    "hus",
-    "flyttade hus",
-    "stadsbranden 1858"
+    "gårdar",
+    "stadsbranden 1858",
+    "flyttade hus"
   ],
   "people": [
-    {
-      "name": "F. L.",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
     {
       "name": "Matts Boman",
       "alternateNames": [],
@@ -69,22 +62,28 @@
     {
       "name": "Marklunds stuga",
       "kind": "building",
-      "alternateNames": [
-        "Tomt 68"
-      ],
+      "alternateNames": [],
       "address": "Gustav Adolfsgatan 27",
-      "description": "Byggd 1856 av fiskaren Matts Boman på tomt 104; klarade stadsbranden och flyttades hit.",
-      "uses": [
-        {
-          "use": "sommarbostad"
-        }
-      ],
+      "description": "Stuga på tomt nr 68 norra delen, ursprungligen byggd på tomt nr 104.",
       "geo": {
         "lat": 63.5243061,
         "lng": 22.5341452,
         "match": "address",
         "gazetteerName": "gustav adolfsgatan 27",
         "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
         "source": "nkby-2018"
       }
     },
@@ -100,21 +99,29 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Tomt nr 104",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Låg ungefär vid grönområdet mellan Esplanaden och Gustav Adolfsgatan i Källbackgatans tänkta förlängning."
     }
   ],
   "events": [
     {
-      "title": "Matts Boman bygger stugan",
+      "title": "Stugan byggs",
       "date": {
         "year": 1856,
         "circa": false,
-        "text": "uppfördes 1856"
+        "text": "1856"
       },
+      "description": "Fiskaren Matts Boman byggde stugan på tomt nr 104 år 1856.",
       "people": [
         "Matts Boman"
       ],
       "places": [
-        "Marklunds stuga"
+        "Marklunds stuga",
+        "Tomt nr 104"
       ]
     },
     {
@@ -124,13 +131,14 @@
         "circa": false,
         "text": "stadsbranden 1858"
       },
+      "description": "Matts Bomans stuga klarade sig vid stadsbranden 1858.",
       "people": [],
       "places": [
         "Marklunds stuga"
       ]
     },
     {
-      "title": "Matts Boman köper tomt 68 och flyttar stugan",
+      "title": "Tomt 68 köps på auktion",
       "date": {
         "year": 1861,
         "month": 8,
@@ -138,37 +146,13 @@
         "circa": false,
         "text": "den 15 augusti 1861"
       },
+      "description": "Matts Boman köpte tomt nr 68 på auktion för 75 rubel och flyttade dit stugan.",
       "people": [
         "Matts Boman"
       ],
-      "places": []
-    },
-    {
-      "title": "Axel Henriksson köper gården",
-      "date": {
-        "year": 1934,
-        "circa": false,
-        "text": "1934"
-      },
-      "people": [
-        "Axel Henriksson",
-        "Lydia Sundström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Ellen Backman säljer till August Bergstén",
-      "date": {
-        "year": 1940,
-        "month": 3,
-        "circa": false,
-        "text": "i mars 1940"
-      },
-      "people": [
-        "Ellen Backman",
-        "August Bergstén"
-      ],
-      "places": []
+      "places": [
+        "Marklunds stuga"
+      ]
     },
     {
       "title": "Edvin Marklund köper gården",
@@ -177,14 +161,18 @@
         "circa": false,
         "text": "år 1966"
       },
+      "description": "August Bergstén sålde gården vid Gustav Adolfsgatan 27 till Edvin Marklund 1966.",
       "people": [
+        "August Bergstén",
         "Edvin Marklund"
       ],
-      "places": []
+      "places": [
+        "Marklunds stuga"
+      ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Matts Boman",
@@ -196,19 +184,20 @@
     {
       "person": "Matts Boman",
       "place": "Marklunds stuga",
-      "relation": "owned"
-    },
-    {
-      "person": "Lydia Sundström",
-      "place": "Marklunds stuga",
       "relation": "owned",
-      "endYear": 1934
+      "startYear": 1861
     },
     {
       "person": "Axel Henriksson",
       "place": "Marklunds stuga",
       "relation": "owned",
       "startYear": 1934
+    },
+    {
+      "person": "Lydia Sundström",
+      "place": "Marklunds stuga",
+      "relation": "owned",
+      "endYear": 1934
     },
     {
       "person": "Ellen Backman",
@@ -245,21 +234,14 @@
       "image": 1,
       "places": [
         "Marklunds stuga",
+        "Gustav Adolfsgatan",
         "Lybecksgatan"
       ],
       "year": 2005
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T03:39:19.818Z"
-    }
-  ],
   "contentHash": "ec971f26327f1404774a8bcbdce1aa3fd823246d44c77ad7783e5303cac0ba68",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

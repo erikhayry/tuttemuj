@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/apotbh03.htm",
   "title": "Apotekets brunnshus 2003",
-  "summary": "Fotografi från 2003 av apotekets brunnshus vid Kyrkogatan 7, som på Marlene Sunds initiativ flyttades över Borgaregatan när ett nytt bostadshus byggdes på apotekstomten.",
+  "summary": "Apotekets brunnshus vid Kyrkogatan 7 i hörnet av Borgaregatan, fotograferat i december 2003. Det flyttades till granntomten på andra sidan Borgaregatan när ett nytt bostadshus byggdes på apotekstomten 2002–03.",
   "topics": [
     "brunnar",
     "apotek",
@@ -18,8 +18,7 @@
     {
       "name": "Marlene Sund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tog initiativ till flytten."
+      "roles": []
     },
     {
       "name": "Albert Braun",
@@ -32,21 +31,18 @@
       "name": "Apotekets brunnshus",
       "kind": "building",
       "alternateNames": [],
-      "address": "Kyrkogatan 7",
-      "description": "Flyttat till granntomten på andra sidan Borgaregatan 2002–03.",
-      "geo": {
-        "lat": 63.5237259,
-        "lng": 22.5282357,
-        "match": "address",
-        "gazetteerName": "kyrkogatan 7",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
+      "uses": [
+        {
+          "use": "brunnshus"
+        }
+      ]
     },
     {
       "name": "Apotekstomten",
       "kind": "other",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kyrkogatan 7"
+      ],
       "address": "Kyrkogatan 7",
       "geo": {
         "lat": 63.5237259,
@@ -86,34 +82,21 @@
   ],
   "events": [
     {
-      "title": "Nytt bostadshus byggs på apotekstomten och brunnshuset flyttas",
+      "title": "Brunnshuset flyttas",
       "date": {
         "year": 2002,
         "endYear": 2003,
         "circa": false,
         "text": "2002–03"
       },
+      "description": "Apotekets brunnshus flyttades på Marlene Sunds initiativ till granngården på andra sidan Borgaregatan när ett nytt bostadshus byggdes på apotekstomten vid Kyrkogatan.",
       "people": [
         "Marlene Sund"
       ],
       "places": [
         "Apotekets brunnshus",
-        "Apotekstomten"
-      ]
-    },
-    {
-      "title": "Lars Pensar fotograferar brunnshuset",
-      "date": {
-        "year": 2003,
-        "month": 12,
-        "circa": false,
-        "text": "december 2003"
-      },
-      "people": [
-        "Lars Pensar"
-      ],
-      "places": [
-        "Apotekets brunnshus"
+        "Apotekstomten",
+        "Borgaregatan"
       ]
     }
   ],
@@ -131,16 +114,8 @@
       "year": 2003
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "3b89e528c49f2a4038507e3a45f7c8cf378290993922ce30333cd3cdc1745445",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:48:10.534Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

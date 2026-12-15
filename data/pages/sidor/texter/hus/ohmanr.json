@@ -1,10 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/ohmanr.htm",
   "title": "Rosa Öhmans gård",
-  "summary": "Gården på Gustav Adolfsgatan 10 där systrarna Rosa Öhman och Senny Kjellberg drev handarbetsaffär; Adèle och Elof Broman köpte den 1962 och byggde nytt med stockarna från det gamla huset.",
+  "summary": "Rosa Öhmans gård vid Gustav Adolfsgatan 10, där systrarna Rosa Öhman och Senny Kjellberg drev en handarbetsaffär. Adèle och Elof Broman köpte gården 1962 och använde stockarna från det rivna huset i det nya, som stod klart samma höst.",
   "topics": [
-    "hus",
-    "återanvänt timmer"
+    "gårdar",
+    "handarbete",
+    "återbruk",
+    "1960-talet"
   ],
   "people": [
     {
@@ -20,31 +22,13 @@
     {
       "name": "Adèle Broman",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     },
     {
       "name": "Elof Broman",
       "alternateNames": [],
-      "roles": [
-        "taxiägare"
-      ]
-    },
-    {
-      "name": "Vendla Öhman",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Elisabet Sund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Woldemar Backman",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev taxirörelse."
     }
   ],
   "places": [
@@ -52,8 +36,7 @@
       "name": "Rosa Öhmans gård",
       "kind": "building",
       "alternateNames": [
-        "Bromans gård",
-        "Öhmans gård"
+        "Bromans gård"
       ],
       "address": "Gustav Adolfsgatan 10",
       "uses": [
@@ -69,16 +52,30 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Adèle och Elof Broman köper gården och bygger nytt",
+      "title": "Gården köps och byggs om",
       "date": {
         "year": 1962,
         "circa": false,
         "text": "1962"
       },
+      "description": "Adèle och Elof Broman köpte Rosa Öhmans gård vid Gustav Adolfsgatan 10 och byggde ett nytt hus med stockar från det rivna, färdigt hösten 1962.",
       "people": [
         "Adèle Broman",
         "Elof Broman"
@@ -112,13 +109,28 @@
       "place": "Rosa Öhmans gård",
       "relation": "owned",
       "startYear": 1962
+    },
+    {
+      "person": "Adèle Broman",
+      "place": "Rosa Öhmans gård",
+      "relation": "built",
+      "startYear": 1962,
+      "endYear": 1962
+    },
+    {
+      "person": "Elof Broman",
+      "place": "Rosa Öhmans gård",
+      "relation": "built",
+      "startYear": 1962,
+      "endYear": 1962
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Rosa Öhmans gård"
+        "Rosa Öhmans gård",
+        "Gustav Adolfsgatan"
       ],
       "year": 1962
     },
@@ -132,21 +144,14 @@
     {
       "image": 3,
       "places": [
-        "Rosa Öhmans gård"
+        "Rosa Öhmans gård",
+        "Gustav Adolfsgatan"
       ],
       "year": 1962
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "4070985d2b34633c39ca15c59c025ff46cb548033f969ef398e983c66597bdff",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

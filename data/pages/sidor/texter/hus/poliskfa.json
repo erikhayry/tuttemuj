@@ -1,18 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/poliskfa.htm",
   "title": "Poliskammaren 1958",
-  "summary": "Fotografi från 1958 av poliskammaren med två tillbyggnader: en farstukvist som revs eftersom snöplogen inte kom förbi, och ett vedlider där förverkad egendom och hittegods förvarades. Där stod också den ryska ZIM-bil som en flykting använt och som kom tillbaka med ett skotthål i fönsterkarmen.",
+  "summary": "Poliskammaren vid Sollefteågatan 8 fotograferad 1958, med en farstukvist och en låst utbyggnad på baksidan för ved, beslagtaget gods och hittegods. Lars Pensar minns pistolhylsor efter skjutövningar och en rysk ZIM-bil med skotthål efter en flykt norrut.",
   "topics": [
     "polis",
-    "kuriosa"
+    "minnen",
+    "1950-talet",
+    "brott"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -20,12 +20,10 @@
       "name": "Poliskammaren",
       "kind": "building",
       "alternateNames": [
-        "Polisstationen",
-        "Stadshäktet",
-        "Butkan"
+        "Polisstationen"
       ],
       "address": "Sollefteågatan 8",
-      "description": "Vid korsningen med Topeliusesplanaden; revs 1979 när Ämbetshuset byggdes.",
+      "description": "Hade en farstukvist, riven senast 1962, och en utbyggnad på baksidan för ved, förbruten egendom och hittegods.",
       "uses": [
         {
           "use": "polisstation"
@@ -39,6 +37,32 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Sollefteågatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52178359999999,
+        "lng": 22.5301266,
+        "match": "name",
+        "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
@@ -49,6 +73,7 @@
         "circa": false,
         "text": "senast år 1962"
       },
+      "description": "Farstukvisten på Poliskammaren vid Sollefteågatan revs senast 1962, troligen för att stadens snöplog inte rymdes förbi.",
       "people": [],
       "places": [
         "Poliskammaren"
@@ -57,34 +82,28 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En man tar sig i en rysk sjupersoners ZIM från Nykarleby till Kemi och vidare mot Sverige innan han grips. Bilen förs tillbaka och ställs utanför poliskammaren – med ett skotthål i fönsterkarmen, till åskådarnas förfasande.",
-    "reason": "En flykt, en jakt och ett kusligt bevis kvar på gatan ger en kort men laddad berättelse.",
+    "pitch": "En man flyr i en rysk sjupersoners ZIM norrut via Kemi och vidare med buss mot Haparanda innan han grips i Sverige. Bilen förs tillbaka och står utanför poliskammaren med ett skotthål i fönsterkarmen medan stadens pojkar samlar tomhylsor bakom huset.",
+    "reason": "En flykt, en gripande och en bil med skotthål sedd genom barnens ögon ger spänning och lokal färg.",
     "characters": [],
     "places": [
       "Poliskammaren"
     ]
   },
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Poliskammaren"
+        "Poliskammaren",
+        "Sollefteågatan",
+        "Topeliusesplanaden"
       ],
       "year": 1958
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "6eac52e84aa4c6ea918419641438331da5c17904c9f4383d6b7241dcfb8ec661",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

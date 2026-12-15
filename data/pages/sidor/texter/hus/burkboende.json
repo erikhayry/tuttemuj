@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/burkboende.html",
   "title": "Burkarnas boende",
-  "summary": "Var bodde seminaristerna – burkarna – under seminarietiden 1873–1971? Nykarlebybor bidrar med minnen gata för gata om vindsrum, internatet Knarken och Älvbranten, bespisningen på Burkebo och talesättet att staden levde på en ko och en seminarist.",
+  "summary": "Under seminariets tid 1873–1971 sades det att Nykarlebyborna levde på en ko och en seminarist, en burk, på vinden. Läsarnas minnen bildar en gata för gata-lista över var seminaristerna hyrde rum, åt på Burkebo eller bodde på internaten Knarken och Älvbranten.",
   "topics": [
     "seminariet",
     "seminarister",
-    "minnen",
-    "boende",
-    "vardagsliv"
+    "inneboende",
+    "talesätt",
+    "minnen"
   ],
   "people": [
     {
@@ -25,16 +25,12 @@
     {
       "name": "Maria Boman",
       "alternateNames": [],
-      "roles": [],
-      "description": "Sista husmor för seminaristernas bespisningsandelslag."
+      "roles": [
+        "husmor"
+      ]
     },
     {
       "name": "Sten Boman",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Krister Nordström",
       "alternateNames": [],
       "roles": []
     },
@@ -49,36 +45,11 @@
       "roles": []
     },
     {
-      "name": "Sven Bertlin",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Kjell Övergaard",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Anders Fors",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Gerd Ringvall",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Hans von Schantz",
       "alternateNames": [],
       "roles": [
         "rektor"
       ]
-    },
-    {
-      "name": "Eva Sundstén",
-      "alternateNames": [],
-      "roles": []
     },
     {
       "name": "Reinhold Blomqvist",
@@ -100,31 +71,12 @@
       ]
     },
     {
-      "name": "Frans Wikberg",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Maria Wikberg",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Bengt Kummel",
-      "alternateNames": [],
-      "roles": [
-        "seminarist"
-      ]
-    },
-    {
-      "name": "Bertel Johan Fant",
-      "alternateNames": [],
-      "roles": [
-        "seminarist"
-      ]
-    },
-    {
-      "name": "Christer Tonberg",
+      "name": "Frans Wikberg",
       "alternateNames": [],
       "roles": []
     },
@@ -138,14 +90,12 @@
     {
       "name": "Monica Haga",
       "alternateNames": [],
-      "roles": [],
-      "description": "Bodde på internatet vid Älvbranten 1964–66."
+      "roles": []
     },
     {
-      "name": "Eliel Eng",
+      "name": "Eva Sundstén",
       "alternateNames": [],
-      "roles": [],
-      "description": "Kommunstyrelsens ordförande; Bröderna Eng hade tellblockfabrik."
+      "roles": []
     },
     {
       "name": "Ture Nygård",
@@ -164,6 +114,13 @@
       ]
     },
     {
+      "name": "Eliel Eng",
+      "alternateNames": [],
+      "roles": [
+        "kommunstyrelsens ordförande"
+      ]
+    },
+    {
       "name": "Wivan Nygård-Fagerudd",
       "alternateNames": [],
       "roles": []
@@ -174,13 +131,6 @@
       "roles": []
     },
     {
-      "name": "Alfred Huldén",
-      "alternateNames": [],
-      "roles": [
-        "seminarielektor"
-      ]
-    },
-    {
       "name": "Jarl Björk",
       "alternateNames": [],
       "roles": [
@@ -188,31 +138,44 @@
       ]
     },
     {
-      "name": "Elisabet Sund",
+      "name": "Alfred Huldén",
+      "alternateNames": [],
+      "roles": [
+        "seminarielektor"
+      ]
+    },
+    {
+      "name": "Liisa Häggblom",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Anita Wikman",
+      "name": "Kivi",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": []
+      "roles": [
+        "sömmerska"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Seminariet",
+      "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium",
+          "startYear": 1873,
+          "endYear": 1971
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "seminariet",
+        "gazetteerName": "nykarleby seminarium",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -224,10 +187,12 @@
         "Direktorshuset",
         "Direktorsbostaden"
       ],
-      "description": "Internatet Knarken fanns på bottenvåningen.",
       "uses": [
         {
           "use": "internat"
+        },
+        {
+          "use": "rektorsbostad"
         }
       ],
       "geo": {
@@ -243,7 +208,7 @@
       "name": "Knarken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Seminaristinternatet under direktorsbostaden; i början av 1900-talet dog nästan alla invånare vissa år i tuberkulos.",
+      "description": "Internatet under direktorsbostaden.",
       "uses": [
         {
           "use": "internat"
@@ -254,13 +219,14 @@
       "name": "Älvbranten",
       "kind": "building",
       "alternateNames": [],
-      "description": "Internat och kosthåll för seminaristerna, åtminstone 1965–71.",
       "uses": [
         {
-          "use": "internat"
+          "use": "internat",
+          "startYear": 1965,
+          "endYear": 1971
         },
         {
-          "use": "matsal"
+          "use": "kosthåll"
         }
       ],
       "geo": {
@@ -273,14 +239,45 @@
       }
     },
     {
+      "name": "Trädgårdsmästarbostaden",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bespisning"
+        }
+      ]
+    },
+    {
+      "name": "Seminariets kosthåll",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg där gymnasiet står i dag.",
+      "uses": [
+        {
+          "use": "kosthåll"
+        }
+      ],
+      "geo": {
+        "lat": 63.526229379193424,
+        "lng": 22.525960855692333,
+        "match": "name",
+        "gazetteerName": "seminariets kosthåll",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Burkebo",
       "kind": "building",
       "alternateNames": [],
       "address": "Seminariegatan 11",
-      "description": "Maria Bomans hus med bespisning för seminaristerna.",
       "uses": [
         {
-          "use": "matservering"
+          "use": "bespisning"
+        },
+        {
+          "use": "inackordering"
         }
       ],
       "geo": {
@@ -293,24 +290,9 @@
       }
     },
     {
-      "name": "Trädgårdsmästarbostaden",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "matsal"
-        }
-      ]
-    },
-    {
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "matställe"
-        }
-      ],
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -334,22 +316,26 @@
       }
     },
     {
-      "name": "Kommungården",
-      "kind": "building",
+      "name": "Seminariegatan",
+      "kind": "street",
       "alternateNames": [],
-      "description": "Byggdes högre för att rymma en liten lägenhet åt kanslisten."
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Bankgatan 8",
       "kind": "building",
-      "alternateNames": [],
-      "address": "Bankgatan 8",
-      "description": "HAB-bankens bostadsdel, numera Wargendahls; rum uthyrda till seminarister.",
-      "uses": [
-        {
-          "use": "bank"
-        }
+      "alternateNames": [
+        "HAB-banken",
+        "Wargendahls"
       ],
+      "address": "Bankgatan 8",
       "geo": {
         "lat": 63.5227979,
         "lng": 22.5301319,
@@ -360,241 +346,22 @@
       }
     },
     {
-      "name": "Bankgatan 30",
+      "name": "Kommungården",
       "kind": "building",
-      "alternateNames": [],
-      "address": "Bankgatan 30",
-      "description": "Elna Lövgrens hus vid korsningen Bankgatan–Bockmöllersgatan."
+      "alternateNames": []
     },
     {
-      "name": "Bankgatan 31",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Bankgatan 31",
-      "description": "Maria och Frans Wikbergs hus."
-    },
-    {
-      "name": "Borgaregatan 20",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Borgaregatan 20"
-    },
-    {
-      "name": "Gustav Adolfsgatan 25",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Gustav Adolfsgatan 25",
-      "geo": {
-        "lat": 63.5239627,
-        "lng": 22.5339941,
-        "match": "address",
-        "gazetteerName": "gustav adolfsgatan 25",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Juthasvägen 3",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Juthasvägen 3",
-      "description": "Lillqvists hus.",
-      "geo": {
-        "lat": 63.5220156,
-        "lng": 22.523206,
-        "match": "address",
-        "gazetteerName": "juthasvägen 3",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Juthasvägen 8",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Juthasvägen 8",
-      "description": "Wilhelm och Anni Marklunds hus vid Ruddammen, byggt 1956."
-    },
-    {
-      "name": "Juthasvägen 11",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Juthasvägen 11",
-      "description": "Ida och Hannes Liljeströms hus."
-    },
-    {
-      "name": "Juthasvägen 17",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Juthasvägen 17",
-      "description": "Barrners gård."
-    },
-    {
-      "name": "Jöns Drakes väg 3",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Jöns Drakes väg 3",
-      "description": "Sandra och Verner Blomströms hus."
-    },
-    {
-      "name": "Karleborgsgatan 6",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Karleborgsgatan 6",
-      "geo": {
-        "lat": 63.52082290000001,
-        "lng": 22.5342941,
-        "match": "address",
-        "gazetteerName": "karleborgsgatan 6",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Karleborgsgatan 9",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Karleborgsgatan 9",
-      "description": "Lillstugan vid Skeppars."
-    },
-    {
-      "name": "Karleborgsgatan 26",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Karleborgsgatan 26",
-      "geo": {
-        "lat": 63.5239329,
-        "lng": 22.5358161,
-        "match": "address",
-        "gazetteerName": "karleborgsgatan 26",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Kyrkogatan 12",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Kyrkogatan 12",
-      "geo": {
-        "lat": 63.5238519,
-        "lng": 22.5278865,
-        "match": "address",
-        "gazetteerName": "kyrkogatan 12",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Seminariegatan 1",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Seminariegatan 1",
-      "description": "Rika och Hanna Forsbackas hus.",
-      "geo": {
-        "lat": 63.5230543,
-        "lng": 22.5237741,
-        "match": "address",
-        "gazetteerName": "seminariegatan 1",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Seminariegatan 13",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Seminariegatan 13",
-      "geo": {
-        "lat": 63.52503599999999,
-        "lng": 22.5245136,
-        "match": "address",
-        "gazetteerName": "seminariegatan 13",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Seminariegatan 14",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Seminariegatan 14",
-      "description": "Numera Peter Bergfeldts hus."
-    },
-    {
-      "name": "Seminariegatan 20",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Seminariegatan 20"
-    },
-    {
-      "name": "Seminariegatan 34",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Seminariegatan 34"
-    },
-    {
-      "name": "Sollefteågatan 13",
+      "name": "Haglunds bageri",
       "kind": "building",
       "alternateNames": [],
       "address": "Sollefteågatan 13",
-      "description": "Haglunds bageri med vindsrum; senare Dambergs damfrisering och TB service.",
-      "uses": [
-        {
-          "use": "bageri"
-        },
-        {
-          "use": "damfrisering"
-        }
-      ]
+      "description": "I hörnet av Gustav Adolfsgatan och Sollefteågatan."
     },
     {
-      "name": "Sollefteågatan 21",
+      "name": "Häggbloms gård",
       "kind": "building",
       "alternateNames": [],
-      "address": "Sollefteågatan 21",
-      "description": "Häggbloms gård i hörnet."
-    },
-    {
-      "name": "Lövhyddan",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52188617564486,
-        "lng": 22.52766972629034,
-        "match": "name",
-        "gazetteerName": "lövhyddan",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Gröna huset",
-      "kind": "building",
-      "alternateNames": [
-        "Grönhuset"
-      ],
-      "geo": {
-        "lat": 63.52289328655638,
-        "lng": 22.531447179848815,
-        "match": "name",
-        "gazetteerName": "gröna huset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Döbelns gränd",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5220775087621,
-        "lng": 22.525682630490916,
-        "match": "name",
-        "gazetteerName": "döbelns gränd",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
+      "address": "Sollefteågatan 21"
     },
     {
       "name": "Larshäll",
@@ -604,66 +371,17 @@
   ],
   "events": [
     {
-      "title": "Seminariet verkar i staden",
-      "date": {
-        "year": 1873,
-        "endYear": 1971,
-        "circa": false,
-        "text": "(1873–1971)"
-      },
-      "people": [],
-      "places": [
-        "Seminariet"
-      ]
-    },
-    {
-      "title": "Seminaristerna sjunger in våren vid Rummelbacken",
-      "date": {
-        "year": 1945,
-        "month": 5,
-        "day": 1,
-        "circa": false,
-        "text": "förstamajsången 1945"
-      },
-      "people": [],
-      "places": [
-        "Rummelbacken"
-      ]
-    },
-    {
-      "title": "Tuberkulos drabbar internatet Knarken",
-      "date": {
-        "year": 1900,
-        "circa": true,
-        "text": "I början av 1900-talet"
-      },
-      "people": [],
-      "places": [
-        "Knarken"
-      ]
-    },
-    {
-      "title": "Ture Nygård börjar vid seminariet",
-      "date": {
-        "year": 1950,
-        "endYear": 1955,
-        "circa": false,
-        "text": "1950–55"
-      },
-      "people": [
-        "Ture Nygård"
-      ],
-      "places": []
-    },
-    {
-      "title": "Rut Nygård flyttar till Nykarleby och blir kanslist",
+      "title": "Kommungården byggs högre",
       "date": {
         "year": 1951,
         "circa": false,
         "text": "inför höstterminen 1951"
       },
+      "description": "Eliel Eng lät bygga kommungården ett varv högre för att få plats med en liten lägenhet åt kanslisten Rut Nygård och seminaristen Ture Nygård.",
       "people": [
-        "Rut Nygård"
+        "Eliel Eng",
+        "Rut Nygård",
+        "Ture Nygård"
       ],
       "places": [
         "Kommungården"
@@ -671,9 +389,9 @@
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "När kanslisten Rut Nygård 1951 frågar var den utlovade lilla lägenheten finns i ritningarna till den nya kommungården, kliar sig kommunstyrelsens ordförande Eliel Eng i huvudet och säger att man lägger på ett varv tellblock till. Så blev kommungården högre – och en ung seminaristfamilj fick ett hem.",
-    "reason": "En lustig och sann anekdot med replik, tydliga personer och ett konkret resultat som syns i stadsbilden.",
+    "potential": "medium",
+    "pitch": "Kommunstyrelsens ordförande Eliel Eng har lovat den nya kanslisten en lägenhet, men när hon tittar på ritningarna finns ingen. Eng kliar sig i huvudet och bestämmer att kommungården ska byggas ett varv högre.",
+    "reason": "En kort och rolig anekdot med en tydlig poäng som förklarar ett hus som står kvar i dag.",
     "characters": [
       "Eliel Eng",
       "Rut Nygård",
@@ -683,7 +401,7 @@
       "Kommungården"
     ]
   },
-  "pageType": "story",
+  "pageType": "list",
   "relations": [
     {
       "person": "Maria Boman",
@@ -701,15 +419,8 @@
       "relation": "lived"
     },
     {
-      "person": "Monica Haga",
-      "place": "Älvbranten",
-      "relation": "lived",
-      "startYear": 1965,
-      "endYear": 1971
-    },
-    {
-      "person": "Eva Sundstén",
-      "place": "Älvbranten",
+      "person": "Reinhold Blomqvist",
+      "place": "Bankgatan 8",
       "relation": "lived"
     },
     {
@@ -718,34 +429,33 @@
       "relation": "lived"
     },
     {
-      "person": "Reinhold Blomqvist",
-      "place": "Bankgatan 8",
-      "relation": "lived"
-    },
-    {
-      "person": "Elna Lövgren",
-      "place": "Bankgatan 30",
-      "relation": "lived"
-    },
-    {
-      "person": "Frans Wikberg",
-      "place": "Bankgatan 31",
-      "relation": "lived"
-    },
-    {
-      "person": "Maria Wikberg",
-      "place": "Bankgatan 31",
+      "person": "Monica Haga",
+      "place": "Älvbranten",
       "relation": "lived"
     },
     {
       "person": "Ture Nygård",
       "place": "Kommungården",
-      "relation": "lived"
+      "relation": "lived",
+      "startYear": 1951
     },
     {
       "person": "Rut Nygård",
       "place": "Kommungården",
-      "relation": "lived"
+      "relation": "lived",
+      "startYear": 1951
+    },
+    {
+      "person": "Ture Nygård",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1950,
+      "endYear": 1955
+    },
+    {
+      "person": "Liisa Häggblom",
+      "place": "Häggbloms gård",
+      "relation": "owned"
     }
   ],
   "images": [
@@ -757,16 +467,8 @@
       "year": 1945
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:29.177Z"
-    }
-  ],
   "contentHash": "6a6c142316300d90ac524bcf4529ff623fc9f5dec29e107530cacdcce613687c",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:35.529Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

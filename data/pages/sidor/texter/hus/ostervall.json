@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/ostervall.html",
   "title": "Östervall",
-  "summary": "Åldringshemmet Östervall, byggt 1934 när landskommunen sålde Kuddnäs, och den ockragula fattiggården från 1909–10 intill som i folkmun blev dårhuset.",
+  "summary": "Bilder från vårdhemmet Östervall med föreståndaren Evi Gunnars och huset för de sinnessjuka i bakgrunden. Landskommunen köpte Kuddnäs 1900, byggde en fattiggård 1909–1910 som senare kallades dårhuset, och 1934 uppfördes det nya Östervall.",
   "topics": [
-    "åldringshem",
+    "vård",
     "fattigvård",
-    "vård"
+    "åldringshem",
+    "psykiatri"
   ],
   "people": [
     {
@@ -14,41 +15,6 @@
       "roles": [
         "föreståndare"
       ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "R. R. Eklund",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Anita Wikman",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
-    },
-    {
-      "name": "Sourander",
-      "alternateNames": [],
-      "roles": [
-        "läkare"
-      ]
     }
   ],
   "places": [
@@ -56,28 +22,29 @@
       "name": "Östervall",
       "kind": "building",
       "alternateNames": [],
-      "description": "Landskommunens åldringshem byggt 1934 när Kuddnäs blev museum; nu Yrkesträningsskolan.",
+      "description": "Åldringshem byggt 1934, senare tillbyggt för Yrkesträningsskolan.",
       "uses": [
         {
           "use": "åldringshem",
           "startYear": 1934
+        },
+        {
+          "use": "skola"
         }
       ]
     },
     {
       "name": "Dårhuset",
       "kind": "building",
-      "alternateNames": [
-        "Fattiggården"
-      ],
-      "description": "Ockragul träbyggnad norr om Kuddnäs, byggd 1909–10 som fattiggård.",
+      "alternateNames": [],
+      "description": "Ockragul träbyggnad norr om Kuddnäs, byggd 1909–1910 som kommunens fattiggård.",
       "uses": [
         {
-          "use": "fattiggård"
+          "use": "fattiggård",
+          "startYear": 1909
         },
         {
-          "use": "sinnessjukhus",
-          "startYear": 1934
+          "use": "sinnessjukhus"
         }
       ]
     },
@@ -85,11 +52,7 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "fattiggård"
-        }
-      ],
+      "description": "Köpt av landskommunen år 1900, såld till stiftelsen 1934.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -98,16 +61,6 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
-    },
-    {
-      "name": "Yrkesträningsskolan",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "skola"
-        }
-      ]
     }
   ],
   "events": [
@@ -118,40 +71,58 @@
         "circa": false,
         "text": "År 1900"
       },
+      "description": "Landskommunen köpte Kuddnäs år 1900 och började renovera gården.",
       "people": [],
       "places": [
         "Kuddnäs"
       ]
     },
     {
-      "title": "Lån för att bygga fattiggården",
+      "title": "Lån för fattiggården",
       "date": {
         "year": 1909,
         "month": 4,
         "circa": false,
         "text": "i april 1909"
       },
+      "description": "Landskommunen tog ett lån på 20 000 mark för att bygga kommunens fattiggård norr om Kuddnäs, senare kallad dårhuset.",
       "people": [],
       "places": [
         "Dårhuset"
       ]
     },
     {
-      "title": "Östervall byggs när Kuddnäs säljs",
+      "title": "Fattiggården byggs",
+      "date": {
+        "year": 1909,
+        "endYear": 1910,
+        "circa": false,
+        "text": "1909–1910"
+      },
+      "description": "Den ockragula fattiggården norr om Kuddnäs byggdes 1909–1910.",
+      "people": [],
+      "places": [
+        "Dårhuset",
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Kuddnäs säljs och nya Östervall byggs",
       "date": {
         "year": 1934,
         "circa": false,
         "text": "1934"
       },
+      "description": "Kuddnäs såldes till stiftelsen och det nya åldringshemmet Östervall byggdes.",
       "people": [],
       "places": [
-        "Östervall",
-        "Kuddnäs"
+        "Kuddnäs",
+        "Östervall"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Evi Gunnars",
@@ -163,27 +134,19 @@
     {
       "image": 1,
       "places": [
+        "Östervall",
         "Dårhuset"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Östervall",
-        "Yrkesträningsskolan"
+        "Östervall"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "1f85ccc8feee10ce2a2de6515a3b995848460fb57d5cf07ed1baf5dd319942f2",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:31:26.888Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

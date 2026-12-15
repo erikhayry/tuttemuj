@@ -1,10 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/stadsbrh.htm",
-  "title": "Stadsbrunnen och kyrkan 1963",
-  "summary": "Rafael Sjöbloms bild av stadsbrunnen och kyrkan, troligen 1963 när kyrkans målade dekorationer rengjordes och elvärme installerades.",
+  "title": "Stads- eller kyrkbrunnen och kyrkan, 1960-talet",
+  "summary": "Stadsbrunnen, även kallad kyrkbrunnen, framför kyrkan, troligen fotograferad 1963 av Rafael Sjöblom. Dateringen bygger på en barack vid kyrkan, som då renoverades invändigt och fick elvärme.",
   "topics": [
     "brunnar",
-    "kyrka"
+    "kyrka",
+    "renovering",
+    "1960-talet"
   ],
   "people": [
     {
@@ -20,20 +22,20 @@
       "roles": [
         "konservator"
       ]
-    },
-    {
-      "name": "Lars Pettersson",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
     }
   ],
   "places": [
     {
       "name": "Stadsbrunnen",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kyrkbrunnen"
+      ],
+      "uses": [
+        {
+          "use": "brunn"
+        }
+      ],
       "geo": {
         "lat": 63.52286476510718,
         "lng": 22.52744791504833,
@@ -46,7 +48,9 @@
     {
       "name": "Kyrkan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -59,12 +63,13 @@
   ],
   "events": [
     {
-      "title": "Kyrkans dekorationer rengörs och elvärme installeras",
+      "title": "Kyrkans dekorationer rengörs",
       "date": {
         "year": 1963,
         "circa": false,
         "text": "År 1963"
       },
+      "description": "Kyrkans målade dekorationer rengjordes under ledning av konservator Th. Lindquist, och samtidigt fick kyrkan elvärme och ny belysning.",
       "people": [
         "Th. Lindquist"
       ],
@@ -75,7 +80,15 @@
   ],
   "comicCandidate": null,
   "pageType": "photo",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Th. Lindquist",
+      "place": "Kyrkan",
+      "relation": "worked",
+      "startYear": 1963,
+      "endYear": 1963
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -85,16 +98,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "bb9ed77996a073edafbe1e6019a43894e8740ae5bab7040a71c3dd1e1a1af607",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:46:59.145Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

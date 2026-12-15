@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/bryggere.htm",
   "title": "Bryggeriet – The Brewery",
-  "summary": "Engelsk bildtext ur bildserien 1910-7 som pekar ut bryggeriet, den röda byggnaden, med vattenkvarnen i bakgrunden.",
+  "summary": "Engelskspråkig bildsida ur serie 1910-7 där bryggeriet syns som den röda byggnaden och vattenkvarnen i bakgrunden.",
   "topics": [
     "bryggeri",
-    "kvarn",
-    "fotografi"
+    "kvarn"
   ],
   "people": [],
   "places": [
@@ -13,7 +12,11 @@
       "name": "Bryggeriet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Den röda längan vid stranden.",
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ],
       "geo": {
         "lat": 63.52100957579514,
         "lng": 22.525061657401842,
@@ -24,9 +27,16 @@
       }
     },
     {
-      "name": "Vattenkvarnen",
+      "name": "Kvarnen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Vattenkvarnen"
+      ],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
     }
   ],
   "events": [],
@@ -38,20 +48,12 @@
       "image": 1,
       "places": [
         "Bryggeriet",
-        "Vattenkvarnen"
+        "Kvarnen"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T22:17:24.664Z"
-    }
-  ],
   "contentHash": "bc7377eb00cb1dfb584a514cf0d0a0e9a3948509a5f275456a544fc6c3b2ad8f",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:23:05.595Z"
+  "extractedAt": "2026-12-15T03:21:04.943Z"
 }

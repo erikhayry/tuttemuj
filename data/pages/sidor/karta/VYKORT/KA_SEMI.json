@@ -1,10 +1,8 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/VYKORT/KA_SEMI.HTM",
   "title": "Seminarieområdet",
-  "summary": "Kartutsnitt över seminarieområdet med internatet, direktorsbostaden, verkstadsbyggnaden med Normalskolan på vinden, huvudbyggnaden och kosthållet på var sin sida om Seminariegatan.",
+  "summary": "En bild över seminarieområdet, som delas av Seminariegatan. Bildtexten pekar ut internatet, direktorsbostaden, verkstadsbyggnaden med Normalskolan på vinden, huvudbyggnaden och kosthållet.",
   "topics": [
-    "karta",
-    "vykort",
     "seminariet",
     "skola"
   ],
@@ -75,7 +73,9 @@
     {
       "name": "Seminariets huvudbyggnad",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Huvudbyggnaden"
+      ]
     },
     {
       "name": "Seminariets kosthåll",
@@ -91,11 +91,26 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [
+        "normen"
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "map",
+  "pageType": "photo",
   "relations": [],
   "images": [
     {
@@ -111,16 +126,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-26T03:34:05.481Z"
-    }
-  ],
   "contentHash": "961dc124a973b45095ce81886e340b67197e205cb37cb9d65bf0e3f8304ce4b4",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:48:10.534Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

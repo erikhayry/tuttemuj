@@ -1,24 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/stadsbr2.htm",
   "title": "Kyrkogatan och stadsbrunnen",
-  "summary": "Bild av Kyrkogatan och stadsbrunnen sedd från Normalskoletomten, tidigast från slutet av 1930-talet, med stockar resta mot brunnen.",
+  "summary": "Kyrkogatan och stadsbrunnen sedda norrut från Normalskoletomten, tidigast i slutet av 1930-talet. I fonden syns gården med brutet tak som byggmästare Björklund byggde, och stockar står resta mot brunnen.",
   "topics": [
     "brunnar",
-    "fotografi"
+    "gatubild",
+    "1930-talet"
   ],
   "people": [
     {
-      "name": "Peter Gullback",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "K. A. Björklund",
+      "name": "Björklund",
       "alternateNames": [],
       "roles": [
         "byggmästare"
@@ -29,8 +20,11 @@
     {
       "name": "Stadsbrunnen",
       "kind": "landmark",
-      "alternateNames": [
-        "Kyrkbrunnen"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "brunn"
+        }
       ],
       "geo": {
         "lat": 63.52286476510718,
@@ -55,6 +49,19 @@
       }
     },
     {
+      "name": "Normalskoletomten",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Holmströmska gården",
       "kind": "building",
       "alternateNames": []
@@ -62,28 +69,18 @@
     {
       "name": "Sundsténs gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Anderséns gård"
+      ],
+      "description": "Gård med brutet tak, byggd i slutet av 1930-talet."
     }
   ],
-  "events": [
-    {
-      "title": "Fotografi av stadsbrunnen",
-      "date": {
-        "year": 1938,
-        "circa": true,
-        "text": "tidigast i slutet på 1930-talet"
-      },
-      "people": [],
-      "places": [
-        "Stadsbrunnen"
-      ]
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "photo",
   "relations": [
     {
-      "person": "K. A. Björklund",
+      "person": "Björklund",
       "place": "Sundsténs gård",
       "relation": "built"
     }
@@ -99,16 +96,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
-    }
-  ],
   "contentHash": "f762933765e148814707db37f06e42ebba03062aec07a801671467711fabc009",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:46:59.145Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

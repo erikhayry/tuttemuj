@@ -1,21 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/Kottkont.htm",
   "title": "Köttkontrollen",
-  "summary": "Köttkontrollen vid Jakobstadsvägen 7, byggd 1935–37, dit slaktarna förde djurkroppar för veterinärkontroll längs skenor under ett tempelliknande skärmtak – samma tak som liftare mot Jakobstad stod under. Verksamheten lades ned omkring 1973, och byggnaden har sedan varit förråd, tekniskt museum, älgslakteri och konstplats.",
+  "summary": "Köttkontrollen vid Jakobstadsvägen 7 byggdes 1935–37, och dit förde slaktarna djurkroppar för veterinärkontroll under ett tempelliknande skärmtak. Efter att kontrollen lades ner omkring 1973 blev huset förråd, verkstad, tekniskt museum och älgslakteri.",
   "topics": [
     "köttkontroll",
-    "slakt",
-    "museum",
-    "konst"
+    "byggnader",
+    "konst",
+    "museum"
   ],
   "people": [
     {
       "name": "N. von Hellens",
       "alternateNames": [],
       "roles": [
-        "kommunaldjurläkare"
+        "kommunaldjurläkare",
+        "köttkontrollör"
+      ]
+    },
+    {
+      "name": "Birger Blomström",
+      "alternateNames": [],
+      "roles": [
+        "trafikant"
       ],
-      "description": "Köttkontrollör från 1937."
+      "description": "Stadens förste snöplogsägare."
     },
     {
       "name": "Kurt Sund",
@@ -38,14 +46,6 @@
       "roles": []
     },
     {
-      "name": "Birger Blomström",
-      "alternateNames": [],
-      "roles": [
-        "trafikant"
-      ],
-      "description": "Stadens förste snöplogsägare."
-    },
-    {
       "name": "Elisabet Sund",
       "alternateNames": [],
       "roles": []
@@ -58,24 +58,17 @@
       ]
     },
     {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
       "name": "Bernhard Eng",
       "alternateNames": [],
       "roles": [
-        "kötthandlare"
+        "slaktare"
       ]
     },
     {
       "name": "Ernst Eng",
       "alternateNames": [],
       "roles": [
-        "kötthandlare"
+        "slaktare"
       ]
     },
     {
@@ -83,20 +76,6 @@
       "alternateNames": [],
       "roles": [
         "slaktare"
-      ]
-    },
-    {
-      "name": "Krisztián Kristóf",
-      "alternateNames": [],
-      "roles": [
-        "konstnär"
-      ]
-    },
-    {
-      "name": "Tamás Kaszás",
-      "alternateNames": [],
-      "roles": [
-        "konstnär"
       ]
     },
     {
@@ -141,6 +120,11 @@
       "roles": [
         "fotograf"
       ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -149,11 +133,12 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Jakobstadsvägen 7",
-      "description": "Köttbesiktning 1937–ca 1973, med skärmtak mot Jakobstadsvägen; senare förråd, verkstad och tekniskt museum.",
+      "description": "Byggnad med skärmtak mot Jakobstadsvägen, byggd 1935–37.",
       "uses": [
         {
-          "use": "köttkontrollstation",
-          "startYear": 1937
+          "use": "köttkontroll",
+          "startYear": 1937,
+          "endYear": 1973
         },
         {
           "use": "förråd"
@@ -178,26 +163,6 @@
       }
     },
     {
-      "name": "Norra tullgården",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby museum",
-      "kind": "building",
-      "alternateNames": [
-        "Museet"
-      ],
-      "geo": {
-        "lat": 63.5272847,
-        "lng": 22.5333886,
-        "match": "name",
-        "gazetteerName": "tullhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Jakobstadsvägen",
       "kind": "street",
       "alternateNames": [],
@@ -211,6 +176,52 @@
       }
     },
     {
+      "name": "Norra tullgården",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Museet",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby museum"
+      ],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Smedsbacka",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Elof Ohls gård",
       "kind": "building",
       "alternateNames": []
@@ -221,90 +232,69 @@
       "alternateNames": []
     },
     {
-      "name": "Adventskapellet",
+      "name": "Adventkapellet",
       "kind": "building",
       "alternateNames": []
     },
     {
-      "name": "Nesslers tryckeri",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "K. J. Pensars bensinmack",
-      "kind": "building",
+      "name": "Kyrktomten",
+      "kind": "landmark",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Förslag om köttkontroll i staden",
-      "date": {
-        "year": 1914,
-        "month": 2,
-        "circa": false,
-        "text": "27.02.1914"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Köttkontrollen börjar byggas",
+      "title": "Köttkontrollen byggs",
       "date": {
         "year": 1935,
+        "endYear": 1937,
         "circa": false,
-        "text": "1935"
+        "text": "började byggas 1935 och färdigställdes 1937"
       },
+      "description": "Köttkontrollen vid Jakobstadsvägen började byggas 1935 och stod klar 1937.",
       "people": [],
       "places": [
-        "Köttkontrollen"
+        "Köttkontrollen",
+        "Jakobstadsvägen"
       ]
     },
     {
-      "title": "Köttkontrollen färdigställs",
-      "date": {
-        "year": 1937,
-        "circa": false,
-        "text": "1937"
-      },
-      "people": [],
-      "places": [
-        "Köttkontrollen"
-      ]
-    },
-    {
-      "title": "N. von Hellens blir köttkontrollör",
+      "title": "Von Hellens blir köttkontrollör",
       "date": {
         "year": 1937,
         "month": 11,
-        "day": 19,
         "circa": false,
         "text": "19 november 1937"
       },
+      "description": "Kommunaldjurläkaren N. von Hellens förordnades 1937 till ordinarie köttkontrollör i Nykarleby.",
       "people": [
         "N. von Hellens"
       ],
-      "places": []
+      "places": [
+        "Köttkontrollen"
+      ]
     },
     {
-      "title": "Familjen Sund säljer Norra tullgården till museiföreningen",
+      "title": "Norra tullgården säljs till museiföreningen",
       "date": {
         "year": 1952,
         "circa": false,
         "text": "1952"
       },
+      "description": "Familjen Sund flyttade från Norra tullgården i december 1951 och sålde den 1952 till Nykarleby museiförening.",
       "people": [],
       "places": [
         "Norra tullgården"
       ]
     },
     {
-      "title": "Köttkontrollen läggs ned",
+      "title": "Köttkontrollen läggs ner",
       "date": {
         "year": 1973,
         "circa": true,
         "text": "troligen 1973"
       },
+      "description": "Köttkontrollen vid Jakobstadsvägen lades troligen ner 1973, och staden använde sedan huset som förråd och verkstad.",
       "people": [],
       "places": [
         "Köttkontrollen"
@@ -318,9 +308,11 @@
         "circa": false,
         "text": "i september 2014"
       },
+      "description": "I september 2014 återkom sjuttio gästkonstnärer för stadens största retrospektiva konstutställning, och ett konstverk sattes upp på köttkontrollens gavel.",
       "people": [],
       "places": [
-        "Köttkontrollen"
+        "Köttkontrollen",
+        "Kyrktomten"
       ]
     }
   ],
@@ -337,6 +329,28 @@
       "person": "Birger Blomström",
       "place": "Köttkontrollen",
       "relation": "lived"
+    },
+    {
+      "person": "Elof Ohls",
+      "place": "Elof Ohls gård",
+      "relation": "owned"
+    },
+    {
+      "person": "John Fors",
+      "place": "John Fors gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Kurt Sund",
+      "place": "Norra tullgården",
+      "relation": "lived",
+      "endYear": 1951
+    },
+    {
+      "person": "Bjarne Sund",
+      "place": "Norra tullgården",
+      "relation": "lived",
+      "endYear": 1951
     }
   ],
   "images": [
@@ -351,7 +365,7 @@
       "places": [
         "Köttkontrollen",
         "Jakobstadsvägen",
-        "Nykarleby museum"
+        "Museet"
       ]
     },
     {
@@ -378,21 +392,20 @@
       "places": [
         "Elof Ohls gård",
         "Köttkontrollen",
-        "Nykarleby museum",
-        "John Fors gård"
+        "Museet",
+        "John Fors gård",
+        "Adventkapellet"
+      ]
+    },
+    {
+      "image": 9,
+      "places": [
+        "Köttkontrollen"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T19:52:20.405Z"
-    }
-  ],
   "contentHash": "3bb8b70539df5f468b7118896c189ddf8e4e8e93e944f86ebe0d32a7320b6069",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:23:40.352Z"
+  "extractedAt": "2026-12-15T04:00:41.286Z"
 }

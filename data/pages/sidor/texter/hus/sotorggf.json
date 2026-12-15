@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/sotorggf.htm",
-  "title": "Södra Torggatan omkring sekelskiftet (färglagd)",
-  "summary": "Färglagd version av bilden av Södra Torggatan kring 1900 med detaljer att lägga märke till: gjutjärnsräcket, skyltarna, ölreklamen och berget som sprängdes bort 1900 och 1937.",
+  "title": "Södra Torggatan, nuvarande Sollefteågatan omkring sekelskiftet",
+  "summary": "Gårdarna längs Södra Torggatan, i dag Sollefteågatan, omkring år 1900 i en koloriserad version. Bildtexten pekar ut detaljer som gjutjärnsräcket, ölreklamen, olika trappor och berget som sprängdes bort från gatan år 1900 och 1937.",
   "topics": [
-    "gator",
+    "gatubild",
     "handel",
-    "fotografi"
+    "sekelskiftet",
+    "kolorering"
   ],
   "people": [
     {
@@ -38,9 +39,7 @@
     {
       "name": "R. R. Eklund",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     },
     {
       "name": "L. L. Lybeck",
@@ -60,32 +59,6 @@
       "roles": []
     },
     {
-      "name": "Petter August Lybeck",
-      "alternateNames": [],
-      "roles": [
-        "konsul"
-      ]
-    },
-    {
-      "name": "Holger Haglund",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Leif Sjöholm",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "historiker"
-      ]
-    },
-    {
       "name": "Peter Gullback",
       "alternateNames": [],
       "roles": []
@@ -93,27 +66,44 @@
   ],
   "places": [
     {
-      "name": "Nylundska gården",
+      "name": "Sollefteågatan",
+      "kind": "street",
+      "alternateNames": [
+        "Södra Torggatan"
+      ],
+      "geo": {
+        "lat": 63.52178359999999,
+        "lng": 22.5301266,
+        "match": "name",
+        "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Carl Nylunds gård",
       "kind": "building",
       "alternateNames": [
-        "Carl Nylunds gård",
         "Gård nr 19"
       ],
       "uses": [
         {
           "use": "handelsbod"
+        },
+        {
+          "use": "sprithandel"
+        },
+        {
+          "use": "kruthandel"
         }
       ]
     },
     {
-      "name": "Laquists gård",
+      "name": "Hedströms gård",
       "kind": "building",
       "alternateNames": [
-        "Hedströms gård",
-        "Joupers gård",
         "Gård nr 18"
-      ],
-      "description": "Bryggmästare C. Hj. Laquist drev kafé; John Jouper ägde från 1942."
+      ]
     },
     {
       "name": "R. R. Eklunds hemgård",
@@ -121,26 +111,12 @@
       "alternateNames": []
     },
     {
-      "name": "Kisors gård",
+      "name": "Kisorska gården",
       "kind": "building",
       "alternateNames": [
         "Gård nr 17",
-        "Lybecks gård"
-      ],
-      "description": "Stadens första Alko öppnade här 1932."
-    },
-    {
-      "name": "Lövhyddan",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52188617564486,
-        "lng": 22.52766972629034,
-        "match": "name",
-        "gazetteerName": "lövhyddan",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+        "Kisors gård"
+      ]
     },
     {
       "name": "Rådhuset",
@@ -154,44 +130,17 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Sollefteågatan",
-      "kind": "street",
-      "alternateNames": [
-        "Södra Torggatan",
-        "S. Torggatan"
-      ],
-      "geo": {
-        "lat": 63.52178359999999,
-        "lng": 22.5301266,
-        "match": "name",
-        "gazetteerName": "sollefteågatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [
     {
-      "title": "Berget på gatan sprängs bort",
+      "title": "Berget sprängs bort",
       "date": {
         "year": 1900,
         "circa": false,
         "text": "år 1900"
       },
-      "people": [],
-      "places": [
-        "Sollefteågatan"
-      ]
-    },
-    {
-      "title": "Resten av berget sprängs",
-      "date": {
-        "year": 1937,
-        "circa": false,
-        "text": "1937"
-      },
+      "description": "Berget som stack ut i Södra Torggatan sprängdes bort år 1900, och resterna sprängdes 1937.",
       "people": [],
       "places": [
         "Sollefteågatan"
@@ -203,44 +152,39 @@
   "relations": [
     {
       "person": "Carl Nylund",
-      "place": "Nylundska gården",
+      "place": "Carl Nylunds gård",
       "relation": "owned"
     },
     {
       "person": "G. M. Hedström",
-      "place": "Laquists gård",
+      "place": "Hedströms gård",
       "relation": "owned"
     },
     {
       "person": "C. Hj. Laquist",
-      "place": "Laquists gård",
+      "place": "Hedströms gård",
       "relation": "owned",
       "startYear": 1920
     },
     {
       "person": "John Jouper",
-      "place": "Laquists gård",
+      "place": "Hedströms gård",
       "relation": "owned",
       "startYear": 1942
     },
     {
-      "person": "R. R. Eklund",
-      "place": "R. R. Eklunds hemgård",
-      "relation": "lived"
-    },
-    {
       "person": "L. L. Lybeck",
-      "place": "Kisors gård",
+      "place": "Kisorska gården",
       "relation": "owned"
     },
     {
       "person": "Axel Kisor",
-      "place": "Kisors gård",
+      "place": "Kisorska gården",
       "relation": "owned"
     },
     {
       "person": "Rickard Kisor",
-      "place": "Kisors gård",
+      "place": "Kisorska gården",
       "relation": "owned"
     }
   ],
@@ -248,25 +192,18 @@
     {
       "image": 1,
       "places": [
-        "Nylundska gården",
-        "Laquists gård",
+        "Sollefteågatan",
+        "Carl Nylunds gård",
+        "Hedströms gård",
         "R. R. Eklunds hemgård",
-        "Kisors gård",
-        "Rådhuset",
-        "Sollefteågatan"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
+        "Kisorska gården",
+        "Rådhuset"
+      ],
+      "year": 1900
     }
   ],
   "contentHash": "f1cf6b7898aa464e354ebf5f4f0d9851c1404c2ca32518ec8ad0044c1c51e0cf",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:46:59.145Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

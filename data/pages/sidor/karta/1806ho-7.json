@@ -1,25 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1806ho-7.htm",
-  "title": "Kyrkan, Scholan och den gamla Storbron – detalj ur Holms karta 1806",
-  "summary": "Ett unikt utsnitt av Holms karta från 1806 där flera byggnader står kvar än i dag: kyrkan, klockstapeln, Södra tullhuset (Döbelns hus), Scholan och Reckhardtska-Heikelska-Kivinenska gården. Kartan visar också den gamla Storbron som ryssarna brände midsommaren 1808.",
+  "title": "Kyrkan, \"Scholan\" och den gamla Storbron. Detalj ur Holms karta 1806",
+  "summary": "Utsnitt av Holms stadskarta från 1806 där flera byggnader står kvar än i dag: kyrkan från 1708, klockstapeln från 1702, Döbelns hus och Scholan från 1729. Den gamla Storbron, som ryssarna brände midsommaren 1808, hade bara en kista.",
   "topics": [
+    "kartor",
     "kyrka",
     "skola",
     "broar",
-    "1808–09 års krig",
-    "stadsplan"
+    "1808–09 års krig"
   ],
   "people": [
-    {
-      "name": "Abrah. H. Holm",
-      "alternateNames": [
-        "Abraham H. Holm",
-        "Holm"
-      ],
-      "roles": [
-        "lantmätare"
-      ]
-    },
     {
       "name": "Lars Pettersson",
       "alternateNames": [],
@@ -44,12 +34,10 @@
   ],
   "places": [
     {
-      "name": "Nykarleby kyrka",
+      "name": "Kyrkan",
       "kind": "building",
-      "alternateNames": [
-        "Kyrkan"
-      ],
-      "description": "Från 1708, muromgärdad med stigluckor.",
+      "alternateNames": [],
+      "description": "Muromgärdad, med stigluckor i muren.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -63,7 +51,6 @@
       "name": "Klockstapeln",
       "kind": "building",
       "alternateNames": [],
-      "description": "Från 1702.",
       "geo": {
         "lat": 63.5228438,
         "lng": 22.527364,
@@ -74,10 +61,15 @@
       }
     },
     {
-      "name": "Södra tullhuset",
+      "name": "Döbelns hus",
       "kind": "building",
       "alternateNames": [
-        "Döbelns hus"
+        "Södra tullhuset"
+      ],
+      "uses": [
+        {
+          "use": "tullhus"
+        }
       ],
       "geo": {
         "lat": 63.5221167,
@@ -91,30 +83,28 @@
     {
       "name": "Scholan",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Från 1729."
+      "alternateNames": [
+        "Trivialskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.521920603003906,
+        "lng": 22.52700863939408,
+        "match": "name",
+        "gazetteerName": "trivialskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Reckhardtska-Heikelska-Kivinenska gården",
       "kind": "building",
       "alternateNames": [],
-      "description": "Fanns i början på 1780-talet."
-    },
-    {
-      "name": "Gamla Storbron",
-      "kind": "landmark",
-      "alternateNames": [
-        "Storbron"
-      ],
-      "description": "Hade endast en kista med en utbyggnad.",
-      "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
-        "match": "name",
-        "gazetteerName": "storbron",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
+      "description": "Fanns i början av 1780-talet."
     },
     {
       "name": "Skolgatan",
@@ -143,7 +133,6 @@
       "name": "Mellangatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Från öster om tomt 51 fram till Östra gatan.",
       "geo": {
         "lat": 63.5256472,
         "lng": 22.5228374,
@@ -159,34 +148,46 @@
       "alternateNames": []
     },
     {
-      "name": "Vägen till prästgården",
-      "kind": "street",
-      "alternateNames": []
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Gamla Storbron"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
-    {
-      "title": "Klockstapeln byggs",
-      "date": {
-        "year": 1702,
-        "circa": false,
-        "text": "1702"
-      },
-      "people": [],
-      "places": [
-        "Klockstapeln"
-      ]
-    },
     {
       "title": "Kyrkan byggs",
       "date": {
         "year": 1708,
         "circa": false,
-        "text": "1708"
+        "text": "Kyrkan (1708)"
       },
+      "description": "Nykarleby kyrka är från 1708.",
       "people": [],
       "places": [
-        "Nykarleby kyrka"
+        "Kyrkan"
+      ]
+    },
+    {
+      "title": "Klockstapeln byggs",
+      "date": {
+        "year": 1702,
+        "circa": false,
+        "text": "klockstapeln (1702)"
+      },
+      "description": "Klockstapeln vid Nykarleby kyrka är från 1702.",
+      "people": [],
+      "places": [
+        "Klockstapeln"
       ]
     },
     {
@@ -194,8 +195,9 @@
       "date": {
         "year": 1729,
         "circa": false,
-        "text": "1729"
+        "text": "\"Scholan\" (1729)"
       },
+      "description": "Skolhuset Scholan i Nykarleby är från 1729.",
       "people": [],
       "places": [
         "Scholan"
@@ -205,26 +207,14 @@
       "title": "Ryssarna bränner Storbron",
       "date": {
         "year": 1808,
-        "month": 6,
         "circa": false,
         "text": "midsommaren 1808"
       },
+      "description": "Ryssarna brände den gamla Storbron över älven i Nykarleby midsommaren 1808.",
       "people": [],
       "places": [
-        "Gamla Storbron"
+        "Storbron"
       ]
-    },
-    {
-      "title": "Holms stadskarta",
-      "date": {
-        "year": 1806,
-        "circa": false,
-        "text": "1806"
-      },
-      "people": [
-        "Abrah. H. Holm"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
@@ -234,30 +224,18 @@
     {
       "image": 1,
       "places": [
-        "Nykarleby kyrka",
+        "Kyrkan",
         "Klockstapeln",
-        "Södra tullhuset",
+        "Döbelns hus",
         "Scholan",
-        "Reckhardtska-Heikelska-Kivinenska gården",
-        "Gamla Storbron",
-        "Skolgatan",
-        "Rådhusgatan",
-        "Kyrktorget",
-        "Mellangatan",
-        "Östra gatan"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T07:07:54.610Z"
+        "Storbron",
+        "Kyrktorget"
+      ],
+      "year": 1806
     }
   ],
   "contentHash": "41a2a4c37c13b5cd3ef72b4e0173747f620c3cebf4b0810527af3be125369883",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-14T23:19:35.071Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

@@ -1,58 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/samskob2.htm",
   "title": "Samskoletomten mars 1975",
-  "summary": "Fotografi från mars 1975 av samskolans gård med vaktmästarbostaden, där scouterna hade lokal, som revs omkring 1982 när Bröderna Sjöholm byggde nytt.",
+  "summary": "Samskoletomten vid Topeliusesplanaden 12 fotograferad inifrån gården i mars 1975. Vaktmästarbostaden, där scouterna hade lokal, revs omkring 1982 när Bröderna Sjöholm byggde nytt på tomten.",
   "topics": [
     "skola",
+    "scouter",
     "rivna hus"
   ],
   "people": [
     {
-      "name": "Lars Pensar",
+      "name": "Holger Haglund",
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ]
-    },
-    {
-      "name": "Holger Haglund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Elisabet Sund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Mirjam Tuominen",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Tuva Korsström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Åhman",
-      "alternateNames": [],
-      "roles": [
-        "författare"
       ]
     }
   ],
   "places": [
     {
-      "name": "Samskolan",
-      "kind": "building",
+      "name": "Samskoletomten",
+      "kind": "other",
       "alternateNames": [
-        "Nykarleby samskola",
-        "Häggbloms hus",
-        "Tomt 47"
+        "Samskolan"
       ],
       "address": "Topeliusesplanaden 12",
-      "description": "Vid korsningen med Borgaregatan; byggd 1859, samskola 1920–70, riven 1983.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.523466,
         "lng": 22.5307663,
@@ -63,29 +39,27 @@
       }
     },
     {
-      "name": "Samskolans vaktmästarbostad",
+      "name": "Vaktmästarbostaden vid Samskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Riven omkring 1982.",
       "uses": [
-        {
-          "use": "vaktmästarbostad"
-        },
         {
           "use": "scoutlokal"
         }
       ]
     },
     {
-      "name": "Sarlinska gården",
-      "kind": "building",
+      "name": "Topeliusesplanaden",
+      "kind": "street",
       "alternateNames": [],
       "geo": {
-        "lat": 63.52394092740199,
-        "lng": 22.529852667959084,
+        "lat": 63.523653,
+        "lng": 22.531456,
         "match": "name",
-        "gazetteerName": "sarlinska gården",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
@@ -100,6 +74,20 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Sarlinska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Renoverad 2001–2002.",
+      "geo": {
+        "lat": 63.52394092740199,
+        "lng": 22.529852667959084,
+        "match": "name",
+        "gazetteerName": "sarlinska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -110,20 +98,12 @@
         "circa": true,
         "text": "omkring 1982"
       },
+      "description": "Vaktmästarbostaden på Samskoletomten vid Topeliusesplanaden revs omkring 1982 när Bröderna Sjöholm byggde nytt.",
       "people": [],
       "places": [
-        "Samskolans vaktmästarbostad"
+        "Vaktmästarbostaden vid Samskolan",
+        "Samskoletomten"
       ]
-    },
-    {
-      "title": "Knivdåd",
-      "date": {
-        "year": 1874,
-        "circa": false,
-        "text": "1874"
-      },
-      "people": [],
-      "places": []
     },
     {
       "title": "Sarlinska gården renoveras",
@@ -133,6 +113,7 @@
         "circa": false,
         "text": "2001–2002"
       },
+      "description": "Sarlinska gården vid Borgaregatan renoverades 2001–2002.",
       "people": [],
       "places": [
         "Sarlinska gården"
@@ -146,29 +127,22 @@
     {
       "image": 1,
       "places": [
-        "Samskolans vaktmästarbostad",
-        "Sarlinska gården",
-        "Borgaregatan"
+        "Samskoletomten",
+        "Vaktmästarbostaden vid Samskolan",
+        "Sarlinska gården"
       ],
       "year": 1975
     },
     {
       "image": 2,
       "places": [
+        "Samskoletomten",
         "Borgaregatan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "21b2c0bea0febab7dfcb3e1e360a3380da5d4cbf39f637d5daf6816f7d867220",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

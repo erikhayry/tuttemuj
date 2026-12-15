@@ -1,44 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/salem.htm",
   "title": "Salem ca 1975",
-  "summary": "Pingstförsamlingens bönehus Salem på Gustav Adolfsgatan 19 från 1930-talet och den nya Pingstkyrkan som invigdes första advent 1976, byggd delvis på talko.",
+  "summary": "Pingstförsamlingens bönehus Salem vid Gustav Adolfsgatan 19, byggt på 1930-talet, fotograferat omkring 1975. Den nya Pingstkyrkan invigdes första advent 1976, och bilderna visar även grannhusen och Salem på 1930–40-talet.",
   "topics": [
     "frikyrka",
-    "kyrka",
-    "talko"
+    "pingstförsamlingen",
+    "kyrkbygge"
   ],
   "people": [
-    {
-      "name": "Håkan Wenelius",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Per-Erik Villman",
-      "alternateNames": [],
-      "roles": []
-    },
     {
       "name": "Harry Holmberg",
       "alternateNames": [],
       "roles": [
         "pastor"
-      ]
-    },
-    {
-      "name": "Savolainen",
-      "alternateNames": [],
-      "roles": [
-        "arkitekt"
-      ]
-    },
-    {
-      "name": "Torvikoski",
-      "alternateNames": [],
-      "roles": [
-        "arkitekt"
       ]
     },
     {
@@ -54,8 +28,14 @@
     {
       "name": "Gunnar Villman",
       "alternateNames": [],
+      "roles": [],
+      "description": "Drev åkerirörelse."
+    },
+    {
+      "name": "Håkan Wenelius",
+      "alternateNames": [],
       "roles": [
-        "åkare"
+        "fotograf"
       ]
     },
     {
@@ -64,31 +44,6 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Iris Käld",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Viola Enström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Inger Luoma",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Hans Wikman",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Vilhelm Nyby",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
@@ -96,14 +51,18 @@
       "name": "Salem",
       "kind": "building",
       "alternateNames": [
-        "Pingstförsamlingens bönehus",
-        "Salemförsamlingens bönehus"
+        "Pingstkyrkan",
+        "Salems bönehus"
       ],
       "address": "Gustav Adolfsgatan 19",
-      "description": "Byggt på 1930-talet; ersatt av Pingstkyrkan 1976.",
+      "description": "Pingstförsamlingens bönehus från 1930-talet, ersatt av en ny Pingstkyrka 1976.",
       "uses": [
         {
           "use": "bönehus"
+        },
+        {
+          "use": "kyrka",
+          "startYear": 1976
         }
       ],
       "geo": {
@@ -116,61 +75,59 @@
       }
     },
     {
-      "name": "Pingstkyrkan",
-      "kind": "building",
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "kyrka",
-          "startYear": 1976
-        }
-      ]
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Venje Höglunds gård",
+      "name": "Höglunds gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Ny gård under uppförande 1974."
+    },
+    {
+      "name": "Villmans gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggd av Gunnar Villman på 1960-talet."
     }
   ],
   "events": [
     {
-      "title": "Salem byggs",
+      "title": "Bönehuset Salem byggs",
       "date": {
         "year": 1930,
         "endYear": 1939,
-        "circa": true,
+        "circa": false,
         "text": "på 1930-talet"
       },
+      "description": "Pingstförsamlingens bönehus Salem vid Gustav Adolfsgatan byggdes på 1930-talet.",
       "people": [],
       "places": [
         "Salem"
       ]
     },
     {
-      "title": "Venje Höglunds nya gård byggs",
-      "date": {
-        "year": 1974,
-        "month": 7,
-        "day": 29,
-        "circa": false,
-        "text": "den 29 juli 1974"
-      },
-      "people": [],
-      "places": []
-    },
-    {
       "title": "Pingstkyrkan invigs",
       "date": {
         "year": 1976,
-        "month": 11,
         "circa": false,
         "text": "första söndagen i advent år 1976"
       },
+      "description": "Pingstförsamlingens nya kyrka vid Gustav Adolfsgatan, ritad utifrån skisser av pastor Harry Holmberg och församlingsbröderna, invigdes första advent 1976.",
       "people": [
         "Harry Holmberg"
       ],
       "places": [
-        "Pingstkyrkan"
+        "Salem"
       ]
     }
   ],
@@ -179,13 +136,23 @@
   "relations": [
     {
       "person": "Venje Höglund",
-      "place": "Venje Höglunds gård",
+      "place": "Höglunds gård",
       "relation": "owned"
     },
     {
       "person": "Rolf Björkskog",
-      "place": "Venje Höglunds gård",
+      "place": "Höglunds gård",
       "relation": "owned"
+    },
+    {
+      "person": "Gunnar Villman",
+      "place": "Villmans gård",
+      "relation": "built"
+    },
+    {
+      "person": "Harry Holmberg",
+      "place": "Salem",
+      "relation": "worked"
     }
   ],
   "images": [
@@ -193,14 +160,16 @@
       "image": 1,
       "places": [
         "Salem",
-        "Venje Höglunds gård"
+        "Gustav Adolfsgatan",
+        "Höglunds gård",
+        "Villmans gård"
       ]
     },
     {
       "image": 2,
       "places": [
         "Salem",
-        "Venje Höglunds gård"
+        "Höglunds gård"
       ],
       "year": 1974
     },
@@ -211,16 +180,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T12:35:34.883Z"
-    }
-  ],
   "contentHash": "e642f86761a74ff910be338f96956a6a141fcfae75196c9eccc1453756e005e1",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T15:38:23.865Z"
+  "extractedAt": "2026-12-15T04:20:52.227Z"
 }

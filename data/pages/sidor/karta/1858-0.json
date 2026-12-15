@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1858-0.htm",
-  "title": "Stor Alörn och Lill Alörn 1858",
-  "summary": "Utdrag ur Fillmers geometriska karta från 1750-talet över Kyrkobys donerade hemman, som visar öarna Stor och Lill Alörn. Uppmätningen gjordes på order av Ephraim Otto Runeberg, skaldens farbror; kartan renoverades 1848, bestyrktes 1858 och kopierades 1898.",
+  "title": "1858 Stor Al Örn och Lill Al Örn",
+  "summary": "Karta över Stor Alörn och Lill Alörn, uppmätt 1753–58 av lantmätaren M. G. Fillmer på order av direktör Ephraim Otto Runeberg, skaldens farbror. Kartan renoverades 1848, bestyrktes 1858 och kopierades 1898.",
   "topics": [
-    "karta",
+    "kartor",
     "skärgård",
     "1700-talet",
-    "runeberg"
+    "lantmäteri"
   ],
   "people": [
     {
@@ -22,19 +22,17 @@
       "roles": [
         "direktör"
       ],
-      "description": "Skaldens farbror; uppmätningen gjordes på hans order."
+      "description": "Skaldens farbror."
     },
     {
       "name": "Jonas Pärikkö",
       "alternateNames": [],
-      "roles": [],
-      "description": "Bestyrkte kopian 1898."
+      "roles": []
     },
     {
       "name": "Dage Byggmästar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll kartan."
+      "roles": []
     }
   ],
   "places": [
@@ -49,8 +47,7 @@
       "name": "Lill Alörn",
       "kind": "island",
       "alternateNames": [
-        "Lill Al Örn",
-        "Lillalörn"
+        "Lill Al Örn"
       ],
       "geo": {
         "lat": 63.5748625,
@@ -60,34 +57,26 @@
         "gazetteerKind": "island",
         "source": "manual"
       }
-    },
-    {
-      "name": "Kyrkoby",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52242678353371,
-        "lng": 22.529290896854878,
-        "match": "name",
-        "gazetteerName": "kyrkoby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Fillmer mäter upp Kyrkobys donerade hemmans ägor",
+      "title": "Uppmätning av Alörarna",
       "date": {
         "year": 1753,
+        "endYear": 1758,
         "circa": false,
         "text": "År 1753, 54, 56, 57 och 1758"
       },
+      "description": "M. G. Fillmer mätte upp Stor och Lill Alörn åren 1753–1758 på order av Ephraim Otto Runeberg.",
       "people": [
         "M. G. Fillmer",
         "Ephraim Otto Runeberg"
       ],
-      "places": []
+      "places": [
+        "Stor Alörn",
+        "Lill Alörn"
+      ]
     },
     {
       "title": "Kartan renoveras",
@@ -96,23 +85,15 @@
         "circa": false,
         "text": "Renoverad 1848"
       },
+      "description": "Kartan över Stor och Lill Alörn renoverades 1848.",
       "people": [],
-      "places": []
+      "places": [
+        "Stor Alörn",
+        "Lill Alörn"
+      ]
     },
     {
-      "title": "Renovationen bestyrks av Överstyrelsen för lantmäteriet",
-      "date": {
-        "year": 1858,
-        "month": 9,
-        "day": 24,
-        "circa": false,
-        "text": "den 24 September 1858"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Kartan kopieras vid Vasa läns lantmäterikontor",
+      "title": "Kartan kopieras",
       "date": {
         "year": 1898,
         "month": 8,
@@ -120,10 +101,14 @@
         "circa": false,
         "text": "den 27. Augusti 1898"
       },
+      "description": "Wasa läns lantmäterikontor kopierade kartan över Alörarna den 27 augusti 1898.",
       "people": [
         "Jonas Pärikkö"
       ],
-      "places": []
+      "places": [
+        "Stor Alörn",
+        "Lill Alörn"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -138,16 +123,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "f788895323999fd744b96c3838139c75e841a9d6196daf292b6d30af43e32d2f",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

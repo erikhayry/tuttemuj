@@ -1,90 +1,69 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/00karta.htm",
   "title": "Stadsplan",
-  "summary": "Klickbar stadskarta över Nykarleby som leder vidare till sajtens artikelserier om enskilda platser och byggnader. Kartan kommer från Nordisk familjebok 1914 och visar även de kvarter som tillkom genom stadsplanen 1912.",
+  "summary": "Klickbar stadsplan över Nykarleby där varje objekt leder till en bildserie om platsen. Kartan illustrerade artikeln om Nykarleby i Nordisk familjebok 1914, och de oskrafferade kvarteren i norr och öster kom till med stadsplanen 1912.",
   "topics": [
-    "stadsplan",
-    "karta",
-    "stadsplanering"
+    "kartor",
+    "stadsplan"
   ],
   "people": [],
   "places": [
     {
-      "name": "Nykarleby museum",
-      "kind": "building",
+      "name": "Nykarleby",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5272847,
-        "lng": 22.5333886,
+        "lat": 63.5217598,
+        "lng": 22.5303558,
         "match": "name",
-        "gazetteerName": "tullhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Döbelns hus",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5221167,
-        "lng": 22.5260132,
-        "match": "name",
-        "gazetteerName": "södra tullhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Esplanaden",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5222646,
-        "lng": 22.5305322,
-        "match": "name",
-        "gazetteerName": "esplanaden",
-        "gazetteerKind": "district",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Ny stadsplan med nya kvarter i norr och öster",
+      "title": "Stadsplanen 1912",
       "date": {
         "year": 1912,
         "circa": false,
         "text": "stadsplanen 1912"
       },
+      "description": "Med stadsplanen 1912 tillkom nya kvarter i norra och östra Nykarleby.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     },
     {
-      "title": "Kartan publiceras i artikeln Nykarleby i Nordisk familjebok",
+      "title": "Kartan i Nordisk familjebok",
       "date": {
         "year": 1914,
         "circa": false,
         "text": "Nordisk familjebok 1914"
       },
+      "description": "En karta över Nykarleby illustrerade artikeln om staden i Nordisk familjebok 1914.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "map",
   "relations": [],
-  "images": [],
-  "enrichments": [
+  "images": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-24T20:18:34.541Z"
+      "image": 1,
+      "places": [
+        "Nykarleby"
+      ],
+      "year": 1914
     }
   ],
   "contentHash": "87fa99841b9a95dfc745dea2ac39643a1f2e233283473ebe1e221a1d269c0df7",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-14T22:45:59.250Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

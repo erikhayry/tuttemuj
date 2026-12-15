@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1900alve.htm",
-  "title": "Karta och profil över Nykarleby stadsfors 1900",
-  "summary": "Karta och profil från 1900 över stadsforsen i Nykarleby älv, ur stadens arkiv – ett underlag från tiden innan kraftverket byggdes.",
+  "title": "Karta och profil öfver Nykarleby stadsfors i Nykarleby älf 1900",
+  "summary": "Karta och profil över stadsforsen i Nykarleby älv från 1900, ur stadens arkiv. Kartan finns också i Leif Sjöholms bok om Nykarleby kraftverk 1926–2006.",
   "topics": [
+    "kartor",
     "älven",
-    "forsen",
-    "kraftverk",
-    "karta"
+    "kraftverk"
   ],
   "people": [
     {
@@ -14,16 +13,15 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ],
-      "description": "Tillhandahöll kartan; skrev Medströms i 80 år. Nykarleby Kraftverk 1926—2006."
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby stadsfors",
+      "name": "Stadsforsen",
       "kind": "waterbody",
       "alternateNames": [
-        "stadsforsen"
+        "Nykarleby stadsfors"
       ],
       "geo": {
         "lat": 63.518901957916576,
@@ -48,19 +46,32 @@
         "gazetteerKind": "waterbody",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1926,
+          "endYear": 2006
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Karta och profil över stadsforsen upprättas",
+      "title": "Karta över stadsforsen",
       "date": {
         "year": 1900,
         "circa": false,
         "text": "Upprättad år 1900"
       },
+      "description": "År 1900 upprättades en karta och profil över stadsforsen i Nykarleby älv.",
       "people": [],
       "places": [
-        "Nykarleby stadsfors"
+        "Stadsforsen"
       ]
     }
   ],
@@ -71,22 +82,13 @@
     {
       "image": 1,
       "places": [
-        "Nykarleby stadsfors",
-        "Nykarleby älv"
+        "Stadsforsen"
       ],
       "year": 1900
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T10:32:41.825Z"
-    }
-  ],
   "contentHash": "df2068772d21bce20195d17a806266bd493d7dcd960407a253f0f7111586f7c0",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:14:34.394Z"
+  "extractedAt": "2026-12-15T03:11:47.308Z"
 }

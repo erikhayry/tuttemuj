@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/andells.html",
   "title": "Tomt 86, känd som Andells",
-  "summary": "Ägarhistorien för Andells gård på Källbackgatan, från tomtauktionen 1860 och byggandet 1861 till dagens ägare. Skepparen Anders Andersson tog namnet Andell, och hans döttrar Astrid och Toini bodde kvar i gården till slutet av 1980-talet.",
+  "summary": "Andells gård på Källbackgatan bebyggdes 1861 av brandvakten Simon Lillqvist. Sjömannen Anders Andersson köpte den 1896, tog namnet Andell och byggde ut huset, och hans döttrar Astrid och Toini bodde kvar till slutet av 1980-talet.",
   "topics": [
-    "hus",
     "ägarlängd",
+    "sjöfart",
+    "bostadshus",
     "källbacken"
   ],
   "people": [
@@ -85,16 +86,6 @@
       "roles": []
     },
     {
-      "name": "Mia Danberg",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Wilhelm Andell",
       "alternateNames": [],
       "roles": []
@@ -108,7 +99,6 @@
         "Tomt 86"
       ],
       "address": "Källbackgatan",
-      "description": "Tomt 86.",
       "geo": {
         "lat": 63.52501299999999,
         "lng": 22.5386757,
@@ -145,14 +135,18 @@
       }
     },
     {
-      "name": "Widmans",
+      "name": "Widmans gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Widmans"
+      ]
     },
     {
-      "name": "Melchers",
+      "name": "Melchers gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Melchers"
+      ]
     }
   ],
   "events": [
@@ -165,6 +159,7 @@
         "circa": false,
         "text": "den 20 mars 1860"
       },
+      "description": "Sjömannen Joh. Nilsson Nyman ropade in tomt 86 vid Källbackgatan på auktion.",
       "people": [
         "Joh. Nilsson Nyman"
       ],
@@ -173,28 +168,15 @@
       ]
     },
     {
-      "title": "Tomten bebyggs",
+      "title": "Gården byggs",
       "date": {
         "year": 1861,
         "circa": false,
         "text": "1861"
       },
+      "description": "Brandvakten Simon Lillqvist bebyggde tomt 86 vid Källbackgatan.",
       "people": [
         "Simon Lillqvist"
-      ],
-      "places": [
-        "Andells gård"
-      ]
-    },
-    {
-      "title": "Anders Skrivars köper gården",
-      "date": {
-        "year": 1863,
-        "circa": false,
-        "text": "År 1863"
-      },
-      "people": [
-        "Anders Skrivars"
       ],
       "places": [
         "Andells gård"
@@ -207,52 +189,10 @@
         "circa": false,
         "text": "År 1896"
       },
+      "description": "Sjömannen och skepparen Anders Andersson köpte gården, tog namnet Andell och byggde till huset på längden.",
       "people": [
-        "Johan Björkman",
-        "Anders Andell"
-      ],
-      "places": [
-        "Andells gård"
-      ]
-    },
-    {
-      "title": "Fotografi av Andells gård",
-      "date": {
-        "year": 1952,
-        "circa": false,
-        "text": "1952"
-      },
-      "people": [],
-      "places": [
-        "Andells gård"
-      ]
-    },
-    {
-      "title": "Gården säljs till Rainer och Saga Willman",
-      "date": {
-        "year": 1989,
-        "circa": false,
-        "text": "1989"
-      },
-      "people": [
-        "Rainer Willman",
-        "Saga Willman"
-      ],
-      "places": [
-        "Andells gård"
-      ]
-    },
-    {
-      "title": "Gården säljs till Sandra och Daniel Neuman",
-      "date": {
-        "year": 2010,
-        "circa": false,
-        "text": "2010"
-      },
-      "people": [
-        "Henrik Brunell",
-        "Sandra Neuman",
-        "Daniel Neuman"
+        "Anders Andell",
+        "Johan Björkman"
       ],
       "places": [
         "Andells gård"
@@ -279,7 +219,8 @@
       "person": "Anders Skrivars",
       "place": "Andells gård",
       "relation": "owned",
-      "startYear": 1863
+      "startYear": 1863,
+      "endYear": 1896
     },
     {
       "person": "Johan Björkman",
@@ -293,11 +234,6 @@
       "place": "Andells gård",
       "relation": "owned",
       "startYear": 1896
-    },
-    {
-      "person": "Anders Andell",
-      "place": "Andells gård",
-      "relation": "built"
     },
     {
       "person": "Rainer Willman",
@@ -342,24 +278,16 @@
     {
       "image": 2,
       "places": [
+        "Andells gård",
         "Karleborgsgatan",
         "Källbackgatan",
-        "Andells gård",
-        "Widmans",
-        "Melchers"
+        "Widmans gård",
+        "Melchers gård"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
-    }
-  ],
   "contentHash": "d6c348b04bd67bc4f49e73a621e00a2a3efa17f8de8097886dbb82fb2f10f6e0",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:48:10.534Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }

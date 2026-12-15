@@ -1,37 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/brunshus1.htm",
-  "title": "Brunnshuset från väster",
-  "summary": "Bild av brunnshuset på Brunnsholmarna från väster, från 1880, med länk till brunnsholmens danshus.",
+  "title": "Brunnshuset",
+  "summary": "Brunnshuset på Brunnsholmen sett från väster 1880, med danshuset.",
   "topics": [
-    "brunnsort"
+    "brunnsholmarna",
+    "kurort",
+    "dans"
   ],
   "people": [],
   "places": [
     {
-      "name": "Brunnshuset på Brunnsholmarna",
+      "name": "Brunnshuset",
       "kind": "building",
-      "alternateNames": [
-        "Brunnshuset"
-      ]
+      "alternateNames": []
     },
     {
       "name": "Brunnsholmens danshus",
       "kind": "building",
-      "alternateNames": []
-    }
-  ],
-  "events": [
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "danshus"
+        }
+      ]
+    },
     {
-      "title": "Bild av brunnshuset",
-      "date": {
-        "year": 1880,
-        "circa": false,
-        "text": "1880"
-      },
-      "people": [],
-      "places": []
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [
+        "Brunnsholmen"
+      ],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "photo",
   "relations": [],
@@ -39,21 +48,14 @@
     {
       "image": 1,
       "places": [
-        "Brunnshuset på Brunnsholmarna",
+        "Brunnshuset",
         "Brunnsholmens danshus"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T10:58:22.127Z"
+      ],
+      "year": 1880
     }
   ],
   "contentHash": "9ee608c251ae854917ca063a7073b5d4fd5bc1eb1ad44cf307e21a2aa1766124",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T07:59:26.666Z"
+  "extractedAt": "2026-12-15T03:40:30.798Z"
 }
