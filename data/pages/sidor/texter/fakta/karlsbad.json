@@ -1,48 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/karlsbad.html",
-  "title": "Karlsbader salt från Stads- och Provincialapoteket",
-  "summary": "En påse Karlsbader salt från Stads- och Provincialapoteket i Nykarleby, hittad på en vind vid Seminariegatan. Påsen är från apotekarens tid 1880–1895.",
+  "title": "Karlsbader salt från Stads och Prov. Apotheket i Nykarleby",
+  "summary": "En påse för Karlsbader salt från Stads- och Provincialapoteket i Nykarleby, med apotekaren Klas Henrik Ekroos namn. Ekroos var apotekare 1880–1895, och påsen hittades på en vind vid Seminariegatan.",
   "topics": [
-    "apoteket",
-    "karlsbader salt",
-    "seminariegatan"
+    "apotek",
+    "medicin",
+    "fynd"
   ],
   "people": [
     {
       "name": "Klas Henrik Ekroos",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kl. Henr. Ekroos"
+      ],
       "roles": [
         "apotekare"
-      ],
-      "description": "Apotekare 1880–1895."
+      ]
     },
     {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll påsen."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "seminariegatan",
-      "kind": "street",
-      "alternateNames": [],
-      "description": "Påsen hittades på en vind här.",
-      "geo": {
-        "lat": 63.5261522,
-        "lng": 22.5248821,
-        "match": "name",
-        "gazetteerName": "seminariegatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "apoteket",
+      "name": "Stads- och Provincialapoteket Nykarleby",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Stads- och Provincialapoteket.",
+      "alternateNames": [
+        "Apoteket",
+        "Gamla apoteket"
+      ],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -51,12 +44,36 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Seminariegatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Klas Henrik Ekroos",
+      "place": "Stads- och Provincialapoteket Nykarleby",
+      "relation": "ran",
+      "startYear": 1880,
+      "endYear": 1895
+    }
+  ],
+  "images": [],
   "contentHash": "cd1c490cd3d9a2579fac85732396ac9161f44745ad9651dfc20769c74984b244",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

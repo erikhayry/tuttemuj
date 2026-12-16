@@ -1,18 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/heikelmsfv.htm",
-  "title": "Minnesruna över Mika Heikel 1969",
-  "summary": "Minnesruna i Svenska Folkskolans vänners kalender över Mika Heikel, född i Nykarleby 1884, som var lärare och föreståndare i Helsingfors och ledde Brages urklippsverk i fyrtio år. Han fick SFV:s folkbildningsmedalj 1965.",
+  "title": "Minnesruna över Mika Heikel i Svenska Folkskolans vänners kalender",
+  "summary": "Minnesruna över Mika Heikel, född i Nykarleby 1884 och utexaminerad från stadens seminarium 1905, som undervisade i Helsingfors folkskolor i 41 år. Hans andra livsverk var Brages urklippsverk med miljoner tidningsklipp, som han ledde från 1915.",
   "topics": [
-    "minnesruna",
-    "folkskola",
-    "urklippsverk",
-    "Helsingfors"
+    "skola",
+    "seminariet",
+    "arkiv",
+    "minnesruna"
   ],
   "people": [
     {
-      "name": "Teodor Mikael Heikel",
+      "name": "Mika Heikel",
       "alternateNames": [
-        "Mika Heikel"
+        "Teodor Mikael Heikel"
       ],
       "birthYear": 1884,
       "deathYear": 1969,
@@ -21,14 +21,51 @@
         "lärare",
         "föreståndare för Brages urklippsverk"
       ],
-      "description": "Född i Nykarleby 29 juni 1884. Död i Helsingfors 1 september 1969. Dimitterad som hospitant från Nykarleby folkskollärarseminarium 1905. Föreståndare för Kronohagens folkskola 1923–1944. Tilldelad SFV:s folkbildningsmedalj 1965."
+      "description": "Född i Nykarleby, lärare i Helsingfors och skapare av Brages urklippsverk."
+    },
+    {
+      "name": "Otto Andersson",
+      "alternateNames": [],
+      "roles": [
+        "professor"
+      ]
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Martin Ingo",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Nykarleby seminarium",
-      "kind": "building",
+      "name": "Nykarleby",
+      "kind": "village",
       "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby folkskollärarseminarium",
+      "kind": "building",
+      "alternateNames": [
+        "hemstadens folkskollärarseminarium"
+      ],
+      "uses": [
+        {
+          "use": "lärarseminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -37,51 +74,86 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kronohagens folkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Folkskola i Helsingfors.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Dimitterad som hospitant från Nykarleby folkskollärarseminarium",
+      "title": "Heikel dimitteras från seminariet",
       "date": {
         "year": 1905,
-        "circa": false
+        "circa": false,
+        "text": "1905"
       },
+      "description": "Mika Heikel tog examen som hospitant från Nykarleby folkskollärarseminarium 1905.",
       "people": [
-        "Teodor Mikael Heikel"
+        "Mika Heikel"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Nykarleby folkskollärarseminarium"
       ]
     },
     {
-      "title": "Blir föreståndare för Brages urklippsverk",
+      "title": "Heikel föreståndare för Brages urklippsverk",
       "date": {
         "year": 1915,
-        "circa": false
+        "endYear": 1955,
+        "circa": false,
+        "text": "1915 ... 1955"
       },
+      "description": "Mika Heikel ledde Brages urklippsverk 1915–1955 och byggde upp dess samling av tidningsklipp.",
       "people": [
-        "Teodor Mikael Heikel"
+        "Mika Heikel"
       ],
       "places": []
     },
     {
-      "title": "Avlider i Helsingfors",
+      "title": "Mika Heikel avlider",
       "date": {
         "year": 1969,
         "month": 9,
         "day": 1,
         "circa": false,
-        "text": "1 september 1969"
+        "text": "Den 1 september 1969"
       },
+      "description": "Folkskolföreståndaren Mika Heikel, född i Nykarleby, dog i Helsingfors den 1 september 1969.",
       "people": [
-        "Teodor Mikael Heikel"
+        "Mika Heikel"
       ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Mika Heikel",
+      "place": "Nykarleby",
+      "relation": "born",
+      "startYear": 1884,
+      "endYear": 1884
+    },
+    {
+      "person": "Mika Heikel",
+      "place": "Kronohagens folkskola",
+      "relation": "ran",
+      "startYear": 1923,
+      "endYear": 1944
+    }
+  ],
+  "images": [],
   "contentHash": "431b38f7ca07b30437d4017ed38ce404e98432d76125caf84705804e976cf0b8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

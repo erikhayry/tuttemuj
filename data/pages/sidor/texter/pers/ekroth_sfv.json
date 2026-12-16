@@ -1,63 +1,137 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/ekroth_sfv.html",
-  "title": "Minnesruna över Evert Ekroth 1965",
-  "summary": "Minnesruna i Svenska folkskolans vänners kalender över Evert Ekroth, född i Nykarleby, som var sekreterare i föreningen i över trettio år och införde allsången i Finland. Texten beskriver också hans arbete för folkbildning, sång och svenska minoritetsskolor.",
+  "title": "Minnesruna över Evert Ekroth (1965)",
+  "summary": "Minnesord över folkbildaren Evert Ekroth (1890–1964), född i Nykarleby, som var sekreterare i Svenska folkskolans vänner 1929–1960. Han byggde ut brevinstitutet och kalendern, värnade de svenska minoritetsskolorna och förde allsången till Finland 1938.",
   "topics": [
-    "allsång",
     "folkbildning",
+    "allsång",
     "minnesruna",
-    "sång"
+    "minoritetsskolor"
   ],
   "people": [
     {
       "name": "Evert Ekroth",
-      "alternateNames": [
-        "Karl Evert Ekroth"
-      ],
+      "alternateNames": [],
       "birthYear": 1890,
       "deathYear": 1964,
       "roles": [
         "folkbildningsman",
         "sekreterare",
-        "körledare"
+        "körledare",
+        "ordförande",
+        "kurator"
+      ]
+    },
+    {
+      "name": "Gabriella Ekroth",
+      "alternateNames": [
+        "Gabriella"
       ],
-      "description": "Född i Nykarleby 24 oktober 1890. Sekreterare i Svenska folkskolans vänner 1929–1960. Kurator för Vasa nation i elva år. Ordförande för Brage."
+      "roles": [],
+      "description": "Evert Ekroths hustru."
+    },
+    {
+      "name": "Petrus Nordmann",
+      "alternateNames": [],
+      "roles": [
+        "sekreterare"
+      ]
+    },
+    {
+      "name": "Rabbe Sandelin",
+      "alternateNames": [],
+      "roles": []
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Ramsö",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Ö i Ingå skärgård."
+    }
+  ],
   "events": [
     {
-      "title": "Inför allsången i Finland",
+      "title": "Evert Ekroth föds",
       "date": {
-        "year": 1938,
-        "circa": false
+        "year": 1890,
+        "month": 10,
+        "day": 24,
+        "circa": false,
+        "text": "den 24 oktober 1890"
       },
+      "description": "Evert Ekroth föddes i Nykarleby.",
+      "people": [
+        "Evert Ekroth"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Sekreterare i SFV",
+      "date": {
+        "year": 1929,
+        "endYear": 1960,
+        "circa": false,
+        "text": "från 1929 till 1960"
+      },
+      "description": "Evert Ekroth var sekreterare i Svenska folkskolans vänner.",
       "people": [
         "Evert Ekroth"
       ],
       "places": []
     },
     {
-      "title": "Finlandssvenska amerikakörens turné i USA",
+      "title": "Allsången införs",
+      "date": {
+        "year": 1938,
+        "circa": false,
+        "text": "år 1938"
+      },
+      "description": "Evert Ekroth införde allsången i Finland.",
+      "people": [
+        "Evert Ekroth"
+      ],
+      "places": []
+    },
+    {
+      "title": "Amerikakören i USA",
       "date": {
         "year": 1960,
         "circa": false,
         "text": "sommaren 1960"
       },
+      "description": "Den finlandssvenska amerikakörens turné i USA, som Evert Ekroth drev igenom, blev en succé.",
       "people": [
         "Evert Ekroth"
       ],
       "places": []
     },
     {
-      "title": "Avlider i Helsingfors",
+      "title": "Evert Ekroth dör",
       "date": {
         "year": 1964,
         "month": 11,
         "day": 15,
         "circa": false,
-        "text": "15 november 1964"
+        "text": "den 15 november 1964"
       },
+      "description": "Evert Ekroth dog i Helsingfors.",
       "people": [
         "Evert Ekroth"
       ],
@@ -65,8 +139,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Evert Ekroth",
+      "place": "Nykarleby",
+      "relation": "born"
+    }
+  ],
+  "images": [],
   "contentHash": "ecc88ee484ca556007d2f120f5f01f681f80474e53b14e578efeee31d3daa2c8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

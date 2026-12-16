@@ -1,25 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/stadsskylt.html",
-  "title": "Stadsgränsskylt, äldre modell",
-  "summary": "Äldre stadsgränsskyltar som räddades från stadens lager och nu finns på museet. De togs troligen ner vid kommunsammanslagningen 1975, när gränserna flyttades utåt.",
+  "title": "Stadsgränsskylt modell äldre",
+  "summary": "Gamla stadsgränsskyltar för Nykarleby räddades från stadens metallcontainer och finns nu vid museet. De togs troligen ned vid kommunsammanslagningen 1975, och en stolpe stod tidigare i ”biokröken” vid Karleborgsgatan–Kolonivägen.",
   "topics": [
-    "stadsgränsskylt",
-    "kommunsammanslagningen 1975",
-    "museet"
+    "skyltar",
+    "stadsgräns",
+    "kommunsammanslagningen 1975"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "biokröken",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Korsningen Karleborgsgatan–Kolonivägen, där kommungränsen gick förr."
-    },
-    {
-      "name": "nykarleby museum",
+      "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Där skyltarna förvaras nu.",
+      "alternateNames": [
+        "museet"
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -28,26 +31,74 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Biokröken",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Korsningen Karleborgsgatan–Kolonivägen, där kommungränsen gick."
+    },
+    {
+      "name": "Karleborgsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kolonivägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5191834,
+        "lng": 22.5378136,
+        "match": "name",
+        "gazetteerName": "kolonivägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kommunsammanslagningen",
+      "title": "Stadsgränsskyltarna tas ned",
       "date": {
         "year": 1975,
         "circa": false,
-        "text": "1975"
+        "text": "vid kommunsammanslagningen 1975"
       },
-      "description": "Gränserna flyttades utåt, och skyltarna togs troligen ner.",
+      "description": "Nykarlebys gamla stadsgränsskyltar togs troligen ned när kommungränserna flyttades utåt vid sammanslagningen.",
       "people": [],
       "places": [
-        "biokröken"
+        "Biokröken"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby museum"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Biokröken"
+      ]
+    }
+  ],
   "contentHash": "d0bd3d526f69918d3f0f86f20102b0fcff5b7200c53ecffedd29f5d7345356ee",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

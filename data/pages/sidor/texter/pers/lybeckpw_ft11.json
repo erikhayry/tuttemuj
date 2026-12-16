@@ -1,34 +1,96 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/lybeckpw_ft11.html",
   "title": "Minnesruna över Paul Werner Lybeck av J. N. Reuter 1911",
-  "summary": "Minnesord i Finsk Tidskrift över Paul Werner Lybeck, född i Nykarleby, som debuterade sent som författare 1907 och skrev om fornnordisk anda. Texten skildrar hans studenttid och jurist- och författarbana.",
+  "summary": "J. N. Reuters minnesord i Finsk Tidskrift 1911 över Paul Werner Lybeck från Nykarleby, som debuterade som författare först vid 46 års ålder och dog vid 50. Texten tecknar en skeptisk, trofast vän som skrev om österbottningar och fornsagor, bland annat skissen om Matts Mattsson på Dalabacka.",
   "topics": [
+    "litteratur",
     "minnesruna",
-    "författare",
-    "Finsk Tidskrift"
+    "familjen lybeck",
+    "folksägner",
+    "finsk tidskrift"
   ],
   "people": [
     {
       "name": "Paul Werner Lybeck",
       "alternateNames": [
         "Werner Lybeck",
-        "P. W. L."
+        "P. W. L.",
+        "Probus"
       ],
       "deathYear": 1911,
       "roles": [
+        "författare",
         "jurist",
-        "författare"
-      ]
+        "extra i senaten"
+      ],
+      "description": "Född i Nykarleby; student 1880, debuterade 1907 och dog vid 50 års ålder."
+    },
+    {
+      "name": "Johan Adolf Lybeck",
+      "alternateNames": [],
+      "deathYear": 1895,
+      "roles": [
+        "rådman"
+      ],
+      "description": "Far till Werner Lybeck; dog 88 år gammal."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Z. Topelius"
+      ],
+      "roles": [],
+      "description": "Svåger till Johan Adolf Lybeck."
+    },
+    {
+      "name": "Mikael Lybeck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Yngste brodern, skriftställare."
     },
     {
       "name": "J. N. Reuter",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "författare"
+      ]
+    },
+    {
+      "name": "R. F. v. Willebrand",
+      "alternateNames": [],
+      "roles": [
+        "utgivare av Finsk Tidskrift"
+      ]
+    },
+    {
+      "name": "Matts Mattsson Dalabacka",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Huvudperson i Werner Lybecks skiss, husbonde på Dalabacka hemman."
+    },
+    {
+      "name": "Magdalena Ljungarå",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gestalt i berättelsen En konsultation."
+    },
+    {
+      "name": "Einar Hedström",
+      "alternateNames": [],
+      "roles": [
+        "författare"
       ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Dalabacka",
+      "kind": "farm",
+      "alternateNames": [
+        "Dalabacka hemman"
+      ]
+    }
+  ],
   "events": [
     {
       "title": "Werner Lybeck blir student",
@@ -36,26 +98,63 @@
         "year": 1880,
         "circa": false
       },
+      "description": "Paul Werner Lybeck från Nykarleby blev student från Bööks lyceum i Helsingfors.",
       "people": [
         "Paul Werner Lybeck"
       ],
       "places": []
     },
     {
-      "title": "Lybeck debuterar litterärt i Finsk Tidskrift",
+      "title": "Debut i Finsk Tidskrift",
       "date": {
         "year": 1907,
-        "circa": false
+        "circa": false,
+        "text": "juli-augusti-häftet 1907"
       },
+      "description": "Werner Lybeck debuterade med berättelsen Liksom i fornsagan i Finsk Tidskrift.",
       "people": [
         "Paul Werner Lybeck"
       ],
       "places": []
+    },
+    {
+      "title": "Matts Mattsson Dalabacka",
+      "date": {
+        "year": 1907,
+        "circa": false
+      },
+      "description": "Werner Lybecks skiss om husbonden på Dalabacka hemman trycktes i Svenska Folkskolans Vänners kalender.",
+      "people": [
+        "Paul Werner Lybeck",
+        "Matts Mattsson Dalabacka"
+      ],
+      "places": [
+        "Dalabacka"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Den tioårige husbonden på Dalabacka hämnas sin fars död på en krog i Vilda västern och ådrar sig senare dödlig sjukdom när han räddar sin lillebror från att drunkna.",
+    "reason": "Fröet till en dramatisk saga om heder och offer, även om sidan bara återger det kort.",
+    "characters": [
+      "Matts Mattsson Dalabacka"
+    ],
+    "places": [
+      "Dalabacka"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Matts Mattsson Dalabacka",
+      "place": "Dalabacka",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "d14b8ffc348956ed5fd7428a8b99b9c0b559d4c897a84a6d28113df3c4fe501e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

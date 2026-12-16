@@ -1,40 +1,63 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hedstrrome_op.html",
-  "title": "Einar Hedström död 1951",
-  "summary": "Österbottniska Posten minns bankdirektör Einar Hedström, en av Nykarlebys sista genuina Nykarlebybor, som förvaltade Topeliushemmet på Kuddnäs och var mångårig huvudredaktör för tidningen. Han avled på villan i skärgården i augusti 1951.",
+  "title": "Minnesruna över Einar Hedström i Österbottniska Posten 1951",
+  "summary": "Minnesruna från 1951 över bankdirektören Einar Hedström, som dog på sin villa i skärgården. Han kände stadens historia som få, var huvudredaktör för Österbottniska Posten, ledde segelsällskapet Ägir och skötte Topeliushemmet på Kuddnäs.",
   "topics": [
-    "minnesruna",
-    "hembygd",
-    "Topelius",
     "segling",
-    "tidningar"
+    "journalistik",
+    "Topelius",
+    "lokalhistoria",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Einar Hedström",
-      "alternateNames": [],
+      "alternateNames": [
+        "Erk"
+      ],
       "deathYear": 1951,
       "roles": [
         "bankdirektör",
         "huvudredaktör",
-        "stadsfullmäktiges ordförande",
-        "kommodor"
+        "seglare",
+        "stadsfullmäktiges ordförande"
       ],
-      "description": "Direktör vid Helsingfors Aktiebanks kontor i Nykarleby från 1921. Medlem och ordförande i stadsfullmäktige. Verksam i Segelsällskapet Ägir i ungefär fyrtio år."
+      "description": "Nykarlebybo och lokalhistoriker, direktör vid Helsingfors Aktiebanks kontor i staden från 1921."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Helsingfors Aktiebanks kontor",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bankkontor i Nykarleby.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
+    },
+    {
       "name": "Brudholmarna",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Holmar i skärgården som Einar Hedström ägde några av."
+      "alternateNames": []
     },
     {
       "name": "Kuddnäs",
-      "kind": "district",
-      "alternateNames": [],
-      "description": "Topeliushemmet där Einar Hedström skötte om traditionen.",
+      "kind": "farm",
+      "alternateNames": [
+        "Topeliushemmet"
+      ],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -45,44 +68,67 @@
       }
     },
     {
+      "name": "gravgården ovan Ragnörforsen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Begravningsplats ovanför forsen."
+    },
+    {
       "name": "Ragnörforsen",
       "kind": "waterbody",
-      "alternateNames": [],
-      "description": "Gravgården ligger ovanför forsen, där Einar Hedström vilar."
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Blir direktör vid Helsingfors Aktiebanks kontor i Nykarleby",
+      "title": "Hedström blir bankdirektör i Nykarleby",
       "date": {
         "year": 1921,
-        "circa": false
-      },
-      "people": [
-        "Einar Hedström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Avlider på villan i skärgården",
-      "date": {
-        "year": 1951,
-        "month": 8,
-        "day": 5,
         "circa": false,
-        "text": "söndagen före notisen, enligt Österbottniska Posten"
+        "text": "Från år 1921"
       },
+      "description": "Einar Hedström blev 1921 direktör vid Helsingfors Aktiebanks kontor i Nykarleby.",
       "people": [
         "Einar Hedström"
       ],
       "places": [
-        "Brudholmarna"
+        "Helsingfors Aktiebanks kontor"
+      ]
+    },
+    {
+      "title": "Einar Hedström avlider",
+      "date": {
+        "year": 1951,
+        "circa": false,
+        "text": "I söndags"
+      },
+      "description": "Bankdirektör Einar Hedström dog 1951 på sin villa i Nykarleby skärgård och begravdes på gravgården ovan Ragnörforsen.",
+      "people": [
+        "Einar Hedström"
+      ],
+      "places": [
+        "gravgården ovan Ragnörforsen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Einar Hedström",
+      "place": "Helsingfors Aktiebanks kontor",
+      "relation": "ran",
+      "startYear": 1921
+    },
+    {
+      "person": "Einar Hedström",
+      "place": "Kuddnäs",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "af1e770de7166ce3313a6fb68656651fc766261ac92d91638328354fbe0c8fc8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

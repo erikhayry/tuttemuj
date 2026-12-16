@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/olosnr.htm",
   "title": "Rudolf Olson 1926–2015",
-  "summary": "Kort biografi över byggmästaren och ingenjören Rudolf Olson, född på Sigfrids i Soklot, som var kommuningenjör i Korsholm och flyttade tillbaka till Nykarleby efter pensioneringen.",
+  "summary": "Rudolf Olson föddes på Sigfrids i Socklot 1926 och blev byggmästare och ingenjör i Esbo, Grankulla och Korsholm. Efter pensioneringen flyttade han tillbaka till Nykarleby och sysslade med släktforskning.",
   "topics": [
-    "ingenjör",
-    "släktforskning",
-    "Soklot"
+    "biografi",
+    "byggnadsingenjör",
+    "släktforskning"
   ],
   "people": [
     {
@@ -17,8 +17,10 @@
       "deathYear": 2015,
       "roles": [
         "byggmästare",
+        "byggnadsingenjör",
         "kommuningenjör"
-      ]
+      ],
+      "description": "Kommunbyggmästare i Esbo, köpingsingenjör i Grankulla och kommuningenjör i Korsholm 1967–89."
     }
   ],
   "places": [
@@ -26,20 +28,37 @@
       "name": "Sigfrids",
       "kind": "farm",
       "alternateNames": [
-        "Sigfrids i Soklot"
+        "sigfrids i soklot"
       ],
-      "description": "Födelsehemmet i Soklot."
+      "description": "Gård i Socklot där Rudolf Olson föddes."
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [
+        "Soklot"
+      ],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Rudolf Olson föds på Sigfrids i Soklot",
+      "title": "Rudolf Olson föds",
       "date": {
         "year": 1926,
         "month": 2,
         "day": 17,
-        "circa": false
+        "circa": false,
+        "text": "17/2 1926"
       },
+      "description": "Rudolf Olson föddes på Sigfrids i Socklot i Nykarleby landskommun.",
       "people": [
         "Rudolf Olson"
       ],
@@ -49,8 +68,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Rudolf Olson",
+      "place": "Sigfrids",
+      "relation": "born"
+    }
+  ],
+  "images": [],
   "contentHash": "ae08939f7bc2a678121ee1fcadff3c9de22b15a24384b8f435218372fbc49d78",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

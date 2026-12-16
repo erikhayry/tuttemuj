@@ -1,31 +1,33 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/VB/VB_A/VBAS002S.HTM",
-  "title": "Seminariets huvudbyggnad 1903",
-  "summary": "Seminariets huvudbyggnad från 1903, med kosthållet bakom som revs och ersattes 1961–63. Sidan minns morgonsamlingar i mittdelen och en gran vid entrén som fälldes 2012.",
+  "title": "Seminariets huvudbyggnad",
+  "summary": "Vykort av seminariets huvudbyggnad, skickat till Viborg i juli 1903. Skribenten gick själv i skola i huset, där morgonsamlingen hölls i mittdelen; kosthållet i bakgrunden revs 1961–63 för en ny byggnad med slöjd- och gymnastiksalar.",
   "topics": [
     "seminariet",
-    "kosthållet",
-    "morgonsamling"
+    "skola",
+    "vykort"
   ],
   "people": [],
   "places": [
     {
-      "name": "Seminariet",
+      "name": "Seminariets huvudbyggnad",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Användes senare för högstadie- och gymnasieundervisning.",
+      "uses": [
+        {
+          "use": "seminarium"
+        },
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
-      "name": "Seminariets kosthåll",
+      "name": "Kosthållet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Seminariets kosthåll, rivet 1961–63.",
       "geo": {
         "lat": 63.526229379193424,
         "lng": 22.525960855692333,
@@ -34,27 +36,81 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Stora granen vid seminariet",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Granen vid entrén, fälld 2012."
+    },
+    {
+      "name": "V. E. Björkboms bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Kosthållet revs",
+      "title": "Kosthållet rivs och ny byggnad uppförs",
       "date": {
         "year": 1961,
         "endYear": 1963,
         "circa": false,
         "text": "1961–63"
       },
-      "description": "Kosthållet revs och ersattes av en byggnad med slöjdsalar och gymnastiksal.",
+      "description": "Seminariets kosthåll rivs och ersätts av en byggnad med slöjdsalar, gymnastiksal och lärarrum.",
       "people": [],
       "places": [
-        "Seminariets kosthåll"
+        "Kosthållet"
       ]
+    },
+    {
+      "title": "Stora granen fälls",
+      "date": {
+        "year": 2012,
+        "circa": false,
+        "text": "2012"
+      },
+      "description": "Den stora granen vid seminariets entré fälls.",
+      "people": [],
+      "places": [
+        "Stora granen vid seminariet"
+      ]
+    },
+    {
+      "title": "Vykortet skickas",
+      "date": {
+        "year": 1903,
+        "month": 7,
+        "day": 17,
+        "circa": false,
+        "text": "17 juli 1903"
+      },
+      "description": "Ett vykort av seminariets huvudbyggnad skickas från Nykarleby till Viborg.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminariets huvudbyggnad",
+        "Kosthållet",
+        "Stora granen vid seminariet"
+      ]
+    }
+  ],
   "contentHash": "f813b542766b5c4828ff792880fa9e0a5cd58f31ffecb52252aa5d64f3c385a2",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

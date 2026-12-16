@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/smedsssfv.htm",
-  "title": "Minnesruna över Selim Smeds i Svenska Folkskolans vänners kalender (1983)",
-  "summary": "Minnesruna över folkskolläraren Selim Smeds, född i Soklot, som dimitterades från Nykarleby seminarium 1932 och blev lärare, läroboksförfattare och förlagschef.",
+  "title": "Minnesruna över Selim Smeds",
+  "summary": "Minnesruna över folkskolläraren Selim Smeds, född 1906 i Socklot och död 1969 i Helsingfors. Han gick ut Nykarleby seminarium 1932, skrev läroböcker och ledde läroboksutgivningen inom folkskollärarnas förbund.",
   "topics": [
-    "minnesruna",
     "lärare",
     "läroböcker",
-    "Soklot"
+    "seminariet",
+    "minnesruna"
   ],
   "people": [
     {
@@ -18,22 +18,23 @@
       "deathYear": 1969,
       "roles": [
         "folkskollärare",
+        "redaktör",
         "förlagschef"
       ]
     }
   ],
   "places": [
     {
-      "name": "Soklot",
+      "name": "Socklot",
       "kind": "village",
       "alternateNames": [
-        "Socklot"
+        "Soklot"
       ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
@@ -42,7 +43,12 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -56,26 +62,30 @@
   ],
   "events": [
     {
-      "title": "Selim Smeds föds i Soklot",
+      "title": "Selim Smeds föds",
       "date": {
         "year": 1906,
         "month": 6,
         "day": 19,
-        "circa": false
+        "circa": false,
+        "text": "den 19 juni 1906"
       },
+      "description": "Folkskolläraren Selim Smeds föddes i Socklot i Nykarleby.",
       "people": [
         "Selim Smeds"
       ],
       "places": [
-        "Soklot"
+        "Socklot"
       ]
     },
     {
-      "title": "Smeds dimitteras från Nykarleby seminarium",
+      "title": "Dimission från seminariet",
       "date": {
         "year": 1932,
-        "circa": false
+        "circa": false,
+        "text": "1932"
       },
+      "description": "Selim Smeds dimitterades från Nykarleby seminarium.",
       "people": [
         "Selim Smeds"
       ],
@@ -84,13 +94,15 @@
       ]
     },
     {
-      "title": "Selim Smeds avlider",
+      "title": "Selim Smeds dör",
       "date": {
         "year": 1969,
         "month": 1,
         "day": 20,
-        "circa": false
+        "circa": false,
+        "text": "Den 20 januari 1969"
       },
+      "description": "Folkskolläraren Selim Smeds avled i Helsingfors, 62 år gammal.",
       "people": [
         "Selim Smeds"
       ],
@@ -98,8 +110,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Selim Smeds",
+      "place": "Socklot",
+      "relation": "born",
+      "startYear": 1906,
+      "endYear": 1906
+    }
+  ],
+  "images": [],
   "contentHash": "66618212b65382eace3085cbf542d4db017ca701b390981b8ddff321cfaa7616",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

@@ -1,35 +1,49 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/XXAX009S.HTM",
   "title": "Palettkort med Storbron och kyrkan",
-  "summary": "Ett palettformat kort från 1894 med Storbron och kyrkan i Nykarleby, med ett guldkantat och ovanligt format. Sidan berättar också om skomakaren Karl Johan Forsberg, som avled i staden samma år och enligt egen uppgift var en naturlig son till Bernadotte.",
+  "summary": "Ett palettformat kort med guldkant som visar Storbron och kyrkan, daterat 1894 och taget senast 1889. Sidan berättar också om sockenskomakaren Karl Johan Forsberg, som dog i Nykarleby 1894 och påstod sig vara son till Bernadotte.",
   "topics": [
+    "vykort",
     "storbron",
     "kyrkan",
-    "vykort",
-    "1894",
-    "sockenskomakare"
+    "originaler"
   ],
   "people": [
     {
       "name": "Karl Johan Forsberg",
-      "alternateNames": [
-        "sockenskomakare Forsberg"
-      ],
+      "alternateNames": [],
       "birthYear": 1812,
       "deathYear": 1894,
       "roles": [
         "sockenskomakare",
         "sjöman"
       ],
-      "description": "Originell personlighet i Nykarleby. Enligt egen uppgift naturlig son till Bernadotte, sedermera Karl XIV Johan."
+      "description": "Föddes på Karlbergs krigsakademi och sade sig vara naturlig son till marskalken Bernadotte; kom till Oravais 1835."
+    },
+    {
+      "name": "Bernadotte",
+      "alternateNames": [
+        "Karl XIV Johan"
+      ],
+      "roles": [
+        "marskalk",
+        "kung"
+      ]
+    },
+    {
+      "name": "P. W. Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev en version av Forsbergs levnadsöde."
     }
   ],
   "places": [
     {
-      "name": "storbron",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bron som syns på kortet tillsammans med kyrkan.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -40,12 +54,10 @@
       }
     },
     {
-      "name": "nykarleby kyrka",
+      "name": "Kyrkan",
       "kind": "building",
-      "alternateNames": [
-        "kyrkan"
-      ],
-      "description": "Kyrkan på kortet, med tornuret som bekostades av stadsförsamlingen 1889.",
+      "alternateNames": [],
+      "description": "Tornuret, bekostat av stadsförsamlingen, monterades 1889.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -54,50 +66,98 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Karl Johan Forsberg avlider i Nykarleby stad",
+      "title": "Tornuret monteras",
+      "date": {
+        "year": 1889,
+        "circa": false,
+        "text": "det året"
+      },
+      "description": "Kyrkans tornur, bekostat av stadsförsamlingen, monteras i Nykarleby.",
+      "people": [],
+      "places": [
+        "Kyrkan"
+      ]
+    },
+    {
+      "title": "Karl Johan Forsberg dör",
       "date": {
         "year": 1894,
         "month": 4,
         "day": 6,
         "circa": false,
-        "text": "6 april 1894"
+        "text": "den 6 april 1894"
       },
+      "description": "Sockenskomakaren Karl Johan Forsberg, som sade sig vara son till Bernadotte, dör i Nykarleby stad.",
+      "people": [
+        "Karl Johan Forsberg"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Forsberg kommer till Oravais",
+      "date": {
+        "year": 1835,
+        "circa": false,
+        "text": "1835"
+      },
+      "description": "Karl Johan Forsberg kommer som sjöman till Oravais och stannar i Finland.",
       "people": [
         "Karl Johan Forsberg"
       ],
       "places": []
-    },
-    {
-      "title": "Palettkortet daterat",
-      "date": {
-        "year": 1894,
-        "circa": false,
-        "text": "1894"
-      },
-      "people": [],
-      "places": [
-        "storbron",
-        "nykarleby kyrka"
-      ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Skomakaren Karl Johan Forsberg, som kom som sjöman till Oravais 1835 och hävdade att han var en naturlig son till Bernadotte, lever ett fattigt men glatt liv i Nykarleby. Han möter både olycka och fattigdom men behåller sin humor och artighet.",
-    "reason": "Det finns en stark huvudperson med en mystisk härkomst och en levnad fylld av motgångar, men sidan ger bara några rader av berättelsen.",
+    "pitch": "En fattig men alltid artig sockenskomakare i Nykarleby med örnnäsa och svart lockigt hår säger sig vara den franske marskalken Bernadottes son. Han kom som sjöman till Österbotten och blev en välkänd figur i staden.",
+    "reason": "Ett mystiskt kungligt ursprung och en färgstark stadsprofil ger en fängslande berättelse.",
     "characters": [
       "Karl Johan Forsberg"
     ],
     "places": [
-      "storbron"
+      "Nykarleby"
     ]
   },
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Karl Johan Forsberg",
+      "place": "Nykarleby",
+      "relation": "died",
+      "startYear": 1894,
+      "endYear": 1894
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Kyrkan"
+      ]
+    }
+  ],
   "contentHash": "7ce44b844f4ba91ce70de1d9fb6a087e4fc8288f23b1de0765f7b678895ed1f5",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

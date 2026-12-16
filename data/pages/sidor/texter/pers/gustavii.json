@@ -1,32 +1,79 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/gustavii.htm",
-  "title": "Gustav II Adolf",
-  "summary": "Uppslagsverket Finlands biografi över kung Gustav II Adolf, som grundade Nykarleby 1620. Sidan innehåller också en lokal anmärkning om gatan Gustav Adolfsgatan i Nykarleby och en väggmålning i Brostugan.",
+  "title": "Gustav II Adolf i Uppslagsverket Finland",
+  "summary": "Lexikonartikel om Gustav II Adolf, svensk kung från 1611, som grundade Nykarleby 1620. Sidan visar också honom på en väggmålning i Brostugan från 1941 och nämner att Gustav Adolfsgatan fått sitt namn 1911.",
   "topics": [
-    "historia",
+    "stadens grundande",
     "kungar",
-    "städer",
-    "uppslagsverk"
+    "stormaktstiden",
+    "biografi"
   ],
   "people": [
     {
       "name": "Gustav II Adolf",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gustav Adolf"
+      ],
       "birthYear": 1594,
       "deathYear": 1632,
       "roles": [
-        "kung av Sverige",
-        "storfurste av Finland"
+        "kung"
       ],
-      "description": "Född i Stockholm 9 december 1594. Sveriges konung från 1611. Stupade vid Lützen 6 november 1632."
+      "description": "Sveriges kung från 1611 som grundade bland annat Nykarleby 1620."
+    },
+    {
+      "name": "Karl IX",
+      "alternateNames": [],
+      "roles": [
+        "kung"
+      ],
+      "description": "Far till Gustav II Adolf."
+    },
+    {
+      "name": "Gunnar Clément",
+      "alternateNames": [],
+      "roles": [
+        "målare"
+      ]
+    },
+    {
+      "name": "Bengt Erland Fogelberg",
+      "alternateNames": [],
+      "roles": [
+        "skulptör"
+      ]
+    },
+    {
+      "name": "Fredrik Liljeström",
+      "alternateNames": [
+        "FL",
+        "F.L."
+      ],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
+      "name": "Nykarleby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Gustav Adolfsgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Gatan i Nykarleby sedan 1911.",
+      "description": "Gata i Nykarleby som funnits sedan 1911.",
+      "nameOrigin": "Gatan är uppkallad efter kung Gustav II Adolf, som grundade staden.",
       "geo": {
         "lat": 63.5234563,
         "lng": 22.5335698,
@@ -49,6 +96,12 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Gustaf Adolfs torg",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Torg i Göteborg med en staty av Gustav II Adolf."
     }
   ],
   "events": [
@@ -56,43 +109,67 @@
       "title": "Nykarleby grundas",
       "date": {
         "year": 1620,
-        "circa": false
+        "circa": false,
+        "text": "Nykarleby [1620]"
       },
+      "description": "Gustav II Adolf grundade staden Nykarleby 1620.",
       "people": [
         "Gustav II Adolf"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     },
     {
-      "title": "Gustav Adolfsgatan får sitt namn i Nykarleby",
+      "title": "Gustav Adolfsgatan får sitt namn",
       "date": {
         "year": 1911,
         "circa": false,
-        "text": "enligt sidan"
+        "text": "sedan 1911"
       },
+      "description": "Gustav Adolfsgatan i Nykarleby har funnits under det namnet sedan 1911.",
       "people": [],
       "places": [
         "Gustav Adolfsgatan"
       ]
     },
     {
-      "title": "Gustav II Adolf stupar vid Lützen",
+      "title": "Väggmålning i Brostugan",
       "date": {
-        "year": 1632,
-        "month": 11,
-        "day": 6,
+        "year": 1941,
         "circa": false,
-        "text": "6 november 1632"
+        "text": "Gunnar Clément 1941"
       },
+      "description": "Gunnar Clément målade 1941 en väggmålning av Gustav II Adolf i Brostugan i Nykarleby.",
       "people": [
+        "Gunnar Clément",
         "Gustav II Adolf"
       ],
-      "places": []
+      "places": [
+        "Brostugan"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Brostugan"
+      ],
+      "year": 1941
+    },
+    {
+      "image": 3,
+      "places": [
+        "Gustaf Adolfs torg"
+      ]
+    }
+  ],
   "contentHash": "f7f94ac32119775b7cdf10dc3c7dfb433189b1afc03fb9083e6d9cdc44c2f7c0",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

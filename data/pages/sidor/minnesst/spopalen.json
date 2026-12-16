@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/spopalen.htm",
   "title": "Spöpålen på Sockenstuguberget",
-  "summary": "Spöpålen på Sockenstuguberget påminner om de offentliga straffen som utdelades där fram till 1870. En ny påle restes 2000 som minne av det. Sidan innehåller också Einar Hedströms skildring av bergets historia.",
+  "summary": "På Sockenstuguberget, där gränsen mellan staden och landskommunen gick, utdelades spöstraff fram till omkring 1870. Sommaren 2000 reste Forsby-Ytterjeppo hembygdsförening en ny spöpåle här, och berget var också barnens kälkbacke.",
   "topics": [
-    "spöpålen",
-    "sockenstuguberget",
-    "spöstraff",
-    "skampålen"
+    "straff",
+    "rättshistoria",
+    "sockenstugan",
+    "barndomsminnen",
+    "minnesmärken"
   ],
   "people": [
     {
@@ -14,28 +15,57 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ],
-      "description": "Skrev skildringen av Sockenstuguberget i Nykarleby min barndoms och min ungdoms stad (1958)."
+      ]
     },
     {
       "name": "Gunnar Östman",
       "alternateNames": [],
-      "roles": [],
-      "description": "Initiativtagare till den nya spöpålen, tillsammans med Birger Ringvall."
+      "roles": []
     },
     {
       "name": "Birger Ringvall",
       "alternateNames": [],
-      "roles": [],
-      "description": "Initiativtagare till den nya spöpålen, tillsammans med Gunnar Östman."
+      "roles": []
+    },
+    {
+      "name": "Gustav Strandberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Clas Häger",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Peter Hedman",
+      "alternateNames": [],
+      "roles": [
+        "smed"
+      ]
+    },
+    {
+      "name": "Maud Granvik",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
     }
   ],
   "places": [
     {
-      "name": "sockenstuguberget",
+      "name": "Sockenstuguberget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Berget i sydvästra staden, där gränsen mellan staden och landskommunen gick.",
+      "description": "Berg strax väster om f.d. mejeriet i stadens sydvästra hörn; gränsen mellan staden och landskommunen gick över det.",
+      "uses": [
+        {
+          "use": "straffplats"
+        },
+        {
+          "use": "kälkbacke"
+        }
+      ],
       "geo": {
         "lat": 63.521384222901204,
         "lng": 22.52662328781764,
@@ -46,10 +76,16 @@
       }
     },
     {
-      "name": "sockenstugan",
+      "name": "Spöpålen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Ny spöpåle av martall från en mosse i Sorvist, rest sommaren 2000."
+    },
+    {
+      "name": "Sockenstugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Den gamla sockenstugan på gränsen, från åtminstone förra hälften av 1700-talet.",
+      "description": "Fanns på en karta från 1750.",
       "geo": {
         "lat": 63.52121940637777,
         "lng": 22.52634999385902,
@@ -60,54 +96,184 @@
       }
     },
     {
-      "name": "spöpålen",
-      "kind": "landmark",
+      "name": "Mejeriet",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Påle där spöstraff utdelades. En ny påle restes 2000."
+      "geo": {
+        "lat": 63.52116485527564,
+        "lng": 22.527155272004673,
+        "match": "name",
+        "gazetteerName": "mejeriet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lånemagasinet",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Nygården",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Herkepeusas pottin",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Heikelska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52168176762176,
+        "lng": 22.525897480773796,
+        "match": "name",
+        "gazetteerName": "heikelska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sorvist",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.49449620000001,
+        "lng": 22.6505617,
+        "match": "name",
+        "gazetteerName": "sorvist",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Spöstraffen på Sockenstuguberget upphör",
+      "title": "Sockenstugan på karta",
       "date": {
-        "year": 1870,
+        "year": 1750,
         "circa": false,
-        "text": "1870"
+        "text": "på en karta av år 1750"
       },
-      "description": "Enligt plattan skedde det sista spöstraffet vid spöpålen 1870.",
+      "description": "Sockenstugan på Sockenstuguberget fanns utmärkt på en karta.",
       "people": [],
       "places": [
-        "spöpålen"
+        "Sockenstugan",
+        "Sockenstuguberget"
       ]
     },
     {
-      "title": "Ny spöpåle restes",
+      "title": "Sista spöstraffet",
+      "date": {
+        "year": 1870,
+        "circa": false,
+        "text": "FÖR SISTA GÅNGEN ÅR 1870"
+      },
+      "description": "Vid spöpålen på Sockenstuguberget i Nykarleby utdelades spöstraff för sista gången.",
+      "people": [],
+      "places": [
+        "Sockenstuguberget",
+        "Spöpålen"
+      ]
+    },
+    {
+      "title": "Ny spöpåle reses",
       "date": {
         "year": 2000,
         "circa": false,
-        "text": "sommaren 2000"
+        "text": "SOMMAREN 2000"
       },
-      "description": "Restes av en senare generation, i tacksamhet för humanare straffmetoder.",
+      "description": "Forsby-Ytterjeppo hembygdsförening reste en ny spöpåle på Sockenstuguberget till minne av de gamla straffen.",
       "people": [
         "Gunnar Östman",
-        "Birger Ringvall"
+        "Birger Ringvall",
+        "Gustav Strandberg",
+        "Clas Häger"
       ],
       "places": [
-        "spöpålen"
+        "Spöpålen",
+        "Sockenstuguberget"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Vid spöpålen på Sockenstuguberget bestraffas män med spö och kvinnor med ris inför en folkmassa. Varje spöslag lämnar blodspår på ryggen, och det sista straffet utdelas 1870.",
-    "reason": "En offentlig bestraffning inför publik är en stark scen, men sidan ger bara några rader om den.",
+    "pitch": "Vid sockenstugan på berget samlas folk i alla åldrar för att se en dömd få spö vid skampålen, medan barnen samma vinter åker kälke i backen. Över berget går gränsen mellan staden och landet, och pålen ställs på den sida där den dömde hör hemma.",
+    "reason": "Kontrasten mellan grym bestraffning och barnens lek på samma plats ger en stark bild.",
     "characters": [],
     "places": [
-      "spöpålen"
+      "Sockenstuguberget",
+      "Sockenstugan",
+      "Spöpålen"
     ]
   },
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Spöpålen"
+      ],
+      "year": 2002
+    },
+    {
+      "image": 2,
+      "places": [
+        "Spöpålen"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Sockenstuguberget",
+        "Spöpålen"
+      ],
+      "year": 2007
+    },
+    {
+      "image": 4,
+      "places": [
+        "Sockenstuguberget",
+        "Heikelska gården",
+        "Rådhuset",
+        "Nykarleby kyrka"
+      ]
+    }
+  ],
   "contentHash": "5cd1fc2e8ceb95e73a7130fdc6edc51b4e659626ff5acafa57ee5f8fa275974f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

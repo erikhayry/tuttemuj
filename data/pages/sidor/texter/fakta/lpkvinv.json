@@ -1,20 +1,53 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/lpkvinv.htm",
-  "title": "Stadskvarnen, interiör: en barndomsminne",
-  "summary": "Ett minne från 1970-talet om att leka i den gamla stadskvarnen, med ett golv som gungade och förbjudna äventyr.",
+  "title": "Stadskvarnen, interiör",
+  "summary": "Dan Kronqvist minns hur han i början av 1970-talet smög in i den gamla stadskvarnen med sina kusiner. Golvet gungade och man balanserade på en stock för att nå älvsidan, trots att det var förbjudet. Lars Pensars interiörbild är från vintern 1983.",
   "topics": [
-    "stadskvarnen",
+    "kvarn",
     "barndom",
-    "minnen",
-    "1970-talet"
+    "minnen"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Dan Kronqvist",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Helena",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mikael",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Monika",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
-      "name": "stadskvarnen",
+      "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Den gamla kvarnen där barnen lekte.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -23,23 +56,83 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Sockenstugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52121940637777,
+        "lng": 22.52634999385902,
+        "match": "name",
+        "gazetteerName": "sockenstugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Mejeriet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "mejeri"
+        }
+      ],
+      "geo": {
+        "lat": 63.52116485527564,
+        "lng": 22.527155272004673,
+        "match": "name",
+        "gazetteerName": "mejeriet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Barnen leker i kvarnen",
+      "title": "Fotografi av stadskvarnens interiör",
       "date": {
-        "year": 1970,
+        "year": 1983,
         "circa": false,
-        "text": "kring början av sjuttiotalet"
+        "text": "vintern 1983"
       },
-      "people": [],
-      "places": []
+      "description": "Lars Pensar fotograferade stadskvarnens interiör i Nykarleby vintern 1983.",
+      "people": [
+        "Lars Pensar"
+      ],
+      "places": [
+        "Stadskvarnen"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Några kusiner klättrar in genom en fönsterlucka i den förbjudna gamla kvarnen, gungar på det lösa golvet och kryper längs en stock mot älvsidan.",
+    "reason": "Ett spännande och förbjudet barndomsäventyr i en tydlig miljö.",
+    "characters": [
+      "Dan Kronqvist",
+      "Helena",
+      "Mikael",
+      "Monika"
+    ],
+    "places": [
+      "Stadskvarnen"
+    ]
+  },
+  "pageType": "story",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Stadskvarnen"
+      ],
+      "year": 1983
+    }
+  ],
   "contentHash": "9b6387dec847490c357598678dc9230d405d5aadaefdffd9d467f7f502fe93cf",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

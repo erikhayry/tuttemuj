@@ -1,19 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/VB/VB_C/VBCQ058S.HTM",
   "title": "Kuddnäs",
-  "summary": "Ett vykort med Kuddnäs från 1904, skickat från Nykarleby till Åbo med en familjehälsning. Sidan berättar också om klipporna Blåfinobärji intill udden och om rockkonserter som en gång hölls i parken.",
+  "summary": "Kuddnäs från väster på ett vykort som Helena Vidman skickade till Åbo i januari 1904. Klipporna till höger kallas Blåfinobärji, där skribenten metade löja med kompisar; i parken har det också hållits rockkonserter.",
   "topics": [
     "vykort",
     "kuddnäs",
-    "fotografi",
-    "sommar"
+    "fiske",
+    "rockkonserter"
   ],
   "people": [
     {
       "name": "Helena Vidman",
       "alternateNames": [],
       "roles": [],
-      "description": "Avsändare av hälsningen på kortet."
+      "description": "Avsändare av vykortet."
     },
     {
       "name": "Grönroos",
@@ -21,17 +21,14 @@
       "roles": [
         "fotograf"
       ],
-      "description": "Fotografiatelier i Vasa som tog fotot år 1902."
+      "description": "Fotografiatelier i Vasa, 1902."
     }
   ],
   "places": [
     {
-      "name": "kuddnäs",
+      "name": "Kuddnäs",
       "kind": "farm",
-      "alternateNames": [
-        "Kuddnäs"
-      ],
-      "description": "Park och udde i Nykarleby, fotograferad från väster.",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -42,36 +39,58 @@
       }
     },
     {
-      "name": "blåfinobärji",
+      "name": "Blåfinobärji",
       "kind": "landmark",
-      "alternateNames": [
-        "Blåfinobärji"
-      ],
-      "description": "Klipporna till höger om Kuddnäs."
+      "alternateNames": [],
+      "description": "Klipporna till höger om Kuddnäs, där man metade löja.",
+      "nameOrigin": "Namnet kommer av blåfena, ett lokalt namn på fisken löja."
+    },
+    {
+      "name": "Kuddnäsparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Park där rockkonserter har arrangerats.",
+      "uses": [
+        {
+          "use": "konsertplats"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Vykort skickat från Nykarleby till Åbo",
+      "title": "Vykortet skickas",
       "date": {
         "year": 1904,
         "month": 1,
         "day": 18,
         "circa": false,
-        "text": "18 januari 1904"
+        "text": "Nykarleby den 18 januari 1904"
       },
-      "description": "Kortet skrevs och skickades från Nykarleby.",
+      "description": "Helena Vidman skickar ett vykort av Kuddnäs från Nykarleby till Åbo.",
       "people": [
         "Helena Vidman"
       ],
       "places": [
-        "kuddnäs"
+        "Kuddnäs"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs",
+        "Blåfinobärji"
+      ],
+      "year": 1902
+    }
+  ],
   "contentHash": "c7667bf365df115cb19803039e3aac3de94ac910ecf38f88b9def0f72b28a781",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

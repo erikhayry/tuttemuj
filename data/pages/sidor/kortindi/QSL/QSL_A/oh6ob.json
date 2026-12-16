@@ -1,9 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/QSL/QSL_A/oh6ob.htm",
-  "title": "Bror Eng OH6OB, QSL-kort",
-  "summary": "Bror Eng fick radioamatörlicens 1947 och kör fortfarande telegrafi, trots sina 86 år. Sidan berättar om hans första radio och om kontakten till Grönland.",
+  "title": "Bror Eng OH6OB, QSL-kort av Arne Nylund",
+  "summary": "QSL-kort från Bror Eng, OH6OB, radiotelegrafist under kriget som blev radioamatör 1947 och nådde Grönland med en liten krigsbytesradio. Hans quad-antenn vid älvbrinken syns från bron vid kyrkan.",
   "topics": [
-    "qsl",
+    "qsl-kort",
     "radioamatörer",
     "telegrafi",
     "antenner"
@@ -15,24 +15,62 @@
       "birthYear": 1918,
       "deathYear": 2017,
       "roles": [
-        "radiotelegrafist"
+        "radiotelegrafist",
+        "radioamatör",
+        "spjutkastare"
       ],
-      "description": "Radioamatör med anropet OH6OB."
+      "description": "Anropssignal OH6OB."
+    },
+    {
+      "name": "Häkkinen",
+      "alternateNames": [],
+      "roles": [
+        "övervakare"
+      ],
+      "description": "Kom från Helsingfors för att hålla proven i Jakobstad."
+    },
+    {
+      "name": "Arne Nylund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om Bror Eng."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ulf Smedberg",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Storbron",
-      "kind": "landmark",
+      "name": "Glasbruket i Vexala",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I Munsala; plats för ett sommarläger."
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
+        "lat": 63.4826,
+        "lng": 22.3829,
         "match": "name",
-        "gazetteerName": "storbron",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Bror Engs antenn",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Quad-antenn vid älvbrinken, syns från bron vid kyrkan."
     }
   ],
   "events": [
@@ -43,16 +81,58 @@
         "circa": false,
         "text": "1947"
       },
-      "description": "Bror Eng får radioamatörlicens.",
+      "description": "Bror Eng tog radioamatörlicens efter prov i Jakobstad direkt när amatörradio blev tillåten efter kriget.",
+      "people": [
+        "Bror Eng",
+        "Häkkinen"
+      ],
+      "places": []
+    },
+    {
+      "title": "Quad-antenn byggs",
+      "date": {
+        "year": 1956,
+        "circa": false,
+        "text": "1956"
+      },
+      "description": "Bror Eng byggde en cubical quad-antenn efter en beskrivning i en finsk radioamatörtidskrift.",
       "people": [
         "Bror Eng"
       ],
-      "places": []
+      "places": [
+        "Bror Engs antenn"
+      ]
+    },
+    {
+      "title": "Första QSO med ny transceiver",
+      "date": {
+        "year": 1973,
+        "circa": false,
+        "text": "1973"
+      },
+      "description": "Bror Eng skaffade en Kenwood-transceiver och fick sin första kontakt med USA från ett sommarläger vid glasbruket i Vexala.",
+      "people": [
+        "Bror Eng"
+      ],
+      "places": [
+        "Glasbruket i Vexala"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Strax efter kriget sitter Bror Eng med en rysk krigsbytesradio på 1,5 watt och knackar telegrafi, tills han en dag får svar från Grönland.",
+    "reason": "En liten apparat som når över havet ger en tydlig triumf att bygga en serie kring.",
+    "characters": [
+      "Bror Eng"
+    ],
+    "places": []
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "67f30207f62ea912b5a7decb935c6d109eed26f83582a6a5818747c825105d25",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

@@ -1,27 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/trivial.htm",
   "title": "Nykarleby trivialskola",
-  "summary": "En stenplatta från 1941 påminner om att Nykarlebys trivialskola invigdes 1641. Skolan flyttades till Vasa 1684. Huset som står idag är från 1729 och klarade stadsbranden 1858.",
+  "summary": "En stenplatta från 1941 minner om Nykarleby trivialskola, Österbottens första lärdomsskola, som invigdes 1641. Skolan flyttade till Vasa 1684. Huset på platsen är pedagogins skolbyggnad från 1729, med en tillbyggnad från 1851, som båda klarade stadsbranden 1858.",
   "topics": [
-    "trivialskolan",
-    "skolhistoria",
-    "1641",
-    "stadsbranden 1858"
+    "skola",
+    "minnesmärke",
+    "1600-talet"
   ],
   "people": [
     {
       "name": "Per Brahe",
       "alternateNames": [],
       "roles": [],
-      "description": "Enligt plattan grundade han skolan här 1640."
+      "description": "Grundade trivialskolan 1640."
     }
   ],
   "places": [
     {
-      "name": "trivialskolan",
+      "name": "Nykarleby trivialskola",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Skolan som invigdes 1641. Huset är inte originalbyggnaden från 1600-talet.",
+      "alternateNames": [
+        "Trivialskolan"
+      ],
+      "description": "Österbottens första lärdomsskola.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1641,
+          "endYear": 1684
+        }
+      ],
       "geo": {
         "lat": 63.521920603003906,
         "lng": 22.52700863939408,
@@ -30,6 +38,19 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Pedagogiets skolbyggnad",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby pedagogi"
+      ],
+      "description": "Skolbyggnad från 1729 med en del byggd 1851; klarade stadsbranden 1858.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
   "events": [
@@ -37,15 +58,14 @@
       "title": "Trivialskolan grundas",
       "date": {
         "year": 1640,
-        "circa": false,
-        "text": "1640"
+        "circa": false
       },
-      "description": "Grundad av Per Brahe, enligt plattan.",
+      "description": "Per Brahe grundade Nykarleby trivialskola, Österbottens första lärdomsskola.",
       "people": [
         "Per Brahe"
       ],
       "places": [
-        "trivialskolan"
+        "Nykarleby trivialskola"
       ]
     },
     {
@@ -55,45 +75,83 @@
         "month": 2,
         "day": 3,
         "circa": false,
-        "text": "3·II·1641"
+        "text": "3 · II · 1641"
       },
-      "description": "Invigdes med stor pompa.",
+      "description": "Nykarleby trivialskola invigdes med stor pomp.",
       "people": [],
       "places": [
-        "trivialskolan"
+        "Nykarleby trivialskola"
       ]
     },
     {
       "title": "Skolan flyttas till Vasa",
       "date": {
         "year": 1684,
-        "circa": false,
-        "text": "1684"
+        "circa": false
       },
+      "description": "Trivialskolan flyttades från Nykarleby till Vasa.",
       "people": [],
       "places": [
-        "trivialskolan"
+        "Nykarleby trivialskola"
       ]
     },
     {
-      "title": "Stenplattan sätts upp",
+      "title": "Pedagogiets skolhus byggs",
+      "date": {
+        "year": 1729,
+        "circa": false
+      },
+      "description": "Nykarleby pedagogis skolbyggnad uppfördes på trivialskolans plats.",
+      "people": [],
+      "places": [
+        "Pedagogiets skolbyggnad"
+      ]
+    },
+    {
+      "title": "Minnesplatta sätts upp",
       "date": {
         "year": 1941,
         "month": 2,
         "day": 3,
         "circa": false,
-        "text": "3 februari 1941"
+        "text": "den 3 februari 1941"
       },
-      "description": "Sattes upp för att markera 300 år sedan invigningen.",
+      "description": "En stenplatta sattes upp i Nykarleby för att fira 300 år sedan trivialskolans invigning.",
       "people": [],
       "places": [
-        "trivialskolan"
+        "Nykarleby trivialskola"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Per Brahe",
+      "place": "Nykarleby trivialskola",
+      "relation": "built",
+      "startYear": 1640,
+      "endYear": 1640
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby trivialskola"
+      ],
+      "year": 2002
+    },
+    {
+      "image": 2,
+      "places": [
+        "Pedagogiets skolbyggnad"
+      ],
+      "year": 2007
+    }
+  ],
   "contentHash": "8b3acb7f5b7955f996cb3a55569db642127236d3e13e8722ade22b4afa92846a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

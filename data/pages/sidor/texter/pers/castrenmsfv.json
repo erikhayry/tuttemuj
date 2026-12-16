@@ -1,28 +1,49 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/castrenmsfv.htm",
-  "title": "Minnesruna över Maria Castrén 1969",
-  "summary": "Minnesruna över lektorn och director musices Maria Castrén, som var organist i Nykarleby och den första kvinnliga medlemmen i stadsfullmäktige. Hon avled 1969. Ur Svenska Folkskolans vänners kalender.",
+  "title": "Minnesruna över Maria Castrén (1969)",
+  "summary": "Minnesord över Maria \"Majson\" Castrén, som dog i Nykarleby 1969. Hon var organist i Nykarleby i ett halvsekel, lärare och lektor i musik vid seminariet och i årtionden stadsfullmäktiges enda kvinna.",
   "topics": [
     "musik",
+    "orgel",
+    "seminariet",
     "minnesruna",
     "kvinnohistoria"
   ],
   "people": [
     {
       "name": "Maria Castrén",
-      "alternateNames": [],
-      "birthYear": 1871,
+      "alternateNames": [
+        "Majson Castrén"
+      ],
       "deathYear": 1969,
       "roles": [
-        "lektor",
-        "director musices",
         "organist",
-        "kördirigent"
-      ],
-      "description": "Skrev Visbok för skolan. Första och enda kvinnliga medlemmen i Nykarleby stadsfullmäktige under flera decennier."
+        "lektor i sång och musik",
+        "kördirigent",
+        "director musices",
+        "stadsfullmäktig"
+      ]
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
@@ -37,26 +58,57 @@
       }
     },
     {
-      "name": "Nykarleby kyrka",
-      "kind": "building",
+      "name": "Munsala",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
         "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Blir ordinarie organist i Nykarleby",
+      "title": "Maria Castrén föds",
       "date": {
-        "year": 1905,
-        "circa": false
+        "year": 1871,
+        "month": 8,
+        "day": 26,
+        "circa": false,
+        "text": "den 26 augusti 1871"
       },
+      "description": "Maria Castrén föddes i Torneå.",
+      "people": [
+        "Maria Castrén"
+      ],
+      "places": []
+    },
+    {
+      "title": "Organist i Nykarleby",
+      "date": {
+        "year": 1899,
+        "endYear": 1950,
+        "circa": false,
+        "text": "t.f. organist 1899—1905, och från sistnämnda år till 1950 som ordinarie"
+      },
+      "description": "Maria Castrén var organist i Nykarleby, först tillförordnad och från 1905 ordinarie.",
       "people": [
         "Maria Castrén"
       ],
@@ -65,13 +117,14 @@
       ]
     },
     {
-      "title": "Lektor i sång och musik vid Nykarleby seminarium",
+      "title": "Lärare vid seminariet",
       "date": {
-        "year": 1933,
+        "year": 1900,
         "endYear": 1939,
         "circa": false,
-        "text": "1933–1939"
+        "text": "från år 1900 till 1932 och 1933—39"
       },
+      "description": "Maria Castrén undervisade i instrumentalmusik och var sedan lektor i sång och musik vid Nykarleby seminarium.",
       "people": [
         "Maria Castrén"
       ],
@@ -80,23 +133,56 @@
       ]
     },
     {
-      "title": "Avlider i Nykarleby",
+      "title": "Maria Castrén dör",
       "date": {
         "year": 1969,
         "month": 2,
         "day": 24,
         "circa": false,
-        "text": "24 februari 1969"
+        "text": "Den 24 februari 1969"
       },
+      "description": "Organisten och lektorn Maria Castrén dog i Nykarleby, 97 år gammal.",
       "people": [
         "Maria Castrén"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Maria Castrén",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1899,
+      "endYear": 1950
+    },
+    {
+      "person": "Maria Castrén",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1900,
+      "endYear": 1939
+    },
+    {
+      "person": "Maria Castrén",
+      "place": "Munsala",
+      "relation": "worked",
+      "startYear": 1893,
+      "endYear": 1894
+    },
+    {
+      "person": "Maria Castrén",
+      "place": "Nykarleby",
+      "relation": "died"
+    }
+  ],
+  "images": [],
   "contentHash": "e0b8101c5754951858a2d476e2d68b207733fb800f9db3c876b318f0103c6a76",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

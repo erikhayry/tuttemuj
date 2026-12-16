@@ -1,20 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/juthbbyg.htm",
-  "title": "Byggnaderna på Juthbacka",
-  "summary": "En förteckning över byggnaderna på Juthbacka med mått och inredning. Sidan är en inventering av gården i gamla alnar.",
+  "title": "Byggnaderna på Jutbacka",
+  "summary": "En förteckning ur Woldemar Backmans skrift från 1927 över alla byggnader på Juthbacka gård, från karaktärsbyggnaden och flyglarna till brännhuset, riorna, kvarnen från 1817 och vattensågen. Texten berättar också vilka byggnader som försvunnit och hur taken bytts genom åren.",
   "topics": [
-    "juthbacka",
-    "gårdar",
+    "herrgård",
     "byggnader",
-    "inventering"
+    "kvarn",
+    "såg",
+    "jordbruk"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "E. O. Söderström",
+      "alternateNames": [],
+      "roles": [
+        "bankdirektör"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "juthbacka",
+      "name": "Juthbacka",
       "kind": "farm",
-      "alternateNames": [],
-      "description": "Gården som förteckningen gäller.",
+      "alternateNames": [
+        "Jutbacka"
+      ],
+      "description": "Gård med karaktärsbyggnad, två flyglar, uthuslängor, badstuga, smedja, brännhus, ladugård, rior, kvarn och såg; sköttes samfällt med två av Nygårds hemman.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -23,12 +41,130 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Juthbacka kvarn",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vattendriven mjöltullkvarn i tre våningar, uppförd 1817; har brunnit flera gånger och byggdes senast upp av bankdirektör E. O. Söderström.",
+      "uses": [
+        {
+          "use": "kvarn",
+          "startYear": 1817
+        }
+      ]
+    },
+    {
+      "name": "Juthbacka såg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vattensåg som drevs från samma ränna som kvarnen.",
+      "uses": [
+        {
+          "use": "såg",
+          "endYear": 1838
+        }
+      ]
+    },
+    {
+      "name": "Nygård",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
+        "match": "name",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Juthbacka kvarn uppförs",
+      "date": {
+        "year": 1817,
+        "circa": false,
+        "text": "uppförd 1817"
+      },
+      "description": "En vattendriven mjöltullkvarn i tre våningar uppfördes vid älven på Juthbacka.",
+      "people": [],
+      "places": [
+        "Juthbacka kvarn"
+      ]
+    },
+    {
+      "title": "Kvarnen skattläggs",
+      "date": {
+        "year": 1821,
+        "month": 9,
+        "day": 22,
+        "circa": false,
+        "text": "22 sept. 1821"
+      },
+      "description": "Juthbacka kvarn skattlades till en årlig avgift till kronan.",
+      "people": [],
+      "places": [
+        "Juthbacka kvarn"
+      ]
+    },
+    {
+      "title": "Sågen får sälja virke",
+      "date": {
+        "year": 1823,
+        "month": 3,
+        "day": 11,
+        "circa": false,
+        "text": "den 11 mars 1823"
+      },
+      "description": "Vattensågen på Juthbacka fick tillstånd att såga för avsalu och inte bara för husbehov.",
+      "people": [],
+      "places": [
+        "Juthbacka såg"
+      ]
+    },
+    {
+      "title": "Sågen läggs ner",
+      "date": {
+        "year": 1838,
+        "circa": false,
+        "text": "år 1838"
+      },
+      "description": "Vattensågen på Juthbacka upphörde med sin verksamhet.",
+      "people": [],
+      "places": [
+        "Juthbacka såg"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "E. O. Söderström",
+      "place": "Juthbacka kvarn",
+      "relation": "built"
+    }
+  ],
+  "images": [],
   "contentHash": "b96dc53f75ae11203f537c75327f81c71310ecc7509463284947b648a23676ce",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/kummelb.html",
   "title": "Bengt Kummel 1939",
-  "summary": "Kort presentation av Bengt Kummel, född i Övermark, lektor vid Nykarleby gymnasium och i historia vid Åbo Akademi. Sidan listar hans böcker om den allsvenska rörelsen och om Georg Carl von Döbeln samt länkar till hans texter om striden vid Nykarleby och Nykarlebys ryska år.",
+  "summary": "Kort presentation av Bengt Kummel från Övermark, lektor vid Nykarleby gymnasium och historiker vid Åbo Akademi. Han har skrivit om Georg Carl von Döbeln och om Nykarlebys ryska år 1915–1918.",
   "topics": [
     "historiker",
-    "lektor",
-    "von Döbeln",
-    "allsvenska rörelsen",
-    "biografi"
+    "lärare",
+    "von döbeln",
+    "ryska tiden"
   ],
   "people": [
     {
@@ -15,24 +14,22 @@
       "alternateNames": [],
       "birthYear": 1939,
       "roles": [
-        "lektor vid Nykarleby gymnasium",
-        "lektor i historia vid Åbo Akademi",
+        "lektor",
+        "historiker",
         "fil.dr"
       ]
-    },
-    {
-      "name": "Vilhelm Lundström",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Ämne för Kummels bok om den allsvenska rörelsen (1994)."
     },
     {
       "name": "Georg Carl von Döbeln",
       "alternateNames": [],
       "birthYear": 1758,
       "deathYear": 1820,
-      "roles": [],
-      "description": "Ämne för Kummels biografi Liv och känsla (1998)."
+      "roles": []
+    },
+    {
+      "name": "Vilhelm Lundström",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -40,6 +37,11 @@
       "name": "Nykarleby gymnasium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "gymnasium"
+        }
+      ],
       "geo": {
         "lat": 63.5267084706711,
         "lng": 22.52658663380648,
@@ -50,15 +52,11 @@
       }
     },
     {
-      "name": "Övermark",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
       "name": "Jutas",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "Döbeln vid Jutas.",
+      "kind": "landmark",
+      "alternateNames": [
+        "Juthas"
+      ],
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -67,66 +65,21 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
     }
   ],
-  "events": [
-    {
-      "title": "Bengt Kummel föddes i Övermark",
-      "date": {
-        "year": 1939,
-        "circa": false,
-        "text": "f. 1939"
-      },
-      "people": [
-        "Bengt Kummel"
-      ],
-      "places": [
-        "Övermark"
-      ]
-    },
-    {
-      "title": "Kummel blev fil.dr och utgav boken om Vilhelm Lundström",
-      "date": {
-        "year": 1994,
-        "circa": false,
-        "text": "1994"
-      },
-      "people": [
-        "Bengt Kummel",
-        "Vilhelm Lundström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Kummels biografi över Georg Carl von Döbeln utkom",
-      "date": {
-        "year": 1998,
-        "circa": false,
-        "text": "1998"
-      },
-      "people": [
-        "Bengt Kummel",
-        "Georg Carl von Döbeln"
-      ],
-      "places": []
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Bengt Kummel",
+      "place": "Nykarleby gymnasium",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "46b34c20967863e64a5c3efe1c29400228f8b7d5e7c9dd46de5748477ad5cc68",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

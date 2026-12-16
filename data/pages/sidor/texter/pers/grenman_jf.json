@@ -1,18 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/grenman_jf.html",
-  "title": "Minnesruna över Johan Fredrik Grenman 1908",
-  "summary": "Dödsnotis i Österbottniska Posten över rådhusvaktmästaren Johan Fredrik Grenman, som kollapsade med hjärnblödning under lantdagsvalet på rådhuset 1908 och avled några dagar senare. Han hade varit polis i Nykarleby i över trettio år.",
+  "title": "Minnesruna över Johan Fredrik Grenman 1840–1908",
+  "summary": "Dödsnotis från 1908 om rådhusvaktmästaren Johan Fredrik Grenman, som insjuknade på rådhuset under lantdagsvalet och dog fyra dagar senare. Han var född i Kvevlax och kom till Nykarleby 1873 som stadsfogde och polis.",
   "topics": [
-    "minnesruna",
     "polis",
     "rådhuset",
     "lantdagsval",
-    "1900-tal"
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Johan Fredrik Grenman",
-      "alternateNames": [],
+      "alternateNames": [
+        "Grenman"
+      ],
       "birthYear": 1840,
       "deathYear": 1908,
       "roles": [
@@ -20,15 +21,40 @@
         "stadsfogde",
         "polis"
       ],
-      "description": "Född i Kveflax 11 juni 1840. Kom till Nykarleby 1873 som stadsfogde och polis. Tog avsked från polisen hösten 1905."
+      "description": "Stadsfogde och polis i Nykarleby från 1873, senare även rådhusvaktmästare."
     }
   ],
   "places": [
     {
+      "name": "Kvevlax",
+      "kind": "village",
+      "alternateNames": [
+        "Kveflax"
+      ]
+    },
+    {
+      "name": "handelsskolan i Jakobstad",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "handelsskola"
+        }
+      ]
+    },
+    {
       "name": "rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Där Grenman var vaktmästare och där lantdagsvalet hölls.",
+      "description": "Nykarleby rådhus där lantdagsvalet hölls 1908.",
+      "uses": [
+        {
+          "use": "rådhus"
+        },
+        {
+          "use": "vallokal"
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -37,53 +63,79 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Grenmans gård",
+      "kind": "farm",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Insjuknar på rådhuset under lantdagsvalet",
+      "title": "Grenman blir stadsfogde i Nykarleby",
+      "date": {
+        "year": 1873,
+        "circa": false,
+        "text": "1873"
+      },
+      "description": "Johan Fredrik Grenman kom till Nykarleby 1873 som stadsfogde och polis.",
+      "people": [
+        "Johan Fredrik Grenman"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Grenman lämnar polisyrket",
+      "date": {
+        "year": 1905,
+        "circa": false,
+        "text": "hösten 1905"
+      },
+      "description": "Efter över 30 år som polis i Nykarleby tog Johan Fredrik Grenman avsked hösten 1905.",
+      "people": [
+        "Johan Fredrik Grenman"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Grenman insjuknar under lantdagsvalet",
       "date": {
         "year": 1908,
         "month": 7,
         "day": 2,
         "circa": false,
-        "text": "torsdagen den 2 juli 1908"
+        "text": "torsdagen den 2 juli"
       },
+      "description": "Rådhusvaktmästare Grenman drabbades av hjärnblödning på rådhuset i Nykarleby under lantdagsvalet och dog några dagar senare.",
       "people": [
         "Johan Fredrik Grenman"
       ],
       "places": [
         "rådhuset"
       ]
-    },
-    {
-      "title": "Avlider i hjärnblödning",
-      "date": {
-        "year": 1908,
-        "circa": false,
-        "text": "måndagen efter insjuknandet, enligt notisen"
-      },
-      "people": [
-        "Johan Fredrik Grenman"
-      ],
-      "places": []
-    },
-    {
-      "title": "Kommer till Nykarleby som stadsfogde och polis",
-      "date": {
-        "year": 1873,
-        "circa": false
-      },
-      "people": [
-        "Johan Fredrik Grenman"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Under lantdagsvalet på rådhuset blir rådhusvaktmästare Grenman plötsligt illamående och måste föras hem. Några dagar senare är han död.",
-    "reason": "En dramatisk ögonblicksbild på en vanlig valdag, men notisen ger bara några rader.",
+    "pitch": "Under lantdagsvalet 1908 vaktar den gamle polisen Grenman rådhuset när han plötsligt blir sjuk och måste bäras hem. Fyra dagar senare är han död.",
+    "reason": "Valdagens folkvimmel och den plötsliga sjukdomen ger en dramatisk scen i stadens rådhus.",
     "characters": [
       "Johan Fredrik Grenman"
     ],
@@ -91,8 +143,37 @@
       "rådhuset"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Johan Fredrik Grenman",
+      "place": "Kvevlax",
+      "relation": "born",
+      "startYear": 1840,
+      "endYear": 1840
+    },
+    {
+      "person": "Johan Fredrik Grenman",
+      "place": "rådhuset",
+      "relation": "worked"
+    },
+    {
+      "person": "Johan Fredrik Grenman",
+      "place": "Nykarleby",
+      "relation": "worked",
+      "startYear": 1873
+    },
+    {
+      "person": "Johan Fredrik Grenman",
+      "place": "Nykarleby",
+      "relation": "died",
+      "startYear": 1908,
+      "endYear": 1908
+    }
+  ],
+  "images": [],
   "contentHash": "2a3b69a956b7c2f10d1d9e5f54176ed706924ce01602df2bbe1b69c53f42cf1f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

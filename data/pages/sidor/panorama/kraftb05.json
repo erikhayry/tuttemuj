@@ -1,34 +1,89 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/kraftb05.htm",
   "title": "Panorama från kraftverksbron 6 juli 2005",
-  "summary": "En panorama från kraftverksbron, taget 2005. Sidan berättar om älven och om Storbron, som invigdes 1817.",
+  "summary": "Ett panorama från kraftverksbron en julikväll 2005, med kyrkan, Storbron, seminariet och Florahemmet runt älven. Texten pekar ut bland annat seminariets huvudbyggnad från 1875, bad- och tvättinrättningen från 1950 och var Fåfängan låg.",
   "topics": [
     "panorama",
-    "kraftverket",
-    "storbron",
     "älven",
-    "2005"
+    "kraftverk",
+    "seminariet",
+    "stadsbild"
   ],
   "people": [
     {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
       "name": "Solveig Sjöskog",
       "alternateNames": [],
-      "roles": [],
-      "description": "Har berättat om sina minnen från älven."
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gösta Fagerholm",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Pelle Solvin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Bergbom",
+      "alternateNames": [],
+      "roles": [
+        "assessor"
+      ]
+    },
+    {
+      "name": "J. A. Lybeck",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Victor Malmberg",
+      "alternateNames": [],
+      "roles": [
+        "skulptör"
+      ]
     }
   ],
   "places": [
     {
-      "name": "kraftverksbron",
+      "name": "Kraftverksbron",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Fotografiet är taget här."
+      "alternateNames": [
+        "Lillbron"
+      ]
     },
     {
-      "name": "storbron",
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "description": "Renoverades 1992.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Invigdes 1817.",
+      "description": "Invigd 1817.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -39,57 +94,287 @@
       }
     },
     {
-      "name": "kyrkan",
-      "kind": "building",
+      "name": "Kärleksstigen",
+      "kind": "street",
       "alternateNames": [],
-      "description": "Renoverades 1992.",
       "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
+        "lat": 63.523054163526695,
+        "lng": 22.524079197302466,
         "match": "name",
-        "gazetteerName": "kyrkan",
+        "gazetteerName": "kärleksstigen",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bildningskansliet",
+      "kind": "building",
+      "alternateNames": [
+        "Normalskolan"
+      ],
+      "description": "Rymde tidigare Normalskolan.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "kansli"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
         "gazetteerKind": "building",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariets huvudbyggnad",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Före detta seminariets huvudbyggnad från 1875.",
+      "uses": [
+        {
+          "use": "seminarium",
+          "startYear": 1875
+        }
+      ]
+    },
+    {
+      "name": "Seminariets verkstadsbyggnad",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uppförd 1961–63."
+    },
+    {
+      "name": "Smedsbacka",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Pelle Solvins gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Står där assessor Bergboms gård fanns tidigare."
+    },
+    {
+      "name": "Topeliusparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5251781,
+        "lng": 22.5308346,
+        "match": "name",
+        "gazetteerName": "topeliusparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bad- och tvättinrättningen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Från 1950, väckte mycket kritik.",
+      "uses": [
+        {
+          "use": "badinrättning",
+          "startYear": 1950
+        },
+        {
+          "use": "tvättinrättning",
+          "startYear": 1950
+        }
+      ]
+    },
+    {
+      "name": "Florahemmet",
+      "kind": "building",
+      "alternateNames": [
+        "Lybeckska gården",
+        "J. A. Lybecks gård"
+      ],
+      "description": "F.d. J. A. Lybecks gård, numera Florahemmet.",
+      "geo": {
+        "lat": 63.5250366,
+        "lng": 22.5294727,
+        "match": "name",
+        "gazetteerName": "florahemmet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lybeckska gårdens finnstuga",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Floraparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Här står skulpturen Flora av Victor Malmberg.",
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gamla apoteket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ]
+    },
+    {
+      "name": "Fåfängan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
       }
     }
   ],
   "events": [
     {
+      "title": "Kyrkan renoveras",
+      "date": {
+        "year": 1992,
+        "circa": false,
+        "text": "när kyrkan renoverades 1992"
+      },
+      "description": "Nykarleby kyrka renoverades och tornet omgavs av träställningar.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
       "title": "Storbron invigs",
       "date": {
         "year": 1817,
         "circa": false,
-        "text": "1817"
+        "text": "invigdes 1817"
       },
+      "description": "Storbron över älven i Nykarleby invigdes.",
       "people": [],
-      "places": []
+      "places": [
+        "Storbron"
+      ]
     },
     {
-      "title": "Kyrkrenoveringen",
+      "title": "Första islossningen vid nya dammen",
       "date": {
-        "year": 1992,
+        "year": 1985,
         "circa": false,
-        "text": "1992"
+        "text": "den första islossningen 1985"
       },
+      "description": "Försiktighetsåtgärder vidtogs vid den första islossningen efter att den nya kraftverksdammen byggts.",
       "people": [],
-      "places": []
+      "places": [
+        "Kraftverksbron"
+      ]
     },
     {
-      "title": "Fotografiet tas",
+      "title": "Seminariets verkstadsbyggnad uppförs",
       "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 6,
+        "year": 1961,
+        "endYear": 1963,
         "circa": false,
-        "text": "6 juli 2005"
+        "text": "uppfördes 1961—63"
       },
+      "description": "Seminariets verkstadsbyggnad i Nykarleby uppfördes.",
+      "people": [],
+      "places": [
+        "Seminariets verkstadsbyggnad"
+      ]
+    },
+    {
+      "title": "Första fjärrvärmeledningen dras",
+      "date": {
+        "year": 2007,
+        "circa": false,
+        "text": "Den första fjärrvärmeledningsdragningen 2007"
+      },
+      "description": "Den första fjärrvärmeledningen drogs vid älven i Nykarleby.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Pelle Solvin",
+      "place": "Pelle Solvins gård",
+      "relation": "owned"
+    },
+    {
+      "person": "J. A. Lybeck",
+      "place": "Florahemmet",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kraftverksbron"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "5e17eb109d050132d2da594ab00ef777612ba63e04aca2614384b2efc54970d1",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

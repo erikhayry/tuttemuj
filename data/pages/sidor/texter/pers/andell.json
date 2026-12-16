@@ -1,29 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/andell.htm",
   "title": "Familjen Andell",
-  "summary": "Ett brev från en läsare med uppgifter om familjen Andell, bland annat om två systrar som skrev hälsningar på ett vykort. Sidan visar också ett foto på familjens sommarstuga vid Andra sjön.",
+  "summary": "Håkan Genberg identifierar avsändare och mottagare på två gamla vykort som familjen Andell: modern Hilda och döttrarna Toini och Astrid. Han skickar ett porträtt av dem och berättar om familjens sommarstuga vid Andra sjön.",
   "topics": [
-    "familjehistoria",
+    "släkt",
     "vykort",
-    "fotografi"
+    "porträtt"
   ],
   "people": [
-    {
-      "name": "Toini Andell",
-      "alternateNames": [],
-      "birthYear": 1894,
-      "deathYear": 1988,
-      "roles": [],
-      "description": "Syster till Astrid Andell."
-    },
-    {
-      "name": "Astrid Andell",
-      "alternateNames": [],
-      "birthYear": 1898,
-      "deathYear": 1987,
-      "roles": [],
-      "description": "Syster till Toini Andell."
-    },
     {
       "name": "Hilda Andell",
       "alternateNames": [
@@ -31,8 +15,21 @@
       ],
       "birthYear": 1865,
       "deathYear": 1948,
-      "roles": [],
-      "description": "Född Björkman. Mor till Toini och Astrid Andell."
+      "roles": []
+    },
+    {
+      "name": "Toini Andell",
+      "alternateNames": [],
+      "birthYear": 1894,
+      "deathYear": 1988,
+      "roles": []
+    },
+    {
+      "name": "Astrid Andell",
+      "alternateNames": [],
+      "birthYear": 1898,
+      "deathYear": 1987,
+      "roles": []
     },
     {
       "name": "Wilhelm Andell",
@@ -41,24 +38,30 @@
       ],
       "birthYear": 1864,
       "deathYear": 1938,
-      "roles": [],
-      "description": "Far till Toini och Astrid Andell. Tidigare Andersson."
+      "roles": []
     },
     {
       "name": "Maria Björkman",
-      "alternateNames": [],
+      "alternateNames": [
+        "Mommo"
+      ],
       "birthYear": 1843,
       "deathYear": 1902,
-      "roles": [],
-      "description": "Mormor till Toini och Astrid Andell."
+      "roles": []
+    },
+    {
+      "name": "Håkan Genberg",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Andra sjön",
       "kind": "waterbody",
-      "alternateNames": [],
-      "description": "Familjen Andells sommarstuga låg vid sjön.",
+      "alternateNames": [
+        "Andrasjön"
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -67,12 +70,27 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Familjen Andells sommarstuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Andra sjön."
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Wilhelm Andell",
+      "place": "Familjen Andells sommarstuga",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "31c6d2efd396353262b188aacf2bc396b9935a2725c9892c6ca44720eeb36077",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

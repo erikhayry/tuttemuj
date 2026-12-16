@@ -1,35 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/dobelngu.htm",
-  "title": "Georg Carl von Döbeln 1758–1820",
-  "summary": "Militären Georg Carl von Döbeln, som vann slaget vid Jutas 1808 och var en av de främsta svenska befälhavarna under 1808–09 års krig. Utdrag ur Uppslagsverket Finland.",
+  "title": "Georg Carl von Döbeln 1758–1820 i Uppslagsverket Finland",
+  "summary": "Uppslagsartikel om generalen Georg Carl von Döbeln (1758–1820), känd för sin svarta pannbindel. I kriget 1808 stred han bland annat vid Nykarleby och vann trots sjukdom den viktiga segern vid Jutas, som Runeberg gjorde till dikt.",
   "topics": [
     "1808–09 års krig",
     "militär",
-    "uppslagsverk"
+    "Jutas",
+    "biografi"
   ],
   "people": [
     {
       "name": "Georg Carl von Döbeln",
       "alternateNames": [
-        "G. C. von Döbeln"
+        "von Döbeln",
+        "Döbeln"
       ],
       "birthYear": 1758,
       "deathYear": 1820,
       "roles": [
         "militär",
+        "general",
+        "brigadchef",
+        "vice landshövding",
         "generallöjtnant"
-      ],
-      "description": "Chef för 3:e brigaden vid krigsutbrottet 1808."
+      ]
+    },
+    {
+      "name": "J. L. Runeberg",
+      "alternateNames": [],
+      "roles": [
+        "skald"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Juthas",
+      "name": "Jutas",
       "kind": "landmark",
       "alternateNames": [
-        "Jutas"
+        "Juthas"
       ],
-      "description": "Slaget vid Jutas 13 september 1808. Monument över Döbeln vid Juthas.",
+      "description": "Platsen för slaget vid Jutas 1808.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -38,11 +49,52 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Vinner segern vid Jutas",
+      "title": "Döbeln föds",
+      "date": {
+        "year": 1758,
+        "month": 4,
+        "day": 29,
+        "circa": false,
+        "text": "f. 29/4 1758 Västergötl."
+      },
+      "description": "Georg Carl von Döbeln föddes i Västergötland.",
+      "people": [
+        "Georg Carl von Döbeln"
+      ],
+      "places": []
+    },
+    {
+      "title": "Skottet vid Porrassalmi",
+      "date": {
+        "year": 1789,
+        "circa": false,
+        "text": "1789"
+      },
+      "description": "Döbeln fick ett muskötskott i pannan vid Porrassalmi och bar sedan en svart bindel.",
+      "people": [
+        "Georg Carl von Döbeln"
+      ],
+      "places": []
+    },
+    {
+      "title": "Slaget vid Jutas",
       "date": {
         "year": 1808,
         "month": 9,
@@ -50,19 +102,24 @@
         "circa": false,
         "text": "13/9 1808"
       },
+      "description": "Den sjuke Döbeln vann segern vid Jutas, som räddade den retirerande hären från att kringrännas.",
       "people": [
         "Georg Carl von Döbeln"
       ],
       "places": [
-        "Juthas"
+        "Jutas"
       ]
     },
     {
-      "title": "Utnämns till generallöjtnant",
+      "title": "Döbeln dör",
       "date": {
-        "year": 1813,
-        "circa": false
+        "year": 1820,
+        "month": 2,
+        "day": 16,
+        "circa": false,
+        "text": "d. 16/2 1820 Sthlm"
       },
+      "description": "Georg Carl von Döbeln dog i Stockholm.",
       "people": [
         "Georg Carl von Döbeln"
       ],
@@ -70,18 +127,21 @@
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Den sjuke generalen Döbeln, med ett muskötskott i pannan och en svart binda över såret, leder sina trupper vid Jutas i september 1808. Segern räddar den retirerande hären från att bli inringad. Senare för han trupperna över isen till Sverige.",
-    "reason": "Strid, sjukdom och en flykt över isen ger konkreta och spännande scener.",
+    "potential": "medium",
+    "pitch": "Med svart bindel över ett gammalt skottsår och svag av sjukdom leder Döbeln sina trupper vid Jutas i september 1808 och räddar hären som håller på att kringrännas.",
+    "reason": "En ikonisk hjälte med ett starkt visuellt kännetecken och en avgörande strid nära Nykarleby.",
     "characters": [
       "Georg Carl von Döbeln"
     ],
     "places": [
-      "Juthas"
+      "Jutas"
     ]
   },
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "a9efe7ed0269db7fbfcb6f165c41bb0e4d3632945703a2be160612690eee06a4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

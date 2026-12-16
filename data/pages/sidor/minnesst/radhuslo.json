@@ -1,33 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/radhuslo.htm",
   "title": "Rådhusurets lod",
-  "summary": "Lodet till rådhusuret, som förstördes vid stadsbranden 1858, har flyttats runt i staden. Sidan beskriver platserna det har stått på och en möjlig användning som hejare vid pålning.",
+  "summary": "Lodet till uret i det rådhus som förstördes i stadsbranden 1858 står på Rådhusets gårdsplan. Det har också använts som hejare när ångbåtsbryggan vid Andrasjön byggdes på 1860-talet.",
   "topics": [
-    "rådhusuret",
-    "stadsbranden 1858",
     "rådhuset",
-    "andrasjön"
+    "ur",
+    "stadsbranden 1858",
+    "ångbåtar"
   ],
   "people": [
     {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Källa till uppgiften att lodet användes som hejare vid pålning."
+      "roles": []
     },
     {
       "name": "Carl-Erik Backlund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev på Facebook att lodet fanns vid Andra sjön omkring 1948."
+      "roles": []
+    },
+    {
+      "name": "Maj-Britt Backlund",
+      "alternateNames": [
+        "Maj-Britt"
+      ],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "rådhuset",
+      "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Rådhuset där uret fanns före stadsbranden 1858. Lodet stod på gårdsplanen till 2003.",
+      "description": "Lodet står framför stupröret till vänster om entrén.",
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -38,12 +48,38 @@
       }
     },
     {
-      "name": "andrasjön",
+      "name": "Gamla rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Förstördes vid stadsbranden 1858.",
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "gamla rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Floraparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [
-        "andra sjön"
+        "Andra sjön"
       ],
-      "description": "Sjön där ångbåtsbryggan anlades i mitten av 1860-talet. Lodet ska ha legat här.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -54,77 +90,80 @@
       }
     },
     {
-      "name": "floraparken",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Platsen där branden 1858 började, enligt Lars Pensar föreslagen plats för lodet.",
-      "geo": {
-        "lat": 63.5242424,
-        "lng": 22.527701,
-        "match": "name",
-        "gazetteerName": "fåfängan",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
+      "name": "Ångbåtsbryggan vid Andrasjön",
+      "kind": "landmark",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Rådhuset förstörs i stadsbranden",
+      "title": "Rådhuset brinner",
       "date": {
         "year": 1858,
         "circa": false,
         "text": "stadsbranden 1858"
       },
-      "description": "Uret i rådhuset förstördes.",
+      "description": "Nykarlebys rådhus med sitt ur förstördes i stadsbranden; urets lod blev kvar.",
       "people": [],
       "places": [
-        "rådhuset"
+        "Gamla rådhuset"
       ]
     },
     {
-      "title": "Lodet flyttas till älvstranden",
+      "title": "Ångbåtsbryggan vid Andrasjön byggs",
+      "date": {
+        "year": 1865,
+        "circa": true,
+        "text": "i mitten på 1860-talet"
+      },
+      "description": "Rådhusurets lod användes som hejare när ångbåtsbryggan vid Andrasjön pålades.",
+      "people": [],
+      "places": [
+        "Ångbåtsbryggan vid Andrasjön",
+        "Andrasjön"
+      ]
+    },
+    {
+      "title": "Lodet flyttas",
       "date": {
         "year": 2003,
         "circa": false,
         "text": "sommaren 2003"
       },
+      "description": "Rådhusurets lod flyttades från Rådhusets gårdsplan till älvstranden vid kyrkan och tillbaka igen samma höst.",
       "people": [],
       "places": [
-        "rådhuset"
-      ]
-    },
-    {
-      "title": "Lodet flyttas tillbaka till rådhuset",
-      "date": {
-        "year": 2003,
-        "circa": false,
-        "text": "hösten 2003"
-      },
-      "people": [],
-      "places": [
-        "rådhuset"
-      ]
-    },
-    {
-      "title": "Lodet används som hejare vid pålning",
-      "date": {
-        "year": 1865,
-        "circa": true,
-        "text": "mitten på 1860-talet"
-      },
-      "description": "Enligt Stig Haglund användes lodet när ångbåtsbryggan anlades vid Andrasjön.",
-      "people": [
-        "Stig Haglund"
-      ],
-      "places": [
-        "andrasjön"
+        "Rådhuset"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rådhuset"
+      ],
+      "year": 2003
+    },
+    {
+      "image": 2,
+      "places": [
+        "Rådhuset"
+      ],
+      "year": 2007
+    },
+    {
+      "image": 3,
+      "places": [
+        "Andrasjön"
+      ]
+    }
+  ],
   "contentHash": "a8afe280dc26a8f5c2be02f14a695192b9838b831acfd9ae195d13cd0ede1878",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

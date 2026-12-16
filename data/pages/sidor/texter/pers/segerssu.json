@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/segerssu.htm",
   "title": "Selim Segerstam 1904–1963 i Uppslagsverket Finland",
-  "summary": "Uppslagsverksartikel om sångläraren och tonsättaren Selim Segerstam från Soklot, känd för Vår sångbok. Sidan nämner ett minnesprogram i Ahlbecksalen 2004.",
+  "summary": "Sångläraren och kompositören Selim Segerstam från Socklot var lektor vid Nykarleby seminarium och gav ut Vår sångbok 1952. Sidan nämner också att hundraårsminnet av honom och hustrun Viola firades 2004 i Ahlbecksalen med sångspelet ”Toner stå upp på nytt”.",
   "topics": [
-    "kompositör",
+    "musik",
     "sånglärare",
-    "körsång",
-    "Soklot",
-    "Uppslagsverket Finland"
+    "seminariet",
+    "biografi"
   ],
   "people": [
     {
@@ -19,37 +18,49 @@
       "deathYear": 1963,
       "roles": [
         "sånglärare",
+        "lektor",
         "kompositör",
         "kördirigent"
-      ]
+      ],
+      "description": "Född i Socklot, död i Helsingfors; utexaminerad från Nykarleby seminarium 1926."
     },
     {
       "name": "Viola Segerstam",
       "alternateNames": [],
       "roles": [],
-      "description": "Hustru."
+      "description": "Selims hustru."
     },
     {
       "name": "Leif Segerstam",
       "alternateNames": [],
-      "roles": [
-        "dirigent"
-      ],
-      "description": "Son."
+      "roles": [],
+      "description": "Selims son."
+    },
+    {
+      "name": "Gunilla Josefsson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ledde Segerstamkören 2004."
+    },
+    {
+      "name": "Bo Kronqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Reciterade vid jubileet 2004."
     }
   ],
   "places": [
     {
-      "name": "Soklot",
+      "name": "Socklot",
       "kind": "village",
       "alternateNames": [
-        "Socklot"
+        "Soklot"
       ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
@@ -57,8 +68,11 @@
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -72,11 +86,12 @@
     {
       "name": "Ahlbecksalen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Sal där hundraårsjubileet hölls 2004."
     },
     {
       "name": "Juthbacka teater",
-      "kind": "building",
+      "kind": "other",
       "alternateNames": [],
       "geo": {
         "lat": 63.51989683887683,
@@ -90,11 +105,13 @@
   ],
   "events": [
     {
-      "title": "Segerstam utexamineras från Nykarleby seminarium",
+      "title": "Segerstam utexamineras",
       "date": {
         "year": 1926,
-        "circa": false
+        "circa": false,
+        "text": "1926"
       },
+      "description": "Selim Segerstam utexaminerades från Nykarleby seminarium.",
       "people": [
         "Selim Segerstam"
       ],
@@ -103,39 +120,54 @@
       ]
     },
     {
-      "title": "Selim Segerstam avlider",
+      "title": "Vår sångbok ges ut",
       "date": {
-        "year": 1963,
-        "month": 10,
-        "day": 2,
-        "circa": false
+        "year": 1952,
+        "circa": false,
+        "text": "1952"
       },
+      "description": "Selim Segerstam gav ut Vår sångbok.",
       "people": [
         "Selim Segerstam"
       ],
       "places": []
     },
     {
-      "title": "Hundraårsminne av Selim och Viola Segerstam med sång- och musikspel",
+      "title": "Hundraårsminne i Ahlbecksalen",
       "date": {
         "year": 2004,
         "month": 7,
-        "circa": false
+        "circa": false,
+        "text": "I juli 2004"
       },
+      "description": "Hundraårsminnet av Selim och Viola Segerstams födelse firades med sång- och musikspelet ”Toner stå upp på nytt” i Ahlbecksalen.",
       "people": [
         "Selim Segerstam",
         "Viola Segerstam",
         "Leif Segerstam"
       ],
       "places": [
-        "Ahlbecksalen",
-        "Juthbacka teater"
+        "Ahlbecksalen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Selim Segerstam",
+      "place": "Socklot",
+      "relation": "born"
+    },
+    {
+      "person": "Selim Segerstam",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "6e8eadbfe75af4372e48c969f39f4e303d8d11f71bd98178479feb621741e11b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

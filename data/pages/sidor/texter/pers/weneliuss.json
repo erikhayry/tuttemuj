@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/weneliuss.html",
-  "title": "Kommissarie Wenelius 50 år (1945)",
-  "summary": "Gratulationsnotis om poliskommissarie Sigurd Wenelius och hans karriär, samt uppgiften att han målade akvareller under pseudonymen Wrakström.",
+  "title": "Kommissarie Wenelius 50 år i Österbottniska Posten 1945",
+  "summary": "Födelsedagsnotis från 1945 om poliskommissarien Sigurd Wenelius, som kom till Nykarleby 1925 och också var stadsfiskal och kamrer vid sparbanken. Han målade akvareller under pseudonymen Wrakström, bland annat av Topeliusparken.",
   "topics": [
     "polis",
+    "jägarrörelsen",
     "konst",
-    "personartikel",
-    "1940-talet"
+    "bank"
   ],
   "people": [
     {
@@ -19,9 +19,17 @@
       "roles": [
         "poliskommissarie",
         "stadsfiskal",
+        "åklagare",
         "kamrer",
-        "amatörmålare"
+        "amatörmålare",
+        "länsman"
       ]
+    },
+    {
+      "name": "Håkan Wenelius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Son, byggde båtar."
     },
     {
       "name": "Kurt Solvin",
@@ -29,36 +37,52 @@
       "roles": []
     },
     {
-      "name": "Håkan Wenelius",
-      "alternateNames": [],
-      "roles": [
-        "båtbyggare"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Anne-Maria Willman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Lämnade målningen."
     }
   ],
   "places": [
     {
-      "name": "Topeliiparken",
+      "name": "Polisinrättningen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "polis"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby sparbank",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
+      "geo": {
+        "lat": 63.52386396181246,
+        "lng": 22.53077221380886,
+        "match": "name",
+        "gazetteerName": "sparbanken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Topeliusparken",
       "kind": "landmark",
       "alternateNames": [
-        "Topelii park",
-        "Topeliipark"
+        "Topelii park"
       ],
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
         "match": "name",
-        "gazetteerName": "topeliiparken",
+        "gazetteerName": "topeliusparken",
         "gazetteerKind": "landmark",
         "source": "manual"
       }
@@ -78,35 +102,52 @@
     },
     {
       "name": "Källebacken",
-      "kind": "landmark",
-      "alternateNames": []
+      "kind": "district",
+      "alternateNames": [
+        "Källbacken"
+      ],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Laxön",
       "kind": "island",
       "alternateNames": []
-    },
-    {
-      "name": "Nykarleby sparbank",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52386396181246,
-        "lng": 22.53077221380886,
-        "match": "name",
-        "gazetteerName": "sparbanken",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Wenelius flyttade till Nykarleby som poliskommissarie",
+      "title": "Poliskommissarie i Nykarleby",
       "date": {
         "year": 1925,
-        "circa": false
+        "circa": false,
+        "text": "år 1925"
       },
+      "description": "Sigurd Wenelius flyttade till Nykarleby som poliskommissarie och började vid sparbanken.",
+      "people": [
+        "Sigurd Wenelius"
+      ],
+      "places": [
+        "Polisinrättningen",
+        "Nykarleby sparbank"
+      ]
+    },
+    {
+      "title": "Wenelius 50 år",
+      "date": {
+        "year": 1945,
+        "month": 7,
+        "day": 13,
+        "circa": false,
+        "text": "13.07.1945"
+      },
+      "description": "Poliskommissarien Sigurd Wenelius i Nykarleby fyllde 50 år.",
       "people": [
         "Sigurd Wenelius"
       ],
@@ -114,8 +155,31 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Sigurd Wenelius",
+      "place": "Polisinrättningen",
+      "relation": "worked",
+      "startYear": 1925
+    },
+    {
+      "person": "Sigurd Wenelius",
+      "place": "Nykarleby sparbank",
+      "relation": "worked",
+      "startYear": 1925
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topeliusparken"
+      ]
+    }
+  ],
   "contentHash": "8eff7956d3b10ec39da4bb6c0f5e1d17045fe94d536a68a96e22e469e7b9fe90",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

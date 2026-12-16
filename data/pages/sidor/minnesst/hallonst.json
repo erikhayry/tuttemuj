@@ -1,71 +1,140 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/hallonst.htm",
   "title": "Hallonstenen",
-  "summary": "Hallonstenen var en sten vid ett vägskäl där flera människor körde omkull. Erik Birck berättar om adjunkten Vesslin, som begravdes i förtid efter en olycka här och vaknade i kistan. Stenen kapades sedan ned till marknivån.",
+  "summary": "Hallonstenen låg vid vägskälet genom Rajåkern, där länsman Hallongren körde omkull och gav stenen dess namn. Adjunkten Mårten Kristian Vesslin körde också omkull där, ansågs död och begravdes, men vaknade i kistan.",
   "topics": [
-    "hallonstenen",
-    "olycka",
-    "begravning",
-    "1820-tal"
+    "sägner",
+    "olyckor",
+    "skendöd",
+    "vägar"
   ],
   "people": [
+    {
+      "name": "Hallongren",
+      "alternateNames": [],
+      "roles": [
+        "länsman"
+      ]
+    },
     {
       "name": "Mårten Kristian Vesslin",
       "alternateNames": [],
       "deathYear": 1824,
       "roles": [
         "adjunkt"
-      ],
-      "description": "Adjunkt i församlingen 1820–1824. Körde omkull vid stenen och begravdes i förtid."
+      ]
     },
     {
-      "name": "Hallongren",
+      "name": "Snellman",
       "alternateNames": [],
       "roles": [
-        "länsman"
-      ],
-      "description": "Körde omkull på stenen, som sedan fick sitt namn."
+        "prost"
+      ]
+    },
+    {
+      "name": "Gästrin",
+      "alternateNames": [],
+      "roles": [
+        "organist"
+      ]
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "hallonstenen",
+      "name": "Hallonstenen",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Sten vid vägskälet där man kom in genom Rajåkern från nya till gamla vägen. Avhuggen till jordytan efter olyckorna."
+      "description": "Sten vid vägskälet där man söderifrån kom in genom Rajåkern från nya till gamla vägen; senare avhuggen till marknivå.",
+      "nameOrigin": "Stenen fick sitt namn efter länsman Hallongren som körde omkull på den."
+    },
+    {
+      "name": "Rajåkern",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51610819236524,
+        "lng": 22.535090149581507,
+        "match": "name",
+        "gazetteerName": "rajåkern",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Likhuset",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Vesslin begravs i förtid",
+      "title": "Vesslin begravs levande",
       "date": {
         "year": 1824,
-        "circa": true,
-        "text": "omkring 1824"
+        "circa": false,
+        "text": "1820—1824, då han avled"
       },
-      "description": "Han hade kört omkull vid stenen och verkade död. Han begravdes i en gammal kista, men när den öppnades hade han vänt sig.",
+      "description": "Adjunkten Mårten Kristian Vesslin körde omkull vid Hallonstenen, ansågs död och lades i öppen grav i likhuset, där han vaknade innan han dog.",
       "people": [
         "Mårten Kristian Vesslin"
       ],
       "places": [
-        "hallonstenen"
+        "Hallonstenen",
+        "Likhuset"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Adjunkten Vesslin kör omkull vid det farliga vägskälet och verkar död. Han begravs i hast i en gammal kista från gravhuset, men när kistan öppnas har han vänt sig och blödit från en blodstörtning. Hans vakenhet kommer för sent för att rädda honom.",
-    "reason": "Det är en dramatisk scen med ett tydligt förlopp från olycka till förtida begravning, och stenen blir ett minne som står kvar i bygden.",
+    "pitch": "En adjunkt välter med kärran på den ökända Hallonstenen och ser livlös ut. Han läggs i en gammal kista i likhuset, men snart hörs ett gny därifrån.",
+    "reason": "Skendöd, en förbannad sten och en kuslig upptäckt i likhuset ger en klassisk rysare.",
     "characters": [
       "Mårten Kristian Vesslin",
       "Hallongren"
     ],
     "places": [
-      "hallonstenen"
+      "Hallonstenen",
+      "Likhuset"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Mårten Kristian Vesslin",
+      "place": "Likhuset",
+      "relation": "died"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Hallonstenen"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Hallonstenen"
+      ]
+    }
+  ],
   "contentHash": "1fa75201fc89461fb98af04cc4179beccf5ebdb919169574557077fed28774de",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

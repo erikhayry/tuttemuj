@@ -1,33 +1,176 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/gylden.htm",
   "title": "C. W. Gyldéns stadsplanekarta",
-  "summary": "Stadsplanekartan över Nykarleby som C. W. Gyldén gav ut 1841, med beskrivningstexten från 1844. Den visar att staden då hade 136 tomter och 1 076 invånare.",
+  "summary": "C. W. Gyldéns stadsplanekarta över Nykarleby från 1841 visar staden öster om älven med 136 tomter och omkring 1 076 invånare. Den tillhörande texten från 1844 räknar upp stadens offentliga hus, handel, sjöfart, ämbetsmän och borgmästare. Sidan berättar också om Gyldén och hans kartverk.",
   "topics": [
-    "gyldén",
+    "karta",
     "stadsplan",
-    "1841",
-    "1844"
+    "1800-talet",
+    "statistik"
   ],
   "people": [
     {
-      "name": "C. W. Gyldén",
+      "name": "Claes Wilhelm Gyldén",
       "alternateNames": [
-        "Claes Wilhelm Gyldén"
+        "C. W. Gyldén"
       ],
       "birthYear": 1802,
       "deathYear": 1872,
       "roles": [
-        "överdirektör vid lantmäteristyrelsen"
-      ],
-      "description": "Överdirektör för överstyrelsen för lantmäteriet och forstväsendet i Finland 1854–1872. Gav ut stadsplanekartorna 1837–1843."
+        "överdirektör",
+        "lantmätare"
+      ]
+    },
+    {
+      "name": "S.G. Hermelin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gustav II Adolf",
+      "alternateNames": [],
+      "roles": [
+        "kung"
+      ]
+    },
+    {
+      "name": "Johan Jacob Roth",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Anders Georgi Bochmüller",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Wilhelm Ross",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Johan Isaac Fahlander",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Joseph Klowenisch",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Samuel Brinck",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Johan Brinck",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Jean Christ. Gadd",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Carl Jacob Stenman",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Fredr. Calamnius",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "J Hæggström",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "djupsten",
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [
+        "Ny-Carleby",
+        "Joensuu"
+      ],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lappo älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Lappo elf"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Tjärhovet",
+      "kind": "landmark",
+      "alternateNames": [
+        "Tjerhofvet"
+      ],
+      "description": "Upplagsplats för tjära och virke vid älvmynningen.",
+      "uses": [
+        {
+          "use": "tjärhov"
+        }
+      ]
+    },
+    {
+      "name": "Djupsten",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Holme där skeppshamnen och varvet låg.",
+      "alternateNames": [
+        "Djupstens holme"
+      ],
+      "description": "Holme med skeppshamn och varv.",
+      "uses": [
+        {
+          "use": "skeppshamn"
+        },
+        {
+          "use": "varv"
+        }
+      ],
       "geo": {
         "lat": 63.5677881,
         "lng": 22.4825295,
@@ -36,71 +179,222 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uppförd 1708.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Med tornur, uppfört 1736.",
+      "uses": [
+        {
+          "use": "rådhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Skolhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Trivialskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1641
+        }
+      ],
+      "geo": {
+        "lat": 63.521920603003906,
+        "lng": 22.52700863939408,
+        "match": "name",
+        "gazetteerName": "trivialskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Stadsplanekartan över Nykarleby ges ut",
-      "date": {
-        "year": 1841,
-        "circa": false,
-        "text": "1841"
-      },
-      "people": [
-        "C. W. Gyldén"
-      ],
-      "places": []
-    },
-    {
-      "title": "Gyldéns textbok om städerna publiceras",
-      "date": {
-        "year": 1844,
-        "circa": false,
-        "text": "1844"
-      },
-      "description": "Innehåller historik och statistik om Nykarleby.",
-      "people": [
-        "C. W. Gyldén"
-      ],
-      "places": []
-    },
-    {
-      "title": "Stadens privilegier",
+      "title": "Stadsprivilegier",
       "date": {
         "year": 1620,
         "month": 9,
         "day": 7,
         "circa": false,
-        "text": "7 september 1620"
+        "text": "år 1620 den 7 September"
       },
+      "description": "Nykarleby fick sina stadsprivilegier.",
       "people": [],
       "places": []
     },
     {
-      "title": "Staden får stapelrättigheter",
+      "title": "Trivialskola inrättas",
+      "date": {
+        "year": 1641,
+        "circa": false
+      },
+      "description": "En trivialskola inrättades i Nykarleby men flyttades senare till Vasa.",
+      "people": [],
+      "places": [
+        "Trivialskolan"
+      ]
+    },
+    {
+      "title": "Landshövdingesätet till Nykarleby",
+      "date": {
+        "year": 1648,
+        "circa": false
+      },
+      "description": "Landshövdingesätet i Österbotten förlades till Nykarleby men flyttades snart därifrån.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Kyrkan uppförs",
+      "date": {
+        "year": 1708,
+        "circa": false
+      },
+      "description": "Nykarleby kyrka uppfördes.",
+      "people": [],
+      "places": [
+        "Kyrkan"
+      ]
+    },
+    {
+      "title": "Rådhuset uppförs",
+      "date": {
+        "year": 1736,
+        "circa": false
+      },
+      "description": "Nykarleby rådhus med tornur uppfördes.",
+      "people": [],
+      "places": [
+        "Rådhuset"
+      ]
+    },
+    {
+      "title": "Stapelrätt",
       "date": {
         "year": 1795,
-        "circa": false,
-        "text": "1795"
+        "circa": false
       },
+      "description": "Nykarleby fick stapelrättigheter.",
       "people": [],
       "places": []
     },
     {
-      "title": "Kartan trycks i faksimil",
+      "title": "Gyldéns stadsplanekarta",
+      "date": {
+        "year": 1841,
+        "circa": false
+      },
+      "description": "C. W. Gyldén ritade en stadsplanekarta över Nykarleby i skala 1:3200.",
+      "people": [
+        "Claes Wilhelm Gyldén"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Faksimiltryck av kartan",
       "date": {
         "year": 1984,
-        "circa": false,
-        "text": "1984"
+        "circa": false
       },
-      "description": "Lantmäteristyrelsen gav ut stadsplanerna i faksimil 1983–1984.",
-      "people": [],
+      "description": "Lantmäteristyrelsen gav ut Gyldéns stadsplanekarta över Nykarleby som faksimil.",
+      "people": [
+        "Claes Wilhelm Gyldén"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "map",
+  "relations": [
+    {
+      "person": "Samuel Brinck",
+      "place": "Nykarleby",
+      "relation": "worked",
+      "startYear": 1727,
+      "endYear": 1753
+    },
+    {
+      "person": "Johan Brinck",
+      "place": "Nykarleby",
+      "relation": "worked",
+      "startYear": 1753,
+      "endYear": 1782
+    },
+    {
+      "person": "Jean Christ. Gadd",
+      "place": "Nykarleby",
+      "relation": "worked",
+      "startYear": 1782,
+      "endYear": 1795
+    },
+    {
+      "person": "Carl Jacob Stenman",
+      "place": "Nykarleby",
+      "relation": "worked",
+      "startYear": 1796,
+      "endYear": 1819
+    },
+    {
+      "person": "Fredr. Calamnius",
+      "place": "Nykarleby",
+      "relation": "worked",
+      "startYear": 1819,
+      "endYear": 1836
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby"
+      ],
+      "year": 1841
+    }
+  ],
   "contentHash": "c036f5d8ad2f8d14dabde3df346d1aa37b86411dc3b37bdd9e4da1c44684e96c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

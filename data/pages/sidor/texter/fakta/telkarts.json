@@ -1,28 +1,36 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/telkarts.htm",
-  "title": "Plan över stadens telefonledningar",
-  "summary": "En karta över telefonledningarna när centralen låg i Missionshuset. Sidan berättar också om förslaget 1923 att flytta centralen till Rådhuset.",
+  "title": "Plan av Nykarleby Telefonbolags ledningar",
+  "summary": "En karta över telefonledningarna i Nykarleby centrum när telefoncentralen låg i Missionshuset. Ledningar gick också väster om älven till bland annat Högbacka, Smedsbacka, seminariet och Andrasjön, och kartan visar stadsplanen från 1912.",
   "topics": [
     "telefon",
     "karta",
-    "missionshuset",
-    "rådhuset",
-    "1923"
+    "stadsplan"
   ],
   "people": [
     {
       "name": "Folke Holmström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll kartan."
+      "roles": []
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
     }
   ],
   "places": [
     {
-      "name": "missionshuset",
+      "name": "Missionshuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Telefoncentralen låg här.",
+      "uses": [
+        {
+          "use": "telefoncentral"
+        }
+      ],
       "geo": {
         "lat": 63.52168882172475,
         "lng": 22.532311417528305,
@@ -33,10 +41,14 @@
       }
     },
     {
-      "name": "rådhuset",
+      "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Centralen fanns här från början.",
+      "uses": [
+        {
+          "use": "telefoncentral"
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -47,24 +59,9 @@
       }
     },
     {
-      "name": "smedsbacka",
-      "kind": "district",
-      "alternateNames": [],
-      "description": "Ledningar drogs hit.",
-      "geo": {
-        "lat": 63.52983378196397,
-        "lng": 22.523736715946278,
-        "match": "name",
-        "gazetteerName": "smedsbacka",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "högbacka",
+      "name": "Högbacka",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Ledningar drogs hit.",
       "geo": {
         "lat": 63.5329078,
         "lng": 22.5301899,
@@ -75,10 +72,35 @@
       }
     },
     {
-      "name": "andrasjön",
+      "name": "Smedsbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Ledningar drogs hit.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -91,19 +113,35 @@
   ],
   "events": [
     {
-      "title": "Förslag om att flytta telefoncentralen tillbaka till Rådhuset",
+      "title": "Förslag att flytta telefoncentralen",
       "date": {
         "year": 1923,
-        "circa": false,
-        "text": "vid årsmötet 1923"
+        "circa": false
       },
+      "description": "Vid telefonbolagets årsmöte föreslogs att centralen skulle flytta från Missionshuset tillbaka till rektorslokalen i Rådhuset.",
+      "people": [],
+      "places": [
+        "Missionshuset",
+        "Rådhuset"
+      ]
+    },
+    {
+      "title": "Ny stadsplan",
+      "date": {
+        "year": 1912,
+        "circa": false
+      },
+      "description": "Nykarleby fick en stadsplan som telefonledningskartan återger.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "map",
+  "relations": [],
+  "images": [],
   "contentHash": "16949ec3323953b83eb08788014c767ca9f16dd258684b14f729cd3a2e126061",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

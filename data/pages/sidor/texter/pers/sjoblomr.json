@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sjoblomr.htm",
   "title": "Rafael Sjöblom 1923–2011",
-  "summary": "Uppslagsverksartikel om fotografen Rafael Sjöblom, som drev fotoateljé i Nykarleby och har lämnat efter sig tusentals negativ av staden. Sidan har en lång lista över hans bilder av stadsmiljöer och yrkesutövare.",
+  "summary": "Kort presentation av fotografen Rafael Sjöblom, som hade ateljé på Mathesiusgatan 12 och sedan på Bangatan 5 fram till 1983. Han tog mest passfoton men hans arkiv rymmer också tusentals bilder av stadsmiljöer, butiker, yrkesfolk och industrier, och sidan länkar till många av dem.",
   "topics": [
-    "fotograf",
     "fotografi",
-    "stadsmiljöer",
-    "Nykarleby"
+    "stadsmiljö",
+    "industri"
   ],
   "people": [
     {
@@ -23,9 +22,17 @@
     {
       "name": "Mathesiusgatan 12",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Sandström/Lindroos"
+      ],
       "address": "Mathesiusgatan 12",
-      "description": "Sjöbloms verksamhet 1956–66; numera Sandström/Lindroos."
+      "uses": [
+        {
+          "use": "fotoateljé",
+          "startYear": 1956,
+          "endYear": 1966
+        }
+      ]
     },
     {
       "name": "Bangatan 5",
@@ -34,7 +41,14 @@
         "Bangatan 11"
       ],
       "address": "Bangatan 5",
-      "description": "Verksamhet till pensioneringen 1983; numret ändrades på 1990-talet till 11.",
+      "description": "Numret ändrades på 1990-talet till 11.",
+      "uses": [
+        {
+          "use": "fotoateljé",
+          "startYear": 1966,
+          "endYear": 1983
+        }
+      ],
       "geo": {
         "lat": 63.5206944,
         "lng": 22.5291949,
@@ -45,96 +59,44 @@
       }
     },
     {
-      "name": "Storbron",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [
+        "Soklot"
+      ],
       "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
+        "lat": 63.5756575,
+        "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "storbron",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
         "source": "manual"
       }
-    },
-    {
-      "name": "Topeliusparken",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5251781,
-        "lng": 22.5308346,
-        "match": "name",
-        "gazetteerName": "topeliusparken",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Seminariegatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5261522,
-        "lng": 22.5248821,
-        "match": "name",
-        "gazetteerName": "seminariegatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Lybecksgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5242987,
-        "lng": 22.536147,
-        "match": "name",
-        "gazetteerName": "lybecksgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Restaurang von Döbeln",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522418769115106,
-        "lng": 22.531700963103503,
-        "match": "name",
-        "gazetteerName": "restaurang von döbeln",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Hotel Eden",
-      "kind": "building",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Sjöblom börjar fotografera",
+      "title": "Fotointresset väcks",
       "date": {
         "year": 1952,
-        "circa": false
+        "circa": false,
+        "text": "år 1952"
       },
+      "description": "Efter flera år på sanatorium började Rafael Sjöblom fotografera.",
       "people": [
         "Rafael Sjöblom"
       ],
       "places": []
     },
     {
-      "title": "Sjöbloms verksamhet på Mathesiusgatan 12",
+      "title": "Ateljé på Mathesiusgatan",
       "date": {
         "year": 1956,
         "endYear": 1966,
         "circa": false,
-        "text": "1956–66"
+        "text": "År 1956–66"
       },
+      "description": "Rafael Sjöblom drev sin fotoverksamhet på Mathesiusgatan 12 i Nykarleby.",
       "people": [
         "Rafael Sjöblom"
       ],
@@ -143,11 +105,13 @@
       ]
     },
     {
-      "title": "Sjöblom pensioneras",
+      "title": "Pensionering",
       "date": {
         "year": 1983,
-        "circa": false
+        "circa": false,
+        "text": "pensioneringen 1983"
       },
+      "description": "Rafael Sjöblom gick i pension och lade ner fotoateljén på Bangatan.",
       "people": [
         "Rafael Sjöblom"
       ],
@@ -157,8 +121,33 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Rafael Sjöblom",
+      "place": "Socklot",
+      "relation": "born",
+      "startYear": 1923,
+      "endYear": 1923
+    },
+    {
+      "person": "Rafael Sjöblom",
+      "place": "Mathesiusgatan 12",
+      "relation": "ran",
+      "startYear": 1956,
+      "endYear": 1966
+    },
+    {
+      "person": "Rafael Sjöblom",
+      "place": "Bangatan 5",
+      "relation": "ran",
+      "startYear": 1966,
+      "endYear": 1983
+    }
+  ],
+  "images": [],
   "contentHash": "d49741f3132056d98cff590e876b6ea480b8557f29e46c75377d82bbf5b5c133",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

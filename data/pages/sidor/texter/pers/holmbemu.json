@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/holmbemu.htm",
   "title": "Mårten Holmberg 1854–1932",
-  "summary": "Uppslagsverksartikel om skolmannen Mårten Holmberg, som gick Nykarleby seminarium och blev folkskollärare i Helsingfors. Han var en framträdande gestalt i arbetarrörelsen och grundade lärarföreningar; även sonen Håkan Holmberg presenteras.",
+  "summary": "Lexikonartikel om skolmannen Mårten Holmberg från Vörå, som gick i Nykarleby seminariums första årgång och var folkskollärare i Helsingfors 1877–1927. Han var aktiv i arbetarrörelsen och grundade Finlands svenska allmänna folkskollärarförening 1900.",
   "topics": [
-    "folkskollärare",
+    "seminariet",
+    "skola",
     "arbetarrörelsen",
-    "lärarföreningar",
-    "Nykarleby seminarium",
     "biografi"
   ],
   "people": [
@@ -19,9 +18,10 @@
       "deathYear": 1932,
       "roles": [
         "skolman",
-        "fil.kand.",
-        "folkskollärare i Helsingfors"
-      ]
+        "folkskollärare",
+        "fil.kand."
+      ],
+      "description": "Folkskollärare i Helsingfors och föreningsgrundare inom lärar- och arbetarrörelsen."
     },
     {
       "name": "Håkan Holmberg",
@@ -30,18 +30,26 @@
       "deathYear": 1976,
       "roles": [
         "ämbetsman",
-        "jur.lic.",
-        "genealog",
-        "chef för statsrådets translatorsbyrå"
+        "genealog"
       ],
-      "description": "Mårten Holmbergs son; skrev faderns biografi och en matrikel över Finlands häradshövdingar."
+      "description": "Son till Mårten Holmberg."
     }
   ],
   "places": [
     {
+      "name": "Vörå",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "lärarseminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -52,93 +60,62 @@
       }
     },
     {
-      "name": "Vörå",
+      "name": "Nykarleby",
       "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Helsingfors",
-      "kind": "district",
-      "alternateNames": [
-        "Hfrs"
-      ]
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Mårten Holmberg föddes i Vörå",
-      "date": {
-        "year": 1854,
-        "month": 8,
-        "day": 13,
-        "circa": false,
-        "text": "13/8 1854"
-      },
-      "people": [
-        "Mårten Holmberg"
-      ],
-      "places": [
-        "Vörå"
-      ]
-    },
-    {
-      "title": "Holmberg var folkskollärare i Helsingfors",
+      "title": "Holmberg folkskollärare i Helsingfors",
       "date": {
         "year": 1877,
+        "endYear": 1927,
         "circa": false,
         "text": "1877—1927"
       },
-      "people": [
-        "Mårten Holmberg"
-      ],
-      "places": [
-        "Helsingfors"
-      ]
-    },
-    {
-      "title": "Holmberg medverkade till att stifta Finlands folkskollärare- och lärarinneförening",
-      "date": {
-        "year": 1893,
-        "circa": false,
-        "text": "1893"
-      },
+      "description": "Mårten Holmberg, utbildad vid Nykarleby seminarium, var folkskollärare i Helsingfors 1877–1927.",
       "people": [
         "Mårten Holmberg"
       ],
       "places": []
     },
     {
-      "title": "Holmberg grundade Finlands svenska allmänna folkskollärarförening",
+      "title": "Svenska folkskollärarföreningen grundas",
       "date": {
         "year": 1900,
         "circa": false,
         "text": "1900"
       },
+      "description": "Mårten Holmberg grundade Finlands svenska allmänna folkskollärarförening 1900.",
       "people": [
         "Mårten Holmberg"
       ],
       "places": []
-    },
-    {
-      "title": "Mårten Holmberg avled i Helsingfors",
-      "date": {
-        "year": 1932,
-        "month": 4,
-        "day": 30,
-        "circa": false,
-        "text": "30/4 1932"
-      },
-      "people": [
-        "Mårten Holmberg"
-      ],
-      "places": [
-        "Helsingfors"
-      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Mårten Holmberg",
+      "place": "Vörå",
+      "relation": "born",
+      "startYear": 1854,
+      "endYear": 1854
+    }
+  ],
+  "images": [],
   "contentHash": "83ca0a1ebc238c04889d4995d93fd38d902fb7926fdb59feece6cc481aeb78b1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

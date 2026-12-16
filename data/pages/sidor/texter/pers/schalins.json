@@ -1,26 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/schalins.htm",
   "title": "Familjen Schalin omkring 1900",
-  "summary": "Fotografi av bröderna Zachris och Leopold Schalin med söner omkring 1900. Zachris var seminariedirektor 1886–1904.",
+  "summary": "Ett foto från omkring 1900 visar bröderna Zachris Schalin, seminariedirektor 1886–1904, och Leopold Schalin med söner. Sidan länkar till artiklar om familjens medlemmar.",
   "topics": [
-    "fotografi",
-    "släkt",
+    "familjefoto",
     "seminariet"
   ],
   "people": [
     {
       "name": "Zacharias Schalin",
       "alternateNames": [
-        "Zachris"
+        "Zachris Schalin"
       ],
       "roles": [
         "seminariedirektor"
-      ]
+      ],
+      "description": "Seminariedirektor 1886–1904."
     },
     {
       "name": "Leopold Schalin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Zachris Schalins bror."
     },
     {
       "name": "Mikael Schalin",
@@ -29,25 +30,41 @@
       "description": "Tillhandahöll bilden."
     }
   ],
-  "places": [],
-  "events": [
+  "places": [
     {
-      "title": "Zachris Schalin är seminariedirektor",
-      "date": {
-        "year": 1886,
-        "endYear": 1904,
-        "circa": false,
-        "text": "1886–1904"
-      },
-      "people": [
-        "Zacharias Schalin"
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
-      "places": []
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Zacharias Schalin",
+      "place": "Nykarleby seminarium",
+      "relation": "ran",
+      "startYear": 1886,
+      "endYear": 1904
+    }
+  ],
+  "images": [],
   "contentHash": "b5438d43c70ff89b75723885afea40499ef538e99406a88bdf8142d653e6a088",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

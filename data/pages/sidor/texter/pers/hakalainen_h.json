@@ -1,89 +1,130 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hakalainen_h.html",
-  "title": "Bödeln Heikki Hakalainen",
-  "summary": "Berättelse om Heikki Matinpoika Hakalainen, länsbödeln som bosatte sig utanför tullporten i Nykarleby på 1660-talet. Berättelsen beskriver hans löneförhandling, en tobakssmuggling och en konflikt med tulltjänstemän.",
+  "title": "Bödeln Heikki Matinpoika Hakalainen",
+  "summary": "Om Heikki Matinpoika Hakalainen, Österbottens mest kända bödel, som bodde i en stuga utanför Nykarlebys tullstaket från 1660. Han avrättade över 100 personer, slogs med tulltjänstemän om sin sons smuggeltobak och anklagades 1695 för trolldom.",
   "topics": [
     "bödel",
-    "1600-tal",
-    "tull",
-    "smuggling",
-    "häxprocesser"
+    "rättsväsende",
+    "1600-talet",
+    "häxprocesser",
+    "smuggling"
   ],
   "people": [
     {
       "name": "Heikki Matinpoika Hakalainen",
       "alternateNames": [
-        "Heikki Hakalainen",
         "Hakalainen"
       ],
       "roles": [
-        "länsbödel",
-        "bödel"
+        "bödel",
+        "länsbödel"
       ],
-      "description": "Nykarlebybo och den tredje länsbödeln i Österbotten. Förordnades 1660 och verkade i drygt 40 år. Enligt senare forskning har han halshuggit eller hängt över 100 personer."
+      "description": "Österbottens tredje länsbödel, bosatt vid Nykarleby, verksam i drygt 40 år från 1660."
     },
     {
       "name": "Johan Graan",
       "alternateNames": [],
       "roles": [
         "landshövding"
-      ],
-      "description": "Ledde löneförhandlingarna i Vasa våren 1660."
+      ]
     },
     {
-      "name": "Hakalainens son",
+      "name": "Abraham Lindqvist",
       "alternateNames": [],
       "roles": [],
-      "description": "Smugglade 48 rullar tobak från Tallinn."
+      "description": "Möjligen en av de sista veteranerna från Stora nordiska kriget."
     },
     {
-      "name": "Hakalainens fru",
+      "name": "Armas Luukko",
       "alternateNames": [],
-      "roles": [],
-      "description": "Deltog i handgemänget med tulltjänstemännen."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Tullporten",
-      "kind": "landmark",
+      "name": "Nykarleby",
+      "kind": "village",
       "alternateNames": [],
-      "description": "Hakalainen fick en stuga i närheten av tullporten, utanför tullstaketet."
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "bödelns stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stuga byggd åt bödeln nära tullporten men utanför tullstaketet, kanske nära sockenstugan."
+    },
+    {
+      "name": "tullporten",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "sockenstugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52121940637777,
+        "lng": 22.52634999385902,
+        "match": "name",
+        "gazetteerName": "sockenstugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "stadens fängelse",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fängelse"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Hakalainen förordnas som länsbödel",
-      "date": {
-        "year": 1660,
-        "circa": false
-      },
-      "people": [
-        "Heikki Matinpoika Hakalainen"
-      ],
-      "places": []
-    },
-    {
-      "title": "Smugglingsaffären och handgemänget med tulltjänstemännen",
+      "title": "Hakalainen blir länsbödel",
       "date": {
         "year": 1660,
         "circa": false,
-        "text": "år ej angivet på sidan"
+        "text": "förordnades 1660"
       },
+      "description": "Heikki Matinpoika Hakalainen förordnades 1660 till Österbottens länsbödel och bosatte sig vid Nykarleby; lönen fastställdes samma vår i Vasa.",
+      "people": [
+        "Heikki Matinpoika Hakalainen",
+        "Johan Graan"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Slagsmål om smuggeltobak",
+      "description": "När tulltjänstemän kom till bödelns stuga i Nykarleby för att beslagta sonens smuggeltobak hotade Hakalainen dem med bilan, och han och hans fru fördes till stadens fängelse efter ett handgemäng.",
       "people": [
         "Heikki Matinpoika Hakalainen"
       ],
       "places": [
-        "Tullporten"
+        "bödelns stuga",
+        "stadens fängelse"
       ]
     },
     {
-      "title": "Åtalas för trolldom i Vasa hovrätt men friades",
+      "title": "Hakalainen anklagas för trolldom",
       "date": {
         "year": 1695,
         "circa": false,
-        "text": "våren 1695"
+        "text": "Våren 1695"
       },
+      "description": "Bödeln Hakalainen anklagades för trolldom i Vasa hovrätt våren 1695 men friades efter att ha sagt att han bara utövat folkläkekonst.",
       "people": [
         "Heikki Matinpoika Hakalainen"
       ],
@@ -92,19 +133,39 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Hakalainens son smugglar 48 rullar tobak från Tallinn. Tre tulltjänstemän skickas hem till bödeln för att beslagta godset. Bödeln lägger sin bila på bordet och hotar dem. Det blir handgemäng, och när han senare står inför rätten har han slagit sönder låset på sina handfängsel. Han säger att han inte tänker fly ändå.",
-    "reason": "En vass scen med hot, våld och en torr replik som bygger på en konkret händelse.",
+    "pitch": "Den enörade bödeln Hakalainen lever isolerad utanför Nykarlebys tullstaket, fruktad av alla. När tre tulltjänstemän kommer för att leta smuggeltobak lägger han bilan på bordet och hotar att hugga huvudet av dem, och det slutar i slagsmål där också hans fru deltar.",
+    "reason": "En fruktad utstött person, en hotfull replik och ett handgemäng ger en mörk och dramatisk serie.",
     "characters": [
-      "Heikki Matinpoika Hakalainen",
-      "Hakalainens fru",
-      "Hakalainens son"
+      "Heikki Matinpoika Hakalainen"
     ],
     "places": [
-      "Tullporten"
+      "bödelns stuga",
+      "stadens fängelse"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Heikki Matinpoika Hakalainen",
+      "place": "bödelns stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Heikki Matinpoika Hakalainen",
+      "place": "Nykarleby",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby"
+      ]
+    }
+  ],
   "contentHash": "98b9edaab9d990a9e0aed7911a0a48f81829be96ce2f88baedd8ed1b4913a1e7",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

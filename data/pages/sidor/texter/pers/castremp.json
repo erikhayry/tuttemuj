@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/castremp.htm",
-  "title": "Maria Castrén – första kvinnliga organisten",
-  "summary": "Porträtt av Maria Castrén, som blev Finlands första kvinnliga ordinarie organist i en lutherska kyrka och var lektor i sång och musik vid Nykarleby seminarium. Texten är skriven av Carita Björkstrand.",
+  "title": "Maria Castrén – första kvinnliga organisten i vårt lands lutherska kyrka, av Carita Björkstrand",
+  "summary": "Maria Castrén (1871–1969) fick 1902 dispens från sitt kön och blev Finlands första kvinnliga organist, i Nykarleby kyrka, där hon spelade i 51 år. Hon seglade från Tunnholmen till kyrkan, var lektor i musik vid seminariet och länge enda kvinnan i stadsfullmäktige.",
   "topics": [
     "musik",
-    "kyrkomusik",
+    "orgel",
+    "kyrka",
     "kvinnohistoria",
-    "seminarium"
+    "seminariet"
   ],
   "people": [
     {
@@ -17,10 +18,74 @@
       "roles": [
         "organist",
         "lektor i sång och musik",
-        "lärare i spelning",
+        "stadsfullmäktig",
         "director musices"
+      ]
+    },
+    {
+      "name": "Alarik Castrén",
+      "alternateNames": [
+        "Erik Alarik Castrén"
       ],
-      "description": "Första kvinnliga ordinarie organisten i Finlands evangelisk-lutherska kyrka. Enda kvinnan i Nykarleby stadsfullmäktige under 27 år."
+      "roles": [
+        "häradshövding",
+        "domare"
+      ],
+      "description": "Maria Castréns far."
+    },
+    {
+      "name": "Maria Castrén d.ä.",
+      "alternateNames": [
+        "Marie Castrén",
+        "Maria Burman"
+      ],
+      "roles": [],
+      "description": "Maria Castréns mor, död i Alavo vid 81 års ålder."
+    },
+    {
+      "name": "Fale Burman",
+      "alternateNames": [],
+      "roles": [
+        "riksdagsman"
+      ]
+    },
+    {
+      "name": "Hasselblatt",
+      "alternateNames": [],
+      "roles": [
+        "organist"
+      ]
+    },
+    {
+      "name": "Gästrin",
+      "alternateNames": [],
+      "roles": [
+        "organist"
+      ]
+    },
+    {
+      "name": "Erik Bergman",
+      "alternateNames": [],
+      "roles": [
+        "tonsättare"
+      ]
+    },
+    {
+      "name": "Pehr Tonberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Holger Haglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Carita Björkstrand",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
     }
   ],
   "places": [
@@ -41,6 +106,11 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -51,16 +121,55 @@
       }
     },
     {
-      "name": "Solbacka",
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Domarbacka",
+      "kind": "farm",
+      "alternateNames": [
+        "Domarbacka gård"
+      ],
+      "description": "Gård i Vexala."
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kopukka gård",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Maria Castréns gård i Nykarleby."
+      "description": "Gård i Tornedalen."
+    },
+    {
+      "name": "Tunnholmen",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Maria Castréns sommarställe."
     },
     {
       "name": "Andra sjön",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Hon seglade ofta till Andra sjön.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -71,24 +180,9 @@
       }
     },
     {
-      "name": "Badhusstigen",
-      "kind": "street",
-      "alternateNames": [],
-      "description": "Gatunamnet kommer från ett badhus i närheten.",
-      "geo": {
-        "lat": 63.52254449999999,
-        "lng": 22.5185687,
-        "match": "name",
-        "gazetteerName": "badhusstigen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Bonäs",
       "kind": "village",
       "alternateNames": [],
-      "description": "Där hon ibland fick paddla iland när det var stiltje.",
       "geo": {
         "lat": 63.42140101603979,
         "lng": 22.262697788821946,
@@ -97,15 +191,107 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Solbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Maria Castréns gård vid älven."
+    },
+    {
+      "name": "Stadskvarnen",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5209475,
+        "lng": 22.5250358,
+        "match": "name",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Älvbrantshusen",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Forsvikslindan",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Badhusstigen",
+      "kind": "street",
+      "alternateNames": [],
+      "nameOrigin": "Gatan har fått sitt namn efter ett badhus som låg någonstans på Forsvikslindan.",
+      "geo": {
+        "lat": 63.52254449999999,
+        "lng": 22.5185687,
+        "match": "name",
+        "gazetteerName": "badhusstigen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kallas som organist till Nykarleby",
+      "title": "Maria Castrén föds",
+      "date": {
+        "year": 1871,
+        "circa": false,
+        "text": "år 1871"
+      },
+      "description": "Maria Castrén föddes i Nedertorneå; familjen flyttade året därpå till Munsala.",
+      "people": [
+        "Maria Castrén"
+      ],
+      "places": []
+    },
+    {
+      "title": "Organist i Munsala",
+      "date": {
+        "year": 1893,
+        "endYear": 1895,
+        "circa": false,
+        "text": "1893—1895"
+      },
+      "description": "Maria Castrén var organist i Munsala.",
+      "people": [
+        "Maria Castrén"
+      ],
+      "places": [
+        "Munsala"
+      ]
+    },
+    {
+      "title": "Organist i Nykarleby",
       "date": {
         "year": 1899,
-        "circa": false
+        "circa": false,
+        "text": "1899"
       },
+      "description": "Maria Castrén kallades som organist till Nykarleby när organisten Gästrin blev sjuk.",
+      "people": [
+        "Maria Castrén",
+        "Gästrin"
+      ],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Dispens från sitt kön",
+      "date": {
+        "year": 1902,
+        "month": 1,
+        "day": 20,
+        "circa": false,
+        "text": "den 20 januari 1902"
+      },
+      "description": "Senaten gav Maria Castrén dispens, och hon blev den första kvinnan i Finland som fick söka och fick en ordinarie organisttjänst, i Nykarleby.",
       "people": [
         "Maria Castrén"
       ],
@@ -114,41 +300,26 @@
       ]
     },
     {
-      "title": "Får dispens från Kejserliga senaten att söka organisttjänsten",
+      "title": "Director musices",
       "date": {
-        "year": 1902,
-        "month": 1,
-        "day": 20,
+        "year": 1951,
         "circa": false,
-        "text": "20 januari 1902"
+        "text": "år 1951"
       },
+      "description": "Maria Castrén fick titeln director musices efter 51 år som organist.",
       "people": [
         "Maria Castrén"
       ],
       "places": []
     },
     {
-      "title": "Lektor i sång och musik vid Nykarleby seminarium",
-      "date": {
-        "year": 1933,
-        "circa": false
-      },
-      "people": [
-        "Maria Castrén"
-      ],
-      "places": [
-        "Nykarleby seminarium"
-      ]
-    },
-    {
-      "title": "Avlider i Nykarleby",
+      "title": "Maria Castrén dör",
       "date": {
         "year": 1969,
-        "month": 2,
-        "day": 24,
         "circa": false,
-        "text": "24 februari 1969"
+        "text": "1969"
       },
+      "description": "Maria Castrén dog i Nykarleby, 98 år gammal, och donerade sin egendom.",
       "people": [
         "Maria Castrén"
       ],
@@ -157,17 +328,70 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "År 1899 kallas Maria Castrén som organist till Nykarleby kyrka, men kyrkolagen tillåter bara män att söka ordinarie tjänst. Hon ansöker om dispens från Kejserliga senaten, får den i januari 1902 och vinner tjänsten över en manlig konkurrent.",
-    "reason": "En konflikt mot regler och konkurrent med en tydlig seger, och ett personligt porträtt med många konkreta detaljer.",
+    "pitch": "Kyrkolagen säger att bara en man får bli organist, men Maria Castrén ansöker hos senaten om dispens från sitt kön – och vinner tjänsten. Sedan seglar hon med koralböckerna i båten från Tunnholmen till kyrkan, och när vinden dör paddlar hon i land och springer i långkjol.",
+    "reason": "En tydlig kamp mot orättvisa, en segerrik vändpunkt och livfulla, visuella vardagsscener.",
     "characters": [
-      "Maria Castrén"
+      "Maria Castrén",
+      "Gästrin"
     ],
     "places": [
-      "Nykarleby kyrka"
+      "Nykarleby kyrka",
+      "Tunnholmen",
+      "Andra sjön",
+      "Bonäs"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Maria Castrén",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1899
+    },
+    {
+      "person": "Maria Castrén",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Maria Castrén",
+      "place": "Tunnholmen",
+      "relation": "lived"
+    },
+    {
+      "person": "Maria Castrén",
+      "place": "Solbacka",
+      "relation": "owned"
+    },
+    {
+      "person": "Alarik Castrén",
+      "place": "Domarbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Fale Burman",
+      "place": "Kopukka gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [],
+      "year": 2015
+    },
+    {
+      "image": 3,
+      "places": [
+        "Solbacka",
+        "Stadskvarnen"
+      ],
+      "year": 1934
+    }
+  ],
   "contentHash": "75b65cb5093f972629c0f6ecbb66a0644d5b1fa5762bdf02236103a9679a9bec",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

@@ -1,67 +1,155 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/ekrooskh.html",
   "title": "Klas Henrik Ekroos",
-  "summary": "Minnesnotis om apotekaren Klas Henrik Ekroos, som köpte apoteket i Nykarleby 1880, grundade en vattenfabrik och lät bygga ett bönehus. Han avled i Borgå 1925.",
+  "summary": "Apotekaren Klas Henrik Ekroos från Pernå köpte 1880 apoteket i Nykarleby, grundade en vattenfabrik och byggde ett bönehus på egen bekostnad. Han var också en av grundarna av de första evangeliska tidningarna i Finland och dog i Borgå 1925.",
   "topics": [
     "apotek",
-    "religiöst arbete",
-    "minnesruna"
+    "religion",
+    "väckelse",
+    "dödsruna",
+    "industri"
   ],
   "people": [
     {
       "name": "Klas Henrik Ekroos",
       "alternateNames": [],
+      "deathYear": 1925,
       "roles": [
         "apotekare",
+        "provisor",
         "expeditionsföreståndare",
-        "bankdirektör"
-      ],
-      "description": "Född på Bergby egendom i Pernå. Bosatt i Nykarleby från 1880. Ordförande för Lutherska Evangeliföreningen 1894. Bosatt i Borgå från 1914."
+        "bankdirektör",
+        "stadsfullmäktig",
+        "redaktör"
+      ]
+    },
+    {
+      "name": "Erik Åhman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Einar Hedström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Nykarleby apotek",
+      "name": "Apoteket i Nykarleby",
       "kind": "building",
       "alternateNames": [],
-      "description": "Apoteket som Ekroos köpte 1880 och senare sålde."
-    },
-    {
-      "name": "Ekroos bönehus",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Bönehus i Nykarleby som Ekroos lät bygga på egen bekostnad."
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Ekroos vattenfabrik",
       "kind": "building",
       "alternateNames": [],
-      "description": "Vattenfabrik som Ekroos grundade i staden."
+      "description": "Vattenfabrik i Nykarleby grundad av Klas Henrik Ekroos.",
+      "uses": [
+        {
+          "use": "vattenfabrik"
+        }
+      ]
+    },
+    {
+      "name": "Ekroos bönehus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bönehus i Nykarleby uppfört på Ekroos bekostnad.",
+      "uses": [
+        {
+          "use": "bönehus"
+        }
+      ]
+    },
+    {
+      "name": "Nybrostranden",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Bergby egendom",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Egendom i Pernå."
     }
   ],
   "events": [
     {
-      "title": "Köper apoteket i Nykarleby",
+      "title": "Apotekare",
+      "date": {
+        "year": 1870,
+        "circa": false,
+        "text": "år 1870"
+      },
+      "description": "Klas Henrik Ekroos blev provisor och apotekare.",
+      "people": [
+        "Klas Henrik Ekroos"
+      ],
+      "places": []
+    },
+    {
+      "title": "Lutherska Evangeliföreningen",
+      "date": {
+        "year": 1875,
+        "circa": false,
+        "text": "År 1875"
+      },
+      "description": "Ekroos blev expeditionsföreståndare vid Lutherska Evangeliföreningen och var med och grundade tidningarna Sändebudet och Sanansaattaja.",
+      "people": [
+        "Klas Henrik Ekroos"
+      ],
+      "places": []
+    },
+    {
+      "title": "Apoteket i Nykarleby köps",
       "date": {
         "year": 1880,
-        "circa": false
+        "circa": false,
+        "text": "År 1880"
       },
+      "description": "Klas Henrik Ekroos köpte apoteket i Nykarleby och grundade en vattenfabrik i staden.",
       "people": [
         "Klas Henrik Ekroos"
       ],
       "places": [
-        "Nykarleby apotek"
+        "Apoteket i Nykarleby",
+        "Ekroos vattenfabrik"
       ]
     },
     {
-      "title": "Avlider i Borgå",
+      "title": "Ekroos dör",
       "date": {
         "year": 1925,
         "month": 6,
         "day": 6,
         "circa": false,
-        "text": "6 juni 1925"
+        "text": "den 6 juni 1925"
       },
+      "description": "Apotekaren Klas Henrik Ekroos dog i Borgå.",
       "people": [
         "Klas Henrik Ekroos"
       ],
@@ -69,8 +157,33 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Klas Henrik Ekroos",
+      "place": "Bergby egendom",
+      "relation": "born"
+    },
+    {
+      "person": "Klas Henrik Ekroos",
+      "place": "Apoteket i Nykarleby",
+      "relation": "owned",
+      "startYear": 1880
+    },
+    {
+      "person": "Klas Henrik Ekroos",
+      "place": "Ekroos vattenfabrik",
+      "relation": "ran"
+    },
+    {
+      "person": "Klas Henrik Ekroos",
+      "place": "Ekroos bönehus",
+      "relation": "built"
+    }
+  ],
+  "images": [],
   "contentHash": "b2c415d97586c1112d6890f0e2f2502bb50a76d423a07e69a213e0d8aacf9673",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

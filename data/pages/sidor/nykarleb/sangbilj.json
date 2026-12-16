@@ -1,21 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/sangbilj.htm",
   "title": "Sångfestmärken",
-  "summary": "En lista över sångfester i Nykarleby och närliggande byar från 1914 och framåt, med platser och datum.",
+  "summary": "En lista över sångfester i Nykarleby och grannkommunerna 1914–1977, med festmärken ur Lars Pensars samlingar. Festerna hölls bland annat i Rummelbacken, vid Kristliga folkhögskolan, i Socklot och på Kuddnäs.",
   "topics": [
     "sångfest",
-    "sång- och musikfesten",
-    "1914",
-    "rummelbacken",
-    "kristliga folkhögskolan"
+    "musik",
+    "föreningar"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mats Björkstrand",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Nelly Fågelbärj",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
-      "name": "rummelbacken",
-      "kind": "other",
+      "name": "Rummelbacken",
+      "kind": "district",
       "alternateNames": [],
-      "description": "Plats för sångfester 1919 och 1928.",
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -26,10 +39,9 @@
       }
     },
     {
-      "name": "kristliga folkhögskolan",
+      "name": "Kristliga folkhögskolan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Plats för sångfester 1923 och senare.",
       "geo": {
         "lat": 63.5275083,
         "lng": 22.5269437,
@@ -40,24 +52,9 @@
       }
     },
     {
-      "name": "kuddnäs",
-      "kind": "district",
-      "alternateNames": [],
-      "description": "Plats för sångfesten 1953.",
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "socklot",
+      "name": "Socklot",
       "kind": "village",
       "alternateNames": [],
-      "description": "Plats för sångfesten 1933.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -66,16 +63,32 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Sång- och musikfesten",
+      "title": "Sång- och musikfesten 1914",
       "date": {
         "year": 1914,
+        "month": 6,
+        "day": 26,
         "circa": false,
-        "text": "1914"
+        "text": "26–28/6 1914"
       },
+      "description": "Sång- och musikfesten hölls i Nykarleby.",
       "people": [],
       "places": []
     },
@@ -83,26 +96,54 @@
       "title": "Sångfest i Rummelbacken",
       "date": {
         "year": 1919,
+        "month": 6,
+        "day": 8,
         "circa": false,
         "text": "8–9/6 1919"
       },
+      "description": "En sångfest hölls i Rummelbacken i Nykarleby.",
       "people": [],
-      "places": []
+      "places": [
+        "Rummelbacken"
+      ]
     },
     {
-      "title": "Sångfest vid Kristliga Folkhögskolan",
+      "title": "Sångfest i Socklot",
       "date": {
-        "year": 1923,
+        "year": 1932,
+        "month": 5,
+        "day": 20,
         "circa": false,
-        "text": "7–8/7 1923"
+        "text": "20/5 1932"
       },
+      "description": "Nykarlebynejdens Sång- och Musikförbund höll sångfest i Socklot.",
       "people": [],
-      "places": []
+      "places": [
+        "Socklot"
+      ]
+    },
+    {
+      "title": "Sångfest på Kuddnäs",
+      "date": {
+        "year": 1945,
+        "month": 7,
+        "day": 1,
+        "circa": false,
+        "text": "1/7 1945"
+      },
+      "description": "Nykarlebynejdens sång- och musikförbund höll sångfest på Kuddnäs.",
+      "people": [],
+      "places": [
+        "Kuddnäs"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [],
+  "images": [],
   "contentHash": "384a7e600acbd39f5a6eb93d1944110dace87febf2c24ac67c5e70eb76ff1d52",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

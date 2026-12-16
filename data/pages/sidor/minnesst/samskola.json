@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/samskola.htm",
   "title": "Nykarleby samskola 1919–1970",
-  "summary": "En minnesplatta på en byggnad vid Borgaregatan visar var Nykarleby samskola verkade 1920–1970. Skolan grundades 1919 och började i rådhuset. Två medlemmar av den sista direktionen tog initiativet till plattan.",
+  "summary": "En minnesplatta på norra gaveln mot Borgaregatan visar var Nykarleby samskola verkade 1920–1970. Skolan grundades 1919 i Rådhuset, och huset på platsen byggdes senare av Bröderna Sjöholm.",
   "topics": [
-    "nykarleby samskola",
-    "skolhistoria",
-    "borgaregatan",
-    "minnesplatta"
+    "skolor",
+    "samskola",
+    "minnestavlor"
   ],
   "people": [
     {
@@ -14,24 +13,29 @@
       "alternateNames": [],
       "roles": [
         "bankdirektör"
-      ],
-      "description": "Initiativtagare till minnesplattan. Medlem i samskolans sista direktion."
+      ]
     },
     {
       "name": "Georg Karlsson",
       "alternateNames": [],
       "roles": [
         "lantmäteriingenjör"
-      ],
-      "description": "Initiativtagare till minnesplattan. Medlem i samskolans sista direktion."
+      ]
     }
   ],
   "places": [
     {
-      "name": "nykarleby samskola",
+      "name": "Nykarleby samskola",
       "kind": "building",
       "alternateNames": [],
-      "description": "Skolan som verkade 1920–1970 på platsen vid Borgaregatan. Grundades 1919 och började i rådhuset.",
+      "description": "Skolan verkade på platsen 1920–1970; i dag står där ett kontors-, affärs- och bostadshus byggt av Bröderna Sjöholm.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1920,
+          "endYear": 1970
+        }
+      ],
       "geo": {
         "lat": 63.5236294,
         "lng": 22.5307873,
@@ -42,10 +46,9 @@
       }
     },
     {
-      "name": "borgaregatan",
+      "name": "Borgaregatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Den norra gaveln av byggnaden vid gatan bär minnesplattan.",
       "geo": {
         "lat": 63.5232479,
         "lng": 22.5356973,
@@ -53,6 +56,32 @@
         "gazetteerName": "borgaregatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
       }
     }
   ],
@@ -62,31 +91,59 @@
       "date": {
         "year": 1919,
         "circa": false,
-        "text": "1919"
+        "text": "Skolan grundades dock 1919"
       },
-      "description": "Skolan började i rådhuset.",
+      "description": "Nykarleby samskola grundades och började sin verksamhet i Rådhuset.",
       "people": [],
       "places": [
-        "nykarleby samskola"
+        "Nykarleby samskola",
+        "Rådhuset"
       ]
     },
     {
-      "title": "Samskolan verkar på platsen vid Borgaregatan",
+      "title": "Samskolan verkar vid Borgaregatan",
       "date": {
         "year": 1920,
         "endYear": 1970,
         "circa": false,
-        "text": "1920–1970"
+        "text": "1920—1970"
       },
+      "description": "Nykarleby samskola hade sitt skolhus vid Borgaregatan, där en minnesplatta nu sitter.",
       "people": [],
       "places": [
-        "nykarleby samskola"
+        "Nykarleby samskola",
+        "Borgaregatan"
+      ]
+    },
+    {
+      "title": "Minnestavla över J. V. Snellman",
+      "date": {
+        "year": 2006,
+        "circa": false,
+        "text": "2006"
+      },
+      "description": "En minnestavla över J. V. Snellman sattes upp på fasaden mot esplanaden.",
+      "people": [],
+      "places": [
+        "Esplanaden"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby samskola",
+        "Borgaregatan"
+      ],
+      "year": 2007
+    }
+  ],
   "contentHash": "18628671f49a96bfb069d0bf79c5566fd25f347ea9a357c369993f52ee6bf128",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

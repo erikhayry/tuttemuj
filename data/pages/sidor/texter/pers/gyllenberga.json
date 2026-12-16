@@ -1,26 +1,47 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/gyllenberga.html",
-  "title": "Arno Gyllenberg 60 år 1947",
-  "summary": "Gratulationsnotis i Österbottniska Posten till ingenjören Arno Gyllenberg, född i Nykarleby, som fyllde 60 år 1947. Han byggde upp ett eget industriföretag i Kärrfors i Forsby efter en lång karriär som ingenjör i Vasa.",
+  "title": "Arno Gyllenberg 60 år i Österbottniska Posten 1947",
+  "summary": "Hyllningsnotis från 1947 om ingenjör Arno Gyllenberg, född i Nykarleby, som byggde turbinanläggningar och kvarnar åt Vasa Labor. Senare drev han eget såg- och elverk och ett gjuteri vid Kärrfors i Forsby.",
   "topics": [
     "industri",
-    "ingenjör",
-    "jubileum",
-    "Forsby"
+    "ingenjörer",
+    "sågverk",
+    "elektricitet",
+    "gjuteri"
   ],
   "people": [
     {
       "name": "Arno Gyllenberg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gylleneberg"
+      ],
       "roles": [
         "ingenjör",
-        "industriman",
-        "chef för Vasa Labors tekniska avdelning"
+        "företagare",
+        "besiktningsman"
       ],
-      "description": "Född i Nykarleby. Fyllde 60 år på påsklördagen 1947. Chef för Vasa Labors tekniska avdelning från 1919. Bedrev sågrörelse och senare gjuteri i Kärrfors."
+      "description": "Född i Nykarleby, chef för Vasa Labors tekniska avdelning och senare företagare vid Kärrfors."
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
     {
       "name": "Forsby",
       "kind": "village",
@@ -36,39 +57,112 @@
     },
     {
       "name": "Kärrfors",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "I Forsby, där Gyllenberg drev sitt industriföretag.",
+      "uses": [
+        {
+          "use": "sågverk"
+        },
+        {
+          "use": "elverk"
+        },
+        {
+          "use": "gjuteri"
+        }
+      ]
+    },
+    {
+      "name": "industriskolan i Vasa",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Outokumpu gruva",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby järnväg",
       "kind": "other",
       "alternateNames": [],
-      "description": "Industriföretag i Forsby där Gyllenberg bedrev sågrörelse och senare gjuteri."
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Blir chef för Vasa Labors tekniska avdelning",
+      "title": "Gyllenberg blir chef vid Vasa Labor",
       "date": {
         "year": 1919,
-        "circa": false
+        "circa": false,
+        "text": "1919"
       },
+      "description": "Arno Gyllenberg blev 1919 chef för Vasa Labors tekniska avdelning och byggde turbinanläggningar och kvarnar i Österbotten.",
       "people": [
         "Arno Gyllenberg"
       ],
       "places": []
     },
     {
-      "title": "Fyller 60 år",
+      "title": "Arno Gyllenberg fyller 60",
       "date": {
         "year": 1947,
         "circa": false,
-        "text": "påsklördagen 1947"
+        "text": "påsklördagen"
       },
+      "description": "Ingenjör Arno Gyllenberg i Forsby fyllde 60 år på påsklördagen 1947.",
       "people": [
         "Arno Gyllenberg"
       ],
-      "places": []
+      "places": [
+        "Forsby"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Arno Gyllenberg",
+      "place": "Nykarleby",
+      "relation": "born"
+    },
+    {
+      "person": "Arno Gyllenberg",
+      "place": "Kärrfors",
+      "relation": "ran"
+    },
+    {
+      "person": "Arno Gyllenberg",
+      "place": "Forsby",
+      "relation": "lived"
+    },
+    {
+      "person": "Arno Gyllenberg",
+      "place": "Outokumpu gruva",
+      "relation": "worked"
+    },
+    {
+      "person": "Arno Gyllenberg",
+      "place": "Nykarleby järnväg",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "43e30646c7485258b8da84876f38570768e7fccedfc38bc3d5c7ace9caf7874b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

@@ -1,32 +1,42 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/oljemark70_40.html",
   "title": "K. T. Oljemark 70 år i Österbottniska Posten 1940",
-  "summary": "Hyllning till förre lektorn vid Nykarleby seminarium Karl Teodor Oljemark på hans 70-årsdag. Han var folkhögskolans man som varit rektor och hade flyttat till Kottby 1938.",
+  "summary": "Karl Teodor Oljemark var lektor i matematik och naturlära vid Nykarleby seminarium 1926–1938. Födelsedagsartikeln från 1940 berättar om hans 30 år som rektor för Vestankvarn lantmanna- och folkhögskola och om den humor som gav honom många vänner i staden.",
   "topics": [
     "födelsedag",
-    "lärare",
     "seminariet",
-    "folkhögskola"
+    "folkhögskola",
+    "lärare"
   ],
   "people": [
     {
-      "name": "Karl Teodor Oljemark",
+      "name": "K. T. Oljemark",
       "alternateNames": [
-        "K. T. Oljemark"
+        "Karl Teodor Oljemark"
       ],
       "birthYear": 1870,
       "roles": [
         "lektor",
-        "rektor"
-      ]
+        "folkhögskolerektor"
+      ],
+      "description": "Född i Sibbo; lektor vid Nykarleby seminarium 1926–1938, flyttade sedan till Kottby."
+    },
+    {
+      "name": "Gunnar Nybond",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev om Oljemark i sina minnen från lärarutbildningen."
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -36,50 +46,69 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Vestankvarn lantmanna- och folkhögskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Oljemark utnämns till lektor vid Nykarleby seminarium",
+      "title": "Oljemark blir lektor vid seminariet",
       "date": {
         "year": 1926,
-        "circa": false
+        "circa": false,
+        "text": "år 1926"
       },
+      "description": "K. T. Oljemark utnämndes till lektor i matematik och naturlära vid Nykarleby seminarium.",
       "people": [
-        "Karl Teodor Oljemark"
+        "K. T. Oljemark"
       ],
       "places": [
         "Nykarleby seminarium"
       ]
     },
     {
-      "title": "Oljemark lämnar lektorstjänsten och flyttar till Kottby",
+      "title": "Oljemark lämnar Nykarleby",
       "date": {
         "year": 1938,
-        "circa": false
+        "circa": false,
+        "text": "År 1938"
       },
+      "description": "K. T. Oljemark lämnade sin lektorstjänst vid Nykarleby seminarium och flyttade till Kottby.",
       "people": [
-        "Karl Teodor Oljemark"
+        "K. T. Oljemark"
       ],
-      "places": []
-    },
-    {
-      "title": "Karl Teodor Oljemark fyller 70 år",
-      "date": {
-        "year": 1940,
-        "month": 7,
-        "day": 25,
-        "circa": false
-      },
-      "people": [
-        "Karl Teodor Oljemark"
-      ],
-      "places": []
+      "places": [
+        "Nykarleby seminarium"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "K. T. Oljemark",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1926,
+      "endYear": 1938
+    },
+    {
+      "person": "K. T. Oljemark",
+      "place": "Vestankvarn lantmanna- och folkhögskola",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "4c5c07baa0e95bb01b1349d0345f14751121f39aec4dfeea8b5d38eb49393162",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

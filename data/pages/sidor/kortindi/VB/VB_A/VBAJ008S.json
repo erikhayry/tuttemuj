@@ -1,35 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/VB/VB_A/VBAJ008S.HTM",
-  "title": "Monumentet vid Juthas, 1903",
-  "summary": "Minnesmärket vid Juthas uppfördes 1885 till minne av slaget vid Juthas 1808. Kortet är från 1903 och skickades mellan Alajärvi och Vasa.",
+  "title": "Monumentet vid Juthas",
+  "summary": "Minnesmärket vid Juthas restes 1885 till minne av slaget den 13 september 1808. Vykortet gavs ut av V. E. Björkboms bokhandel och skickades 1903 från Alajärvi med en finsk hälsning från Ellen.",
   "topics": [
-    "monumentet vid juthas",
-    "slaget vid juthas",
-    "1903"
+    "juthas",
+    "minnesmärke",
+    "1808–09 års krig",
+    "vykort"
   ],
   "people": [
-    {
-      "name": "J. L. Runeberg",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ],
-      "description": "Skildrade von Döbelns insatser i Fänrik Ståls sägner."
-    },
     {
       "name": "Carl von Döbeln",
       "alternateNames": [],
       "roles": [
         "general"
+      ]
+    },
+    {
+      "name": "J. L. Runeberg",
+      "alternateNames": [],
+      "roles": [
+        "skald"
       ],
-      "description": "Hans insatser i slaget vid Juthas skildrades av Runeberg."
+      "description": "Skildrade von Döbeln i Fänrik Ståls sägner."
+    },
+    {
+      "name": "Ellen",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av vykortet."
+    },
+    {
+      "name": "Aline",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mottagare av vykortet."
     }
   ],
   "places": [
     {
       "name": "Monumentet vid Juthas",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Juthasmonumentet"
+      ],
+      "description": "Minnesmärke över slaget vid Juthas.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -38,22 +53,32 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Juthas",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "V. E. Björkboms bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
     }
   ],
   "events": [
-    {
-      "title": "Minnesmärket uppförs",
-      "date": {
-        "year": 1885,
-        "circa": false,
-        "text": "1885"
-      },
-      "description": "Minnesmärket vid Juthas uppförs.",
-      "people": [],
-      "places": [
-        "Monumentet vid Juthas"
-      ]
-    },
     {
       "title": "Slaget vid Juthas",
       "date": {
@@ -61,20 +86,59 @@
         "month": 9,
         "day": 13,
         "circa": false,
-        "text": "13 september 1808"
+        "text": "den 13 september 1808"
       },
-      "description": "Slaget vid Juthas utkämpas.",
+      "description": "Slaget vid Juthas utkämpas under general Carl von Döbeln.",
       "people": [
         "Carl von Döbeln"
       ],
+      "places": [
+        "Juthas"
+      ]
+    },
+    {
+      "title": "Minnesmärket vid Juthas uppförs",
+      "date": {
+        "year": 1885,
+        "circa": false,
+        "text": "1885"
+      },
+      "description": "Ett minnesmärke över slaget vid Juthas reses.",
+      "people": [],
+      "places": [
+        "Monumentet vid Juthas"
+      ]
+    },
+    {
+      "title": "Vykortet skickas",
+      "date": {
+        "year": 1903,
+        "month": 7,
+        "day": 17,
+        "circa": false,
+        "text": "17 juli 1903"
+      },
+      "description": "Vykortet med Juthasmonumentet skickas från Alajärvi till Vasa.",
+      "people": [
+        "Ellen",
+        "Aline"
+      ],
+      "places": []
+    }
+  ],
+  "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
       "places": [
         "Monumentet vid Juthas"
       ]
     }
   ],
-  "comicCandidate": null,
   "contentHash": "c2977c651e1af2bb05da9ded379565c2875837c3a1e196901aa11f354d3cecae",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

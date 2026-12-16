@@ -1,20 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/andsim05.htm",
   "title": "Panorama från simstranden vid Andrasjön 20 juli 2005",
-  "summary": "En panorama från simstranden vid Andrasjön, taget 2005. Tullmagasinet, som varit sommarcafé sedan 1998, syns i bilden.",
+  "summary": "Ett panorama från simstranden vid Andrasjön en julikväll 2005. Texten visar var simhuset och dansbanan fanns, och nämner att Tullmagasinet varit sommarcafé sedan 1998.",
   "topics": [
     "panorama",
     "andrasjön",
-    "tullmagasinet",
-    "2005"
+    "simning",
+    "sommar"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Folke Sandberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Eva Wahlberg Sandberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Karin Wahlberg Liljeström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Oma",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
-      "name": "andrasjön",
+      "name": "Simstranden",
+      "kind": "landmark",
+      "alternateNames": [
+        "simstranden vid andrasjön"
+      ],
+      "description": "Badstrand vid Andrasjön."
+    },
+    {
+      "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Simstranden ligger här.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -25,10 +53,16 @@
       }
     },
     {
-      "name": "tullmagasinet",
+      "name": "Tullmagasinet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Sommarcafé sedan 1998.",
+      "description": "Byggnad med valmat tak, sommarcafé sedan 1998.",
+      "uses": [
+        {
+          "use": "café",
+          "startYear": 1998
+        }
+      ],
       "geo": {
         "lat": 63.518896720912444,
         "lng": 22.462341587638846,
@@ -39,10 +73,28 @@
       }
     },
     {
-      "name": "markusholmen",
+      "name": "Simhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stod till höger om båthuset."
+    },
+    {
+      "name": "Dansbanan",
+      "kind": "landmark",
+      "alternateNames": [
+        "dansbanan vid andrasjön"
+      ],
+      "description": "Dansbana på bryggans förlängning."
+    },
+    {
+      "name": "Långörsviken",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Markusholmen",
       "kind": "island",
       "alternateNames": [],
-      "description": "Syns bortom vågbrytaren.",
       "geo": {
         "lat": 63.5303554,
         "lng": 22.4512775,
@@ -53,23 +105,21 @@
       }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Fotografiet tas",
-      "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 20,
-        "circa": false,
-        "text": "20 juli 2005"
-      },
-      "people": [],
-      "places": []
+      "image": 1,
+      "places": [
+        "Simstranden"
+      ],
+      "year": 2005
     }
   ],
-  "comicCandidate": null,
   "contentHash": "e5302addbaf81b372bd65efc350dc20f7ff33460bf2e2364b310dccac6c01626",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

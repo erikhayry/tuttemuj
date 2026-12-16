@@ -1,41 +1,60 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/alvbra06.htm",
   "title": "Panorama från Färgaregränd 30 november 2005",
-  "summary": "En panoramabild över älvstranden vid Färgaregränd från 2005. Sidan beskriver gamla industrier vid älven och byggnader som tillkommit senare.",
+  "summary": "Ett panorama från Färgaregränd mot älven en novemberdag 2005, fotograferat av Dage Byggmästar. Texten pekar ut gamla industriplatser vid älvkröken, som Korsåkers kvarn och Jouperfabriken, och var Brunnsholmarna och Koski bryggeri en gång fanns.",
   "topics": [
     "panorama",
     "älven",
     "industri",
-    "2005"
+    "kvarnar"
   ],
   "people": [
     {
+      "name": "Dage Byggmästar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
       "name": "Maria Castrén",
       "alternateNames": [],
-      "roles": [],
-      "description": "Lät bygga den röda gården vid älvstranden."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "färgaregränd",
+      "name": "Färgaregränd",
       "kind": "street",
-      "alternateNames": [],
-      "description": "Fotografiet är taget här."
+      "alternateNames": []
     },
     {
-      "name": "korsåkers kvarn",
-      "kind": "building",
+      "name": "Joupers damm",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Gammal kvarn vid udden i älven."
+      "description": "Rester av en damm bortom buskaget."
     },
     {
-      "name": "joupers fabrik",
+      "name": "Korsåkers kvarn",
       "kind": "building",
-      "alternateNames": [
-        "jouperfabriken"
+      "alternateNames": [],
+      "description": "Kvarn på udden där älven gör en skarp krök, ett gammalt industriområde.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
+    },
+    {
+      "name": "Jouperfabriken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fabrik på det gamla industriområdet vid älvkröken.",
+      "uses": [
+        {
+          "use": "fabrik"
+        }
       ],
-      "description": "Industri på udden vid älven.",
       "geo": {
         "lat": 63.51762782406637,
         "lng": 22.522706368305755,
@@ -46,37 +65,165 @@
       }
     },
     {
-      "name": "juthbacka kvarn",
-      "kind": "building",
-      "alternateNames": [
-        "värnamo kvarn"
-      ],
-      "description": "Låg mellan Saarela och älvstranden."
-    },
-    {
-      "name": "koski bryggeri",
+      "name": "Saarela",
       "kind": "building",
       "alternateNames": [],
-      "description": "Låg vid stranden."
+      "description": "Syns vid bortre stranden."
+    },
+    {
+      "name": "Juthbacka kvarn",
+      "kind": "building",
+      "alternateNames": [
+        "Värnamo kvarn",
+        "Vernamo kvarn"
+      ],
+      "description": "Kvarn mellan Saarela och älvstranden.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
+    },
+    {
+      "name": "Juthasvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5058416,
+        "lng": 22.5287879,
+        "match": "name",
+        "gazetteerName": "juthasvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Koski bryggeri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bryggeri vid älvstranden.",
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ]
+    },
+    {
+      "name": "Bostads Ab Ebba Brahe",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bostadshus uppfört 2004–2005."
+    },
+    {
+      "name": "Älvbrantshusen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Färdiga i början av 1950-talet."
+    },
+    {
+      "name": "Kivinenska gården",
+      "kind": "building",
+      "alternateNames": [
+        "Heikelska gården"
+      ],
+      "description": "F.d. Heikelska, numera Kivinenska gården, framför kyrkan.",
+      "geo": {
+        "lat": 63.52168176762176,
+        "lng": 22.525897480773796,
+        "match": "name",
+        "gazetteerName": "heikelska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Holmar i viken med ett litet värdshus.",
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Engs",
+      "kind": "building",
+      "alternateNames": [
+        "garvarns hus"
+      ],
+      "description": "Garvarens hus bortom Brunnsholmarna."
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Fotografiet tas",
+      "title": "Ebba Brahe-huset byggs",
       "date": {
-        "year": 2005,
-        "month": 11,
-        "day": 30,
+        "year": 2004,
+        "endYear": 2005,
         "circa": false,
-        "text": "30 november 2005"
+        "text": "uppfördes år 2004—2005"
       },
+      "description": "Bostads Ab Ebba Brahe uppfördes vid älven i Nykarleby.",
       "people": [],
-      "places": []
+      "places": [
+        "Bostads Ab Ebba Brahe"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Färgaregränd"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "d8816f46ea084e5f7c2ab818854345a2b3a8212cdab4244a82dd281275cbf099",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

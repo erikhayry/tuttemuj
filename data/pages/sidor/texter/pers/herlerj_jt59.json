@@ -1,48 +1,55 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/herlerj_jt59.html",
   "title": "Josef Herler i Jakobstads Tidning 1959",
-  "summary": "Ett porträtt av Josef Herler i Jakobstads Tidning 1959, som beskriver honom som skådespelare, regissör, bokhandlare, kaféägare, lärare i recitation och drivande kraft bakom Nykarleby stads museum. Artikeln firar också hans huvudroll i Swedenhielms.",
+  "summary": "Porträtt från 1959 av Josef Herler, som efter några år på professionella scener återvände till Nykarleby och blev bokhandlare och en tid kaféägare i Brostugan. Han lärde seminarister recitation och var den som främst skapade stadens museum.",
   "topics": [
     "teater",
-    "porträtt",
+    "bokhandel",
     "museum",
-    "recitation",
-    "tidningsartikel"
+    "kafé"
   ],
   "people": [
     {
       "name": "Josef Herler",
       "alternateNames": [],
       "roles": [
-        "skådespelare",
-        "regissör",
         "bokhandlare",
         "kaféägare",
-        "sceninstruktör",
-        "lärare i recitation"
-      ]
-    },
-    {
-      "name": "Hjalmar Bergman",
-      "alternateNames": [],
-      "roles": [
-        "författare"
+        "skådespelare",
+        "regissör",
+        "recitationslärare"
       ],
-      "description": "Skrev komedin Swedenhielms."
+      "description": "Nykarlebybo, teaterman och grundare av Nykarleby stads museum."
     },
     {
       "name": "Dan Kronqvist",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll tidningsklippet."
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Nykarleby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Café som Herler drev under en tid.",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ],
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -55,8 +62,11 @@
     {
       "name": "Nykarleby stads museum",
       "kind": "building",
-      "alternateNames": [
-        "Herlers museum"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "museum"
+        }
       ],
       "geo": {
         "lat": 63.5272847,
@@ -70,50 +80,53 @@
     {
       "name": "Arkadiateatern",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Svenska inhemska teatern i Åbo",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Svenska teatern i Helsingfors",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "teater"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Herler spelade huvudrollen i Swedenhielms",
+      "title": "Herler spelar i Swedenhielms",
       "date": {
         "year": 1959,
         "circa": false,
-        "text": "senaste söndag (artikel 18 april 1959)"
+        "text": "senaste söndag"
       },
+      "description": "Josef Herler firade 1959 sitt guldbröllop med teatern genom att spela huvudrollen i Swedenhielms i Nykarleby.",
       "people": [
-        "Josef Herler",
-        "Hjalmar Bergman"
+        "Josef Herler"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Josef Herler",
+      "place": "Nykarleby",
+      "relation": "born"
+    },
+    {
+      "person": "Josef Herler",
+      "place": "Brostugan",
+      "relation": "owned"
+    },
+    {
+      "person": "Josef Herler",
+      "place": "Arkadiateatern",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "5d3296346627f56754acb3a0cec3119d5a171270d3a7ccf0c14b72136a0509bf",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

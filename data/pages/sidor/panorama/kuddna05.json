@@ -1,26 +1,40 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/kuddna05.htm",
   "title": "Panorama från Kuddnäs 7 juli 2005",
-  "summary": "En panorama från Kuddnäs, taget 2005. Sidan visar Kuddnäs från 1870-talet och hur området ser ut idag.",
+  "summary": "Ett panorama över gården Kuddnäs en julikväll 2005, med gula byggningen, bagarstugan, allén och lusthuset. Texten nämner bland annat att doktor Blank tog sitt liv bakom ett av uthusen.",
   "topics": [
     "panorama",
     "kuddnäs",
-    "2005"
+    "topelius",
+    "gårdar"
   ],
   "people": [
+    {
+      "name": "doktor Blank",
+      "alternateNames": [],
+      "roles": [
+        "doktor"
+      ]
+    },
+    {
+      "name": "Håkan Ahlnäs",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
+    },
     {
       "name": "Jorma Metso",
       "alternateNames": [],
       "roles": [],
-      "description": "Gjorde panoramat med programmet Panoramamaker."
+      "description": "Satte ihop panoramat."
     }
   ],
   "places": [
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kuddnäs",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Fotografiet är taget här.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -29,25 +43,45 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Fotografiet tas",
-      "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 7,
-        "circa": false,
-        "text": "7 juli 2005"
-      },
-      "people": [],
-      "places": []
+      "name": "Gula byggningen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Huvudbyggnaden på Kuddnäs."
+    },
+    {
+      "name": "Kuddnäs bagarstuga",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Kuddnäs lusthus",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "doktor Blank",
+      "place": "Kuddnäs",
+      "relation": "died"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "c76869444ca9921665cbe1c392f515c72ee616bbd3942cb660b8cae96603a51e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

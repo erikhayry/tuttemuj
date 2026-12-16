@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/kankkonen_a.html",
   "title": "Minnesrunor över Anders Kankkonen och Sofia Erika Kankkonen",
-  "summary": "Två dödsrunor ur Österbottniska Posten över makarna Anders och Sofia Erika Kankkonen, som drev gästgiveriet i Nykarleby. Anders hade tidigare varit affärsman i Vasa och Gamlakarleby, och Sofia kom från Sverige och blev matmor på gästgiveriet.",
+  "summary": "Två dödsrunor ur Österbottniska Posten över makarna Kankkonen, som drev gästgiveriet i Nykarleby. Anders kom till staden 1894 och skötte gästgiveriet till 1905, medan Sofia Erika, född i Sverige, var dess matmor i många år.",
   "topics": [
-    "dödsruna",
     "gästgiveri",
-    "handlande",
-    "Österbottniska Posten",
-    "Stadshotellet"
+    "handel",
+    "dödsruna",
+    "österbottniska posten"
   ],
   "people": [
     {
@@ -17,9 +16,10 @@
       ],
       "roles": [
         "handlande",
-        "gästgivare i Nykarleby"
+        "gästgivare",
+        "jordbrukare"
       ],
-      "description": "Född på Kankkos hemman i Gamlakarleby landsförsamling; avled i sitt 53:e levnadsår."
+      "description": "Född på Kankkos hemman i Gamlakarleby landsförsamling; flyttade till Nykarleby 1894 och förestod gästgiveriet till 1905."
     },
     {
       "name": "Sofia Erika Kankkonen",
@@ -27,15 +27,16 @@
         "Sofia Erika Dillée"
       ],
       "roles": [
-        "matmor vid gästgiveriet"
+        "matmor på gästgiveriet"
       ],
-      "description": "Född Dillée i Sverige; avled i Nykarleby efter långvarigt lidande."
+      "description": "Född i Sverige, gift med Anders Kankkonen; dog i Nykarleby."
     },
     {
       "name": "Karl Finnilä",
       "alternateNames": [],
-      "roles": [],
-      "description": "Ägare av firman där Anders var anställd i ett tiotal år."
+      "roles": [
+        "firma i Vasa"
+      ]
     }
   ],
   "places": [
@@ -45,100 +46,43 @@
       "alternateNames": [
         "Stadshotellet"
       ],
-      "description": "Anders Kankkonen förestod det 1894–1905."
+      "description": "Gästgiveriet i staden, som Anders Kankkonen tog över 1894.",
+      "uses": [
+        {
+          "use": "gästgiveri",
+          "endYear": 1905
+        }
+      ]
     },
     {
-      "name": "Kankkos hemman",
+      "name": "Dalabacka",
       "kind": "farm",
       "alternateNames": [],
-      "description": "I Gamlakarleby landsförsamling."
-    },
-    {
-      "name": "Dalabacka hemman",
-      "kind": "farm",
-      "alternateNames": [],
-      "description": "I Nykarleby landsförsamling."
+      "description": "Hemman i Nykarleby landsförsamling som Kankkonen ägde en kort tid."
     },
     {
       "name": "Svedbergska skolan",
       "kind": "building",
       "alternateNames": [],
-      "description": "I Munsala."
+      "description": "Skola i Munsala."
     },
     {
-      "name": "Gamlakarleby",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Vasa",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
+      "name": "Kankkos hemman",
+      "kind": "farm",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
+      "description": "Hemman i Gamlakarleby landsförsamling."
     }
   ],
   "events": [
     {
-      "title": "Sofia Erika Kankkonen avled i Nykarleby",
-      "date": {
-        "year": 1903,
-        "circa": false,
-        "text": "den 9:de dennes (artikel 13.11.1903)"
-      },
-      "people": [
-        "Sofia Erika Kankkonen"
-      ],
-      "places": [
-        "Nykarleby"
-      ]
-    },
-    {
-      "title": "Anders Kankkonen flyttade till Nykarleby och övertog gästgiveriet",
+      "title": "Kankkonen tar över gästgiveriet",
       "date": {
         "year": 1894,
+        "endYear": 1905,
         "circa": false,
-        "text": "År 1894"
+        "text": "År 1894 ... till 1905"
       },
-      "people": [
-        "Anders Kankkonen"
-      ],
-      "places": [
-        "Gästgiveriet i Nykarleby",
-        "Nykarleby"
-      ]
-    },
-    {
-      "title": "Kankkonen förestod gästgiveriet till detta år",
-      "date": {
-        "year": 1905,
-        "circa": false,
-        "text": "till 1905"
-      },
+      "description": "Anders Kankkonen flyttade till Nykarleby 1894 och förestod stadens gästgiveri fram till 1905.",
       "people": [
         "Anders Kankkonen"
       ],
@@ -147,23 +91,74 @@
       ]
     },
     {
-      "title": "Anders Kankkonen avled",
+      "title": "Sofia Erika Kankkonen dör",
+      "date": {
+        "year": 1903,
+        "month": 11,
+        "day": 9,
+        "circa": false,
+        "text": "den 9:de dennes (Österbottniska Posten 13.11.1903)"
+      },
+      "description": "Sofia Erika Kankkonen, född Dillée, matmor på gästgiveriet, dog i Nykarleby efter lång sjukdom.",
+      "people": [
+        "Sofia Erika Kankkonen"
+      ],
+      "places": []
+    },
+    {
+      "title": "Anders Kankkonen dör",
       "date": {
         "year": 1911,
         "circa": false,
-        "text": "i onsdags (artikel 17.02.1911)"
+        "text": "I onsdags (Österbottniska Posten 17.02.1911)"
       },
+      "description": "Handlanden Anders Kankkonen, tidigare gästgivare i Nykarleby, dog i staden i sitt 53:e levnadsår.",
       "people": [
         "Anders Kankkonen"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En ung affärsman och hans svenskfödda hustru tar över gästgiveriet i Nykarleby 1894. Hon blir en energisk matmor som lär sig älska sitt nya land, men stora förhoppningar grusas av ett oblitt öde.",
+    "reason": "Gästgiveriet ger en livlig miljö och paret ett tydligt öde med uppgång och fall.",
+    "characters": [
+      "Anders Kankkonen",
+      "Sofia Erika Kankkonen"
+    ],
+    "places": [
+      "Gästgiveriet i Nykarleby"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Anders Kankkonen",
+      "place": "Gästgiveriet i Nykarleby",
+      "relation": "ran",
+      "startYear": 1894,
+      "endYear": 1905
+    },
+    {
+      "person": "Sofia Erika Kankkonen",
+      "place": "Gästgiveriet i Nykarleby",
+      "relation": "ran"
+    },
+    {
+      "person": "Anders Kankkonen",
+      "place": "Dalabacka",
+      "relation": "owned"
+    },
+    {
+      "person": "Anders Kankkonen",
+      "place": "Kankkos hemman",
+      "relation": "born"
+    }
+  ],
+  "images": [],
   "contentHash": "99d32f09f95f9721c175431addc50834990f51c53e2782048ef979d807a4cfd7",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

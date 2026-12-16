@@ -1,57 +1,144 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/appelberg_ernst.html",
-  "title": "Ernst Gustav Appelberg – minnesruna 1937",
-  "summary": "Minnesruna över prosten Ernst Gustav Appelberg, kyrkoherde i Nykarleby församling i tjugo år. Sidan innehåller också hans 80-årsfirande och tack från familjen.",
+  "title": "Minnesruna över prosten Ernst Gustav Appelberg i Österbottniska Posten 1937",
+  "summary": "Österbottniska Posten minns prosten Ernst Appelberg, kyrkoherde i Nykarleby från 1917, som dog 1937 vid 80 års ålder. Han beskrivs som en noggrann och varm själasörjare, och sidan har också notisen om hans 80-årsdag som han firade på sjukhus i Helsingfors.",
   "topics": [
-    "kyrkan",
-    "präster",
-    "minnesruna"
+    "kyrka",
+    "präst",
+    "dödsruna"
   ],
   "people": [
     {
-      "name": "Ernst Gustav Appelberg",
+      "name": "Ernst Appelberg",
       "alternateNames": [
-        "Ernst Appelberg"
+        "Ernst Gustav Appelberg"
       ],
       "deathYear": 1937,
       "roles": [
-        "prost",
-        "kyrkoherde"
+        "kyrkoherde",
+        "prost"
+      ]
+    },
+    {
+      "name": "Fanny Appelberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hustru till Ernst Appelberg."
+    },
+    {
+      "name": "Valdemar Westberg",
+      "alternateNames": [
+        "V. W."
       ],
-      "description": "Kyrkoherde i Nykarleby församling sedan 1917."
+      "roles": [
+        "skribent"
+      ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby församling",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Prästgården",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ],
+      "geo": {
+        "lat": 63.51948831716835,
+        "lng": 22.5306269771368,
+        "match": "name",
+        "gazetteerName": "prästgården",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Börjar tjänstgöra i Nykarleby församling",
+      "title": "Appelberg blir kyrkoherde",
       "date": {
         "year": 1917,
         "circa": false
       },
+      "description": "Ernst Appelberg började tjänstgöra som kyrkoherde i Nykarleby församling.",
       "people": [
-        "Ernst Gustav Appelberg"
+        "Ernst Appelberg"
       ],
-      "places": []
+      "places": [
+        "Nykarleby församling"
+      ]
     },
     {
-      "title": "Fyller 80 år",
+      "title": "Appelberg fyller 80",
       "date": {
         "year": 1937,
         "month": 6,
         "day": 21,
         "circa": false,
-        "text": "måndag den 21 juni"
+        "text": "senaste måndag, den 21 juni"
       },
+      "description": "Kyrkoherde Ernst Appelberg fyllde 80 år på sjukhus i Helsingfors i stället för i prästgården i Nykarleby.",
       "people": [
-        "Ernst Gustav Appelberg"
+        "Ernst Appelberg"
       ],
       "places": []
+    },
+    {
+      "title": "Ernst Appelberg dör",
+      "date": {
+        "year": 1937,
+        "circa": false
+      },
+      "description": "Prosten Ernst Appelberg, kyrkoherde i Nykarleby i 20 år, dog 80 år gammal.",
+      "people": [
+        "Ernst Appelberg"
+      ],
+      "places": [
+        "Nykarleby församling"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Ernst Appelberg",
+      "place": "Nykarleby församling",
+      "relation": "worked",
+      "startYear": 1917,
+      "endYear": 1937
+    },
+    {
+      "person": "Ernst Appelberg",
+      "place": "Prästgården",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "1315df8f4faf06f5b61e4b40726e7b66f0f31fdea9855090479c48a8d1deaa53",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

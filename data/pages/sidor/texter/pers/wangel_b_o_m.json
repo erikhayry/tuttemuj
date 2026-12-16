@@ -1,18 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/wangel_b_o_m.html",
   "title": "Minnesrunor över Brutus och May Wangel",
-  "summary": "Minnesord över tandläkaren och seglaren Brutus Wangel och hans hustru May, som älskade Nykarleby skärgård och sommarvillan Kåtaskär, samt en minnesfond inom Segelsällskapet Ägir.",
+  "summary": "Minnesrunor från 1947 över tandläkaren Brutus Wangel och hans hustru May, som älskade Nykarleby skärgård och sin sommarvilla på Kåtaskär. Brutus var en framgångsrik seglare och vicekommodor i Segelsällskapet Ägir, och havet blev till slut hans grav. Ägir bildade en minnesfond efter dem.",
   "topics": [
     "skärgård",
     "segling",
-    "minnesruna",
-    "Segelsällskapet Ägir"
+    "sommarvilla",
+    "drunkning",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Brutus Wangel",
       "alternateNames": [],
       "birthYear": 1890,
+      "deathYear": 1947,
       "roles": [
         "tandläkare",
         "seglare",
@@ -25,6 +27,12 @@
         "May Dahl"
       ],
       "birthYear": 1908,
+      "deathYear": 1947,
+      "roles": []
+    },
+    {
+      "name": "Rafael Olin",
+      "alternateNames": [],
       "roles": []
     }
   ],
@@ -33,17 +41,22 @@
       "name": "Kåtaskär",
       "kind": "island",
       "alternateNames": [],
-      "description": "Wangels sommarvilla i Nykarleby skärgård."
-    },
-    {
-      "name": "Segelsällskapet Ägir",
-      "kind": "other",
-      "alternateNames": []
+      "description": "Sommarvilla i Nykarleby skärgård.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ]
     },
     {
       "name": "Herlers bokhandel",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ],
       "geo": {
         "lat": 63.5234,
         "lng": 22.5306,
@@ -52,36 +65,86 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Apoteket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Wangel slog sig ned som tandläkare i Jakobstad",
+      "title": "Flytt till Jakobstad",
       "date": {
         "year": 1937,
-        "circa": false
+        "circa": false,
+        "text": "år 1937"
       },
+      "description": "Tandläkaren Brutus Wangel flyttade till Jakobstad för att leva nära Nykarleby skärgård.",
       "people": [
         "Brutus Wangel"
       ],
       "places": []
     },
     {
-      "title": "Minnesfond bildades för Brutus och May Wangel",
+      "title": "Minnesfond efter makarna Wangel",
       "date": {
         "year": 1947,
-        "circa": false
+        "circa": false,
+        "text": "11.07.1947"
       },
+      "description": "Segelsällskapet Ägir bildade en minnesfond efter Brutus och May Wangel, som fann sin grav i havet.",
       "people": [
         "Brutus Wangel",
         "May Wangel"
       ],
-      "places": []
+      "places": [
+        "Herlers bokhandel",
+        "Apoteket"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En tandläkare och hans poetiska hustru tar emot gäster på sin sommarvilla Kåtaskär och seglar till och med ut i skärgården vintertid. Hans stora kärlek, havet, blir till slut deras grav.",
+    "reason": "Ett kärlekspar, skärgårdsmiljö och ett tragiskt slut ger en stark kort berättelse.",
+    "characters": [
+      "Brutus Wangel",
+      "May Wangel"
+    ],
+    "places": [
+      "Kåtaskär"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Brutus Wangel",
+      "place": "Kåtaskär",
+      "relation": "lived"
+    },
+    {
+      "person": "May Wangel",
+      "place": "Kåtaskär",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "c7590e00eeaa90c33c65a81bcff35ac6e3d4c1df3d3e013ef6ce245f3b8cfdd5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

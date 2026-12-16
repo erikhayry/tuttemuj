@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/bjorkvallhjop.html",
-  "title": "Hjalmar Björkvall 60 år",
-  "summary": "Överläraren Hjalmar Björkvall vid seminariets övningsskola i Nykarleby, som fyllde 60 år. Han var också kommunalman och tidigare redaktör för Österbottniska Posten.",
+  "title": "Hjalmar Björkvall 60 år i Österbottniska Posten",
+  "summary": "Överläraren Hjalmar Björkvall vid seminariets övningsskola i Nykarleby fyller 60 år. Han ledde tidigare folkskolan vid Fiskars bruk i 11 år, var med och grundade Nykarleby samskola och redigerade Österbottniska Posten 1912–20.",
   "topics": [
     "skola",
     "lärare",
-    "födelsedag"
+    "bemärkelsedag",
+    "tidning"
   ],
   "people": [
     {
@@ -13,21 +14,89 @@
       "alternateNames": [],
       "roles": [
         "överlärare",
-        "kommunalman"
-      ],
-      "description": "Dimitterad från Nykarleby seminarium 1900. Ordförande i Nykarleby samskolas direktion under många år."
+        "folkskolföreståndare",
+        "redaktör",
+        "stadsfullmäktig"
+      ]
+    },
+    {
+      "name": "K. J. Hagfors",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Fiskars bruk folkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Folkskolan vid Fiskars bruk.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
       "name": "Nykarleby seminariums övningsskola",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Normalskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kristliga folkhögskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5275083,
+        "lng": 22.5269437,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan i nykarleby",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Nykarleby samskola",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.5236294,
         "lng": 22.5307873,
@@ -36,40 +105,97 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby sparbank",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52386396181246,
+        "lng": 22.53077221380886,
+        "match": "name",
+        "gazetteerName": "sparbanken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Fyller 60 år",
+      "title": "Dimission från seminariet",
       "date": {
-        "year": 1938,
-        "month": 1,
-        "day": 2,
+        "year": 1900,
         "circa": false,
-        "text": "söndag den 2 januari (artikeln är från 31 december 1937)"
+        "text": "år 1900"
       },
+      "description": "Hjalmar Björkvall dimitterades från Nykarleby seminarium och blev föreståndare för folkskolan vid Fiskars bruk.",
+      "people": [
+        "Hjalmar Björkvall"
+      ],
+      "places": [
+        "Nykarleby seminarium",
+        "Fiskars bruk folkskola"
+      ]
+    },
+    {
+      "title": "Redaktör för Österbottniska Posten",
+      "date": {
+        "year": 1912,
+        "endYear": 1920,
+        "circa": false,
+        "text": "mellan åren 1912—20"
+      },
+      "description": "Hjalmar Björkvall redigerade Österbottniska Posten i Nykarleby.",
       "people": [
         "Hjalmar Björkvall"
       ],
       "places": []
     },
     {
-      "title": "Redigerar Österbottniska Posten",
+      "title": "Hjalmar Björkvall 60 år",
       "date": {
-        "year": 1912,
-        "endYear": 1920,
+        "year": 1937,
+        "month": 12,
+        "day": 31,
         "circa": false,
-        "text": "redaktör 1912–1920"
+        "text": "Österbottniska Posten, 31 december 1937"
       },
+      "description": "Österbottniska Posten uppmärksammade att överläraren Hjalmar Björkvall vid övningsskolan i Nykarleby skulle fylla 60 år.",
       "people": [
         "Hjalmar Björkvall"
       ],
-      "places": []
+      "places": [
+        "Nykarleby seminariums övningsskola"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hjalmar Björkvall",
+      "place": "Fiskars bruk folkskola",
+      "relation": "ran"
+    },
+    {
+      "person": "Hjalmar Björkvall",
+      "place": "Nykarleby seminariums övningsskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Hjalmar Björkvall",
+      "place": "Kristliga folkhögskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "Hjalmar Björkvall",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "0f4862009806769bf81e531c18d33b26523a318b936b64f922392dc80581c971",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

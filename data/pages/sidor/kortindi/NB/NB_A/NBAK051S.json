@@ -1,14 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NB/NB_A/NBAK051S.HTML",
-  "title": "Storbron och kyrkan med järnvägen",
-  "summary": "Ett kort från 1907 som visar järnvägsspåret vid Storbron och kyrkan. Sidan har också avgångstiderna till hamnen från sommaren samma år.",
+  "title": "Storbron och kyrkan",
+  "summary": "Vykort av Storbron och kyrkan i Nykarleby, ett av få där järnvägsspåret över bron syns. Sommaren 1907 gick tåget till hamnen tre gånger om dagen, och resan tog 15 minuter.",
   "topics": [
-    "storbron",
-    "järnvägen",
-    "kyrkan",
-    "1907"
+    "vykort",
+    "järnväg",
+    "bro",
+    "kyrka"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Ingrid Holmström",
+      "alternateNames": [
+        "Ingrid"
+      ],
+      "roles": []
+    }
+  ],
   "places": [
     {
       "name": "Storbron",
@@ -25,8 +33,10 @@
     },
     {
       "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -35,26 +45,43 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Hamnen",
+      "kind": "landmark",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Tre avgångar per dag till hamnen",
+      "title": "Tågtidtabell till hamnen",
       "date": {
         "year": 1907,
         "circa": false,
-        "text": "sommaren 1907"
+        "text": "Sommaren 1907"
       },
-      "description": "Tåget går tre gånger om dagen till hamnen, en resa på 15 minuter.",
+      "description": "Sommaren 1907 gick tåget från Nykarleby till hamnen tre gånger om dagen, och resan tog 15 minuter.",
       "people": [],
       "places": [
-        "Storbron"
+        "Storbron",
+        "Hamnen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Nykarleby kyrka"
+      ]
+    }
+  ],
   "contentHash": "d87947c1bfc2e8f0b9cbeef05dd727129966706ca4ecb7c17eaeb4fb600f13ae",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

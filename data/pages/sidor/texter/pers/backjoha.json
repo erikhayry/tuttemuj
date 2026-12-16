@@ -1,69 +1,151 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/backjoha.htm",
-  "title": "Johan Jakob Bäck 1824–1879",
-  "summary": "Folkkirurgen Johan Jakob Bäck från Nykarleby, som utan utbildning blev känd över hela landet för sin sårbehandling. Utdrag ur Uppslagsverket Finland.",
+  "title": "Johan Jakob Bäck 1824–1879 i Uppslagsverket Finland",
+  "summary": "Folkkirurgen Johan Jakob Bäck (1824–1879) från Nykarleby lärde sig sårvård och massage av en gumma och behandlade benbrott från 1839. Han blev känd i hela landet, fick 1862 rätt att verka som fältskär i Nykarleby socken och blev 1867 stadsfältskär i Vasa.",
   "topics": [
-    "medicinhistoria",
     "folkmedicin",
-    "uppslagsverk"
+    "kirurg",
+    "biografi"
   ],
   "people": [
     {
       "name": "Johan Jakob Bäck",
       "alternateNames": [
-        "Jakob Bäck"
+        "Jakob Johannes Bäck"
       ],
       "birthYear": 1824,
       "deathYear": 1879,
       "roles": [
         "folkkirurg",
+        "fältskär",
         "stadsfältskär"
+      ]
+    },
+    {
+      "name": "Matts Bäck",
+      "alternateNames": [],
+      "roles": [
+        "kirurg"
       ],
-      "description": "Fick 1862 rätt att utöva den lägre fältskärskonsten i Nykarleby socken."
+      "description": "Bror till Johan Jakob Bäck."
+    },
+    {
+      "name": "Madam Renström",
+      "alternateNames": [],
+      "roles": []
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby socken",
+      "kind": "district",
+      "alternateNames": []
+    },
+    {
+      "name": "Forsby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.49979843502178,
+        "lng": 22.54475819706958,
+        "match": "name",
+        "gazetteerName": "forsby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Får rätt att utöva den lägre fältskärskonsten i Nykarleby socken",
+      "title": "Johan Jakob Bäck föds",
+      "date": {
+        "year": 1824,
+        "month": 5,
+        "day": 4,
+        "circa": false,
+        "text": "f. 4/5 1824 Nkby"
+      },
+      "description": "Folkkirurgen Johan Jakob Bäck föddes i Nykarleby.",
+      "people": [
+        "Johan Jakob Bäck"
+      ],
+      "places": []
+    },
+    {
+      "title": "Bäck börjar behandla",
+      "date": {
+        "year": 1839,
+        "circa": false
+      },
+      "description": "Johan Jakob Bäck började på egen hand behandla benbrott och ledvrickningar i Nykarleby.",
+      "people": [
+        "Johan Jakob Bäck"
+      ],
+      "places": []
+    },
+    {
+      "title": "Rätt att utöva fältskärskonsten",
       "date": {
         "year": 1862,
         "circa": false
       },
+      "description": "Collegium medicum gav Johan Jakob Bäck rätt att utöva den lägre fältskärskonsten i Nykarleby socken.",
       "people": [
         "Johan Jakob Bäck"
       ],
-      "places": []
+      "places": [
+        "Nykarleby socken"
+      ]
     },
     {
-      "title": "Blir stadsfältskär i Vasa",
+      "title": "Stadsfältskär i Vasa",
       "date": {
         "year": 1867,
         "circa": false
       },
+      "description": "Johan Jakob Bäck från Nykarleby blev stadsfältskär i Vasa.",
       "people": [
         "Johan Jakob Bäck"
       ],
       "places": []
     },
     {
-      "title": "Avlider i Vasa",
+      "title": "Johan Jakob Bäck dör",
       "date": {
         "year": 1879,
         "month": 1,
         "day": 23,
         "circa": false,
-        "text": "23/1 1879"
+        "text": "d. 23/1 1879 Vasa"
       },
+      "description": "Folkkirurgen Johan Jakob Bäck dog i Vasa.",
       "people": [
         "Johan Jakob Bäck"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En ung man från Nykarleby lär sig sätta ben av en gammal gumma, och snart vallfärdar folk från hela landet till honom tills myndigheterna ger honom fältskärsrätt.",
+    "reason": "En folklig läkare som blir berömd ger en stark och fängslande historia.",
+    "characters": [
+      "Johan Jakob Bäck"
+    ],
+    "places": []
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Johan Jakob Bäck",
+      "place": "Nykarleby socken",
+      "relation": "worked",
+      "startYear": 1862
+    }
+  ],
+  "images": [],
   "contentHash": "1d5fa77e6e3069a922ed45dfbad8e2139c64ef9556cd8bb1bf62a30cc365d1ec",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

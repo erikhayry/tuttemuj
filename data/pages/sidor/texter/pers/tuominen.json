@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/tuominen.htm",
   "title": "Mirjam Tuominen 1913–1967",
-  "summary": "Uppslagsverkets artikel om författaren Mirjam Tuominen, som bodde i Nykarleby på 1940-talet, och en lista över hennes verk som utspelar sig i en anonym småstad och litteratur om henne.",
+  "summary": "Uppslagsartikel om författaren Mirjam Tuominen (1913–1967), som bodde i Nykarleby på 1940-talet, i ett hem på Borgaregatan. Staden syns som anonym småstad i flera av hennes noveller och i Besk brygd (1947), och sidan listar texter och forskning om henne och Nykarleby.",
   "topics": [
     "litteratur",
-    "författare",
-    "Mirjam Tuominen"
+    "noveller",
+    "modernism"
   ],
   "people": [
     {
@@ -18,22 +18,20 @@
       "roles": [
         "författare",
         "litteraturkritiker",
-        "fil.mag."
+        "översättare"
       ]
     },
     {
       "name": "Torsten Korsström",
       "alternateNames": [],
-      "roles": [
-        "make"
-      ]
+      "roles": [],
+      "description": "Hennes make."
     },
     {
       "name": "Tuva Korsström",
       "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
+      "roles": [],
+      "description": "Har skrivit om Tuominen och Nykarleby."
     },
     {
       "name": "R. R. Eklund",
@@ -48,7 +46,6 @@
       "name": "Borgaregatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Gata där Tuominens hem låg.",
       "geo": {
         "lat": 63.5232479,
         "lng": 22.5356973,
@@ -57,26 +54,44 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Tuominens hem på Borgaregatan",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Borgaregatan",
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "address",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Tuominen debuterade med novellsamlingen Tidig tvekan",
+      "title": "Debut",
       "date": {
         "year": 1938,
-        "circa": false
+        "circa": false,
+        "text": "1938"
       },
+      "description": "Mirjam Tuominen debuterade med novellsamlingen Tidig tvekan.",
       "people": [
         "Mirjam Tuominen"
       ],
       "places": []
     },
     {
-      "title": "Betraktelseboken Besk brygd utkom",
+      "title": "Besk brygd",
       "date": {
         "year": 1947,
-        "circa": false
+        "circa": false,
+        "text": "1947"
       },
+      "description": "Mirjam Tuominen gav ut Besk brygd, som utspelar sig i Nykarleby.",
       "people": [
         "Mirjam Tuominen"
       ],
@@ -84,8 +99,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Mirjam Tuominen",
+      "place": "Tuominens hem på Borgaregatan",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "647a17637332b60dcfd242054136daca42d207a97772bd2b55222e9bf941bfc6",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

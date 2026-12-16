@@ -1,46 +1,96 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/barck_jf.html",
-  "title": "Johan Fredrik Barck – minnesruna 1920",
-  "summary": "Minnesruna över lagman Johan Fredrik Barck, häradshövding i Nykarleby domsaga från 1888 till 1904. Ur Österbottniska Posten 1920.",
+  "title": "Minnesruna över Johan Fredrik Barck i Österbottniska Posten 1920",
+  "summary": "Österbottniska Postens dödsnotis 1920 över lagmannen Johan Fredrik Barck, häradshövding i Nykarleby domsaga 1888–1904. Han beskrivs som rättrådig och stillsam och dog i sitt hem i Malax.",
   "topics": [
-    "rättsväsen",
-    "minnesruna"
+    "domare",
+    "dödsruna",
+    "rättsväsende"
   ],
   "people": [
     {
       "name": "Johan Fredrik Barck",
-      "alternateNames": [
-        "J. F. Barck"
-      ],
+      "alternateNames": [],
       "birthYear": 1847,
       "deathYear": 1920,
       "roles": [
-        "lagman",
-        "häradshövding"
+        "häradshövding",
+        "lagman"
+      ]
+    },
+    {
+      "name": "Anna Barck",
+      "alternateNames": [
+        "Anna Nylund"
       ],
-      "description": "Född i Tusby. Häradshövding i Nykarleby domsaga 1888–1904."
+      "roles": [],
+      "description": "Johan Fredrik Barcks maka i andra giftet."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby domsaga",
+      "kind": "district",
+      "alternateNames": []
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [
+        "F.d. Samskolan"
+      ],
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Dyhrska gården",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Domarbacka",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Barcks villa",
+      "kind": "building",
+      "alternateNames": []
+    }
+  ],
   "events": [
     {
-      "title": "Utnämns till häradshövding i Nykarleby domsaga",
+      "title": "Häradshövding i Nykarleby domsaga",
       "date": {
         "year": 1888,
-        "circa": false
+        "endYear": 1904,
+        "circa": false,
+        "text": "1888 ... till 1904"
       },
+      "description": "Johan Fredrik Barck var häradshövding i Nykarleby domsaga tills han flyttades till Närpes domsaga.",
       "people": [
         "Johan Fredrik Barck"
       ],
-      "places": []
+      "places": [
+        "Nykarleby domsaga"
+      ]
     },
     {
-      "title": "Avlider i sitt hem",
+      "title": "Johan Fredrik Barck dör",
       "date": {
         "year": 1920,
+        "month": 1,
+        "day": 6,
         "circa": false,
-        "text": "den 6 dennes, enligt tidningen 10 januari 1920"
+        "text": "Den 6 dennes"
       },
+      "description": "Lagmannen Johan Fredrik Barck, tidigare häradshövding i Nykarleby domsaga, dog i sitt hem i Malax.",
       "people": [
         "Johan Fredrik Barck"
       ],
@@ -48,8 +98,34 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Johan Fredrik Barck",
+      "place": "Nykarleby domsaga",
+      "relation": "worked",
+      "startYear": 1888,
+      "endYear": 1904
+    },
+    {
+      "person": "Johan Fredrik Barck",
+      "place": "Samskolan",
+      "relation": "owned"
+    },
+    {
+      "person": "Johan Fredrik Barck",
+      "place": "Dyhrska gården",
+      "relation": "owned"
+    },
+    {
+      "person": "Johan Fredrik Barck",
+      "place": "Barcks villa",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "51a2a5505b98d6fb5dc48eced3f12b92c6cee44bfad646513bab7cfa591078ba",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

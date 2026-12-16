@@ -1,29 +1,63 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/kyrkobsk.htm",
-  "title": "Kyrkoby folkskola och Uudenkaarlepyyn suomalainen koulu",
-  "summary": "En minnestavla över Kyrkoby folkskola (1923–1964) och den finskspråkiga skolan Uudenkaarlepyyn suomalainen koulu (1964–1997). Skolbyggnaden revs 2017, och tavlan har satts upp igen.",
+  "title": "Minnestavla över Kyrkoby folkskola och Uudenkaarlepyyn suomalainen koulu",
+  "summary": "En minnestavla visar att samma skolhus var Kyrkoby folkskola 1923–1964 och Uudenkaarlepyyn suomalainen koulu 1964–1997. Tavlan sattes upp av lärare Granqvists dotter och flyttades när huset revs 2017.",
   "topics": [
-    "kyrkoby folkskola",
-    "skolhistoria",
-    "minnestavla",
-    "finska skolan"
+    "skolor",
+    "folkskola",
+    "finskspråkig skola",
+    "minnestavlor"
   ],
   "people": [
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
     {
       "name": "Ann-Mari Westerby",
       "alternateNames": [],
       "roles": [],
-      "description": "Lärare Granqvists dotter. Ordnade så att skylten sattes upp 2018."
+      "description": "Lärare Granqvists dotter, som ordnade att skylten sattes upp."
+    },
+    {
+      "name": "Granqvist",
+      "alternateNames": [
+        "lärare Granqvist"
+      ],
+      "roles": [
+        "lärare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "kyrkoby folkskola",
+      "name": "Kyrkoby folkskola",
       "kind": "building",
       "alternateNames": [
         "Uudenkaarlepyyn suomalainen koulu"
       ],
-      "description": "Skolbyggnaden i Kyrkoby. Revs 2017. Minnestavlan har flyttats."
+      "description": "Skolhus som revs 2017.",
+      "uses": [
+        {
+          "use": "folkskola",
+          "startYear": 1923,
+          "endYear": 1964
+        },
+        {
+          "use": "finsk skola",
+          "startYear": 1964,
+          "endYear": 1997
+        }
+      ]
+    },
+    {
+      "name": "Arbetscentralen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Den nya arbetscentralen där minnestavlan nu finns."
     }
   ],
   "events": [
@@ -31,43 +65,69 @@
       "title": "Kyrkoby folkskola öppnar",
       "date": {
         "year": 1923,
-        "circa": false
+        "circa": false,
+        "text": "1923"
       },
+      "description": "Kyrkoby folkskola började i skolhuset som senare blev finsk skola.",
       "people": [],
       "places": [
-        "kyrkoby folkskola"
+        "Kyrkoby folkskola"
       ]
     },
     {
-      "title": "Kyrkoby folkskola revs",
+      "title": "Huset blir finsk skola",
+      "date": {
+        "year": 1964,
+        "circa": false,
+        "text": "1964 - 1997"
+      },
+      "description": "Kyrkoby folkskolas hus blev Uudenkaarlepyyn suomalainen koulu, som fanns där till 1997.",
+      "people": [],
+      "places": [
+        "Kyrkoby folkskola"
+      ]
+    },
+    {
+      "title": "Skolhuset rivs",
       "date": {
         "year": 2017,
-        "circa": false
+        "circa": false,
+        "text": "när bygggnaden revs 2017"
       },
-      "description": "Minnestavlan togs ner och finns nu i den nya arbetscentralen.",
+      "description": "Huset som rymt Kyrkoby folkskola och den finska skolan revs, och minnestavlan flyttades till den nya arbetscentralen.",
       "people": [],
       "places": [
-        "kyrkoby folkskola"
-      ]
-    },
-    {
-      "title": "Minnestavlan sätts upp igen",
-      "date": {
-        "year": 2019,
-        "circa": true,
-        "text": "omkring maj 2019"
-      },
-      "people": [
-        "Ann-Mari Westerby"
-      ],
-      "places": [
-        "kyrkoby folkskola"
+        "Kyrkoby folkskola",
+        "Arbetscentralen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Granqvist",
+      "place": "Kyrkoby folkskola",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkoby folkskola"
+      ],
+      "year": 2005
+    },
+    {
+      "image": 2,
+      "places": [
+        "Arbetscentralen"
+      ]
+    }
+  ],
   "contentHash": "f26504feac97fb766dfef4e24a350cd2ddbef309824332ffbc0ab9c934abf3d4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

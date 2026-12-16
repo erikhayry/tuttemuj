@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_G/LRGR021S.HTM",
   "title": "Nybroviken och -backen",
-  "summary": "Nybroviken och Nybrobacken från nordväst, med Lybeckska gården och en port som räddades när Grundfeldts hus revs omkring 1960.",
+  "summary": "Vykort av Nybroviken och Nybrobacken sedda från nordväst, med Lybeckska gården och dess präktiga portar. En ännu finare port vid Grundfeldts hus räddades när huset revs omkring 1960 men har sedan förfallit.",
   "topics": [
-    "nybroviken",
-    "nybrobacken",
+    "vykort",
     "portar",
-    "grundfeldts hus"
+    "rivning"
   ],
   "people": [],
   "places": [
@@ -45,12 +44,17 @@
       "name": "Grundfeldts hus",
       "kind": "building",
       "alternateNames": [],
-      "description": "Revs omkring 1960."
+      "description": "Revs omkring 1960 för att ge plats åt ett trevånings bostadshus."
     },
     {
       "name": "Herlers museum",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -63,22 +67,34 @@
   ],
   "events": [
     {
-      "title": "Grundfeldts hus revs",
+      "title": "Grundfeldts hus rivs",
       "date": {
         "year": 1960,
         "circa": true,
         "text": "omkring 1960"
       },
-      "description": "Grundfeldts hus revs för ett trevåningshus.",
+      "description": "Grundfeldts hus i Nykarleby revs omkring 1960 för att ge plats åt ett trevånings bostadshus, och dess port ställdes upp vid Herlers museum.",
       "people": [],
       "places": [
-        "Grundfeldts hus"
+        "Grundfeldts hus",
+        "Herlers museum"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nybroviken",
+        "Lybeckska gården"
+      ]
+    }
+  ],
   "contentHash": "f32e4d0626a7bf018fb3e7239fe5a39587123b2433c83abf6724ac8687f8cddb",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

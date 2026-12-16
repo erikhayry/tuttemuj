@@ -1,20 +1,54 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_B/NNBV061S.HTM",
-  "title": "Köpmansgatan omkring 1910",
-  "summary": "Köpmansgatan ca 1910, som fick sitt namn 1912. Huset närmast till vänster revs och byggdes om, och Häggbloms resandehem finns i den nya byggnaden.",
+  "title": "Köpmansgatan",
+  "summary": "Vykort av Köpmansgatan omkring 1910, sett från Rummelbacken mot väster, med Häggbloms resandehem och skylten på huset. Gatan fick namnet Köpmansgatan 1912.",
   "topics": [
-    "köpmansgatan",
+    "vykort",
+    "gator",
     "resandehem",
-    "namnbyte"
+    "gästgiveri"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Häggblom",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Byggde andra gården enligt en ritning daterad 1907."
+    },
+    {
+      "name": "Heldine Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Erik Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Raymond Fors",
+      "alternateNames": [
+        "Putte Fors"
+      ],
+      "roles": [],
+      "description": "Son till Heldine och Erik Fors."
+    },
+    {
+      "name": "Nina Granberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Axel Lindholm",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
       "name": "Köpmansgatan",
       "kind": "street",
-      "alternateNames": [
-        "Sollefteågatan"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.521850546282025,
         "lng": 22.53077032844419,
@@ -27,11 +61,28 @@
     {
       "name": "Häggbloms resandehem",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "resandehem"
+        }
+      ]
+    },
+    {
+      "name": "Häggbloms gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Andra gården från vänster på bilden, byggd efter en ritning från 1907."
+    },
+    {
+      "name": "Axel Lindholms barndomshem",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tredje huset från vänster."
     },
     {
       "name": "Rummelbacken",
-      "kind": "district",
+      "kind": "street",
       "alternateNames": [],
       "geo": {
         "lat": 63.526907,
@@ -45,27 +96,88 @@
     {
       "name": "Anderssons gästgiveri",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Låg senare på tomten till höger.",
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Gatan får namnet Köpmansgatan",
+      "title": "Gatan byter namn",
       "date": {
         "year": 1912,
         "circa": false,
         "text": "1912"
       },
-      "description": "Gatan får namnet Köpmansgatan.",
+      "description": "Gatan i Nykarleby fick namnet Köpmansgatan.",
       "people": [],
+      "places": [
+        "Köpmansgatan"
+      ]
+    },
+    {
+      "title": "Vykortet fotograferas",
+      "date": {
+        "year": 1910,
+        "circa": true,
+        "text": "ca 1910"
+      },
+      "description": "Köpmansgatan fotograferades från Rummelbacken mot väster.",
+      "people": [],
+      "places": [
+        "Köpmansgatan",
+        "Rummelbacken"
+      ]
+    }
+  ],
+  "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Häggblom",
+      "place": "Häggbloms gård",
+      "relation": "built"
+    },
+    {
+      "person": "Heldine Fors",
+      "place": "Häggbloms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Erik Fors",
+      "place": "Häggbloms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Raymond Fors",
+      "place": "Häggbloms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Nina Granberg",
+      "place": "Häggbloms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Axel Lindholm",
+      "place": "Axel Lindholms barndomshem",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
       "places": [
         "Köpmansgatan"
       ]
     }
   ],
-  "comicCandidate": null,
   "contentHash": "33768f79244eada7838beaccfc41d16a059083ef586e5434a338c20e9ee1fe69",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

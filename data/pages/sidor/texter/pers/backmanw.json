@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/backmanw.htm",
-  "title": "Woldemar Backman 1870–1946",
-  "summary": "Läkaren Woldemar Backman, provinsialläkare i Nykarleby och e.o. professor, som också forskade i genealogi och befolkningsstatistik. Utdrag ur Uppslagsverket Finland.",
+  "title": "Woldemar Backman 1870–1946 i Uppslagsverket Finland",
+  "summary": "Läkaren Woldemar Backman (1870–1946) var Malmska sjukhusets förste överläkare och blev sedan provinsialläkare i Nykarleby, där han bodde på fädernegården Juthbacka. Han kämpade mot tuberkulos och räknas som en pionjär för genealogisk forskning i Finland.",
   "topics": [
     "läkare",
     "genealogi",
-    "befolkningsstatistik",
-    "uppslagsverk"
+    "tuberkulos",
+    "biografi"
   ],
   "people": [
     {
@@ -18,10 +18,35 @@
       "deathYear": 1946,
       "roles": [
         "läkare",
-        "e.o. professor",
-        "provinsialläkare"
+        "överläkare",
+        "provinsialläkare",
+        "genealog",
+        "professor"
+      ]
+    },
+    {
+      "name": "Elisabet Backman",
+      "alternateNames": [
+        "Elisabet Nylund",
+        "Elisabeth Backman"
       ],
-      "description": "Gift med läkaren Elisabet Backman, född Nylund."
+      "birthYear": 1870,
+      "deathYear": 1950,
+      "roles": [
+        "läkare"
+      ]
+    },
+    {
+      "name": "Ragnar Mannil",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Vihtori Kosola",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -29,9 +54,8 @@
       "name": "Juthbacka",
       "kind": "farm",
       "alternateNames": [
-        "Jutbacka"
+        "Jutbacka gård"
       ],
-      "description": "Fädernegården, där Woldemar Backman bosatte sig.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -42,10 +66,19 @@
       }
     },
     {
+      "name": "Malmska sjukhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ]
+    },
+    {
       "name": "Kyrkogatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Här hade Woldemar Backman mottagning.",
       "geo": {
         "lat": 63.52292689999999,
         "lng": 22.5276398,
@@ -58,22 +91,58 @@
   ],
   "events": [
     {
-      "title": "Erhåller titeln e.o. professor",
+      "title": "Woldemar Backman föds",
       "date": {
-        "year": 1918,
-        "circa": false
+        "year": 1870,
+        "month": 3,
+        "day": 9,
+        "circa": false,
+        "text": "f. 9/3 1870 Nkby lk"
       },
+      "description": "Läkaren Woldemar Backman föddes i Nykarleby landskommun.",
       "people": [
         "Woldemar Backman"
       ],
       "places": []
     },
     {
-      "title": "Blir förste överläkare vid Malmska sjukhuset",
+      "title": "Överläkare vid Malmska sjukhuset",
       "date": {
         "year": 1908,
+        "endYear": 1917,
+        "circa": false,
+        "text": "1908—17"
+      },
+      "description": "Woldemar Backman var förste överläkare vid Malmska sjukhuset i Jakobstad.",
+      "people": [
+        "Woldemar Backman"
+      ],
+      "places": [
+        "Malmska sjukhuset"
+      ]
+    },
+    {
+      "title": "Juthbacka gård såld",
+      "date": {
+        "year": 1927,
         "circa": false
       },
+      "description": "Juthbacka gård i Nykarleby såldes.",
+      "people": [],
+      "places": [
+        "Juthbacka"
+      ]
+    },
+    {
+      "title": "Woldemar Backman dör",
+      "date": {
+        "year": 1946,
+        "month": 3,
+        "day": 18,
+        "circa": false,
+        "text": "d. 18/3 1946 Jstad"
+      },
+      "description": "Läkaren Woldemar Backman dog i Jakobstad.",
       "people": [
         "Woldemar Backman"
       ],
@@ -81,8 +150,29 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Woldemar Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Malmska sjukhuset",
+      "relation": "worked",
+      "startYear": 1908,
+      "endYear": 1917
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Kyrkogatan",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "bff473b4e6a5fac03aebd0f7af6ebc3646f43036603fd79b2efde33d9c9e62c4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

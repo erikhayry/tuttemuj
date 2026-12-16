@@ -1,64 +1,131 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/vaxeltan.htm",
-  "title": "\"Växeltanten\" Vieno Birck",
-  "summary": "Jorma Metsos minnen av växeltelefonisten Vieno Birck och av boendet i huset vid Topeliusesplanaden, intill Rudnäs ur och Pitkänens sportaffär, tillsammans med kommentarer om kvarteren runt omkring.",
+  "title": "”Växeltanten” Vieno Birck",
+  "summary": "Foto från början av 1950-talet av telefonisten Vieno Birck vid Nordlings gård på Topeliusesplanaden 6, där den manuella telefonväxeln fanns. Jorma Metso minns affärerna i huset, vägglössen, vattnet från brunnen vid Rummelbacken och pojkarna som sköt på hennes cykel i menföret.",
   "topics": [
-    "barndomsminnen",
     "telefon",
-    "stadsmiljö",
+    "handel",
+    "barndom",
+    "minnen",
     "1950-talet"
   ],
   "people": [
     {
       "name": "Vieno Birck",
-      "alternateNames": [],
+      "alternateNames": [
+        "Växeltanten"
+      ],
       "roles": [
         "telefonist"
       ]
     },
     {
-      "name": "Jorma Metso",
+      "name": "Pitkänen",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Öppnade sportaffären Plast och sport."
+    },
+    {
+      "name": "Uno Rinne",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Annikki Haavisto",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Jorma Metso",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättar."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Pitkänen",
-      "alternateNames": [],
-      "roles": [
-        "sportaffärsinnehavare"
-      ]
+      "roles": [],
+      "description": "Kompletterade."
     }
   ],
   "places": [
     {
-      "name": "Trivialskolan",
+      "name": "Nordlings gård",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Huset där den manuella telefonväxeln fanns.",
+      "alternateNames": [
+        "Trivialskolan"
+      ],
+      "address": "Topeliusesplanaden 6",
+      "description": "I korsningen med Sollefteågatan; inrymde telefonväxeln och flera affärer.",
+      "uses": [
+        {
+          "use": "telefonväxel"
+        },
+        {
+          "use": "urmakeri"
+        },
+        {
+          "use": "sportaffär"
+        }
+      ],
       "geo": {
-        "lat": 63.521920603003906,
-        "lng": 22.52700863939408,
+        "lat": 63.5215507,
+        "lng": 22.5298476,
+        "match": "address",
+        "gazetteerName": "topeliusesplanaden 6",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
         "match": "name",
-        "gazetteerName": "trivialskolan",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sollefteågatan",
+      "kind": "street",
+      "alternateNames": [
+        "Sollefetågatan"
+      ],
+      "geo": {
+        "lat": 63.52178359999999,
+        "lng": 22.5301266,
+        "match": "name",
+        "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
       "name": "Rudnäs ur & guld",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "urmakeri"
+        }
+      ]
     },
     {
       "name": "Plast och sport",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Pitkänens sportaffär."
+      "alternateNames": [
+        "Klädcentralen"
+      ],
+      "uses": [
+        {
+          "use": "sportaffär"
+        }
+      ]
     },
     {
       "name": "Björkvalls gård",
@@ -70,13 +137,53 @@
       "name": "Bircks bastu",
       "kind": "building",
       "alternateNames": [],
-      "description": "Vid Jakobstadsvägen, en bit före kvarnen."
+      "address": "Jakobstadsvägen",
+      "geo": {
+        "lat": 63.5661983,
+        "lng": 22.5711643,
+        "match": "address",
+        "gazetteerName": "jakobstadsvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Blomqvists cykelverkstad",
+      "kind": "building",
+      "alternateNames": [
+        "kvarnen"
+      ],
+      "uses": [
+        {
+          "use": "cykelverkstad"
+        }
+      ]
+    },
+    {
+      "name": "Barnhemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "barnhem"
+        }
+      ]
+    },
+    {
+      "name": "Handelslaget",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "handel"
+        }
+      ]
     },
     {
       "name": "Rummelbacken",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": [],
-      "description": "Brunn där vatten hämtades.",
+      "description": "Här fanns brunnen där man hämtade vatten.",
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -92,28 +199,14 @@
       "alternateNames": []
     },
     {
-      "name": "Nordlings gård",
-      "kind": "farm",
+      "name": "HAB",
+      "kind": "building",
       "alternateNames": [],
-      "address": "Topeliusesplanaden 6",
-      "description": "Vid korsningen med Sollefetågatan.",
-      "geo": {
-        "lat": 63.5215507,
-        "lng": 22.5298476,
-        "match": "address",
-        "gazetteerName": "topeliusesplanaden 6",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Bankgatan",
-      "kind": "street",
-      "alternateNames": [],
+      "address": "Bankgatan",
       "geo": {
         "lat": 63.5222074,
         "lng": 22.5351597,
-        "match": "name",
+        "match": "address",
         "gazetteerName": "bankgatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
@@ -121,9 +214,61 @@
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Pojkarna i Nykarleby tävlar om att skuffa telefonisten Vieno Bircks handdrivna cykel genom menföret. Hemma i den gamla gården vid esplanaden fryser vattnet i ämbaret och vägglössen härjar.",
+    "reason": "Levande vardagsminnen med en sympatisk huvudperson och en tydlig miljö.",
+    "characters": [
+      "Vieno Birck",
+      "Jorma Metso"
+    ],
+    "places": [
+      "Nordlings gård",
+      "Rummelbacken"
+    ]
+  },
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Vieno Birck",
+      "place": "Nordlings gård",
+      "relation": "worked"
+    },
+    {
+      "person": "Vieno Birck",
+      "place": "Bircks bastu",
+      "relation": "lived"
+    },
+    {
+      "person": "Pitkänen",
+      "place": "Plast och sport",
+      "relation": "ran"
+    },
+    {
+      "person": "Jorma Metso",
+      "place": "Nordlings gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Annikki Haavisto",
+      "place": "Nordlings gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nordlings gård",
+        "Topeliusesplanaden",
+        "Sollefteågatan",
+        "Rudnäs ur & guld",
+        "HAB"
+      ]
+    }
+  ],
   "contentHash": "be64498465dd8daab730b91435756b9db52141eb57a73e5d7b4ff7c7fce5699c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

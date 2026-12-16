@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sund_alfred75.html",
   "title": "Födelsedagar: Alfred Sund 75 år",
-  "summary": "Födelsedagsnotis om chauffören Alfred Sund, bussförarpionjär på 1920-talet med turer till Andrasjön, Åminne och Jakobstad. Han bor på Källbacken med sina barn, och bildtexten diskuterar var fotot togs vid torget.",
+  "summary": "Födelsedagsnotis från 1966 om chauffören Alfred Sund, en av de första bussförarna i Nykarleby i början av 1920-talet med turer till Andra sjön, Åminne och Jakobstad. Bilen tog slut under kriget och han slog sig ner i sin gård på Källbacken. Ett foto visar honom med lottor vid torget.",
   "topics": [
-    "busstrafik",
-    "födelsedag",
+    "bussar",
+    "trafik",
     "chaufför",
-    "torget"
+    "lottor"
   ],
   "people": [
     {
@@ -14,8 +14,10 @@
       "alternateNames": [],
       "roles": [
         "chaufför",
-        "bussförare"
-      ]
+        "bussförare",
+        "birsförare"
+      ],
+      "description": "Far till 16 barn."
     },
     {
       "name": "Elsa Granroth",
@@ -34,21 +36,11 @@
     {
       "name": "Linnea Österlund",
       "alternateNames": [
-        "Nenna"
+        "Nenna Österlund"
       ],
       "roles": [
         "lotta"
       ]
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": []
     },
     {
       "name": "R. R. Eklund",
@@ -58,23 +50,11 @@
   ],
   "places": [
     {
-      "name": "Källbacken",
-      "kind": "district",
-      "alternateNames": [],
-      "description": "Där Sund bodde i en under kriget nybyggd gård.",
-      "geo": {
-        "lat": 63.52508289999999,
-        "lng": 22.5386329,
-        "match": "name",
-        "gazetteerName": "källbacken",
-        "gazetteerKind": "district",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Andrasjön",
+      "name": "Andra sjön",
       "kind": "waterbody",
-      "alternateNames": [],
+      "alternateNames": [
+        "Andrasjön"
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -85,10 +65,35 @@
       }
     },
     {
+      "name": "Åminne",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.55428336823829,
+        "lng": 22.522567420169104,
+        "match": "name",
+        "gazetteerName": "åminne",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Torgets sydvästra hörn, där R. R. Eklunds barndomshem låg.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -99,30 +104,75 @@
       }
     },
     {
-      "name": "Kisors affär",
+      "name": "R. R. Eklunds barndomshem",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid torgets sydvästra hörn."
+    },
+    {
+      "name": "Kisors",
       "kind": "building",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Alfred Sund startar busstrafik till Andrasjön, Åminne och Jakobstad",
+      "title": "Busstrafik startar",
       "date": {
         "year": 1920,
         "circa": true,
         "text": "i början på 20-talet"
       },
+      "description": "Alfred Sund började som en av de första bussförarna i Nykarleby, med turer till Andra sjön, Åminne och Jakobstad.",
       "people": [
         "Alfred Sund"
       ],
       "places": [
-        "Andrasjön"
+        "Andra sjön",
+        "Åminne"
+      ]
+    },
+    {
+      "title": "Alfred Sund 75 år",
+      "date": {
+        "year": 1966,
+        "circa": false,
+        "text": "1966"
+      },
+      "description": "F.d. chauffören Alfred Sund firade 75 år i sin gård på Källbacken.",
+      "people": [
+        "Alfred Sund"
+      ],
+      "places": [
+        "Källbacken"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Alfred Sund",
+      "place": "Källbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "R. R. Eklund",
+      "place": "R. R. Eklunds barndomshem",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "R. R. Eklunds barndomshem"
+      ]
+    }
+  ],
   "contentHash": "517e67ac4e91d9a74a06e22c45bd1a245d5247173b05832086e1fff2fecaf600",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/malmbevu.htm",
   "title": "Viktor Malmberg 1867–1936",
-  "summary": "Uppslagsverksartikel om skulptören Viktor Malmberg, med länkar till bland annat minnesruna, minnesplatta och sidor om statyn Flora. Sidan nämner att han växte upp i apoteksgården.",
+  "summary": "Uppslagsartikel om skulptören Viktor Malmberg, född i Nykarleby, känd för Vattenbärerskan och som lärare i skulptur i Helsingfors 1902–35. Han växte upp i apoteksgården, och sidan länkar till statyn Flora, Galleri Viktor och hans minnesplatta.",
   "topics": [
     "skulptör",
     "konst",
-    "Uppslagsverket Finland"
+    "apoteksgården",
+    "uppslagsverket finland"
   ],
   "people": [
     {
@@ -17,14 +18,7 @@
       "deathYear": 1936,
       "roles": [
         "skulptör",
-        "lärare"
-      ]
-    },
-    {
-      "name": "Nils Malmberg",
-      "alternateNames": [],
-      "roles": [
-        "apotekare"
+        "lärare i skulptur"
       ]
     },
     {
@@ -32,8 +26,32 @@
       "alternateNames": [],
       "roles": [
         "skulptör"
+      ]
+    },
+    {
+      "name": "C.E. Sjöstrand",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Nils Malmberg",
+      "alternateNames": [],
+      "roles": [
+        "apotekare"
       ],
-      "description": "Malmbergs första lärare."
+      "description": "Far till Viktor Malmberg."
+    },
+    {
+      "name": "Rolf Herler",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Hugo Simberg",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
     }
   ],
   "places": [
@@ -41,12 +59,29 @@
       "name": "Apoteksgården",
       "kind": "building",
       "alternateNames": [],
-      "description": "Där Viktor Malmberg växte upp."
+      "description": "Viktor Malmbergs barndomshem.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ]
+    },
+    {
+      "name": "Galleri Viktor",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "galleri"
+        }
+      ],
+      "nameOrigin": "Galleriet är uppkallat efter skulptören Viktor Malmberg."
     },
     {
       "name": "Florastatyn",
       "kind": "landmark",
       "alternateNames": [
+        "Statyn Flora",
         "Flora"
       ],
       "geo": {
@@ -57,41 +92,34 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Malmbergs minnesplatta",
+      "kind": "landmark",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Viktor Malmberg föds i Nykarleby",
-      "date": {
-        "year": 1867,
-        "month": 6,
-        "day": 20,
-        "circa": false
-      },
-      "people": [
-        "Viktor Malmberg"
-      ],
-      "places": []
-    },
-    {
-      "title": "Malmbergs byst av C.E. Sjöstrand utförs i marmor",
+      "title": "Byst av Sjöstrand",
       "date": {
         "year": 1894,
         "circa": false
       },
+      "description": "Viktor Malmberg utförde en marmorbyst av C.E. Sjöstrand.",
       "people": [
-        "Viktor Malmberg"
+        "Viktor Malmberg",
+        "C.E. Sjöstrand"
       ],
       "places": []
     },
     {
-      "title": "Viktor Malmberg avlider i Helsingfors",
+      "title": "Vattenbärerskan",
       "date": {
-        "year": 1936,
-        "month": 10,
-        "day": 30,
+        "year": 1924,
         "circa": false
       },
+      "description": "Viktor Malmbergs kvinnofigur Vattenbärerskan kom till och står i Skatuddsskvären i Helsingfors.",
       "people": [
         "Viktor Malmberg"
       ],
@@ -99,8 +127,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Viktor Malmberg",
+      "place": "Apoteksgården",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "dd4f514bbdbf021fcc33901e9d1cc07db0f9d3d22772f8185b4a115703b32a16",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

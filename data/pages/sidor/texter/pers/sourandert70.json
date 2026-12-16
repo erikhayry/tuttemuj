@@ -1,28 +1,70 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sourandert70.html",
-  "title": "70 år fyller med. lic. Karl Torsten Sourander",
-  "summary": "Födelsedagsnotis om stadsläkaren Torsten Sourander, som var läkare på många orter innan han kom till Nykarleby 1955. Notisen nämner hans idrottsintresse och uppdrag i stadsfullmäktige och samskolans direktion.",
+  "title": "70 år fyller i dag med. lic. Karl Torsten Sourander, Nykarleby",
+  "summary": "Födelsedagsartikel från 1970 om läkaren Torsten Sourander, stadsläkare i Nykarleby från 1955 till pensioneringen 1969. Han drev på för åldringsvård vid Östervall och Nykarleby sjukhus, satt i stadsfullmäktige och var skolläkare vid samskolan.",
   "topics": [
+    "sjukvård",
     "läkare",
-    "födelsedag",
-    "stadsläkare"
+    "åldringsvård",
+    "kommunalpolitik"
   ],
   "people": [
     {
-      "name": "Karl Torsten Sourander",
-      "alternateNames": [],
+      "name": "Torsten Sourander",
+      "alternateNames": [
+        "Karl Torsten Sourander"
+      ],
       "roles": [
         "stadsläkare",
-        "medicine licentiat",
+        "kommunalläkare",
+        "regementsläkare",
+        "sanitetsmajor",
         "stadsfullmäktig"
       ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby samskola",
+      "name": "Östervall åldringshem",
+      "kind": "building",
+      "alternateNames": [
+        "Östervall"
+      ],
+      "uses": [
+        {
+          "use": "åldringshem"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby sjukhus",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby samskola",
+      "kind": "building",
+      "alternateNames": [
+        "samskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.5236294,
         "lng": 22.5307873,
@@ -35,55 +77,59 @@
   ],
   "events": [
     {
-      "title": "Sourander utses till II:dra stadsläkare i Nykarleby",
+      "title": "Stadsläkare i Nykarleby",
       "date": {
         "year": 1955,
-        "circa": false
+        "circa": false,
+        "text": "1955"
       },
+      "description": "Torsten Sourander utsågs till andra stadsläkare i Nykarleby och blev förste stadsläkare 1962.",
       "people": [
-        "Karl Torsten Sourander"
+        "Torsten Sourander"
       ],
       "places": []
     },
     {
-      "title": "Sourander blir I:sta stadsläkare i Nykarleby",
-      "date": {
-        "year": 1962,
-        "circa": false
-      },
-      "people": [
-        "Karl Torsten Sourander"
-      ],
-      "places": []
-    },
-    {
-      "title": "Sourander pensioneras",
+      "title": "Pensionering",
       "date": {
         "year": 1969,
-        "circa": false
+        "circa": false,
+        "text": "1969"
       },
+      "description": "Stadsläkaren Torsten Sourander pensionerades men fortsatte med privatpraktik i Nykarleby.",
       "people": [
-        "Karl Torsten Sourander"
+        "Torsten Sourander"
       ],
       "places": []
     },
     {
-      "title": "Sourander fyller 70 år",
+      "title": "Torsten Sourander 70 år",
       "date": {
         "year": 1970,
         "month": 4,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "den 30 april 1970"
       },
+      "description": "Läkaren Torsten Sourander i Nykarleby fyllde 70 år.",
       "people": [
-        "Karl Torsten Sourander"
+        "Torsten Sourander"
       ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Torsten Sourander",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "075acf8b3535df0984abef6960c8237818c199c149b30b59adab22cc9893c892",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

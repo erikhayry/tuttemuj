@@ -1,47 +1,76 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/backmanw_hbl_46.html",
-  "title": "Professor Woldemar Backman död 1946",
-  "summary": "Dödsannons i Hufvudstadsbladet för professor Woldemar Backman, provinsialläkare i Nykarleby distrikt som också skrev om stadens historia. Han avled 1946.",
+  "title": "Prof. Woldemar Backman död i Hufvudstadsbladet 1946",
+  "summary": "Hufvudstadsbladets dödsnotis 1946 över läkaren Woldemar Backman, född i Nykarleby 1870, som tog initiativ till Malmska sjukhuset i Jakobstad. Han var provinsialläkare i Nykarleby från 1923 och skrev på äldre dagar om stadens historia och befolkning.",
   "topics": [
     "läkare",
-    "genealogi",
-    "minnesruna"
+    "dödsruna",
+    "tuberkulos"
   ],
   "people": [
     {
       "name": "Woldemar Backman",
-      "alternateNames": [
-        "Herman Woldemar Backman"
-      ],
+      "alternateNames": [],
       "birthYear": 1870,
       "deathYear": 1946,
       "roles": [
         "läkare",
+        "överläkare",
+        "stadsläkare",
+        "provinsialläkare",
         "professor",
-        "provinsialläkare"
-      ],
-      "description": "Född i Nykarleby. Stadsläkare i Vasa till 1923."
+        "lantdagsman"
+      ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Malmska sjukhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I Jakobstad.",
+      "uses": [
+        {
+          "use": "sjukhus",
+          "startYear": 1908
+        }
+      ]
+    }
+  ],
   "events": [
     {
-      "title": "Blir provinsialläkare i Nykarleby distrikt",
+      "title": "Malmska sjukhuset färdigt",
+      "date": {
+        "year": 1908,
+        "circa": false
+      },
+      "description": "Malmska sjukhuset i Jakobstad, byggt på Woldemar Backmans initiativ, blev färdigt och han blev dess överläkare.",
+      "people": [
+        "Woldemar Backman"
+      ],
+      "places": [
+        "Malmska sjukhuset"
+      ]
+    },
+    {
+      "title": "Provinsialläkare i Nykarleby",
       "date": {
         "year": 1923,
         "circa": false
       },
+      "description": "Woldemar Backman blev provinsialläkare i Nykarleby distrikt.",
       "people": [
         "Woldemar Backman"
       ],
       "places": []
     },
     {
-      "title": "Avlider i Nykarleby",
+      "title": "Woldemar Backman dör",
       "date": {
         "year": 1946,
         "circa": false
       },
+      "description": "Professor Woldemar Backman dog i Nykarleby 76 år gammal.",
       "people": [
         "Woldemar Backman"
       ],
@@ -49,8 +78,18 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Woldemar Backman",
+      "place": "Malmska sjukhuset",
+      "relation": "worked",
+      "startYear": 1908
+    }
+  ],
+  "images": [],
   "contentHash": "1abdf93d9933fbb0b025be25c8bfb8d7022323121e960d5d200707309d9bd712",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

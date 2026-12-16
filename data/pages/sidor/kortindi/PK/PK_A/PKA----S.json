@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/PK/PK_A/PKA----S.HTM",
   "title": "Torget och Köpmansgatan",
-  "summary": "Husen söder om torget och kyrkan, med stadsbrunnen framför klockstapeln. Fotat mot västsydväst.",
+  "summary": "Vykort mot västsydväst över torget och Köpmansgatan, med husen söder om torget och kyrkan. Stads- eller kyrkbrunnen skymtar framför klockstapeln.",
   "topics": [
+    "vykort",
     "torget",
-    "köpmansgatan",
-    "stadsbrunnen"
+    "kyrka",
+    "brunn"
   ],
   "people": [],
   "places": [
@@ -25,9 +26,7 @@
     {
       "name": "Köpmansgatan",
       "kind": "street",
-      "alternateNames": [
-        "Sollefteågatan"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.521850546282025,
         "lng": 22.53077032844419,
@@ -39,8 +38,10 @@
     },
     {
       "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -52,7 +53,7 @@
     },
     {
       "name": "Klockstapeln",
-      "kind": "landmark",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5228438,
@@ -66,7 +67,9 @@
     {
       "name": "Stadsbrunnen",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kyrkbrunnen"
+      ],
       "geo": {
         "lat": 63.52286476510718,
         "lng": 22.52744791504833,
@@ -79,8 +82,22 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "Köpmansgatan",
+        "Nykarleby kyrka",
+        "Klockstapeln",
+        "Stadsbrunnen"
+      ]
+    }
+  ],
   "contentHash": "6c85a4b9e42a680f93e82327d3edb3eaafc10fcb36ac93d8e151bb6c8bd5460b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

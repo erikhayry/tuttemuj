@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/eklund_hugo.html",
   "title": "Hugo Eklund 1891–1932",
-  "summary": "Dödsnotis om folkskolläraren Hugo Eklund, född i Nykarleby, som var lärare vid Forsby folkskola i nitton år och hade många kommunala uppdrag. Han avled 1932 i Jakobstad.",
+  "summary": "Folkskolläraren Hugo Eklund, född i Nykarleby 1891, undervisade i 19 år vid Forsby folkskola och hade många kommunala uppdrag. Han dog 1932 på Malmska sjukhuset i Jakobstad, bara 41 år gammal.",
   "topics": [
     "skola",
-    "minnesruna",
-    "Forsby"
+    "lärare",
+    "dödsruna",
+    "kommunalliv"
   ],
   "people": [
     {
@@ -13,54 +14,144 @@
       "alternateNames": [
         "Hugo Ludvig Napoleon Eklund"
       ],
-      "birthYear": 1891,
-      "deathYear": 1932,
       "roles": [
         "folkskollärare",
         "ordförande i fattigvårdsnämnden",
-        "kommunal yrkesinspektör"
-      ],
-      "description": "Född i Nykarleby 20 november 1891. Dimitterad från Nykarleby seminarium 1913. Deltog i frihetskriget."
+        "yrkesinspektör"
+      ]
+    },
+    {
+      "name": "Börje Wilkman",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Forsby folkskola",
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
-      "description": "Skola där Hugo Eklund var lärare i nitton år."
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Forsby folkskola",
+      "kind": "building",
+      "alternateNames": [
+        "Forsby skola"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Malmska sjukhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Sjukhus i Jakobstad.",
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Blir lärare vid Forsby folkskola",
+      "title": "Hugo Eklund föds",
       "date": {
-        "year": 1913,
-        "circa": false
+        "year": 1891,
+        "month": 11,
+        "day": 20,
+        "circa": false,
+        "text": "den 20 nov. 1891"
       },
+      "description": "Hugo Eklund föddes i Nykarleby stad.",
       "people": [
         "Hugo Eklund"
       ],
       "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Lärare i Forsby",
+      "date": {
+        "year": 1913,
+        "circa": false,
+        "text": "1913"
+      },
+      "description": "Hugo Eklund dimitterades från Nykarleby seminarium och blev lärare vid Forsby folkskola.",
+      "people": [
+        "Hugo Eklund"
+      ],
+      "places": [
+        "Nykarleby seminarium",
         "Forsby folkskola"
       ]
     },
     {
-      "title": "Avlider på Malmska sjukhuset i Jakobstad",
+      "title": "Hugo Eklund dör",
       "date": {
         "year": 1932,
+        "month": 12,
         "circa": false,
-        "text": "notis i Österbottniska Posten 30 december 1932"
+        "text": "I onsdags (Österbottniska Posten, 30.12.1932)"
       },
+      "description": "Folkskolläraren Hugo Eklund dog på Malmska sjukhuset i Jakobstad, 41 år gammal.",
       "people": [
         "Hugo Eklund"
       ],
-      "places": []
+      "places": [
+        "Malmska sjukhuset"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hugo Eklund",
+      "place": "Nykarleby",
+      "relation": "born"
+    },
+    {
+      "person": "Hugo Eklund",
+      "place": "Forsby folkskola",
+      "relation": "worked",
+      "startYear": 1913,
+      "endYear": 1932
+    },
+    {
+      "person": "Hugo Eklund",
+      "place": "Malmska sjukhuset",
+      "relation": "died"
+    }
+  ],
+  "images": [],
   "contentHash": "5a1ffbaeb960ae473660ed46936a1c0e94fe886e7575399acaefa461be5cba66",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

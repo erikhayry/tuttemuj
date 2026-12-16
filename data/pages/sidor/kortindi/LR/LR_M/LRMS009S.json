@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_M/LRMS009S.HTM",
   "title": "Kosthållet och seminariets huvudbyggnad",
-  "summary": "Kosthållet och seminariets huvudbyggnad. Bildtexten är kort.",
+  "summary": "Vykort av kosthållet och seminariets huvudbyggnad i Nykarleby, utan egen text.",
   "topics": [
-    "seminariet",
-    "kosthållet",
-    "vykort"
+    "vykort",
+    "seminariet"
   ],
   "people": [],
   "places": [
@@ -23,23 +22,31 @@
       }
     },
     {
-      "name": "Seminariet",
+      "name": "Seminariets huvudbyggnad",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kosthållet",
+        "Seminariets huvudbyggnad"
+      ]
+    }
+  ],
   "contentHash": "d008ffb8ce4d7056d6b043a73d4fccdebd5952d43d3db29e8da50dc832bb8c13",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

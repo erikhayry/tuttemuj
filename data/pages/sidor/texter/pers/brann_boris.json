@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/brann_boris.html",
-  "title": "Boris Bränn – teaterkarriär",
-  "summary": "Porträtt av skådespelaren och regissören Boris Bränn, som var ordförande i Juthbacka Teater i tolv år och fick Nykarleby stads kulturpris 2004.",
+  "title": "Boris Bränn: I teatern blir alla systrar och bröder, av Anne Sjökvist",
+  "summary": "Snickaren Boris Bränn (f. 1942) blev 1971 en av grundarna av Juthbacka Teater i Nykarleby och spelade, regisserade och byggde kulisser i över 30 år, först i parken vid Juthbacka och sedan i gamla biografen Scala. Han fick stadens kulturpris 2004.",
   "topics": [
     "teater",
     "amatörteater",
-    "Juthbacka teater"
+    "kultur",
+    "biografi",
+    "dialekt"
   ],
   "people": [
     {
@@ -16,17 +18,78 @@
         "skådespelare",
         "regissör",
         "scenograf",
-        "snickare"
-      ],
-      "description": "Ordförande i Juthbacka Teater i tolv år. Pensionerad snickare."
+        "snickare",
+        "ordförande"
+      ]
+    },
+    {
+      "name": "Majlis Granlund",
+      "alternateNames": [],
+      "roles": [
+        "regissör"
+      ]
+    },
+    {
+      "name": "Kerstin Bränn",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Boris Bränns hustru."
+    },
+    {
+      "name": "Harry Öhman",
+      "alternateNames": [],
+      "roles": [
+        "scenograf"
+      ]
+    },
+    {
+      "name": "Markus Mäenpää",
+      "alternateNames": [],
+      "roles": [
+        "skådespelare"
+      ]
+    },
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": [
+        "teaterinstruktör"
+      ]
+    },
+    {
+      "name": "Tom Wilhelms",
+      "alternateNames": [],
+      "roles": [
+        "dramatiker"
+      ]
+    },
+    {
+      "name": "Anne Sjökvist",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
+    {
+      "name": "Folke Holmström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lena Frilund",
+      "alternateNames": [],
+      "roles": [
+        "dramatiker"
+      ]
     }
   ],
   "places": [
     {
       "name": "Juthbacka",
       "kind": "farm",
-      "alternateNames": [],
-      "description": "Juthbacka Teater spelade sommarteater i parken nedanför Juthbacka gård.",
+      "alternateNames": [
+        "Juthbacka gård"
+      ],
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -37,16 +100,52 @@
       }
     },
     {
+      "name": "Juthbacka Teater",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Sommarteater inomhus i parken nedanför Juthbacka gård de första tretton åren.",
+      "uses": [
+        {
+          "use": "teater",
+          "startYear": 1971
+        }
+      ],
+      "geo": {
+        "lat": 63.51989683887683,
+        "lng": 22.534423189947866,
+        "match": "name",
+        "gazetteerName": "juthbacka teater",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Scala",
       "kind": "building",
       "alternateNames": [],
-      "description": "Gamla biografen som Juthbacka Teater köpte 1984."
+      "description": "Gamla biografen som Juthbacka Teater köpte 1984.",
+      "uses": [
+        {
+          "use": "biograf"
+        },
+        {
+          "use": "teater",
+          "startYear": 1984
+        }
+      ]
     },
     {
       "name": "Brostugan",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Café i centrala Nykarleby där Boris Bränn planerade teater på tisdagskvällar.",
+      "alternateNames": [
+        "Café Brostugan"
+      ],
+      "description": "Kafé invid älven i centrala Nykarleby.",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ],
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -55,28 +154,91 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Munsala skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Bennäs",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Får en roll i Österbottningar på Nykarlebydagarna",
+      "title": "Österbottningar på Nykarlebydagarna",
       "date": {
         "year": 1971,
-        "circa": false
+        "circa": false,
+        "text": "1971"
       },
+      "description": "Pjäsen Österbottningar i regi av Majlis Granlund sågs av omkring 2000 personer vid Juthbacka under Nykarlebydagarna, och Juthbacka Teater bildades på hösten.",
       "people": [
-        "Boris Bränn"
+        "Boris Bränn",
+        "Majlis Granlund"
       ],
       "places": [
-        "Juthbacka"
+        "Juthbacka",
+        "Juthbacka Teater"
       ]
     },
     {
-      "title": "Juthbacka Teater köper den gamla biografen Scala",
+      "title": "Sockenskomakarna",
+      "date": {
+        "year": 1972,
+        "circa": false,
+        "text": "Österbottniska Posten den 6 juli 1972"
+      },
+      "description": "Boris Bränn hyllades för sin roll som Esko i Sockenskomakarna på Juthbacka Teater.",
+      "people": [
+        "Boris Bränn",
+        "Majlis Granlund"
+      ],
+      "places": [
+        "Juthbacka Teater"
+      ]
+    },
+    {
+      "title": "Juthbacka Teater köper Scala",
       "date": {
         "year": 1984,
-        "circa": false
+        "circa": false,
+        "text": "1984"
       },
+      "description": "Teaterföreningen Juthbacka Teater köpte den gamla biografen Scala i Nykarleby.",
+      "people": [],
+      "places": [
+        "Scala"
+      ]
+    },
+    {
+      "title": "Fadern på Scala",
+      "date": {
+        "year": 1995,
+        "circa": false,
+        "text": "1995"
+      },
+      "description": "Boris Bränn satte upp Strindbergs Fadern på Scala.",
       "people": [
         "Boris Bränn"
       ],
@@ -85,31 +247,103 @@
       ]
     },
     {
-      "title": "Får Nykarleby stads kulturpris",
+      "title": "Radiopjäsen Vitt på dialekt",
       "date": {
-        "year": 2004,
-        "circa": false
+        "year": 2002,
+        "circa": false,
+        "text": "2002"
       },
+      "description": "Boris Bränn och Markus Mäenpää spelade in radiopjäsen Vitt på Nykarlebymål på Scala.",
+      "people": [
+        "Boris Bränn",
+        "Markus Mäenpää"
+      ],
+      "places": [
+        "Scala"
+      ]
+    },
+    {
+      "title": "Rödluvan i Munsala skola",
+      "date": {
+        "year": 2003,
+        "circa": false,
+        "text": "2003"
+      },
+      "description": "Boris Bränn regisserade handikappade barn i Rödluvan i Munsala skola.",
       "people": [
         "Boris Bränn"
       ],
-      "places": []
+      "places": [
+        "Munsala skola"
+      ]
+    },
+    {
+      "title": "Kulturpris",
+      "date": {
+        "year": 2004,
+        "circa": false,
+        "text": "År 2004"
+      },
+      "description": "Boris Bränn fick Nykarleby stads kulturpris för sitt teaterarbete.",
+      "people": [
+        "Boris Bränn"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Boris Bränn får 1971 en roll i en pjäs i Nykarleby efter ett brev och blir amatörskådespelare på allvar. Över en natt förlorar han nästan all hörsel, men ställer sig på scen igen 2004.",
-    "reason": "En tydlig vändning och en känslosam resa, men texten är en levnadsbeskrivning med lösa anekdoter.",
+    "potential": "high",
+    "pitch": "En snickare som väger knappt 50 kilo får ett brev 1971 och blir stjärnan i en amatörteater på Juthbacka. Han svalkar sig med handdukar i åbranten mellan föreställningarna, pendlar i en liten Fiat till Wasa Teater och står på scen igen efter att över en natt ha förlorat hörseln.",
+    "reason": "Ett varmt livsöde med konkreta, visuella scener och en tydlig vändpunkt.",
     "characters": [
-      "Boris Bränn"
+      "Boris Bränn",
+      "Majlis Granlund"
     ],
     "places": [
-      "Juthbacka",
+      "Juthbacka Teater",
       "Scala"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Boris Bränn",
+      "place": "Juthbacka Teater",
+      "relation": "worked"
+    },
+    {
+      "person": "Boris Bränn",
+      "place": "Scala",
+      "relation": "worked"
+    },
+    {
+      "person": "Majlis Granlund",
+      "place": "Juthbacka Teater",
+      "relation": "worked",
+      "endYear": 1986
+    },
+    {
+      "person": "Boris Bränn",
+      "place": "Bennäs",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [],
+      "year": 2001
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 2002
+    }
+  ],
   "contentHash": "126d6075b2702913f098c9a0f3000ab60fe32ebff65f4d8f22291f54716f5958",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

@@ -1,23 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_C/nnch065s.htm",
-  "title": "Kosthållet och elevhemmet vid Kristliga folkhögskolan",
-  "summary": "Kosthållet och elevhemmet vid Kristliga folkhögskolan. Rektorsbostaden fanns på kosthållets vindsvåning och Smedsbacka daghem verkade i elevhemmet.",
+  "title": "Kosthållet och Elevhemmet vid Kristliga Folkhögskolan i Nykarleby",
+  "summary": "Vykort av kosthållet och elevhemmet vid Kristliga folkhögskolan i Nykarleby. Rektorsbostaden finns på kosthållets vind, och Smedsbacka daghem har haft verksamhet i elevhemmet.",
   "topics": [
-    "folkhögskolan",
-    "elevhem",
-    "kosthåll"
+    "vykort",
+    "folkhögskola",
+    "daghem"
   ],
   "people": [],
   "places": [
     {
-      "name": "Folkhögskolans kosthåll",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Kristliga folkhögskolan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
       "geo": {
         "lat": 63.5275083,
         "lng": 22.5269437,
@@ -28,23 +28,58 @@
       }
     },
     {
-      "name": "Smedsbacka",
+      "name": "Kosthållet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Vid Kristliga folkhögskolan; rektorsbostad i vindsvåningen.",
+      "uses": [
+        {
+          "use": "kosthåll"
+        },
+        {
+          "use": "rektorsbostad"
+        }
+      ],
       "geo": {
-        "lat": 63.52983378196397,
-        "lng": 22.523736715946278,
+        "lat": 63.526229379193424,
+        "lng": 22.525960855692333,
         "match": "name",
-        "gazetteerName": "smedsbacka",
-        "gazetteerKind": "farm",
+        "gazetteerName": "seminariets kosthåll",
+        "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Elevhemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Kristliga folkhögskolan.",
+      "uses": [
+        {
+          "use": "elevhem"
+        },
+        {
+          "use": "daghem"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kosthållet",
+        "Elevhemmet",
+        "Kristliga folkhögskolan"
+      ]
+    }
+  ],
   "contentHash": "50684d1971b2909f3260b7019e59a544b7ca4f8ba34c50552a1b939d6d4bbef4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

@@ -1,60 +1,142 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/voyages.htm",
   "title": "Ville de Ny-Carleby (Finlande)",
-  "summary": "En litografi från 1839 av Nykarleby, tecknad av Lauvergne i Gaimards expedition. Sidan citerar en fransk uppslagsbok om att staden grundades av Gustav Adolf och fick privilegier 1620.",
+  "summary": "En fransk litografi av Nykarleby, tecknad av Lauvergne 1839 för Gaimards vetenskapliga expedition till Norden. Bilden är en av få stadsvyer från Finland i verket, och konstnären lät älven rinna åt fel håll.",
   "topics": [
     "litografi",
-    "1839",
-    "gaimard",
-    "privilegier 1620",
-    "stadsvapnet"
+    "konst",
+    "expedition",
+    "stadsvy"
   ],
   "people": [
     {
       "name": "Lauvergne",
       "alternateNames": [],
       "roles": [
-        "konstnär"
-      ],
-      "description": "Tecknade vyn 1839."
+        "konstnär",
+        "tecknare"
+      ]
     },
     {
       "name": "Tirpenne",
       "alternateNames": [],
-      "roles": [],
-      "description": "Litograferade teckningen i Paris."
+      "roles": [
+        "litograf"
+      ]
     },
     {
-      "name": "Gustav Adolf",
+      "name": "Joseph-Paul Gaimard",
+      "alternateNames": [
+        "P. Gaimard"
+      ],
+      "roles": [
+        "expeditionsledare"
+      ]
+    },
+    {
+      "name": "Mayer",
       "alternateNames": [],
-      "roles": [],
-      "description": "Enligt citatet grundade han staden."
+      "roles": [
+        "konstnär"
+      ]
+    },
+    {
+      "name": "Giraud",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
     },
     {
       "name": "Erik Birck",
       "alternateNames": [],
-      "roles": [],
-      "description": "Omnämns i sammanhanget."
+      "roles": [
+        "historiker"
+      ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Staden, avbildad från älven 1839.",
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Teckningen av Lauvergne",
+      "title": "Lauvergne tecknar Nykarleby",
       "date": {
         "year": 1839,
         "circa": false,
-        "text": "1839"
+        "text": "Teckning av Lauvergne 1839"
       },
+      "description": "Konstnären Lauvergne tecknade en vy över Nykarleby för Gaimards nordiska expedition, senare litograferad i Paris.",
       "people": [
         "Lauvergne"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Staden får privilegier",
+      "date": {
+        "year": 1620,
+        "circa": false,
+        "text": "reçut des priviléges en 1620"
+      },
+      "description": "Enligt litografins text grundlades Nykarleby av Gustav Adolf och fick sina privilegier 1620.",
+      "people": [],
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby"
+      ],
+      "year": 1839
+    },
+    {
+      "image": 3,
+      "places": [
+        "Nykarleby"
+      ],
+      "year": 2024
+    }
+  ],
   "contentHash": "480e07a2e84d977d3b702789b322be16da5166bba7d7844757f2d9853877f43f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

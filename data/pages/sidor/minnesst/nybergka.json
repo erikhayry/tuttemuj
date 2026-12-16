@@ -1,37 +1,71 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/nybergka.htm",
   "title": "Karl Nyberg 1905–1953",
-  "summary": "Skogsteknikern Karl Nyberg planterade stora tallskogar på Granskär i början av 1930-talet. En minnesplatta över honom sattes upp 1958 på skäret, och sidan ger också bakgrund om hans planteringar.",
+  "summary": "På västra Granskär hänger sedan 1958 en minnesplatta över skogsteknikern Karl Nyberg, som 1931–32 planterade och sådde 50 hektar tall på skäret. Han bodde på Smedsbacka vid Erik Bergmans gata.",
   "topics": [
-    "karl nyberg",
-    "granskär",
-    "skogsplantering",
-    "minnesplatta"
+    "skogsvård",
+    "skärgården",
+    "minnestavlor"
   ],
   "people": [
     {
       "name": "Karl Nyberg",
-      "alternateNames": [],
+      "alternateNames": [
+        "K. N."
+      ],
       "birthYear": 1905,
       "deathYear": 1953,
       "roles": [
         "skogstekniker"
-      ],
-      "description": "Bodde i den röda tvåvåningsbyggnaden på Smedsbacka. Planterade tall på Granskär 1931–32."
+      ]
+    },
+    {
+      "name": "H. Hernberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Matts Nyberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Karl Nybergs far."
     }
   ],
   "places": [
     {
-      "name": "granskär",
+      "name": "Granskär",
       "kind": "island",
       "alternateNames": [],
-      "description": "Skär där Karl Nyberg planterade 50 hektar tall och där minnesplattan sitter."
+      "description": "Skär med stadens skog och stuga; minnesplattan finns ett hundratal meter från stugan på västra Granskär."
     },
     {
-      "name": "djupsten",
-      "kind": "other",
+      "name": "Smedsbacka",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Plats där Nyberg planterade lärkträd och gran strax före kriget.",
+      "description": "Röd tvåvåningsbyggnad vid Erik Bergmans gata.",
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Erik Bergmans gata",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Djupsten",
+      "kind": "island",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5677881,
         "lng": 22.4825295,
@@ -40,43 +74,93 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Thorsö holme",
+      "kind": "island",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Karl Nyberg planterar tall på Granskär",
+      "title": "Tallplantering på Granskär",
       "date": {
         "year": 1931,
         "endYear": 1932,
         "circa": false,
         "text": "1931–32"
       },
-      "description": "Han planterade och sådde 50 hektar tall.",
+      "description": "Skogsteknikern Karl Nyberg planterade och sådde 50 hektar tall på Granskär.",
       "people": [
         "Karl Nyberg"
       ],
       "places": [
-        "granskär"
+        "Granskär"
       ]
     },
     {
-      "title": "Minnesplattan över Karl Nyberg sätts upp",
+      "title": "Lärk och gran planteras på Djupsten",
       "date": {
-        "year": 1958,
-        "circa": false
+        "year": 1938,
+        "circa": true,
+        "text": "strax före kriget – torde ha varit -38"
       },
-      "description": "Plattan sitter ett hundratal meter från stadens stuga på västra Granskär.",
+      "description": "Karl Nyberg planterade lärkträd och granskog på Djupsten.",
       "people": [
         "Karl Nyberg"
       ],
       "places": [
-        "granskär"
+        "Djupsten"
+      ]
+    },
+    {
+      "title": "Minnesplattan över Karl Nyberg",
+      "date": {
+        "year": 1958,
+        "circa": false,
+        "text": "Tavlan uppsatt 1958"
+      },
+      "description": "Skogsmannakamrater satte upp en minnesplatta över Karl Nyberg på västra Granskär.",
+      "people": [
+        "Karl Nyberg"
+      ],
+      "places": [
+        "Granskär"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Karl Nyberg",
+      "place": "Smedsbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "H. Hernberg",
+      "place": "Smedsbacka",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Granskär"
+      ],
+      "year": 2003
+    },
+    {
+      "image": 2,
+      "places": [
+        "Granskär"
+      ],
+      "year": 2003
+    }
+  ],
   "contentHash": "5bd761a127d32c7788892794a3466496db6cceb91e158cd9bce3968a502abd3f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

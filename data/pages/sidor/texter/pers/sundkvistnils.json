@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sundkvistnils.html",
   "title": "Nils Sundkvist 1917–1988",
-  "summary": "Personuppgifter om läraren Nils Sundkvist i Soklot, med exakta tjänstetider i Larsmo och Soklot och en kort karaktärsteckning. Texten är hämtad ur skolans 100-årshistorik.",
+  "summary": "Kort levnadsteckning över läraren Nils Sundkvist från Socklot, lärare i byn 1946–1977. Han minns för sin undervisning i teckning, matematik, biologi och slöjd och för sin forskning i byns historia.",
   "topics": [
+    "skola",
     "lärare",
-    "Soklot",
-    "skolhistoria"
+    "byhistoria"
   ],
   "people": [
     {
@@ -23,96 +23,92 @@
       "name": "Olav Sundkvist",
       "alternateNames": [],
       "roles": [],
-      "description": "Son; berättade."
+      "description": "Son, berättade."
     }
   ],
   "places": [
     {
-      "name": "Soklot",
+      "name": "Socklot",
       "kind": "village",
       "alternateNames": [
-        "Socklot"
+        "Soklot"
       ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
     },
     {
-      "name": "Soklot skola",
+      "name": "Socklot skola",
       "kind": "building",
-      "alternateNames": [
-        "Socklot skola"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
       ]
     }
   ],
   "events": [
     {
-      "title": "Sundkvist blir t.f. lärare i Soklot",
+      "title": "Nils Sundkvist föds",
+      "date": {
+        "year": 1917,
+        "month": 8,
+        "day": 14,
+        "circa": false,
+        "text": "14. 8. 1917"
+      },
+      "description": "Läraren Nils Sundkvist föddes i Socklot.",
+      "people": [
+        "Nils Sundkvist"
+      ],
+      "places": [
+        "Socklot"
+      ]
+    },
+    {
+      "title": "Lärare i Socklot",
       "date": {
         "year": 1946,
-        "month": 8,
-        "day": 1,
-        "circa": false
+        "endYear": 1977,
+        "circa": false,
+        "text": "1. 8. 1946—31. 10. 1977"
       },
+      "description": "Nils Sundkvist var först t.f. och sedan ordinarie lärare i Socklot tills han gick i pension.",
       "people": [
         "Nils Sundkvist"
       ],
       "places": [
-        "Soklot skola"
+        "Socklot skola"
       ]
-    },
-    {
-      "title": "Sundkvist blir ordinarie lärare i Soklot",
-      "date": {
-        "year": 1949,
-        "month": 8,
-        "day": 1,
-        "circa": false
-      },
-      "people": [
-        "Nils Sundkvist"
-      ],
-      "places": [
-        "Soklot skola"
-      ]
-    },
-    {
-      "title": "Sundkvist avgår med pension",
-      "date": {
-        "year": 1977,
-        "month": 10,
-        "day": 31,
-        "circa": false
-      },
-      "people": [
-        "Nils Sundkvist"
-      ],
-      "places": [
-        "Soklot skola"
-      ]
-    },
-    {
-      "title": "Nils Sundkvist avlider",
-      "date": {
-        "year": 1988,
-        "month": 7,
-        "day": 3,
-        "circa": false
-      },
-      "people": [
-        "Nils Sundkvist"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Nils Sundkvist",
+      "place": "Socklot",
+      "relation": "born",
+      "startYear": 1917,
+      "endYear": 1917
+    },
+    {
+      "person": "Nils Sundkvist",
+      "place": "Socklot skola",
+      "relation": "worked",
+      "startYear": 1946,
+      "endYear": 1977
+    }
+  ],
+  "images": [],
   "contentHash": "8814b99a72bfcbc6c0bfd76f9c8187bb2a850bfa255ecd0c906c04622b05b8ca",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

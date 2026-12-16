@@ -1,13 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/kjellman_magnus.html",
   "title": "Minnesruna över Magnus Kjellman 1843–1888",
-  "summary": "Dödsruna över Magnus Kjellman, född på Juthbacka, som var kollega i matematik och naturkunnighet vid reallyceet i Åbo. Han beskrivs som varmhjärtad och en god lärare för yngre elever. Sidan illustreras med en bild från en sommarfest på Arenan 1965.",
+  "summary": "Dödsruna ur Nya Pressen över Magnus Kjellman, född på Juthbacka i Nykarleby 1843, som blev lärare i matematik och naturkunnighet vid reallyceet i Åbo. Sidan visar också en bild från sommarfesten på Arenan vid Juthbacka 1965.",
   "topics": [
-    "dödsruna",
     "lärare",
-    "Åbo",
-    "Juthbacka",
-    "Nya Pressen"
+    "dödsruna",
+    "juthbacka"
   ],
   "people": [
     {
@@ -17,28 +15,31 @@
       "deathYear": 1888,
       "roles": [
         "fil. magister",
-        "kollega i elementär matematik och naturkunnighet vid reallyceum i Åbo"
+        "kollega i matematik och naturkunnighet"
       ]
     },
     {
       "name": "Peter Gullback",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tipsade om bilden."
+      "roles": []
     },
     {
       "name": "Woldemar Backman",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Skrev En släkt Backman jämte ättlingar på kvinnolinjen."
+      "alternateNames": [
+        "Wold. Backman"
+      ],
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
       "name": "Juthbacka",
       "kind": "farm",
-      "alternateNames": [],
-      "description": "Kjellman föddes här.",
+      "alternateNames": [
+        "Jutbacka"
+      ],
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -49,65 +50,37 @@
       }
     },
     {
-      "name": "Reallyceum i Åbo",
-      "kind": "building",
-      "alternateNames": [
-        "realskolan i Åbo"
-      ]
-    },
-    {
       "name": "Arenan",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Plats för Sommarfest och marknad 2 augusti 1965."
-    },
-    {
-      "name": "Åbo",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
+      "description": "Plats för sommarfest och marknad 1965."
     }
   ],
   "events": [
     {
-      "title": "Magnus Kjellman utnämndes till kollega vid realskolan i Åbo",
+      "title": "Kjellman blir kollega i Åbo",
       "date": {
         "year": 1873,
-        "circa": false,
-        "text": "1873"
+        "circa": false
       },
+      "description": "Magnus Kjellman från Nykarleby utnämndes till kollega vid realskolan i Åbo.",
       "people": [
         "Magnus Kjellman"
       ],
-      "places": [
-        "Reallyceum i Åbo"
-      ]
+      "places": []
     },
     {
-      "title": "Magnus Kjellman avled i Åbo",
+      "title": "Magnus Kjellman dör",
       "date": {
         "year": 1888,
         "circa": false,
-        "text": "I förgår morse (artikel 23.01.1888)"
+        "text": "I förgår morse (Nya Pressen 23.01.1888)"
       },
+      "description": "Läraren Magnus Kjellman, född på Juthbacka i Nykarleby, dog i Åbo.",
       "people": [
         "Magnus Kjellman"
       ],
-      "places": [
-        "Åbo"
-      ]
+      "places": []
     },
     {
       "title": "Sommarfest och marknad på Arenan",
@@ -115,9 +88,9 @@
         "year": 1965,
         "month": 8,
         "day": 2,
-        "circa": false,
-        "text": "2 augusti 1965"
+        "circa": false
       },
+      "description": "Sommarfest och marknad hölls på Arenan vid Juthbacka.",
       "people": [],
       "places": [
         "Arenan"
@@ -125,8 +98,25 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Magnus Kjellman",
+      "place": "Juthbacka",
+      "relation": "born"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Arenan"
+      ],
+      "year": 1965
+    }
+  ],
   "contentHash": "350b71168ae61a5207f1859f809490bf1d11a49b5c9741f95b5ac704ecea032f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

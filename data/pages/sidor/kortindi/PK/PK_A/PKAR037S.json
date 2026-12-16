@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/PK/PK_A/PKAR037S.HTM",
   "title": "Nybroforsen",
-  "summary": "Nybroforsen, ett av de sista korten innan forsen tämjdes. Backen ner till älven kallades Cedersbacken.",
+  "summary": "Ett av de sista vykorten av Nybroforsen innan den tämjdes, taget från Storbron mot norr. Gråstenskällaren syns till höger och seminariets bastu långt bort på vänstra stranden.",
   "topics": [
-    "nybroforsen",
-    "älven",
-    "cedersbacken"
+    "vykort",
+    "forsen",
+    "älven"
   ],
   "people": [],
   "places": [
@@ -23,24 +23,6 @@
       }
     },
     {
-      "name": "Gråstenskällaren",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52279354021227,
-        "lng": 22.525871754292172,
-        "match": "name",
-        "gazetteerName": "gråstenskällaren",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Seminariets bastu",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
@@ -54,17 +36,57 @@
       }
     },
     {
-      "name": "Ceders backe",
-      "kind": "street",
-      "alternateNames": [
-        "Cedersbacken"
+      "name": "Gråstenskällaren",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "källare"
+        }
+      ],
+      "geo": {
+        "lat": 63.52279354021227,
+        "lng": 22.525871754292172,
+        "match": "name",
+        "gazetteerName": "gråstenskällaren",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariets bastu",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bastu"
+        }
       ]
+    },
+    {
+      "name": "Cedersbacken",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Backen ned till älven."
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nybroforsen",
+        "Gråstenskällaren",
+        "Seminariets bastu",
+        "Cedersbacken"
+      ]
+    }
+  ],
   "contentHash": "820890765b3a12c9222b2190b876be83510340df2c3a012f04f884bb14615901",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

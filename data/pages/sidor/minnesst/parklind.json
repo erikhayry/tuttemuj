@@ -1,25 +1,17 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/parklind.htm",
-  "title": "Parklind 2002",
-  "summary": "En minnesplatta fäst vid en parklind mellan Topeliusesplanaden och Gustav Adolfsgatan. Sidan förklarar att gatorna breddades efter branden 1858, och att lindarna är ett försök att minska bredden.",
+  "title": "Parklind (Tilia x vulgaris) 2002",
+  "summary": "En parklind med en platta från 2002 hör till lindarna mellan Topeliusesplanaden och Gustav Adolfsgatan ska smalna av gatorna, som gjordes breda efter branden 1858. Här låg tidigare stadshotellet, Sparbanken och Thulins gård.",
   "topics": [
-    "parklind",
-    "stadsbranden 1858",
-    "stadsplanen",
-    "gatubredder"
+    "träd",
+    "stadsplanering",
+    "gator",
+    "stadsbranden 1858"
   ],
   "people": [],
   "places": [
     {
-      "name": "parklinden",
-      "kind": "landmark",
-      "alternateNames": [
-        "parklind"
-      ],
-      "description": "Lindar mellan Topeliusesplanaden och Gustav Adolfsgatan, med en platta fäst i gallret."
-    },
-    {
-      "name": "topeliusesplanaden",
+      "name": "Topeliusesplanaden",
       "kind": "street",
       "alternateNames": [],
       "geo": {
@@ -32,7 +24,7 @@
       }
     },
     {
-      "name": "gustav adolfsgatan",
+      "name": "Gustav Adolfsgatan",
       "kind": "street",
       "alternateNames": [],
       "geo": {
@@ -45,16 +37,19 @@
       }
     },
     {
-      "name": "stadshotellet",
+      "name": "Stadshotellet",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Låg här förr, enligt sidan."
+      "alternateNames": []
     },
     {
-      "name": "sparbanken",
+      "name": "Sparbanken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Låg här förr, enligt sidan.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
       "geo": {
         "lat": 63.52386396181246,
         "lng": 22.53077221380886,
@@ -65,40 +60,56 @@
       }
     },
     {
-      "name": "thulins gård",
-      "kind": "farm",
-      "alternateNames": [],
-      "description": "Låg här förr, enligt sidan."
-    }
-  ],
-  "events": [
-    {
-      "title": "Stadsbranden 1858",
-      "date": {
-        "year": 1858,
-        "circa": false,
-        "text": "branden 1858"
-      },
-      "description": "Den nya stadsplanen som följde gjorde gatorna mycket breda.",
-      "people": [],
-      "places": []
+      "name": "Thulins gård",
+      "kind": "building",
+      "alternateNames": []
     },
     {
-      "title": "Minnesplattan vid parklinden",
-      "date": {
-        "year": 2002,
-        "circa": false,
-        "text": "2002"
-      },
-      "people": [],
-      "places": [
-        "parklinden"
-      ]
+      "name": "Bankgatan 12",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 12",
+      "description": "Tegelhus.",
+      "geo": {
+        "lat": 63.52261249999999,
+        "lng": 22.5324447,
+        "match": "address",
+        "gazetteerName": "bankgatan 12",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Topeliusesplanaden",
+        "Gustav Adolfsgatan",
+        "Bankgatan 12"
+      ],
+      "year": 2007
+    }
+  ],
   "contentHash": "2cd06a5a9a92a8b86e22271f90d01d06194491f5963f619964a9a3cf62858c4b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

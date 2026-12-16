@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nylundg.htm",
   "title": "Gunnar Nylund 1916–2002",
-  "summary": "Dottern Gunilla Heick berättar om läraren och författaren Gunnar Nylund från Ytterjeppo och går igenom hans böcker, inklusive Ringen från 1999 med berättelser om Ytterjeppobor.",
+  "summary": "Gunnar Nylund föddes på Bjons i Ytterjeppo 1916 och blev lärare i Vasa och författare. Dottern Gunilla Heick listar hans böcker, däribland Vår by vid älven och Ringen, fulla av berättelser om människorna i Ytterjeppo.",
   "topics": [
     "författare",
     "lärare",
-    "Ytterjeppo",
-    "dialekt"
+    "ytterjeppo",
+    "bibliografi"
   ],
   "people": [
     {
@@ -20,20 +20,54 @@
       "roles": [
         "folkskollärare",
         "författare"
-      ]
+      ],
+      "description": "Född på Bjons i Ytterjeppo, lärare vid Dragnäsbäcks folkskola i Vasa från mitten av 1940-talet."
+    },
+    {
+      "name": "Anna Nylund",
+      "alternateNames": [
+        "Anna Kristina Nordman"
+      ],
+      "roles": [
+        "lärare"
+      ],
+      "description": "Gunnar Nylunds hustru."
     },
     {
       "name": "Gunilla Heick",
       "alternateNames": [],
       "roles": [],
       "description": "Gunnar Nylunds dotter."
+    },
+    {
+      "name": "John Vikström",
+      "alternateNames": [],
+      "roles": [
+        "ärkebiskop"
+      ],
+      "description": "Elev till Nylund i Kronoby."
+    },
+    {
+      "name": "Gustav Bjon",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Släkting som berättade historier som Nylund använde."
+    },
+    {
+      "name": "Johan Högväg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade historier som Nylund använde."
     }
   ],
   "places": [
     {
       "name": "Bjons",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [
+        "bjons i ytterjeppo"
+      ],
+      "description": "Gård i Ytterjeppo där Gunnar Nylund föddes."
     },
     {
       "name": "Ytterjeppo",
@@ -47,17 +81,37 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Gunnar Nylund föds på Bjons i Ytterjeppo",
+      "title": "Gunnar Nylund föds",
       "date": {
         "year": 1916,
         "month": 6,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 juni 1916"
       },
+      "description": "Gunnar Nylund, sedermera lärare och författare, föddes på Bjons i Ytterjeppo.",
       "people": [
         "Gunnar Nylund"
       ],
@@ -66,11 +120,13 @@
       ]
     },
     {
-      "title": "Boken Vår by vid älven – Ytterjeppo ges ut",
+      "title": "Vår by vid älven – Ytterjeppo",
       "date": {
         "year": 1985,
-        "circa": false
+        "circa": false,
+        "text": "1985"
       },
+      "description": "Gunnar Nylund gav ut boken Vår by vid älven – Ytterjeppo tillsammans med hembygdsföreningen.",
       "people": [
         "Gunnar Nylund"
       ],
@@ -79,33 +135,33 @@
       ]
     },
     {
-      "title": "Boken Ringen ges ut",
+      "title": "Ringen ges ut",
       "date": {
         "year": 1999,
-        "circa": false
+        "circa": false,
+        "text": "1999"
       },
+      "description": "Gunnar Nylunds bok Ringen med berättelser om människorna i Ytterjeppo kom ut.",
       "people": [
         "Gunnar Nylund"
       ],
-      "places": []
-    },
-    {
-      "title": "Gunnar Nylund avlider i Vasa",
-      "date": {
-        "year": 2002,
-        "month": 2,
-        "day": 21,
-        "circa": false
-      },
-      "people": [
-        "Gunnar Nylund"
-      ],
-      "places": []
+      "places": [
+        "Ytterjeppo"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gunnar Nylund",
+      "place": "Bjons",
+      "relation": "born"
+    }
+  ],
+  "images": [],
   "contentHash": "f60c22c5a058ae5d494722243afc0d40559ce577662b9fc596bca85abf62a766",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

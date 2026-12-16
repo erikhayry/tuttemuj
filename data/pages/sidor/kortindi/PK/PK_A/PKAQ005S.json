@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/PK/PK_A/PKAQ005S.HTM",
   "title": "Minnesstenen över Zacharias Topelius",
-  "summary": "Minnesstenen på Kuddnäs där Zacharias Topelius föddes 1818. Bronsreliefen gjordes av T. Schalin och stenen restes 1919.",
+  "summary": "Vykort av minnesstenen på Kuddnäs som markerar att Zacharias Topelius föddes där den 14 januari 1818. Bronsreliefen gjordes av T. Schalin och stenen restes 1919.",
   "topics": [
+    "vykort",
     "topelius",
-    "kuddnäs",
     "minnessten"
   ],
   "people": [
@@ -13,7 +13,7 @@
       "alternateNames": [],
       "birthYear": 1818,
       "roles": [],
-      "description": "Föddes på Kuddnäs den 14 januari 1818."
+      "description": "Född på Kuddnäs."
     },
     {
       "name": "T. Schalin",
@@ -39,14 +39,32 @@
       }
     },
     {
-      "name": "Minnesstenen över Topelius",
+      "name": "Topelius minnessten",
       "kind": "landmark",
       "alternateNames": [
-        "Topeliusstenen"
+        "Minnesstenen över Zacharias Topelius",
+        "Topelii minnessten"
       ]
     }
   ],
   "events": [
+    {
+      "title": "Zacharias Topelius föds",
+      "date": {
+        "year": 1818,
+        "month": 1,
+        "day": 14,
+        "circa": false,
+        "text": "DEN 14 JANUARI 1818"
+      },
+      "description": "Zacharias Topelius föddes på Kuddnäs i Nykarleby.",
+      "people": [
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
     {
       "title": "Minnesstenen restes",
       "date": {
@@ -54,16 +72,38 @@
         "circa": false,
         "text": "1919"
       },
-      "description": "Minnesstenen på Kuddnäs restes.",
-      "people": [],
+      "description": "Minnesstenen över Zacharias Topelius med bronsrelief av T. Schalin restes på Kuddnäs.",
+      "people": [
+        "T. Schalin",
+        "Zacharias Topelius"
+      ],
       "places": [
-        "Minnesstenen över Topelius"
+        "Topelius minnessten",
+        "Kuddnäs"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born",
+      "startYear": 1818,
+      "endYear": 1818
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topelius minnessten"
+      ]
+    }
+  ],
   "contentHash": "6bd38db3afab8a1dfc5dfc8cd5aac60383477d7434f9901cf1533425f15ddd21",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

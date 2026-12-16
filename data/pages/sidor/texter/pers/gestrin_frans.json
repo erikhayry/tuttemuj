@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/gestrin_frans.html",
   "title": "Minnesruna över Frans Gestrin i Österbottniska Posten 1925",
-  "summary": "En dödsruna ur Österbottniska Posten över inspektor Frans Gestrin, som föddes i Nykarleby, arbetade i södra Finland som egendomsinspektor och återvände som äldre till sin födelsestad. Sidan visar även ett vykort av Sippola herrgård där han verkade.",
+  "summary": "Minnesruna från 1925 över inspektor Frans Gestrin, född i Nykarleby, som i många år förvaltade Sippola gård i södra Finland. Efter ett trettiotal år borta kom han hem och blev kassör vid stadens elektricitetsverk.",
   "topics": [
-    "dödsruna",
-    "Österbottniska Posten",
-    "elverk",
-    "gårdsinspektor"
+    "minnesruna",
+    "elektricitetsverk",
+    "biografi"
   ],
   "people": [
     {
@@ -17,8 +16,10 @@
       "roles": [
         "inspektor",
         "egendomsinspektor",
-        "kassör och bokförare vid elektricitetsverket"
-      ]
+        "kassör",
+        "bokförare"
+      ],
+      "description": "Född i Nykarleby, egendomsinspektor på Sippola gård och senare kassör vid stadens elektricitetsverk."
     },
     {
       "name": "v. Daehn",
@@ -26,19 +27,19 @@
       "roles": [
         "ministerstatssekreterare"
       ],
-      "description": "Gestrins arbetsgivare i södra Finland."
+      "description": "Gestrins arbetsgivare."
     },
     {
       "name": "Anders Gästrin",
       "alternateNames": [],
       "roles": [],
-      "description": "Frans Gestrins far, enligt hänvisning på sidan."
+      "description": "Far till Frans Gestrin."
     }
   ],
   "places": [
     {
       "name": "Nykarleby",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
         "lat": 63.5217598,
@@ -50,32 +51,51 @@
       }
     },
     {
+      "name": "elementarskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stadens dåvarande elementarskola i Nykarleby.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
       "name": "Sippola gård",
       "kind": "farm",
       "alternateNames": [
         "Sippola herrgård"
-      ]
+      ],
+      "description": "Herrgård i södra Finland."
     },
     {
       "name": "stadens elektricitetsverk",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Nykarleby stads elektricitetsverk.",
+      "uses": [
+        {
+          "use": "elektricitetsverk"
+        }
+      ]
     },
     {
       "name": "Gestrins gård",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Gården ärvdes av De Gamlas hem r.f."
+      "description": "Gestrins gård i Nykarleby, som ärvdes av De Gamlas hem r.f."
     }
   ],
   "events": [
     {
-      "title": "Frans Gestrin avled",
+      "title": "Frans Gestrin avlider",
       "date": {
         "year": 1925,
         "circa": false,
         "text": "Den 15 dns"
       },
+      "description": "Inspektor Frans Gestrin dog i sitt hem i Nykarleby 1925 och begravdes på stadens begravningsplats.",
       "people": [
         "Frans Gestrin"
       ],
@@ -85,8 +105,46 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Frans Gestrin",
+      "place": "Nykarleby",
+      "relation": "born"
+    },
+    {
+      "person": "Frans Gestrin",
+      "place": "Nykarleby",
+      "relation": "died",
+      "startYear": 1925,
+      "endYear": 1925
+    },
+    {
+      "person": "Frans Gestrin",
+      "place": "Sippola gård",
+      "relation": "worked"
+    },
+    {
+      "person": "Frans Gestrin",
+      "place": "stadens elektricitetsverk",
+      "relation": "worked"
+    },
+    {
+      "person": "Frans Gestrin",
+      "place": "Gestrins gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sippola gård"
+      ]
+    }
+  ],
   "contentHash": "6e890ec06a9775f3a44ff8982571cc0e338702c5b67e4518a0838e3af89d5071",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

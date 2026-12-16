@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/nordkvia.htm",
-  "title": "Minnestavla över Anna Nordkvist",
-  "summary": "En minnestavla på Bangatan 2 över Anna Nordkvist, där hennes sparvboet-verksamhet började. En grundsten bär också texten om barnhemmets arbete och tron på Gud.",
+  "title": "Minnestavla över Anna Nordkvist och Sparvboet",
+  "summary": "Vid Bangatan 2 sitter en minnestavla på en gammal grundsten där Anna Nordkvist startade barnhemmet Sparvboet 1919. Tavlan är daterad 17 augusti 1963.",
   "topics": [
-    "anna nordkvist",
-    "sparvboet",
-    "barnhemmet",
-    "bangatan"
+    "barnhem",
+    "kristen verksamhet",
+    "minnestavlor",
+    "kvinnohistoria"
   ],
   "people": [
     {
@@ -15,28 +15,108 @@
         "Anna Nordqvist"
       ],
       "roles": [],
-      "description": "Namnet på minnestavlan. Sparvboets verksamhet började på platsen."
+      "description": "Startade barnhemmet Sparvboet."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "bangatan 2",
+      "name": "Sparvboet",
       "kind": "building",
       "alternateNames": [],
       "address": "Bangatan 2",
-      "description": "Platsen där tavlan sitter och där sparvboet började sin verksamhet."
+      "description": "Barnhem som Anna Nordkvist startade 1919; tavlan sitter på det gamla hemmets grundsten.",
+      "uses": [
+        {
+          "use": "barnhem",
+          "startYear": 1919
+        }
+      ]
     },
     {
-      "name": "sparvboet",
-      "kind": "building",
+      "name": "Bangatan",
+      "kind": "street",
       "alternateNames": [],
-      "description": "Verksamheten som Anna Nordkvist började på platsen."
+      "geo": {
+        "lat": 63.5196402,
+        "lng": 22.5392551,
+        "match": "name",
+        "gazetteerName": "bangatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Sparvboet startar",
+      "date": {
+        "year": 1919,
+        "month": 2,
+        "day": 1,
+        "circa": false,
+        "text": "1 2 1 9 1 9"
+      },
+      "description": "Anna Nordkvist startade barnhemmet Sparvboet vid nuvarande Bangatan 2 i Nykarleby.",
+      "people": [
+        "Anna Nordkvist"
+      ],
+      "places": [
+        "Sparvboet"
+      ]
+    },
+    {
+      "title": "Minnestavlan över Sparvboet",
+      "date": {
+        "year": 1963,
+        "month": 8,
+        "day": 17,
+        "circa": false,
+        "text": "17 8 1 9 6 3"
+      },
+      "description": "En minnestavla över Anna Nordkvist och barnhemmet Sparvboet sattes på den gamla grundstenen vid Bangatan 2.",
+      "people": [
+        "Anna Nordkvist"
+      ],
+      "places": [
+        "Sparvboet"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Anna Nordkvist",
+      "place": "Sparvboet",
+      "relation": "ran",
+      "startYear": 1919
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sparvboet"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 2,
+      "places": [
+        "Sparvboet"
+      ],
+      "year": 2007
+    }
+  ],
   "contentHash": "008592305f2edc31f2a8d8f6740589d9863f29e53d1733055f0a3da9f036288e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

@@ -1,34 +1,84 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/ny-carle.htm",
   "title": "Ny-Carleby i Finland framställdt i teckningar",
-  "summary": "En litografi från 1845 av Nykarleby, tecknad av Emelie Topelius, visar Storbron, kyrkan och stadskvarnen. Den är en av bilderna i verket Finland framställdt i teckningar.",
+  "summary": "Litografin Ny-Carleby från 1845, tecknad av Emelie Topelius, visar Storbron, kyrkan och stadskvarnen från sydväst. Den tillhörande texten beskriver staden vid Lappo älvs forsar, skeppsvarvet på Alörn och den heta striden midsommardagen 1808. Ett foto från 1984 visar nästan samma vy.",
   "topics": [
     "litografi",
-    "1845",
     "storbron",
-    "kyrkan",
-    "emelie topelius"
+    "1800-talet"
   ],
   "people": [
     {
       "name": "Emelie Topelius",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tecknade vyn."
+      "roles": [
+        "tecknare"
+      ]
+    },
+    {
+      "name": "Knutson",
+      "alternateNames": [],
+      "roles": [
+        "litograf"
+      ]
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ingrid",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Malm",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "v. Essen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Grenman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "v. Rosenkampff",
+      "alternateNames": [],
       "roles": [],
-      "description": "Kommenterade koloreringen 2003."
+      "description": "Byggde bron 1817."
+    },
+    {
+      "name": "Gustaf Adolf",
+      "alternateNames": [],
+      "roles": [
+        "kung"
+      ]
+    },
+    {
+      "name": "Paul Nyberg",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "storbron",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Syns i bilden.",
+      "description": "Byggd 1817 av v. Rosenkampff, ansågs ett storverk för sin höjd över forsen.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -39,10 +89,11 @@
       }
     },
     {
-      "name": "kyrkan",
+      "name": "Kyrkan",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Nykarleby kyrka, syns i bilden.",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -53,10 +104,15 @@
       }
     },
     {
-      "name": "stadskvarnen",
+      "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns i bilden.",
+      "description": "Stor mjölkvarn med gryn­verk.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -65,27 +121,202 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Frösön",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Thorsön",
+      "kind": "island",
+      "alternateNames": [
+        "Torsö"
+      ]
+    },
+    {
+      "name": "Finnhamn",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Djuphamn"
+      ]
+    },
+    {
+      "name": "Tjuvhällan",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Keppo såg",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "såg"
+        }
+      ]
+    },
+    {
+      "name": "Skeppsgården",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Den vidgade stranden vid stadens norra del."
+    },
+    {
+      "name": "Ragnörn",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Den nedersta, fiskrika forsen.",
+      "geo": {
+        "lat": 63.51797704112232,
+        "lng": 22.52131347383679,
+        "match": "name",
+        "gazetteerName": "ragnörn",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Djupsten",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5677881,
+        "lng": 22.4825295,
+        "match": "name",
+        "gazetteerName": "djupsten",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Skeppsvarvet och många sommarbostäder.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        }
+      ],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Hälsobrunnen",
+      "kind": "landmark",
+      "alternateNames": [
+        "Helsobrunn"
+      ]
     }
   ],
   "events": [
     {
-      "title": "Litografin Ny-Carleby 1845",
+      "title": "Socknen skiljs från Pedersöre",
+      "date": {
+        "year": 1607,
+        "circa": false
+      },
+      "description": "Nykarleby socken skildes från Pedersöre.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Stadsprivilegier",
+      "date": {
+        "year": 1620,
+        "month": 9,
+        "day": 7,
+        "circa": false,
+        "text": "den 7 Sept. 1620"
+      },
+      "description": "Nykarleby fick sina stadsprivilegier.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Strid vid Nykarleby",
+      "date": {
+        "year": 1808,
+        "circa": false,
+        "text": "Midsommardagen 1808"
+      },
+      "description": "En kort men het strid utkämpades vid Nykarleby, och de finska trupperna brände bron på återtåget.",
+      "people": [],
+      "places": [
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Ny bro",
+      "date": {
+        "year": 1817,
+        "circa": false
+      },
+      "description": "v. Rosenkampff byggde en ny hög bro över forsen i Nykarleby.",
+      "people": [
+        "v. Rosenkampff"
+      ],
+      "places": [
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Litografin Ny-Carleby",
       "date": {
         "year": 1845,
-        "circa": false,
-        "text": "1845"
+        "circa": false
       },
+      "description": "Emelie Topelius teckning av Nykarleby med Storbron, kyrkan och stadskvarnen gavs ut som litografi i Finland framställdt i teckningar.",
       "people": [
         "Emelie Topelius"
       ],
       "places": [
-        "storbron"
+        "Storbron",
+        "Kyrkan",
+        "Stadskvarnen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "v. Rosenkampff",
+      "place": "Storbron",
+      "relation": "built",
+      "startYear": 1817,
+      "endYear": 1817
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Kyrkan",
+        "Stadskvarnen"
+      ],
+      "year": 1845
+    },
+    {
+      "image": 2,
+      "places": [
+        "Storbron",
+        "Kyrkan",
+        "Stadskvarnen"
+      ],
+      "year": 1845
+    }
+  ],
   "contentHash": "4505870bba14e3c2c1007d8c70b96b978f98685e07c003d2c1ce9b945a1660b9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

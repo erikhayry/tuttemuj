@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/malmpu.htm",
   "title": "Peter Malm 1800–1868 i Uppslagsverket Finland",
-  "summary": "Uppslagsverksartikel om skeppsredaren Peter Malm i Jakobstad, vars flotta var landets största 1840. Sidan nämner att han hade affärer ihop med nykarlebyköpmannen Collander.",
+  "summary": "Uppslagsartikel om skeppsredaren Peter Malm i Jakobstad, som 1840 var landets största redare och vars bark Hercules gjorde den första finländska världsomseglingen. Han gjorde affärer med Nykarlebyköpmannen Collander, och hans förfader ägde Smedsbacka hemman på 1770-talet.",
   "topics": [
-    "rederi",
+    "skeppsredare",
+    "sjöfart",
     "handel",
-    "Jakobstad",
-    "Uppslagsverket Finland"
+    "uppslagsverket finland"
   ],
   "people": [
     {
@@ -20,34 +20,71 @@
       ]
     },
     {
+      "name": "Otto Malm",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Son till Peter Malm."
+    },
+    {
       "name": "Collander",
       "alternateNames": [],
       "roles": [
         "köpman"
-      ]
+      ],
+      "description": "Nykarlebyköpman som gjorde affärer med Malm."
     },
     {
       "name": "Kilian Matiasson Malm",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Förfader till Peter Malm."
+    },
+    {
+      "name": "O. Nikula",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Smedsbacka hemman",
+      "name": "Smedsbacka",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [
+        "Smedsbacka hemman"
+      ],
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Barken Hercules gör den första finländska världsomseglingen",
+      "title": "Barken Hercules världsomsegling",
       "date": {
         "year": 1845,
         "endYear": 1847,
-        "circa": false,
-        "text": "1845–47"
+        "circa": false
       },
+      "description": "Peter Malms bark Hercules gjorde den första finländska världsomseglingen.",
+      "people": [
+        "Peter Malm"
+      ],
+      "places": []
+    },
+    {
+      "title": "Ångsåg på Stockholmen",
+      "date": {
+        "year": 1859,
+        "circa": false
+      },
+      "description": "Peter Malm grundade en av landets första ångsågar på Stockholmen i Pedersöre.",
       "people": [
         "Peter Malm"
       ],
@@ -55,8 +92,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Kilian Matiasson Malm",
+      "place": "Smedsbacka",
+      "relation": "owned",
+      "startYear": 1770,
+      "endYear": 1779
+    }
+  ],
+  "images": [],
   "contentHash": "82e031b6572e79e893d06c3eca585fb8ec8981ef4b429a4b05c67a7adf3cad5d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

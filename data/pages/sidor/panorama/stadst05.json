@@ -1,26 +1,61 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/stadst05.htm",
   "title": "Panorama från Stadsträdgården 18 juli 2005",
-  "summary": "En panorama från Stadsträdgården, taget 2005. Sidan beskriver högstadieskolan från 1978, sophuset som brann 2006–2007 och tennisbanan.",
+  "summary": "Ett panorama från Stadsträdgården en julikväll 2005. Där Trädgårdsmästarbostaden står låg greve Clas Totts residens på 1600-talet, och här växte Erik Bergman och Peter Sandström upp; texten pekar också ut växthusen och platser ur Sandströms romaner.",
   "topics": [
     "panorama",
     "stadsträdgården",
-    "högstadiet",
-    "2005"
+    "litteratur",
+    "skolor",
+    "1600-talet"
   ],
-  "people": [],
-  "places": [
+  "people": [
     {
-      "name": "stadsträdgården",
-      "kind": "other",
+      "name": "Leo",
       "alternateNames": [],
-      "description": "Fotografiet är taget här. Infarten från Seminariegatan."
+      "roles": []
     },
     {
-      "name": "seminariegatan",
+      "name": "Bror Sandström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Karin Sandström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Peter Sandström",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Erik Bergman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har en minnesplatta vid Trädgårdsmästarbostaden."
+    },
+    {
+      "name": "Clas Tott",
+      "alternateNames": [],
+      "roles": [
+        "greve"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Stadsträdgården",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Seminariegatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Infarten till Stadsträdgården.",
       "geo": {
         "lat": 63.5261522,
         "lng": 22.5248821,
@@ -31,39 +66,165 @@
       }
     },
     {
-      "name": "högstadieskolan",
+      "name": "Högstadiet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Stod färdig till höstterminen 1978."
+      "description": "Färdigt till höstterminen 1978; fick sadeltak i början av 1990-talet.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1978
+        }
+      ]
+    },
+    {
+      "name": "Gymnasiet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Sophuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Brann vintern 2006–2007; ett nytt uppfördes sommaren 2007."
+    },
+    {
+      "name": "Seminariets sportplan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Nu parkeringsplats; stadens första tennisbana byggdes här i början av 1980-talet."
+    },
+    {
+      "name": "Växthuset från 1961",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "växthus",
+          "startYear": 1961
+        }
+      ]
+    },
+    {
+      "name": "Växthuset från 1948",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt 1948, rivet i juli 2005.",
+      "uses": [
+        {
+          "use": "växthus",
+          "startYear": 1948,
+          "endYear": 2005
+        }
+      ]
+    },
+    {
+      "name": "Trädgårdsmästarbostaden",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Står där greve Clas Totts residens låg i mitten av 1600-talet; källarvalven under södra delen är kvar från den tiden. Här finns Blomsalen.",
+      "uses": [
+        {
+          "use": "residens"
+        },
+        {
+          "use": "bostad"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Högstadieskolan färdig",
+      "title": "Högstadiet blir färdigt",
       "date": {
         "year": 1978,
         "circa": false,
-        "text": "höstterminen 1978"
+        "text": "stod färdigt till höstterminen 1978"
       },
+      "description": "Högstadiet vid Stadsträdgården i Nykarleby blev färdigt.",
       "people": [],
-      "places": []
+      "places": [
+        "Högstadiet"
+      ]
     },
     {
-      "title": "Fotografiet tas",
+      "title": "Sophuset brinner",
       "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 18,
+        "year": 2006,
+        "endYear": 2007,
         "circa": false,
-        "text": "18 juli 2005"
+        "text": "vintern 2006–2007"
       },
+      "description": "Sophuset vid skolorna intill Stadsträdgården brann; ett nytt byggdes sommaren 2007.",
       "people": [],
-      "places": []
+      "places": [
+        "Sophuset"
+      ]
+    },
+    {
+      "title": "Kommunsammanslagningen",
+      "date": {
+        "year": 1975,
+        "circa": false,
+        "text": "fram till kommunsammanslagningen 1975"
+      },
+      "description": "Gränsen mellan Nykarleby stad och landskommunen, som gick nära Stadsträdgården, försvann vid kommunsammanslagningen.",
+      "people": [],
+      "places": [
+        "Stadsträdgården"
+      ]
+    },
+    {
+      "title": "Clas Totts residens",
+      "date": {
+        "year": 1650,
+        "circa": true,
+        "text": "mitten av 1600-talet"
+      },
+      "description": "Greve Clas Tott hade sitt residens där Trädgårdsmästarbostaden vid Stadsträdgården står i dag.",
+      "people": [
+        "Clas Tott"
+      ],
+      "places": [
+        "Trädgårdsmästarbostaden"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Erik Bergman",
+      "place": "Trädgårdsmästarbostaden",
+      "relation": "lived"
+    },
+    {
+      "person": "Peter Sandström",
+      "place": "Trädgårdsmästarbostaden",
+      "relation": "lived"
+    },
+    {
+      "person": "Clas Tott",
+      "place": "Trädgårdsmästarbostaden",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Stadsträdgården"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "c86e3fc7e0f8d8ff4244482212b2864cc408cc9b63c2987c8cc673b2deeeb22b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

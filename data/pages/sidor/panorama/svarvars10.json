@@ -1,26 +1,101 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/svarvars10.html",
-  "title": "Ekopaint läggs ner och panorama från Svarvars trävaruhandel",
-  "summary": "En notis från 2012 om att Ekopaint i Nykarleby läggs ner, med 18 anställda. Bilden är en panorama från Svarvars trävaruhandel.",
+  "title": "Panorama från Svarvars trävaruhandel",
+  "summary": "Ett panorama från Ekopaints och Svarvars trävaruhandels anläggning vid Sandvägen, Bangatan och Järnvägsgatan i juli 2010. Sidan berättar att Ekopaint, grundat 1991, skulle läggas ner 2012 men fortsatte sedan Svarvars och Kronqvist köpt ut de andra ägarna.",
   "topics": [
     "panorama",
-    "ekopaint",
-    "svarvars",
-    "nedläggning",
-    "2012"
+    "industri",
+    "företag",
+    "trävaror"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Cay Kronqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Delägare i Ekopaint."
+    }
+  ],
   "places": [
     {
-      "name": "svarvars",
-      "kind": "other",
+      "name": "Ekopaint",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby Ekopaint"
+      ],
+      "description": "Industrianläggning för hyvling och målning av ytterpanel mellan Sandvägen, Bangatan och Järnvägsgatan.",
+      "uses": [
+        {
+          "use": "hyvleri",
+          "startYear": 1991
+        }
+      ]
+    },
+    {
+      "name": "Svarvars trävaruhandel",
+      "kind": "building",
+      "alternateNames": [
+        "Svarvars"
+      ],
+      "uses": [
+        {
+          "use": "trävaruhandel"
+        }
+      ]
+    },
+    {
+      "name": "Sandvägen",
+      "kind": "street",
       "alternateNames": [],
-      "description": "Svarvars trävaruhandel, där fotografiet är taget."
+      "geo": {
+        "lat": 63.52065889999999,
+        "lng": 22.547444,
+        "match": "name",
+        "gazetteerName": "sandvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bangatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5196402,
+        "lng": 22.5392551,
+        "match": "name",
+        "gazetteerName": "bangatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Järnvägsgatan",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Kärleksstenen",
+      "kind": "landmark",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Ekopaint läggs ner",
+      "title": "Ekopaint grundas",
+      "date": {
+        "year": 1991,
+        "circa": false,
+        "text": "Ekopaint är grundat 1991"
+      },
+      "description": "Företaget Ekopaint grundades i Nykarleby för hyvling och målning av ytterpanel.",
+      "people": [],
+      "places": [
+        "Ekopaint"
+      ]
+    },
+    {
+      "title": "Ekopaint ska läggas ner",
       "date": {
         "year": 2012,
         "month": 8,
@@ -28,14 +103,35 @@
         "circa": false,
         "text": "15 augusti 2012"
       },
-      "description": "Företaget grundat 1991. Samarbetsförhandlingarna inleddes 15 juni.",
+      "description": "De 18 anställda vid Ekopaint i Nykarleby fick beskedet att verksamheten skulle läggas ner på grund av sämre efterfrågan.",
       "people": [],
-      "places": []
+      "places": [
+        "Ekopaint"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ekopaint",
+        "Svarvars trävaruhandel"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Ekopaint",
+        "Svarvars trävaruhandel"
+      ],
+      "year": 2010
+    }
+  ],
   "contentHash": "5292e5d3293cf366d4f7915bfbfac1259b6d91079a87c39a09e735b29c4073d3",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

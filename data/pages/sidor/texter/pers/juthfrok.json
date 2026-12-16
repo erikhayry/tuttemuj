@@ -1,32 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/juthfrok.htm",
   "title": "Herrskapsfröknar på Juthbacka",
-  "summary": "Ett fotografi och minnen av de \"herrskapsfröknar\" som levde på Juthbacka, systrar till Woldemar Backman, och som senare bodde som hyresgäster i den lilla byggnaden mot Holmströms. Lars Pensar skriver om hur det en gång var liv och rörelse på gården.",
+  "summary": "Lars Pensar visar ett foto från tiden då herrskapsfröknarna Helga och Ester Backman, Woldemar Backmans systrar, levde på Juthbacka. Senare hyrde de den lilla byggnaden mot Holmströms, och Ester bodde sista åren på De gamlas hem till 1957.",
   "topics": [
-    "Juthbacka",
-    "fotografi",
-    "minnen",
-    "herrgårdsliv"
+    "herrgårdsliv",
+    "kvinnor",
+    "minnen"
   ],
   "people": [
     {
       "name": "Helga Backman",
       "alternateNames": [],
       "roles": [],
-      "description": "Syster till Woldemar; dog i den lilla byggnaden mot Holmströms."
+      "description": "Syster till Woldemar Backman, dog i lilla byggnaden vid Juthbacka."
     },
     {
       "name": "Ester Backman",
       "alternateNames": [],
       "deathYear": 1957,
       "roles": [],
-      "description": "Syster till Woldemar; bodde de sista åren på De gamlas hem."
+      "description": "Syster till Woldemar Backman."
     },
     {
       "name": "Woldemar Backman",
       "alternateNames": [],
-      "roles": [],
-      "description": "Hans systrar levde på Juthbacka."
+      "roles": []
     },
     {
       "name": "Berta Herler",
@@ -46,8 +44,7 @@
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev texten och tillhandahöll bilden."
+      "roles": []
     }
   ],
   "places": [
@@ -55,7 +52,6 @@
       "name": "Juthbacka",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Gård som ligger mörk och dyster i juletid.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -66,23 +62,20 @@
       }
     },
     {
-      "name": "Holmströms",
-      "kind": "farm",
+      "name": "lilla byggnaden mot Holmströms",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Grannen mot vilken den lilla byggnaden låg.",
-      "geo": {
-        "lat": 63.52334137631144,
-        "lng": 22.526668366978203,
-        "match": "name",
-        "gazetteerName": "holmströms gård",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Mindre byggnad vid Juthbacka där fröknarna Backman bodde som hyresgäster."
     },
     {
       "name": "De gamlas hem",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -96,7 +89,11 @@
       "name": "Nykarleby museum",
       "kind": "building",
       "alternateNames": [],
-      "description": "Där bilden finns.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -109,12 +106,13 @@
   ],
   "events": [
     {
-      "title": "Ester Backman avled",
+      "title": "Ester Backman avlider",
       "date": {
         "year": 1957,
         "circa": false,
         "text": "till sin död 1957"
       },
+      "description": "Ester Backman, som levt herrskapsliv på Juthbacka, dog på De gamlas hem 1957.",
       "people": [
         "Ester Backman"
       ],
@@ -124,8 +122,56 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Helga Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Ester Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Helga Backman",
+      "place": "lilla byggnaden mot Holmströms",
+      "relation": "lived"
+    },
+    {
+      "person": "Helga Backman",
+      "place": "lilla byggnaden mot Holmströms",
+      "relation": "died"
+    },
+    {
+      "person": "Ester Backman",
+      "place": "lilla byggnaden mot Holmströms",
+      "relation": "lived"
+    },
+    {
+      "person": "Ester Backman",
+      "place": "De gamlas hem",
+      "relation": "lived"
+    },
+    {
+      "person": "Ester Backman",
+      "place": "De gamlas hem",
+      "relation": "died",
+      "startYear": 1957,
+      "endYear": 1957
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Juthbacka"
+      ]
+    }
+  ],
   "contentHash": "82e306baa6e9c726db7065d5f4279fed4c8be2cd544227cc29ad13f136ee61d1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

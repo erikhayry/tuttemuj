@@ -1,20 +1,36 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/gyldstad.htm",
   "title": "Staden 1841",
-  "summary": "Gyldéns karta över Nykarleby 1841 visar vilka byggnader som klarade stadsbranden 1858. Sidan visar också hur bebyggelsen såg ut väster om älven.",
+  "summary": "Ett utsnitt ur Gyldéns karta visar Nykarleby stad 1841, före stadsbranden 1858. Bara några byggnader öster om älven finns kvar, bland dem Storbron, Heikelska gården, Döbelns hus, Trivialskolan, kyrkan och museet.",
   "topics": [
-    "gyldén",
+    "karta",
     "stadsbranden 1858",
-    "1841",
-    "stadsplan"
+    "byggnader"
   ],
   "people": [],
   "places": [
     {
-      "name": "storbron",
+      "name": "Stadskvarnen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
+      "geo": {
+        "lat": 63.5209475,
+        "lng": 22.5250358,
+        "match": "name",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bron som ligger på kartan och på älvens östra sida.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -25,10 +41,9 @@
       }
     },
     {
-      "name": "heikelska gården",
+      "name": "Heikelska gården",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggnad på älvens östra sida som klarade stadsbranden 1858.",
       "geo": {
         "lat": 63.52168176762176,
         "lng": 22.525897480773796,
@@ -39,10 +54,9 @@
       }
     },
     {
-      "name": "döbelns hus",
+      "name": "Döbelns hus",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggnad på älvens östra sida som klarade stadsbranden 1858.",
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -53,10 +67,9 @@
       }
     },
     {
-      "name": "trivialskolan",
+      "name": "Trivialskolan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggnad på älvens östra sida som klarade stadsbranden 1858.",
       "geo": {
         "lat": 63.521920603003906,
         "lng": 22.52700863939408,
@@ -67,10 +80,35 @@
       }
     },
     {
-      "name": "nykarleby museum",
+      "name": "Kyrkan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggnad på älvens östra sida som klarade stadsbranden 1858.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -81,18 +119,21 @@
       }
     },
     {
-      "name": "marklunds gård",
-      "kind": "building",
-      "alternateNames": [
-        "marklunds gård vid lybecksgatan"
-      ],
-      "description": "Vid korsningen Lybecksgatan–Gustav Adolfsgatan. Klarade branden 1858 men är flyttad."
+      "name": "Stadsbäcken",
+      "kind": "waterbody",
+      "alternateNames": []
     },
     {
-      "name": "stadsbäcken",
-      "kind": "waterbody",
+      "name": "Marklunds gård",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Stadsbäckens utlopp på älvens östra sida."
+      "description": "Stod vid korsningen Lybecksgatan–Gustav Adolfsgatan, klarade branden 1858 men har flyttats."
+    },
+    {
+      "name": "Drängstugan vid f.d. prästgården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Från tiden före branden 1858."
     }
   ],
   "events": [
@@ -100,29 +141,25 @@
       "title": "Stadsbranden",
       "date": {
         "year": 1858,
-        "circa": false,
-        "text": "1858"
+        "circa": false
       },
-      "description": "Byggnader på älvens östra sida klarade branden. Marklunds gård är sedan flyttad.",
-      "people": [],
-      "places": [
-        "marklunds gård"
-      ]
-    },
-    {
-      "title": "Gyldéns stadsplanekarta",
-      "date": {
-        "year": 1841,
-        "circa": false,
-        "text": "1841"
-      },
+      "description": "Stadsbranden förstörde nästan all bebyggelse på Nykarlebys östra älvstrand utom några få byggnader.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "map",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1841
+    }
+  ],
   "contentHash": "3f727f2ea7d2072b0f319e21dd0395dc5b8988e7a3a7711316e1155c2efa336a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

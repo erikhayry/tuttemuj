@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/topelizu.htm",
-  "title": "Skalden Zacharias Topelius 1818–1898, född på Kuddnäs",
-  "summary": "Uppslagsverkets omfattande artikel om Topelius liv och författarskap, med noteringen att Kuddnäs låg strax utanför stadsgränsen, samt bilder av Edelfelts porträtt av skalden.",
+  "title": "Skalden Zacharias Topelius 1818–1898, född i Nykarleby på Kuddnäs",
+  "summary": "Uppslagsartikel om Zacharias Topelius (1818–1898), född på Kuddnäs strax utanför Nykarleby, som skald, sagoförfattare, historiker och vår första moderna journalist. Sidan har också en stor länksamling om Topelius och Nykarleby: minnesmärken, Topeliusparken, Kuddnäs, Majniemi och den årliga Topeliusfesten den 14 januari.",
   "topics": [
     "Topelius",
     "litteratur",
-    "historia",
-    "Kuddnäs"
+    "sagor",
+    "minnesmärken",
+    "kultur"
   ],
   "people": [
     {
@@ -20,7 +21,8 @@
         "författare",
         "tidningsman",
         "historiker",
-        "professor"
+        "professor",
+        "universitetsrektor"
       ]
     },
     {
@@ -29,20 +31,34 @@
       "roles": [
         "läkare",
         "runosamlare"
-      ]
+      ],
+      "description": "Faderns."
     },
     {
       "name": "Sofie Calamnius",
       "alternateNames": [],
-      "roles": [
-        "Topelius mor"
-      ]
+      "roles": [],
+      "description": "Modern."
     },
     {
       "name": "Albert Edelfelt",
       "alternateNames": [],
       "roles": [
         "konstnär"
+      ],
+      "description": "Målade Topelius porträtt 1889."
+    },
+    {
+      "name": "Olav Panelius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev uppslagsartikeln."
+    },
+    {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
       ]
     }
   ],
@@ -50,8 +66,16 @@
     {
       "name": "Kuddnäs",
       "kind": "farm",
-      "alternateNames": [],
-      "description": "Topelius födelsegård, strax utanför Nykarlebys stadsgräns.",
+      "alternateNames": [
+        "Kuddnäs gård"
+      ],
+      "description": "Topelius födelsegård strax utanför stadsgränsen, restaurerad och invigd 1934.",
+      "uses": [
+        {
+          "use": "museum",
+          "startYear": 1934
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -60,55 +84,277 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Björkudden",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Topelius hem i Sibbo, där han dog."
+    },
+    {
+      "name": "Majniemi",
+      "kind": "farm",
+      "alternateNames": [
+        "Mainiemi"
+      ],
+      "description": "Topelius sommarhem.",
+      "geo": {
+        "lat": 63.5733301,
+        "lng": 22.4538428,
+        "match": "name",
+        "gazetteerName": "majniemi",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [
+        "Alön",
+        "Alörsskogen"
+      ],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Topeliusparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Har en byst av Topelius från 1935.",
+      "geo": {
+        "lat": 63.5251781,
+        "lng": 22.5308346,
+        "match": "name",
+        "gazetteerName": "topeliusparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Lybecksgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Bildade tidigare en esplanad med Topeliusgatan.",
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "name",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Minnesstenen vid Kuddnäs",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Topeliusgymnasiet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gymnasium"
+        }
+      ]
+    },
+    {
+      "name": "Zachrisskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Valtersbacken",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Brostuguberget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostuguberget",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Topelius föddes på Kuddnäs",
+      "title": "Zacharias Topelius föds",
       "date": {
         "year": 1818,
         "month": 1,
         "day": 14,
         "circa": false,
-        "text": "f. 14/1 1818"
+        "text": "14/1 1818"
       },
+      "description": "Zacharias Topelius föddes på Kuddnäs strax utanför Nykarlebys stadsgräns.",
       "people": [
-        "Zacharias Topelius"
+        "Zacharias Topelius",
+        "Zacharias Topelius d.ä.",
+        "Sofie Calamnius"
       ],
       "places": [
         "Kuddnäs"
       ]
     },
     {
-      "title": "Topelius avled på Björkudden i Sibbo",
+      "title": "Edelfelts porträtt",
+      "date": {
+        "year": 1889,
+        "circa": false,
+        "text": "1889"
+      },
+      "description": "Albert Edelfelt målade Topelius i biblioteket på Björkudden; en kopia hänger på Kuddnäs.",
+      "people": [
+        "Albert Edelfelt",
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Björkudden",
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Topelius dör",
       "date": {
         "year": 1898,
         "month": 3,
         "day": 12,
         "circa": false,
-        "text": "d. 12/3 1898"
+        "text": "12/3 1898"
       },
+      "description": "Zacharias Topelius dog på Björkudden i Sibbo.",
       "people": [
         "Zacharias Topelius"
       ],
-      "places": []
+      "places": [
+        "Björkudden"
+      ]
     },
     {
-      "title": "Edelfelt målade Topelius porträtt",
+      "title": "Minnesstenen vid Kuddnäs",
       "date": {
-        "year": 1889,
-        "circa": false
+        "year": 1919,
+        "circa": false,
+        "text": "1919"
       },
-      "people": [
-        "Zacharias Topelius",
-        "Albert Edelfelt"
-      ],
-      "places": []
+      "description": "En minnessten över Topelius restes vid Kuddnäs.",
+      "people": [],
+      "places": [
+        "Minnesstenen vid Kuddnäs"
+      ]
+    },
+    {
+      "title": "Kuddnäs restaureras",
+      "date": {
+        "year": 1934,
+        "month": 6,
+        "day": 24,
+        "circa": false,
+        "text": "midsommardagen den 24 juni 1934"
+      },
+      "description": "Det restaurerade Kuddnäs, Topelius barndomshem, invigdes.",
+      "people": [],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Bysten i Topeliusparken",
+      "date": {
+        "year": 1935,
+        "circa": false,
+        "text": "1935"
+      },
+      "description": "En byst av Topelius ställdes upp i Topeliusparken i Nykarleby.",
+      "people": [],
+      "places": [
+        "Topeliusparken"
+      ]
+    },
+    {
+      "title": "Topeliusesplanaden",
+      "date": {
+        "year": 1989,
+        "circa": false,
+        "text": "1989"
+      },
+      "description": "Nykarleby fick en gata uppkallad efter Topelius, Topeliusesplanaden.",
+      "people": [],
+      "places": [
+        "Topeliusesplanaden"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born",
+      "startYear": 1818,
+      "endYear": 1818
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Björkudden",
+      "relation": "died",
+      "startYear": 1898,
+      "endYear": 1898
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Björkudden",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs"
+      ]
+    }
+  ],
   "contentHash": "9f858a02b923ab35c535bf0a523222df456a069c86023e4c9de61160874b1667",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

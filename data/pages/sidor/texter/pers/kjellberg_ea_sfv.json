@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/kjellberg_ea_sfv.html",
   "title": "Minnesruna över Emil Kjellberg i Svenska Folkskolans vänners kalender (1947)",
-  "summary": "Minnesruna över läraren Emil Kjellberg, som under fyra decennier undervisade vid Kovjoki folkskola och ledde många av byns föreningar. Han var också intresserad av hembygds- och fornforskning, bland annat grävningar på Helga berget i Kovjoki.",
+  "summary": "Minnesruna över läraren Emil Kjellberg, som undervisade vid Kovjoki folkskola från 1899 till 1940 och dog i Nykarleby 1946. Han ledde de flesta föreningar i byn, en sångkör och Fria vården, och hjälpte till vid fornfynden på Helga berget i Kovjoki.",
   "topics": [
-    "minnesruna",
     "lärare",
-    "Kovjoki",
-    "fornforskning",
-    "hembygd",
+    "minnesruna",
+    "fornfynd",
+    "körsång",
     "föreningsliv"
   ],
   "people": [
@@ -19,39 +18,35 @@
       "birthYear": 1873,
       "deathYear": 1946,
       "roles": [
-        "lärare vid Kovjoki folkskola",
-        "ordförande i kommunalstämman och vårdnämnden",
-        "ledare för Fria vården",
-        "ledamot i kyrkorådet"
+        "lärare",
+        "körledare",
+        "ordförande i kommunalstämman",
+        "ordförande i vårdnämnden",
+        "ledare för Fria vården"
       ]
     },
     {
-      "name": "T. G.",
+      "name": "Ture Granqvist",
       "alternateNames": [
-        "Ture Granqvist"
+        "T. G."
       ],
       "roles": [],
-      "description": "Skrev minnesrunan; namnet Ture Granqvist anges med reservation på sidan."
+      "description": "Troligen skribenten bakom minnesrunan."
     },
     {
       "name": "Carl-Johan Eriksson",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll materialet."
+      "roles": []
     },
     {
       "name": "Hans von Schantz",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev om Kjellberg i en länkad text."
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
-    {
-      "name": "Kovjoki folkskola",
-      "kind": "building",
-      "alternateNames": []
-    },
     {
       "name": "Kovjoki",
       "kind": "village",
@@ -66,15 +61,30 @@
       }
     },
     {
+      "name": "Kovjoki folkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
       "name": "Helga berget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Fornfynd har gjorts vid grävningar här."
+      "description": "Plats i Kovjoki där värdefulla fornfynd har gjorts vid grävningar."
     },
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -83,95 +93,64 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Nykarleby landskommun",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Korsholm",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Emil Kjellberg föddes i Korsholm",
-      "date": {
-        "year": 1873,
-        "month": 9,
-        "day": 11,
-        "circa": false,
-        "text": "den 11 sept. 1873"
-      },
-      "people": [
-        "Emil Kjellberg"
-      ],
-      "places": [
-        "Korsholm"
-      ]
-    },
-    {
-      "title": "Kjellberg dimitterades från Nykarleby seminarium och blev lärare vid Kovjoki folkskola",
+      "title": "Kjellberg blir lärare i Kovjoki",
       "date": {
         "year": 1899,
+        "endYear": 1940,
         "circa": false,
-        "text": "1899"
+        "text": "1899 ... tills han 1940 avgick med pension"
       },
+      "description": "Emil Kjellberg blev lärare vid Kovjoki folkskola och stannade där till pensionen 1940.",
       "people": [
         "Emil Kjellberg"
       ],
       "places": [
-        "Nykarleby seminarium",
         "Kovjoki folkskola"
       ]
     },
     {
-      "title": "Kjellberg gick i pension",
-      "date": {
-        "year": 1940,
-        "circa": false,
-        "text": "1940"
-      },
-      "people": [
-        "Emil Kjellberg"
-      ],
-      "places": []
-    },
-    {
-      "title": "Emil Kjellberg avled i Nykarleby",
-      "date": {
-        "year": 1946,
-        "month": 2,
-        "day": 15,
-        "circa": false,
-        "text": "den 15 februari 1946"
-      },
+      "title": "Fornfynd på Helga berget",
+      "description": "Vid grävningar på Helga berget i Kovjoki gjordes värdefulla fornfynd med Emil Kjellbergs medverkan.",
       "people": [
         "Emil Kjellberg"
       ],
       "places": [
-        "Nykarleby"
+        "Helga berget"
       ]
+    },
+    {
+      "title": "Emil Kjellberg dör",
+      "date": {
+        "year": 1946,
+        "month": 2,
+        "day": 15,
+        "circa": false
+      },
+      "description": "Läraren Emil Kjellberg dog i Nykarleby, 73 år gammal.",
+      "people": [
+        "Emil Kjellberg"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Emil Kjellberg",
+      "place": "Kovjoki folkskola",
+      "relation": "worked",
+      "startYear": 1899,
+      "endYear": 1940
+    }
+  ],
+  "images": [],
   "contentHash": "ae4b18139bd553f337648dd46d77d44343cb1a5f1900e80601f18021cdcff3b0",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

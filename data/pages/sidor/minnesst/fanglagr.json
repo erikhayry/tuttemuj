@@ -1,71 +1,74 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/fanglagr.html",
   "title": "Minnestavla över fånglägret",
-  "summary": "En minnestavla i mässing på festsalsbyggnaden, över det fånglägret 1918 där omkring 1 500 avväpnade ryska soldater internerades. Ett hundratal män från bygden var vakter. Tavlan monterades i januari 2018.",
+  "summary": "En mässingsplatta på festsalsbyggnadens sydfasad minner om fånglägret 1918, där omkring 1500 avväpnade ryska soldater hölls internerade från februari till juni. Lars Pensar berättar hur tavlan kom till inför 100-årsminnet.",
   "topics": [
-    "fånglägret",
     "1918",
-    "minnestavla",
-    "inbördeskriget"
+    "fångläger",
+    "inbördeskriget",
+    "minnestavlor"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "lokalhistoriker"
-      ],
-      "description": "Tog initiativet och skrev texten på tavlan."
+      "roles": []
     },
     {
       "name": "Tina Nylund",
       "alternateNames": [],
       "roles": [
         "välfärdschef"
-      ],
-      "description": "Diskuterade tavlan med Lars Pensar."
+      ]
+    },
+    {
+      "name": "John Glasberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Daniel Lönnqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ansvarar för stadens fastigheter på Byggnadskontoret."
     },
     {
       "name": "Laura Holm",
       "alternateNames": [],
       "roles": [
         "museiamanuens"
-      ],
-      "description": "Översatte texten till finska."
-    },
-    {
-      "name": "Daniel Lönnqvist",
-      "alternateNames": [],
-      "roles": [
-        "ansvarig för stadens fastigheter"
-      ],
-      "description": "Monterade tavlan på byggnaden."
+      ]
     }
   ],
   "places": [
     {
-      "name": "fånglägret",
+      "name": "Festsalsbyggnaden",
       "kind": "building",
-      "alternateNames": [
-        "festsalsbyggnaden"
-      ],
-      "description": "Byggnaden där de ryska soldaterna var internerade. Minnestavlan sitter på dess södra fasad."
+      "alternateNames": [],
+      "description": "Byggnad där fånglägret fanns 1918; minnestavlan sitter på sydfasaden.",
+      "uses": [
+        {
+          "use": "fångläger",
+          "startYear": 1918,
+          "endYear": 1918
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Fånglägret i Nykarleby",
+      "title": "Fånglägret 1918",
       "date": {
         "year": 1918,
         "month": 2,
         "day": 4,
         "circa": false,
-        "text": "4 februari–4 juni 1918"
+        "text": "från den 4 februari till den 4 juni 1918"
       },
-      "description": "Omkring 1 500 avväpnade ryska soldater internerades. Ett hundratal lokala män var vakter.",
+      "description": "Omkring 1500 avväpnade ryska soldater hölls internerade i festsalsbyggnaden i Nykarleby, bevakade av ett hundratal män från bygden.",
       "people": [],
       "places": [
-        "fånglägret"
+        "Festsalsbyggnaden"
       ]
     },
     {
@@ -75,20 +78,38 @@
         "month": 1,
         "day": 19,
         "circa": false,
-        "text": "19 januari"
+        "text": "den 19 januari"
       },
+      "description": "Daniel Lönnqvist monterade minnestavlan över fånglägret 1918 på festsalsbyggnadens sydfasad.",
       "people": [
-        "Lars Pensar",
         "Daniel Lönnqvist"
       ],
       "places": [
-        "fånglägret"
+        "Festsalsbyggnaden"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Våren 1918 vaktar ett hundratal män från bygden 1500 avväpnade ryska soldater bakom taggtråd i en festsal i Nykarleby. Ett sekel senare kämpar en lokalhistoriker för att platsen ska få en minnestavla.",
+    "reason": "Kontrasten mellan festsal och fångläger ger en stark och ovanlig miljö.",
+    "characters": [],
+    "places": [
+      "Festsalsbyggnaden"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Festsalsbyggnaden"
+      ]
+    }
+  ],
   "contentHash": "d755f1f043eef58a77b44a8ba78095cb5e6ebc03565fce364c3deea09b10a52c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

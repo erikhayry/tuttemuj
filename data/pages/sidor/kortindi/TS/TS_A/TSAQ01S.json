@@ -1,18 +1,32 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/TS/TS_A/TSAQ01S.html",
   "title": "Kuddnäs från älven",
-  "summary": "Kuddnäs från älven, ett ofta förekommande motiv. Kortet har ovanligt många tryckfel, vilket tyder på att det inte är tryckt i Finland.",
+  "summary": "Ett tryckt hälsningskort med det vanliga motivet Kuddnäs sett från älven, Topelius barndomshem. Den finska texten har ovanligt många tryckfel, vilket tyder på att kortet trycktes utomlands.",
   "topics": [
-    "kuddnäs",
-    "tryckfel",
-    "vykort"
+    "vykort",
+    "topelius",
+    "kuddnäs"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Carl-Johan Eriksson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll kortet."
+    },
+    {
+      "name": "Topelius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kuddnäs var hans barndomshem."
+    }
+  ],
   "places": [
     {
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Topelius barndomshem.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -21,12 +35,44 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Älven",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Lappo å"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs",
+        "Älven"
+      ]
+    }
+  ],
   "contentHash": "efe7ed760602f546ae276e6c683a615e2544710f175cb1f0d268989ae6d597c4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

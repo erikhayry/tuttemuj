@@ -1,14 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_F/LRFV018S.HTM",
   "title": "Seminariegatan från Brostuguberget",
-  "summary": "Seminariegatan från Brostuguberget mot norr, med ett hus som var föräldrarnas första bostad och som revs i början av 1980-talet. Sidan berättar om musikintresserade ungdomar och om Fru Petterssons seminaristhem 1895–1932.",
+  "summary": "Vykort av Seminariegatan sett norrut från Brostuguberget. Här drev fru Pettersson ett seminaristhem 1895–1932, och ett hus på gatan blev senare tillhåll för musikintresserade ungdomar innan det revs.",
   "topics": [
-    "seminariegatan",
-    "brostuguberget",
+    "vykort",
     "seminaristhem",
-    "kämppät"
+    "ungdom",
+    "rivning"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "fru Pettersson",
+      "alternateNames": [],
+      "roles": [
+        "föreståndare för seminaristhem"
+      ]
+    }
+  ],
   "places": [
     {
       "name": "Seminariegatan",
@@ -37,6 +45,33 @@
       }
     },
     {
+      "name": "Fru Petterssons seminaristhem",
+      "kind": "building",
+      "alternateNames": [
+        "fru Petterssons hus"
+      ],
+      "description": "Var rivningshotat år 2010.",
+      "uses": [
+        {
+          "use": "seminaristhem",
+          "startYear": 1895,
+          "endYear": 1932
+        }
+      ]
+    },
+    {
+      "name": "Kliniken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hus på Seminariegatan som musikintresserade ungdomar använde som samlingsställe innan det revs i början av 1980-talet."
+    },
+    {
+      "name": "Logen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ungdomarnas samlingsställe i grannkvarteret på Bergstigen."
+    },
+    {
       "name": "Bergstigen",
       "kind": "street",
       "alternateNames": [],
@@ -48,17 +83,6 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Logen",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Ungdomsställe i grannkvarteret på Bergstigen.",
-      "uses": [
-        {
-          "use": "ungdomslokal"
-        }
-      ]
     },
     {
       "name": "Rajåkern",
@@ -81,36 +105,63 @@
         "year": 1895,
         "endYear": 1932,
         "circa": false,
-        "text": "1895–1932"
+        "text": "från 1895 till 1932"
       },
-      "description": "Fru Petterssons seminaristhem drivs i gården närmast till höger.",
+      "description": "Fru Pettersson drev ett seminaristhem i gården vid Seminariegatan i Nykarleby från 1895 till 1932.",
+      "people": [
+        "fru Pettersson"
+      ],
+      "places": [
+        "Fru Petterssons seminaristhem",
+        "Seminariegatan"
+      ]
+    },
+    {
+      "title": "Fru Petterssons hus rivningshotat",
+      "date": {
+        "year": 2010,
+        "circa": false,
+        "text": "År 2010"
+      },
+      "description": "Fru Petterssons hus vid Seminariegatan i Nykarleby hotades av rivning år 2010.",
       "people": [],
       "places": [
-        "Seminariegatan"
+        "Fru Petterssons seminaristhem"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Ett gäng musikintresserade ungdomar gör ett rivningsfärdigt hus på Seminariegatan till sitt eget tillhåll, \"Kliniken\", medan andra gäng har \"Logen\" i grannkvarteret.",
+    "reason": "Ungdomar med egna hemliga samlingsställen ger en levande och igenkännbar miljö.",
+    "characters": [],
+    "places": [
+      "Kliniken",
+      "Logen",
+      "Seminariegatan"
+    ]
+  },
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "fru Pettersson",
+      "place": "Fru Petterssons seminaristhem",
+      "relation": "ran",
+      "startYear": 1895,
+      "endYear": 1932
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Seminariegatan"
+        "Seminariegatan",
+        "Fru Petterssons seminaristhem"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "47af292cb37d84ecfd4be4e0906e986e9fa299452e381d01925835af12bd60b5",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

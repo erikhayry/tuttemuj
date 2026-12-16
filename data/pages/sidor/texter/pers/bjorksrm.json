@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/bjorksrm.htm",
   "title": "Mats Björkstrand 1969",
-  "summary": "Mats Björkstrand, som bodde i Nykarleby 1970–1990 och har skrivit uppsatser om kyrkomusiken och musiken vid seminariet i Nykarleby. Sidan är en presentation av hans skrifter.",
+  "summary": "Kort presentation av Mats Björkstrand, född 1969, som bodde i Nykarleby 1970–1990 och studerade musikvetenskap och teologi vid Åbo Akademi. Han har skrivit uppsatser om kyrkomusiken, orglarna och seminariets musik i Nykarleby.",
   "topics": [
-    "musikhistoria",
+    "musik",
     "kyrkomusik",
-    "seminarium"
+    "forskning",
+    "biografi"
   ],
   "people": [
     {
@@ -13,45 +14,83 @@
       "alternateNames": [],
       "birthYear": 1969,
       "roles": [
-        "student i musikvetenskap och teologi"
-      ],
-      "description": "Född i Helsingfors. Bosatt i Nykarleby 1970–1990."
+        "musikvetare",
+        "teolog",
+        "biblioteksfunktionär"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby kyrka",
-      "kind": "building",
+      "name": "Nykarleby",
+      "kind": "district",
       "alternateNames": [],
-      "description": "Orglarna i kyrkan är ämne för en av Mats Björkstrands uppsatser.",
       "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
+        "lat": 63.5217598,
+        "lng": 22.5303558,
         "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
       }
     },
     {
-      "name": "Nykarleby seminarium",
+      "name": "Larsmo kommunbibliotek",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Ämne för flera av Mats Björkstrands uppsatser om musiken.",
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "nykarleby seminarium",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "alternateNames": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Uppväxt i Nykarleby",
+      "date": {
+        "year": 1970,
+        "endYear": 1990,
+        "circa": false,
+        "text": "bosatt i Nykarleby 1970–1990"
+      },
+      "description": "Mats Björkstrand bodde i Nykarleby.",
+      "people": [
+        "Mats Björkstrand"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Studier vid Åbo Akademi",
+      "date": {
+        "year": 1990,
+        "endYear": 1997,
+        "circa": false,
+        "text": "1990–1997"
+      },
+      "description": "Mats Björkstrand studerade musikvetenskap och teologi vid Åbo Akademi och skrev uppsatser om musiken i Nykarleby.",
+      "people": [
+        "Mats Björkstrand"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Mats Björkstrand",
+      "place": "Nykarleby",
+      "relation": "lived",
+      "startYear": 1970,
+      "endYear": 1990
+    },
+    {
+      "person": "Mats Björkstrand",
+      "place": "Larsmo kommunbibliotek",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "6a50c770ecdf52ccb993793d8ee418155fc40261ddca12b66d810d169e63c803",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

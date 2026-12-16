@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/kudd1873.htm",
-  "title": "Kuddnäs 1880",
-  "summary": "En oljemålning av Kuddnäs 1880 av Emanuel Arvid Liljelund, sedan 1949 i Museiverkets samlingar. Målningen visar ett område där Thulins garveri låg på Tullstranden.",
+  "title": "Kuddnäs 1880 av Emanuel Arvid Liljelund",
+  "summary": "En oljemålning av Kuddnäs från nordväst, målad 1880 av Emanuel Arvid Liljelund. Tavlan hörde 1949 till Topeliusmuseet på Hertonäs och finns nu i Museiverkets samlingar; i bilden skymtar Thulins garveri på Tullstranden.",
   "topics": [
+    "konst",
     "kuddnäs",
-    "målning",
-    "1880",
-    "thulins garveri"
+    "topelius",
+    "målning"
   ],
   "people": [
     {
@@ -15,23 +15,22 @@
       "birthYear": 1844,
       "deathYear": 1899,
       "roles": [
-        "målare"
-      ],
-      "description": "Målade Kuddnäs 1880."
+        "konstnär"
+      ]
     },
     {
       "name": "Paul Nyberg",
       "alternateNames": [],
-      "roles": [],
-      "description": "Återgav bilden 1949 i boken Zachris Topelius."
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kuddnäs",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Motivet för målningen.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -42,10 +41,19 @@
       }
     },
     {
-      "name": "tullstranden",
-      "kind": "other",
+      "name": "Thulins garveri",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Thulins garveri låg här.",
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ]
+    },
+    {
+      "name": "Tullstranden",
+      "kind": "landmark",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5278562,
         "lng": 22.5319114,
@@ -54,29 +62,40 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
-    },
-    {
-      "name": "thulins garveri",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Syns en bit till höger om mitten."
     }
   ],
   "events": [
     {
-      "title": "Kuddnäs målas",
+      "title": "Liljelund målar Kuddnäs",
       "date": {
         "year": 1880,
         "circa": false,
-        "text": "1880"
+        "text": "Kuddnäs 1880"
       },
-      "people": [],
-      "places": []
+      "description": "Konstnären Emanuel Arvid Liljelund målade gården Kuddnäs i Nykarleby i olja.",
+      "people": [
+        "Emanuel Arvid Liljelund"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs",
+        "Thulins garveri"
+      ],
+      "year": 1880
+    }
+  ],
   "contentHash": "e0ff02e962ab424d5931c7be6857550901e591389a54bae3f0050cd0261ca2b2",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

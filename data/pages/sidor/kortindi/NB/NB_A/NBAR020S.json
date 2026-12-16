@@ -1,14 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NB/NB_A/NBAR020S.HTM",
   "title": "Vårflod",
-  "summary": "En seminarist trotsar den svallande älven med Storbron, kyrkan och bryggeribyggnaderna i bakgrunden. Kortet är skickat från Nykarleby i juli 1907.",
+  "summary": "Vykort där en seminarist står vid den forsande älven under vårfloden, med Storbron, kyrkan, bryggeriet och stadskvarnen bakom. Kortet skickades 8 juli 1907 från Nykarleby till Visuvesi.",
   "topics": [
+    "vykort",
     "vårflod",
     "älven",
-    "seminariet",
-    "1907"
+    "seminarister"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Sulo",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av kortet."
+    }
+  ],
   "places": [
     {
       "name": "Storbron",
@@ -25,8 +32,10 @@
     },
     {
       "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -40,6 +49,11 @@
       "name": "Bryggeriet",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ],
       "geo": {
         "lat": 63.52100957579514,
         "lng": 22.525061657401842,
@@ -53,6 +67,11 @@
       "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -61,11 +80,29 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Vernamo",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51745045615829,
+        "lng": 22.514660378336742,
+        "match": "name",
+        "gazetteerName": "värnamogården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Älven",
+      "kind": "waterbody",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Kortet skickas",
+      "title": "Vykortet skickas",
       "date": {
         "year": 1907,
         "month": 7,
@@ -73,14 +110,30 @@
         "circa": false,
         "text": "8 juli 1907"
       },
-      "description": "Kortet skickas från Nykarleby.",
-      "people": [],
+      "description": "Ett vykort med vårflod vid Storbron i Nykarleby skickades från Nykarleby till Visuvesi.",
+      "people": [
+        "Sulo"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Nykarleby kyrka",
+        "Bryggeriet",
+        "Stadskvarnen",
+        "Älven"
+      ]
+    }
+  ],
   "contentHash": "eeb91ca25e578844e8163ab0ec50e36291f5a7d9bb0badb5e1843ad9f02891ce",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/apotfodr.htm",
-  "title": "Fotografi av hörnbyggnad vid apoteket",
-  "summary": "Ett fotografi av apoteksentrén som stod oförändrad till början av 1980-talet. Det togs 1963 av Don Roy i Nya Zeeland.",
+  "title": "Fotografi av hörnbyggnad",
+  "summary": "Ett foto från 1963 av nyzeeländaren Don Roy, taget 50 steg söder om apotekets entré i Nykarleby. Entrén såg likadan ut ända tills apoteket flyttade till torget i början av 1980-talet.",
   "topics": [
-    "apoteket",
-    "fotografi",
-    "1963"
+    "apotek",
+    "foto",
+    "gatubild"
   ],
   "people": [
     {
@@ -13,16 +13,27 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ],
-      "description": "Fotograferade entrén 1963."
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "apoteket",
+      "name": "Gamla apoteket",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Apoteksentrén vid Kyrkogatan.",
+      "alternateNames": [
+        "Apoteket",
+        "Apotekshörnet"
+      ],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -31,23 +42,49 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Fotot av Don Roy tas",
-      "date": {
-        "year": 1963,
-        "circa": false,
-        "text": "1963"
-      },
-      "people": [],
-      "places": []
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gamla apoteket"
+      ],
+      "year": 1963
+    }
+  ],
   "contentHash": "a490c7a0af1d9b7cdf6c36d50ed2e651eb15608e9a2035e970f7048536af9706",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

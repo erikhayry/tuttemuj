@@ -1,10 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/histmoos.htm",
   "title": "Husen vid torgets östra och södra sida",
-  "summary": "Modellen visar husen vid torgets östra och södra sida. Den bygger på minnet av husen före stadsbranden 1858 och återger inte de exakta byggnaderna.",
+  "summary": "Anders Gästrins trämodell visar husen vid torgets östra och södra sida före branden 1858: rådhuset, Kilian Malms gård och Anders Munstrins gård med mältbadstuga.",
   "topics": [
     "torget",
-    "rådhuset",
     "modeller"
   ],
   "people": [
@@ -13,8 +12,7 @@
       "alternateNames": [],
       "roles": [
         "handelsman"
-      ],
-      "description": "Ägde en gård på torgets östra sida."
+      ]
     },
     {
       "name": "Anders Munstrin",
@@ -22,16 +20,21 @@
       "roles": [
         "handelsman",
         "rådman"
-      ],
-      "description": "Ägde en byggnad, port och mältbadstuga på torgets södra sida."
+      ]
+    },
+    {
+      "name": "Anders Gästrin",
+      "alternateNames": [],
+      "roles": [
+        "kantor"
+      ]
     }
   ],
   "places": [
     {
-      "name": "torget",
-      "kind": "district",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Stadens torg.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -42,10 +45,14 @@
       }
     },
     {
-      "name": "rådhuset",
+      "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Ligger på torgets östra sida.",
+      "uses": [
+        {
+          "use": "rådhus"
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -54,12 +61,45 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kilian Malms gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Anders Munstrins gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggning, port och mältbadstuga vid torgets södra sida."
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Kilian Malm",
+      "place": "Kilian Malms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Anders Munstrin",
+      "place": "Anders Munstrins gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "Rådhuset"
+      ]
+    }
+  ],
   "contentHash": "adabf23b237c3150f6f4886695506ad3ea74ba48b9af7620e3980634537aa1cb",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

@@ -1,14 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/jernstrom_a37.html",
   "title": "Minnesruna över Arne Jernström, Oskar Wilkmans 50-årsfirande och Folkhälsans kolonibygge i Österbottniska Posten 1937",
-  "summary": "Tre notiser ur Österbottniska Posten 1937: en minnesruna över Arne Jernström, lektor i teckning och slöjd vid Nykarleby seminarium och porträttmålare, en hyllning till stadsdirektör Oskar Wilkman på 50-årsdagen och en notis om byggstarten för Folkhälsans kolonigård i Vexala.",
+  "summary": "Tre notiser från september 1937: minnesruna över lektor Arne Jernström, som undervisade i teckning och slöjd vid seminariet från 1922 och målade landskap och porträtt; stadsdirektör Oskar Wilkmans 50-årsdag; och bygget av Folkhälsans koloni i Vexala.",
   "topics": [
-    "minnesruna",
-    "lektor",
+    "seminariet",
     "konst",
-    "hyllning",
     "Folkhälsan",
-    "kolonibygge"
+    "minnesruna"
   ],
   "people": [
     {
@@ -19,53 +17,63 @@
       "birthYear": 1879,
       "deathYear": 1937,
       "roles": [
-        "lektor i teckning, välskrivning och slöjd vid Nykarleby seminarium",
-        "målare",
+        "lektor i teckning",
+        "konstnär",
         "porträttmålare"
-      ]
+      ],
+      "description": "Lektor i teckning, välskrivning och slöjd vid Nykarleby seminarium 1922–1937."
     },
     {
       "name": "Oskar Wilkman",
       "alternateNames": [],
       "roles": [
         "stadsdirektör"
-      ],
-      "description": "Hyllades på sin 50-årsdag."
+      ]
+    },
+    {
+      "name": "Börje Wilkman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Son till Oskar Wilkman."
     },
     {
       "name": "Joel Holm",
       "alternateNames": [],
       "roles": [
-        "byggmästare från Jakobstad",
-        "kontrollör för Folkhälsan"
+        "byggmästare"
       ]
     },
     {
       "name": "John Nylund",
       "alternateNames": [],
       "roles": [
-        "affärsman i Helsingfors"
+        "affärsman"
       ],
-      "description": "Före detta Nykarlebybo som donerade 20 000 mk till kolonibygget."
-    },
-    {
-      "name": "K. J. Hagfors",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Skrev om Arne Jernström i en länkad text."
+      "description": "F.d. Nykarlebybo som donerade 20 000 mk till kolonibygget."
     },
     {
       "name": "Ture Granqvist",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev Kolonin."
+      "roles": []
+    },
+    {
+      "name": "K. J. Hagfors",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "lärarseminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -76,10 +84,13 @@
       }
     },
     {
-      "name": "Nykarleby stadsbibliotek",
+      "name": "stadsbiblioteket",
       "kind": "building",
-      "alternateNames": [
-        "stadsbiblioteket"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bibliotek"
+        }
       ],
       "geo": {
         "lat": 63.523042627586705,
@@ -91,10 +102,21 @@
       }
     },
     {
-      "name": "Folkhälsans kolonigård",
+      "name": "Wilkmanska hemmet",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Kolonigård i Vexala där byggarbetena inleddes 1937."
+      "alternateNames": []
+    },
+    {
+      "name": "Folkhälsans kolonigård i Vexala",
+      "kind": "building",
+      "alternateNames": [
+        "Kolonin"
+      ],
+      "uses": [
+        {
+          "use": "barnkoloni"
+        }
+      ]
     },
     {
       "name": "Vexala",
@@ -110,13 +132,8 @@
       }
     },
     {
-      "name": "Viborg",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
       "name": "Nykarleby",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
         "lat": 63.5217598,
@@ -130,21 +147,7 @@
   ],
   "events": [
     {
-      "title": "Arne Jernström föddes i Viborg",
-      "date": {
-        "year": 1879,
-        "circa": false,
-        "text": "född i Viborg 1879"
-      },
-      "people": [
-        "Arne Jernström"
-      ],
-      "places": [
-        "Viborg"
-      ]
-    },
-    {
-      "title": "Jernström tillträdde tjänsten vid Nykarleby seminarium",
+      "title": "Jernström tillträder vid seminariet",
       "date": {
         "year": 1922,
         "month": 2,
@@ -152,6 +155,7 @@
         "circa": false,
         "text": "den 1 februari 1922"
       },
+      "description": "Arne Jernström började som lektor i teckning, välskrivning och slöjd vid Nykarleby seminarium den 1 februari 1922.",
       "people": [
         "Arne Jernström"
       ],
@@ -160,7 +164,7 @@
       ]
     },
     {
-      "title": "Arne Jernström avled i Nykarleby",
+      "title": "Arne Jernström avlider",
       "date": {
         "year": 1937,
         "month": 9,
@@ -168,6 +172,7 @@
         "circa": false,
         "text": "Natten mot den 18 dennes [september 1937]"
       },
+      "description": "Lektor Arne Jernström dog i Nykarleby natten mot den 18 september 1937, och seminariet grundade en stipendiefond till hans minne.",
       "people": [
         "Arne Jernström"
       ],
@@ -176,24 +181,63 @@
       ]
     },
     {
-      "title": "Arbetena på Folkhälsans kolonigård i Vexala inleddes",
+      "title": "Oskar Wilkman fyller 50",
       "date": {
         "year": 1937,
         "circa": false,
         "text": "1937"
       },
+      "description": "Stadsdirektör Oskar Wilkman väcktes med sång av Nykarleby manskör på sin 50-årsdag och hyllades av deputationer.",
       "people": [
-        "Joel Holm"
+        "Oskar Wilkman"
       ],
       "places": [
-        "Folkhälsans kolonigård",
-        "Vexala"
+        "Wilkmanska hemmet"
+      ]
+    },
+    {
+      "title": "Folkhälsans koloni byggs i Vexala",
+      "date": {
+        "year": 1937,
+        "circa": false,
+        "text": "1937"
+      },
+      "description": "Arbetet på Folkhälsans kolonigård i Vexala inleddes 1937, med en donation på 20 000 mk från John Nylund.",
+      "people": [
+        "Joel Holm",
+        "John Nylund"
+      ],
+      "places": [
+        "Folkhälsans kolonigård i Vexala"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Arne Jernström",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1922,
+      "endYear": 1937
+    },
+    {
+      "person": "Arne Jernström",
+      "place": "Nykarleby",
+      "relation": "died",
+      "startYear": 1937,
+      "endYear": 1937
+    },
+    {
+      "person": "Oskar Wilkman",
+      "place": "Wilkmanska hemmet",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "08fc38663402b4b02ff201c3e279be75a964d8dd7ea568ef46b1e271b80f7fd0",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

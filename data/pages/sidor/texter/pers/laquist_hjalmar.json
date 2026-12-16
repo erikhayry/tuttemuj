@@ -1,25 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/laquist_hjalmar.html",
   "title": "Minnesruna över C. Hjalmar Laquist",
-  "summary": "Kort dödsruna ur Österbottniska Posten över bryggmästaren C. Hjalmar Laquist, född i Stockholm, som övertog Nygårds bryggeri i Nykarleby 1915. Han beskrivs som anspråkslös, stillsam och trofast.",
+  "summary": "Dödsruna från 1937 över bryggmästaren C. Hjalmar Laquist, född i Stockholm, som 1915 köpte Nygårds bryggeri i Nykarleby. Han sålde bryggeriet några år före sin död på grund av ohälsa.",
   "topics": [
-    "dödsruna",
     "bryggeri",
-    "Nygårds bryggeri",
-    "Österbottniska Posten"
+    "dödsruna",
+    "österbottniska posten"
   ],
   "people": [
     {
       "name": "C. Hjalmar Laquist",
-      "alternateNames": [],
+      "alternateNames": [
+        "Hjalmar Laquist"
+      ],
       "roles": [
         "bryggmästare"
       ],
-      "description": "Född i Stockholm; avled 71 år gammal i sitt hem i Nykarleby."
+      "description": "Född i Stockholm, dog i sitt hem i Nykarleby 71 år gammal."
     },
     {
       "name": "Mimmi Laquist",
-      "alternateNames": [],
+      "alternateNames": [
+        "Mimmi"
+      ],
       "roles": [],
       "description": "Hjalmar Laquists maka."
     }
@@ -29,40 +32,26 @@
       "name": "Nygårds bryggeri",
       "kind": "building",
       "alternateNames": [],
-      "description": "Laquist övertog det 1915 och sålde det senare på grund av ohälsa."
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ]
     },
     {
       "name": "Laquists gård",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": []
-    },
-    {
-      "name": "Stockholm",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Laquist övertog Nygårds bryggeri i Nykarleby",
+      "title": "Laquist köper Nygårds bryggeri",
       "date": {
         "year": 1915,
-        "circa": false,
-        "text": "1915"
+        "circa": false
       },
+      "description": "Bryggmästaren Hjalmar Laquist köpte Nygårds bryggeri i Nykarleby.",
       "people": [
         "C. Hjalmar Laquist"
       ],
@@ -71,23 +60,32 @@
       ]
     },
     {
-      "title": "C. Hjalmar Laquist avled i Nykarleby",
+      "title": "Hjalmar Laquist dör",
       "date": {
         "year": 1937,
         "circa": false,
-        "text": "Senaste tisdag (artikel 26.02.1937)"
+        "text": "Senaste tisdag (Österbottniska Posten 26.02.1937)"
       },
+      "description": "Bryggmästaren Hjalmar Laquist dog i sitt hem i Nykarleby, 71 år gammal.",
       "people": [
         "C. Hjalmar Laquist"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "C. Hjalmar Laquist",
+      "place": "Nygårds bryggeri",
+      "relation": "owned",
+      "startYear": 1915
+    }
+  ],
+  "images": [],
   "contentHash": "02123f5ed9accc43cb2fd435311afac7efdbd339b516f48789094e6f4406d4b6",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

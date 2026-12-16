@@ -1,26 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/schalisu.htm",
   "title": "Olav, Sigmund, Bengt, Arnold och Wilhelm Schalin",
-  "summary": "Uppslagsverkets artiklar om bröderna Schalin: prästen Olav, ingenjören Sigmund, trädgårdsarkitekten Bengt och prosten Arnold samt sonen Wilhelm. Sigmund hade en viktig roll i att rädda Topelius barndomshem Kuddnäs.",
+  "summary": "Bröderna Olav, Sigmund, Bengt och Arnold Schalin var söner till seminariedirektor Zachris Schalin i Nykarleby. Sidan berättar att Olav var kaplan i Nykarleby 1922–30, att Sigmund räddade Topelius barndomshem Kuddnäs och att Bengt planerade gravgårdsutvidgningen som blev klar 1924.",
   "topics": [
-    "släkt",
+    "biografi",
     "präst",
-    "Kuddnäs",
-    "Uppslagsverket Finland"
+    "kuddnäs",
+    "släkt"
   ],
   "people": [
     {
       "name": "Olav Schalin",
       "alternateNames": [
-        "Olav Daniel Schalin"
+        "Olav Daniel Schalin",
+        "Olav D. Schalin"
       ],
       "birthYear": 1894,
       "deathYear": 1979,
       "roles": [
         "präst",
-        "domprost",
-        "teol.dr"
-      ]
+        "kaplan",
+        "domprost"
+      ],
+      "description": "Född i Nykarleby; kaplan i Nykarleby 1922–30, domprost i Borgå 1947–62."
     },
     {
       "name": "Sigmund Schalin",
@@ -30,8 +32,10 @@
       "birthYear": 1892,
       "deathYear": 1983,
       "roles": [
-        "diplomingenjör"
-      ]
+        "diplomingenjör",
+        "fyringenjör"
+      ],
+      "description": "Räddade Topelius barndomshem Kuddnäs på 1930-talet."
     },
     {
       "name": "Bengt Schalin",
@@ -43,17 +47,8 @@
       "roles": [
         "trädgårdsarkitekt",
         "stadsträdgårdsmästare"
-      ]
-    },
-    {
-      "name": "Arnold Schalin",
-      "alternateNames": [
-        "E. Arnold Schalin"
       ],
-      "roles": [
-        "prost",
-        "kyrkoherde"
-      ]
+      "description": "Stadsträdgårdsmästare i Helsingfors 1946–57."
     },
     {
       "name": "Wilhelm Schalin",
@@ -62,15 +57,45 @@
       "deathYear": 1978,
       "roles": [
         "folktingssekreterare"
-      ]
+      ],
+      "description": "Olavs son."
+    },
+    {
+      "name": "Arnold Schalin",
+      "alternateNames": [
+        "E. Arnold Schalin"
+      ],
+      "roles": [
+        "präst",
+        "kyrkoherde",
+        "prost"
+      ],
+      "description": "Född i Nykarleby; kyrkoherde i Bergö och Lovisa, dog i Uppsala 88 år gammal."
+    },
+    {
+      "name": "Zacharias Schalin",
+      "alternateNames": [
+        "Zachris Schalin"
+      ],
+      "roles": [
+        "seminariedirektor"
+      ],
+      "description": "Far till bröderna."
+    },
+    {
+      "name": "Mikael Schalin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll uppgifter."
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Topelius barndomshem.",
+      "kind": "farm",
+      "alternateNames": [
+        "Topelius barndomshem"
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -84,8 +109,9 @@
       "name": "Nykarleby gravgård",
       "kind": "landmark",
       "alternateNames": [
-        "Gravgården"
+        "gravgården"
       ],
+      "description": "Utvidgningen, planerad av Bengt Schalin, blev klar 1924.",
       "geo": {
         "lat": 63.5222949,
         "lng": 22.5316629,
@@ -94,28 +120,49 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Olav Schalin är kaplan i Nykarleby",
+      "title": "Olav Schalin kaplan i Nykarleby",
       "date": {
         "year": 1922,
         "endYear": 1930,
         "circa": false,
-        "text": "1922–30"
+        "text": "1922—30"
       },
+      "description": "Olav Schalin var kaplan i Nykarleby.",
       "people": [
         "Olav Schalin"
       ],
       "places": []
     },
     {
-      "title": "Bengt Schalin planerar gravgårdsutvidgningen, klar 1924",
+      "title": "Gravgårdsutvidgningen klar",
       "date": {
         "year": 1924,
-        "circa": false
+        "circa": false,
+        "text": "klar 1924"
       },
+      "description": "Utvidgningen av Nykarleby gravgård, planerad av trädgårdsarkitekten Bengt Schalin, blev klar.",
       "people": [
         "Bengt Schalin"
       ],
@@ -124,13 +171,14 @@
       ]
     },
     {
-      "title": "Sigmund Schalin hjälper till att rädda Kuddnäs",
+      "title": "Kuddnäs räddas",
       "date": {
         "year": 1930,
         "endYear": 1939,
-        "circa": true,
-        "text": "på 1930-talet"
+        "circa": false,
+        "text": "på 1930-t."
       },
+      "description": "Sigmund Schalin gjorde en viktig insats för att rädda Zachris Topelius barndomshem Kuddnäs i Nykarleby.",
       "people": [
         "Sigmund Schalin"
       ],
@@ -140,8 +188,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Olav Schalin",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1922,
+      "endYear": 1930
+    }
+  ],
+  "images": [],
   "contentHash": "57de4eeb99f92e5d2f15e754472697d3014c3ee9dfc24fb344bd110c55485cab",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

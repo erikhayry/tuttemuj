@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sannelis.htm",
   "title": "Sanna och Elisabeth Liljeström",
-  "summary": "Två fotografier av Sanna Liljeström och hennes svägerska Elisabeth framför Sannas gård vid Juthasvägen. Bilderna är odaterade, men kan vara tagna när Elisabeth reste till Amerika 1910.",
+  "summary": "Ett foto visar Sanna Liljeström och hennes dotter Elisabeth framför Sannas gård vid Juthasvägen. Bilden kan vara tagen när Elisabeth reste till Amerika 1910, enligt en ättling i USA.",
   "topics": [
-    "fotografi",
     "emigration",
-    "släkt"
+    "fotografi",
+    "släkthistoria"
   ],
   "people": [
     {
@@ -16,24 +16,39 @@
     {
       "name": "Elisabeth Liljeström",
       "alternateNames": [
-        "Elisabeth Karlsson"
+        "Elisabeth Karlsson",
+        "Moster Elisabeth"
       ],
       "roles": [],
-      "description": "Farfars syster, senare gift Karlsson."
+      "description": "Reste kanske till Amerika 1910."
     },
     {
       "name": "Bruce",
       "alternateNames": [],
       "roles": [],
-      "description": "Skickade bilderna."
+      "description": "Ättling i Amerika som skickade bilden."
     }
   ],
   "places": [
     {
+      "name": "Sannas gård",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "Juthasvägen",
+      "description": "Sanna Liljeströms gård vid Juthasvägen.",
+      "geo": {
+        "lat": 63.5058416,
+        "lng": 22.5287879,
+        "match": "address",
+        "gazetteerName": "juthasvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Juthasvägen",
       "kind": "street",
       "alternateNames": [],
-      "description": "Sannas gård låg vid vägen.",
       "geo": {
         "lat": 63.5058416,
         "lng": 22.5287879,
@@ -50,8 +65,9 @@
       "date": {
         "year": 1910,
         "circa": false,
-        "text": "troligen"
+        "text": "in 1910"
       },
+      "description": "Elisabeth Liljeström reste från Nykarleby till Amerika.",
       "people": [
         "Elisabeth Liljeström"
       ],
@@ -59,8 +75,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Sanna Liljeström",
+      "place": "Sannas gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sannas gård"
+      ]
+    }
+  ],
   "contentHash": "029c956cdc8ac5058756ddeefb724db0e944e6439b740b8fd2c9ae526b38dde6",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

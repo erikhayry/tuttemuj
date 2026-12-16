@@ -1,20 +1,52 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/andhpl05.htm",
   "title": "Panorama från packhusplanen vid Andrasjön 10 juli 2005",
-  "summary": "En panorama från packhusplanen vid Andrasjön, taget 2005. Sidan berättar om Café Tullmagasinet och vad som hänt på planen.",
+  "summary": "Ett panorama från packhusplanen vid Andrasjön en sommarkväll i juli 2005. Texten pekar ut Café Tullmagasinet, S.S. Ägirs stuga, räddningsverkets båt Red Fox och platsen där simhuset en gång stod.",
   "topics": [
     "panorama",
     "andrasjön",
-    "tullmagasinet",
-    "2005"
+    "båtar",
+    "sommar"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Marika Holmberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lolle Jansson",
+      "alternateNames": [
+        "Lolle"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Helge Backman",
+      "alternateNames": [
+        "Löjlax-Helge"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Susan Gillhög",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "andrasjön",
+      "name": "Packhusplanen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Planen vid Andrasjön, asfalterad sommaren 2004."
+    },
+    {
+      "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Sjön vid packhusplanen.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -25,12 +57,19 @@
       }
     },
     {
-      "name": "tullmagasinet",
+      "name": "Tullmagasinet",
       "kind": "building",
       "alternateNames": [
-        "café tullmagasinet"
+        "Café Tullmagasinet",
+        "Tullkammare"
       ],
-      "description": "Öppet sommartid sedan 2001.",
+      "description": "Har haft en tullkammarskylt; café sommartid sedan 2001.",
+      "uses": [
+        {
+          "use": "café",
+          "startYear": 2001
+        }
+      ],
       "geo": {
         "lat": 63.518896720912444,
         "lng": 22.462341587638846,
@@ -41,29 +80,130 @@
       }
     },
     {
-      "name": "packhusplanen",
-      "kind": "other",
+      "name": "S.S. Ägirs stuga",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Planen vid Andrasjön."
+      "description": "Var en tid kiosk, numera mest anslagstavla.",
+      "uses": [
+        {
+          "use": "kiosk"
+        },
+        {
+          "use": "anslagstavla"
+        }
+      ]
+    },
+    {
+      "name": "Markusholmen",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303554,
+        "lng": 22.4512775,
+        "match": "name",
+        "gazetteerName": "markusholmen",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Simhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Simhus som stod vid Andrasjön."
+    },
+    {
+      "name": "Grisselören",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.61204689999999,
+        "lng": 22.4921221,
+        "match": "name",
+        "gazetteerName": "grisselören",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Rådhusgalleriet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "galleri"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Fotografiet tas",
+      "title": "Café Tullmagasinet öppnar",
       "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 10,
+        "year": 2001,
         "circa": false,
-        "text": "10 juli 2005"
+        "text": "Sedan år 2001"
       },
+      "description": "Café Tullmagasinet vid Andrasjön började hålla öppet sommartid.",
       "people": [],
-      "places": []
+      "places": [
+        "Tullmagasinet"
+      ]
+    },
+    {
+      "title": "Packhusplanen asfalteras",
+      "date": {
+        "year": 2004,
+        "circa": false,
+        "text": "sommaren 2004"
+      },
+      "description": "Packhusplanen vid Andrasjön asfalterades.",
+      "people": [],
+      "places": [
+        "Packhusplanen"
+      ]
+    },
+    {
+      "title": "Båtbränsle säljs vid Andrasjön",
+      "date": {
+        "year": 1998,
+        "circa": false,
+        "text": "Sedan år 1998"
+      },
+      "description": "Andelslaget Andrasjöns Oljekompani började sälja båtbränsle ur en grön cistern vid Andrasjön.",
+      "people": [],
+      "places": [
+        "Andrasjön"
+      ]
+    },
+    {
+      "title": "Räddningsverket skaffar båten Red Fox",
+      "date": {
+        "year": 1996,
+        "circa": false,
+        "text": "anskaffades 1996"
+      },
+      "description": "Räddningsverkets båt Red Fox, som ligger vid Andrasjön, anskaffades.",
+      "people": [],
+      "places": [
+        "Andrasjön"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Packhusplanen"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "c4e3ecbabb90625fc16c8f747ce4470d97fb4dd6a3fe625e0ae4e2a745ec5f4f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

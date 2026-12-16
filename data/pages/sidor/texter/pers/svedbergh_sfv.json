@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/svedbergh_sfv.html",
-  "title": "Minnesruna över Hugo Svedberg i Svenska Folkskolans vänners kalender",
-  "summary": "Minnesruna över folkskolläraren Hugo Svedberg, sonson till Anders Svedberg, som dog hastigt i Munsala på midsommardagen 1949. Familjen Svedberg hade då varit knuten till Storsved folkskola i 82 år.",
+  "title": "Minnesruna över Hugo Svedberg (1949)",
+  "summary": "Minnesruna över folkskolläraren Hugo Svedberg från Munsala, som dog på midsommardagen 1949. Han undervisade länge vid Storsved folkskola, där släkten Svedberg verkat i 82 år, och forskade i Munsalas och Nykarlebytraktens historia från 1600- och 1700-talen.",
   "topics": [
-    "minnesruna",
+    "skola",
     "lärare",
-    "Munsala",
-    "Storsved"
+    "hembygdsforskning",
+    "minnesruna"
   ],
   "people": [
     {
@@ -15,43 +15,96 @@
       "birthYear": 1904,
       "deathYear": 1949,
       "roles": [
-        "folkskollärare"
+        "folkskollärare",
+        "hembygdsforskare",
+        "skribent"
       ]
     },
     {
       "name": "Anders Svedberg",
       "alternateNames": [],
-      "roles": [],
-      "description": "Farfar; grundade Storsved folkskola."
+      "roles": [
+        "skolman"
+      ],
+      "description": "Hugos farfar, grundade Storsved folkskola."
     }
   ],
   "places": [
     {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Storsved folkskola",
       "kind": "building",
       "alternateNames": [
-        "Svedbergska skolan",
-        "Storsved skola"
+        "Svedbergs folkskola"
+      ],
+      "description": "Namnet Svedberg var knutet till skolan i 82 år.",
+      "uses": [
+        {
+          "use": "skola"
+        }
       ]
     }
   ],
   "events": [
     {
-      "title": "Hugo Svedberg avlider i Munsala",
+      "title": "Hugo Svedberg dör",
       "date": {
         "year": 1949,
         "circa": false,
-        "text": "midsommardagen"
+        "text": "Midsommardagen 1949"
       },
+      "description": "Folkskolläraren Hugo Svedberg dog i sin hembygd Munsala efter en lång hjärtsjukdom.",
       "people": [
         "Hugo Svedberg"
       ],
-      "places": []
+      "places": [
+        "Munsala"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hugo Svedberg",
+      "place": "Munsala",
+      "relation": "born",
+      "startYear": 1904,
+      "endYear": 1904
+    },
+    {
+      "person": "Hugo Svedberg",
+      "place": "Storsved folkskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Anders Svedberg",
+      "place": "Storsved folkskola",
+      "relation": "built"
+    },
+    {
+      "person": "Hugo Svedberg",
+      "place": "Munsala",
+      "relation": "died",
+      "startYear": 1949,
+      "endYear": 1949
+    }
+  ],
+  "images": [],
   "contentHash": "5090090ae77d801d6c71912022dbb3dc039347140bbf7609c072450dcc44ed89",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

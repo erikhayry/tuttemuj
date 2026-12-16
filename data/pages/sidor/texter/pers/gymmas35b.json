@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/gymmas35b.htm",
   "title": "Gymnastikföreningens maskerad 1936",
-  "summary": "Fotografi från gymnastikföreningens maskerad 1936, där 21 kvinnor är namngivna med ansiktena. En läsare har bekräftat att det är 1936 och korrigerat ett namn.",
+  "summary": "Gruppfoto av 21 kvinnor på gymnastikföreningens maskerad i Nykarleby 1936, med ledaren Maria Castrén. Alla på bilden är namngivna, och läsare har rättat namn och årtal.",
   "topics": [
     "gymnastik",
-    "fotografi",
-    "1930-tal",
-    "föreningsliv"
+    "föreningar",
+    "fest",
+    "maskerad"
   ],
   "people": [
     {
@@ -17,8 +17,9 @@
     {
       "name": "Elna Andersson",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll bilden. Var fortfarande aktiv gymnast vid 90 år."
+      "roles": [
+        "gymnast"
+      ]
     },
     {
       "name": "Martha Löving",
@@ -34,7 +35,14 @@
       "name": "Fru Ström",
       "alternateNames": [],
       "roles": [],
-      "description": "Gift med limonadfabrikören Emil Ström."
+      "description": "Hustru till limonadfabrikör Emil Ström."
+    },
+    {
+      "name": "Emil Ström",
+      "alternateNames": [],
+      "roles": [
+        "limonadfabrikör"
+      ]
     },
     {
       "name": "Gerda Thors",
@@ -44,11 +52,11 @@
     {
       "name": "Lisa Toppelius",
       "alternateNames": [
-        "Liisa Toppelius",
-        "Liisa Carlsson"
+        "Lisa Carlsson",
+        "Liisa Topelius"
       ],
       "roles": [],
-      "description": "Gift Carlsson."
+      "description": "Mor till Tor-Björn Carlsson."
     },
     {
       "name": "Maria Castrén",
@@ -87,7 +95,7 @@
       "roles": [
         "barberare"
       ],
-      "description": "Från Vexala. Gift Lindholm."
+      "description": "Barberare från Vexala."
     },
     {
       "name": "Gertrud Österlund",
@@ -124,15 +132,52 @@
       "name": "Julia Oljemark",
       "alternateNames": [],
       "roles": [],
-      "description": "Lektor K. T. Oljemarks fru."
+      "description": "Hustru till lektor K. T. Oljemark."
+    },
+    {
+      "name": "K. T. Oljemark",
+      "alternateNames": [],
+      "roles": [
+        "lektor"
+      ]
     },
     {
       "name": "Lovisa Wiik",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Tor-Björn Carlsson",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Stig Andersson",
+      "alternateNames": [
+        "Stikkan"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
     {
       "name": "Vexala",
       "kind": "village",
@@ -145,6 +190,24 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Toppila",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Gård i Uleåborg, släkten Topelius och Toppelius stamställe 1780–1875.",
+      "nameOrigin": "Släktnamnen Topelius och Toppelius härrör från gården Toppila i Uleåborg."
+    },
+    {
+      "name": "Herrfrisering Saga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Frisersalong som fanns där TB är nu; Rut Lärka var dess föregångare.",
+      "uses": [
+        {
+          "use": "frisersalong"
+        }
+      ]
     }
   ],
   "events": [
@@ -152,21 +215,37 @@
       "title": "Gymnastikföreningens maskerad",
       "date": {
         "year": 1936,
-        "circa": false
+        "circa": false,
+        "text": "1936"
       },
+      "description": "Gymnastikföreningen i Nykarleby höll en maskerad 1936, där 21 kvinnor fotograferades tillsammans med ledaren Maria Castrén.",
       "people": [
         "Maria Castrén",
-        "Rut Lärka",
         "Elna Andersson"
       ],
       "places": [
-        "Vexala"
+        "Nykarleby"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Rut Lärka",
+      "place": "Herrfrisering Saga",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1936
+    }
+  ],
   "contentHash": "cc080a042329d672f7bcc1536d19f5d7af0e624883955ded6cd290dc78aa759f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

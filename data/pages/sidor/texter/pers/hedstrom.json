@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hedstrom.htm",
   "title": "Einar Hedström 1880–1951",
-  "summary": "Porträtt av bankdirektören Einar Hedström, som var seglare, hembygdsforskare och redaktör för Österbottniska Posten. Han hade sin sommarvilla på Långörn i skärgården och var kommodor i Segelsällskapet Ägir.",
+  "summary": "Porträtt av bankdirektören Einar Hedström, som levde sitt lyckligaste liv i villan på Varvet på Långörn och var Segelsällskapet Ägirs kommodor från 1913. Han ägde med hustrun Dagny gården i hörnet av Mathesius- och Grev Tottgatan och samlade anteckningar om hembygden.",
   "topics": [
-    "hembygd",
     "segling",
-    "Ägir",
-    "tidningar",
-    "folkhögskola"
+    "skärgården",
+    "journalistik",
+    "biografi"
   ],
   "people": [
     {
@@ -17,12 +16,20 @@
       "deathYear": 1951,
       "roles": [
         "bankdirektör",
+        "kommodor",
         "redaktör",
-        "seglare",
-        "amatörforskare",
-        "t.f. seminariedirektor"
+        "t.f. seminariedirektor",
+        "amatörforskare"
       ],
-      "description": "Son till seminariedirektor Gustaf Hedström. Gift med Dagny Hedström. Bankdirektör på Helsingfors Aktiebank. Kommodor i Segelsällskapet Ägir från 1913. Pensionerades 1944."
+      "description": "Bankdirektör och seglare, Ägirs kommodor från 1913 och redaktör för Österbottniska Posten."
+    },
+    {
+      "name": "Gustav Hedström",
+      "alternateNames": [],
+      "roles": [
+        "seminariedirektor"
+      ],
+      "description": "Far till Einar Hedström."
     },
     {
       "name": "Gustav Mauritz Hedström",
@@ -31,21 +38,44 @@
         "affärsman",
         "delpartsredare"
       ],
-      "description": "Farfar till Einar Hedström. Tillskyndare av Andrasjöhamnen."
+      "description": "Farfar till Einar Hedström, verkade för Andrasjöhamnen."
     },
     {
       "name": "Dagny Hedström",
       "alternateNames": [],
+      "roles": [
+        "handarbetslärarinna"
+      ],
+      "description": "Einar Hedströms hustru."
+    },
+    {
+      "name": "Gustaf Sandström",
+      "alternateNames": [],
       "roles": [],
-      "description": "Hustru till Einar Hedström. Gav ut en skrift efter hans död."
+      "description": "Nuvarande ägare av Hedströms gård."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Martin Ingo",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Varvet",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Einar Hedströms villa på Långörn."
+    },
+    {
       "name": "Långörn",
       "kind": "island",
       "alternateNames": [],
-      "description": "Platsen där Einar Hedström hade sin villa.",
       "geo": {
         "lat": 63.5372586,
         "lng": 22.4354097,
@@ -56,47 +86,77 @@
       }
     },
     {
-      "name": "Varvet",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Villan på Långörn där Einar Hedström levde."
+      "name": "Andrasjöhamnen",
+      "kind": "landmark",
+      "alternateNames": []
     },
     {
-      "name": "Grev Tottgatan",
-      "kind": "street",
+      "name": "Hedströms gård",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Dagny och Einar Hedström ägde gården i hörnet av Mathesius- och Grev Tottgatan.",
+      "address": "hörnet av Mathesius- och Grev Tottgatan",
+      "description": "Einar och Dagny Hedströms gård, nu Gustaf Sandströms."
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
-        "lat": 63.5260036,
-        "lng": 22.5362541,
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
         "match": "name",
-        "gazetteerName": "grev tottgatan",
-        "gazetteerKind": "street",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Topeliusparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5251781,
+        "lng": 22.5308346,
+        "match": "name",
+        "gazetteerName": "topeliusparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brudholmarna",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Familjen Hedström ägde flera av holmarna."
     }
   ],
   "events": [
     {
-      "title": "Blir kommodor i Segelsällskapet Ägir",
+      "title": "Hedström blir kommodor för Ägir",
       "date": {
         "year": 1913,
         "circa": false,
         "text": "från 1913"
       },
+      "description": "Einar Hedström blev 1913 kommodor för Segelsällskapet Ägir och var det i ett par decennier.",
       "people": [
         "Einar Hedström"
       ],
-      "places": [
-        "Långörn"
-      ]
+      "places": []
     },
     {
-      "title": "Pensioneras",
+      "title": "Hedström pensioneras",
       "date": {
         "year": 1944,
-        "circa": false
+        "circa": false,
+        "text": "Pensionerades 1944"
       },
+      "description": "Einar Hedström gick i pension 1944.",
       "people": [
         "Einar Hedström"
       ],
@@ -104,8 +164,37 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Einar Hedström",
+      "place": "Varvet",
+      "relation": "owned"
+    },
+    {
+      "person": "Einar Hedström",
+      "place": "Hedströms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Dagny Hedström",
+      "place": "Hedströms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Gustaf Sandström",
+      "place": "Hedströms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Dagny Hedström",
+      "place": "Samskolan",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "d008e9fbd1e1313438b85d018e3187bb918d822900760cf744f6d2885d4689b3",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

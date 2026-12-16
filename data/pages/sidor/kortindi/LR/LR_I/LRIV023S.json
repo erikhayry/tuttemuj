@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_I/LRIV023S.HTM",
-  "title": "Korsningen Södra Torggatan–Rådhusboulevarden",
-  "summary": "Stadshotellet vid korsningen Södra Torggatan–Rådhusboulevarden, med Carl Nylunds gård som revs 1978 och en lång historia av hotell, tryckeri och affärsverksamhet. Gården revs 1967 för att ge plats för Andelsringen.",
+  "title": "Stadshotellet vid korsningen Södra Torggatan–Rådhusboulevarden",
+  "summary": "Vykort av Stadshotellet vid Södra Torggatan och Rådhusboulevarden, med konsul Carl Nylunds gård från 1860-talet till höger. Huset rymde tryckeri, hotell och sedan handelslagets affär tills det revs 1967.",
   "topics": [
-    "stadshotellet",
-    "torget",
+    "vykort",
     "hotell",
-    "handelslaget"
+    "handel",
+    "tryckeri",
+    "rivning"
   ],
   "people": [
     {
@@ -14,29 +15,63 @@
       "alternateNames": [],
       "roles": [
         "konsul"
-      ],
-      "description": "Gården byggd på 1860-talet bär hans namn."
+      ]
     },
     {
       "name": "G. M. Hedström",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Byggde huset på 1860-talet."
+      ]
     },
     {
       "name": "J. W. Nessler",
       "alternateNames": [],
-      "roles": [],
-      "description": "Ägde huset 1884–1898."
+      "roles": []
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Stadshotellet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Byggt av handlande G. M. Hedström på 1860-talet; revs 1967.",
+      "uses": [
+        {
+          "use": "tryckeri",
+          "startYear": 1885,
+          "endYear": 1898
+        },
+        {
+          "use": "hotell",
+          "startYear": 1898,
+          "endYear": 1907
+        },
+        {
+          "use": "affär",
+          "startYear": 1917,
+          "endYear": 1967
+        }
+      ]
+    },
+    {
+      "name": "Carl Nylunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggd på 1860-talet och riven 1978.",
+      "uses": [
+        {
+          "use": "elaffär"
+        },
+        {
+          "use": "bank"
+        }
+      ]
     },
     {
       "name": "Södra Torggatan",
@@ -54,9 +89,7 @@
     {
       "name": "Rådhusboulevarden",
       "kind": "street",
-      "alternateNames": [
-        "Topeliusesplanaden"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.52565330483864,
         "lng": 22.532197318659374,
@@ -65,6 +98,11 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
+    },
+    {
+      "name": "Henelius gård",
+      "kind": "building",
+      "alternateNames": []
     },
     {
       "name": "Torget",
@@ -78,33 +116,143 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Andelsringen",
-      "kind": "building",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Konsul Carl Nylunds gård revs",
+      "title": "Nessler äger gården",
       "date": {
-        "year": 1978,
+        "year": 1884,
+        "endYear": 1898,
         "circa": false,
-        "text": "1978"
+        "text": "1884–1898"
       },
-      "description": "Carl Nylunds gård revs.",
+      "description": "J. W. Nessler ägde gården som senare blev Stadshotellet i Nykarleby 1884–1898.",
       "people": [
-        "Carl Nylund"
+        "J. W. Nessler"
       ],
       "places": [
         "Stadshotellet"
       ]
+    },
+    {
+      "title": "Österbottniska Postens tryckeri",
+      "date": {
+        "year": 1885,
+        "endYear": 1898,
+        "circa": false,
+        "text": "1885–98"
+      },
+      "description": "Österbottniska Postens tryckeri fanns i huset vid Södra Torggatan i Nykarleby 1885–98, innan det flyttade till Henelius gård.",
+      "people": [],
+      "places": [
+        "Stadshotellet",
+        "Henelius gård"
+      ]
+    },
+    {
+      "title": "Hotellrörelse",
+      "date": {
+        "year": 1898,
+        "endYear": 1907,
+        "circa": false,
+        "text": "1898 till 1907"
+      },
+      "description": "Flera personer drev hotell i huset vid korsningen Södra Torggatan–Rådhusboulevarden i Nykarleby 1898–1907.",
+      "people": [],
+      "places": [
+        "Stadshotellet"
+      ]
+    },
+    {
+      "title": "Konkurs",
+      "date": {
+        "year": 1913,
+        "circa": false,
+        "text": "1913"
+      },
+      "description": "Rörelsen i Stadshotellets gård i Nykarleby gick i konkurs 1913.",
+      "people": [],
+      "places": [
+        "Stadshotellet"
+      ]
+    },
+    {
+      "title": "Handelslaget köper gården",
+      "date": {
+        "year": 1917,
+        "circa": false,
+        "text": "År 1917"
+      },
+      "description": "Nykarleby Handelslag köpte gården vid Södra Torggatan 1917 och moderniserade den 1959.",
+      "people": [],
+      "places": [
+        "Stadshotellet"
+      ]
+    },
+    {
+      "title": "Stadshotellet rivs",
+      "date": {
+        "year": 1967,
+        "circa": false,
+        "text": "1967"
+      },
+      "description": "Huset vid korsningen Södra Torggatan–Rådhusboulevarden i Nykarleby revs 1967 och ersattes av Andelsringens affärshus i en våning.",
+      "people": [],
+      "places": [
+        "Stadshotellet"
+      ]
+    },
+    {
+      "title": "Nylunds gård rivs",
+      "date": {
+        "year": 1978,
+        "circa": false,
+        "text": "riven 1978"
+      },
+      "description": "Konsul Carl Nylunds gård vid torget i Nykarleby revs 1978.",
+      "people": [
+        "Carl Nylund"
+      ],
+      "places": [
+        "Carl Nylunds gård"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Carl Nylund",
+      "place": "Carl Nylunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "G. M. Hedström",
+      "place": "Stadshotellet",
+      "relation": "built"
+    },
+    {
+      "person": "J. W. Nessler",
+      "place": "Stadshotellet",
+      "relation": "owned",
+      "startYear": 1884,
+      "endYear": 1898
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Stadshotellet",
+        "Carl Nylunds gård",
+        "Södra Torggatan",
+        "Rådhusboulevarden"
+      ]
+    }
+  ],
   "contentHash": "2603cdab890f9d89ca826741bc05e9b0c430a35c80cccbb05b67d53e634d6a60",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

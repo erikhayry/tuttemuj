@@ -1,76 +1,143 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nilsson_jakob.html",
   "title": "Jakob Nilsson 1847–1933",
-  "summary": "Dödsnotis över timmermannen, sotaren och brandvakten Jakob Nilsson, född i Vexala, som arbetade på många orter och som ung deltog i raseringen av Bomarsund. Han var känd för sin vänlighet och goda humor.",
+  "summary": "Timmermannen Jakob Nilsson från Vexala var i ett 30-tal år sotare och brandvakt i Nykarleby. Dödsnotisen från 1933 berättar om hans arbetsresor ända till Enare bland samerna och att han som ung var med när Bomarsund revs.",
   "topics": [
-    "dödsfall",
-    "brandkår",
-    "timmerman",
-    "Bomarsund"
+    "dödsruna",
+    "brandväsende",
+    "sotare",
+    "timmerman"
   ],
   "people": [
     {
       "name": "Jakob Nilsson",
       "alternateNames": [],
-      "birthYear": 1847,
-      "deathYear": 1933,
       "roles": [
         "timmerman",
         "sotare",
         "brandvakt"
-      ]
+      ],
+      "description": "Född i Vexala, flyttade till staden vid tjugo års ålder; dog 1933 nästan 87 år gammal."
+    },
+    {
+      "name": "Berger",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ],
+      "description": "Jakob Nilssons första arbetsgivare i staden."
     },
     {
       "name": "Sofia Matilda Forsman",
       "alternateNames": [],
       "roles": [],
-      "description": "Avled i sitt hem på Drakabacka, 80 år gammal."
+      "description": "Dog 80 år gammal i sitt hem på Drakabacka efter ett fall i halkan."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde Jakob Nilssons bricka och visselpipa."
     },
     {
       "name": "Joel Nilsson",
       "alternateNames": [],
       "roles": [],
       "description": "Jakob Nilssons son."
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "uppgiftslämnare"
-      ]
     }
   ],
   "places": [
     {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Jakob Nilssons födelseort.",
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Drakabacka",
       "kind": "district",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Där Sofia Matilda Forsman bodde."
+    },
+    {
+      "name": "Bomarsund",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Fästning på Åland som raserades efter Orientaliska kriget."
     }
   ],
   "events": [
     {
-      "title": "Jakob Nilsson avlider av hjärtsjukdom",
+      "title": "Jakob Nilsson dör",
       "date": {
         "year": 1933,
-        "circa": false
+        "circa": false,
+        "text": "Österbottniska Posten, 15.12.1933"
       },
+      "description": "Sotaren och brandvakten Jakob Nilsson dog i Nykarleby av hjärtsjukdom, nästan 87 år gammal.",
       "people": [
         "Jakob Nilsson"
       ],
       "places": []
+    },
+    {
+      "title": "Sofia Matilda Forsman dör",
+      "date": {
+        "year": 1933,
+        "month": 12,
+        "day": 11,
+        "circa": false,
+        "text": "Den 11 dns"
+      },
+      "description": "Sofia Matilda Forsman dog 80 år gammal i sitt hem på Drakabacka några dagar efter ett fall i halkan.",
+      "people": [
+        "Sofia Matilda Forsman"
+      ],
+      "places": [
+        "Drakabacka"
+      ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En ung timmerman från Vexala är med när fästningen Bomarsund raseras och berättar senare om midnattssol, myggsvärmar och norrsken efter två år bland lapparna i Enare.",
-    "reason": "Äventyrliga minnen från krig och Lappland som en man bär med sig till sitt jobb som brandvakt i småstaden.",
+    "pitch": "En timmerman från Vexala vandrar efter arbete ända upp till Enare, där han lever bland samerna under midnattssol och norrsken, och kommer hem för att bli stadens sotare och brandvakt i 30 år.",
+    "reason": "Kontrasten mellan småstaden och de exotiska upplevelserna i norr ger starka bilder.",
     "characters": [
       "Jakob Nilsson"
     ],
-    "places": []
+    "places": [
+      "Vexala"
+    ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Jakob Nilsson",
+      "place": "Vexala",
+      "relation": "born"
+    },
+    {
+      "person": "Sofia Matilda Forsman",
+      "place": "Drakabacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Sofia Matilda Forsman",
+      "place": "Drakabacka",
+      "relation": "died"
+    }
+  ],
+  "images": [],
   "contentHash": "22cabd1aeae13e0899a8f8b79a37a4f912d9df589130a58bf1a5ff119d0c4efa",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

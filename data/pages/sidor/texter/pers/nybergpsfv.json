@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nybergpsfv.htm",
   "title": "Minnesruna över Paul Nyberg i Svenska Folkskolans vänners kalender (1969)",
-  "summary": "Minnesord över professor Paul Nyberg, Topelius dotterson, som forskade i det topelianska tidevarvet och verkade vid universitetsbiblioteket.",
+  "summary": "Bibliotekarien Paul Nyberg, dotterson till Zacharias Topelius, ägnade mycket av sin forskning åt skalden. Minnesrunan från 1969 nämner bokfilmen Från Kuddnäs till Björkudden, biografin över Topelius och hans arbete i Stiftelsen för Topelius barndomshem.",
   "topics": [
-    "Topelius",
-    "bibliotek",
-    "författare"
+    "minnesruna",
+    "topelius",
+    "bibliotek"
   ],
   "people": [
     {
@@ -17,42 +17,51 @@
       "deathYear": 1968,
       "roles": [
         "bibliotekarie",
-        "skriftställare",
-        "professor h.c."
-      ]
+        "överbibliotekarie",
+        "forskare"
+      ],
+      "description": "Född i Borgå, död i Helsingfors; dotterson till Zacharias Topelius."
     },
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
       "roles": [
         "skald"
       ],
       "description": "Paul Nybergs morfar."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [
+        "Topelius barndomshem"
+      ],
+      "description": "Topelius barndomshem; Nyberg satt i styrelsen för stiftelsen.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Paul Nyberg föds i Borgå",
-      "date": {
-        "year": 1889,
-        "month": 1,
-        "day": 4,
-        "circa": false
-      },
-      "people": [
-        "Paul Nyberg"
-      ],
-      "places": []
-    },
-    {
-      "title": "Paul Nyberg avlider i Helsingfors",
+      "title": "Paul Nyberg dör",
       "date": {
         "year": 1968,
         "month": 12,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "Den 28 december 1968"
       },
+      "description": "Bibliotekarien och Topeliusforskaren Paul Nyberg dog i Helsingfors 79 år gammal.",
       "people": [
         "Paul Nyberg"
       ],
@@ -60,8 +69,11 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "7703c0ca5373dae6e168e852c9a73fabb62f7955005e1c2530e7a94753b7743b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/topezdau.htm",
   "title": "Zacharias Topelius d.ä. 1781–1831",
-  "summary": "Uppslagsverkets artikel om läkaren och folkdiktssamlaren Zacharias Topelius den äldre, stads- och provinsialläkare i Nykarleby och far till skalden.",
+  "summary": "Uppslagsartikel om läkaren och folkdiktssamlaren Zacharias Topelius d.ä. (1781–1831), stads- och provinsialläkare i Nykarleby och far till skalden. Han samlade finska runosånger och blev en föregångare till Elias Lönnrot.",
   "topics": [
     "läkare",
     "folkdikt",
-    "runor",
+    "runosång",
     "Topelius"
   ],
   "people": [
@@ -17,7 +17,6 @@
       "birthYear": 1781,
       "deathYear": 1831,
       "roles": [
-        "läkare",
         "stadsläkare",
         "provinsialläkare",
         "folkdiktssamlare"
@@ -28,14 +27,22 @@
       "alternateNames": [],
       "roles": [
         "kyrkomålare"
-      ]
+      ],
+      "description": "Hans far."
     },
     {
-      "name": "Sophie Calamnius",
+      "name": "Zacharias Topelius",
       "alternateNames": [],
-      "roles": [
-        "hustru"
-      ]
+      "roles": [],
+      "description": "Hans son, skalden."
+    },
+    {
+      "name": "Sofia Calamnius",
+      "alternateNames": [
+        "Sophie Calamnius"
+      ],
+      "roles": [],
+      "description": "Hans hustru."
     },
     {
       "name": "Elias Lönnrot",
@@ -47,7 +54,9 @@
     {
       "name": "Kuddnäs",
       "kind": "farm",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kuddnäs gård"
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -60,36 +69,42 @@
   ],
   "events": [
     {
-      "title": "Topelius d.ä. blev stadsläkare i Nykarleby",
+      "title": "Stadsläkare i Nykarleby",
       "date": {
         "year": 1811,
-        "circa": false
+        "circa": false,
+        "text": "från 1811"
       },
+      "description": "Zacharias Topelius d.ä. blev stadsläkare i Nykarleby och året därpå provinsialläkare.",
       "people": [
         "Zacharias Topelius d.ä."
       ],
       "places": []
     },
     {
-      "title": "Topelius d.ä. blev provinsialläkare",
+      "title": "Folkdikter ges ut",
       "date": {
-        "year": 1812,
-        "circa": false
+        "year": 1822,
+        "endYear": 1831,
+        "circa": false,
+        "text": "1822—31"
       },
+      "description": "Zacharias Topelius d.ä. gav ut ett urval finska folkdikter i fem häften.",
       "people": [
         "Zacharias Topelius d.ä."
       ],
       "places": []
     },
     {
-      "title": "Topelius d.ä. dog i Nykarleby",
+      "title": "Topelius d.ä. dör",
       "date": {
         "year": 1831,
         "month": 1,
         "day": 23,
         "circa": false,
-        "text": "d. 23/1 1831"
+        "text": "23/1 1831"
       },
+      "description": "Läkaren Zacharias Topelius d.ä. dog i Nykarleby.",
       "people": [
         "Zacharias Topelius d.ä."
       ],
@@ -97,8 +112,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Zacharias Topelius d.ä.",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "7b0b821722ea94d26418e1060f7d8611799637ebe7d82c7f19ea71088f6e0c60",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

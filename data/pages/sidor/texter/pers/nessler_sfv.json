@@ -1,60 +1,156 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nessler_sfv.html",
   "title": "Minnesruna över Johan Vilhelm Nessler i Svenska Folkskolans vänners kalender (1910)",
-  "summary": "Minnesord över klockaren Johan Vilhelm Nessler, känd för sin sångröst. Han grundade bland annat ett filhuggeri, en spikfabrik, ett elektricitetsverk och ett boktryckeri samt undervisade vid seminariet.",
+  "summary": "Minnesruna över Johan Vilhelm Nessler, klockare i Nykarleby i 36 år från 1874, som dog 1910. Han grundade landets första filhuggeri, en spikfabrik, ett elverk och ett boktryckeri, gav ut Österbottniska Posten och lärde ut järnslöjd vid seminariet.",
   "topics": [
-    "minnesruna",
-    "kantor",
+    "klockare",
     "industri",
-    "Svenska Folkskolans vänner"
+    "tryckeri",
+    "tidningar",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Johan Vilhelm Nessler",
       "alternateNames": [
+        "Kantor Nessler",
         "J. W. Nessler"
       ],
       "deathYear": 1910,
       "roles": [
         "klockare",
+        "kantor",
+        "industriman",
         "tidningsutgivare",
-        "företagare",
         "lärare i järnslöjd"
+      ]
+    },
+    {
+      "name": "Carl-Johan Eriksson",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Einar Hedström",
+      "alternateNames": [],
+      "roles": [
+        "författare"
       ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nesslers filhuggeri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Det första filhuggeriet i landet.",
+      "uses": [
+        {
+          "use": "filhuggeri"
+        }
+      ]
+    },
+    {
+      "name": "Nesslers spikfabrik",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "spikfabrik"
+        }
+      ]
+    },
+    {
+      "name": "Nesslers elektricitetsverk",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "elektricitetsverk"
+        }
+      ]
+    },
+    {
+      "name": "J. W. Nesslers Tryckeri",
+      "kind": "building",
+      "alternateNames": [
+        "Nesslers boktryckeri"
+      ],
+      "uses": [
+        {
+          "use": "boktryckeri"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Nessler väljs till klockare i Nykarleby",
+      "title": "Nessler blir klockare",
       "date": {
         "year": 1874,
+        "endYear": 1910,
         "circa": false
       },
+      "description": "Johan Vilhelm Nessler valdes till klockare i Nykarleby och hade tjänsten till sin död.",
       "people": [
         "Johan Vilhelm Nessler"
       ],
-      "places": []
+      "places": [
+        "Nykarleby kyrka"
+      ]
     },
     {
-      "title": "Nessler börjar ge ut tidning",
+      "title": "Nessler blir tidningsutgivare",
       "date": {
         "year": 1882,
         "circa": false
       },
+      "description": "Johan Vilhelm Nessler började ge ut tidningen Mellersta Österbotten, senare Österbottniska Posten.",
       "people": [
         "Johan Vilhelm Nessler"
       ],
       "places": []
     },
     {
-      "title": "Johan Vilhelm Nessler avlider i Jakobstad",
+      "title": "Johan Vilhelm Nessler dör",
       "date": {
         "year": 1910,
         "month": 4,
         "day": 9,
         "circa": false
       },
+      "description": "Klockaren och industrimannen Johan Vilhelm Nessler från Nykarleby dog på Malmska sjukhuset i Jakobstad efter en operation.",
       "people": [
         "Johan Vilhelm Nessler"
       ],
@@ -62,8 +158,44 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Johan Vilhelm Nessler",
+      "place": "Nesslers filhuggeri",
+      "relation": "built"
+    },
+    {
+      "person": "Johan Vilhelm Nessler",
+      "place": "Nesslers spikfabrik",
+      "relation": "built"
+    },
+    {
+      "person": "Johan Vilhelm Nessler",
+      "place": "Nesslers elektricitetsverk",
+      "relation": "built"
+    },
+    {
+      "person": "Johan Vilhelm Nessler",
+      "place": "J. W. Nesslers Tryckeri",
+      "relation": "built"
+    },
+    {
+      "person": "Johan Vilhelm Nessler",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Johan Vilhelm Nessler",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1874,
+      "endYear": 1910
+    }
+  ],
+  "images": [],
   "contentHash": "260685432f67f4f596edc80662496195d492134b5a60e7e310f98a0bebd78666",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

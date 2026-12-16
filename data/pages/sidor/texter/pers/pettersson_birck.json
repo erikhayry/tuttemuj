@@ -1,20 +1,25 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/pettersson_birck.htm",
   "title": "Petterssons och Bircks på Seminariegatan 5 av Lena Salo",
-  "summary": "Lena Salo berättar om släkterna Pettersson och Birck i huset på Seminariegatan 5, med dödsannonser, en bibel och brev. Berättelsen rör bland annat Viktoria Birck, vars fästman arkebuserades våren 1918 innan hon födde sonen Ragnar.",
+  "summary": "Lena Salo berättar om huset på Seminariegatan 5, där änkan Anna Pettersson och senare hennes systerdotter Viktoria Birck hyrde ut rum åt seminarister. Viktorias fästman arkebuserades vårvintern 1918, samma år som sonen Ragnar föddes i huset; foton visar Viktoria med seminarister vid kvistdörren.",
   "topics": [
     "släkthistoria",
-    "Seminariegatan",
+    "seminarister",
     "1918",
-    "inbördeskriget"
+    "inackordering"
   ],
   "people": [
     {
-      "name": "Lena Salo",
-      "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
+      "name": "Anna Pettersson",
+      "alternateNames": [
+        "Anna Katarina Pettersson",
+        "Anna Nylund",
+        "Moster Pettersson"
+      ],
+      "birthYear": 1847,
+      "deathYear": 1932,
+      "roles": [],
+      "description": "Född på Sisbacka i Purmo, dog i sitt hem på Seminariegatan 5; hyrde ut rum och lagade mat åt seminarister."
     },
     {
       "name": "Alexander Pettersson",
@@ -23,36 +28,42 @@
       "deathYear": 1894,
       "roles": [
         "folkskollärare"
-      ]
-    },
-    {
-      "name": "Anna Katarina Pettersson",
-      "alternateNames": [
-        "Anna Nylund"
       ],
-      "birthYear": 1847,
-      "deathYear": 1932,
-      "roles": []
+      "description": "Annas man, folkskollärare i Weikars folkskola i Mustasaari."
     },
     {
       "name": "Viktoria Birck",
       "alternateNames": [],
+      "birthYear": 1889,
+      "deathYear": 1967,
       "roles": [],
-      "description": "Annas systerdotter, som bodde hos henne."
+      "description": "Annas systerdotter och Ludvig Bircks lillasyster; hyrde ut rum åt seminarister på Seminariegatan 5."
     },
     {
       "name": "Ragnar Birck",
       "alternateNames": [],
       "birthYear": 1918,
+      "deathYear": 1995,
+      "roles": [
+        "postchef"
+      ],
+      "description": "Viktorias son, Lena Salos adoptivfar; chef på Posten i Jakobstad."
+    },
+    {
+      "name": "Ludvig Birck",
+      "alternateNames": [],
+      "birthYear": 1886,
       "roles": [],
-      "description": "Viktorias son, adoptivfar till skribenten."
+      "description": "Viktoria Bircks bror."
     },
     {
       "name": "Rut Kujala",
       "alternateNames": [
         "Rut Nygård"
       ],
-      "roles": []
+      "deathYear": 1995,
+      "roles": [],
+      "description": "Ragnars vän, vars far också dödades 1918; bodde i Döbelns hus."
     },
     {
       "name": "Pjotr Popoff",
@@ -60,15 +71,47 @@
         "Peter Popoff"
       ],
       "roles": [],
-      "description": "Ruts far, som dödades."
+      "description": "Rut Kujalas far, dödad 1918."
+    },
+    {
+      "name": "Brylle Nylund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade senare jeansaffär i Döbelns hus."
+    },
+    {
+      "name": "Lena Salo",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ragnar Bircks adoptivdotter som skrev texten."
+    },
+    {
+      "name": "Rafael Ahlbeck",
+      "alternateNames": [],
+      "birthYear": 1910,
+      "deathYear": 2004,
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
       "name": "Seminariegatan 5",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Petterssons och Bircks hus"
+      ],
       "address": "Seminariegatan 5",
+      "description": "Hus där Anna Pettersson och Viktoria Birck bodde och hyrde ut rum åt seminarister; kvisten byggdes om 1982.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "inackordering"
+        }
+      ],
       "geo": {
         "lat": 63.5238844,
         "lng": 22.5239311,
@@ -82,12 +125,55 @@
       "name": "Döbelns hus",
       "kind": "building",
       "alternateNames": [],
-      "description": "Söder om kyrkan nära bron.",
+      "description": "Hus söder om kyrkan nära bron; senare jeansaffär.",
+      "uses": [
+        {
+          "use": "jeansaffär"
+        }
+      ],
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
         "match": "name",
         "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby sjukhus",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [
+        "lärarseminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -108,62 +194,132 @@
   ],
   "events": [
     {
-      "title": "Fästmannen arkebuseras tillsammans med andra män",
-      "date": {
-        "year": 1918,
-        "circa": false,
-        "text": "vårvintern 1918"
-      },
-      "people": [
-        "Viktoria Birck"
-      ],
-      "places": []
-    },
-    {
-      "title": "Ragnar föds på Seminariegatan 5",
+      "title": "Ragnar Birck föds",
       "date": {
         "year": 1918,
         "month": 7,
         "day": 17,
-        "circa": false
+        "circa": false,
+        "text": "den 17.7.1918"
       },
+      "description": "Viktoria Birck födde sonen Ragnar i moster Anna Petterssons hem på Seminariegatan 5, sedan fästmannen arkebuserats vårvintern 1918.",
       "people": [
-        "Ragnar Birck"
+        "Viktoria Birck",
+        "Ragnar Birck",
+        "Anna Pettersson"
       ],
       "places": [
         "Seminariegatan 5"
       ]
     },
     {
-      "title": "Anna Katarina Pettersson avlider i sitt hem",
+      "title": "Anna Pettersson dör",
       "date": {
         "year": 1932,
         "month": 9,
         "day": 19,
-        "circa": false
+        "circa": false,
+        "text": "19.9.1932 kl. 5 på morgonen"
       },
+      "description": "Anna Pettersson dog i sitt hem på Seminariegatan 5 i Nykarleby.",
       "people": [
-        "Anna Katarina Pettersson"
+        "Anna Pettersson"
       ],
+      "places": [
+        "Seminariegatan 5"
+      ]
+    },
+    {
+      "title": "Kvisten byggs om",
+      "date": {
+        "year": 1982,
+        "circa": false,
+        "text": "1982"
+      },
+      "description": "Kvisten på Seminariegatan 5 byggdes om för att rymma en liten toalett med dusch.",
+      "people": [],
       "places": [
         "Seminariegatan 5"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Våren 1918 skjuts Viktorias fästman ihjäl. Hon är gravid och flyttar hem till sin moster Anna på Seminariegatan, där sonen Ragnar föds mitt i kriget.",
-    "reason": "Ett dramatiskt vändpunkts-ögonblick i inbördeskriget sett genom en ensam kvinnas liv.",
+    "potential": "high",
+    "pitch": "Vårvintern 1918 arkebuseras Viktorias fästman. Gravid flyttar hon in hos sin varmhjärtade moster Anna på Seminariegatan 5, där sonen Ragnar föds och där seminaristerna kommer och går i ett hus fullt av inneboende.",
+    "reason": "Ett personligt öde från 1918 och ett levande hus med seminarister ger både sorg och värme.",
     "characters": [
       "Viktoria Birck",
-      "Anna Katarina Pettersson"
+      "Anna Pettersson",
+      "Ragnar Birck"
     ],
     "places": [
       "Seminariegatan 5"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Anna Pettersson",
+      "place": "Seminariegatan 5",
+      "relation": "lived"
+    },
+    {
+      "person": "Anna Pettersson",
+      "place": "Seminariegatan 5",
+      "relation": "died",
+      "startYear": 1932,
+      "endYear": 1932
+    },
+    {
+      "person": "Viktoria Birck",
+      "place": "Seminariegatan 5",
+      "relation": "lived"
+    },
+    {
+      "person": "Ragnar Birck",
+      "place": "Seminariegatan 5",
+      "relation": "born",
+      "startYear": 1918,
+      "endYear": 1918
+    },
+    {
+      "person": "Ragnar Birck",
+      "place": "Seminariegatan 5",
+      "relation": "lived"
+    },
+    {
+      "person": "Rut Kujala",
+      "place": "Döbelns hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Brylle Nylund",
+      "place": "Döbelns hus",
+      "relation": "ran"
+    },
+    {
+      "person": "Lena Salo",
+      "place": "Seminariegatan 5",
+      "relation": "lived",
+      "endYear": 1983
+    }
+  ],
+  "images": [
+    {
+      "image": 7,
+      "places": [
+        "Seminariegatan 5"
+      ]
+    },
+    {
+      "image": 8,
+      "places": [
+        "Seminariegatan 5"
+      ]
+    }
+  ],
   "contentHash": "1345fe2b6ef09fbde34bdc01cfe9e6e7d315c349072dc3da3eeec7682fc3474e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

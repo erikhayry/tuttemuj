@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hackmauu.htm",
   "title": "Alfred Hackman 1864–1942",
-  "summary": "Uppslagsverket Finlands kort om arkeologen Alfred Hackman, som ledde utgrävningar av järnåldersgravar och förde fram teorin om finnarnas invandring från Estland. Sidan saknar koppling till Nykarleby i texten.",
+  "summary": "Lexikonartikel om arkeologen Alfred Hackman, intendent vid Nationalmuseum, som grävde ut järnåldersgravar i Finland. Sidan länkar till hans utgrävning av graven på Helgaberget i Kovjoki.",
   "topics": [
     "arkeologi",
     "järnåldern",
-    "museer",
-    "uppslagsverk"
+    "biografi"
   ],
   "people": [
     {
@@ -18,41 +17,89 @@
       "deathYear": 1942,
       "roles": [
         "arkeolog",
-        "amanuens",
         "intendent",
-        "professor"
+        "amanuens",
+        "fil.dr"
       ],
-      "description": "Född i Viborg 14 oktober 1864. Anställd vid Nationalmuseum 1892. Intendent 1917–1937. Professorstitel 1926."
+      "description": "Arkeolog vid Nationalmuseum som grävde ut järnåldersgravar."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nationalmuseum",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ]
+    },
+    {
+      "name": "Helgaberget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Gravplats i Kovjoki som Hackman grävde ut."
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Anställs vid Nationalmuseum som e.o. amanuens",
+      "title": "Hackman börjar gräva ut järnåldersgravar",
       "date": {
-        "year": 1892,
-        "circa": false
+        "year": 1894,
+        "circa": false,
+        "text": "från 1894"
       },
+      "description": "Arkeologen Alfred Hackman började 1894 gräva ut järnåldersgravar i Finland, delvis på egen bekostnad.",
       "people": [
         "Alfred Hackman"
       ],
       "places": []
     },
     {
-      "title": "Erhåller professors titel",
+      "title": "Hackman intendent vid Nationalmuseum",
       "date": {
-        "year": 1926,
-        "circa": false
+        "year": 1917,
+        "endYear": 1937,
+        "circa": false,
+        "text": "1917—37"
       },
+      "description": "Alfred Hackman var intendent vid Nationalmuseum 1917–1937.",
       "people": [
         "Alfred Hackman"
       ],
-      "places": []
+      "places": [
+        "Nationalmuseum"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Alfred Hackman",
+      "place": "Nationalmuseum",
+      "relation": "worked",
+      "startYear": 1892,
+      "endYear": 1937
+    }
+  ],
+  "images": [],
   "contentHash": "8f25c197fd15d5bbe645187484c1e2f76fe38a61384d8e3505b16b4cdb83da5a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

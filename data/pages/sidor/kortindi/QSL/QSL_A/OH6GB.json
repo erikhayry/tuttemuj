@@ -1,9 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/QSL/QSL_A/OH6GB.HTM",
   "title": "Maria Thors OH6GB, QSL-kort",
-  "summary": "QSL-kort från 1975 för Maria \"Mia\" Thors, dotter till Ragnvald Thors som tog över Josef Herlers bokhandel.",
+  "summary": "QSL-kort från radioamatören Maria \"Mia\" Thors, OH6GB, daterat 3 juli 1975. Hon är dotter till Ragnvald Thors, som tog över Josef Herlers bokhandel.",
   "topics": [
-    "qsl",
+    "qsl-kort",
     "radioamatörer",
     "bokhandel"
   ],
@@ -13,36 +13,52 @@
       "alternateNames": [
         "Mia Thors"
       ],
-      "roles": [],
-      "description": "Radioamatör med anropet OH6GB, dotter till Ragnvald Thors."
+      "roles": [
+        "radioamatör"
+      ],
+      "description": "Anropssignal OH6GB."
     },
     {
       "name": "Ragnvald Thors",
       "alternateNames": [],
-      "roles": [
-        "bokhandlare"
-      ],
+      "roles": [],
       "description": "Tog över Josef Herlers bokhandel."
+    },
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Alf Blomqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll kortet."
     }
   ],
   "places": [
     {
       "name": "Josef Herlers bokhandel",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "QSL-kort daterat",
+      "title": "QSL-kortet dateras",
       "date": {
         "year": 1975,
         "month": 7,
         "day": 3,
         "circa": false,
-        "text": "3 juli 1975"
+        "text": "1975.07.03"
       },
-      "description": "QSL-kortet daterat av radioamatören Maria Thors.",
+      "description": "Radioamatören Maria Thors, OH6GB, daterade sitt QSL-kort.",
       "people": [
         "Maria Thors"
       ],
@@ -50,8 +66,22 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Josef Herler",
+      "place": "Josef Herlers bokhandel",
+      "relation": "ran"
+    },
+    {
+      "person": "Ragnvald Thors",
+      "place": "Josef Herlers bokhandel",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "7c4a3af329d7643f5dbf4b7925adbe594e22d561c4026eb288b6f004418485eb",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

@@ -1,18 +1,49 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/RS/RS_A/RSAV001F.HTM",
-  "title": "Flora i gamla Floraparken",
-  "summary": "Flora i gamla Floraparken, som sluttade mot älven och hade en helt annan karaktär än den nuvarande. Parken förstördes av dammhöjningen 1984.",
+  "title": "Flora",
+  "summary": "Victor Malmbergs Flora i den gamla Floraparken, fotograferad mot söder på 1960-talet. Då sluttade parken ner mot älven, med höga granar och en syrenberså vid stranden, tills dammhöjningen 1984 förstörde den.",
   "topics": [
-    "floraparken",
-    "dammhöjningen",
-    "park"
+    "parker",
+    "älven",
+    "dammbygge"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Victor Malmberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skulptör bakom Flora."
+    },
+    {
+      "name": "Rafael Sjöblom",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    }
+  ],
   "places": [
+    {
+      "name": "Flora",
+      "kind": "landmark",
+      "alternateNames": [
+        "florastatyn"
+      ],
+      "description": "Staty av Victor Malmberg i Floraparken.",
+      "geo": {
+        "lat": 63.52429398331142,
+        "lng": 22.527773957724808,
+        "match": "name",
+        "gazetteerName": "florastatyn",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
     {
       "name": "Floraparken",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Den gamla parken sluttade mot älven, med granar och en syrenberså vid stranden.",
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -29,9 +60,9 @@
       "date": {
         "year": 1984,
         "circa": false,
-        "text": "1984"
+        "text": "dammhöjningen 1984"
       },
-      "description": "Parken förstörs på grund av dammhöjningen.",
+      "description": "Den gamla Floraparken förstörs när dammen i älven höjs.",
       "people": [],
       "places": [
         "Floraparken"
@@ -39,8 +70,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Flora",
+        "Floraparken"
+      ]
+    }
+  ],
   "contentHash": "b3cda5c3e06552bcfac7637a0a5eed5cfafa5e0bc189c97d0c5567ec9cf398c7",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

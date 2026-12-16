@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/eklund_ernest.html",
   "title": "Ernest Eklund 1915–1971",
-  "summary": "Minnesruna över Ernest Eklund, Nykarlebys femte stadsdirektör, som tidigare var kommunalsekreterare i Munsala och ledde sjukhusstyrelsen i Nykarleby. Han ägde gården vid Bankgatan 21.",
+  "summary": "Ernest Eklund (1915–1971) från Munsala var Nykarlebys femte stadsdirektör, från 1957 till sin död. Han hade tidigare varit kommunalsekreterare i Munsala och ägde gården vid Bankgatan 21.",
   "topics": [
     "stadsdirektör",
-    "kommunalpolitik",
-    "minnesruna"
+    "kommunalförvaltning",
+    "biografi"
   ],
   "people": [
     {
@@ -16,42 +16,134 @@
       "birthYear": 1915,
       "deathYear": 1971,
       "roles": [
-        "stadsdirektör i Nykarleby",
-        "kommunalsekreterare"
+        "stadsdirektör",
+        "kommunalsekreterare",
+        "verkställande direktör"
+      ]
+    },
+    {
+      "name": "Karl Johan Eklund",
+      "alternateNames": [],
+      "roles": [
+        "bonde"
       ],
-      "description": "Son till bonden Karl Johan Eklund. Utexaminerad från handelsläroverket i Jakobstad 1937. Kommunalsekreterare i Munsala 1945–1955. Stadsdirektör i Nykarleby från 1957 till sin död."
+      "description": "Ernest Eklunds far."
+    },
+    {
+      "name": "Maria Johanna Stenvall",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ernest Eklunds mor."
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Munsala andelskassa",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
+    },
     {
       "name": "Bankgatan 21",
       "kind": "building",
       "alternateNames": [],
       "address": "Bankgatan 21",
-      "description": "Gården som Ernest Eklund ägde."
+      "description": "Gård som Ernest Eklund ägde."
+    },
+    {
+      "name": "Lokalsjukhuset i Nykarleby",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka semesterhem",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "semesterhem"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Blir stadsdirektör i Nykarleby",
+      "title": "Ernest Eklund föds",
       "date": {
-        "year": 1957,
-        "circa": false
+        "year": 1915,
+        "month": 11,
+        "day": 25,
+        "circa": false,
+        "text": "född 25 november 1915 i Munsala"
       },
+      "description": "Ernest Eklund föddes i Munsala.",
       "people": [
         "Ernest Eklund"
       ],
-      "places": []
+      "places": [
+        "Munsala"
+      ]
     },
     {
-      "title": "Avlider",
+      "title": "Kommunalsekreterare i Munsala",
       "date": {
-        "year": 1971,
-        "month": 8,
-        "day": 11,
+        "year": 1945,
+        "endYear": 1955,
         "circa": false,
-        "text": "11 augusti 1971"
+        "text": "1945–1955"
       },
+      "description": "Ernest Eklund var kommunalsekreterare i Munsala.",
+      "people": [
+        "Ernest Eklund"
+      ],
+      "places": [
+        "Munsala"
+      ]
+    },
+    {
+      "title": "Stadsdirektör i Nykarleby",
+      "date": {
+        "year": 1957,
+        "endYear": 1971,
+        "circa": false,
+        "text": "från 1957 till sin död 1971"
+      },
+      "description": "Ernest Eklund var Nykarlebys femte stadsdirektör.",
       "people": [
         "Ernest Eklund"
       ],
@@ -59,8 +151,36 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Ernest Eklund",
+      "place": "Munsala",
+      "relation": "born"
+    },
+    {
+      "person": "Ernest Eklund",
+      "place": "Munsala andelskassa",
+      "relation": "ran",
+      "startYear": 1956,
+      "endYear": 1956
+    },
+    {
+      "person": "Ernest Eklund",
+      "place": "Bankgatan 21",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bankgatan 21"
+      ]
+    }
+  ],
   "contentHash": "d00151c16ecb4decc7a41e7456489d611f23add5f1741b755a0c2abf0dea80b8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

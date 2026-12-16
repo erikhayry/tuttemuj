@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/kisor_maria.html",
   "title": "Minnesruna över Maria Kisor i Österbottniska Posten 1935",
-  "summary": "Dödsruna över Maria Kisor, född Kronholm i Jakobstad, som arbetade som kontorist hos handlanden A. M. Gyllenberg i Nykarleby och gifte sig med Axel Kisor 1889. Hon var särskilt engagerad i föreningen De gamlas hem.",
+  "summary": "Minnesruna över Maria Kisor, född Kronholm i Jakobstad, som kom till Nykarleby som kontorist hos handlanden A. M. Gyllenberg och 1889 gifte sig med Axel Kisor. Hon engagerade sig särskilt i föreningen De gamlas hem.",
   "topics": [
     "dödsruna",
-    "De gamlas hem",
-    "Kisor",
-    "Österbottniska Posten"
+    "kvinnor",
+    "föreningsliv",
+    "österbottniska posten"
   ],
   "people": [
     {
@@ -17,31 +17,28 @@
       "birthYear": 1858,
       "roles": [
         "kontorist",
-        "småbarnsskollärare"
+        "lärare i småbarnsskola"
       ],
-      "description": "Född Kronholm i Jakobstad. Sidans rubrik anger dödsdatum 22/11 1934 men tidningsnotisen är från 29.11.1935, så dödsåret utelämnas här."
+      "description": "Född i Jakobstad; aktiv i föreningen De gamlas hem."
     },
     {
       "name": "Axel Kisor",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Marias make sedan 1889."
+      ]
     },
     {
       "name": "A. M. Gyllenberg",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Maria var kontorist hos honom."
+      ]
     },
     {
       "name": "J. L. Birck",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev Tal till Kvinnan, där Maria omnämns."
+      "roles": []
     }
   ],
   "places": [
@@ -49,6 +46,11 @@
       "name": "De gamlas hem",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -59,27 +61,14 @@
       }
     },
     {
-      "name": "Jakobstad",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Restaurang von Döbeln",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "restaurang"
+        }
+      ],
       "geo": {
         "lat": 63.522418769115106,
         "lng": 22.531700963103503,
@@ -92,28 +81,12 @@
   ],
   "events": [
     {
-      "title": "Maria Kronholm föddes i Jakobstad",
-      "date": {
-        "year": 1858,
-        "month": 11,
-        "day": 12,
-        "circa": false,
-        "text": "12/11 1858"
-      },
-      "people": [
-        "Maria Kisor"
-      ],
-      "places": [
-        "Jakobstad"
-      ]
-    },
-    {
-      "title": "Maria Kronholm gifte sig med handlanden Axel Kisor",
+      "title": "Maria och Axel Kisor gifter sig",
       "date": {
         "year": 1889,
-        "circa": false,
-        "text": "År 1889"
+        "circa": false
       },
+      "description": "Maria Kronholm gifte sig med handlanden Axel Kisor i Nykarleby.",
       "people": [
         "Maria Kisor",
         "Axel Kisor"
@@ -121,16 +94,32 @@
       "places": []
     },
     {
-      "title": "Tal till Kvinnan hölls vid Nykarleby stads 350-årsjubileumsmiddag på restaurang von Döbeln",
+      "title": "Maria Kisor dör",
+      "date": {
+        "year": 1934,
+        "month": 11,
+        "day": 22,
+        "circa": false,
+        "text": "† 22/11 1934"
+      },
+      "description": "Maria Kisor dog i Nykarleby i hjärnblödning, 77 år gammal.",
+      "people": [
+        "Maria Kisor"
+      ],
+      "places": []
+    },
+    {
+      "title": "Tal till kvinnan vid 350-årsjubileet",
       "date": {
         "year": 1970,
         "month": 8,
         "day": 23,
-        "circa": false,
-        "text": "den 23 augusti 1970"
+        "circa": false
       },
+      "description": "J. L. Birck nämnde Maria Kisor i sitt tal till kvinnan vid Nykarleby stads 350-årsmiddag på restaurang von Döbeln.",
       "people": [
-        "J. L. Birck"
+        "J. L. Birck",
+        "Maria Kisor"
       ],
       "places": [
         "Restaurang von Döbeln"
@@ -138,8 +127,11 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "da261858d961e6ffc7c0f33f179e5c5cc466d61e10de14776fbfd393f094d7b1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/apotfoto.htm",
-  "title": "Apoteket vid Kyrkogatan",
-  "summary": "Apoteket på tomt 62 vid Kyrkogatan har bytt ägare flera gånger. Sidan berättar om husets historia från 1858 till att apoteket flyttade till torget 1980.",
+  "title": "Apoteket",
+  "summary": "Apoteket på tomt 62 vid Kyrkogatan, byggt 1858 av handlanden E. A. Waselius och ombyggt till apotek av apotekare N. Malmberg. Apoteket flyttade till torget 1980, och rivningen av huset 1983 stoppades av museiverket.",
   "topics": [
-    "apoteket",
+    "apotek",
     "kyrkogatan",
-    "byggnadshistoria",
-    "stadshistoria"
+    "byggnadsvård",
+    "apotekare"
   ],
   "people": [
     {
@@ -15,24 +15,24 @@
       "roles": [
         "handlande",
         "rådman"
-      ],
-      "description": "Ägde och bebyggde tomten 1858."
+      ]
     },
     {
       "name": "N. Malmberg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Malmberg"
+      ],
+      "deathYear": 1876,
       "roles": [
         "apotekare"
-      ],
-      "description": "Köpte gården 1865 och byggde om den till apotek. Dog 1876."
+      ]
     },
     {
       "name": "Petter A. Silfverberg",
       "alternateNames": [],
       "roles": [
         "apotekare"
-      ],
-      "description": "Sköttde apoteket 1878–80 som förmyndare."
+      ]
     },
     {
       "name": "Mikael Nylander",
@@ -40,31 +40,46 @@
       "deathYear": 1979,
       "roles": [
         "apotekare"
-      ],
-      "description": "Dog 1979."
+      ]
     },
     {
       "name": "Anna-Lisa Westberg",
       "alternateNames": [],
       "roles": [
         "apotekare"
-      ],
-      "description": "Flyttade apoteket till torget 1980."
+      ]
+    },
+    {
+      "name": "Eliel Backlund",
+      "alternateNames": [],
+      "roles": [
+        "seminarieverkmästare"
+      ]
     },
     {
       "name": "Erik Birck",
       "alternateNames": [],
-      "roles": [],
-      "description": "Har skrivit om apoteket i Nykarleby stads historia del III."
+      "roles": [
+        "historiker"
+      ]
     }
   ],
   "places": [
     {
-      "name": "apoteket",
+      "name": "Gamla apoteket",
       "kind": "building",
-      "alternateNames": [],
-      "address": "Kyrkogatan 7–11",
-      "description": "Tomt nr 62 vid korsningen med Borgaregatan.",
+      "alternateNames": [
+        "Apoteket"
+      ],
+      "address": "tomten 62 vid Kyrkogatan",
+      "description": "Vid Kyrkogatan 7–11 i korsningen med Borgaregatan; byggt 1858, apotek från 1865 till 1980.",
+      "uses": [
+        {
+          "use": "apotek",
+          "startYear": 1865,
+          "endYear": 1980
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -75,16 +90,9 @@
       }
     },
     {
-      "name": "apoteket vid torget",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Dit apoteket flyttade 1980."
-    },
-    {
-      "name": "kyrkogatan",
+      "name": "Kyrkogatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Apoteket låg vid gatan.",
       "geo": {
         "lat": 63.52292689999999,
         "lng": 22.5276398,
@@ -93,79 +101,204 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Vasa andelsbanks hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Nybyggt hus vid torget dit apoteket flyttade 1980.",
+      "uses": [
+        {
+          "use": "apotek",
+          "startYear": 1980
+        },
+        {
+          "use": "bank"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här finns nu ormen från apotekets entré.",
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Tomten 62 bebyggs",
+      "title": "Waselius bygger på tomt 62",
       "date": {
         "year": 1858,
         "circa": false,
         "text": "1858"
       },
-      "people": [],
-      "places": []
+      "description": "Handlanden E. A. Waselius ägde och bebyggde tomt 62 vid Kyrkogatan i Nykarleby.",
+      "people": [
+        "E. A. Waselius"
+      ],
+      "places": [
+        "Gamla apoteket"
+      ]
     },
     {
-      "title": "Gården säljs till apotekaren Malmberg",
+      "title": "Malmberg köper gården",
       "date": {
         "year": 1865,
         "circa": false,
-        "text": "1865"
+        "text": "sålde gården 1865"
       },
-      "people": [],
-      "places": []
+      "description": "Apotekaren N. Malmberg köpte gården vid Kyrkogatan och lät bygga om den till apotek.",
+      "people": [
+        "N. Malmberg",
+        "E. A. Waselius"
+      ],
+      "places": [
+        "Gamla apoteket"
+      ]
     },
     {
-      "title": "Byggnadsritningen godkänns",
+      "title": "Ritning till apotekets huvudbyggnad godkänns",
       "date": {
         "year": 1879,
         "month": 5,
         "day": 12,
         "circa": false,
-        "text": "12 maj 1879"
+        "text": "den 12 maj 1879"
       },
-      "people": [],
-      "places": []
+      "description": "Apotekaren Petter A. Silfverberg fick ritningen till apotekets huvudbyggnad godkänd av magistraten.",
+      "people": [
+        "Petter A. Silfverberg"
+      ],
+      "places": [
+        "Gamla apoteket"
+      ]
     },
     {
       "title": "Apoteket flyttar till torget",
       "date": {
         "year": 1980,
         "circa": false,
-        "text": "1980"
+        "text": "Apoteket flyttades 1980"
       },
-      "people": [],
+      "description": "Apotekaren Anna-Lisa Westberg flyttade apoteket från Kyrkogatan till Vasa andelsbanks nya hus vid torget.",
+      "people": [
+        "Anna-Lisa Westberg"
+      ],
       "places": [
-        "apoteket vid torget"
+        "Gamla apoteket",
+        "Vasa andelsbanks hus"
       ]
     },
     {
-      "title": "Rivningen påbörjas men avbryts",
+      "title": "Rivningen stoppas",
       "date": {
         "year": 1983,
         "circa": false,
-        "text": "1983"
+        "text": "Rivningen av fastigheten påbörjades 1983"
       },
-      "description": "Avbröts genom ingripande av museiverket.",
+      "description": "Rivningen av det gamla apoteket vid Kyrkogatan började men avbröts när museiverket ingrep.",
       "people": [],
-      "places": []
+      "places": [
+        "Gamla apoteket"
+      ]
     },
     {
       "title": "Nytt bostadshus byggs",
       "date": {
         "year": 2002,
         "circa": false,
-        "text": "hösten 2002"
+        "text": "Hösten 2002"
       },
-      "description": "Inflyttning våren 2003.",
+      "description": "Byggandet av ett nytt bostadshus på apotekstomten började; inflyttning skedde våren 2003.",
       "people": [],
-      "places": []
+      "places": [
+        "Gamla apoteket"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "E. A. Waselius",
+      "place": "Gamla apoteket",
+      "relation": "built",
+      "startYear": 1858,
+      "endYear": 1858
+    },
+    {
+      "person": "E. A. Waselius",
+      "place": "Gamla apoteket",
+      "relation": "owned",
+      "startYear": 1858,
+      "endYear": 1865
+    },
+    {
+      "person": "N. Malmberg",
+      "place": "Gamla apoteket",
+      "relation": "owned",
+      "startYear": 1865,
+      "endYear": 1876
+    },
+    {
+      "person": "N. Malmberg",
+      "place": "Gamla apoteket",
+      "relation": "ran",
+      "startYear": 1865,
+      "endYear": 1876
+    },
+    {
+      "person": "Petter A. Silfverberg",
+      "place": "Gamla apoteket",
+      "relation": "ran",
+      "startYear": 1878,
+      "endYear": 1880
+    },
+    {
+      "person": "Mikael Nylander",
+      "place": "Gamla apoteket",
+      "relation": "ran",
+      "endYear": 1979
+    },
+    {
+      "person": "Anna-Lisa Westberg",
+      "place": "Vasa andelsbanks hus",
+      "relation": "ran",
+      "startYear": 1980
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gamla apoteket",
+        "Kyrkogatan"
+      ]
+    }
+  ],
   "contentHash": "a9100ce0213d7ebec178494a9bf8d49e5044bd69ac50eb6b6f2d3dc0cdea8739",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

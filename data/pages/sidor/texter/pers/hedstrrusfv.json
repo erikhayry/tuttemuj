@@ -1,49 +1,98 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hedstrrusfv.htm",
-  "title": "Minnesruna över Einar Hedström 1952",
-  "summary": "Minnesruna i Svenska Folkskolans vänners kalender över bankdirektören Einar Hedström, som vårdade Topelius-traditionen och Topeliushemmet på Kuddnäs. Han avled 1951 och vilar på gravgården ovanför forsen.",
+  "title": "Minnesruna över Einar Hedström i Svenska Folkskolans vänners kalender (1952)",
+  "summary": "Minnesruna över bankdirektören Einar Hedström, som dog i Nykarleby 5 augusti 1951. Han var folkhögskolepionjär, redaktör och seglare, vårdade minnet av bröderna Lybeck, Viktor Malmberg och Topelius och skötte Kuddnäs till sin död.",
   "topics": [
-    "minnesruna",
+    "segling",
+    "folkhögskola",
     "Topelius",
-    "hembygd",
-    "sångsamling"
+    "lokalhistoria",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Einar Hedström",
-      "alternateNames": [],
-      "birthYear": 1880,
+      "alternateNames": [
+        "Erk"
+      ],
       "deathYear": 1951,
       "roles": [
         "bankdirektör",
-        "folkhögskoleman",
-        "redaktör"
+        "huvudredaktör",
+        "seglare",
+        "stadsfullmäktiges ordförande"
       ],
-      "description": "Avled söndagen den 5 augusti 1951 i en ålder av 71 år. Begravd på gravgården ovan Ragnörforsen."
+      "description": "Nykarlebybo, lokalhistoriker och seglare."
+    },
+    {
+      "name": "Mikael Lybeck",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Paul Werner Lybeck",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Viktor Malmberg",
       "alternateNames": [],
       "roles": [
         "skulptör"
-      ],
-      "description": "En av hemstadens kulturpersonligheter som Hedström vårdade minnet av."
+      ]
     },
     {
       "name": "Zachris Topelius",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ],
-      "description": "En av de kulturpersonligheter som Hedström vårdade minnet av."
+      "roles": []
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Kuddnäs",
-      "kind": "district",
+      "name": "Nykarleby",
+      "kind": "village",
       "alternateNames": [],
-      "description": "Topeliushemmet som Hedström skötte med pietet.",
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Helsingfors Aktiebanks kontor",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bankkontor i Nykarleby.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
+    },
+    {
+      "name": "Brudholmarna",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [
+        "Topeliushemmet"
+      ],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -54,31 +103,57 @@
       }
     },
     {
-      "name": "Ragnörforsen",
-      "kind": "waterbody",
+      "name": "gravgården ovan forsen",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Gravgården ligger ovanför forsen."
+      "description": "Där Einar Hedström vilar."
     }
   ],
   "events": [
     {
-      "title": "Avlider i Nykarleby",
+      "title": "Einar Hedström avlider",
       "date": {
         "year": 1951,
         "month": 8,
         "day": 5,
         "circa": false,
-        "text": "5 augusti 1951"
+        "text": "Söndagen den 5 augusti 1951"
       },
+      "description": "Bankdirektör Einar Hedström dog i Nykarleby den 5 augusti 1951, 71 år gammal, och begravdes på gravgården ovan forsen.",
       "people": [
         "Einar Hedström"
       ],
-      "places": []
+      "places": [
+        "Nykarleby",
+        "gravgården ovan forsen"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Einar Hedström",
+      "place": "Helsingfors Aktiebanks kontor",
+      "relation": "ran",
+      "startYear": 1921
+    },
+    {
+      "person": "Einar Hedström",
+      "place": "Kuddnäs",
+      "relation": "ran"
+    },
+    {
+      "person": "Einar Hedström",
+      "place": "Nykarleby",
+      "relation": "died",
+      "startYear": 1951,
+      "endYear": 1951
+    }
+  ],
+  "images": [],
   "contentHash": "2360b07fbe417c8f59de0c8612d0f6fb0f36a38d9ce7ac20cc85d730113e06ac",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

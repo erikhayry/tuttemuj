@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/thorsf_sfv.html",
   "title": "Minnesruna över Fredrik Thors (1950)",
-  "summary": "Minnesruna över Nykarlebyfödda folkskolläraren Fredrik Thors, som under drygt fyra decennier verkade vid Jungar högre folkskola i Jeppo och engagerade sig i bygdens föreningar och kommunalliv.",
+  "summary": "Minnesruna över folkskolläraren Fredrik Thors, född 1877 i Nykarleby, som undervisade vid Jungar högre folkskola i Jeppo i över fyrtio år. Han var känd för sin klara logik och sina levande berättelser och var aktiv i kommunen och ungdomsföreningen.",
   "topics": [
-    "folkskola",
+    "skola",
     "lärare",
-    "minnesruna",
-    "Jeppo"
+    "Jeppo",
+    "minnesruna"
   ],
   "people": [
     {
@@ -16,7 +16,8 @@
       "deathYear": 1949,
       "roles": [
         "folkskollärare",
-        "kommunalfullmäktige"
+        "kommunalstämmoordförande",
+        "försäkringsman"
       ]
     }
   ],
@@ -24,8 +25,14 @@
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Thors dimitterades därifrån 1899.",
+      "alternateNames": [
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -34,54 +41,128 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Jungar högre folkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Länge den enda skolan i Jeppo.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Thors villa",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Thors föddes i Nykarleby",
+      "title": "Fredrik Thors föds",
       "date": {
         "year": 1877,
         "month": 7,
         "day": 18,
         "circa": false,
-        "text": "18 juli 1877"
+        "text": "den 18 juli 1877"
       },
+      "description": "Folkskolläraren Fredrik Thors föddes i Nykarleby.",
       "people": [
         "Fredrik Thors"
       ],
       "places": []
     },
     {
-      "title": "Thors dimitterades från Nykarleby seminarium",
+      "title": "Dimission från seminariet",
       "date": {
         "year": 1899,
-        "circa": false
+        "circa": false,
+        "text": "år 1899"
       },
+      "description": "Fredrik Thors dimitterades från Nykarleby seminarium och blev lärare i Jeppo.",
       "people": [
         "Fredrik Thors"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Nykarleby seminarium",
+        "Jungar högre folkskola"
       ]
     },
     {
-      "title": "Thors avled i Jeppo",
+      "title": "Pension",
+      "date": {
+        "year": 1940,
+        "circa": false,
+        "text": "År 1940"
+      },
+      "description": "Fredrik Thors gick i pension efter över fyrtio år vid Jungar högre folkskola.",
+      "people": [
+        "Fredrik Thors"
+      ],
+      "places": [
+        "Jungar högre folkskola"
+      ]
+    },
+    {
+      "title": "Fredrik Thors dör",
       "date": {
         "year": 1949,
         "month": 12,
         "day": 6,
         "circa": false,
-        "text": "6 december 1949"
+        "text": "Den 6 december 1949"
       },
+      "description": "Folkskolläraren Fredrik Thors avled i sitt hem i Jeppo.",
       "people": [
         "Fredrik Thors"
       ],
-      "places": []
+      "places": [
+        "Jeppo"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Fredrik Thors",
+      "place": "Jungar högre folkskola",
+      "relation": "worked",
+      "startYear": 1899,
+      "endYear": 1940
+    },
+    {
+      "person": "Fredrik Thors",
+      "place": "Jeppo",
+      "relation": "lived"
+    },
+    {
+      "person": "Fredrik Thors",
+      "place": "Jeppo",
+      "relation": "died",
+      "startYear": 1949,
+      "endYear": 1949
+    }
+  ],
+  "images": [],
   "contentHash": "b80f4920200bff5fd1555e34ca6fdbc6953bab89787e1579929038ca329b57f6",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

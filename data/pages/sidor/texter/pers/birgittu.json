@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/birgittu.htm",
   "title": "Heliga Birgitta 1303–1373",
-  "summary": "Svenska helgonet Birgitta, stiftare av Birgittinorden, vars kult kom till Finland. Sidan kopplar också henne till Leppå by, Nykarlebys föregångare. Utdrag ur Uppslagsverket Finland.",
+  "summary": "Uppslagsartikel om det svenska helgonet Birgitta (1303–1373) och hennes kult i Finland. Nykarleby kyrka är helgad åt Birgitta, och bland miraklerna inför helgonförklaringen fanns ett från Leppå by och ett från Karby.",
   "topics": [
     "helgon",
-    "medeltid",
-    "religion",
-    "uppslagsverk"
+    "medeltiden",
+    "kyrka",
+    "religion"
   ],
   "people": [
     {
@@ -18,24 +18,56 @@
       "deathYear": 1373,
       "roles": [
         "helgon",
-        "stiftare av Birgittinorden"
+        "ordensstiftare"
       ]
+    },
+    {
+      "name": "Birger Persson",
+      "alternateNames": [],
+      "roles": [
+        "lagman"
+      ],
+      "description": "Birgittas far."
+    },
+    {
+      "name": "Ulf Gudmundsson",
+      "alternateNames": [],
+      "roles": [
+        "lagman"
+      ],
+      "description": "Birgittas make."
+    },
+    {
+      "name": "Magnus Eriksson",
+      "alternateNames": [],
+      "roles": [
+        "kung"
+      ]
+    },
+    {
+      "name": "Hemming",
+      "alternateNames": [],
+      "roles": [
+        "biskop i Åbo"
+      ]
+    },
+    {
+      "name": "Folke Holmström",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Leppå",
-      "kind": "village",
-      "alternateNames": [
-        "Leppå by"
-      ],
-      "description": "Nykarlebys föregångare. Ett av Birgittas mirakel hörde till byn."
-    },
-    {
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
-      "description": "Har en Birgitta-bild helgad åt Birgitta.",
+      "description": "Kyrkan är helgad åt Birgitta.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -44,29 +76,94 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Leppå",
+      "kind": "village",
+      "alternateNames": [
+        "Leppå by"
+      ],
+      "description": "Nykarlebys föregångare."
+    },
+    {
+      "name": "Karby",
+      "kind": "village",
+      "alternateNames": [
+        "Strömmen"
+      ],
+      "description": "Hörde tidigare till Leppå, nu första byn i Pedersöre."
+    },
+    {
+      "name": "Birgittaklostret i Nådendal",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Vistas i Rom",
+      "title": "Birgittas make dör",
+      "date": {
+        "year": 1344,
+        "circa": false,
+        "text": "1344"
+      },
+      "description": "Birgittas make dog och hon ägnade sig sedan åt andaktsövningar.",
+      "people": [
+        "Birgitta",
+        "Ulf Gudmundsson"
+      ],
+      "places": []
+    },
+    {
+      "title": "Korståg till Neva",
+      "date": {
+        "year": 1348,
+        "circa": false,
+        "text": "1348"
+      },
+      "description": "Kung Magnus Eriksson beslöt, med stöd av Birgitta, att företa ett korståg till Neva.",
+      "people": [
+        "Magnus Eriksson",
+        "Birgitta"
+      ],
+      "places": []
+    },
+    {
+      "title": "Birgitta i Rom",
       "date": {
         "year": 1349,
-        "circa": false
+        "circa": false,
+        "text": "från 1349"
       },
+      "description": "Birgitta bosatte sig i Rom och arbetade för påvens återkomst från Avignon.",
       "people": [
         "Birgitta"
       ],
       "places": []
     },
     {
-      "title": "Dör i Rom",
+      "title": "Birgitta dör",
       "date": {
         "year": 1373,
         "month": 7,
         "day": 23,
         "circa": false,
-        "text": "23/7 1373"
+        "text": "d. 23/7 1373 Rom"
       },
+      "description": "Birgitta dog i Rom.",
+      "people": [
+        "Birgitta"
+      ],
+      "places": []
+    },
+    {
+      "title": "Frimärke med Birgitta",
+      "date": {
+        "year": 1941,
+        "circa": false,
+        "text": "utgivet 1941"
+      },
+      "description": "Ett svenskt frimärke med Heliga Birgitta gavs ut.",
       "people": [
         "Birgitta"
       ],
@@ -74,8 +171,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1941
+    }
+  ],
   "contentHash": "0b49a134a58f4e8ec210cffc23cc35937866360fd3c5a3467c392c8378e8b27a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

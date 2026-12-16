@@ -1,36 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_B/NNBV0612.HTM",
-  "title": "Sollefteågatan, 2002",
-  "summary": "Husen till vänster på Sollefteågatan 2002, med gamla affärer som urmakeri, cykelaffär och bilverkstad. Tomten efter ett av husen har stått tom länge.",
+  "title": "Sollefteågatan",
+  "summary": "Foto från juni 2002 längs Sollefteågatan mot det gula rådhuset, med berättelser om affärerna i husen. Här fanns bland annat biltillbehör, cykelaffär, urmakeri, glasmästeri och Granbergs café.",
   "topics": [
-    "sollefteågatan",
-    "affärer",
-    "2002"
+    "handel",
+    "gator",
+    "rivna hus",
+    "hantverk"
   ],
   "people": [
-    {
-      "name": "Lennart Blomström",
-      "alternateNames": [],
-      "roles": [
-        "urmakare"
-      ],
-      "description": "Hade urmakeri och guldsmedsaffär."
-    },
-    {
-      "name": "Bernhard Blomqvist",
-      "alternateNames": [],
-      "roles": [
-        "cykelhandlare"
-      ],
-      "description": "Sålde cyklar."
-    },
     {
       "name": "Raymond Fors",
       "alternateNames": [
         "Putte Fors"
       ],
       "roles": [],
-      "description": "Hade biltillbehörsaffär på femtiotalet."
+      "description": "Hade biltillbehörsaffär på 1950-talet."
+    },
+    {
+      "name": "Bernhard Blomqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sålde cyklar, flyttade senare till Kampen."
+    },
+    {
+      "name": "Lennart Blomström",
+      "alternateNames": [],
+      "roles": [
+        "urmakare",
+        "guldsmed"
+      ]
+    },
+    {
+      "name": "Brage Nylund",
+      "alternateNames": [],
+      "roles": [
+        "snickare"
+      ],
+      "description": "Driver snickeriet Verdek."
     }
   ],
   "places": [
@@ -51,6 +58,7 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Gult rådhus i fonden av gatan.",
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -61,20 +69,160 @@
       }
     },
     {
-      "name": "Granbergs café",
+      "name": "Putte Fors biltillbehörsaffär",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Andra huset till vänster på Sollefteågatan.",
+      "uses": [
+        {
+          "use": "biltillbehörsaffär",
+          "startYear": 1950,
+          "endYear": 1959
+        }
+      ]
     },
     {
-      "name": "Bensinstationen TB",
+      "name": "Blomqvists cykelaffär",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Tredje huset till vänster på Sollefteågatan.",
+      "uses": [
+        {
+          "use": "cykelaffär"
+        }
+      ]
+    },
+    {
+      "name": "Kampen",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Strax norr om kvarnen.",
+      "geo": {
+        "lat": 63.5313258,
+        "lng": 22.5384526,
+        "match": "name",
+        "gazetteerName": "kampen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Blomströms urmakeri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fjärde huset till vänster; senare AK-glas, nu riven och tomten tom.",
+      "uses": [
+        {
+          "use": "urmakeri"
+        },
+        {
+          "use": "guldsmedsaffär"
+        },
+        {
+          "use": "glasmästeri"
+        }
+      ]
+    },
+    {
+      "name": "Granbergs café",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På platsen finns i dag bensinstationen TB.",
+      "uses": [
+        {
+          "use": "café"
+        }
+      ]
+    },
+    {
+      "name": "Fors & Co bilverkstad",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På gården till höger; i dag snickeriet Verdek och en annan bilverkstad.",
+      "uses": [
+        {
+          "use": "bilverkstad"
+        },
+        {
+          "use": "snickeri"
+        }
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Urmakeriet stänger",
+      "date": {
+        "year": 1970,
+        "circa": true,
+        "text": "till början av sjuttiotalet"
+      },
+      "description": "Lennart Blomström hade urmakeri och guldsmedsaffär i ett hus på Sollefteågatan fram till början av 1970-talet.",
+      "people": [
+        "Lennart Blomström"
+      ],
+      "places": [
+        "Blomströms urmakeri",
+        "Sollefteågatan"
+      ]
+    },
+    {
+      "title": "Fotot tas",
+      "date": {
+        "year": 2002,
+        "month": 6,
+        "circa": false,
+        "text": "Juni 2002"
+      },
+      "description": "Husen längs Sollefteågatan i Nykarleby fotograferades.",
+      "people": [],
+      "places": [
+        "Sollefteågatan"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Raymond Fors",
+      "place": "Putte Fors biltillbehörsaffär",
+      "relation": "ran",
+      "startYear": 1950,
+      "endYear": 1959
+    },
+    {
+      "person": "Bernhard Blomqvist",
+      "place": "Blomqvists cykelaffär",
+      "relation": "ran"
+    },
+    {
+      "person": "Bernhard Blomqvist",
+      "place": "Kampen",
+      "relation": "ran"
+    },
+    {
+      "person": "Lennart Blomström",
+      "place": "Blomströms urmakeri",
+      "relation": "ran"
+    },
+    {
+      "person": "Brage Nylund",
+      "place": "Fors & Co bilverkstad",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sollefteågatan"
+      ],
+      "year": 2002
+    }
+  ],
   "contentHash": "93376b051cf2d3e3c91fd9c67a1e0b77867448336b974f07789cf6591653af64",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

@@ -1,35 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/ZT/ZT_A/ZTA----S.HTM",
   "title": "Zacharias Topelius",
-  "summary": "Ett porträttkort av författaren Zacharias Topelius med en nyårshälsning, sannolikt från en serie författarporträtt. Sidan påminner om att Topelius föddes på Kuddnäs i Nykarleby.",
+  "summary": "Ett porträttkort av Zacharias Topelius, troligen ur en serie med författarporträtt. Kortets text säger att han föddes på Kuddnäs vid Nykarleby 1818 och dog på Björkudden nära Helsingfors 1898.",
   "topics": [
     "topelius",
-    "författare",
-    "porträtt",
-    "kuddnäs"
+    "porträttkort",
+    "författare"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [
-        "Z. Topelius"
-      ],
+      "alternateNames": [],
       "birthYear": 1818,
       "deathYear": 1898,
       "roles": [
         "författare"
       ],
-      "description": "Svensk-finsk författare. Bland hans kända verk nämns Fältskärns berättelser, Vinterkvällar, Ljungblommor, Nya blad och Läsning för barn."
+      "description": "Svensk-finsk författare, känd för bl.a. Fältskärns berättelser och Läsning för barn."
     }
   ],
   "places": [
     {
-      "name": "kuddnäs",
+      "name": "Kuddnäs",
       "kind": "farm",
-      "alternateNames": [
-        "Kuddnäs"
-      ],
-      "description": "Platsen där Topelius föddes.",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -42,31 +36,32 @@
   ],
   "events": [
     {
-      "title": "Zacharias Topelius föds på Kuddnäs",
+      "title": "Topelius föds",
       "date": {
         "year": 1818,
         "month": 1,
         "day": 14,
         "circa": false,
-        "text": "14 jan. 1818"
+        "text": "14 Jan. 1818"
       },
+      "description": "Zacharias Topelius föds på Kuddnäs invid Nykarleby.",
       "people": [
         "Zacharias Topelius"
       ],
       "places": [
-        "kuddnäs"
+        "Kuddnäs"
       ]
     },
     {
-      "title": "Zacharias Topelius avlider på Björkudden",
+      "title": "Topelius dör",
       "date": {
         "year": 1898,
         "month": 3,
         "day": 12,
         "circa": false,
-        "text": "12 mars 1898"
+        "text": "12 Mars 1898"
       },
-      "description": "Död på Björkudden i närheten av Helsingfors.",
+      "description": "Zacharias Topelius dör på Björkudden nära Helsingfors.",
       "people": [
         "Zacharias Topelius"
       ],
@@ -74,8 +69,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born",
+      "startYear": 1818,
+      "endYear": 1818
+    }
+  ],
+  "images": [],
   "contentHash": "8cb70b9616cfdfb8c1be7ee6fba4abb456b1210219ab27899db374c70b514a35",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

@@ -1,13 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/museum05.html",
   "title": "Panorama från Nykarleby museum 7 juli 2005",
-  "summary": "En panorama från Nykarleby museum, taget 2005. Sidan beskriver gamla föremål och byggnader i kvarteren kring museet.",
+  "summary": "Ett panorama från gården vid Nykarleby museum en julikväll 2005. Texten berättar var museets gjutjärnsräcken, dörrar och staket kommer ifrån, bland annat Södra tullhuset och Nordiska Föreningsbanken, och pekar ut minnesmärket över Josef Herler.",
   "topics": [
     "panorama",
-    "museet",
-    "2005"
+    "museum",
+    "gjutjärn",
+    "byggnadsdetaljer"
   ],
   "people": [
+    {
+      "name": "Carl Nylund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Nordling",
+      "alternateNames": [],
+      "roles": []
+    },
     {
       "name": "Josef Herler",
       "alternateNames": [],
@@ -15,18 +26,38 @@
       "description": "Har ett minnesmärke vid museet."
     },
     {
-      "name": "Carl Nylund",
+      "name": "John Fors",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Jorma Metso",
       "alternateNames": [],
       "roles": [],
-      "description": "Gård där ett trappräcke kommer ifrån."
+      "description": "Satte ihop panoramat."
     }
   ],
   "places": [
     {
-      "name": "nykarleby museum",
+      "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Fotografiet är taget här.",
+      "alternateNames": [
+        "Herlers museum",
+        "museet"
+      ],
+      "description": "Ingången var i dörren längst bort fram till omkring 2010.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -37,39 +68,117 @@
       }
     },
     {
-      "name": "fiskaregatan",
-      "kind": "street",
-      "alternateNames": [],
-      "description": "Enligt stadsplanen från 1912 skulle gatan gå ner till Jakobstadsvägen."
-    }
-  ],
-  "events": [
-    {
-      "title": "Stadsplan från 1912",
-      "date": {
-        "year": 1912,
-        "circa": false,
-        "text": "1912"
-      },
-      "people": [],
-      "places": []
+      "name": "Nylunds gård",
+      "kind": "building",
+      "alternateNames": [
+        "Nordlings gård"
+      ],
+      "description": "Carl Nylunds/Nordlings gård, där Kött-Liha senare etablerades; härifrån kommer ett gjutjärnsräcke.",
+      "geo": {
+        "lat": 63.52166921690244,
+        "lng": 22.529908755695946,
+        "match": "name",
+        "gazetteerName": "nylunds/nordlings gård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
-      "title": "Fotografiet tas",
-      "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 7,
-        "circa": false,
-        "text": "7 juli 2005"
-      },
-      "people": [],
-      "places": []
+      "name": "Fiskaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Enligt stadsplanen 1912 skulle gatan gå ner till Jakobstadsvägen mellan museet och John Fors gård."
+    },
+    {
+      "name": "Jakobstadsvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5661983,
+        "lng": 22.5711643,
+        "match": "name",
+        "gazetteerName": "jakobstadsvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "John Fors gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Lärare John Fors gård, med en förlaga i Närpes."
+    },
+    {
+      "name": "Adventkapellet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Det gamla Adventkapellet."
+    },
+    {
+      "name": "Sunds lastbilsgarage",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Södra tullhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Museets delade dörr kommer härifrån.",
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nordiska Föreningsbanken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Museets gjutjärnsstaket kommer härifrån.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
+      "geo": {
+        "lat": 63.522965831833396,
+        "lng": 22.529430187205104,
+        "match": "name",
+        "gazetteerName": "föreningsbanken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Carl Nylund",
+      "place": "Nylunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "John Fors",
+      "place": "John Fors gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby museum"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "1acb44426c2fc0a405e2366d8335d637a7d6e7c1b09295344b7940215d5a8201",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

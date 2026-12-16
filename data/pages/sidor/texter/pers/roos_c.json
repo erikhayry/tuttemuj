@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/roos_c.html",
   "title": "Curt Roos 1898–1974",
-  "summary": "Två 50-årsnotiser om läkaren Curt Roos, som var stads- och sjukhusläkare i Nykarleby fram till 1945. Notiserna är något olika om årtal och karriär.",
+  "summary": "Läkaren Curt Roos var stads- och sjukhusläkare i Nykarleby från 1937 eller 1938 till 1945. Två 50-årsnotiser från 1948, med något olika uppgifter, berättar om hans väg från Etseri via Evijärvi till Kauhava.",
   "topics": [
     "läkare",
     "födelsedag",
-    "Nykarleby sjukhus"
+    "sjukhus"
   ],
   "people": [
     {
@@ -14,12 +14,52 @@
       "birthYear": 1898,
       "deathYear": 1974,
       "roles": [
+        "läkare",
         "stadsläkare",
         "kommunalläkare"
-      ]
+      ],
+      "description": "Född i Etseri; stadsläkare och läkare vid sjukhuset och seminariet i Nykarleby till 1945."
     }
   ],
   "places": [
+    {
+      "name": "Kommunala sjukhuset",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby sjukhus"
+      ],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Roos gård",
       "kind": "farm",
@@ -33,11 +73,28 @@
   ],
   "events": [
     {
-      "title": "Roos blir kommunalläkare i Kauhava och lämnar Nykarleby",
+      "title": "Roos blir stadsläkare i Nykarleby",
+      "date": {
+        "year": 1937,
+        "circa": false,
+        "text": "år 1937"
+      },
+      "description": "Curt Roos utnämndes till stads- och sjukhusläkare i Nykarleby; en annan notis anger 1938.",
+      "people": [
+        "Curt Roos"
+      ],
+      "places": [
+        "Kommunala sjukhuset"
+      ]
+    },
+    {
+      "title": "Roos flyttar till Kauhava",
       "date": {
         "year": 1945,
-        "circa": false
+        "circa": false,
+        "text": "år 1945"
       },
+      "description": "Curt Roos lämnade Nykarleby för att bli kommunal- och militärläkare i Kauhava.",
       "people": [
         "Curt Roos"
       ],
@@ -45,8 +102,23 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Curt Roos",
+      "place": "Kommunala sjukhuset",
+      "relation": "worked",
+      "endYear": 1945
+    },
+    {
+      "person": "Curt Roos",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "6ad22ab0bdbd187a4d0213d32c68c6212776126abf237da13ebe84f1d2412bea",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

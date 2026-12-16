@@ -1,33 +1,59 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hedstrom_gsfv.html",
-  "title": "Minnesruna över Gustaf Hedström 1923",
-  "summary": "Minnesruna i Svenska Folkskolans vänners kalender över Gustaf Hedström, född i Jakobstad, som var lektor i gymnastik och sedan direktor vid Nykarleby seminarium 1905–1911. Han var en av grundarna av Helsingfors gymnastikklubb.",
+  "title": "Minnesruna över Gustaf Hedström i Svenska Folkskolans vänners kalender (1923)",
+  "summary": "Minnesruna över Gustaf Hedström från Jakobstad, lektor i gymnastik vid Nykarleby seminarium från 1876 och dess direktor 1905–11. Han var med och grundade Helsingfors gymnastikklubb och skrev en spridd lärobok i naturkunskap.",
   "topics": [
+    "seminariet",
     "gymnastik",
-    "seminarium",
-    "minnesruna",
-    "folkbildning"
+    "skola",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Gustaf Hedström",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gustav Hedström"
+      ],
       "birthYear": 1852,
       "deathYear": 1923,
       "roles": [
-        "gymnastiklärare",
-        "lektor i gymnastik och hälsolära",
-        "direktor",
-        "läroboksförfattare"
+        "seminariedirektor",
+        "lektor i gymnastik",
+        "gymnastiklärare"
       ],
-      "description": "Född i Jakobstad 11 maj 1852. Lektor vid Nykarleby seminarium från 1876. Direktor 1905–1911. Hedersledamot i Helsingfors gymnastikklubb. Avled 3 april 1923."
+      "description": "Lektor och direktor vid Nykarleby seminarium, far till Einar Hedström."
+    },
+    {
+      "name": "Mauritz Waenerberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Einar Hedström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Rabbe Sandelin",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Jakobstad",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "lärarseminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -40,11 +66,13 @@
   ],
   "events": [
     {
-      "title": "Utnämnd till lektor i gymnastik och hälsolära vid Nykarleby seminarium",
+      "title": "Hedström blir lektor i gymnastik",
       "date": {
         "year": 1876,
-        "circa": false
+        "circa": false,
+        "text": "1876"
       },
+      "description": "Gustaf Hedström utnämndes 1876 till lektor i gymnastik och hälsolära vid Nykarleby seminarium.",
       "people": [
         "Gustaf Hedström"
       ],
@@ -53,13 +81,14 @@
       ]
     },
     {
-      "title": "Direktor för Nykarleby seminarium",
+      "title": "Hedström direktor för seminariet",
       "date": {
         "year": 1905,
         "endYear": 1911,
         "circa": false,
-        "text": "1905–1911"
+        "text": "1905–11"
       },
+      "description": "Gustaf Hedström var direktor för Nykarleby seminarium 1905–1911.",
       "people": [
         "Gustaf Hedström"
       ],
@@ -68,14 +97,15 @@
       ]
     },
     {
-      "title": "Avlider",
+      "title": "Gustaf Hedström avlider",
       "date": {
         "year": 1923,
         "month": 4,
         "day": 3,
         "circa": false,
-        "text": "3 april 1923"
+        "text": "Den 3 april"
       },
+      "description": "Förre seminariedirektorn Gustaf Hedström dog den 3 april 1923.",
       "people": [
         "Gustaf Hedström"
       ],
@@ -83,8 +113,32 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gustaf Hedström",
+      "place": "Jakobstad",
+      "relation": "born",
+      "startYear": 1852,
+      "endYear": 1852
+    },
+    {
+      "person": "Gustaf Hedström",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1876
+    },
+    {
+      "person": "Gustaf Hedström",
+      "place": "Nykarleby seminarium",
+      "relation": "ran",
+      "startYear": 1905,
+      "endYear": 1911
+    }
+  ],
+  "images": [],
   "contentHash": "7087327dad2fe023528d4c2247e2510a60e2122c81af50bb644241f7f1df9738",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

@@ -1,19 +1,55 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/omslag.htm",
-  "title": "Omslagspapper från en bokförsändelse med Nykarleby Jernväg",
-  "summary": "Omslagspapper från en bokförsändelse som kom via Kovjoki och Nykarleby Jernväg och paketmärken från järnvägen.",
+  "title": "Resterna av en transport med Nykarleby Jernväg",
+  "summary": "Omslagspapper till ett bokpaket som hittades under golvplankor på en vind. Paketet skickades från Söderström & C:o i Helsingfors via Kovjoki och Nykarleby Jernväg till G. Thunbergs bokhandel, och bär järnvägens paketmärke på 40 penni.",
   "topics": [
-    "nykarleby jernväg",
-    "paketmärken",
-    "kovjoki"
+    "järnväg",
+    "bokhandel",
+    "post"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "G. Thunberg",
+      "alternateNames": [
+        "G Thunberg"
+      ],
+      "roles": [
+        "bokhandlare"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "kovjoki",
-      "kind": "village",
+      "name": "Nykarleby Jernväg",
+      "kind": "other",
+      "alternateNames": [
+        "Nykarleby järnväg"
+      ],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "G. Thunbergs bokhandel",
+      "kind": "building",
+      "alternateNames": [
+        "G Thunbergs Bokhandel"
+      ],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Bokpaketet lastades över här.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -26,8 +62,17 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "G. Thunberg",
+      "place": "G. Thunbergs bokhandel",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "6d85a08ad08d48ec0c50b2705780b247f2ad78c12ec45b83e0a8bfa81ce0bbf8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

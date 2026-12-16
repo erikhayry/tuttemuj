@@ -1,19 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NB/NB_A/NBA----S.HTM",
   "title": "Kyrkan och gråstenskällaren",
-  "summary": "Vägen ner till älven vid Ceders backe, där gråstenskällaren låg och vattnet hämtades. Kortet visar hur vattenytan höjts efter dammbyggena 1926, 1962 och 1984.",
+  "summary": "Vykort av kyrkan i Nykarleby och gråstenskällaren vid Ceders backe, vägen ner till älven där man också hämtade vatten. Kortet skickades till Kristinestad i maj 1916, och sidan visar hur vattenytan höjts vid dammbyggena 1926, 1962 och 1984.",
   "topics": [
-    "kyrkan",
-    "gråstenskällaren",
-    "älven",
-    "dammbyggen"
+    "vykort",
+    "kyrka",
+    "vattenhämtning",
+    "dammar"
   ],
   "people": [],
   "places": [
     {
       "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -39,15 +41,66 @@
     {
       "name": "Ceders backe",
       "kind": "street",
-      "alternateNames": [
-        "Cedersbacken"
+      "alternateNames": [],
+      "description": "Vägen ner till älven och gråstenskällaren, också använd vid vattenhämtning."
+    },
+    {
+      "name": "Nykarleby bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ],
+      "geo": {
+        "lat": 63.5234,
+        "lng": 22.5306,
+        "match": "name",
+        "gazetteerName": "herlers bokhandel",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": "Dammbyggen höjer vattnet",
+      "date": {
+        "year": 1926,
+        "endYear": 1984,
+        "circa": false,
+        "text": "1926, 1962 och 1984"
+      },
+      "description": "Vattenytan i älven vid kyrkan i Nykarleby höjdes vid dammbyggena och dammhöjningarna 1926, 1962 och 1984.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
       ]
     }
   ],
-  "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka",
+        "Gråstenskällaren",
+        "Ceders backe"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby kyrka",
+        "Gråstenskällaren"
+      ]
+    }
+  ],
   "contentHash": "0f31f3348694971d4cef99f22b41dadf4926cec88e267cb532f603992ed86ff1",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

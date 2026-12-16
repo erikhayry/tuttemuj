@@ -1,91 +1,81 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/lauren_georg.html",
-  "title": "Georg Laurén 60 år i Österbottniska Posten 1923",
-  "summary": "Kort hyllningsnotis ur Österbottniska Posten 1923 till prosten Georg Laurén i Lappfjärd på hans 60-årsdag. Han var i början av 1890-talet kyrkoherde i Nykarleby, undervisade i religion vid fruntimmersskolan och var aktiv i nykterhetsrörelsen. Sidans rubrik, Erik Ågren, stämmer inte med innehållet.",
+  "title": "Georg Laurén 60 år",
+  "summary": "Tidningsnotis från 1923 om att prosten Georg Laurén i Lappfjärd fyllt 60 år. Han var i början av 1890-talet kyrkoherde i Nykarleby och undervisade i religion vid fruntimmersskolan.",
   "topics": [
-    "hyllning",
-    "präst",
-    "nykterhetsrörelsen",
-    "kyrkoherde",
-    "Österbottniska Posten"
+    "präster",
+    "nykterhet",
+    "jubileum",
+    "österbottniska posten"
   ],
   "people": [
     {
       "name": "Georg Laurén",
       "alternateNames": [],
       "roles": [
-        "prost i Lappfjärd",
-        "kyrkoherde i Nykarleby",
-        "ordförande för Södra Österbottens nykterhetskrets",
-        "ledamot i E. S. N:s centralstyrelse"
-      ],
-      "description": "Fyllde 60 år den 12:e i månaden enligt notisen."
+        "prost",
+        "kyrkoherde",
+        "religionslärare",
+        "ordförande för Södra Österbottens nykterhetskrets"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby fruntimmersskola",
+      "name": "Fruntimmersskolan",
       "kind": "building",
-      "alternateNames": [
-        "fruntimmersskolan"
-      ],
-      "description": "Laurén undervisade i religion här."
-    },
-    {
-      "name": "Lappfjärd",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Georg Laurén fyllde 60 år",
+      "title": "Kyrkoherde i Nykarleby",
+      "date": {
+        "year": 1890,
+        "circa": false,
+        "text": "i början av 1890-talet"
+      },
+      "description": "Georg Laurén var en tid kyrkoherde i Nykarleby och undervisade i religion vid fruntimmersskolan.",
+      "people": [
+        "Georg Laurén"
+      ],
+      "places": [
+        "Fruntimmersskolan"
+      ]
+    },
+    {
+      "title": "Georg Laurén fyller 60",
       "date": {
         "year": 1923,
         "month": 8,
         "day": 12,
         "circa": false,
-        "text": "den 12 dennes (artikel 17.08.1923)"
+        "text": "den 12 dennes (Österbottniska Posten 17.08.1923)"
       },
+      "description": "Prosten Georg Laurén i Lappfjärd fyllde 60 år.",
       "people": [
         "Georg Laurén"
       ],
-      "places": [
-        "Lappfjärd"
-      ]
-    },
-    {
-      "title": "Laurén var kyrkoherde i Nykarleby",
-      "date": {
-        "year": 1890,
-        "circa": true,
-        "text": "i början av 1890-talet"
-      },
-      "people": [
-        "Georg Laurén"
-      ],
-      "places": [
-        "Nykarleby",
-        "Nykarleby fruntimmersskola"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Georg Laurén",
+      "place": "Fruntimmersskolan",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "8ee48e082260f0e95be0ecb990a6effd76e09c9eb74ecada5ae9aba1806de3b5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

@@ -1,47 +1,151 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/karleksh.html",
   "title": "Kärlekshyllan",
-  "summary": "Kärlekshyllan är en hylla i berget längs den gamla banvallen mot Andrasjön, där förälskade par satt när seminariet var igång. Sidan berättar också om en röst som sägs höras i skymningen, från järnvägsmannen Aleko Lilius.",
+  "summary": "Kärlekshyllan är en bergklack längs gamla banvallen mot Andrasjön, bortsprängd när järnvägen byggdes så att en sittplats uppstod. Hit gick förälskade seminarister för att svärma, och på 1950-talet satt barn här och drack rödlemonad.",
   "topics": [
-    "kärlekshyllan",
-    "banvallen",
+    "kärlek",
+    "järnvägen",
     "seminariet",
-    "andrasjön"
+    "barndomsminnen",
+    "sägner"
   ],
   "people": [
     {
-      "name": "Aleko Lilius",
+      "name": "Lars Östman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "järnvägsägare"
-      ],
-      "description": "Köpte järnvägen Nyykaabi 1916. Sägs fortfarande höras i skymningen."
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Mildrid",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Lars Östmans faster, som hade lindor vid banvallen."
+    },
+    {
+      "name": "Aleko Lilius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Köpte Nykarleby järnväg 1916."
     }
   ],
   "places": [
     {
-      "name": "kärlekshyllan",
+      "name": "Kärlekshyllan",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Hylla i berget längs den gamla banvallen mot Andrasjön, där förälskade par satt."
+      "description": "Hylla i berget längs gamla banvallen mot Andrasjön, där banbyggarna sprängt bort en bergklack.",
+      "nameOrigin": "Förälskade par från seminariet satt och svärmade på hyllan."
+    },
+    {
+      "name": "Gamla banvallen",
+      "kind": "other",
+      "alternateNames": [
+        "banvallen"
+      ]
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Skjutvallen",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby järnväg",
+      "kind": "other",
+      "alternateNames": [
+        "Nyykaabi järnväg"
+      ],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Järnvägen Nyykaabi köps",
+      "title": "Aleko Lilius köper Nykarleby järnväg",
       "date": {
         "year": 1916,
-        "circa": false
+        "circa": false,
+        "text": "1916"
       },
+      "description": "Aleko Lilius köpte Nykarleby järnväg, som gick längs banvallen förbi Kärlekshyllan.",
       "people": [
         "Aleko Lilius"
       ],
-      "places": []
+      "places": [
+        "Nykarleby järnväg"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Seminaristpar smyger ut längs banvallen för att svärma på Kärlekshyllan. I skymningen sägs en hes röst viska att det var han, Aleko Lilius, som köpte järnvägen.",
+    "reason": "Romantik och en lekfull spökhistoria på samma plats ger en charmig kortserie.",
+    "characters": [
+      "Aleko Lilius",
+      "Lars Östman"
+    ],
+    "places": [
+      "Kärlekshyllan",
+      "Gamla banvallen"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Aleko Lilius",
+      "place": "Nykarleby järnväg",
+      "relation": "owned",
+      "startYear": 1916
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Skjutvallen",
+        "Gamla banvallen"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kärlekshyllan"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Kärlekshyllan"
+      ]
+    }
+  ],
   "contentHash": "378beabe511023672a2ebf283491f51245b6ef5e0da69c80ffcdc3735339fdf4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

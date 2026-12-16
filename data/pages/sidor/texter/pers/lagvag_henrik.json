@@ -1,41 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/lagvag_henrik.html",
   "title": "Henrik Lågväg lyfter bort knarrin",
-  "summary": "Ett fotografi från 1916 där Henrik Lågväg utför en folkmedicinsk ritual mot sjukdomen knarri vid ett härbre i Ytterjeppo. Sidan förklarar ritualen och sjukdomen med hänvisningar till upptecknad folktro.",
+  "summary": "Ett foto från 1916 visar Henrik Lågväg i Ytterjeppo som visar hur man magiskt lyfte bort sjukdomen knarrin vid ett härbre. Texten förklarar ritualen och sjukdomen, en ömhet i leder efter skörd och tröskning, enligt folkmedicinska uppteckningar.",
   "topics": [
     "folkmedicin",
     "folktro",
-    "knarri",
-    "Ytterjeppo",
-    "fotografi"
+    "magi",
+    "jeppo"
   ],
   "people": [
     {
       "name": "Henrik Lågväg",
       "alternateNames": [],
-      "roles": [
-        "klok man",
-        "folkläkare"
-      ],
-      "description": "Utför ritualen på fotografiet från 1916."
+      "roles": []
     },
     {
       "name": "Valter W. Forsblom",
       "alternateNames": [],
-      "roles": [],
-      "description": "Utgivare av Finlands svenska folkdiktning VII:5 (1927)."
+      "roles": [
+        "utgivare"
+      ]
     },
     {
       "name": "Marika Rosenström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev Magisk folkmedicin i Källan 2/2021."
+      "roles": [
+        "författare"
+      ]
     },
     {
       "name": "Einar Hedström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev Kloka gummor och gubbar."
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
@@ -53,65 +51,54 @@
       }
     },
     {
-      "name": "Jeppo",
-      "kind": "village",
+      "name": "Härbret i Ytterjeppo",
+      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.4079847,
-        "lng": 22.6471336,
-        "match": "name",
-        "gazetteerName": "jeppo",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Nedervetil",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Terjärv",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Esse",
-      "kind": "village",
-      "alternateNames": []
+      "description": "Sädesbod med tre målade korsornament över dörren."
     }
   ],
   "events": [
     {
-      "title": "Fotografiet av Henrik Lågväg som lyfter bort knarrin togs",
+      "title": "Henrik Lågväg fotograferas",
       "date": {
         "year": 1916,
-        "circa": false,
-        "text": "(1916)"
+        "circa": false
       },
+      "description": "Henrik Lågväg fotograferades i Ytterjeppo när han visade hur man lyfte bort sjukdomen knarrin vid en sädesbod.",
       "people": [
         "Henrik Lågväg"
       ],
       "places": [
-        "Ytterjeppo"
+        "Ytterjeppo",
+        "Härbret i Ytterjeppo"
       ]
-    },
-    {
-      "title": "Finlands svenska folkdiktning VII:5 utgavs",
-      "date": {
-        "year": 1927,
-        "circa": false,
-        "text": "Helsingfors 1927"
-      },
-      "people": [
-        "Valter W. Forsblom"
-      ],
-      "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En sjuk person med värkande handled ställer sig vid hörnet av en tre gånger flyttad sädesbod, låtsas lyfta knuten tre gånger och spottar tre gånger. Henrik Lågväg visar ritualen för fotografen.",
+    "reason": "Den magiska ritualen är visuell och lätt att teckna i några tydliga steg.",
+    "characters": [
+      "Henrik Lågväg"
+    ],
+    "places": [
+      "Härbret i Ytterjeppo"
+    ]
+  },
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ytterjeppo",
+        "Härbret i Ytterjeppo"
+      ],
+      "year": 1916
+    }
+  ],
   "contentHash": "8c6f3f791bf91c2d5fa23e5914c882a4e4e69fbc694428aa95bb8e4c2dec901b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

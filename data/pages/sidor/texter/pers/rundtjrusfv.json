@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/rundtjrusfv.htm",
-  "title": "Minnesruna över Joel Rundt i Svenska Folkskolans vänners kalender",
-  "summary": "Minnesruna över skalden och folkbildaren Joel Rundt, född i Kovjoki, som var lärare och sekreterare i Svenska folkskolans vänner innan han ägnade sig åt diktning. Runan lyfter också fram hans översättningar av finsk lyrik.",
+  "title": "Minnesruna över Joel Rundt i Svenska Folkskolans vänners kalender (1971)",
+  "summary": "Skalden Joel Rundt från Kovjoki dog 1971, 91 år gammal, efter mer än 60 år av diktande. Minnesrunan berättar om hans år som folkskollärare och organist, hans översättningar av finsk lyrik och att han organiserade Svenska brevinstitutet i Finland.",
   "topics": [
     "minnesruna",
-    "författare",
+    "poesi",
     "folkbildning",
-    "Kovjoki"
+    "lärare"
   ],
   "people": [
     {
@@ -17,11 +17,13 @@
       "birthYear": 1879,
       "deathYear": 1971,
       "roles": [
-        "författare",
         "skald",
+        "författare",
         "folkskollärare",
+        "organist",
         "översättare"
-      ]
+      ],
+      "description": "Född i Kovjoki; utexaminerad från Nykarleby seminarium 1903, sekreterare i Svenska folkskolans vänner 1925–29."
     }
   ],
   "places": [
@@ -29,6 +31,7 @@
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Joel Rundts födelseby i Nykarleby landsförsamling.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -41,8 +44,11 @@
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -56,13 +62,15 @@
   ],
   "events": [
     {
-      "title": "Joel Rundt föds i Kovjoki",
+      "title": "Joel Rundt föds",
       "date": {
         "year": 1879,
         "month": 12,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 december 1879"
       },
+      "description": "Skalden Joel Rundt föddes i Kovjoki by i Nykarleby landsförsamling.",
       "people": [
         "Joel Rundt"
       ],
@@ -71,11 +79,13 @@
       ]
     },
     {
-      "title": "Rundt dimitteras från Nykarleby seminarium",
+      "title": "Rundt utexamineras från seminariet",
       "date": {
         "year": 1903,
-        "circa": false
+        "circa": false,
+        "text": "1903"
       },
+      "description": "Joel Rundt utexaminerades från Nykarleby seminarium.",
       "people": [
         "Joel Rundt"
       ],
@@ -84,24 +94,15 @@
       ]
     },
     {
-      "title": "Rundt blir sekreterare i Svenska folkskolans vänner",
-      "date": {
-        "year": 1925,
-        "circa": false
-      },
-      "people": [
-        "Joel Rundt"
-      ],
-      "places": []
-    },
-    {
-      "title": "Joel Rundt avlider i Vasa",
+      "title": "Joel Rundt dör",
       "date": {
         "year": 1971,
         "month": 6,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "Den 2 juni 1971"
       },
+      "description": "Författaren och skalden Joel Rundt dog i Vasa 91 år gammal.",
       "people": [
         "Joel Rundt"
       ],
@@ -109,8 +110,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Joel Rundt",
+      "place": "Kovjoki",
+      "relation": "born"
+    }
+  ],
+  "images": [],
   "contentHash": "e6ea5b0a838497407d5a9d7a6814cfe36e5acadc5d0a41e31e66d604736c3f5c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

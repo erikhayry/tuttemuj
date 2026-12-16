@@ -1,36 +1,61 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_B/NNBVO34X.HTM",
   "title": "Hugos lindo",
-  "summary": "Ladan Hugos lindo öster om Källbacken räddades från förfall. Sidan visar hur den såg ut när den hade halmtak i början av 1970-talet och hur den rekonstruerats.",
+  "summary": "Akvarell från 1995 av Linnéa Ekstrand som visar Hugos lindo öster om Källbacken med ladan när den ännu hade halmtak. Ladan räddades från förfall av arrendatorn Åke Björklund, och platsen är kär för sidans författare.",
   "topics": [
-    "hugos lindo",
-    "lada",
-    "källbacken",
-    "bevarande"
+    "lador",
+    "konst",
+    "akvarell",
+    "kulturlandskap"
   ],
   "people": [
+    {
+      "name": "Hugo Liljeström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Backåkern har fått namnet Hugos lindo efter honom."
+    },
     {
       "name": "Åke Björklund",
       "alternateNames": [],
       "roles": [
         "arrendator"
       ],
-      "description": "Stoppade förfallet."
+      "description": "Stoppade förfallet av ladan."
     },
     {
       "name": "Linnéa Ekstrand",
       "alternateNames": [],
-      "roles": [],
-      "description": "Målade en akvarell av ladan 1995."
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Målade akvarellen 1995 och har gett ut vykort från Nykarleby."
+    },
+    {
+      "name": "Kenneth Myntti",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gustav Strandberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ann-Britt Enlund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Hugos lindo",
-      "kind": "building",
+      "kind": "other",
       "alternateNames": [
         "Backåkern"
       ],
+      "description": "Åker med lada öster om Källbacken.",
+      "nameOrigin": "Åkern kallas Hugos lindo efter Hugo Liljeström.",
       "geo": {
         "lat": 63.52634160989474,
         "lng": 22.539925921630843,
@@ -41,8 +66,19 @@
       }
     },
     {
+      "name": "Ladan på Hugos lindo",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hade halmtak i början av 1970-talet, i dag pannplåt.",
+      "uses": [
+        {
+          "use": "lada"
+        }
+      ]
+    },
+    {
       "name": "Källbacken",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
         "lat": 63.52508289999999,
@@ -52,28 +88,59 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Frill natur- och landskapsområde",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Akvarell av ladan",
+      "title": "Akvarell av Hugos lindo",
       "date": {
         "year": 1995,
         "circa": false,
         "text": "1995"
       },
-      "description": "Linnéa Ekstrand målar en akvarell av ladan, och samma år görs en rekonstruktion av hur den kunde ha sett ut.",
+      "description": "Linnéa Ekstrand målade en akvarell som rekonstruerar hur ladan på Hugos lindo såg ut med halmtak.",
       "people": [
         "Linnéa Ekstrand"
       ],
+      "places": [
+        "Hugos lindo",
+        "Ladan på Hugos lindo"
+      ]
+    },
+    {
+      "title": "Första besöket på Hugos lindo",
+      "date": {
+        "year": 1990,
+        "circa": false,
+        "text": "sommaren 1990"
+      },
+      "description": "Författaren visade Hugos lindo för sin blivande hustru vid hennes första besök i Nykarleby.",
+      "people": [],
       "places": [
         "Hugos lindo"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Hugos lindo",
+        "Ladan på Hugos lindo"
+      ],
+      "year": 1995
+    }
+  ],
   "contentHash": "9244e8ec10d6a052a7fc2b5c5dcea3b9752fa6d179b061fe6cbf1c3856b4b03e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

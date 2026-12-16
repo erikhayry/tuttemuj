@@ -1,20 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/VB/VB_C/VBCV058S.HTM",
   "title": "Kyrkogatan från seminarieområdet",
-  "summary": "Ett vykort från 1903 med en ovanlig vy över Kyrkogatan, tagen från taket på Residenshuset. Bildtexten nämner också en brand på apoteket i december 1995.",
+  "summary": "Kyrkogatan i ovanligt perspektiv, fotograferad från taket på Residenshuset. Längst till vänster syns apoteket som brann under mystiska omständigheter i december 1995; kortet skickades som julhälsning till Porkala 1903.",
   "topics": [
-    "kyrkogatan",
     "vykort",
-    "brand",
-    "apotek"
+    "gator",
+    "apotek",
+    "bränder"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Olga",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av julhälsningen."
+    }
+  ],
   "places": [
     {
-      "name": "kyrkogatan",
+      "name": "Kyrkogatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Gatan fotograferad från seminarieområdet.",
       "geo": {
         "lat": 63.52292689999999,
         "lng": 22.5276398,
@@ -25,10 +31,10 @@
       }
     },
     {
-      "name": "residenshuset",
+      "name": "Residenshuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Fotografen stod på taket här.",
+      "description": "Fotografen stod på dess tak.",
       "geo": {
         "lat": 63.526066698514065,
         "lng": 22.52407032468966,
@@ -39,10 +45,15 @@
       }
     },
     {
-      "name": "apoteket",
+      "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggnaden längst till vänster på bilden, som brann i december 1995.",
+      "description": "Brann i december 1995.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -53,30 +64,31 @@
       }
     },
     {
-      "name": "övergaards gård",
-      "kind": "farm",
+      "name": "Övergaards gård",
+      "kind": "building",
       "alternateNames": [
         "Sjöskogs gård"
       ],
-      "description": "Flygeln till höger fanns här. Den är sedan länge riven."
+      "description": "Flygeln till höger på bilden, riven sedan länge."
     }
   ],
   "events": [
     {
-      "title": "Apoteket brinner under mystiska omständigheter",
+      "title": "Apoteket brinner",
       "date": {
         "year": 1995,
         "month": 12,
         "circa": false,
         "text": "december 1995"
       },
+      "description": "Apoteket vid Kyrkogatan brinner under mystiska omständigheter.",
       "people": [],
       "places": [
-        "apoteket"
+        "Apoteket"
       ]
     },
     {
-      "title": "Vykort avsänt från Nykarleby",
+      "title": "Vykortet skickas",
       "date": {
         "year": 1903,
         "month": 12,
@@ -84,15 +96,28 @@
         "circa": false,
         "text": "22 december 1903"
       },
-      "people": [],
-      "places": [
-        "kyrkogatan"
-      ]
+      "description": "Olga skickar en julhälsning med vykortet från Nykarleby till Porkala.",
+      "people": [
+        "Olga"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkogatan",
+        "Apoteket",
+        "Övergaards gård"
+      ]
+    }
+  ],
   "contentHash": "ac330ab222a325ad9c1752d8e7bd1a3b059fe35cfc01d2ca06a60c89f9fa1b22",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

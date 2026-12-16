@@ -1,14 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/PK/PK_A/PKA----2.HTM",
-  "title": "Torget och Sollefteågatan i början av 1970-talet",
-  "summary": "Torget och Sollefteågatan i början av 1970-talet med livsmedelsaffären R. Haglund, Häggbloms uraffär och Björks klädaffär, som fortfarande finns kvar.",
+  "title": "Torget och Sollefteågatan",
+  "summary": "Foto från juni 2002 av torget och Sollefteågatan med huset Lövhyddan och dess många affärer. I början av 1970-talet fanns här livsmedel, urmakare, sybehör och Björks klädaffär.",
   "topics": [
+    "handel",
     "torget",
-    "sollefteågatan",
-    "affärer",
-    "1970-talet"
+    "affärer"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "R. Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade livsmedelsaffär i Lövhyddan."
+    },
+    {
+      "name": "Häggblom",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade uraffär i Lövhyddan."
+    },
+    {
+      "name": "Björk",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade klädaffär i Lövhyddan."
+    },
+    {
+      "name": "C. Kronqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ingenjörsbyrå i Lövhyddan."
+    }
+  ],
   "places": [
     {
       "name": "Torget",
@@ -40,6 +64,29 @@
       "name": "Lövhyddan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "livsmedelsaffär"
+        },
+        {
+          "use": "uraffär"
+        },
+        {
+          "use": "klädaffär"
+        },
+        {
+          "use": "sybehörsaffär"
+        },
+        {
+          "use": "ingenjörsbyrå"
+        },
+        {
+          "use": "frisersalong"
+        },
+        {
+          "use": "färgaffär"
+        }
+      ],
       "geo": {
         "lat": 63.52188617564486,
         "lng": 22.52766972629034,
@@ -48,12 +95,75 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kiosken",
+      "kind": "building",
+      "alternateNames": [
+        "Kiosken vid torget"
+      ],
+      "description": "Ersatte Kombikiosken.",
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Fotot tas",
+      "date": {
+        "year": 2002,
+        "month": 6,
+        "circa": false,
+        "text": "Juni 2002"
+      },
+      "description": "Torget och Sollefteågatan i Nykarleby fotograferades.",
+      "people": [],
+      "places": [
+        "Torget",
+        "Sollefteågatan"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "R. Haglund",
+      "place": "Lövhyddan",
+      "relation": "ran"
+    },
+    {
+      "person": "Häggblom",
+      "place": "Lövhyddan",
+      "relation": "ran"
+    },
+    {
+      "person": "Björk",
+      "place": "Lövhyddan",
+      "relation": "ran"
+    },
+    {
+      "person": "C. Kronqvist",
+      "place": "Lövhyddan",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "Sollefteågatan",
+        "Lövhyddan"
+      ],
+      "year": 2002
+    }
+  ],
   "contentHash": "93137e58f1b3324712c0728ec48799b0b029fd25fa7053c8462f8e95ca7d8bd9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

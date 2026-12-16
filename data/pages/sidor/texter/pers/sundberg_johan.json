@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sundberg_johan.htm",
   "title": "Minnesruna över Johan Sundberg",
-  "summary": "Minnesord över seminarievaktmästaren Johan Sundberg, 86 år, som tjänstgjorde under Zacharias Schalins direktorat och var älskad av seminariefolk och Schalins familj.",
+  "summary": "Minnesruna från 1949 över Johan Sundberg, seminarievaktmästare under direktor Zachris Schalins tid och en nära vän till familjen Schalin. På äldre dagar odlade han sin parcell på Smedsbacka och sökte sig till stugan vid Bådan. Ett stereofoto från omkring 1902 visar familjen Schalin med kusken Jakob Sundberg.",
   "topics": [
-    "minnesruna",
     "seminariet",
-    "vaktmästare"
+    "vaktmästare",
+    "skärgård",
+    "minnesruna"
   ],
   "people": [
     {
@@ -14,14 +15,62 @@
         "Janne Sundberg"
       ],
       "roles": [
-        "seminarievaktmästare"
+        "seminarievaktmästare",
+        "jordbrukare",
+        "mästerskytt"
       ]
     },
     {
-      "name": "Zacharias Schalin",
-      "alternateNames": [],
+      "name": "Zachris Schalin",
+      "alternateNames": [
+        "Z. Schalin"
+      ],
       "roles": [
         "seminariedirektor"
+      ]
+    },
+    {
+      "name": "Alma Helena Schalin",
+      "alternateNames": [
+        "Alma Helena Montin"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Sofi Schalin",
+      "alternateNames": [
+        "Sofi Topelius"
+      ],
+      "roles": [],
+      "description": "Farmor, gift med prästen Lars Schalin, på besök från Larsmo."
+    },
+    {
+      "name": "Jakob Sundberg",
+      "alternateNames": [],
+      "roles": [
+        "kusk"
+      ]
+    },
+    {
+      "name": "Olav Schalin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Sigmund Schalin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mirjam Schalin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Johannes Schalin",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
       ]
     }
   ],
@@ -30,7 +79,12 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -40,12 +94,87 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Smedsbacka",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bådan",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Strand med stuga.",
+      "geo": {
+        "lat": 63.6321026,
+        "lng": 22.37423,
+        "match": "name",
+        "gazetteerName": "bådan",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Farmor Schalin på besök",
+      "date": {
+        "year": 1902,
+        "circa": true,
+        "text": "omkring 1902"
+      },
+      "description": "Den 90-åriga Sofi Schalin kom på besök från Larsmo till seminariedirektor Zachris Schalins familj i Nykarleby, körd av kusken Jakob Sundberg.",
+      "people": [
+        "Sofi Schalin",
+        "Zachris Schalin",
+        "Jakob Sundberg"
+      ],
+      "places": []
+    },
+    {
+      "title": "Johan Sundberg begravs",
+      "date": {
+        "year": 1949,
+        "circa": false,
+        "text": "1949"
+      },
+      "description": "Förre seminarievaktmästaren Johan Sundberg avled 86 år gammal och jordfästes i Nykarleby kyrka.",
+      "people": [
+        "Johan Sundberg"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Johan Sundberg",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Johan Sundberg",
+      "place": "Smedsbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Zachris Schalin",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "e63c211514143e259a4c5e56f9afd3c470f695b683f46cb09191cce30f5d4792",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

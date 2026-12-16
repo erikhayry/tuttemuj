@@ -1,33 +1,36 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/tullstra.htm",
   "title": "Seminarie- och Tullstranden",
-  "summary": "Ett fotografi från seminariestranden mot Tullstranden, med museet och köttkontrollen. Sidan länkar till Einar Hedströms text om Tullstranden.",
+  "summary": "Utsikt från seminariestranden över älven mot Tullstranden, med Nykarleby museum till höger och det gamla Kronomagasinet bredvid. Huset vid stranden är sedan länge rivet; fotot kommer från Hugo Liljeström.",
   "topics": [
-    "tullstranden",
-    "seminariet",
-    "museet",
-    "köttkontrollen"
+    "älven",
+    "strand",
+    "museum"
   ],
   "people": [
     {
-      "name": "Einar Hedström",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Har skrivit om Tullstranden."
-    },
-    {
       "name": "Hugo Liljeström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll fotot."
+      "roles": []
+    },
+    {
+      "name": "Einar Hedström",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
     }
   ],
   "places": [
     {
-      "name": "tullstranden",
-      "kind": "other",
+      "name": "Seminariestranden",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Tullstranden",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Fotografiet är taget mot Tullstranden.",
       "geo": {
         "lat": 63.5278562,
         "lng": 22.5319114,
@@ -38,10 +41,9 @@
       }
     },
     {
-      "name": "nykarleby museum",
+      "name": "Nykarleby museum",
       "kind": "building",
       "alternateNames": [],
-      "description": "Till höger på andra sidan älven.",
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -52,22 +54,37 @@
       }
     },
     {
-      "name": "köttkontrollen",
+      "name": "Kronomagasinet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Till vänster om museet."
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
     },
     {
-      "name": "kronomagasinet",
+      "name": "Köttkontrollen",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Det gamla magasinet."
+      "alternateNames": []
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Tullstranden",
+        "Nykarleby museum",
+        "Kronomagasinet"
+      ]
+    }
+  ],
   "contentHash": "a334b332175a21b4f31f1e71242a76c0c7fe4e5a636f0c72d3d6a7f8f1492355",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

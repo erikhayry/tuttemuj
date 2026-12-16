@@ -1,25 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/schalizu.htm",
   "title": "Zacharias Schalin 1854–1938 i Uppslagsverket Finland",
-  "summary": "Uppslagsverksartikel om skolmannen Zacharias Schalin, direktor för Nykarleby seminarium 1886–1904 och författare till barnböcker i Topelius anda. Sidan har många länkar till bilder och texter om familjen Schalin.",
+  "summary": "Zacharias Schalin, systerson till Topelius, var direktor för Nykarleby seminarium 1886–1904 och skrev dikter, folkskrifter och barnböcker. Sidan visar också ett foto av honom och hustrun Alma från 1904, troligen inne i direktorsbostaden.",
   "topics": [
-    "skolman",
     "seminariet",
-    "släkt",
-    "Topelius",
-    "Uppslagsverket Finland"
+    "skolman",
+    "biografi",
+    "topelius"
   ],
   "people": [
     {
       "name": "Zacharias Schalin",
-      "alternateNames": [],
+      "alternateNames": [
+        "Zachris Schalin"
+      ],
       "birthYear": 1854,
       "deathYear": 1938,
       "roles": [
         "seminariedirektor",
         "skolman",
-        "folkskolinspektor"
-      ]
+        "folkskolinspektor",
+        "författare"
+      ],
+      "description": "Född i Kaskö, död i Åbo; systerson till Zacharias Topelius."
     },
     {
       "name": "Alma Schalin",
@@ -27,7 +30,7 @@
         "Alma Montin"
       ],
       "roles": [],
-      "description": "Gift med Zacharias."
+      "description": "Zacharias Schalins hustru."
     },
     {
       "name": "Teodor Schalin",
@@ -36,30 +39,21 @@
       "description": "Son."
     },
     {
-      "name": "Zacharias Topelius",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Morbror."
-    },
-    {
       "name": "Hilda Olson",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "John Ternstedt",
-      "alternateNames": [],
-      "roles": [
-        "teol.dr"
-      ]
+      "roles": [],
+      "description": "Skrev barndomsminnen på Schalins begäran."
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -71,10 +65,13 @@
       }
     },
     {
-      "name": "Seminariets direktorsbostad",
+      "name": "Direktorsbostaden",
       "kind": "building",
-      "alternateNames": [
-        "direktorsbostaden"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bostad"
+        }
       ],
       "geo": {
         "lat": 63.526066698514065,
@@ -88,36 +85,47 @@
   ],
   "events": [
     {
-      "title": "Zacharias Schalin är direktor för Nykarleby seminarium",
+      "title": "Schalin seminariedirektor",
       "date": {
         "year": 1886,
         "endYear": 1904,
         "circa": false,
-        "text": "1886–1904"
+        "text": "1886—1904"
       },
+      "description": "Zacharias Schalin var direktor för Nykarleby seminarium.",
       "people": [
         "Zacharias Schalin"
       ],
       "places": [
         "Nykarleby seminarium"
       ]
-    },
-    {
-      "title": "Schalin och Alma firar silverbröllop",
-      "date": {
-        "year": 1905,
-        "circa": false
-      },
-      "people": [
-        "Zacharias Schalin",
-        "Alma Schalin"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Zacharias Schalin",
+      "place": "Nykarleby seminarium",
+      "relation": "ran",
+      "startYear": 1886,
+      "endYear": 1904
+    },
+    {
+      "person": "Zacharias Schalin",
+      "place": "Direktorsbostaden",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1904
+    }
+  ],
   "contentHash": "a413161b04aa1801bad238346382e8842759f23a10a6561a315c288eebface04",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

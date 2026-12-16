@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/valkommen11.html",
-  "title": "Välkommen till Nykarleby 2011",
-  "summary": "Välkomstskyltarna vid de södra och norra infarterna till Nykarleby fick nya plastskyltar med stjärnan, uppsatta 3 november 2011. Stativen är äldre. Sidan innehåller också en notis om avståndet till Munsala via Andrasjön.",
+  "title": "Välkommen till Nykarleby 2011!",
+  "summary": "Nya välkomstskyltar med Nykarlebystjärnan sattes upp vid stadens infarter den 3 november 2011, sedan de gamla blåst sönder. Bilderna visar skyltarna vid den södra infarten nära Juthbackabron och vid den norra infarten.",
   "topics": [
-    "välkomstskyltar",
-    "infarter",
-    "nykarlebystjärnan",
-    "2011"
+    "skyltar",
+    "välkomstskylt",
+    "stadens infarter"
   ],
   "people": [
     {
@@ -15,20 +14,69 @@
       "roles": [
         "snickare"
       ],
-      "description": "Gav uppgifterna om skyltarna. F.d. elev som arbetar som snickare i staden."
+      "description": "Gav uppgifterna om de nya skyltarna."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fotograferade och tillhandahöll en bild."
+    },
+    {
+      "name": "Djupsjöbacka",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "juthbackabron",
+      "name": "Juthbackabron",
       "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
       "alternateNames": [],
-      "description": "Den södra infarten till staden ligger strax före bron."
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nya välkomstskyltar sätts upp",
+      "title": "Nya välkomstskyltar",
       "date": {
         "year": 2011,
         "month": 11,
@@ -36,18 +84,32 @@
         "circa": false,
         "text": "3 november 2011"
       },
-      "description": "Skyltarna är av plast och har stjärnan. Stativen är äldre.",
+      "description": "Nya välkomstskyltar med Nykarlebystjärnan sattes upp i de gamla stativen vid infarterna till Nykarleby.",
       "people": [
         "Hasse Blomqvist"
       ],
-      "places": [
-        "juthbackabron"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Juthbackabron"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Vattentornet"
+      ]
+    }
+  ],
   "contentHash": "2feaa0fc17b8d0515045df14c60ff11bd377a7ee60c4a07f56a7a9fde9f764b9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

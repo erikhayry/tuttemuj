@@ -1,36 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_L/LRLRO59S.HTM",
-  "title": "Storbron",
-  "summary": "Storbron med gubben och gumman på långflaken och hunden som springer efter, med klockstapeln, rådhuset och Döbelns hus i bakgrunden. Sidan berättar om formännen Vallo Kling och Erkki Hietanen och om sophämtningen.",
+  "title": "Nykarleby. Stora bron",
+  "summary": "Vykort av Storbron sett österut från Brostugan, med ett par på en långflake och en hund efter. Formännen Vallo Kling och Erkki Hietanen tömde ännu på 1970-talet stadens utedass med häst och kärra och plöjde potatisland.",
   "topics": [
-    "storbron",
+    "vykort",
+    "bro",
+    "järnväg",
     "formän",
-    "sophämtning",
-    "klockstapeln"
+    "sophämtning"
   ],
   "people": [
     {
-      "name": "Valfrid Vallo Kling",
-      "alternateNames": [],
-      "roles": [
-        "förman"
+      "name": "Valfrid Kling",
+      "alternateNames": [
+        "Vallo"
       ],
-      "description": "Förman verksam på sjuttiotalet och kanske ända in på åttiotalet."
+      "roles": [
+        "forman"
+      ]
     },
     {
       "name": "Erkki Hietanen",
       "alternateNames": [],
       "roles": [
-        "förman"
-      ],
-      "description": "Förman verksam på sjuttiotalet och kanske ända in på åttiotalet."
+        "forman"
+      ]
     }
   ],
   "places": [
     {
       "name": "Storbron",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Stora bron"
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -42,7 +45,7 @@
     },
     {
       "name": "Klockstapeln",
-      "kind": "landmark",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5228438,
@@ -106,15 +109,71 @@
       }
     },
     {
-      "name": "Råskgraven",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Råskgräven",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Platsen dit hushållsavfallet forslades."
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Erkki och hästen på Kyrkogatan",
+      "date": {
+        "year": 2002,
+        "circa": false,
+        "text": "Sommaren 2002"
+      },
+      "description": "Sommaren 2002 sågs formannen Erkki Hietanen och hans häst ännu i farten på Kyrkogatan i Nykarleby.",
+      "people": [
+        "Erkki Hietanen"
+      ],
+      "places": [
+        "Kyrkogatan"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Innan stadens sophämtning fanns kommer formannen Vallo med häst och kärra för att tömma utedassen, och om våren plöjer han och Erkki potatislanden. Ännu 2002 ses Erkki och hästen på Kyrkogatan.",
+    "reason": "Två färgstarka formän och deras häst ger en varm vardagsskildring av en försvunnen stad.",
+    "characters": [
+      "Valfrid Kling",
+      "Erkki Hietanen"
+    ],
+    "places": [
+      "Kyrkogatan",
+      "Råskgräven"
+    ]
+  },
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Klockstapeln",
+        "Rådhuset",
+        "Döbelns hus",
+        "Heikelska gården"
+      ]
+    }
+  ],
   "contentHash": "fde36aca841eb6c4cdd8efc9365ad39dfc825b13006f92310f753e0cdb083405",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

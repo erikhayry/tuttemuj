@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/paskhaxor50t.html",
   "title": "Påskhäxor och -brasor",
-  "summary": "Foton av påskhäxor från 1950-talet och minnen av barnens påskbrasa vid Storstein bakom Lahtinens hus på Skeppsgatan. Sidan namnger flickorna på bilden och har bilder från Bankgatan–Karleborgsgatan 1957.",
+  "summary": "Foton visar utklädda påskhäxor från Källbacken, bland annat 1957 vid korsningen Bankgatan–Karleborgsgatan. Sven Bertlin minns hur barnen byggde en flera meter hög påskbrasa vid Storstein bakom Lahtinens hus och var rädda att gängen från stan skulle tända den i förväg.",
   "topics": [
     "påsk",
     "påskbrasa",
-    "fotografi",
-    "1950-talet",
-    "Källbacken"
+    "barndom",
+    "traditioner"
   ],
   "people": [
     {
@@ -69,22 +68,56 @@
     {
       "name": "Sven Bertlin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Berättade om påskbrasan på Källbacken."
     },
     {
       "name": "Gunnar Rönn",
       "alternateNames": [],
       "roles": [
         "hästkarl"
+      ],
+      "description": "Hjälpte barnen bygga påskbrasan."
+    },
+    {
+      "name": "Erik Ahlström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Lastbilen i bakgrunden kan vara hans Bedford."
+    },
+    {
+      "name": "Einar Sund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Holger Haglund",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
       ]
     }
   ],
   "places": [
     {
+      "name": "Lahtinens hus",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Skeppsgatan",
+      "description": "Bakom huset byggdes påskbrasan.",
+      "geo": {
+        "lat": 63.5230506,
+        "lng": 22.5392948,
+        "match": "address",
+        "gazetteerName": "skeppsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Skeppsgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Lahtinens hus, bakom vilket påskbrasan gjordes.",
       "geo": {
         "lat": 63.5230506,
         "lng": 22.5392948,
@@ -93,6 +126,12 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Storstein",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Sten bakom Lahtinens där Källbackenbarnen byggde påskbrasa."
     },
     {
       "name": "Källbacken",
@@ -106,12 +145,6 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Storstein",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Platsen för barnens påskbrasa bakom Lahtinens."
     },
     {
       "name": "Bankgatan",
@@ -138,15 +171,43 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Karlssons gård",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Einar Sunds gård",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "description": "Den konkurrerande påskbrasan stod på älven.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Påskhäxor vid korsningen Bankgatan–Karleborgsgatan",
+      "title": "Påskhäxor på Bankgatan",
       "date": {
         "year": 1957,
-        "circa": false
+        "circa": false,
+        "text": "1957"
       },
+      "description": "Flickor från Källbacken fotograferades utklädda till påskhäxor vid korsningen Bankgatan–Karleborgsgatan i Nykarleby.",
       "people": [],
       "places": [
         "Bankgatan",
@@ -156,19 +217,50 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Ungarna på Källbacken bygger en flera meter hög påskbrasa med hjälp av hästkarlen Gunnar Rönn, men oroar sig för att konkurrerande gäng ska bränna ner den på förhand.",
-    "reason": "Barnens rivalitet kring påskbrasan ger en lekfull och spännande berättelse.",
+    "pitch": "Barnen på Källbacken bygger med hästkarlens hjälp en påskbrasa så hög att de behöver stege, och vaktar den nervöst mot stadsgängen som kan smyga dit och tända den i förväg.",
+    "reason": "Barnens kapplöpning och rädslan för ”lönnbrand” ger spänning och värme.",
     "characters": [
       "Sven Bertlin",
       "Gunnar Rönn"
     ],
     "places": [
-      "Källbacken",
-      "Storstein"
+      "Storstein",
+      "Källbacken"
     ]
   },
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Einar Sund",
+      "place": "Einar Sunds gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lahtinens hus"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Bankgatan",
+        "Karleborgsgatan",
+        "Karlssons gård"
+      ],
+      "year": 1957
+    },
+    {
+      "image": 3,
+      "places": [
+        "Einar Sunds gård"
+      ]
+    }
+  ],
   "contentHash": "fa4e7ccb538807df8379551d31701dd836dfc9ab6b0f18ecdd8d8daa694ef19e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

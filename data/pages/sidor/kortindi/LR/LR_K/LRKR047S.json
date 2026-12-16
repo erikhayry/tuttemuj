@@ -1,44 +1,51 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_K/LRKR047S.HTM",
-  "title": "Brunnsholmarna",
-  "summary": "Brunnsholmarna med en servitris, Engs uthus på älvstranden och stadens första kraftverk som startades 1903 av J. W. Nessler i stadskvarnen. På holmen fanns också en kägelbana.",
+  "title": "Nykarleby Brunnsholm",
+  "summary": "Ovanligt vykort från Brunnsholmen med en servitris, vackra trädgårdsmöbler och Engs uthus på älvstranden. Värdshuset kan ha haft el, eftersom J. W. Nessler startade stadens första kraftverk i stadskvarnen intill 1903.",
   "topics": [
-    "brunnsholmarna",
-    "kraftverket",
-    "stadskvarnen",
-    "servitris"
+    "vykort",
+    "värdshus",
+    "elektricitet",
+    "nöjen"
   ],
   "people": [
     {
       "name": "J. W. Nessler",
       "alternateNames": [],
-      "roles": [],
-      "description": "Startade stadens första kraftverk 1903."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Brunnsholmarna",
+      "name": "Brunnsholmen",
       "kind": "island",
-      "alternateNames": [],
+      "alternateNames": [
+        "Brunnsholmarna",
+        "Brunnsholm"
+      ],
       "geo": {
-        "lat": 63.5181215,
-        "lng": 22.5215525,
+        "lat": 63.51789660647075,
+        "lng": 22.521220181493575,
         "match": "name",
-        "gazetteerName": "brunnsholmarna",
+        "gazetteerName": "brunnsholmen",
         "gazetteerKind": "island",
         "source": "manual"
       }
     },
     {
-      "name": "Stadskvarnen",
+      "name": "Värdshuset på Brunnsholmen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
       "geo": {
-        "lat": 63.5209475,
-        "lng": 22.5250358,
+        "lat": 63.51849194746259,
+        "lng": 22.521803964142805,
         "match": "name",
-        "gazetteerName": "stadskvarnen",
+        "gazetteerName": "värdshuset på brunnsholmarna",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -49,21 +56,47 @@
       "alternateNames": []
     },
     {
-      "name": "Kägelbanan",
+      "name": "Stadskvarnen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        },
+        {
+          "use": "kraftverk",
+          "startYear": 1903
+        }
+      ],
+      "geo": {
+        "lat": 63.5209475,
+        "lng": 22.5250358,
+        "match": "name",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kägelbanan på Brunnsholmen",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Kägelbana på holmen."
+      "uses": [
+        {
+          "use": "kägelbana"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Stadens första kraftverk startar",
+      "title": "Stadens första kraftverk",
       "date": {
         "year": 1903,
         "circa": false,
         "text": "1903"
       },
-      "description": "J. W. Nessler startar stadens första kraftverk i stadskvarnen.",
+      "description": "J. W. Nessler startade Nykarlebys första kraftverk i stadskvarnen intill Brunnsholmen 1903.",
       "people": [
         "J. W. Nessler"
       ],
@@ -73,8 +106,27 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "J. W. Nessler",
+      "place": "Stadskvarnen",
+      "relation": "ran",
+      "startYear": 1903
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brunnsholmen",
+        "Värdshuset på Brunnsholmen",
+        "Engs uthus"
+      ]
+    }
+  ],
   "contentHash": "4da7dfb6dd2ca80e8ea5facd1814917f8f29c15c0199d37fbc6573839a3f702b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

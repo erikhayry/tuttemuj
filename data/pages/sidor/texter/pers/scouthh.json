@@ -1,18 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/scouthh.htm",
   "title": "Scouter ur Holger Haglunds samlingar",
-  "summary": "Scoutbilder från läger 1929, scoutflickor på 1930-talet och ett läger vid Krokösund omkring 1965, med Stig Haglunds minnen. Sidan citerar också en naturinventering som beskriver Krokösund som utflyktsmål.",
+  "summary": "Scoutbilder ur Holger Haglunds samlingar visar ett scoutläger 1929, scoutflickor på 1930-talet och ett läger vid Krokö sund i Vexala omkring 1965. Stig Haglund minns tältande, vakter och nattmanövrar där de äldre skrämde de yngre med smugglare på sjön.",
   "topics": [
-    "scouter",
-    "fotografi",
-    "Krokösund",
-    "scoutläger"
+    "scouting",
+    "läger",
+    "fotografi"
   ],
   "people": [
     {
       "name": "Holger Haglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Bilderna kommer ur hans samlingar; syns på lägret 1929."
     },
     {
       "name": "Lennart Blomström",
@@ -32,32 +32,69 @@
     {
       "name": "Stig Haglund",
       "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om scoutlägret omkring 1965."
+    },
+    {
+      "name": "Harry Björk",
+      "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Elisabet",
+      "name": "Tapio Westerlund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Harry Riissanen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Elisabet Sund",
       "alternateNames": [],
       "roles": [],
-      "description": "Skickade bilderna 2010."
+      "description": "Skickade bilderna."
     }
   ],
   "places": [
     {
-      "name": "Krokösund",
-      "kind": "landmark",
+      "name": "Krokö sund",
+      "kind": "waterbody",
       "alternateNames": [
-        "Krokö sund"
+        "Krokösund"
       ],
-      "description": "Klippstrandsområde i Vexala med hällkar; ett utflyktsområde."
+      "description": "Naturskönt klippstrandsområde i Vexala med hällkar; plats för scoutläger och tidigare fiskeplats."
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Fröjsö",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Plats för ett scoutläger."
     }
   ],
   "events": [
     {
-      "title": "Scoutläger",
+      "title": "Scoutläger 1929",
       "date": {
         "year": 1929,
-        "circa": false
+        "circa": false,
+        "text": "Scoutläger 1929"
       },
+      "description": "Scouter från Nykarleby, bland dem Holger Haglund och Lennart Blomström, var på läger.",
       "people": [
         "Holger Haglund",
         "Lennart Blomström"
@@ -65,23 +102,74 @@
       "places": []
     },
     {
-      "title": "Scoutläger vid Krokösund",
+      "title": "Scoutläger vid Krokö sund",
       "date": {
         "year": 1965,
         "circa": true,
         "text": "cirka 1965"
       },
+      "description": "Scouter höll läger vid Krokö sund i Vexala med tältning, vakter och nattmanövrar.",
       "people": [
-        "Stig Haglund"
+        "Stig Haglund",
+        "Harry Björk",
+        "Tapio Westerlund",
+        "Harry Riissanen"
       ],
       "places": [
-        "Krokösund"
+        "Krokö sund"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Natt vid Krokö sund: de yngsta scouterna sitter vakt medan de äldre viskar att det är smugglare ute på sjön. En av pojkarna längtar bara hem.",
+    "reason": "Lägerliv med nattlig skräck och hemlängtan ger en enkel, igenkännbar berättelse.",
+    "characters": [
+      "Stig Haglund",
+      "Harry Riissanen"
+    ],
+    "places": [
+      "Krokö sund"
+    ]
+  },
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 2,
+      "places": [],
+      "year": 1929
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 1929
+    },
+    {
+      "image": 4,
+      "places": [],
+      "year": 1929
+    },
+    {
+      "image": 5,
+      "places": [],
+      "year": 1929
+    },
+    {
+      "image": 9,
+      "places": [
+        "Krokö sund"
+      ]
+    },
+    {
+      "image": 10,
+      "places": [
+        "Krokö sund"
+      ]
+    }
+  ],
   "contentHash": "324cfb2df473c8ddd4c2419528b6c3a0e8d6adef0a48dbb9150741a9df7ee910",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

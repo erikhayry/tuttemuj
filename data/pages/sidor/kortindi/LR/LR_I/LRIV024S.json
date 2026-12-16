@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_I/LRIV024S.HTM",
   "title": "Korsningen Norra Torggatan–Rådhusboulevarden",
-  "summary": "Korsningen Norra Torggatan–Rådhusboulevarden med P. A. Lybecks gård, byggd 1861 och använd som bank sedan 1898, och J. W. Lundqvists hus, där Wiks Hotell verkade. Huset revs 1966 för att ge plats för Grönhuset.",
+  "summary": "Vykort från torget mot nordost med handlande P. A. Lybecks gård från 1861, bankhus sedan 1898, och J. W. Lundqvists hus från 1860-talet. I Lundqvists hus fanns Wiks hotell från 1920 tills huset revs 1966.",
   "topics": [
-    "norra torggatan",
-    "rådhusboulevarden",
-    "banklokal",
-    "grönhuset"
+    "vykort",
+    "bank",
+    "hotell",
+    "rivning"
   ],
   "people": [
     {
@@ -14,47 +14,40 @@
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Byggde gården 1861."
+      ]
     },
     {
       "name": "J. W. Lundqvist",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Ägde huset från 1860-talet."
+      ]
     }
   ],
   "places": [
     {
       "name": "P. A. Lybecks gård",
       "kind": "building",
-      "alternateNames": [
-        "Lybecks gård"
-      ],
-      "address": "Norra Torggatan",
-      "geo": {
-        "lat": 63.52270006915547,
-        "lng": 22.530149332227236,
-        "match": "address",
-        "gazetteerName": "norra torggatan",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
+      "alternateNames": [],
+      "description": "Byggd 1861; har i dag träpanel som fasad.",
+      "uses": [
+        {
+          "use": "bank",
+          "startYear": 1898
+        }
+      ]
     },
     {
-      "name": "Wiks Hotell",
+      "name": "J. W. Lundqvists gård",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5227237,
-        "lng": 22.5318378,
-        "match": "name",
-        "gazetteerName": "wiks hotell",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Från 1860-talet; revs 1966 för Grönhuset.",
+      "uses": [
+        {
+          "use": "hotell",
+          "startYear": 1920
+        }
+      ]
     },
     {
       "name": "Grönhuset",
@@ -66,6 +59,32 @@
         "match": "name",
         "gazetteerName": "gröna huset",
         "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra Torggatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52270006915547,
+        "lng": 22.530149332227236,
+        "match": "name",
+        "gazetteerName": "norra torggatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rådhusboulevarden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52565330483864,
+        "lng": 22.532197318659374,
+        "match": "name",
+        "gazetteerName": "rådhusboulevarden",
+        "gazetteerKind": "street",
         "source": "manual"
       }
     },
@@ -85,13 +104,13 @@
   ],
   "events": [
     {
-      "title": "P. A. Lybecks gård byggd",
+      "title": "Lybecks gård byggs",
       "date": {
         "year": 1861,
         "circa": false,
-        "text": "1861"
+        "text": "år 1861"
       },
-      "description": "P. A. Lybecks gård byggs.",
+      "description": "Handlande P. A. Lybecks gård vid Norra Torggatan i Nykarleby byggdes 1861.",
       "people": [
         "P. A. Lybeck"
       ],
@@ -100,22 +119,71 @@
       ]
     },
     {
-      "title": "Huset revs för Grönhuset",
+      "title": "Wasa Aktiebank köper huset",
+      "date": {
+        "year": 1898,
+        "circa": false,
+        "text": "1898"
+      },
+      "description": "Wasa Aktiebank köpte P. A. Lybecks gård i Nykarleby 1898, och huset har sedan dess använts som banklokal.",
+      "people": [],
+      "places": [
+        "P. A. Lybecks gård"
+      ]
+    },
+    {
+      "title": "Wiks hotell öppnar",
+      "date": {
+        "year": 1920,
+        "circa": false,
+        "text": "från 1920 till mitten av 1940-talet"
+      },
+      "description": "Wiks hotell fanns i J. W. Lundqvists hus vid torget i Nykarleby från 1920 till mitten av 1940-talet.",
+      "people": [],
+      "places": [
+        "J. W. Lundqvists gård"
+      ]
+    },
+    {
+      "title": "Lundqvists hus rivs",
       "date": {
         "year": 1966,
         "circa": false,
-        "text": "1966"
+        "text": "År 1966"
       },
-      "description": "Handlande J. W. Lundqvists hus revs för att ge plats för Grönhuset.",
+      "description": "J. W. Lundqvists hus vid torget i Nykarleby revs 1966 för att ge plats åt Grönhuset.",
       "people": [],
       "places": [
+        "J. W. Lundqvists gård",
         "Grönhuset"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "P. A. Lybeck",
+      "place": "P. A. Lybecks gård",
+      "relation": "owned"
+    },
+    {
+      "person": "J. W. Lundqvist",
+      "place": "J. W. Lundqvists gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "P. A. Lybecks gård",
+        "J. W. Lundqvists gård"
+      ]
+    }
+  ],
   "contentHash": "556f7de13435523e3ad8958bc8b0b14c490b5dfeb057da2163d2b4bfc7a2bace",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

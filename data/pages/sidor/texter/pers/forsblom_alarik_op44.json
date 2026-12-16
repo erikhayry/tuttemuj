@@ -1,76 +1,107 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/forsblom_alarik_op44.html",
-  "title": "Prosten Forsblom 60 år 1944",
-  "summary": "Hyllning i Österbottniska Posten till kyrkoherden Johan Alarik Forsblom när han fyllde sextio år 1944. Texten beskriver hans kyrkliga bana och hans engagemang för sårbara grupper i församlingen.",
+  "title": "Prosten Forsblom 60 år i Österbottniska Posten 1944",
+  "summary": "Kyrkoherden i Nykarleby, prosten Johan Alarik Forsblom, fyllde 60 år i juli 1944. Han kom till Nykarleby 1939, besökte gärna församlingens byar och arbetade särskilt för krigsänkor och stupades anhöriga.",
   "topics": [
-    "kyrkan",
+    "kyrka",
     "präst",
-    "jubileum",
-    "1940-tal"
+    "bemärkelsedag",
+    "kriget"
   ],
   "people": [
     {
       "name": "Johan Alarik Forsblom",
       "alternateNames": [
-        "Alarik Forsblom",
         "Prosten Forsblom"
       ],
       "birthYear": 1884,
       "roles": [
-        "präst",
+        "prost",
         "kyrkoherde",
         "religionslärare"
-      ],
-      "description": "Född i Borgå 1884. Student 1903. Prästvigd 1908. Kyrkoherde i Nykarleby stads- och landsförsamling från 1 maj 1939."
+      ]
+    },
+    {
+      "name": "von Bonsdorff",
+      "alternateNames": [],
+      "roles": [
+        "biskop"
+      ]
+    },
+    {
+      "name": "Irmelin Sandman-Lilius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Barnbarn till Forsblom."
     }
   ],
   "places": [
     {
-      "name": "Nedervetil",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
       "name": "Prostgården",
       "kind": "building",
       "alternateNames": [],
-      "description": "Prostgården på kullen söder om staden, där Forsblom bodde."
+      "description": "På kullen söder om staden.",
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Blir kyrkoherde i Nedervetil",
+      "title": "Prästvigning",
       "date": {
-        "year": 1919,
-        "circa": false
+        "year": 1908,
+        "circa": false,
+        "text": "1908"
       },
-      "people": [
-        "Johan Alarik Forsblom"
-      ],
-      "places": [
-        "Nedervetil"
-      ]
-    },
-    {
-      "title": "Blir kyrkoherde i Tammerfors svenska församling",
-      "date": {
-        "year": 1927,
-        "circa": false
-      },
+      "description": "Johan Alarik Forsblom prästvigdes.",
       "people": [
         "Johan Alarik Forsblom"
       ],
       "places": []
     },
     {
-      "title": "Tillträder som kyrkoherde i Nykarleby",
+      "title": "Kyrkoherde i Nykarleby",
       "date": {
         "year": 1939,
         "month": 5,
         "day": 1,
         "circa": false,
-        "text": "1 maj 1939"
+        "text": "den 1 maj 1939"
       },
+      "description": "Johan Alarik Forsblom tillträdde som kyrkoherde i Nykarleby stads- och landsförsamling.",
+      "people": [
+        "Johan Alarik Forsblom"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Prosten Forsblom 60 år",
+      "date": {
+        "year": 1944,
+        "month": 7,
+        "day": 9,
+        "circa": false,
+        "text": "söndag den 9 juli"
+      },
+      "description": "Prosten Johan Alarik Forsblom i Nykarleby fyllde 60 år.",
       "people": [
         "Johan Alarik Forsblom"
       ],
@@ -80,8 +111,23 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Johan Alarik Forsblom",
+      "place": "Prostgården",
+      "relation": "lived"
+    },
+    {
+      "person": "Johan Alarik Forsblom",
+      "place": "Nykarleby",
+      "relation": "worked",
+      "startYear": 1939
+    }
+  ],
+  "images": [],
   "contentHash": "eaac6906f5903e37a1362a11685ef53a6f18affa2cee9bc8fbd9f8027dde0610",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

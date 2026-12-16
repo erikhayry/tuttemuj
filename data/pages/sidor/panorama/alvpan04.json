@@ -1,34 +1,52 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/alvpan04.htm",
-  "title": "Panorama från Storbron 7 juli 2004",
-  "summary": "En nattpanorama från Storbron, taget 2004. Sidan visar kyrkan, rådhuset, klockstapeln och en bronsbyst av Joel Rundt.",
+  "title": "Panorama från Storbron den 7 juli 2004",
+  "summary": "Ett panorama från Storbron en sommarnatt i juli 2004, fullt av pekare till stadens historia. Här visas var Holmströms magasin och fattiggubben stod, var smalspåriga järnvägen gick och var von Döbeln försökte ta sig över älven midsommardagen 1808.",
   "topics": [
     "panorama",
-    "storbron",
-    "kyrkan",
-    "rådhuset",
-    "joel rundt"
+    "älven",
+    "1808–09 års krig",
+    "brostugan",
+    "järnväg"
   ],
   "people": [
     {
       "name": "Joel Rundt",
       "alternateNames": [],
       "roles": [],
-      "description": "Bronsbysten i bilden är av honom."
+      "description": "Hedrad med en bronsbyst nära kyrkan."
+    },
+    {
+      "name": "von Döbeln",
+      "alternateNames": [],
+      "roles": [
+        "general"
+      ]
     },
     {
       "name": "Runeberg",
       "alternateNames": [],
-      "roles": [],
-      "description": "Passerade bron en gång."
+      "roles": []
+    },
+    {
+      "name": "Oskar Kronqvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Solveig Sjöskog",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "storbron",
+      "name": "Storbron",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Fotografiet är taget här.",
+      "alternateNames": [
+        "Stora bron",
+        "bron"
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -39,10 +57,30 @@
       }
     },
     {
-      "name": "kyrkan",
+      "name": "Holmströms magasin",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kyrktrappan byggdes 1867.",
+      "description": "Magasin där ett ankare nu står.",
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ],
+      "geo": {
+        "lat": 63.522933815872186,
+        "lng": 22.526108845346094,
+        "match": "name",
+        "gazetteerName": "holmströms magasin",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -53,24 +91,20 @@
       }
     },
     {
-      "name": "rådhuset",
-      "kind": "building",
+      "name": "Kyrktrappan",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Syns på ett vykort från omkring 1905.",
-      "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
-        "match": "name",
-        "gazetteerName": "rådhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Byggd 1867."
     },
     {
-      "name": "klockstapeln",
+      "name": "Fattiggubben",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Klockstapeln",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns i bilden.",
       "geo": {
         "lat": 63.5228438,
         "lng": 22.527364,
@@ -81,12 +115,25 @@
       }
     },
     {
-      "name": "döbelns gård",
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fataljeuret satt på rådhusets norrfasad.",
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Södra tullhuset",
       "kind": "building",
       "alternateNames": [
-        "södra tullhuset"
+        "Döbelns gård"
       ],
-      "description": "Syns i bilden.",
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -95,25 +142,306 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kivinenska gården",
+      "kind": "building",
+      "alternateNames": [
+        "Heikelska gården"
+      ],
+      "geo": {
+        "lat": 63.52168176762176,
+        "lng": 22.525897480773796,
+        "match": "name",
+        "gazetteerName": "heikelska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Herlerska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Grå gård; nedanför den fanns bryggeriet, där ett garveri fanns på 1950-talet.",
+      "geo": {
+        "lat": 63.52093372972557,
+        "lng": 22.525638386685962,
+        "match": "name",
+        "gazetteerName": "herlerska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadskvarnen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
+      "geo": {
+        "lat": 63.5209475,
+        "lng": 22.5250358,
+        "match": "name",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Saarela",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Castréns gårdshus",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Lybeckska villan",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Juthasvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5058416,
+        "lng": 22.5287879,
+        "match": "name",
+        "gazetteerName": "juthasvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Döbelns park",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Parken mellan Juthasvägen och älven, anlagd sommaren 2003; sidan föreslår namnet Döbelns park."
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brostuguberget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Rester av berget och en jättegryta bakom busken.",
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostuguberget",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kärleksstigen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523054163526695,
+        "lng": 22.524079197302466,
+        "match": "name",
+        "gazetteerName": "kärleksstigen",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Den röda gården",
+      "kind": "building",
+      "alternateNames": [
+        "oskar kronqvists röda gård"
+      ],
+      "description": "Röd gård som Oskar Kronqvist byggde där ett äldre hus stått."
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gymnasiet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Grundrenoverades sommaren 2004.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Kraftverksdammen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Dammen från 1984 och kraftverket från 1926.",
+      "geo": {
+        "lat": 63.5255386,
+        "lng": 22.5281527,
+        "match": "name",
+        "gazetteerName": "kraftverksdammen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [
+        "kraftverket"
+      ],
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1926
+        }
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Fotografiet tas",
+      "title": "Kyrktrappan byggs",
+      "date": {
+        "year": 1867,
+        "circa": false,
+        "text": "Kyrktrappan byggdes 1867"
+      },
+      "description": "Trappan vid Nykarleby kyrka byggdes.",
+      "people": [],
+      "places": [
+        "Kyrktrappan"
+      ]
+    },
+    {
+      "title": "Von Döbeln försöker korsa älven",
+      "date": {
+        "year": 1808,
+        "circa": false,
+        "text": "midsommardagen 1808"
+      },
+      "description": "General von Döbeln försökte ta sig över älven vid Storbron i Nykarleby på midsommardagen.",
+      "people": [
+        "von Döbeln"
+      ],
+      "places": [
+        "Döbelns park",
+        "Nykarleby älv"
+      ]
+    },
+    {
+      "title": "Parken vid Juthasvägen anläggs",
+      "date": {
+        "year": 2003,
+        "circa": false,
+        "text": "anlades sommaren 2003"
+      },
+      "description": "En park mellan Juthasvägen och älven anlades.",
+      "people": [],
+      "places": [
+        "Döbelns park"
+      ]
+    },
+    {
+      "title": "Gymnasiet renoveras",
       "date": {
         "year": 2004,
-        "month": 7,
-        "day": 7,
         "circa": false,
-        "text": "7 juli 2004"
+        "text": "sommaren 2004"
       },
+      "description": "Gymnasiet i Nykarleby grundrenoverades.",
       "people": [],
-      "places": []
+      "places": [
+        "Gymnasiet"
+      ]
+    },
+    {
+      "title": "Kraftverket byggs",
+      "date": {
+        "year": 1926,
+        "circa": false,
+        "text": "kraftverket från 1926"
+      },
+      "description": "Kraftverket vid Nykarleby älv kom till.",
+      "people": [],
+      "places": [
+        "Nykarleby kraftverk"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Oskar Kronqvist",
+      "place": "Den röda gården",
+      "relation": "built"
+    }
+  ],
+  "images": [],
   "contentHash": "01b888d8c341560fd2f81122958f8ec5b703c710c7f48fc5fe27f34a20482f32",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/kraftp05.htm",
   "title": "Panorama från kraftverkspiren 6 juli 2005",
-  "summary": "En panorama från kraftverkspiren, taget 2005. Sidan beskriver platsen, Färgargrundet och Kuddnäs.",
+  "summary": "Ett panorama från landtungan vid kraftverket en julikväll 2005, med älvstranden från Kuddnäs till seminariet. Texten pekar ut Thulins garveri, Adventkapellet, Lybeckska gården där Topelius skrev Tack för morgonljus och var Nybron och Nybroviken fanns.",
   "topics": [
     "panorama",
-    "kraftverkspiren",
-    "kuddnäs",
-    "2005"
+    "älven",
+    "kraftverk",
+    "topelius",
+    "stadsbild"
   ],
   "people": [
     {
@@ -14,22 +15,55 @@
       "alternateNames": [],
       "roles": [
         "länsman"
-      ],
-      "description": "Byggde huset med pulpettak."
+      ]
+    },
+    {
+      "name": "R. R. Eklund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har en byst vid älvstranden."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": [
+        "diktare"
+      ]
+    },
+    {
+      "name": "Holger Haglund",
+      "alternateNames": [],
+      "roles": [
+        "bagarmästare"
+      ]
+    },
+    {
+      "name": "Mauritz Siegfrid",
+      "alternateNames": [],
+      "roles": [
+        "målarmästare"
+      ]
+    },
+    {
+      "name": "Sven Almqvist",
+      "alternateNames": [],
+      "roles": [
+        "stadsläkare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "kraftverkspiren",
-      "kind": "other",
+      "name": "Kraftverkspiren",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Landtunga som fotografiet är taget från."
+      "description": "Landtunga av sten och jord vid kraftverket."
     },
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kuddnäs",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Lusthuset syns.",
+      "description": "Bara lusthuset syns från piren.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -40,10 +74,9 @@
       }
     },
     {
-      "name": "tullstranden",
-      "kind": "other",
+      "name": "Tullstranden",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Thulins garveri låg här.",
       "geo": {
         "lat": 63.5278562,
         "lng": 22.5319114,
@@ -54,29 +87,335 @@
       }
     },
     {
-      "name": "färgargrundet",
-      "kind": "other",
+      "name": "Thulins garveri",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Blir större för varje år."
+      "description": "Garveri på Tullstranden.",
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ]
+    },
+    {
+      "name": "Färgargrundet",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Var 1984 bara en trädlös sandbank och växer för varje år."
+    },
+    {
+      "name": "Ohls hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hus med pulpettak byggt av länsman Erik Ohls."
+    },
+    {
+      "name": "Adventkapellet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Det gamla Adventkapellet ovanför Backlunds stranden.",
+      "uses": [
+        {
+          "use": "kapell"
+        }
+      ]
+    },
+    {
+      "name": "Backlunds stranden",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Stadsbäcken",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Topeliusparken",
+      "kind": "landmark",
+      "alternateNames": [
+        "Topeliparken"
+      ],
+      "description": "Här finns Zacharias Topelius byst.",
+      "geo": {
+        "lat": 63.5251781,
+        "lng": 22.5308346,
+        "match": "name",
+        "gazetteerName": "topeliusparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Grundfeldtska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5245713,
+        "lng": 22.5321666,
+        "match": "name",
+        "gazetteerName": "grundfeldtska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Haglunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "F.d. bagarmästare Holger Haglunds gård."
+    },
+    {
+      "name": "Bad- och tvättinrättningen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Från 1950, väckte mycket kritik.",
+      "uses": [
+        {
+          "use": "badinrättning",
+          "startYear": 1950
+        },
+        {
+          "use": "tvättinrättning",
+          "startYear": 1950
+        }
+      ]
+    },
+    {
+      "name": "Siegfrids gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Målarmästare Mauritz Siegfrids gård, byggd av stadsläkaren Sven Almqvist."
+    },
+    {
+      "name": "Lybeckska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I gårdens frontkammare diktade Topelius Tack för morgonljus.",
+      "geo": {
+        "lat": 63.524822180066515,
+        "lng": 22.529184560208723,
+        "match": "name",
+        "gazetteerName": "lybeckska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [
+        "kraftverket"
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nybroviken",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Är nu land.",
+      "geo": {
+        "lat": 63.5263362,
+        "lng": 22.5293878,
+        "match": "name",
+        "gazetteerName": "nybroviken",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nybron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51643660255903,
+        "lng": 22.526813782591933,
+        "match": "name",
+        "gazetteerName": "nybron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bildningskansliet",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [
+        "Normalskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kristliga folkhögskolans elevinternat",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Färdigt 1944.",
+      "uses": [
+        {
+          "use": "internat",
+          "startYear": 1944
+        }
+      ]
+    },
+    {
+      "name": "Högbacka",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5329078,
+        "lng": 22.5301899,
+        "match": "name",
+        "gazetteerName": "högbacka hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lomon",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Backe på Högbackasidan, populär skidbacke ännu på 1970-talet.",
+      "uses": [
+        {
+          "use": "skidbacke"
+        }
+      ]
+    },
+    {
+      "name": "Ragnöforsen",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Fors som utplånats."
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Fotografiet tas",
+      "title": "Kraftverket börjar byggas",
       "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 6,
+        "year": 1925,
         "circa": false,
-        "text": "6 juli 2005"
+        "text": "Kraftverket började byggas sommaren 1925"
       },
+      "description": "Bygget av kraftverket vid älven i Nykarleby började.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby kraftverk"
+      ]
+    },
+    {
+      "title": "Nya kraftverket och dammen börjar byggas",
+      "date": {
+        "year": 1984,
+        "circa": false,
+        "text": "började byggas 1984"
+      },
+      "description": "Det nya kraftverket och dammen i Nykarleby började byggas.",
+      "people": [],
+      "places": [
+        "Nykarleby kraftverk",
+        "Kraftverkspiren"
+      ]
+    },
+    {
+      "title": "Kristliga folkhögskolans internat blir färdigt",
+      "date": {
+        "year": 1944,
+        "circa": false,
+        "text": "stod färdigt 1944"
+      },
+      "description": "Kristliga folkhögskolans elevinternat vid älven i Nykarleby stod färdigt.",
+      "people": [],
+      "places": [
+        "Kristliga folkhögskolans elevinternat"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Erik Ohls",
+      "place": "Ohls hus",
+      "relation": "built"
+    },
+    {
+      "person": "Holger Haglund",
+      "place": "Haglunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Mauritz Siegfrid",
+      "place": "Siegfrids gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Sven Almqvist",
+      "place": "Siegfrids gård",
+      "relation": "built"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kraftverkspiren"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "8def1695e8b92434c37e0df0f7b873b85153fb2b3c78e8587220328a284f64cd",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

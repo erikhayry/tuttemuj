@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/apoplan.htm",
-  "title": "Ritning till hörnbyggnad vid apoteket",
-  "summary": "En ritning från 1861 till en hörnbyggnad vid apoteket, med foton från 1980- och 1990-talet. Byggnaden förföll efter att apoteket flyttade till torget.",
+  "title": "Ritning till hörnbyggnad vid Apoteket",
+  "summary": "Ritningen från 1861 till en hörnbyggnad på apotekare Malmbergs tomt nr 62 i kvarter 17, alltså apotekets entré i Nykarleby. Foton visar att snickaren följde ritningen exakt, hur byggnaden förföll efter att apoteket flyttat till torget och hur entrén såg ut efter branden.",
   "topics": [
-    "apoteket",
-    "ritning",
+    "apotek",
     "arkitektur",
-    "1861"
+    "ritning",
+    "brand"
   ],
   "people": [
     {
@@ -14,29 +14,41 @@
       "alternateNames": [],
       "roles": [
         "apotekare"
-      ],
-      "description": "Ägare av tomten."
+      ]
     },
     {
       "name": "E. J. Höckert",
       "alternateNames": [],
-      "roles": [],
-      "description": "Intygade ritningen för magistraten."
+      "roles": []
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll kopia av ritningen och fotografierna."
+      "roles": []
+    },
+    {
+      "name": "Heidi Nystrand",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "apoteket",
+      "name": "Gamla apoteket",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Apoteket",
+        "Apotekshörnet"
+      ],
       "address": "tomten No 62 i 17 de quarteret",
-      "description": "Hörnbyggnaden vid apoteket.",
+      "description": "Apoteksbyggnad med en hörnbyggnad ritad 1861; förföll efter att apoteket flyttat till torget och skadades senare i en brand.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -45,47 +57,114 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Floraparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Pilarna på dammvallen avverkades eftersom rötterna förstörde vallen.",
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Ritningen godkänns av magistraten",
+      "title": "Ritningen till apotekets hörnbyggnad godkänns",
       "date": {
         "year": 1861,
         "month": 9,
         "day": 9,
         "circa": false,
-        "text": "9 sept 1861"
+        "text": "Godkänd af magistraten den 9 sept 1861"
       },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Resolution från Wasa landskansli",
-      "date": {
-        "year": 1861,
-        "month": 12,
-        "day": 30,
-        "circa": false,
-        "text": "30 december 1861"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Apoteket flyttar till torget",
-      "date": {
-        "year": 1980,
-        "circa": false,
-        "text": "början av åttiotalet"
-      },
-      "people": [],
-      "places": []
+      "description": "Magistraten i Nykarleby godkände ritningen till en hörnbyggnad på apotekare Malmbergs tomt.",
+      "people": [
+        "Malmberg",
+        "E. J. Höckert"
+      ],
+      "places": [
+        "Gamla apoteket"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Malmberg",
+      "place": "Gamla apoteket",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gamla apoteket"
+      ],
+      "year": 1861
+    },
+    {
+      "image": 2,
+      "places": [
+        "Gamla apoteket"
+      ],
+      "year": 1861
+    },
+    {
+      "image": 3,
+      "places": [
+        "Gamla apoteket"
+      ],
+      "year": 1861
+    },
+    {
+      "image": 4,
+      "places": [
+        "Gamla apoteket"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Gamla apoteket"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Gamla apoteket"
+      ]
+    },
+    {
+      "image": 7,
+      "places": [
+        "Gamla apoteket",
+        "Floraparken"
+      ]
+    }
+  ],
   "contentHash": "d143fdb595902a251f16c66a44898fbd19c0eaa2def90b8148f4baf46b989c92",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

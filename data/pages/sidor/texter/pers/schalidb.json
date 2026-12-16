@@ -1,36 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/schalidb.htm",
   "title": "Familjen Schalin utanför direktorsbostaden omkring 1902",
-  "summary": "Fotografi av familjen Zacharias Schalin framför seminariets direktorsbostad, där Topelius 90-åriga syster Sofi är på besök. Bildtexten namnger varje person i kärran och framför huset.",
+  "summary": "Ett foto från omkring 1902 visar seminariedirektor Zacharias Schalins familj framför direktorsbostaden vid seminariet, när hans 90-åriga mor Sofi, skalden Topelius syster, kommer på besök. Kusken Sundberg håller i tömmarna och huvudbyggnaden syns i bakgrunden.",
   "topics": [
-    "fotografi",
     "seminariet",
-    "släkt",
-    "Topelius"
+    "familjefoto",
+    "topelius"
   ],
   "people": [
     {
       "name": "Zacharias Schalin",
       "alternateNames": [
-        "Zachris"
+        "Zachris Schalin"
       ],
       "roles": [
         "seminariedirektor"
       ]
     },
     {
-      "name": "Alma Schalin",
+      "name": "Sofi Topelius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skalden Topelius syster och Zacharias Schalins mor; 90 år vid besöket."
+    },
+    {
+      "name": "Alma Helena Schalin",
       "alternateNames": [
         "Alma Helena Montin"
       ],
       "roles": [],
-      "description": "Zacharias hustru."
-    },
-    {
-      "name": "Sofi Topelius",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Skaldens syster; på besök som 90-åring."
+      "description": "Zacharias Schalins hustru."
     },
     {
       "name": "Mirjam Schalin",
@@ -60,25 +59,30 @@
       ]
     },
     {
-      "name": "John Ternstedt",
-      "alternateNames": [],
-      "roles": [
-        "teol.dr"
-      ]
-    },
-    {
       "name": "Mikael Schalin",
       "alternateNames": [],
       "roles": [],
       "description": "Tillhandahöll bilden."
+    },
+    {
+      "name": "John Ternstedt",
+      "alternateNames": [],
+      "roles": [
+        "teol.dr"
+      ],
+      "description": "Hämtades från Kovjoki station med en åbokärra."
     }
   ],
   "places": [
     {
-      "name": "Seminariets direktorsbostad",
+      "name": "Direktorsbostaden",
       "kind": "building",
-      "alternateNames": [
-        "direktorsbostaden"
+      "alternateNames": [],
+      "description": "Seminariedirektorns bostad vid Nykarleby seminarium.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
       ],
       "geo": {
         "lat": 63.526066698514065,
@@ -90,9 +94,34 @@
       }
     },
     {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [
+        "huvudbyggnaden"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
@@ -105,24 +134,42 @@
   ],
   "events": [
     {
-      "title": "Sofi Topelius besöker Nykarleby som 90-åring",
+      "title": "Sofi Topelius besöker Nykarleby",
       "date": {
         "year": 1902,
         "circa": true,
         "text": "omkring 1902"
       },
+      "description": "Skalden Topelius 90-åriga syster Sofi besökte sin son seminariedirektor Zacharias Schalin vid direktorsbostaden i Nykarleby.",
       "people": [
         "Sofi Topelius",
         "Zacharias Schalin"
       ],
       "places": [
-        "Seminariets direktorsbostad"
+        "Direktorsbostaden"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Zacharias Schalin",
+      "place": "Direktorsbostaden",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Direktorsbostaden",
+        "Nykarleby seminarium"
+      ]
+    }
+  ],
   "contentHash": "73ecd14552173b0195c06256a6e16bba336e3254338c4bad50170b97efd4af14",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

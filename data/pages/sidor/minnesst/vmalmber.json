@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/vmalmber.htm",
   "title": "Victor Malmberg 1867–1936",
-  "summary": "En minnestavla över skulptören Victor Malmberg sattes upp sensommaren 1952 vid hans hemgård Apoteksgården, på initiativ av stadens rotaryklubb.",
+  "summary": "En minnestavla över skulptören Victor Malmberg sattes upp vid hans hemgård Apoteksgården på sensommaren 1952, på initiativ av stadens rotaryklubb. Sedan apoteket brann i november 1995 förvaras tavlan på Nykarleby museum.",
   "topics": [
-    "victor malmberg",
-    "skulptör",
-    "apoteksgården",
-    "1952"
+    "minnestavla",
+    "konst",
+    "rotary"
   ],
   "people": [
     {
@@ -16,18 +15,52 @@
       "deathYear": 1936,
       "roles": [
         "skulptör"
+      ]
+    },
+    {
+      "name": "Hilda Olson",
+      "alternateNames": [],
+      "roles": [
+        "målarinna"
+      ]
+    },
+    {
+      "name": "R.R. Eklund",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Mikael Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Paul Werner Lybeck",
+      "alternateNames": [
+        "P. W. Lybeck"
       ],
-      "description": "Minnestavlan sattes upp vid hans hemgård Apoteksgården."
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "apoteksgården",
+      "name": "Apoteksgården",
       "kind": "building",
       "alternateNames": [
-        "apoteket"
+        "Apoteket"
       ],
-      "description": "Malmbergs hemgård, där minnestavlan sattes upp 1952.",
+      "description": "Victor Malmbergs barndomshem; brann i november 1995.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -36,28 +69,123 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Museigården",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Nygården",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Bröderna Lybecks föräldrahem och födelseplats."
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Minnestavlan över Malmberg sätts upp",
+      "title": "Minnestavlor sätts upp",
       "date": {
         "year": 1952,
         "circa": false,
         "text": "sensommaren 1952"
       },
-      "description": "På initiativ av stadens Rotaryklubb.",
+      "description": "Rotaryklubben i Nykarleby satte upp minnestavlor över Hilda Olson, Victor Malmberg, R.R. Eklund och bröderna Lybeck vid deras hem.",
+      "people": [
+        "Victor Malmberg",
+        "Hilda Olson",
+        "R.R. Eklund",
+        "Mikael Lybeck",
+        "Paul Werner Lybeck"
+      ],
+      "places": [
+        "Apoteksgården",
+        "Museigården",
+        "Nygården",
+        "Torget"
+      ]
+    },
+    {
+      "title": "Apoteket brinner",
+      "date": {
+        "year": 1995,
+        "month": 11,
+        "circa": false,
+        "text": "november 1995"
+      },
+      "description": "Apoteksgården i Nykarleby, Victor Malmbergs barndomshem, brann och minnestavlan flyttades till museet.",
       "people": [
         "Victor Malmberg"
       ],
       "places": [
-        "apoteksgården"
+        "Apoteksgården",
+        "Nykarleby museum"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Victor Malmberg",
+      "place": "Apoteksgården",
+      "relation": "lived"
+    },
+    {
+      "person": "Mikael Lybeck",
+      "place": "Nygården",
+      "relation": "born"
+    },
+    {
+      "person": "Paul Werner Lybeck",
+      "place": "Nygården",
+      "relation": "born"
+    },
+    {
+      "person": "Mikael Lybeck",
+      "place": "Nygården",
+      "relation": "lived"
+    },
+    {
+      "person": "Paul Werner Lybeck",
+      "place": "Nygården",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "abbd4675b19892cfb96f09255b04d8c34806a3ec986de7b7f656993dc23ccc35",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

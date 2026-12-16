@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nyholmr.html",
   "title": "Runar Nyholm 1913–1999",
-  "summary": "Sonen Stefan Nyholm skriver om Runar Nyholm, lärare i Jeppo, författare till ett tiotal lokalhistoriker och boken En vinter i löpgraven om vinterkriget. Sidan listar hans artiklar om Nykarleby, Jeppo och Munsala.",
+  "summary": "Folkskolläraren Runar Nyholm från Munsala undervisade i Lotlax och Jeppo och skrev cirka 200 artiklar och ett tiotal lokalhistoriker. Sonen Stefan Nyholm berättar om honom och tipsar om boken ”En vinter i löpgraven” om hans år i vinterkriget.",
   "topics": [
     "lärare",
-    "författare",
+    "hembygdsforskning",
     "vinterkriget",
-    "lokalhistoria"
+    "biografi"
   ],
   "people": [
     {
@@ -15,24 +15,29 @@
       "birthYear": 1913,
       "deathYear": 1999,
       "roles": [
-        "lärare",
-        "författare",
-        "kantor"
-      ]
+        "folkskollärare",
+        "kantor",
+        "skribent"
+      ],
+      "description": "Född i Munsala, död i Nykarleby; deltog i båda Finlands krig."
     },
     {
       "name": "Stefan Nyholm",
       "alternateNames": [],
       "roles": [],
-      "description": "Runar Nyholms son."
+      "description": "Runar Nyholms son, som skrev texten 2015."
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "description": "Där Nyholm utbildade sig till folkskollärare.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -42,15 +47,82 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Lotlax",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "By i Vörå där Nyholm först var lärare."
+    },
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Haralds",
+      "kind": "other",
+      "alternateNames": [
+        "Haraldsforsen"
+      ],
+      "description": "Plats med regalbränneri och kvarnar som Nyholm skrivit om.",
+      "geo": {
+        "lat": 63.4766530878393,
+        "lng": 22.537315932150378,
+        "match": "name",
+        "gazetteerName": "harald",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Runar Nyholm blir klar som folkskollärare vid Nykarleby seminarium",
+      "title": "Runar Nyholm föds",
+      "date": {
+        "year": 1913,
+        "month": 8,
+        "day": 23,
+        "circa": false,
+        "text": "23.08.1913"
+      },
+      "description": "Runar Nyholm, sedermera lärare och lokalhistoriker, föddes i Munsala.",
+      "people": [
+        "Runar Nyholm"
+      ],
+      "places": [
+        "Munsala"
+      ]
+    },
+    {
+      "title": "Nyholm utexamineras från seminariet",
       "date": {
         "year": 1936,
-        "circa": false
+        "circa": false,
+        "text": "år 1936"
       },
+      "description": "Runar Nyholm blev klar som folkskollärare vid Nykarleby seminarium.",
       "people": [
         "Runar Nyholm"
       ],
@@ -59,22 +131,13 @@
       ]
     },
     {
-      "title": "Runar Nyholm går i pension från Jeppo",
-      "date": {
-        "year": 1973,
-        "circa": false
-      },
-      "people": [
-        "Runar Nyholm"
-      ],
-      "places": []
-    },
-    {
-      "title": "Boken En vinter i löpgraven ges ut",
+      "title": "En vinter i löpgraven ges ut",
       "date": {
         "year": 2009,
-        "circa": false
+        "circa": false,
+        "text": "2009"
       },
+      "description": "Boken om Runar Nyholms upplevelser i vinterkriget 1939–1940 gavs ut.",
       "people": [
         "Runar Nyholm"
       ],
@@ -82,8 +145,28 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Runar Nyholm",
+      "place": "Munsala",
+      "relation": "born"
+    },
+    {
+      "person": "Runar Nyholm",
+      "place": "Lotlax",
+      "relation": "worked"
+    },
+    {
+      "person": "Runar Nyholm",
+      "place": "Jeppo",
+      "relation": "worked",
+      "endYear": 1973
+    }
+  ],
+  "images": [],
   "contentHash": "afff0f36b236b0e1c0ab0bc2f492f639c92efd44f281fdb9348c51f63281ae73",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

@@ -1,33 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/torgbrun.htm",
   "title": "Torgbrunnen",
-  "summary": "En bild av Torgbrunnen, som grävdes 1934 vid torgets sydvästra hörn. Brunnen var en plats att stå vid, och vevanordningen togs bort före 1958.",
+  "summary": "Torgbrunnen grävdes 1934 i torgets sydvästra hörn och blev en plats där folk stod och hängde. Lars Pensars teckning visar brunnen med vev, och på ett foto från 1958 är veven redan borta.",
   "topics": [
+    "brunn",
     "torget",
-    "torgbrunnen",
-    "vatten",
-    "1934"
+    "vatten"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Gjorde teckningen och kommentaren."
+      "roles": [
+        "tecknare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "torgbrunnen",
+      "name": "Torgbrunnen",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Vid torgets sydvästra hörn."
+      "description": "Vid torgets sydvästra hörn.",
+      "uses": [
+        {
+          "use": "brunn",
+          "startYear": 1934
+        }
+      ]
     },
     {
-      "name": "torget",
-      "kind": "other",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Brunnen låg vid hörnet.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -43,26 +48,37 @@
       "title": "Torgbrunnen grävs",
       "date": {
         "year": 1934,
-        "circa": false,
-        "text": "1934"
+        "circa": false
       },
+      "description": "Torgbrunnen grävdes vid torgets sydvästra hörn i Nykarleby.",
       "people": [],
-      "places": []
-    },
-    {
-      "title": "Vevanordningen tas bort",
-      "date": {
-        "year": 1958,
-        "circa": false,
-        "text": "före 1958"
-      },
-      "people": [],
-      "places": []
+      "places": [
+        "Torgbrunnen",
+        "Torget"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torgbrunnen"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Torgbrunnen",
+        "Torget"
+      ],
+      "year": 1958
+    }
+  ],
   "contentHash": "cd4c79ea83f6b5149f2bac96e399f2fafb80c1d079390e8d9105361eec292c76",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/segertlu.htm",
   "title": "Lennart Segerstråle 1892–1975",
-  "summary": "Uppslagsverksartikel om målaren och grafikern Lennart Segerstråle, känd för monumentalmåleri och Finlandiafreskerna. Sidan länkar till hans glasmålningar i Nykarleby kyrka och en vigselryja han designade.",
+  "summary": "Uppslagsartikel om målaren och grafikern Lennart Segerstråle (1892–1975), som förnyade det finländska monumentalmåleriet. Bland hans många kyrkomålningar finns arbeten i Nykarleby kyrka, och sidan länkar till glasmålningarna där.",
   "topics": [
-    "målare",
-    "freskomåleri",
-    "kyrkokonst",
-    "Uppslagsverket Finland"
+    "konst",
+    "måleri",
+    "kyrka",
+    "glasmålningar"
   ],
   "people": [
     {
@@ -18,22 +18,31 @@
       "deathYear": 1975,
       "roles": [
         "målare",
-        "grafiker"
+        "grafiker",
+        "forstmästare",
+        "författare",
+        "professor"
       ]
     },
     {
       "name": "Hanna Frosterus-Segerstråle",
       "alternateNames": [],
       "roles": [],
-      "description": "Modern."
+      "description": "Hans mor."
     }
   ],
   "places": [
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Segerstråle målade glasmålningarna.",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -46,13 +55,27 @@
   ],
   "events": [
     {
-      "title": "Segerstråle målar Finlandiafreskerna i Finlands Bank",
+      "title": "Finlandiafreskerna",
       "date": {
         "year": 1942,
         "endYear": 1944,
         "circa": false,
-        "text": "1942–44"
+        "text": "1942—44"
       },
+      "description": "Lennart Segerstråle målade Finlandiafreskerna i Finlands Bank, räknade som hans huvudverk.",
+      "people": [
+        "Lennart Segerstråle"
+      ],
+      "places": []
+    },
+    {
+      "title": "Professors titel",
+      "date": {
+        "year": 1963,
+        "circa": false,
+        "text": "1963"
+      },
+      "description": "Lennart Segerstråle fick professors titel.",
       "people": [
         "Lennart Segerstråle"
       ],
@@ -60,8 +83,11 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "071e4dc089259f76858087c9c02c805b5040a965a60712eeafde5427fe0b0f7d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

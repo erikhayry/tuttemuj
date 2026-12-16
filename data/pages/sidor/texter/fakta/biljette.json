@@ -1,27 +1,37 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/biljette.htm",
   "title": "Biljetter från Nykarleby Jernväg",
-  "summary": "Biljetter från Nykarleby Jernväg som hittades när Sundells gård vid Västanlid revs. Sidan berättar också att samme Sundell tryckte etiketter för tändsticksfabriken och bryggerierna.",
+  "summary": "Tågbiljetter från Nykarleby Jernväg som hittades när Sundells gård vid Västanlid revs. Sundell tryckte också etiketter för stadens tändsticksfabrik och bryggerier.",
   "topics": [
-    "järnvägen",
+    "järnväg",
     "biljetter",
-    "tändsticksfabriken",
-    "bryggerier"
+    "tryckeri"
   ],
   "people": [
     {
       "name": "Sundell",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tryckte biljetter och etiketter. Gård vid Västanlid."
+      "roles": [
+        "tryckare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "västanlid",
-      "kind": "other",
+      "name": "Sundells gård",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Sundells gård låg här.",
+      "description": "Gård vid Västanlid, riven; där hittades järnvägsbiljetterna.",
+      "uses": [
+        {
+          "use": "tryckeri"
+        }
+      ]
+    },
+    {
+      "name": "Västanlid",
+      "kind": "district",
+      "alternateNames": [],
       "geo": {
         "lat": 63.52898070000001,
         "lng": 22.5233536,
@@ -32,10 +42,16 @@
       }
     },
     {
-      "name": "herlers museum",
+      "name": "Herlers museum",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Biljetterna såldes här.",
+      "alternateNames": [
+        "Nykarleby museum"
+      ],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -44,12 +60,25 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby tändsticksfabrik",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "tändsticksfabrik"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [],
   "contentHash": "5670785f41edeb9201169132c97fec50f4e490dd8a862f12680a536bb5ebc56a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

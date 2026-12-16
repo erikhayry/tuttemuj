@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/segersthsfv.htm",
-  "title": "Minnesruna över Helen Segerstam i Svenska Folkskolans vänners kalender (1983)",
-  "summary": "Minnesruna över Helen Segerstam från Soklot, som ledde marthaföreningen och marthadistriktet, sålde grönsaker på torget i Jakobstad och skrev flitigt i Jakobstads Tidning.",
+  "title": "Minnesruna över Helen Segerstam (1983)",
+  "summary": "Minnesruna över Helen Segerstam från Socklot, som ledde marthaföreningen i byn och Nykarleby marthadistrikt. Hon odlade grönsaker som hon sålde på torget i Jakobstad och skrev flitigt om bylivet i JT. Sidan har också bilder från en marthaauktion 1963.",
   "topics": [
-    "minnesruna",
-    "marthaförening",
+    "martharörelsen",
+    "trädgårdsodling",
     "hemslöjd",
-    "Soklot"
+    "minnesruna"
   ],
   "people": [
     {
@@ -19,22 +19,56 @@
       "roles": [
         "marthaledare",
         "trädgårdsodlare",
+        "torgförsäljare",
         "skribent"
-      ]
+      ],
+      "description": "Ledde Socklot marthaförening och Nykarleby marthadistrikt."
+    },
+    {
+      "name": "Alf Snellman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev minnesrunan."
+    },
+    {
+      "name": "Hanna Harald",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Svingar klubban på bilden från marthaauktionen."
+    },
+    {
+      "name": "Verna Granvik",
+      "alternateNames": [],
+      "roles": [
+        "skrivare"
+      ],
+      "description": "Skrivare vid marthaauktionen."
+    },
+    {
+      "name": "Roger Frostdahl",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Springpojke vid marthaauktionen."
+    },
+    {
+      "name": "Marta Nylund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Från Gråsön, syns på bilden från auktionen."
     }
   ],
   "places": [
     {
-      "name": "Soklot",
+      "name": "Socklot",
       "kind": "village",
       "alternateNames": [
-        "Socklot"
+        "Soklot"
       ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
@@ -43,6 +77,11 @@
       "name": "Nykarleby sjukhus",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
       "geo": {
         "lat": 63.52275674593732,
         "lng": 22.53856439306395,
@@ -51,17 +90,42 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Gråsön",
+      "kind": "village",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Helen Segerstam avlider på Nykarleby sjukhus",
+      "title": "Marthaauktion",
+      "date": {
+        "year": 1963,
+        "month": 12,
+        "day": 10,
+        "circa": false,
+        "text": "10.12.1963"
+      },
+      "description": "Marthaföreningen höll auktion, där Hanna Harald svingade klubban och Verna Granvik var skrivare.",
+      "people": [
+        "Hanna Harald",
+        "Verna Granvik",
+        "Roger Frostdahl",
+        "Marta Nylund"
+      ],
+      "places": []
+    },
+    {
+      "title": "Helen Segerstam dör",
       "date": {
         "year": 1982,
         "month": 11,
         "day": 11,
-        "circa": false
+        "circa": false,
+        "text": "Den 11 november 1982"
       },
+      "description": "Marthaledaren Helen Segerstam från Socklot avled på Nykarleby sjukhus, 74 år gammal.",
       "people": [
         "Helen Segerstam"
       ],
@@ -71,8 +135,35 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Helen Segerstam",
+      "place": "Socklot",
+      "relation": "lived"
+    },
+    {
+      "person": "Helen Segerstam",
+      "place": "Nykarleby sjukhus",
+      "relation": "died",
+      "startYear": 1982,
+      "endYear": 1982
+    },
+    {
+      "person": "Marta Nylund",
+      "place": "Gråsön",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1963
+    }
+  ],
   "contentHash": "ec705e980e714d11a00f482db9dfce5c08c4a3b3efd8160b33aa1458785d1d50",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

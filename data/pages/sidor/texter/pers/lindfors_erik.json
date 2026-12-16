@@ -1,22 +1,36 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/lindfors_erik.html",
   "title": "Minnesruna över Erik Lindfors i Österbottniska Posten 1944",
-  "summary": "Dödsruna över bonden Erik Lindfors i Forsby, som var smed, timmerman och uppförde många gårdar i byn. Han reste över Atlanten flera gånger och prövade även på guldgräveri i Sydafrika.",
+  "summary": "Dödsruna över bonden Erik Lindfors i Forsby, som dog i mars 1944. Han var smed vid Haralds såg, korsade Atlanten flera gånger, grävde guld i Sydafrika och byggde flera gårdar i Forsby.",
   "topics": [
-    "dödsruna",
-    "Forsby",
+    "jordbruk",
+    "smed",
     "emigration",
-    "timmerman",
-    "smed"
+    "guldgrävning",
+    "österbottniska posten"
   ],
   "people": [
     {
       "name": "Erik Lindfors",
       "alternateNames": [],
+      "deathYear": 1944,
       "roles": [
         "bonde",
         "smed",
-        "timmerman"
+        "timmerman",
+        "guldgrävare"
+      ]
+    },
+    {
+      "name": "Håkan Holmberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Rudolf Olson",
+      "alternateNames": [],
+      "roles": [
+        "författare"
       ]
     }
   ],
@@ -35,22 +49,35 @@
       }
     },
     {
-      "name": "Kärr i Forsby",
+      "name": "Haralds såg",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "såg"
+        }
+      ]
+    },
+    {
+      "name": "Kärr",
       "kind": "farm",
       "alternateNames": [
-        "Lindfors i Kärr"
-      ]
+        "kärr i forsby"
+      ],
+      "description": "Hemman i Forsby."
     }
   ],
   "events": [
     {
-      "title": "Erik Lindfors avlider i sitt hem i Forsby",
+      "title": "Erik Lindfors dör",
       "date": {
         "year": 1944,
         "month": 3,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 dennes [mars 1944]"
       },
+      "description": "Bonden Erik Lindfors dog i sitt hem i Forsby.",
       "people": [
         "Erik Lindfors"
       ],
@@ -61,17 +88,37 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En bonde och smed från Forsby korsar Atlanten gång på gång och hamnar som guldgrävare i Sydafrika, men bygger ändå gård efter gård hemma i byn.",
-    "reason": "Ett äventyrligt liv med kontrast mellan den lilla byn och världens ände.",
+    "pitch": "En bondson från Forsby lär sig smida i Jakobstad, korsar Atlanten gång på gång och prövar lyckan som guldgrävare i Sydafrika. Hemma igen bygger han gård efter gård i sin by.",
+    "reason": "Ett äventyrligt liv mellan Forsby, Amerika och guldgruvorna ger färgstarka kontraster.",
     "characters": [
       "Erik Lindfors"
     ],
     "places": [
-      "Forsby"
+      "Forsby",
+      "Haralds såg"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Erik Lindfors",
+      "place": "Forsby",
+      "relation": "lived"
+    },
+    {
+      "person": "Erik Lindfors",
+      "place": "Forsby",
+      "relation": "died"
+    },
+    {
+      "person": "Erik Lindfors",
+      "place": "Haralds såg",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "f2191aacc8ef42850d1776ba79a9f6d104466a3ab43d43497417699b76ecedd7",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/schanthu.htm",
   "title": "Hans von Schantz 1903–1979",
-  "summary": "Uppslagsverksartikel om skolmannen Hans von Schantz, direktor och rektor för Nykarleby seminarium 1939–68. Sidan länkar till texter om seminariet under kriget, hans villa Tallbo och filmreportage.",
+  "summary": "Hans von Schantz var direktor, senare rektor, för Nykarleby seminarium 1939–68 och arbetade för en förnyad lärarutbildning, vilket bland annat innebar att seminariet flyttade till Vasa. Sidan länkar till hans villa Tallbo och hans matrikel över seminariets elever.",
   "topics": [
-    "skolman",
     "seminariet",
-    "lärarutbildning",
-    "Uppslagsverket Finland"
+    "skolman",
+    "biografi"
   ],
   "people": [
     {
@@ -19,21 +18,26 @@
       "roles": [
         "seminariedirektor",
         "rektor",
-        "skolman"
-      ]
+        "religionslärare"
+      ],
+      "description": "Född i Helsingfors, död i Vasa; direktor för Nykarleby seminarium 1939–68."
     },
     {
       "name": "Pehr Tonberg",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skrev om von Schantz."
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -49,40 +53,47 @@
       "kind": "building",
       "alternateNames": [
         "Schantz villa"
-      ]
+      ],
+      "description": "Hans von Schantz villa."
     }
   ],
   "events": [
     {
-      "title": "Von Schantz är direktor för Nykarleby seminarium",
+      "title": "von Schantz seminariedirektor",
       "date": {
         "year": 1939,
         "endYear": 1968,
         "circa": false,
-        "text": "1939–68"
+        "text": "1939—68"
       },
+      "description": "Hans von Schantz var direktor, från 1958 rektor, för Nykarleby seminarium.",
       "people": [
         "Hans von Schantz"
       ],
       "places": [
         "Nykarleby seminarium"
       ]
-    },
-    {
-      "title": "Von Schantz blir hedersdoktor vid Åbo Akademi",
-      "date": {
-        "year": 1978,
-        "circa": false
-      },
-      "people": [
-        "Hans von Schantz"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hans von Schantz",
+      "place": "Nykarleby seminarium",
+      "relation": "ran",
+      "startYear": 1939,
+      "endYear": 1968
+    },
+    {
+      "person": "Hans von Schantz",
+      "place": "Tallbo",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "5d83b438674ffd94ad98c4f947a4d864169be4c8e3a4db12d94abf37e92fea79",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

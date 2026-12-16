@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/reipsar_earsbe.html",
   "title": "Minnesruna över Erik Reipsar i Normens årsberättelse våren 1975",
-  "summary": "Minnesord över skolföreståndaren Erik Reipsar, som oväntat dog 36 år gammal. Han var lärare vid stadens lågstadieskola från 1970 och dess föreståndare de sista tre åren.",
+  "summary": "Skolföreståndaren Erik Reipsar dog oväntat 36 år gammal i februari 1975. Normens årsberättelse minns honom som lektor i slöjd och teckning vid seminariet och sedan lärare och föreståndare vid stadens lågstadieskola.",
   "topics": [
     "minnesruna",
-    "lärare",
-    "Normen",
-    "skola"
+    "skola",
+    "normalskolan",
+    "lärare"
   ],
   "people": [
     {
@@ -15,35 +15,27 @@
       "deathYear": 1975,
       "roles": [
         "skolföreståndare",
-        "lärare i slöjd och teckning"
-      ]
+        "lektor",
+        "lärare"
+      ],
+      "description": "Lektor i slöjd och teckning vid Nykarleby seminarium, lärare vid lågstadieskolan från 1970."
     },
     {
       "name": "Helena Haglund",
       "alternateNames": [],
       "roles": [],
-      "description": "Elev till Reipsar, tillhandahöll minnesrunan."
+      "description": "Hade Reipsar som finsklärare 1974–75."
     }
   ],
   "places": [
     {
-      "name": "Normen",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
-        "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -53,32 +45,57 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [
+        "normen",
+        "lågstadieskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Reipsar anställs som lärare vid stadens lågstadieskola",
+      "title": "Reipsar blir lärare vid lågstadieskolan",
       "date": {
         "year": 1970,
         "month": 8,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "från den l augusti 1970"
       },
+      "description": "Erik Reipsar blev lärare vid Nykarleby stads lågstadieskola.",
       "people": [
         "Erik Reipsar"
       ],
       "places": [
-        "Normen"
+        "Normalskolan"
       ]
     },
     {
-      "title": "Erik Reipsar avlider oväntat",
+      "title": "Erik Reipsar dör",
       "date": {
         "year": 1975,
         "month": 2,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "Den 28 februari"
       },
+      "description": "Skolföreståndaren Erik Reipsar dog oväntat, endast 36 år gammal.",
       "people": [
         "Erik Reipsar"
       ],
@@ -86,8 +103,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Erik Reipsar",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Erik Reipsar",
+      "place": "Normalskolan",
+      "relation": "worked",
+      "startYear": 1970,
+      "endYear": 1975
+    }
+  ],
+  "images": [],
   "contentHash": "65445fd5f1277bb2883c2bd6633836f095c3a40a8c368f364ed70118897318b0",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

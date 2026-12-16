@@ -1,26 +1,31 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/spolankfsfv.htm",
-  "title": "Minnesruna över Karl Fredrik Spolander i Svenska Folkskolans vänners kalender (1929)",
-  "summary": "Minnesruna över Karl Fredrik Spolander, överlärare vid seminariets övningsskola och senare bankföreståndare, som var stadsfullmäktig i 40 år och trafikchef vid Nykarleby järnväg.",
+  "title": "Minnesruna över Karl Fredrik Spolander (1928)",
+  "summary": "Minnesruna över Karl Fredrik Spolander (1858–1928), överlärare vid seminariets övningsskola och en av Nykarlebys mäktigaste kommunalmän. Han var stadsfullmäktig i 40 år, trafikchef vid Nykarleby järnväg och ledde stadens bankkontor.",
   "topics": [
-    "minnesruna",
-    "kommunalman",
+    "kommunalpolitik",
+    "skola",
+    "bank",
     "järnväg",
-    "bank"
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Karl Fredrik Spolander",
-      "alternateNames": [
-        "K. F. Spolander"
-      ],
+      "alternateNames": [],
       "birthYear": 1858,
       "roles": [
         "överlärare",
-        "bankföreståndare",
-        "stadsfullmäktig",
-        "trafikchef"
+        "stadsfullmäktigeordförande",
+        "trafikchef",
+        "bankföreståndare"
       ]
+    },
+    {
+      "name": "K. J. Hagfors",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev minnesrunan."
     }
   ],
   "places": [
@@ -28,7 +33,12 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -45,6 +55,11 @@
       "alternateNames": [
         "övningsskolan"
       ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -55,24 +70,37 @@
       }
     },
     {
-      "name": "Föreningsbanken",
+      "name": "Lantmannabankens kontor",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
+    },
+    {
+      "name": "Föreningsbankens kontor",
       "kind": "building",
       "alternateNames": [
-        "Nordiska Föreningsbanken"
+        "Nordiska Föreningsbankens kontor"
       ],
-      "geo": {
-        "lat": 63.522965831833396,
-        "lng": 22.529430187205104,
-        "match": "name",
-        "gazetteerName": "föreningsbanken",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "bank",
+          "startYear": 1915
+        }
+      ]
     },
     {
       "name": "Nykarleby järnväg",
       "kind": "other",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnväg"
+        }
+      ],
       "geo": {
         "lat": 63.52536667468017,
         "lng": 22.54687224014678,
@@ -85,11 +113,13 @@
   ],
   "events": [
     {
-      "title": "Spolander dimitteras från Nykarleby seminarium",
+      "title": "Dimission från seminariet",
       "date": {
         "year": 1880,
-        "circa": false
+        "circa": false,
+        "text": "år 1880"
       },
+      "description": "Karl Fredrik Spolander dimitterades från Nykarleby seminarium.",
       "people": [
         "Karl Fredrik Spolander"
       ],
@@ -98,11 +128,14 @@
       ]
     },
     {
-      "title": "Spolander blir lärare vid seminariets övningsskola",
+      "title": "Lärare vid övningsskolan",
       "date": {
         "year": 1884,
-        "circa": false
+        "endYear": 1910,
+        "circa": false,
+        "text": "1884 ... till 1910"
       },
+      "description": "Karl Fredrik Spolander var lärare och sedan överlärare vid seminariets övningsskola i Nykarleby.",
       "people": [
         "Karl Fredrik Spolander"
       ],
@@ -111,13 +144,28 @@
       ]
     },
     {
-      "title": "Spolander är trafikchef vid Nykarleby järnväg",
+      "title": "Stadsfullmäktig",
+      "date": {
+        "year": 1887,
+        "endYear": 1926,
+        "circa": false,
+        "text": "från 1887 till i oktober 1926"
+      },
+      "description": "Karl Fredrik Spolander satt i Nykarleby stadsfullmäktige i 40 år, varav 18 som ordförande.",
+      "people": [
+        "Karl Fredrik Spolander"
+      ],
+      "places": []
+    },
+    {
+      "title": "Trafikchef vid järnvägen",
       "date": {
         "year": 1901,
         "endYear": 1915,
         "circa": false,
-        "text": "1901–15"
+        "text": "åren 1901—15"
       },
+      "description": "Karl Fredrik Spolander var trafikchef vid Nykarleby järnväg.",
       "people": [
         "Karl Fredrik Spolander"
       ],
@@ -126,22 +174,53 @@
       ]
     },
     {
-      "title": "Spolander tar avsked från övningsskolan",
+      "title": "Karl Fredrik Spolander dör",
       "date": {
-        "year": 1910,
-        "circa": false
+        "year": 1928,
+        "month": 9,
+        "day": 24,
+        "circa": false,
+        "text": "Den 24 sistlidna september"
       },
+      "description": "Förre överläraren och kommunalmannen Karl Fredrik Spolander avled i Nykarleby.",
       "people": [
         "Karl Fredrik Spolander"
       ],
-      "places": [
-        "Seminariets övningsskola"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Karl Fredrik Spolander",
+      "place": "Seminariets övningsskola",
+      "relation": "worked",
+      "startYear": 1884,
+      "endYear": 1910
+    },
+    {
+      "person": "Karl Fredrik Spolander",
+      "place": "Lantmannabankens kontor",
+      "relation": "ran"
+    },
+    {
+      "person": "Karl Fredrik Spolander",
+      "place": "Föreningsbankens kontor",
+      "relation": "ran",
+      "startYear": 1915
+    },
+    {
+      "person": "Karl Fredrik Spolander",
+      "place": "Nykarleby järnväg",
+      "relation": "worked",
+      "startYear": 1901,
+      "endYear": 1915
+    }
+  ],
+  "images": [],
   "contentHash": "bb7d74d9d044aefb9910b5d3e7bf92fc72c4ca70aa8161bbb47850b727d3c4c2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

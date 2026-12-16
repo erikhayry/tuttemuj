@@ -1,19 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/TF/TF_A/TFAR050S.HTM",
-  "title": "Stockflottare vid kraftverket",
-  "summary": "Stockrännan vid kraftverket, som användes för att flotta stockarna förbi dammen, revs till slut. Bryggeriet och stadskvarnen syns till höger.",
+  "title": "Stockflottare",
+  "summary": "Vykort med stockflottare, taget från kvarndammen mot norr med bryggeriet och stadskvarnen till höger. Skribenten minns stockrännan vid kraftverket, som förde stockarna förbi dammen tills den revs.",
   "topics": [
     "stockflottning",
-    "kraftverket",
-    "stadskvarnen"
+    "älven",
+    "kraftverk"
   ],
   "people": [],
   "places": [
     {
-      "name": "Stockrännan",
+      "name": "Stockrännan vid kraftverket",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Ränna för att flotta stockar förbi dammen."
+      "description": "Ränna som flottade stockar förbi dammen; förkortades och revs sedan.",
+      "uses": [
+        {
+          "use": "stockränna"
+        }
+      ]
     },
     {
       "name": "Kraftverket",
@@ -53,12 +58,29 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kvarndammen",
+      "kind": "waterbody",
+      "alternateNames": []
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bryggeriet",
+        "Stadskvarnen",
+        "Kvarndammen"
+      ]
+    }
+  ],
   "contentHash": "190095aa737918459bba190ffbccd1519b72f1108a9375d8653f5a20dc852645",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

@@ -1,19 +1,17 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_I/LRIV023D.HTM",
   "title": "Stolpar",
-  "summary": "Telefonstolparna som utgjorde huvudledningen till telefoncentralen i det före detta brandkårshuset Asgård, numera missionshuset. Sidan nämner också en gatubelysningsstolpe och ett oidentifierat torn.",
+  "summary": "Detalj ur ett vykort med telefonstolparna som ledde till telefoncentralen i det forna brandkårshuset Asgård, i dag Missionshuset. Lars Pensar minns hur hans far på Bankgatan redde ut trådar som slagit ihop i blåsten.",
   "topics": [
     "telefon",
-    "stolpar",
-    "brandkårshuset",
-    "missionshuset"
+    "gatubelysning",
+    "vykort"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Berättade om telefontrådarna på Bankgatan."
+      "roles": []
     }
   ],
   "places": [
@@ -21,9 +19,20 @@
       "name": "Asgård",
       "kind": "building",
       "alternateNames": [
-        "Brandkårshuset Asgård"
+        "Missionshuset",
+        "brandkårshuset Asgård"
       ],
-      "description": "Före detta brandkårshuset, numera missionshuset.",
+      "uses": [
+        {
+          "use": "brandkårshus"
+        },
+        {
+          "use": "telefoncentral"
+        },
+        {
+          "use": "missionshus"
+        }
+      ],
       "geo": {
         "lat": 63.52168882172475,
         "lng": 22.532311417528305,
@@ -45,12 +54,48 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Hotellet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ]
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En blåsig sommardag går pappa Pensar ut på Bankgatan med en lång stång för att reda ut telefontrådar som slagit ihop, medan sonen Lars ser på.",
+    "reason": "En liten vardagsscen från telefonens barndom med tydlig handling och humor.",
+    "characters": [
+      "Lars Pensar"
+    ],
+    "places": [
+      "Bankgatan"
+    ]
+  },
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Lars Pensar",
+      "place": "Bankgatan",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bankgatan"
+      ]
+    }
+  ],
   "contentHash": "235333a657eae4732c23763b018c0086b9f9470c812919796fca4669745fd540",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

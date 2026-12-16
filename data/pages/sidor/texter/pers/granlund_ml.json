@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/granlund_ml.html",
-  "title": "Majlis Granlund 1925–1991",
-  "summary": "Minnesord i Svenska Dagbladet över skådespelerskan och regissören Majlis Granlund från Vasa, känd för sina starka modersroller. Hon regisserade också vid Juthbacka teater i Nykarleby.",
+  "title": "Majlis Granlund död i Svenska Dagbladet 1991",
+  "summary": "Dödsruna från 1991 över skådespelerskan Majlis Granlund från Vasa, känd från Wasa teater, svensk TV och Fanny och Alexander. Hemma i Österbotten regisserade hon amatörteater, bland annat vid Juthbacka teater i Nykarleby.",
   "topics": [
     "teater",
-    "skådespelare",
-    "minnesord",
-    "Juthbacka"
+    "film",
+    "minnesruna",
+    "biografi"
   ],
   "people": [
     {
@@ -18,15 +18,49 @@
         "skådespelerska",
         "regissör"
       ],
-      "description": "Född i Vasa i mars 1925. Verksam vid Wasa teater 1947–1956. Spelade i Fanny och Alexander."
+      "description": "Skådespelerska vid Wasa teater och i Sverige, regissör vid amatörteatrar i Österbotten."
+    },
+    {
+      "name": "Victor Sjöström",
+      "alternateNames": [],
+      "roles": [
+        "skådespelare"
+      ]
+    },
+    {
+      "name": "Ingmar Bergman",
+      "alternateNames": [],
+      "roles": [
+        "regissör"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Wasa teater",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "teater"
+        }
+      ]
+    },
+    {
       "name": "Juthbacka teater",
       "kind": "building",
       "alternateNames": [],
-      "description": "Teater i Nykarleby där Majlis Granlund var regissör.",
+      "description": "Amatörteater på Juthbacka i Nykarleby.",
+      "uses": [
+        {
+          "use": "teater"
+        }
+      ],
       "geo": {
         "lat": 63.51989683887683,
         "lng": 22.534423189947866,
@@ -35,40 +69,71 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Verksam vid Wasa teater",
+      "title": "Majlis Granlund vid Wasa teater",
       "date": {
         "year": 1947,
         "endYear": 1956,
         "circa": false,
-        "text": "1947–1956"
+        "text": "Åren 1947–56"
       },
-      "people": [
-        "Majlis Granlund"
-      ],
-      "places": []
-    },
-    {
-      "title": "Regisserar vid Juthbacka teater",
-      "date": {
-        "year": 1991,
-        "circa": false,
-        "text": "senare; årtal ej angivet på sidan"
-      },
+      "description": "Majlis Granlund var anställd vid Wasa teater i Vasa 1947–1956.",
       "people": [
         "Majlis Granlund"
       ],
       "places": [
-        "Juthbacka teater"
+        "Wasa teater"
       ]
+    },
+    {
+      "title": "Majlis Granlund avlider",
+      "date": {
+        "year": 1991,
+        "circa": false,
+        "text": "Svenska Dagbladet den 21 december 1991"
+      },
+      "description": "Skådespelerskan Majlis Granlund dog 1991, 66 år gammal.",
+      "people": [
+        "Majlis Granlund"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Majlis Granlund",
+      "place": "Wasa teater",
+      "relation": "worked",
+      "startYear": 1947,
+      "endYear": 1956
+    },
+    {
+      "person": "Majlis Granlund",
+      "place": "Juthbacka teater",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "efa856199c3a9eb1169a401e9f30fa230b4816db960c17ee821f360687cddd6e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

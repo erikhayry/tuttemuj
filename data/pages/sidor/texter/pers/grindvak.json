@@ -1,35 +1,75 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/grindvak.htm",
-  "title": "Grindvakterskan 1907",
-  "summary": "Krönika i Österbottniska Posten 1907 om den idylliska sommarstaden Nykarleby och den fattiga, sjuka kvinna som arbetade som tillfällig grindvakt vid vägen till Andrasjön. Krönikören undrar om staden kan ge henne hjälp.",
+  "title": "Grindvakterskan i Österbottniska Posten 1907",
+  "summary": "Insändare från 1907 där en resande möter en svårt lungsjuk grindvakterska vid grinden på vägen mot Andrasjön. Skribenten ser henne som stadens skuggsida bakom idyllen och kräver att kommunen hjälper den fattiga kvinnan.",
   "topics": [
-    "fattigdom",
-    "sjukvård",
-    "1900-tal",
-    "krönika"
+    "fattigvård",
+    "grindvakter",
+    "sjukdom",
+    "insändare"
   ],
   "people": [
     {
-      "name": "Grindvakterskan",
+      "name": "Brita Rundell",
       "alternateNames": [],
       "roles": [
-        "tillfällig grindvakt"
-      ],
-      "description": "En ensam, fattig, sjuk kvinna. Namnet nämns inte."
+        "grindvakt"
+      ]
+    },
+    {
+      "name": "Anna Krut",
+      "alternateNames": [],
+      "roles": [
+        "grindvakt"
+      ]
+    },
+    {
+      "name": "Sofia Backlund",
+      "alternateNames": [],
+      "roles": [
+        "grindvakt"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Inger Luoma",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Grinden vid vägen till Andrasjön",
+      "name": "Nykarleby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "grinden mot Andrasjön",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Grinden där grindvakterskan arbetade."
+      "description": "Stadsgrind över vägen som leder till Andrasjön, med en koja för grindvakten.",
+      "uses": [
+        {
+          "use": "grind"
+        }
+      ]
     },
     {
       "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Vägen från grinden leder dit.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -38,36 +78,51 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "socknestugukammaren",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Där den sjuka grindvakterskan bodde.",
+      "geo": {
+        "lat": 63.52121940637777,
+        "lng": 22.52634999385902,
+        "match": "name",
+        "gazetteerName": "sockenstugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Krönikören möter grindvakterskan som kräks blod vid grinden",
+      "title": "Resande möter sjuk grindvakterska",
       "date": {
         "year": 1907,
-        "circa": false
+        "circa": false,
+        "text": "Österbottniska Posten nr 21/1907"
       },
-      "people": [
-        "Grindvakterskan"
-      ],
+      "description": "En resande fann den tillfälliga grindvakterskan vid grinden mot Andrasjön svårt sjuk och skrev en insändare om hennes nöd.",
+      "people": [],
       "places": [
-        "Grinden vid vägen till Andrasjön"
+        "grinden mot Andrasjön"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En journalist kommer in till staden och stannar vid grinden för att öppna den. Grindvakterskan står och kräks blod vid kojan. Hon säger att hon inte kan gå bort förrän det går över. När han återvänder är hon borta.",
-    "reason": "En vass och vivid scen med tydlig konflikt och klass mellan den välbeställde resenären och den utsatta kvinnan.",
-    "characters": [
-      "Grindvakterskan"
-    ],
+    "pitch": "En resande rullar in mot idylliska Nykarleby en sommarkväll, men grinden öppnas inte. Bakom gärdesgården står den gamla grindvakterskan och hostar blod, för stolt för att be om hjälp, medan barn springer på vägen.",
+    "reason": "Kontrasten mellan sommaridyll och dold fattigdom ger en stark och rörande scen.",
+    "characters": [],
     "places": [
-      "Grinden vid vägen till Andrasjön"
+      "grinden mot Andrasjön"
     ]
   },
+  "pageType": "story",
+  "relations": [],
+  "images": [],
   "contentHash": "360dd68284b6aed1ad46ef16bb871c8c6aef3d33373e143e7b35cf7074dee420",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

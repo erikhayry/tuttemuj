@@ -1,55 +1,130 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_L/LRLVO26S.HTM",
   "title": "\"Storstein\" i Rummelbacken",
-  "summary": "Stora flyttblocket i Rummelbacken, där barnen lekte förr. Sidan berättar om en olycka i början av 1970-talet, när en pojke föll från stenen och slog huvudet. Fler vittnen minns händelsen.",
+  "summary": "Vykort av Storstein, det största flyttblocket i Rummelbacken, där barnträdgården hade sin lekplats. Flera minns hur Boa Blomström föll ner från stenen 1970–71 och hur barnen trodde att glassen han spydde var hjärnan.",
   "topics": [
-    "rummelbacken",
-    "storstein",
+    "vykort",
+    "flyttblock",
     "barndom",
-    "olycka"
+    "barnträdgård",
+    "minnen"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Boa Blomström",
+      "alternateNames": [
+        "Boa"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Stefan Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Sanna Liljeström-Holm",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Göran",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mia Damberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Harry Holmberg",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
+    {
+      "name": "Rummelbacken",
+      "kind": "landmark",
+      "alternateNames": [
+        "Rummelbackskogen"
+      ],
+      "geo": {
+        "lat": 63.526907,
+        "lng": 22.52727,
+        "match": "name",
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
     {
       "name": "Storstein",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Största flyttblocket i Rummelbacken."
+      "description": "Det största flyttblocket i Rummelbacken."
     },
     {
-      "name": "Barnträdgården",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Lekområde i sydöstra hörnet av Rummelbacken."
+      "name": "Barnträdgården i Rummelbacken",
+      "kind": "building",
+      "alternateNames": [
+        "Bantis"
+      ],
+      "description": "Låg i sydöstra hörnet av Rummelbacken.",
+      "uses": [
+        {
+          "use": "barnträdgård"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Olycka vid Storstein",
+      "title": "Boa faller från Storstein",
       "date": {
         "year": 1970,
-        "circa": true,
-        "text": "hösten 1970 eller våren 1971"
+        "endYear": 1971,
+        "circa": false,
+        "text": "antingen hösten -70 eller våren -71"
       },
-      "description": "En pojke faller från flyttblocket och skadas svårt.",
-      "people": [],
+      "description": "Boa Blomström föll baklänges ner från flyttblocket Storstein i Rummelbacken i Nykarleby när ett rep släpptes, och fick ligga länge på sjukhus.",
+      "people": [
+        "Boa Blomström"
+      ],
       "places": [
-        "Storstein"
+        "Storstein",
+        "Rummelbacken"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Barnen i Rummelbacken klättrar på flyttblocket med ett rep. När en pojke som äter glass klättrar upp släpper repet, och han faller bakåt.",
-    "reason": "En dramatisk scen med en olycka och ett rep som ger vittnen och en lättsam ton efteråt.",
+    "pitch": "Barnen i Rummelbacken klättrar upp på jätteblocket Storstein med ett rep. Boa, med en glass i handen, är halvvägs uppe när någon släpper repet; han faller, och de chockade dagisbarnen tror att glassen som rinner ur munnen är hjärnan.",
+    "reason": "En dramatisk och komisk barndomsscen med dialog, flera vittnen och ett lyckligt slut.",
     "characters": [
-      "barnen",
-      "pojken"
+      "Boa Blomström",
+      "Göran"
     ],
-    "places": []
+    "places": [
+      "Storstein",
+      "Rummelbacken",
+      "Barnträdgården i Rummelbacken"
+    ]
   },
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storstein",
+        "Rummelbacken"
+      ]
+    }
+  ],
   "contentHash": "764ca51859132d3f3c4dccd1b3c4639afd9188e3fbf8725acd72dcc9f7da4e2b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

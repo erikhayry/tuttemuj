@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/holmstrom_folke.htm",
   "title": "Folke Holmström 1939–2025",
-  "summary": "Minnesord över Folke Holmström, uppvuxen i Nykarleby och sedan lektor i byggnadsteknik i Vasa, som också var en flitig bidragsgivare till Nykarlebyvyer med över 70 inlägg. Texten blandar barndomsminnen, yrkesliv, idrottsengagemang och skribentens personliga minnen av honom.",
+  "summary": "Fredrik Liljeström minns Folke Holmström, son till handlande Victor Holmström, som växte upp vid Bankgatan 2 och blev lektor vid Vasa Tekniska Läroanstalt. Han var en av Nykarlebyvyers flitigaste skribenter och en hängiven friidrottsfunktionär.",
   "topics": [
     "minnesord",
-    "Nykarlebyvyer",
-    "lärare",
+    "barndom",
     "idrott",
-    "barndomsminnen"
+    "Nykarlebyvyer"
   ],
   "people": [
     {
@@ -16,10 +15,11 @@
       "birthYear": 1939,
       "deathYear": 2025,
       "roles": [
-        "lektor vid Vasa Tekniska Läroanstalt",
-        "starterutbildare inom ÖID",
-        "bidragsgivare till Nykarlebyvyer"
-      ]
+        "lektor",
+        "starter",
+        "skribent"
+      ],
+      "description": "Född i Nykarleby, lektor vid Vasa Tekniska Läroanstalt och flitig bidragsgivare till Nykarlebyvyer."
     },
     {
       "name": "Victor Rudolf Holmström",
@@ -27,7 +27,7 @@
       "roles": [
         "handlande"
       ],
-      "description": "Folkes far."
+      "description": "Far till Folke Holmström."
     },
     {
       "name": "Harriet Gleisner",
@@ -35,30 +35,23 @@
         "Harriet Holmström"
       ],
       "roles": [],
-      "description": "Folkes syster, gift med kötthandlare Gleisner."
+      "description": "Syster till Folke Holmström."
+    },
+    {
+      "name": "Gleisner",
+      "alternateNames": [],
+      "roles": [
+        "kötthandlare"
+      ],
+      "description": "Gift med Harriet."
     },
     {
       "name": "Tua Holmström",
-      "alternateNames": [],
+      "alternateNames": [
+        "Tua"
+      ],
       "roles": [],
-      "description": "Folkes maka, dotter till Signe Sjelvgren."
-    },
-    {
-      "name": "Signe Sjelvgren",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Susanne",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Folkes syster."
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Folkes barndomskamrat och tidig medarbetare i Nykarlebyvyer."
+      "description": "Folke Holmströms hustru, dotter till Signe Sjelvgren."
     },
     {
       "name": "Lage Sundqvist",
@@ -78,11 +71,10 @@
     {
       "name": "Börje Fors",
       "alternateNames": [],
-      "roles": [],
-      "description": "Ägare till båten Amazonen."
+      "roles": []
     },
     {
-      "name": "Hans Thors",
+      "name": "Lars Pensar",
       "alternateNames": [],
       "roles": []
     },
@@ -90,16 +82,31 @@
       "name": "Fredrik Liljeström",
       "alternateNames": [],
       "roles": [],
-      "description": "Namn som står sist på sidan."
+      "description": "Skrev texten."
     }
   ],
   "places": [
     {
+      "name": "Nykarleby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Bankgatan 2",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Holmströms"
+      ],
       "address": "Bankgatan 2",
-      "description": "Holmströms barndomshem, där fotot av Folke och Harriet togs på gårdsplanen.",
+      "description": "Folke Holmströms barndomshem.",
       "geo": {
         "lat": 63.52305989999999,
         "lng": 22.5271176,
@@ -112,7 +119,14 @@
     {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "normen"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -125,8 +139,11 @@
     {
       "name": "Samskolan",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby samskola"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
       ],
       "geo": {
         "lat": 63.52368880279052,
@@ -141,7 +158,7 @@
       "name": "Sockenstugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Användes som klubblokal.",
+      "description": "Användes som klubblokal av ungdomarna.",
       "geo": {
         "lat": 63.52121940637777,
         "lng": 22.52634999385902,
@@ -165,6 +182,16 @@
       }
     },
     {
+      "name": "Vasa Tekniska Läroanstalt",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
       "name": "Charlottenlund",
       "kind": "farm",
       "alternateNames": [],
@@ -176,79 +203,72 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Vasa Tekniska Läroanstalt",
-      "kind": "building",
-      "alternateNames": [
-        "VTLA",
-        "Teknis"
-      ]
-    },
-    {
-      "name": "Malax",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Folke Holmström föddes i Nykarleby",
+      "title": "Ungdomar vid Andrasjön",
       "date": {
-        "year": 1939,
-        "month": 11,
-        "day": 10,
+        "year": 1962,
         "circa": false,
-        "text": "10/11 1939"
+        "text": "Foto: Folke Holmström 1962"
       },
+      "description": "Folke Holmström fotograferade 1962 sina vänner med en transistorradio vid Andrasjön i Nykarleby.",
       "people": [
-        "Folke Holmström"
+        "Folke Holmström",
+        "Lage Sundqvist",
+        "Stig Fors",
+        "Harry Hauta-aho",
+        "Börje Fors"
       ],
       "places": [
-        "Nykarleby"
+        "Andrasjön"
       ]
-    },
-    {
-      "title": "Nykarlebyvyer lanserades",
-      "date": {
-        "year": 2002,
-        "circa": false,
-        "text": "I slutet på 2002"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Folke Holmström avled",
-      "date": {
-        "year": 2025,
-        "month": 2,
-        "day": 14,
-        "circa": false,
-        "text": "14/2 2025"
-      },
-      "people": [
-        "Folke Holmström"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Folke Holmström",
+      "place": "Nykarleby",
+      "relation": "born",
+      "startYear": 1939,
+      "endYear": 1939
+    },
+    {
+      "person": "Folke Holmström",
+      "place": "Bankgatan 2",
+      "relation": "lived"
+    },
+    {
+      "person": "Folke Holmström",
+      "place": "Vasa Tekniska Läroanstalt",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bankgatan 2"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 1962
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 2017
+    }
+  ],
   "contentHash": "7fa9d22aa1c601a96961a6b818a36cbb9fccaf054bed5cad1c8007da87aa2360",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

@@ -1,76 +1,153 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/fredri67.htm",
-  "title": "Fredrik Liljeström och lastbilen",
-  "summary": "Ett fotografi från 1967 på Gustav Adolfsgatan 41, med en lastbil som är en kopia av en Ford från 1953. Sidan berättar om familjens emigration 1955–57 och om huset i bilden.",
+  "title": "Fredrik Liljeström",
+  "summary": "Ett foto från 1967 vid Gustav Adolfsgatan 41, där en pojke leker med en hemgjord leksakslastbil. Skribenten listar allt som ändrats på bilden sedan dess, som att Raoul och Helmi Olsons hus brann i början av 1970-talet och att garaget flyttats till John Fors tomt.",
   "topics": [
-    "fotografi",
-    "gustav adolfsgatan",
-    "emigration",
-    "ford"
+    "leksaker",
+    "barndomsminnen",
+    "gatubild",
+    "emigration"
   ],
   "people": [
     {
       "name": "Fredrik Liljeström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Ärvde lastbilen."
+      "roles": []
     },
     {
       "name": "Doris Liljeström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotograf 1967."
+      "roles": [
+        "fotograf"
+      ]
     },
     {
       "name": "Bror-Erik Liljeström",
       "alternateNames": [],
       "roles": [],
-      "description": "Fick lastbilen i gåva."
+      "description": "Emigrerade med familjen till Sverige 1955 och till Australien 1957."
+    },
+    {
+      "name": "Sigrid Sandvik",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "John Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Raoul Olson",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Helmi Olson",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "gustav adolfsgatan 41",
+      "name": "Gustav Adolfsgatan 41",
       "kind": "building",
       "alternateNames": [],
-      "description": "Huset i fotot."
+      "address": "Gustav Adolfsgatan 41",
+      "geo": {
+        "lat": 63.52667,
+        "lng": 22.5352688,
+        "match": "address",
+        "gazetteerName": "gustav adolfsgatan 41",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sigrid Sandviks gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Huset till vänster där Sigrid Sandvik bodde, senare om- och tillbyggt."
+    },
+    {
+      "name": "John Fors tomt",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tomt nere vid Jakobstadsvägen dit garaget flyttades."
+    },
+    {
+      "name": "Jakobstadsvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5661983,
+        "lng": 22.5711643,
+        "match": "name",
+        "gazetteerName": "jakobstadsvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Olsons hus",
+      "kind": "building",
+      "alternateNames": [
+        "raoul olsons hus"
+      ],
+      "description": "Raoul och Helmi Olsons hus, som brann i början av 1970-talet."
     }
   ],
   "events": [
     {
-      "title": "Fotot tas",
-      "date": {
-        "year": 1967,
-        "circa": false,
-        "text": "1967"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Familjen emigrerar till Sverige",
+      "title": "Familjen Liljeström emigrerar",
       "date": {
         "year": 1955,
         "circa": false,
-        "text": "1955"
+        "text": "Redan 1955 emigrerade familjen till Sverige"
       },
-      "people": [],
+      "description": "Bror-Erik Liljeströms familj emigrerade från Nykarleby till Sverige och fortsatte 1957 till Australien.",
+      "people": [
+        "Bror-Erik Liljeström"
+      ],
       "places": []
     },
     {
-      "title": "Familjen flyttar till Australien",
+      "title": "Olsons hus brinner",
       "date": {
-        "year": 1957,
+        "year": 1970,
         "circa": false,
-        "text": "1957"
+        "text": "i början på sjuttiotalet"
       },
-      "people": [],
-      "places": []
+      "description": "Raoul och Helmi Olsons hus vid Gustav Adolfsgatan brann.",
+      "people": [
+        "Raoul Olson",
+        "Helmi Olson"
+      ],
+      "places": [
+        "Olsons hus"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Sigrid Sandvik",
+      "place": "Sigrid Sandviks gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gustav Adolfsgatan 41"
+      ],
+      "year": 1967
+    }
+  ],
   "contentHash": "1be3a657b1257cf356122ed5100e12a7ac0cca85ce5fd8bcc01f3d3fa5a3028a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

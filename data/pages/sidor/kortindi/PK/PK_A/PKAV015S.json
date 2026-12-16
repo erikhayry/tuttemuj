@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/PK/PK_A/PKAV015S.HTM",
-  "title": "Normalskolan och en skymt av våghuset",
-  "summary": "Torget är tomt och öde, och våghuset till höger står mitt på torgets östra sida. Det är den enda gången det förekommer på vykort, utom på flygbilder.",
+  "title": "Normalskolan och en skymt av Våghuset",
+  "summary": "Vykort från sydost av Normalskolan och våghuset vid torgets östra sida, det enda vykort där våghuset syns. Torget ligger tomt, men på marknadsdagarna var det fullt av liv.",
   "topics": [
+    "vykort",
     "torget",
-    "våghuset",
-    "normalskolan"
+    "skolor",
+    "marknad"
   ],
   "people": [],
   "places": [
@@ -13,6 +14,11 @@
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -26,7 +32,12 @@
       "name": "Våghuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggt 1894 på torget."
+      "description": "Stod vid torgets östra sida.",
+      "uses": [
+        {
+          "use": "våghus"
+        }
+      ]
     },
     {
       "name": "Torget",
@@ -44,8 +55,20 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Normalskolan",
+        "Våghuset",
+        "Torget"
+      ]
+    }
+  ],
   "contentHash": "4eb473dfb3bbb40e4bf6d603aa3e7304452bb085c2b7ddeb60ce7eefa80d131c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

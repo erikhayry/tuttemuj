@@ -1,30 +1,37 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/zacharias.html",
   "title": "Tunnelbanevagnen Zacharias",
-  "summary": "En stockholmsk tunnelbanevagn fick namnet Zacharias, men namnet är inte uppkallat efter Topelius. Sidan förklarar namnets betydelse och varför Zachris-dagen flyttades till 14 januari 1929.",
+  "summary": "På Topelius födelsedag 2012 åkte författaren tunnelbanevagnen ”Zacharias” i Stockholm, men den var uppkallad efter en SL-kollega, inte skalden. Sidan berättar också att namnsdagen Zacharias flyttades till 14 januari 1929 för att minna om Topelius, och om branden i Pälsningscentralen på Kampen samma dag 2012.",
   "topics": [
-    "zacharias",
-    "zachris-dagen",
     "topelius",
-    "kuddnäs"
+    "namnsdag",
+    "brand"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
-      "birthYear": 1818,
+      "roles": []
+    },
+    {
+      "name": "Carl-Erik Thors",
+      "alternateNames": [],
       "roles": [
-        "skald"
-      ],
-      "description": "Föddes på Kuddnäs 14 januari 1818."
+        "professor"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kuddnäs",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Platsen där Topelius föddes.",
+      "description": "Zacharias Topelius födelsegård; åkrarna på Kampen hörde en gång till Kuddnäs hemman.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -33,42 +40,99 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Pälsningscentralen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "F.d. pälsningscentral på Kampen som förstördes i en brand 2012."
+    },
+    {
+      "name": "Kampen",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5313258,
+        "lng": 22.5384526,
+        "match": "name",
+        "gazetteerName": "kampen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sakris",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Hemman i Bertby."
+    },
+    {
+      "name": "Bertby",
+      "kind": "village",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Topelius föds på Kuddnäs",
+      "title": "Topelius föds",
       "date": {
         "year": 1818,
         "month": 1,
         "day": 14,
         "circa": false,
-        "text": "14 januari 1818"
+        "text": "den dagen 1818"
       },
+      "description": "Zacharias Topelius föddes på Kuddnäs den 14 januari 1818.",
       "people": [
         "Zacharias Topelius"
       ],
       "places": [
-        "kuddnäs"
+        "Kuddnäs"
       ]
     },
     {
-      "title": "Zachris-dagen flyttas till 14 januari",
+      "title": "Namnsdagen flyttas",
       "date": {
         "year": 1929,
-        "circa": false,
-        "text": "1929"
+        "circa": false
       },
-      "description": "Dagen bytte plats med Felix, för att den 14 januari skulle minna om Topelius.",
+      "description": "Namnsdagen Zacharias flyttades till den 14 januari för att minna om Zacharias Topelius födelsedag.",
       "people": [
         "Zacharias Topelius"
       ],
       "places": []
+    },
+    {
+      "title": "Pälsningscentralen brinner",
+      "date": {
+        "year": 2012,
+        "month": 1,
+        "day": 14,
+        "circa": false,
+        "text": "Zachris-dagen"
+      },
+      "description": "Den före detta Pälsningscentralen på Kampen i Nykarleby förstördes totalt i en våldsam brand.",
+      "people": [],
+      "places": [
+        "Pälsningscentralen",
+        "Kampen"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born",
+      "startYear": 1818,
+      "endYear": 1818
+    }
+  ],
+  "images": [],
   "contentHash": "91b5141ea0e1b2c7300f4710c018ff6702d26f7f4e936e801dbcc52455701b3c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

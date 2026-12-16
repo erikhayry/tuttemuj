@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hognash.htm",
   "title": "Hugo Högnäs 1879–1940",
-  "summary": "Matrikeluppgifter om Hugo Högnäs, folkskollärare från Nedervetil som blev föreståndare för Östensö skyddshem i Pedersöre. Sidan räknar upp hans examina, lärartjänster och förtroendeuppdrag.",
+  "summary": "Matrikeluppgift om Hugo Högnäs från Nedervetil, som tog examen från Nykarleby seminarium 1902. Han var lärare i Nedervetil och från 1910 föreståndare för Östensö skyddshem i Pedersöre, och skrev om sytning och arvslösen i Pedersöre- och Nykarlebybygden.",
   "topics": [
-    "seminariematrikel",
-    "lärare",
-    "Östensö skyddshem",
-    "personhistoria"
+    "seminariet",
+    "skola",
+    "matrikel"
   ],
   "people": [
     {
@@ -18,9 +17,9 @@
       "deathYear": 1940,
       "roles": [
         "folkskollärare",
-        "föreståndare vid Östensö skyddshem",
-        "sekreterare för styrelsen för Wasa läns norra valkrets"
-      ]
+        "föreståndare"
+      ],
+      "description": "Föreståndare för Östensö skyddshem från 1910."
     },
     {
       "name": "Edit Johanna Kankkonen",
@@ -31,43 +30,24 @@
     {
       "name": "Karl Johan Hagfors",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev Nykarleby seminariums matrikel 1873–1923."
+      "roles": []
     }
   ],
   "places": [
-    {
-      "name": "Östensö skyddshem",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Statens uppfostringsanstalt för vanartiga gossar i Pedersöre."
-    },
     {
       "name": "Nedervetil",
       "kind": "village",
       "alternateNames": []
     },
     {
-      "name": "Norrby",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "I Nedervetil."
-    },
-    {
-      "name": "Åbacka",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "I Nedervetil."
-    },
-    {
-      "name": "Pedersöre",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "lärarseminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -76,60 +56,109 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "folkskolan i Norrby",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Folkskola i Norrby, Nedervetil.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "folkskolan i Åbacka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Folkskola i Åbacka, Nedervetil.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Östensö skyddshem",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Statens uppfostringsanstalt för pojkar i Pedersöre.",
+      "uses": [
+        {
+          "use": "skyddshem"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Hugo Högnäs föddes i Nedervetil",
+      "title": "Högnäs dimitteras",
       "date": {
-        "year": 1879,
-        "month": 12,
-        "day": 31,
+        "year": 1902,
         "circa": false,
-        "text": "31.12.1879"
+        "text": "Dimitterad 1902"
       },
+      "description": "Hugo Högnäs tog examen från Nykarleby seminarium 1902.",
       "people": [
         "Hugo Högnäs"
       ],
       "places": [
-        "Nedervetil"
+        "Nykarleby seminarium"
       ]
     },
     {
-      "title": "Högnäs blev föreståndare vid Östensö skyddshem",
+      "title": "Högnäs föreståndare för Östensö",
       "date": {
         "year": 1910,
         "month": 10,
         "day": 27,
         "circa": false,
-        "text": "27.10.1910"
+        "text": "sedan 27.10.1910"
       },
+      "description": "Hugo Högnäs blev föreståndare för Östensö skyddshem i Pedersöre den 27 oktober 1910.",
       "people": [
         "Hugo Högnäs"
       ],
       "places": [
         "Östensö skyddshem"
       ]
-    },
-    {
-      "title": "Hugo Högnäs gifte sig med Edit Johanna Kankkonen",
-      "date": {
-        "year": 1911,
-        "month": 1,
-        "day": 15,
-        "circa": false,
-        "text": "15.1.1911"
-      },
-      "people": [
-        "Hugo Högnäs",
-        "Edit Johanna Kankkonen"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hugo Högnäs",
+      "place": "Nedervetil",
+      "relation": "born",
+      "startYear": 1879,
+      "endYear": 1879
+    },
+    {
+      "person": "Hugo Högnäs",
+      "place": "folkskolan i Norrby",
+      "relation": "worked",
+      "startYear": 1902,
+      "endYear": 1903
+    },
+    {
+      "person": "Hugo Högnäs",
+      "place": "folkskolan i Åbacka",
+      "relation": "worked",
+      "startYear": 1907,
+      "endYear": 1910
+    },
+    {
+      "person": "Hugo Högnäs",
+      "place": "Östensö skyddshem",
+      "relation": "ran",
+      "startYear": 1910
+    }
+  ],
+  "images": [],
   "contentHash": "4275557deb420828057a644f594048d799f747a0ea8867400b539cd0d9a7b14f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

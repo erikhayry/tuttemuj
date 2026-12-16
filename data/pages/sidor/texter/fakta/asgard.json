@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/asgard.htm",
   "title": "Brandkårshuset Asgård",
-  "summary": "Brandkårshuset Asgård vid S. Torggatan, byggt 1893. Sidan visar ett fotografi från slutet av 1890-talet och en jämförelse från 2004.",
+  "summary": "Brandkårshuset Asgård vid Södra Torggatan byggdes 1893 och blev 1907 missionshus. Sidan visar huset i en gammal bild, ett foto från 2004 med alla ombyggnader, tornets första julbelysning 2013 och en målning av Torsten Korsström.",
   "topics": [
-    "brandkåren",
-    "asgård",
-    "fotografi",
-    "1893"
+    "brandkår",
+    "missionshus",
+    "byggnadshistoria",
+    "konst"
   ],
   "people": [
     {
@@ -14,17 +14,58 @@
       "alternateNames": [],
       "roles": [
         "postiljon"
-      ],
-      "description": "Köpte huset 1900."
+      ]
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "historiker"
+      ]
+    },
+    {
+      "name": "Peter Gullback",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Torsten Korsström",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
     }
   ],
   "places": [
     {
-      "name": "brandkårshuset asgård",
+      "name": "Asgård",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Brandkårshuset",
+        "Missionshuset"
+      ],
       "address": "tomt nr 26 vid S. Torggatan",
-      "description": "Byggt 1893.",
+      "description": "Byggt 1893 som brandkårshus; i korsningen Gustav Adolfsgatan–Sollefteågatan. Telefoncentralen fanns en tid i huset.",
+      "uses": [
+        {
+          "use": "brandkårshus",
+          "startYear": 1893
+        },
+        {
+          "use": "missionshus",
+          "startYear": 1907
+        },
+        {
+          "use": "telefoncentral"
+        }
+      ],
       "geo": {
         "lat": 63.52168882172475,
         "lng": 22.532311417528305,
@@ -35,10 +76,22 @@
       }
     },
     {
-      "name": "gustav adolfsgatan",
+      "name": "Södra Torggatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Korsningen Gustav Adolfsgatan–Sollefteågatan syns i bilden.",
+      "geo": {
+        "lat": 63.521850546282025,
+        "lng": 22.53077032844419,
+        "match": "name",
+        "gazetteerName": "södra torggatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5234563,
         "lng": 22.5335698,
@@ -47,54 +100,121 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Sollefteågatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52178359999999,
+        "lng": 22.5301266,
+        "match": "name",
+        "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Brandkårshuset byggs",
+      "title": "Brandkårshuset Asgård byggs",
       "date": {
         "year": 1893,
         "circa": false,
-        "text": "1893"
+        "text": "byggt 1893"
       },
+      "description": "Nykarleby frivilliga brandkår byggde brandkårshuset Asgård vid Södra Torggatan.",
       "people": [],
-      "places": []
+      "places": [
+        "Asgård"
+      ]
     },
     {
-      "title": "Huset säljs till postiljon H. Häggström",
+      "title": "Asgård säljs till postiljonen Häggström",
       "date": {
         "year": 1900,
         "circa": false,
-        "text": "1900"
+        "text": "sålt 1900"
       },
-      "people": [],
-      "places": []
+      "description": "Brandkårshuset Asgård såldes till postiljonen H. Häggström.",
+      "people": [
+        "H. Häggström"
+      ],
+      "places": [
+        "Asgård"
+      ]
     },
     {
-      "title": "Huset säljs till Byggnadsandelslaget Mission",
+      "title": "Asgård blir missionshus",
       "date": {
         "year": 1907,
         "circa": false,
-        "text": "1907"
+        "text": "1907 till Byggnadsandelslaget Mission"
       },
+      "description": "Byggnadsandelslaget Mission köpte Asgård, som blev missionshus.",
       "people": [],
-      "places": []
+      "places": [
+        "Asgård"
+      ]
     },
     {
-      "title": "Samma vy fotograferas igen",
+      "title": "Julbelysning i tornet",
       "date": {
-        "year": 2004,
-        "month": 7,
+        "year": 2013,
         "circa": false,
-        "text": "juli 2004"
+        "text": "Julen 2013"
       },
+      "description": "Tornet på missionshuset Asgård fick julbelysning för första gången.",
       "people": [],
-      "places": []
+      "places": [
+        "Asgård"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "H. Häggström",
+      "place": "Asgård",
+      "relation": "owned",
+      "startYear": 1900,
+      "endYear": 1907
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Asgård",
+        "Gustav Adolfsgatan",
+        "Sollefteågatan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Asgård"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 3,
+      "places": [
+        "Asgård"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 4,
+      "places": [
+        "Asgård"
+      ],
+      "year": 1953
+    }
+  ],
   "contentHash": "ad7c9e7bb47d798f72d8d3fa5ec1b11e2408c17056acaba04a6a267ebcc23187",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

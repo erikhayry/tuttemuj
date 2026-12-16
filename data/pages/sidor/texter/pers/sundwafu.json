@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sundwafu.htm",
   "title": "Fredrik Sundwall 1843–1929",
-  "summary": "Uppslagsverksartikel om skolmannen Fredrik Sundwall, lektor och sedan direktor vid Nykarleby seminarium innan han blev direktor i Ekenäs. Han var också redaktör, läroboksförfattare och lantdagsman.",
+  "summary": "Uppslagsartikel om skolmannen Fredrik Sundwall (1843–1929), lektor vid Nykarleby seminarium från 1873 och dess direktor från 1881. Han ledde sedan Ekenäs seminarium men fick gå av politiska skäl 1903, och han skrev läroböcker i biblisk historia.",
   "topics": [
-    "skolman",
     "seminariet",
-    "folkskollärare",
-    "Uppslagsverket Finland"
+    "lärarutbildning",
+    "läroböcker",
+    "lantdagen"
   ],
   "people": [
     {
@@ -18,9 +18,11 @@
       "birthYear": 1843,
       "deathYear": 1929,
       "roles": [
-        "seminariedirektor",
         "lektor",
-        "skolman"
+        "seminariedirektor",
+        "läroboksförfattare",
+        "redaktör",
+        "lantdagsman"
       ]
     }
   ],
@@ -29,7 +31,12 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -43,11 +50,13 @@
   ],
   "events": [
     {
-      "title": "Sundwall blir lektor vid Nykarleby seminarium",
+      "title": "Lektor vid seminariet",
       "date": {
         "year": 1873,
-        "circa": false
+        "circa": false,
+        "text": "1873"
       },
+      "description": "Fredrik Sundwall blev lektor i religion, pedagogik och psykologi vid Nykarleby seminarium.",
       "people": [
         "Fredrik Sundwall"
       ],
@@ -56,11 +65,13 @@
       ]
     },
     {
-      "title": "Sundwall blir direktor för Nykarleby seminarium",
+      "title": "Direktor för seminariet",
       "date": {
         "year": 1881,
-        "circa": false
+        "circa": false,
+        "text": "1881"
       },
+      "description": "Fredrik Sundwall blev direktor för Nykarleby seminarium.",
       "people": [
         "Fredrik Sundwall"
       ],
@@ -69,11 +80,13 @@
       ]
     },
     {
-      "title": "Sundwall blir direktor för Ekenäs seminarium",
+      "title": "Avgång av politiska skäl",
       "date": {
-        "year": 1886,
-        "circa": false
+        "year": 1903,
+        "circa": false,
+        "text": "1903"
       },
+      "description": "Fredrik Sundwall lämnade Ekenäs seminarium av politiska orsaker.",
       "people": [
         "Fredrik Sundwall"
       ],
@@ -81,8 +94,18 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Fredrik Sundwall",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1873
+    }
+  ],
+  "images": [],
   "contentHash": "dd2a609ab6c2531b501830ece38f6ae441c20b642e62f9d11f6c9ffe2dd6f39a",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

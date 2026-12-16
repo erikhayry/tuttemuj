@@ -1,9 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/VB/VB_C/VBCV017S.HTM",
   "title": "Juthbacka",
-  "summary": "Ett kort och minnesbild från sommarteatern på Juthbacka strandäng, där Juthbacka teater spelade fram till början av 1980-talet. Skribenten minns särskilt Bosse Kronqvist.",
+  "summary": "Vykort av Juthbacka från V. E. Björkboms bokhandel. På strandängen hade Juthbacka teater sin sommarscen fram till början av 1980-talet, och skribenten minns Bosse Kronqvist som Charleys tant.",
   "topics": [
-    "teater",
+    "vykort",
     "sommarteater",
     "juthbacka"
   ],
@@ -14,17 +14,16 @@
       "roles": [
         "skådespelare"
       ],
-      "description": "Spelade rollen som Charlie's tant."
+      "description": "Spelade Charleys tant på Juthbacka sommarteater."
     }
   ],
   "places": [
     {
-      "name": "juthbacka",
+      "name": "Juthbacka",
       "kind": "farm",
       "alternateNames": [
-        "Juthbacka strandäng"
+        "Juthbacka herrgård"
       ],
-      "description": "Strandäng där Juthbacka teater hade sin sommarscen.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -33,28 +32,47 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Juthbacka sommarteater",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Scen på strandängen vid Juthbacka.",
+      "uses": [
+        {
+          "use": "sommarteater"
+        }
+      ],
+      "geo": {
+        "lat": 63.51989683887683,
+        "lng": 22.534423189947866,
+        "match": "name",
+        "gazetteerName": "juthbacka teater",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
     {
-      "title": "Sommarteater på Juthbacka strandäng",
-      "date": {
-        "year": 1980,
-        "circa": true,
-        "text": "början av åttiotalet"
-      },
-      "description": "Juthbacka teater r.f. spelade sommarteaterföreställningar till början av 1980-talet.",
-      "people": [
-        "Bosse Kronqvist"
-      ],
+      "person": "Bosse Kronqvist",
+      "place": "Juthbacka sommarteater",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
       "places": [
-        "juthbacka"
+        "Juthbacka"
       ]
     }
   ],
-  "comicCandidate": null,
   "contentHash": "b660ad298ff8470b92e91418c55222c07bac9a141f3374ab33408b7081cfd6af",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

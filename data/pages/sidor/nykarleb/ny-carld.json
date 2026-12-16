@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/ny-carld.htm",
-  "title": "Ny-Carleby detalj 1845",
-  "summary": "En detalj ur en litografi från 1845 som visar Nykarlebys gårdar och byggnader vid älvstranden.",
+  "title": "Ny-Carleby detalj",
+  "summary": "En detalj ur litografin Ny-Carleby från 1845 i verket Finland framställdt i teckningar. Den visar Lindqvists gård, kyrkan, södra tullhuset, Nordqvists höga gård, klockstapeln samt bryggeriet och stadskvarnen vid älven.",
   "topics": [
     "litografi",
-    "1845",
-    "gårdar"
+    "1800-talet",
+    "kyrka"
   ],
   "people": [
     {
@@ -13,24 +13,64 @@
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Gård i bilden."
+      ]
     },
     {
       "name": "Mauritz Christfrid Nordqvist",
       "alternateNames": [],
       "roles": [
         "kronolänsman"
-      ],
-      "description": "Gård i bilden."
+      ]
     }
   ],
   "places": [
     {
-      "name": "klockstapeln",
+      "name": "Gustaf Adolf Lindqvists gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Södra tullhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns i bilden.",
+      "uses": [
+        {
+          "use": "tullhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Mauritz Christfrid Nordqvists gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5228438,
         "lng": 22.527364,
@@ -41,10 +81,32 @@
       }
     },
     {
-      "name": "stadskvarnen",
+      "name": "Bryggeriet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Vid älvstranden i bilden.",
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ],
+      "geo": {
+        "lat": 63.52100957579514,
+        "lng": 22.525061657401842,
+        "match": "name",
+        "gazetteerName": "bryggeriet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadskvarnen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -55,21 +117,36 @@
       }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
     {
-      "title": "Litografin 'Ny-Carleby' 1845",
-      "date": {
-        "year": 1845,
-        "circa": false,
-        "text": "1845"
-      },
-      "people": [],
-      "places": []
+      "person": "Gustaf Adolf Lindqvist",
+      "place": "Gustaf Adolf Lindqvists gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Mauritz Christfrid Nordqvist",
+      "place": "Mauritz Christfrid Nordqvists gård",
+      "relation": "owned"
     }
   ],
-  "comicCandidate": null,
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkan",
+        "Södra tullhuset",
+        "Klockstapeln",
+        "Bryggeriet",
+        "Stadskvarnen"
+      ],
+      "year": 1845
+    }
+  ],
   "contentHash": "e6f1cc2355ef5177c91abd55890d58d6897c1d3952a2808234306e76ec63a5f4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

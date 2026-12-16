@@ -1,19 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/andsbr05.htm",
   "title": "Panorama från södra bryggan vid Andrasjön 20 juli 2005",
-  "summary": "En panorama från södra bryggan vid Andrasjön, taget 2005. Markusholmen och Loppan syns i bilden.",
+  "summary": "Ett panorama från södra bryggan vid Andrasjön en julikväll 2005. Långt bort skymtar Loppan och Markusholmen.",
   "topics": [
     "panorama",
     "andrasjön",
-    "2005"
+    "sommar"
   ],
   "people": [],
   "places": [
     {
-      "name": "andrasjön",
+      "name": "Södra bryggan",
+      "kind": "landmark",
+      "alternateNames": [
+        "södra bryggan vid andrasjön"
+      ],
+      "description": "Brygga vid Andrasjön."
+    },
+    {
+      "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Fotografiet är taget vid sjön.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -24,10 +31,22 @@
       }
     },
     {
-      "name": "markusholmen",
+      "name": "Loppan",
       "kind": "island",
       "alternateNames": [],
-      "description": "Syns i bilden.",
+      "geo": {
+        "lat": 63.5189373,
+        "lng": 22.4200284,
+        "match": "name",
+        "gazetteerName": "loppan",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Markusholmen",
+      "kind": "island",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5303554,
         "lng": 22.4512775,
@@ -38,23 +57,21 @@
       }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Fotografiet tas",
-      "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 20,
-        "circa": false,
-        "text": "20 juli 2005"
-      },
-      "people": [],
-      "places": []
+      "image": 1,
+      "places": [
+        "Södra bryggan"
+      ],
+      "year": 2005
     }
   ],
-  "comicCandidate": null,
   "contentHash": "dbb05228d2a9eb05d90f02ed3ba520f282276ff39e1f7c4ecc05fe8177777d83",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

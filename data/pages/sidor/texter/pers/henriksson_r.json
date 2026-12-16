@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/henriksson_r.html",
   "title": "Soldatgossen Rune Henriksson",
-  "summary": "Ett släktminne om Rune Henriksson från Figeholm i Sverige, som under kriget bodde hos släktingar i Nykarleby, gick i samskolan och blev soldatgosse i marinskyddskåren. Senare blev han flygare under sin värnplikt i Sverige.",
+  "summary": "Folke Holmström berättar om släktingen Rune Henriksson från Figeholm i Sverige, som under kriget bodde hos hans farföräldrar i Nykarleby och gick i samskolan. Där blev han soldatgosse i marinskyddskåren och senare pilot i Sverige.",
   "topics": [
+    "krigsåren",
     "soldatgossar",
-    "krigstiden",
-    "släktminnen",
-    "marinskyddskåren",
+    "skola",
     "flyg"
   ],
   "people": [
@@ -15,46 +14,32 @@
       "alternateNames": [],
       "roles": [
         "soldatgosse",
-        "pilot under värnplikten"
+        "pilot"
       ],
-      "description": "Bodde i Figeholm i Sverige och kom under kriget till Nykarleby."
+      "description": "Svensk pojke från Figeholm som bodde i Nykarleby under kriget."
     },
     {
       "name": "Folke Holmström",
       "alternateNames": [],
       "roles": [],
-      "description": "Tillhandahöll bilderna."
+      "description": "Släkting till Rune Henriksson, berättar."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev Kauhavakråkor över Nykarleby."
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Figeholm",
-      "kind": "village",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Tätort i Oskarshamns kommun i Kalmar län, Sverige."
-    },
-    {
-      "name": "Nykarleby samskola",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5236294,
-        "lng": 22.5307873,
-        "match": "name",
-        "gazetteerName": "nykarleby samskola",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Tätort i Oskarshamns kommun i Sverige."
     },
     {
       "name": "Nykarleby",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
         "lat": 63.5217598,
@@ -64,16 +49,36 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby samskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5236294,
+        "lng": 22.5307873,
+        "match": "name",
+        "gazetteerName": "nykarleby samskola",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Rune Henriksson bodde i Nykarleby, gick i samskolan och blev soldatgosse",
+      "title": "Rune Henriksson bor i Nykarleby",
       "date": {
         "year": 1940,
-        "circa": true,
-        "text": "under kriget på 1940-talet"
+        "endYear": 1949,
+        "circa": false,
+        "text": "Under kriget på 1940-talet"
       },
+      "description": "Under kriget bodde svenske Rune Henriksson hos släktingar i Nykarleby, gick i samskolan och var soldatgosse i marinskyddskåren.",
       "people": [
         "Rune Henriksson"
       ],
@@ -83,9 +88,34 @@
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Två familjer byter barn under kriget: en flicka från Nykarleby flyttar till Figeholm i Sverige och svenske Rune kommer till Nykarleby, där han blir soldatgosse. Senare vill han bli militärpilot, men hans blivande fru sätter stopp.",
+    "reason": "Ett barnbyte över Bottenhavet i krigstid ger ett ovanligt och personligt perspektiv.",
+    "characters": [
+      "Rune Henriksson"
+    ],
+    "places": [
+      "Nykarleby",
+      "Figeholm"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Rune Henriksson",
+      "place": "Figeholm",
+      "relation": "lived"
+    },
+    {
+      "person": "Rune Henriksson",
+      "place": "Nykarleby",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "79f21aad00d632c2fa4cb76bb504105b2a41c805ed62673972e96dec0131157e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

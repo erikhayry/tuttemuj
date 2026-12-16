@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/brollbrh.htm",
-  "title": "Bröllop på Brunnsholmen 1890",
-  "summary": "Ett bröllopsfoto från värdshuset Brunnsholmen 1890.",
+  "title": "Bröllop på Brunnsholmen",
+  "summary": "Ett fotografi av ett bröllop på värdshuset Brunnsholmen år 1890, ur boken Efter 1809.",
   "topics": [
     "bröllop",
-    "fotografi",
-    "1890-tal"
+    "värdshus",
+    "fotografi"
   ],
   "people": [],
   "places": [
@@ -13,7 +13,12 @@
       "name": "Brunnsholmen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Värdshus där bröllopet hölls.",
+      "description": "Värdshus.",
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
       "geo": {
         "lat": 63.51789660647075,
         "lng": 22.521220181493575,
@@ -26,11 +31,13 @@
   ],
   "events": [
     {
-      "title": "Bröllop på värdshuset Brunnsholmen",
+      "title": "Bröllop på Brunnsholmen",
       "date": {
         "year": 1890,
-        "circa": false
+        "circa": false,
+        "text": "1890"
       },
+      "description": "Ett bröllop firades på värdshuset Brunnsholmen.",
       "people": [],
       "places": [
         "Brunnsholmen"
@@ -38,8 +45,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brunnsholmen"
+      ],
+      "year": 1890
+    }
+  ],
   "contentHash": "fd28c3e325faea1355f0caa1bba1623b060c178308beaa713d23050879749cd2",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

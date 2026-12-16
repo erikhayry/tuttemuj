@@ -1,33 +1,54 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nylundju.htm",
   "title": "John Nylund 1880–1940 i Uppslagsverket Finland",
-  "summary": "Uppslagsverksartikel om affärsmannen John Nylund, född i Nykarleby, som grundade enhetsprisaffären Tempo. Sidan listar hans donationer, bland annat till statyn Flora, De gamlas hem och Nykarleby samskola.",
+  "summary": "Affärsmannen John Nylund från Nykarleby grundade en textil- och postorderaffär i Vasa och öppnade 1933 Tempo, landets första enhetsprisaffär. Sidan räknar också upp vad han donerade till hemstaden, bland annat Topeliusbysten, statyn Flora och De Gamlas Hem.",
   "topics": [
-    "affärsmän",
-    "donationer",
-    "Tempo",
-    "Uppslagsverket Finland"
+    "handel",
+    "donation",
+    "biografi"
   ],
   "people": [
     {
       "name": "John Nylund",
       "alternateNames": [
-        "John Eliel Nylund"
+        "John Eliel Nylund",
+        "Feit-John"
       ],
       "birthYear": 1880,
       "deathYear": 1940,
       "roles": [
-        "affärsman"
-      ]
+        "affärsman",
+        "donator"
+      ],
+      "description": "Född i Nykarleby, död i Helsingfors; grundade enhetsprisaffären Tempo."
+    },
+    {
+      "name": "Oscar Nikula",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev en minnesskrift över Nylund 1943."
+    },
+    {
+      "name": "Arne Helsing",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev om Nylunds framgångssaga."
     }
   ],
   "places": [
     {
-      "name": "Florastatyn",
+      "name": "Topeliusbysten",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Donerad med medel från John Nylund."
+    },
+    {
+      "name": "Flora",
       "kind": "landmark",
       "alternateNames": [
-        "Flora"
+        "statyn Flora"
       ],
+      "description": "Staty i Nykarleby som Nylund donerade medel till.",
       "geo": {
         "lat": 63.52429398331142,
         "lng": 22.527773957724808,
@@ -38,9 +59,15 @@
       }
     },
     {
-      "name": "De gamlas hem",
+      "name": "De Gamlas Hem",
       "kind": "building",
       "alternateNames": [],
+      "description": "Nylund donerade medel till hemmet.",
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -51,9 +78,25 @@
       }
     },
     {
+      "name": "Roparsand",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Plats för Folkhälsans sommarkoloni som Nylund donerade till.",
+      "uses": [
+        {
+          "use": "sommarkoloni"
+        }
+      ]
+    },
+    {
       "name": "Nykarleby samskola",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.5236294,
         "lng": 22.5307873,
@@ -62,32 +105,30 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Roparsand",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Folkhälsans sommarkoloni."
     }
   ],
   "events": [
     {
-      "title": "Nylund grundar egen textilaffär i Vasa",
+      "title": "Textilaffär i Vasa",
       "date": {
         "year": 1911,
-        "circa": false
+        "circa": false,
+        "text": "1911"
       },
+      "description": "John Nylund grundade en egen textilaffär med postorderförsäljning i Vasa.",
       "people": [
         "John Nylund"
       ],
       "places": []
     },
     {
-      "title": "Nylund öppnar enhetsprisaffären Tempo",
+      "title": "Tempo öppnas",
       "date": {
         "year": 1933,
-        "circa": false
+        "circa": false,
+        "text": "1933"
       },
+      "description": "John Nylund öppnade Tempo, landets första enhetsprisaffär.",
       "people": [
         "John Nylund"
       ],
@@ -95,8 +136,11 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "2ada90f8ff3a6ef4c9638ca068e4831922f4239efa8bdd24a041ff5797773b37",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

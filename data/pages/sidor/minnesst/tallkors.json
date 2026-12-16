@@ -1,26 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/tallkors.htm",
   "title": "Tallkorset",
-  "summary": "Ett inristat kors på en tall i skogen vid Hugos lindo minner om en man som tog sitt liv 1937. Sidan beskriver också skogen som lekplats för barn på 1970-talet.",
+  "summary": "Ett kors inristat i en tall vid stigen mot Hugos lindo i Källbacken minner om en man som tog sitt liv med dynamit i skogsbrynet. En tidningsnotis från oktober 1937 berättar om händelsen nära slutet av Karleborgsgatan.",
   "topics": [
-    "tallkorset",
-    "hugos lindo",
-    "källbacken",
-    "minnesmärke"
+    "ristningar",
+    "dödsfall",
+    "skogen",
+    "barndomsminnen"
   ],
-  "people": [],
-  "places": [
+  "people": [
     {
-      "name": "tallkorset",
-      "kind": "landmark",
+      "name": "Alex. Väliaho",
       "alternateNames": [],
-      "description": "Inristat kors på en tall, norr om stigen som leder till Hugos lindo."
+      "roles": [
+        "arbetare"
+      ],
+      "description": "Född i Kuortane, bosatt i Nykarleby; dog 47 år gammal."
     },
     {
-      "name": "hugos lindo",
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Tallkorset",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Platsen som stigen från tallkorset leder till.",
+      "description": "Kors inristat i en tall på norra sidan av stigen som från väster leder till Hugos lindo."
+    },
+    {
+      "name": "Hugos lindo",
+      "kind": "other",
+      "alternateNames": [],
       "geo": {
         "lat": 63.52634160989474,
         "lng": 22.539925921630843,
@@ -31,10 +46,22 @@
       }
     },
     {
-      "name": "karleborgsgatan",
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Karleborgsgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Nära slutet av gatan, i Källbacken, ligger skogsbrynet där händelsen skedde.",
       "geo": {
         "lat": 63.5232479,
         "lng": 22.5356973,
@@ -47,23 +74,54 @@
   ],
   "events": [
     {
-      "title": "Händelsen vid Källbacken",
+      "title": "Dödsfall i skogsbrynet vid Källbacken",
       "date": {
         "year": 1937,
         "month": 10,
         "circa": false,
-        "text": "oktober 1937, enligt tidningen"
+        "text": "Österbottniska Posten, 8 oktober 1937"
       },
-      "description": "En man tog sitt liv i skogen. Tidningen Österbottniska Posten rapporterade om händelsen.",
-      "people": [],
+      "description": "En kraftig detonation hördes i hela staden när arbetaren Alex. Väliaho tog sitt liv med dynamit i skogsbrynet nära slutet av Karleborgsgatan i Källbacken.",
+      "people": [
+        "Alex. Väliaho"
+      ],
       "places": [
-        "tallkorset"
+        "Källbacken",
+        "Karleborgsgatan",
+        "Tallkorset"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Alex. Väliaho",
+      "place": "Källbacken",
+      "relation": "died",
+      "startYear": 1937,
+      "endYear": 1937
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Tallkorset"
+      ],
+      "year": 2005
+    },
+    {
+      "image": 2,
+      "places": [
+        "Tallkorset",
+        "Hugos lindo"
+      ],
+      "year": 2007
+    }
+  ],
   "contentHash": "ddcc87fdb84e386b94c1ba171a6c5d88d67c31587a54145eaff39abdfd41402e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

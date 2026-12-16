@@ -1,72 +1,96 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hedstrom_gop.html",
-  "title": "Direktor Gustaf Hedströms begravning 1923",
-  "summary": "Österbottniska Posten rapporterar från begravningen av den tidigare seminariedirektorn Gustaf Hedström i Nykarleby 1923. Notisen räknar upp talare, kransar och en stipendiefond som skapades till hans minne.",
+  "title": "Direktor Gustaf Hedströms jordafärd och „Gamla direktorn“ i Österbottniska Posten 1923",
+  "summary": "Två texter från 1923 om seminariedirektorn Gustaf Hedströms begravning i Nykarleby kyrka, med elever, fana, kransar och en ovanligt stor procession. En minnestext kallar honom \"gamla direktorn\", som var med och utbildade varenda svensk folkskollärare under seminariets första 50 år.",
   "topics": [
+    "seminariet",
     "begravning",
-    "seminarium",
-    "1920-tal",
-    "folkbildning"
+    "skola",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Gustaf Hedström",
-      "alternateNames": [],
-      "birthYear": 1852,
+      "alternateNames": [
+        "Gamla direktorn"
+      ],
       "deathYear": 1923,
       "roles": [
         "seminariedirektor",
         "lektor"
       ],
-      "description": "Seminariedirektor i Nykarleby. Begravd 1923."
+      "description": "Seminariedirektor i Nykarleby som deltog i utbildningen av alla seminariets lärare under dess första halvsekel."
     },
     {
       "name": "O. Schalin",
       "alternateNames": [],
       "roles": [
         "pastor"
-      ],
-      "description": "Förrättade jordfästningen."
+      ]
     },
     {
       "name": "K. J. Hagfors",
-      "alternateNames": [
-        "Karl Johan Hagfors"
-      ],
+      "alternateNames": [],
       "roles": [
-        "doktor"
-      ],
-      "description": "Meddelade att en stipendiefond bärande den avlidnes namn skulle stiftas."
+        "direktor"
+      ]
+    },
+    {
+      "name": "Hertsberg",
+      "alternateNames": [],
+      "roles": [
+        "lärarkandidat"
+      ]
+    },
+    {
+      "name": "Hj. Björkvall",
+      "alternateNames": [],
+      "roles": [
+        "överlärare"
+      ]
+    },
+    {
+      "name": "K. F. Spolander",
+      "alternateNames": [],
+      "roles": [
+        "direktör"
+      ]
     },
     {
       "name": "N. A. Fougstedt",
-      "alternateNames": [
-        "Alarik Fougstedt"
-      ],
+      "alternateNames": [],
       "roles": [
         "lektor"
-      ],
-      "description": "Lade ned krans från stadsfullmäktige och kyrkorådet."
+      ]
     },
     {
       "name": "M. Castrén",
       "alternateNames": [],
       "roles": [
-        "lektor"
-      ],
-      "description": "Spelade orgel vid begravningen."
+        "organist",
+        "körledare"
+      ]
     },
     {
-      "name": "Karin Sarlin",
+      "name": "Julius Sundblom",
       "alternateNames": [],
-      "roles": [],
-      "description": "Forna elev vid Nykarleby privata fruntimmersskola. Lade ned krans."
+      "roles": [
+        "redaktör"
+      ]
     },
     {
-      "name": "Anna Henrikson",
+      "name": "Alex. Björklund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Forna elev vid Nykarleby privata fruntimmersskola. Lade ned krans."
+      "roles": [
+        "normalskollärare"
+      ]
+    },
+    {
+      "name": "V. Holmström",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ]
     }
   ],
   "places": [
@@ -75,6 +99,11 @@
       "kind": "building",
       "alternateNames": [
         "stadens kyrka"
+      ],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
       ],
       "geo": {
         "lat": 63.5225543,
@@ -88,7 +117,14 @@
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "lärarseminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -99,12 +135,14 @@
       }
     },
     {
-      "name": "Normalskolan",
+      "name": "normalskolan",
       "kind": "building",
-      "alternateNames": [
-        "Normen"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
       ],
-      "description": "Normalskolan vid Nykarleby seminarium.",
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -113,43 +151,89 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "begravningsplatsen",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby privata fruntimmersskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby sparbank",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
+      "geo": {
+        "lat": 63.52386396181246,
+        "lng": 22.53077221380886,
+        "match": "name",
+        "gazetteerName": "sparbanken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Begravning av Gustaf Hedström i Nykarleby stads kyrka",
+      "title": "Hedström tar avsked av lärarna",
+      "date": {
+        "year": 1922,
+        "month": 9,
+        "day": 25,
+        "circa": false,
+        "text": "den 25 sept. 1922"
+      },
+      "description": "Gustaf Hedström tog ett gripande avsked av lärare från hela svenska Finland som samlats till fest i Nykarleby.",
+      "people": [
+        "Gustaf Hedström"
+      ],
+      "places": []
+    },
+    {
+      "title": "Gustaf Hedströms begravning",
       "date": {
         "year": 1923,
         "circa": false,
-        "text": "en onsdag i april 1923"
+        "text": "senaste onsdag"
       },
+      "description": "Seminariedirektorn Gustaf Hedström jordfästes i Nykarleby kyrka i april 1923, följd av seminariets och normalskolans elever i en ovanligt stor procession till begravningsplatsen.",
       "people": [
         "Gustaf Hedström",
         "O. Schalin",
-        "K. J. Hagfors"
+        "K. J. Hagfors",
+        "M. Castrén"
       ],
       "places": [
-        "Nykarleby kyrka"
-      ]
-    },
-    {
-      "title": "Stipendiefond stiftas till minne av Gustaf Hedström",
-      "date": {
-        "year": 1923,
-        "circa": false
-      },
-      "people": [
-        "Gustaf Hedström",
-        "K. J. Hagfors"
-      ],
-      "places": [
-        "Nykarleby seminarium"
+        "Nykarleby kyrka",
+        "begravningsplatsen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gustaf Hedström",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "ed453f4aaaa905ce68d8810e0e1bccf784622bfc4fbe6fd4bcfd5c6b9c4def9d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

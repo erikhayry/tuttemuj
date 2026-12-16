@@ -1,18 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NB/NB_A/NBAV047S.HTM",
   "title": "Nystaden och Apotekskällaren",
-  "summary": "Nystaden syns knappt bakom växtligheten på älvstranden. Sidan berättar om en isracingtävling på älven i början av 1970-talet där en man föll ur en björk.",
+  "summary": "Vykort mot väster över älvstranden vid Nystaden och Apoteksbacken, med apotekskällaren som revs 1946. På 1970-talet hölls isracing på älven, där en elektriker föll ur en björk.",
   "topics": [
-    "nystaden",
-    "apotekskällaren",
+    "vykort",
+    "apotek",
     "isracing",
-    "olycka"
+    "älven"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Erik Lillrank",
+      "alternateNames": [],
+      "roles": [
+        "elektriker"
+      ],
+      "description": "Arbetade på Gustafssons elfirma i Jeppis och föll ur en björk under isracingtävlingen."
+    },
+    {
+      "name": "Camilla Grön",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade vem som skadades vid tävlingen."
+    },
+    {
+      "name": "Svea Spiik",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av kortet."
+    }
+  ],
   "places": [
     {
       "name": "Nystaden",
-      "kind": "building",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
         "lat": 63.5223479,
@@ -24,15 +45,10 @@
       }
     },
     {
-      "name": "Apotekskällaren",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Revs 1946."
-    },
-    {
       "name": "Apoteksbacken",
       "kind": "street",
       "alternateNames": [],
+      "description": "Slutet av Borgaregatan, ner mot älven.",
       "geo": {
         "lat": 63.524462187408105,
         "lng": 22.527734294694085,
@@ -56,14 +72,44 @@
       }
     },
     {
+      "name": "Gamla apoteket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ]
+    },
+    {
+      "name": "Apotekskällaren",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "källare"
+        }
+      ]
+    },
+    {
       "name": "Seminariets verkstadsbyggnad",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "verkstad"
+        }
+      ]
     },
     {
       "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -89,32 +135,76 @@
   ],
   "events": [
     {
-      "title": "Isracingtävling på älven",
+      "title": "Apotekskällaren rivs",
       "date": {
-        "year": 1972,
-        "circa": true,
-        "text": "början av 1970-talet"
+        "year": 1946,
+        "circa": false
       },
-      "description": "En isracingtävling mellan kraftverket och Storbron. En man som fixade högtalarna föll ur en björk och fördes till sjukhus.",
+      "description": "Apotekskällaren vid Apoteksbacken i Nykarleby revs.",
       "people": [],
       "places": [
-        "Storbron",
-        "Kraftverket"
+        "Apotekskällaren"
       ]
+    },
+    {
+      "title": "Isracing på älven",
+      "date": {
+        "year": 1970,
+        "circa": true,
+        "text": "i början på sjuttiotalet"
+      },
+      "description": "En isracingtävling med motorcyklar hölls på älven mellan kraftverket och Storbron, och elektrikern Erik Lillrank föll ur en björk och fördes med ambulans till sjukhuset.",
+      "people": [
+        "Erik Lillrank"
+      ],
+      "places": [
+        "Kraftverket",
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Vykortet skickas",
+      "date": {
+        "year": 1906,
+        "month": 11,
+        "day": 13,
+        "circa": false,
+        "text": "13 november 1906"
+      },
+      "description": "Svea Spiik skickade vykortet från Nykarleby till Vasa.",
+      "people": [
+        "Svea Spiik"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Motorcyklarna far runt på isen mellan kraftverket och Storbron, och publiken tror att det är en show. Sedan faller en man som fixar högtalarna ur en björk och förs bort med ambulans.",
-    "reason": "En vivid scen med fart, publik och en plötslig olycka, och en tråd om vem som egentligen var där.",
+    "pitch": "En vinter på 1970-talet rusar motorcyklar runt på isen på älven i Nykarleby, och mitt i dramatiken faller elektrikern som sköter strålkastarna ner ur en björk och körs bort i ambulans.",
+    "reason": "En vimlande publikscen med ljud, fart och ett oväntat fall ger en tydlig vändpunkt.",
     "characters": [
-      "högtalarmannen",
-      "motorcyklisterna"
+      "Erik Lillrank"
     ],
-    "places": []
+    "places": [
+      "Kraftverket",
+      "Storbron"
+    ]
   },
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nystaden",
+        "Apoteksbacken",
+        "Apotekskällaren",
+        "Seminariets verkstadsbyggnad"
+      ]
+    }
+  ],
   "contentHash": "4bc0ce4ecbbd1b8a31aee71e8f5490f617527aafec0a7cc273964131927f06fc",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

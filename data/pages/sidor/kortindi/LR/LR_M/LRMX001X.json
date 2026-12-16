@@ -1,18 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_M/LRMX001X.HTM",
-  "title": "Bildtext med motiv från Nykarleby",
-  "summary": "En bildtext som räknar upp motiv från Nykarleby: järnvägsstationen, kyrkan, Kyrkogatan, Normalskolan, sjukhuset, seminariet, Kuddnäs, Brunnsholmarna och Tullstranden.",
+  "title": "Dragspelskortets bilder",
+  "summary": "Lista över miniatyrbilderna i ett dragspelskort från Nykarleby: lokomotivet och stationshuset, kyrkan, Kyrkogatan, Normalskolan, sjukhuset, Kuddnäs, Brunnsholmarna och Tullstranden.",
   "topics": [
-    "motivlista",
-    "nykarleby",
     "vykort"
   ],
   "people": [],
   "places": [
     {
-      "name": "Nykarleby järnvägsstation",
+      "name": "Stationshuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "stationen"
+      ],
       "geo": {
         "lat": 63.5264,
         "lng": 22.5446,
@@ -24,8 +24,10 @@
     },
     {
       "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -46,6 +48,19 @@
         "gazetteerName": "kyrkogatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     },
     {
@@ -75,20 +90,17 @@
       }
     },
     {
-      "name": "Seminariet",
+      "name": "Topelius studerkammare",
       "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "alternateNames": []
     },
     {
-      "name": "Seminariets kosthåll",
+      "name": "Seminariets huvudbyggnad",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Kosthållet",
       "kind": "building",
       "alternateNames": [],
       "geo": {
@@ -101,17 +113,9 @@
       }
     },
     {
-      "name": "Kuddnäs",
-      "kind": "farm",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
+      "name": "Lusthuset vid Kuddnäs",
+      "kind": "building",
+      "alternateNames": []
     },
     {
       "name": "Brunnsholmarna",
@@ -138,17 +142,15 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
-    },
-    {
-      "name": "Lusthuset vid Kuddnäs",
-      "kind": "building",
-      "alternateNames": []
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [],
+  "images": [],
   "contentHash": "b463afa85424686d66cc6178925bc48135e14eb6b160bec1356d5e83474df3ac",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

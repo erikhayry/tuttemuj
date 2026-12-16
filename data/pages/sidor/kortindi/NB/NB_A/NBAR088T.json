@@ -1,27 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NB/NB_A/NBAR088T.HTM",
-  "title": "Smedsbacka och en ingenjör",
-  "summary": "Ett brev från Smedsbacka till en ingenjörskas i Solvik. Sidan kopplar avsändaren till monumentet vid Juthas, som enligt en släktsida uppfördes av en baningenjör.",
+  "title": "Smedsbacka",
+  "summary": "Baksidan av Smedsbacka-kortet, skickat till ingenjörskan Edit Boehm i Lappvik med namnsdagshälsningar och tack för en chokladask. Hennes man, baningenjören Eugen Theodor Boehm, uppförde monumentet vid Juthas.",
   "topics": [
-    "brevkort",
-    "juthas",
-    "släkt"
+    "vykort",
+    "monument",
+    "namnsdag"
   ],
   "people": [
+    {
+      "name": "Edit Boehm",
+      "alternateNames": [
+        "Edit Lybeck"
+      ],
+      "roles": [
+        "ingenjörska"
+      ],
+      "description": "Född Lybeck, gift med Eugen Theodor Boehm."
+    },
     {
       "name": "Eugen Theodor Boehm",
       "alternateNames": [],
       "roles": [
         "baningenjör"
       ],
-      "description": "Uppförde enligt uppgift monumentet vid Juthas."
+      "description": "Uppförde monumentet vid Juthas."
     }
   ],
   "places": [
     {
       "name": "Monumentet vid Juthas",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Juthasmonumentet"
+      ],
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -34,8 +46,17 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Eugen Theodor Boehm",
+      "place": "Monumentet vid Juthas",
+      "relation": "built"
+    }
+  ],
+  "images": [],
   "contentHash": "8a2dc4a16c64a37503848e84eb91690aa4c3a456038bcb81b6209bd84b3df69b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

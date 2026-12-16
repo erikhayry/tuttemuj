@@ -1,21 +1,36 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/bjorjkund_helga_53.html",
-  "title": "Helga Björklund – 60 år 1953",
-  "summary": "Lärarinnan Helga Björklund vid Forsby folkskola hyllades 1953 på sin sextioårsdag. Hon hade tidigare undervisat i Soklot och var aktiv i Frälsningsarmén.",
+  "title": "Helga Björklund 60 år i Vasabladet 1953",
+  "summary": "Lärarinnan Helga Björklund vid Forsby folkskola firades på sin 60-årsdag 1953 med sång, blommor och gåvor. Hon undervisade först 15 år i Soklot och sedan 20 år i Forsby, och var aktiv i Frälsningsarmén och martarörelsen.",
   "topics": [
     "skola",
     "lärare",
-    "Forsby"
+    "frälsningsarmén",
+    "bemärkelsedag"
   ],
   "people": [
     {
       "name": "Helga Björklund",
       "alternateNames": [],
       "roles": [
-        "lärarinna",
-        "folkskollärare"
+        "lärarinna"
+      ]
+    },
+    {
+      "name": "Ture Granqvist",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Ragnar Dahlstedt",
+      "alternateNames": [
+        "R. Dahlstedt"
       ],
-      "description": "Dimitterad från seminariet i Vasa 1921. Verksam i Frälsningsarmén och söndagsskolan."
+      "roles": [
+        "skolföreståndare"
+      ]
     }
   ],
   "places": [
@@ -23,7 +38,11 @@
       "name": "Forsby folkskola",
       "kind": "building",
       "alternateNames": [],
-      "description": "Skola där Helga Björklund var lärarinna i ungefär 20 år."
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
       "name": "Forsby",
@@ -39,10 +58,20 @@
       }
     },
     {
+      "name": "Soklot lägre skola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Lägre skolan i Soklot, där tjänsten drogs in på grund av elevbrist.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
       "name": "Soklot",
       "kind": "village",
       "alternateNames": [],
-      "description": "Lägre skolan i Soklot, där Helga Björklund tjänstgjorde i 15 år.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -55,26 +84,33 @@
   ],
   "events": [
     {
-      "title": "Dimitteras från seminariet i Vasa och får anställning i Soklot",
+      "title": "Dimission från seminariet",
       "date": {
         "year": 1921,
-        "circa": false
+        "circa": false,
+        "text": "1921"
       },
+      "description": "Helga Björklund dimitterades från seminariet i Vasa och fick anställning vid lägre skolan i Soklot.",
       "people": [
         "Helga Björklund"
       ],
       "places": [
-        "Soklot"
+        "Soklot lägre skola"
       ]
     },
     {
-      "title": "Hyllas på sin 60-årsdag",
+      "title": "Helga Björklund 60 år",
       "date": {
         "year": 1953,
-        "circa": false
+        "month": 3,
+        "circa": false,
+        "text": "Vasabladet, den 26 mars 1953"
       },
+      "description": "Lärarinnan Helga Björklund vid Forsby folkskola hyllades av kolleger, skoldirektion och grannar på sin 60-årsdag.",
       "people": [
-        "Helga Björklund"
+        "Helga Björklund",
+        "Ture Granqvist",
+        "Ragnar Dahlstedt"
       ],
       "places": [
         "Forsby folkskola"
@@ -82,8 +118,28 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Helga Björklund",
+      "place": "Soklot lägre skola",
+      "relation": "worked",
+      "startYear": 1921
+    },
+    {
+      "person": "Helga Björklund",
+      "place": "Forsby folkskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Ragnar Dahlstedt",
+      "place": "Forsby folkskola",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "313136d3369c5bf4125724cd7fd4f48f0f41769d9aa9bda1ecf96fb15f66c9ff",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

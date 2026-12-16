@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sjoholml.htm",
   "title": "Leif Sjöholm",
-  "summary": "Presentation av Leif Sjöholm från Soklot, som drivit Fiskboden och Hotell Eden, varit pälsdjursfarmare och lokalredaktör samt skrivit flera böcker om Nykarleby.",
+  "summary": "Presentation av Leif Sjöholm från Socklot, som drivit Fiskboden och Hotell Eden och varit lokalredaktör och fotograf för flera tidningar. Han har skrivit böcker om bland annat Nykarleby kraftverk och Nykarleby landskommun.",
   "topics": [
-    "författare",
-    "lokalredaktör",
-    "hotell",
-    "pälsdjur"
+    "lokalhistoria",
+    "journalistik",
+    "böcker"
   ],
   "people": [
     {
@@ -15,32 +14,47 @@
       "roles": [
         "lokalredaktör",
         "fotograf",
-        "pälsdjursfarmare",
-        "författare"
+        "författare",
+        "pälsdjursfarmare"
       ]
     }
   ],
   "places": [
     {
-      "name": "Soklot",
+      "name": "Socklot",
       "kind": "village",
       "alternateNames": [
-        "Socklot"
+        "Soklot"
       ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Fiskboden",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fiskaffär"
+        }
+      ]
     },
     {
       "name": "Hotell Eden",
       "kind": "building",
       "alternateNames": [
         "Hotel Eden"
+      ],
+      "uses": [
+        {
+          "use": "hotell"
+        }
       ],
       "geo": {
         "lat": 63.522445654003285,
@@ -52,49 +66,40 @@
       }
     },
     {
-      "name": "Fiskboden",
+      "name": "Nykarleby kraftverk",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1926
+        }
+      ]
     }
   ],
-  "events": [
-    {
-      "title": "Sjöholm ger ut Norcar-BSB 25 år",
-      "date": {
-        "year": 2004,
-        "circa": false
-      },
-      "people": [
-        "Leif Sjöholm"
-      ],
-      "places": []
-    },
-    {
-      "title": "Sjöholm ger ut Medströms i 80 år om Nykarleby Kraftverk",
-      "date": {
-        "year": 2006,
-        "circa": false
-      },
-      "people": [
-        "Leif Sjöholm"
-      ],
-      "places": []
-    },
-    {
-      "title": "Sjöholm ger ut Boken om Nykarleby landskommun 1865–1974",
-      "date": {
-        "year": 2020,
-        "circa": false
-      },
-      "people": [
-        "Leif Sjöholm"
-      ],
-      "places": []
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Leif Sjöholm",
+      "place": "Socklot",
+      "relation": "born"
+    },
+    {
+      "person": "Leif Sjöholm",
+      "place": "Fiskboden",
+      "relation": "ran"
+    },
+    {
+      "person": "Leif Sjöholm",
+      "place": "Hotell Eden",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "ac6ecb1434b1d2582911c4012bbee8c43aa29ce3c8279125fbefd774092c0a1d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/jrundt.htm",
   "title": "Joel Rundt 1879–1971",
-  "summary": "En bronsbyst av författaren Joel Rundt står vid Nykarleby kyrka. Han föddes i Kovjoki 1879, var folkskollärare och skrev landskapsdikter om Österbotten. Minnesstenen avtäcktes 1970 i samband med stadens 350-årsjubileum.",
+  "summary": "Invid Nykarleby kyrka står en bronsbyst av skalden Joel Rundt, född i Kovjoki 1879. Den avtäcktes vid stadens 350-årsjubileum 1970, medan Rundt ännu levde.",
   "topics": [
-    "joel rundt",
     "författare",
-    "kovjoki",
-    "minnesmärke"
+    "psalmer",
+    "byster",
+    "350-årsjubileum"
   ],
   "people": [
     {
@@ -15,20 +15,34 @@
       "birthYear": 1879,
       "deathYear": 1971,
       "roles": [
+        "folkskollärare",
         "författare",
-        "folkskollärare"
+        "psalmförfattare",
+        "översättare"
       ],
-      "description": "Född i Kovjoki. Skrev landskapsdikter, psalmer och översättningar från finska, bland annat Sibelius hymn ur Finlandia."
+      "description": "Skrev landskapsdikter om Österbotten och översatte bland annat Sibelius Finlandiahymn till svenska."
+    },
+    {
+      "name": "Thea Helenelund",
+      "alternateNames": [
+        "Tea Helenelund"
+      ],
+      "roles": [
+        "konstnär"
+      ]
     }
   ],
   "places": [
     {
-      "name": "nykarleby kyrka",
+      "name": "Joel Rundts byst",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Bronsbyst invid Nykarleby kyrka, med ryggen mot Normens gårdsplan."
+    },
+    {
+      "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [
-        "kyrkan"
-      ],
-      "description": "Bronsbysten av Joel Rundt står nära kyrkan.",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -39,16 +53,30 @@
       }
     },
     {
-      "name": "kovjoki",
+      "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
-      "description": "Joel Rundt föddes här.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
         "match": "name",
         "gazetteerName": "kovjoki",
         "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [
+        "Normens gårdsplan"
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
         "source": "nkby-2018"
       }
     }
@@ -61,33 +89,82 @@
         "month": 12,
         "day": 3,
         "circa": false,
-        "text": "3 december 1879"
+        "text": "den 3 december 1879"
       },
+      "description": "Skalden och psalmförfattaren Joel Rundt föddes i Kovjoki.",
       "people": [
         "Joel Rundt"
       ],
       "places": [
-        "kovjoki"
+        "Kovjoki"
       ]
     },
     {
-      "title": "Minnesstenen över Joel Rundt avtäcks",
+      "title": "Joel Rundt blir författare på heltid",
+      "date": {
+        "year": 1929,
+        "circa": false,
+        "text": "Från 1929"
+      },
+      "description": "Den tidigare folkskolläraren Joel Rundt från Kovjoki blev författare på heltid.",
+      "people": [
+        "Joel Rundt"
+      ],
+      "places": []
+    },
+    {
+      "title": "Bysten över Joel Rundt avtäcks",
       "date": {
         "year": 1970,
         "circa": false,
-        "text": "1970, i samband med stadens 350-årsjubileum"
+        "text": "stadens 350-års jubileum 1970"
       },
+      "description": "Vid Nykarlebys 350-årsjubileum avtäcktes en bronsbyst av Joel Rundt invid Nykarleby kyrka.",
       "people": [
         "Joel Rundt"
       ],
       "places": [
-        "nykarleby kyrka"
+        "Joel Rundts byst",
+        "Nykarleby kyrka"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Joel Rundt",
+      "place": "Kovjoki",
+      "relation": "born",
+      "startYear": 1879,
+      "endYear": 1879
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Joel Rundts byst"
+      ],
+      "year": 2003
+    },
+    {
+      "image": 2,
+      "places": [
+        "Joel Rundts byst",
+        "Normen"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Joel Rundts byst"
+      ],
+      "year": 2007
+    }
+  ],
   "contentHash": "d3fc94167d0022c2e5c639d2bb045f0687f5723f592e445408c1e80783a18e9f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

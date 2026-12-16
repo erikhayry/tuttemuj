@@ -1,38 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/histmohe.htm",
   "title": "Torget",
-  "summary": "Miniatyrbilder av rådhuset och de förnämsta byggnaderna på torget före stadsbranden 1858, gjorda ur minnet av kantor Anders Gästrin. Modellerna finns på vinden vid Kuddnäs.",
+  "summary": "Trämodeller av husen kring torget i Nykarleby före branden 1858, snidade ur minnet av organisten Gästrin på initiativ av Z. Schalin. Modellerna förvaras på vinden på Kuddnäs. Bilden visar rådhuset, apoteket och gårdar som ägdes av bland andra Juthe, Lindqvist, Hammarin och Lybeck.",
   "topics": [
     "torget",
-    "stadsbranden 1858",
     "modeller",
-    "kuddnäs"
+    "stadsbranden 1858"
   ],
   "people": [
-    {
-      "name": "Anders Gästrin",
-      "alternateNames": [],
-      "roles": [
-        "kantor",
-        "orgelnist"
-      ],
-      "description": "Gjorde miniatyrmodellerna ur minnet."
-    },
     {
       "name": "Z. Schalin",
       "alternateNames": [],
       "roles": [
-        "seminariedirektor"
+        "seminariedirektör"
+      ]
+    },
+    {
+      "name": "Anders Gästrin",
+      "alternateNames": [
+        "Gästrin"
       ],
-      "description": "Lät göra modellerna. Förre seminariedirektör."
+      "roles": [
+        "organist",
+        "kantor"
+      ]
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Z. Topelius"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Janne Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ]
     }
   ],
   "places": [
     {
-      "name": "torget",
-      "kind": "district",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Stadens torg. Husen runt torget visas på modellerna.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -43,10 +55,14 @@
       }
     },
     {
-      "name": "rådhuset",
+      "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Rådhuset på torget. Finns med i modellerna.",
+      "uses": [
+        {
+          "use": "rådhus"
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -57,10 +73,14 @@
       }
     },
     {
-      "name": "apoteket",
+      "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
-      "description": "Apoteket vid torget.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -69,28 +89,38 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Modellerna förvaras på vinden, i Topelius forna vinds- och studerkammare.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Modellerna av torget förvaras på Kuddnäs",
-      "date": {
-        "year": 1920,
-        "circa": false,
-        "text": "1920"
-      },
-      "description": "Wichmann skriver om modellerna 1920.",
-      "people": [
-        "Anders Gästrin"
-      ],
+      "image": 1,
       "places": [
-        "torget"
+        "Torget",
+        "Rådhuset",
+        "Apoteket"
       ]
     }
   ],
-  "comicCandidate": null,
   "contentHash": "4c31177c5249d7a4c7270e2ad36f15e32f483701b091c041a78923b466f73305",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

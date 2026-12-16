@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/trenymfer.htm",
   "title": "Tre nymfer",
-  "summary": "Ett stämningsfullt foto av tre flickor med blombuketter vid älven, identifierade som systrar Ahlström och daterat före dammbygget 1925.",
+  "summary": "Stämningsfullt foto av tre flickor i bomullsklänningar med blombuketter vid älven, märkt ”Aili, Karin o. E”, där E är en Ahlström. Eftersom Nybroforsen ännu strömmar fritt är bilden tagen senast 1924, före dammbygget.",
   "topics": [
-    "fotografi",
     "älven",
-    "Nybroforsen"
+    "barn",
+    "fotografi"
   ],
   "people": [
     {
@@ -19,26 +19,53 @@
       "roles": []
     },
     {
+      "name": "Elisabeth Amanda Ahlström",
+      "alternateNames": [],
+      "birthYear": 1905,
+      "deathYear": 1999,
+      "roles": []
+    },
+    {
+      "name": "Elsa Linnea Ahlström",
+      "alternateNames": [],
+      "birthYear": 1910,
+      "deathYear": 1942,
+      "roles": []
+    },
+    {
       "name": "Stefan Ågholm",
       "alternateNames": [],
-      "roles": [
-        "bidragsgivare"
-      ]
+      "roles": [],
+      "description": "Lämnade fotot."
     },
     {
       "name": "Ann-Britt Enlund",
       "alternateNames": [],
-      "roles": [
-        "identifierade personerna"
-      ]
+      "roles": [],
+      "description": "Identifierade flickorna."
     }
   ],
   "places": [
     {
+      "name": "Älven",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Lappo å"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Nybroforsen",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Forsen strömmade fritt när fotot togs.",
+      "description": "Forsen strömmade fritt tills dammbygget började 1925.",
       "geo": {
         "lat": 63.5263351,
         "lng": 22.5294738,
@@ -56,12 +83,13 @@
   ],
   "events": [
     {
-      "title": "Dammbyggnadsarbetena vid älven inleddes",
+      "title": "Dammbygget börjar",
       "date": {
         "year": 1925,
         "circa": false,
         "text": "försommaren 1925"
       },
+      "description": "Dammbyggnadsarbetena vid Nybroforsen inleddes.",
       "people": [],
       "places": [
         "Nybroforsen"
@@ -69,8 +97,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Älven",
+        "Nybroforsen"
+      ]
+    }
+  ],
   "contentHash": "34c60089ae9c9d77926fe340cf64972627d6aba82aff1abf1f30432b374664ed",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

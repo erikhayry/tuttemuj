@@ -1,22 +1,37 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/andersson_anders.html",
-  "title": "Anders Andersson Forsbacka – minnesnotis 1889",
-  "summary": "Minnesnotis om bonden och kyrkovärden Anders Andersson Forsbacka, som tjänstgjorde i Nykarleby församling i femton år. Sidan är ett utdrag ur Österbottniska Posten 1889.",
+  "title": "Min farfars morfar – Anders Andersson Forsbacka",
+  "summary": "Österbottniska Postens dödsruna och dödsannons från april 1889 över bonden Anders Andersson Forsbacka, kyrkvärd i Nykarleby församling i femton år. Han beskrivs som from, vänlig och flitig och dog i Kyrkbyn 60 år gammal.",
   "topics": [
-    "kyrkan",
-    "bondesamhället",
-    "dödsannons"
+    "kyrka",
+    "dödsruna",
+    "släkt"
   ],
   "people": [
     {
       "name": "Anders Andersson Forsbacka",
-      "alternateNames": [],
+      "alternateNames": [
+        "Anders Andersson",
+        "Anders i Forsbacka"
+      ],
       "deathYear": 1889,
       "roles": [
         "bonde",
-        "kyrkovärd"
-      ],
-      "description": "Kyrkovärd i Nykarleby församling i femton år. Hans dotter Sanna nämns på sidan."
+        "kyrkvärd"
+      ]
+    },
+    {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
+    {
+      "name": "Sanna",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Dotter till Anders Andersson Forsbacka."
     }
   ],
   "places": [
@@ -24,7 +39,6 @@
       "name": "Forsbacka",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Hemmanet där Anders Andersson bodde.",
       "geo": {
         "lat": 63.51043758248433,
         "lng": 22.530463770389918,
@@ -36,20 +50,26 @@
     },
     {
       "name": "Kyrkbyn",
-      "kind": "district",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby församling",
+      "kind": "other",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Avlider i Kyrkbyn",
+      "title": "Anders Andersson Forsbacka dör",
       "date": {
         "year": 1889,
         "month": 4,
         "day": 6,
         "circa": false,
-        "text": "den 6 april"
+        "text": "den 6 April"
       },
+      "description": "Bonden och kyrkvärden Anders Andersson Forsbacka dog i Kyrkbyn i Nykarleby, 60 år gammal.",
       "people": [
         "Anders Andersson Forsbacka"
       ],
@@ -59,8 +79,29 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Anders Andersson Forsbacka",
+      "place": "Kyrkbyn",
+      "relation": "died",
+      "startYear": 1889,
+      "endYear": 1889
+    },
+    {
+      "person": "Anders Andersson Forsbacka",
+      "place": "Nykarleby församling",
+      "relation": "worked"
+    },
+    {
+      "person": "Anders Andersson Forsbacka",
+      "place": "Forsbacka",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "d4235e71fb2c8b0f0bc1e23c4cdd51176d1119e3be76f1915a2908af4795a39d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

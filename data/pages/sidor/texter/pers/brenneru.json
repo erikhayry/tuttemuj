@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/brenneru.htm",
   "title": "Elias Brenner 1647–1717",
-  "summary": "Miniatyrmålaren och fornforskaren Elias Brenner, som gick i skola i Nykarleby och sedan avbildade fornminnen i Finland och Sverige. Utdrag ur Uppslagsverket Finland.",
+  "summary": "Miniatyrmålaren och fornforskaren Elias Brenner (1647–1717) från Storkyro gick i skola i Nykarleby. Han tecknade ett fyrtiotal kyrkor och slott i Finland, blev hovmålare 1677 och gjorde ritningarna till Nykarleby kyrka.",
   "topics": [
     "konst",
     "fornforskning",
-    "numismatik",
-    "uppslagsverk"
+    "kyrka",
+    "biografi"
   ],
   "people": [
     {
@@ -18,40 +18,121 @@
         "miniatyrmålare",
         "kopparstickare",
         "fornforskare",
-        "numismatiker"
+        "numismatiker",
+        "ritare",
+        "hovimitatör"
+      ]
+    },
+    {
+      "name": "Lars Pettersson",
+      "alternateNames": [],
+      "roles": [
+        "författare"
       ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Sankta Birgitta kyrkan"
+      ],
+      "description": "Kyrkan från 1708, ritad av Elias Brenner.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Blir student i Uppsala",
+      "title": "Elias Brenner föds",
       "date": {
-        "year": 1663,
-        "circa": false
+        "year": 1647,
+        "month": 4,
+        "day": 18,
+        "circa": false,
+        "text": "f. 18/4 1647 Storkyro"
       },
+      "description": "Elias Brenner föddes i Storkyro.",
       "people": [
         "Elias Brenner"
       ],
       "places": []
     },
     {
-      "title": "Anställs som ritare vid Antikvitetskollegium",
+      "title": "Ritare vid Antikvitetskollegium",
       "date": {
         "year": 1668,
-        "circa": false
+        "circa": false,
+        "text": "1668"
       },
+      "description": "Elias Brenner, som gått i skola i Nykarleby, anställdes som ritare vid Antikvitetskollegium.",
       "people": [
         "Elias Brenner"
       ],
       "places": []
     },
     {
-      "title": "Antas som hovimitatör",
+      "title": "Teckningar av finska minnesmärken",
       "date": {
-        "year": 1677,
-        "circa": false
+        "year": 1670,
+        "endYear": 1672,
+        "circa": false,
+        "text": "1670—72"
       },
+      "description": "Elias Brenner tecknade omkring 40 kyrkor och de viktigaste slotten i Finland.",
+      "people": [
+        "Elias Brenner"
+      ],
+      "places": []
+    },
+    {
+      "title": "Brenner adlas",
+      "date": {
+        "year": 1712,
+        "circa": false,
+        "text": "1712"
+      },
+      "description": "Elias Brenner adlades.",
+      "people": [
+        "Elias Brenner"
+      ],
+      "places": []
+    },
+    {
+      "title": "Elias Brenner dör",
+      "date": {
+        "year": 1717,
+        "month": 1,
+        "day": 16,
+        "circa": false,
+        "text": "d. 16/1 1717 Sthlm"
+      },
+      "description": "Elias Brenner dog i Stockholm.",
       "people": [
         "Elias Brenner"
       ],
@@ -59,8 +140,11 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "bf3650812ad5d58aaaf65cc73dde52322a92a50e04482073470b1d3806287e14",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

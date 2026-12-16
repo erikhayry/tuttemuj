@@ -1,25 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_C/NNCH027S.HTM",
   "title": "Skolbyggnaden",
-  "summary": "Skolbyggnaden fotad mot nordväst. Sidan minns en konsert med Arthur Eriksson i huset i början av 1970-talet.",
+  "summary": "Vykort av skolbyggnaden sedd mot nordväst, i en serie med Kristliga folkhögskolans byggnader. I början av 1970-talet hölls en konsert med Arthur Eriksson i huset.",
   "topics": [
-    "skolbyggnaden",
-    "konsert",
-    "minnen"
+    "vykort",
+    "skolor",
+    "musik",
+    "konsert"
   ],
   "people": [
     {
       "name": "Arthur Eriksson",
       "alternateNames": [],
-      "roles": [],
-      "description": "Gav konsert i skolbyggnaden."
+      "roles": [
+        "musiker"
+      ],
+      "description": "Höll konsert i huset."
     }
   ],
   "places": [
     {
       "name": "Skolbyggnaden",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Skolhus i Kristliga folkhögskolans vykortsserie.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
   "events": [
@@ -28,9 +37,9 @@
       "date": {
         "year": 1970,
         "circa": true,
-        "text": "början av 1970-talet"
+        "text": "I början på sjuttiotalet"
       },
-      "description": "En konsert hålls i skolbyggnaden.",
+      "description": "Arthur Eriksson höll en konsert i skolbyggnaden och skrev autografer.",
       "people": [
         "Arthur Eriksson"
       ],
@@ -40,8 +49,18 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Skolbyggnaden"
+      ]
+    }
+  ],
   "contentHash": "6dc7275c19228dd85dd0e0c1eaa5ae984f2e6be1a3d8788a7d026306c2e21b38",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

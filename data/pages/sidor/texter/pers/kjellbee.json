@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/kjellbee.htm",
   "title": "Emil Kjellberg 1873–1945",
-  "summary": "Matrikeluppgifter om Emil Kjellberg, som var lärare i Kovjoki i 41 år och ordförande i flera kommunala nämnder i Nykarleby landskommun. Sidan länkar till flera artiklar om honom, bland annat om Sångfesten 1928 och Kovjoki ungdomsförening.",
+  "summary": "Matrikeluppgifter om Emil Kjellberg, lärare i Kovjoki i 41 år och ordförande i flera nämnder i Nykarleby landskommun. Sidan länkar till texter om honom, bland annat om Sångfesten 1928, hans villa och Kovjoki ungdomsförening.",
   "topics": [
     "seminariematrikel",
     "lärare",
-    "Kovjoki",
     "kommunalpolitik",
     "ungdomsförening"
   ],
@@ -17,12 +16,12 @@
       ],
       "birthYear": 1873,
       "roles": [
-        "lärare i Kovjoki",
+        "lärare",
         "ordförande i kommunalfullmäktige",
-        "körledare vid Sångfesten 1928",
+        "körledare",
         "ordförande för Kovjoki ungdoms- och nykterhetsförening"
       ],
-      "description": "Rubriken anger 1873–1945, men texten anger dödsdatum 15.2.1946, så dödsåret utelämnas här."
+      "description": "Född i Korsholm; rubriken anger 1873–1945 men texten anger döden 15.2.1946."
     },
     {
       "name": "Senna Josefina Öhman",
@@ -33,8 +32,9 @@
     {
       "name": "Hans von Schantz",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev Nykarleby folkskolseminarium. Matrikel 1873–1957 (1958)."
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
@@ -52,63 +52,41 @@
       }
     },
     {
-      "name": "Kovjoki ungdoms- och nykterhetsförening",
+      "name": "Kovjoki folkskola",
       "kind": "building",
       "alternateNames": [],
-      "description": "Förening, ibland kallad Kovjoki ungdomsförening."
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
       "name": "Kjellbergs villa",
       "kind": "building",
       "alternateNames": []
-    },
-    {
-      "name": "Korsholm",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby landskommun",
-      "kind": "district",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Emil Kjellberg föddes i Korsholm",
-      "date": {
-        "year": 1873,
-        "month": 9,
-        "day": 11,
-        "circa": false,
-        "text": "11.9 1873"
-      },
-      "people": [
-        "Emil Kjellberg"
-      ],
-      "places": [
-        "Korsholm"
-      ]
-    },
-    {
-      "title": "Kjellberg dimitterades",
+      "title": "Kjellberg dimitteras",
       "date": {
         "year": 1899,
-        "circa": false,
-        "text": "1899"
+        "circa": false
       },
+      "description": "Emil Kjellberg dimitterades från Nykarleby seminarium.",
       "people": [
         "Emil Kjellberg"
       ],
       "places": []
     },
     {
-      "title": "Emil Kjellberg gifte sig med Senna Josefina Öhman",
+      "title": "Kjellberg gifter sig",
       "date": {
         "year": 1900,
-        "circa": false,
-        "text": "1900"
+        "circa": false
       },
+      "description": "Emil Kjellberg gifte sig med Senna Josefina Öhman.",
       "people": [
         "Emil Kjellberg",
         "Senna Josefina Öhman"
@@ -116,24 +94,29 @@
       "places": []
     },
     {
-      "title": "Kjellberg gick i pension",
+      "title": "Kjellberg går i pension",
       "date": {
         "year": 1940,
-        "circa": false,
-        "text": "Pension 1940"
+        "circa": false
       },
+      "description": "Emil Kjellberg gick i pension efter 41 år som lärare i Kovjoki.",
       "people": [
         "Emil Kjellberg"
       ],
-      "places": []
+      "places": [
+        "Kovjoki"
+      ]
     },
     {
-      "title": "Kjellberg var körledare vid Sångfesten",
+      "title": "Emil Kjellberg dör",
       "date": {
-        "year": 1928,
+        "year": 1946,
+        "month": 2,
+        "day": 15,
         "circa": false,
-        "text": "Sångfesten 1928"
+        "text": "† 15.2.1946"
       },
+      "description": "Läraren Emil Kjellberg från Kovjoki dog.",
       "people": [
         "Emil Kjellberg"
       ],
@@ -141,8 +124,18 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Emil Kjellberg",
+      "place": "Kovjoki folkskola",
+      "relation": "worked",
+      "endYear": 1940
+    }
+  ],
+  "images": [],
   "contentHash": "36f3a455e631a0aefa16428cc46fc44ea46c136b2d1ea6fd5bd62842bd94f4e1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

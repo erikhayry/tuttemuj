@@ -1,20 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_B/nnbh060s.htm",
   "title": "Samlingshuset i Kovjoki",
-  "summary": "Samlingshuset i Kovjoki brann ner efter ett blixtnedslag 1957. Bara stenfoten återstår på Helgabacken.",
+  "summary": "Vykort av samlingshuset på Helgabacken i Kovjoki, som byns föreningar reste 1909. Ett blixtnedslag sensommaren 1957 brände ner huset, och i dag finns bara stenfoten kvar.",
   "topics": [
-    "kovjoki",
-    "samlingshus",
+    "vykort",
+    "ungdomsförening",
     "brand",
-    "ungdomsförening"
+    "föreningsliv"
   ],
   "people": [],
   "places": [
     {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Samlingshuset i Kovjoki",
       "kind": "building",
-      "alternateNames": [
-        "Kovjoki samlingshus"
+      "alternateNames": [],
+      "description": "Stod på Helgabacken cirka 500 meter sydost om skolan; bara stenfoten återstår.",
+      "uses": [
+        {
+          "use": "samlingshus",
+          "startYear": 1909,
+          "endYear": 1957
+        }
       ]
     },
     {
@@ -25,48 +44,82 @@
     {
       "name": "Kovjoki skola",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "skolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Samlingshuset byggs klart",
+      "title": "Ungdomsföreningen i Kovjoki grundas",
       "date": {
-        "year": 1909,
+        "year": 1903,
         "circa": false,
-        "text": "1909"
+        "text": "år 1903"
       },
-      "description": "Det nya samlingshuset för byn står färdigt.",
+      "description": "Ungdomsföreningen i Kovjoki stiftades och höll sina möten i skolan eller utomhus.",
       "people": [],
       "places": [
-        "Samlingshuset i Kovjoki"
+        "Kovjoki",
+        "Kovjoki skola"
       ]
     },
     {
-      "title": "Blixtnedslag brinner ner huset",
+      "title": "Samlingshuset står färdigt",
       "date": {
-        "year": 1957,
-        "circa": true,
-        "text": "sensommaren 1957"
+        "year": 1909,
+        "circa": false,
+        "text": "år 1909"
       },
-      "description": "Ett blixtnedslag träffar huset och det brinner ner till en ruin.",
+      "description": "Kovjokis föreningar reste tillsammans ett samlingshus på Helgabacken.",
       "people": [],
       "places": [
-        "Samlingshuset i Kovjoki"
+        "Samlingshuset i Kovjoki",
+        "Helgabacken"
+      ]
+    },
+    {
+      "title": "Blixten bränner samlingshuset",
+      "date": {
+        "year": 1957,
+        "circa": false,
+        "text": "sensommaren 1957"
+      },
+      "description": "Ett blixtnedslag under ett åskväder träffade samlingshuset på Helgabacken i Kovjoki, som brann ner.",
+      "people": [],
+      "places": [
+        "Samlingshuset i Kovjoki",
+        "Helgabacken"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En sensommardag slår åskan ner i byns samlingshus på backen, och det blir en brandruin. Kvar står bara stenfoten.",
-    "reason": "Ett dramatiskt slut på en plats där hela byn samlades, med en stark symbolik i stenfoten.",
-    "characters": [
-      "byborna"
-    ],
-    "places": []
+    "pitch": "Byborna i Kovjoki bygger tillsammans sitt samlingshus 1909 och fyller det med fester och möten, tills åskan en sensommarkväll 1957 slår ner och huset brinner på backen.",
+    "reason": "Gemenskapens uppgång och den plötsliga blixten ger en tydlig dramatisk båge.",
+    "characters": [],
+    "places": [
+      "Samlingshuset i Kovjoki",
+      "Helgabacken"
+    ]
   },
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Samlingshuset i Kovjoki"
+      ]
+    }
+  ],
   "contentHash": "22d5042aad92df707cbcd0e2f0559dc995c3051b4d10124fc36703798660bbdd",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

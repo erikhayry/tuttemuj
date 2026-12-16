@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/schantzhsfv.htm",
   "title": "Minnesruna över Hans von Schantz i Svenska Folkskolans vänners kalender (1980)",
-  "summary": "Minnesruna över Hans von Schantz, rektor för Nykarleby seminarium i nästan tre årtionden, med en genomgång av hans många förtroendeuppdrag i kyrkan, kooperationen och föreningslivet.",
+  "summary": "Hans von Schantz ledde Nykarleby seminarium längst av alla dess direktorer, 1939–1968. Ragnar Mannils minnesruna berättar hur hans radikala förslag om lärarutbildningen först möttes av motstånd men förverkligades när seminariet ersattes av pedagogiska fakulteten i Vasa.",
   "topics": [
     "minnesruna",
     "seminariet",
-    "kooperation",
-    "kyrkoråd"
+    "lärarutbildning",
+    "kooperation"
   ],
   "people": [
     {
@@ -19,16 +19,38 @@
       "roles": [
         "seminariedirektor",
         "rektor",
-        "undervisningsråd"
-      ]
+        "undervisningsråd",
+        "religionslärare"
+      ],
+      "description": "Född i Helsingfors; direktor för Nykarleby seminarium 1939–1968 och ordförande i kyrkoförvaltningsnämnden 1940–60."
+    },
+    {
+      "name": "Uno Cygnaeus",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Grundade den gamla ordningen för lärarutbildningen."
+    },
+    {
+      "name": "Ragnar Mannil",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev minnesrunan."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -38,15 +60,28 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Andelsringen",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Lokalt handelslag i Nykarleby.",
+      "uses": [
+        {
+          "use": "handelslag"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Von Schantz utnämns till direktor för Nykarleby seminarium",
+      "title": "von Schantz blir seminariedirektor",
       "date": {
         "year": 1939,
-        "circa": false
+        "circa": false,
+        "text": "1939"
       },
+      "description": "Hans von Schantz utnämndes till direktor för Nykarleby seminarium.",
       "people": [
         "Hans von Schantz"
       ],
@@ -55,11 +90,13 @@
       ]
     },
     {
-      "title": "Von Schantz pensioneras från seminariet",
+      "title": "von Schantz pensioneras",
       "date": {
         "year": 1968,
-        "circa": false
+        "circa": false,
+        "text": "1968"
       },
+      "description": "Hans von Schantz gick i pension efter nästan tre decennier som ledare för Nykarleby seminarium.",
       "people": [
         "Hans von Schantz"
       ],
@@ -68,13 +105,15 @@
       ]
     },
     {
-      "title": "Hans von Schantz avlider i Vasa",
+      "title": "Hans von Schantz dör",
       "date": {
         "year": 1979,
         "month": 3,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 mars 1979"
       },
+      "description": "Förre seminarierektorn Hans von Schantz dog i Vasa 75 år gammal.",
       "people": [
         "Hans von Schantz"
       ],
@@ -82,8 +121,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hans von Schantz",
+      "place": "Nykarleby seminarium",
+      "relation": "ran",
+      "startYear": 1939,
+      "endYear": 1968
+    }
+  ],
+  "images": [],
   "contentHash": "bf66fbc0dc27fbe1fc4144c0d3492f69308f432fb3ad674e2d842edab352a2ae",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

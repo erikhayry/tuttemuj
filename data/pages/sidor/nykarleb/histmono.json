@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/histmono.htm",
   "title": "Husen vid torgets norra och östra sida",
-  "summary": "Modellen visar husen vid torgets norra och östra sida. Den visar hur bebyggelsen såg ut ungefär 200 år efter att stadsplanen gjordes, men den bygger på minnet av före branden 1858.",
+  "summary": "Anders Gästrins trämodell visar husen vid torgets norra och östra sida, med Samuel Lithovius gård, Lars Neumans gård, rådhuset och Kilian Malms gård. Sidan citerar Topelius dagbok den 6 september 1838, där han ser ut över torget från Turdins fönster.",
   "topics": [
     "torget",
-    "rådhuset",
-    "stadsbranden 1858",
-    "modeller"
+    "modeller",
+    "topelius"
   ],
   "people": [
     {
@@ -14,46 +13,62 @@
       "alternateNames": [],
       "roles": [
         "rådman"
-      ],
-      "description": "Ägde en byggnad på torgets norra sida."
+      ]
     },
     {
       "name": "Lars Neuman",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ],
-      "description": "Ägde en gård på torgets östra sida."
+      ]
     },
     {
       "name": "Kilian Malm",
       "alternateNames": [],
       "roles": [
         "handelsman"
-      ],
-      "description": "Ägde en gård på torgets östra sida."
+      ]
     },
     {
-      "name": "Adolf Hammarin",
+      "name": "Anders Gästrin",
       "alternateNames": [],
-      "roles": [],
-      "description": "Ägde en av gårdarna på torget 1838."
+      "roles": [
+        "kantor"
+      ]
     },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Adolf Hammarin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Isak Lindqvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Benzelstjerna",
+      "alternateNames": [],
       "roles": [
-        "skald"
-      ],
-      "description": "Skrev i sin dagbok om torget 6 september 1838."
+        "apotekare"
+      ]
+    },
+    {
+      "name": "Turdin",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "torget",
-      "kind": "district",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Stadens torg.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -64,10 +79,14 @@
       }
     },
     {
-      "name": "rådhuset",
+      "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Ligger på torgets östra sida.",
+      "uses": [
+        {
+          "use": "rådhus"
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -76,29 +95,100 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Samuel Lithovius gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid torgets norra sida."
+    },
+    {
+      "name": "Lars Neumans gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid torgets östra sida."
+    },
+    {
+      "name": "Kilian Malms gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid torgets östra sida."
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Topelius dagbok om torget",
+      "title": "Topelius namnsdag vid torget",
       "date": {
         "year": 1838,
         "month": 9,
         "day": 6,
         "circa": false,
-        "text": "6 september 1838"
+        "text": "den 6 september 1838"
       },
+      "description": "Zacharias Topelius firade namnsdag, besökte Lithéns och Turdins och såg ut över torget i Nykarleby.",
       "people": [
-        "Zacharias Topelius"
+        "Zacharias Topelius",
+        "Turdin"
       ],
       "places": [
-        "torget"
+        "Torget"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En septemberdag 1838 firar unge Zacharias Topelius namnsdag: vänner doppar kringlor i kaffe, han sitter i Turdins fönster och spanar på flickorna som promenerar över torget utan att se upp.",
+    "reason": "En kort men levande vardagsscen ur dagboken med stämning och ungdomlig längtan.",
+    "characters": [
+      "Zacharias Topelius",
+      "Turdin"
+    ],
+    "places": [
+      "Torget"
+    ]
+  },
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Samuel Lithovius",
+      "place": "Samuel Lithovius gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Lars Neuman",
+      "place": "Lars Neumans gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Kilian Malm",
+      "place": "Kilian Malms gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "Rådhuset"
+      ]
+    }
+  ],
   "contentHash": "6dc55294bd5ce58a6b9d01398ec774c735d76d80ded9ce0703701f8226269118",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

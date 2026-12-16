@@ -1,51 +1,54 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/musefrsv.htm",
-  "title": "Nykarleby museum från sydväst",
-  "summary": "En bild av Nykarleby museum från sydväst, taget 1986. Museet var förr Norra tullhuset. Sidan berättar också om ankaret och björken framför museet.",
+  "title": "Nykarleby museum",
+  "summary": "Nykarleby museum i det före detta Norra tullhuset, fotograferat från sydväst av Lars Pensar 1986. Till vänster syns V.K.E. Wichmanns gård och köttkontrollen, och ankaret som nu står vid kyrkan stod då vid museet.",
   "topics": [
-    "museet",
-    "norra tullhuset",
-    "1986",
-    "fotografi"
+    "museum",
+    "tull"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotograf 1986."
-    },
-    {
-      "name": "Alf. Björklund",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Tillverkade en höghjuling som förvaras på museet."
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Har skrivit om museet."
-    },
-    {
-      "name": "Oskar Holmqvist",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Har skrivit om museet."
+      "roles": [
+        "fotograf"
+      ]
     },
     {
       "name": "V.K.E. Wichmann",
       "alternateNames": [],
-      "roles": [],
-      "description": "Hans gård låg längst till vänster i bilden."
+      "roles": []
+    },
+    {
+      "name": "Alf. Björklund",
+      "alternateNames": [],
+      "roles": [
+        "tillverkare av höghjuling"
+      ]
+    },
+    {
+      "name": "Hedström",
+      "alternateNames": [],
+      "roles": [
+        "direktör"
+      ]
     }
   ],
   "places": [
     {
-      "name": "nykarleby museum",
+      "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Förr Norra tullhuset.",
+      "alternateNames": [
+        "Norra tullhuset"
+      ],
+      "uses": [
+        {
+          "use": "tullhus"
+        },
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -56,27 +59,83 @@
       }
     },
     {
-      "name": "köttkontrollen",
+      "name": "V.K.E. Wichmanns gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Köttkontrollen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns till vänster."
+      "uses": [
+        {
+          "use": "köttkontroll"
+        }
+      ]
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Jussila",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Alf. Björklund kallas Jussilabon.",
+      "geo": {
+        "lat": 63.3954227,
+        "lng": 22.5015161,
+        "match": "name",
+        "gazetteerName": "jussila",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Munsala hembygdsmuseum",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Fotot tas",
+      "title": "Fotografi av museet",
       "date": {
         "year": 1986,
-        "circa": false,
-        "text": "1986"
+        "circa": false
       },
-      "people": [],
-      "places": []
+      "description": "Lars Pensar fotograferade Nykarleby museum, det före detta Norra tullhuset, från sydväst 1986.",
+      "people": [
+        "Lars Pensar"
+      ],
+      "places": [
+        "Nykarleby museum"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby museum"
+      ],
+      "year": 1986
+    }
+  ],
   "contentHash": "3ef47634ac2d2e71ffa58b3c7dae231f0bbfa70e2ea9fcf0c841e297ae96d657",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

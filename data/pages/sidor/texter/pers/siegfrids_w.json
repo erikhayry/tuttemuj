@@ -1,24 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/siegfrids_w.html",
-  "title": "Nekrolog över Handlanden Wilhelm Siegfrids",
-  "summary": "Nekrolog över handlanden Wilhelm Siegfrids, född i Soklot, som växte upp som torparson, blev folkskolans primus och redan som 14-åring ambulerande lärare i byarna. Begravningen i oktober 1915 samlade ett långt sorgetåg.",
+  "title": "Nekrolog över handlanden Wilhelm Siegfrids",
+  "summary": "Nekrolog från 1915 över handlanden Wilhelm Siegfrids, torparson från Socklot som blev ambulerande lärare redan som 14-åring. Efter fyra år av tungt arbete i Mexiko och Arizona öppnade han 1904 en kolonialvaruaffär i Socklot och flyttade 1910 huvudaffären till Nykarleby.",
   "topics": [
-    "nekrolog",
-    "handlande",
-    "Soklot",
-    "folkskola"
+    "handel",
+    "ambulerande skola",
+    "emigration",
+    "nekrolog"
   ],
   "people": [
     {
       "name": "Wilhelm Siegfrids",
-      "alternateNames": [
-        "Wilhelm Sigfrids"
-      ],
+      "alternateNames": [],
       "birthYear": 1875,
       "deathYear": 1915,
       "roles": [
         "handlande",
-        "ambulerande lärare"
+        "ambulerande lärare",
+        "gefrejter"
       ]
     },
     {
@@ -27,27 +26,33 @@
       "roles": [
         "torpare"
       ],
-      "description": "Fadern."
+      "description": "Far till Wilhelm."
     },
     {
       "name": "Stina Lisa",
       "alternateNames": [],
       "roles": [],
-      "description": "Modern."
+      "description": "Mor till Wilhelm."
+    },
+    {
+      "name": "Christina Björklund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sondotter till Wilhelm, lämnade materialet."
     }
   ],
   "places": [
     {
-      "name": "Soklot",
+      "name": "Socklot",
       "kind": "village",
       "alternateNames": [
-        "Socklot"
+        "Soklot"
       ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
@@ -77,63 +82,145 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Siegfrids kolonialvaruaffär",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Startad i Socklot 1904, huvudaffären flyttad till Nykarleby.",
+      "uses": [
+        {
+          "use": "kolonialvaruaffär",
+          "startYear": 1904
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Wilhelm Siegfrids föds i Soklot",
+      "title": "Wilhelm Siegfrids föds",
       "date": {
         "year": 1875,
         "month": 4,
         "day": 23,
-        "circa": false
+        "circa": false,
+        "text": "den 23 april 1875"
       },
+      "description": "Wilhelm Siegfrids föddes i ett torparhem i Socklot.",
+      "people": [
+        "Wilhelm Siegfrids",
+        "Simon Siegfrids",
+        "Stina Lisa"
+      ],
+      "places": [
+        "Socklot"
+      ]
+    },
+    {
+      "title": "Primus från folkskolan",
+      "date": {
+        "year": 1890,
+        "circa": false,
+        "text": "År 1890"
+      },
+      "description": "Wilhelm Siegfrids gick ut folkskolan som bäst i sin årskurs.",
+      "people": [
+        "Wilhelm Siegfrids"
+      ],
+      "places": []
+    },
+    {
+      "title": "Kolonialvaruaffär i Socklot",
+      "date": {
+        "year": 1904,
+        "circa": false,
+        "text": "1904"
+      },
+      "description": "Wilhelm Siegfrids öppnade en kolonialvaruaffär i Socklot med pengar han sparat i Amerika.",
       "people": [
         "Wilhelm Siegfrids"
       ],
       "places": [
-        "Soklot"
+        "Siegfrids kolonialvaruaffär",
+        "Socklot"
       ]
     },
     {
-      "title": "Siegfrids börjar folkskolan",
+      "title": "Flytt till Nykarleby",
       "date": {
-        "year": 1886,
-        "circa": false
+        "year": 1910,
+        "circa": false,
+        "text": "1910"
       },
+      "description": "Wilhelm Siegfrids flyttade sin huvudaffär och sig själv till Nykarleby.",
       "people": [
         "Wilhelm Siegfrids"
       ],
       "places": []
     },
     {
-      "title": "Siegfrids dimitteras som årsavdelningens primus",
-      "date": {
-        "year": 1890,
-        "circa": false
-      },
-      "people": [
-        "Wilhelm Siegfrids"
-      ],
-      "places": []
-    },
-    {
-      "title": "Wilhelm Siegfrids begravs",
+      "title": "Wilhelm Siegfrids dör",
       "date": {
         "year": 1915,
         "month": 10,
-        "day": 22,
-        "circa": false
+        "day": 16,
+        "circa": false,
+        "text": "den 16 oktober 1915"
       },
+      "description": "Handlanden Wilhelm Siegfrids dog efter en lång bröstsjukdom och begravdes den 22 oktober.",
       "people": [
         "Wilhelm Siegfrids"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En fattig torparpojke från Socklot säljer egna kartor till klasskamraterna för att ha råd med skolböcker. Som vuxen sliter han fyra år i Mexikos och Arizonas skogar för att kunna öppna en egen butik hemma.",
+    "reason": "Resan från torp till urskog och tillbaka ger en tydlig båge med starka bilder.",
+    "characters": [
+      "Wilhelm Siegfrids"
+    ],
+    "places": [
+      "Socklot",
+      "Siegfrids kolonialvaruaffär"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Wilhelm Siegfrids",
+      "place": "Socklot",
+      "relation": "born",
+      "startYear": 1875,
+      "endYear": 1875
+    },
+    {
+      "person": "Wilhelm Siegfrids",
+      "place": "Socklot",
+      "relation": "worked"
+    },
+    {
+      "person": "Wilhelm Siegfrids",
+      "place": "Kovjoki",
+      "relation": "worked"
+    },
+    {
+      "person": "Wilhelm Siegfrids",
+      "place": "Markby",
+      "relation": "worked"
+    },
+    {
+      "person": "Wilhelm Siegfrids",
+      "place": "Siegfrids kolonialvaruaffär",
+      "relation": "ran",
+      "startYear": 1904,
+      "endYear": 1915
+    }
+  ],
+  "images": [],
   "contentHash": "5b84521e7d7ba64aa328b96671588054c196356ee075a9ed281343c2f6d3cc56",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

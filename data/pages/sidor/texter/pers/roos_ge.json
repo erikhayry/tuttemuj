@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/roos_ge.html",
   "title": "Minnesruna över Gustav Eliel Roos i Österbottniska Posten 1932",
-  "summary": "Dödsruna över apotekaren Gustav Eliel Roos, född i Nykarleby, som drev apoteket i hemstaden 1901–1916 och satt i stadsfullmäktige.",
+  "summary": "Apotekaren Gustav Eliel Roos, född i Nykarleby 1861, ägde apoteket i hemstaden från 1901 till 1916. Minnesrunan från 1932 berättar också om hans år i Alavo och Vasa och hans uppdrag i stadsfullmäktige och drätselkammaren.",
   "topics": [
-    "dödsruna",
+    "minnesruna",
     "apotek",
-    "stadsfullmäktige"
+    "kommunalförvaltning"
   ],
   "people": [
     {
@@ -17,8 +17,11 @@
       "deathYear": 1932,
       "roles": [
         "apotekare",
+        "provisor",
+        "bankföreståndare",
         "stadsfullmäktig"
-      ]
+      ],
+      "description": "Född i Nykarleby, ägde apoteket där 1901–1916; dog på kommunala sjukhuset i Vasa."
     },
     {
       "name": "Elias Roos",
@@ -28,6 +31,20 @@
         "rådman"
       ],
       "description": "Gustav Eliels far."
+    },
+    {
+      "name": "Anna Ottilia von Essen",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gustav Eliels mor."
+    },
+    {
+      "name": "Ekroos",
+      "alternateNames": [],
+      "roles": [
+        "apotekare"
+      ],
+      "description": "Apotekare i Nykarleby som Roos arbetade hos."
     }
   ],
   "places": [
@@ -36,6 +53,12 @@
       "kind": "building",
       "alternateNames": [
         "Nykarleby apotek"
+      ],
+      "description": "Apoteket i Nykarleby.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
       ],
       "geo": {
         "lat": 63.5241233,
@@ -49,15 +72,18 @@
   ],
   "events": [
     {
-      "title": "Gustav Eliel Roos föds i Nykarleby",
+      "title": "Gustav Eliel Roos föds",
       "date": {
         "year": 1861,
         "month": 10,
         "day": 21,
-        "circa": false
+        "circa": false,
+        "text": "den 21 oktober 1861"
       },
+      "description": "Apotekaren Gustav Eliel Roos föddes i Nykarleby som son till rådman Elias Roos.",
       "people": [
-        "Gustav Eliel Roos"
+        "Gustav Eliel Roos",
+        "Elias Roos"
       ],
       "places": []
     },
@@ -65,8 +91,11 @@
       "title": "Roos köper apoteket i Nykarleby",
       "date": {
         "year": 1901,
-        "circa": false
+        "endYear": 1916,
+        "circa": false,
+        "text": "Följande år köpte han apoteket i sin hemstad ... till år 1916"
       },
+      "description": "Gustav Eliel Roos köpte apoteket i Nykarleby och bodde i staden tills han flyttade till Vasa.",
       "people": [
         "Gustav Eliel Roos"
       ],
@@ -75,22 +104,13 @@
       ]
     },
     {
-      "title": "Roos flyttar till Vasa",
-      "date": {
-        "year": 1916,
-        "circa": false
-      },
-      "people": [
-        "Gustav Eliel Roos"
-      ],
-      "places": []
-    },
-    {
-      "title": "Gustav Eliel Roos avlider i Vasa",
+      "title": "Gustav Eliel Roos dör",
       "date": {
         "year": 1932,
-        "circa": false
+        "circa": false,
+        "text": "Österbottniska Posten, 9 september 1932"
       },
+      "description": "Förre apotekaren Gustav Eliel Roos dog på kommunala sjukhuset i Vasa 70 år gammal.",
       "people": [
         "Gustav Eliel Roos"
       ],
@@ -98,8 +118,29 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gustav Eliel Roos",
+      "place": "Apoteket",
+      "relation": "owned",
+      "startYear": 1901,
+      "endYear": 1916
+    },
+    {
+      "person": "Gustav Eliel Roos",
+      "place": "Apoteket",
+      "relation": "worked"
+    },
+    {
+      "person": "Ekroos",
+      "place": "Apoteket",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "87040cb28c53c9288a60132ffe5e95ce87e267e2aa1625a3de8d7c3ebc19c928",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

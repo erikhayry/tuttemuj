@@ -1,22 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nystromj60_op40.html",
   "title": "Johannes Nyström 60 år i Österbottniska Posten 1940",
-  "summary": "Hyllning till pastorn och folkhögskoleföreståndaren Johannes Nyström på 60-årsdagen. Texten följer hans väg från Nykarleby seminarium via flykt från värnplikten till studier och prästvigning i Amerika och ledarskapet för Kristliga folkhögskolan.",
+  "summary": "Pastor Johannes Nyström, föreståndare för Kristliga folkhögskolan i Nykarleby, fyllde 60 år 1940. Hyllningen berättar hur han flydde de ryska värnpliktsuppbåden till Amerika, prästvigdes där och kom hem för att leda skolan.",
   "topics": [
     "födelsedag",
     "folkhögskola",
     "emigration",
-    "Österbottniska Posten"
+    "präst"
   ],
   "people": [
     {
       "name": "Johannes Nyström",
       "alternateNames": [],
-      "birthYear": 1880,
       "roles": [
         "pastor",
         "folkhögskoleföreståndare"
-      ]
+      ],
+      "description": "Född i Nedervetil; prästvigd i Amerika 1913, ledare för Kristliga folkhögskolan från 1920."
     }
   ],
   "places": [
@@ -24,6 +24,13 @@
       "name": "Kristliga folkhögskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Folkhögskola i Nykarleby, startad hösten 1919.",
+      "uses": [
+        {
+          "use": "folkhögskola",
+          "startYear": 1919
+        }
+      ],
       "geo": {
         "lat": 63.5275083,
         "lng": 22.5269437,
@@ -36,8 +43,11 @@
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -51,61 +61,28 @@
   ],
   "events": [
     {
-      "title": "Nyström dimitteras från Nykarleby seminarium",
+      "title": "Nyström fyller 60",
       "date": {
-        "year": 1902,
-        "circa": false
+        "year": 1940,
+        "month": 7,
+        "day": 29,
+        "circa": false,
+        "text": "På måndagen den 29 juli"
       },
-      "people": [
-        "Johannes Nyström"
-      ],
-      "places": [
-        "Nykarleby seminarium"
-      ]
-    },
-    {
-      "title": "Nyström prästvigs i Amerika",
-      "date": {
-        "year": 1913,
-        "circa": false
-      },
+      "description": "Pastor Johannes Nyström, föreståndare för Kristliga folkhögskolan i Nykarleby, fyllde 60 år.",
       "people": [
         "Johannes Nyström"
       ],
       "places": []
     },
     {
-      "title": "Kristliga folkhögskolan i Nykarleby startar",
+      "title": "Nyström prästvigs",
       "date": {
-        "year": 1919,
-        "circa": false
+        "year": 1913,
+        "circa": false,
+        "text": "1913"
       },
-      "people": [],
-      "places": [
-        "Kristliga folkhögskolan"
-      ]
-    },
-    {
-      "title": "Nyström blir föreståndare för Kristliga folkhögskolan",
-      "date": {
-        "year": 1920,
-        "circa": false
-      },
-      "people": [
-        "Johannes Nyström"
-      ],
-      "places": [
-        "Kristliga folkhögskolan"
-      ]
-    },
-    {
-      "title": "Johannes Nyström fyller 60 år",
-      "date": {
-        "year": 1940,
-        "month": 7,
-        "day": 29,
-        "circa": false
-      },
+      "description": "Johannes Nyström prästvigdes i Amerika och tjänade den evangelisk-lutherska kyrkan där.",
       "people": [
         "Johannes Nyström"
       ],
@@ -113,8 +90,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Johannes Nyström",
+      "place": "Kristliga folkhögskolan",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "90da46846641103b143bc62e41b143bcdbde5642053ae5b30632ecca29257aad",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

@@ -1,34 +1,53 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/birckjlrusfv.htm",
-  "title": "Minnesruna över J. L. Birck 1971",
-  "summary": "Minnesruna över skolmannen J. L. Birck, född i Nykarleby 1886 och föreståndare för en folkskola i Jakobstad. Han var far till historikern Erik Birck.",
+  "title": "Minnesruna över J. L. Birck (1971)",
+  "summary": "Minnesord över skolrådet Johan Ludvig Birck (1886–1971), född i Nykarleby och utexaminerad från Nykarleby seminarium 1909. Han ledde Lagmans folkskola i Jakobstad till 1953 och forskade och skrev sedan om hembygdens historia.",
   "topics": [
-    "skolväsen",
+    "skola",
+    "lärare",
     "minnesruna",
-    "Jakobstad"
+    "lokalhistoria"
   ],
   "people": [
     {
-      "name": "Johan Ludvig Birck",
+      "name": "J. L. Birck",
       "alternateNames": [
-        "J. L. Birck",
-        "Ludvig Birck"
+        "Johan Ludvig Birck"
       ],
       "birthYear": 1886,
       "deathYear": 1971,
       "roles": [
+        "folkskollärare",
         "folkskolföreståndare",
         "skolråd",
+        "forskare",
         "publicist"
-      ],
-      "description": "Far till Erik Birck."
+      ]
     }
   ],
   "places": [
     {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -37,51 +56,113 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Jakobstad",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Lagmans folkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Folkskola i Jakobstad.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Dimitterad från Nykarleby seminarium",
+      "title": "J. L. Birck föds",
       "date": {
-        "year": 1909,
-        "circa": false
+        "year": 1886,
+        "month": 6,
+        "day": 18,
+        "circa": false,
+        "text": "den 18 juni 1886"
       },
+      "description": "Johan Ludvig Birck föddes i Nykarleby.",
       "people": [
-        "Johan Ludvig Birck"
+        "J. L. Birck"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Nykarleby"
       ]
     },
     {
-      "title": "Får skolrådstiteln",
+      "title": "Dimission från seminariet",
+      "date": {
+        "year": 1909,
+        "circa": false,
+        "text": "1909"
+      },
+      "description": "J. L. Birck dimitterades från Nykarleby seminarium och blev folkskollärare i Jakobstad.",
+      "people": [
+        "J. L. Birck"
+      ],
+      "places": [
+        "Nykarleby seminarium",
+        "Jakobstad"
+      ]
+    },
+    {
+      "title": "Skolråds titel",
       "date": {
         "year": 1953,
-        "circa": false
+        "circa": false,
+        "text": "1953"
       },
+      "description": "J. L. Birck fick skolråds namn och värdighet av republikens president.",
       "people": [
-        "Johan Ludvig Birck"
+        "J. L. Birck"
       ],
       "places": []
     },
     {
-      "title": "Avlider i Jakobstad",
+      "title": "J. L. Birck dör",
       "date": {
         "year": 1971,
         "month": 5,
         "day": 1,
         "circa": false,
-        "text": "1 maj 1971"
+        "text": "Den 1 maj 1971"
       },
+      "description": "Skolrådet J. L. Birck dog i Jakobstad, 84 år gammal.",
       "people": [
-        "Johan Ludvig Birck"
+        "J. L. Birck"
       ],
-      "places": []
+      "places": [
+        "Jakobstad"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "J. L. Birck",
+      "place": "Nykarleby",
+      "relation": "born"
+    },
+    {
+      "person": "J. L. Birck",
+      "place": "Lagmans folkskola",
+      "relation": "worked",
+      "startYear": 1927,
+      "endYear": 1953
+    },
+    {
+      "person": "J. L. Birck",
+      "place": "Jakobstad",
+      "relation": "died"
+    }
+  ],
+  "images": [],
   "contentHash": "086499bc62758dcf0126ecb7dee6ff56358e449c191fc6b995bd50619a6c818d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

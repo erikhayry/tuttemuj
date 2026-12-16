@@ -1,41 +1,58 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/istagnin.htm",
-  "title": "Isupptagning på älven",
-  "summary": "En bild från 1950-talet där is tas upp på älven nedanför Fåfängan för mejeriets kylbehov. Sidan innehåller minnen av hur bönderna hämtade is med häst och släde.",
+  "title": "Istagning på älven",
+  "summary": "Ännu på 1950-talet sågades is ur älven nedanför Fåfängan för mejeriets kylbehov. Jorma Metso minns hur barnen fick åka med böndernas slädar, som blev allt vådligare mot kvällen när bönderna blivit lite påstrukna.",
   "topics": [
-    "isupptagning",
-    "älven",
-    "mejeriet",
-    "1950-talet"
+    "istagning",
+    "mejeri",
+    "vinter",
+    "barndomsminnen"
   ],
   "people": [
     {
       "name": "Rabbe Storå",
       "alternateNames": [],
-      "roles": [],
-      "description": "Pojken på bilden."
+      "roles": []
     },
     {
       "name": "Margareta Storå",
       "alternateNames": [],
       "roles": [
-        "teckningslärare"
-      ],
-      "description": "Fotograf. Teckningslärare vid Samskolan 1958–67."
+        "teckningslärare",
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Jorma Metso",
       "alternateNames": [],
-      "roles": [],
-      "description": "Berättar om isupptagningen."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "fåfängan",
-      "kind": "other",
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Fåfängan",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Isen togs upp nedanför.",
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -46,10 +63,15 @@
       }
     },
     {
-      "name": "mejeriet",
+      "name": "Mejeriet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Isen användes i mejeriet.",
+      "description": "Mejeriet fyllde sitt isförråd med is från älven.",
+      "uses": [
+        {
+          "use": "mejeri"
+        }
+      ],
       "geo": {
         "lat": 63.52116485527564,
         "lng": 22.527155272004673,
@@ -60,10 +82,10 @@
       }
     },
     {
-      "name": "kraftverksdammen",
-      "kind": "other",
+      "name": "Kraftverksdammen",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Isen hämtades strax söder om den.",
+      "description": "Isen hämtades strax söder om dammen.",
       "geo": {
         "lat": 63.5255386,
         "lng": 22.5281527,
@@ -72,23 +94,91 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Hällgrund",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Här har en iskällare använts långt senare.",
+      "geo": {
+        "lat": 63.641935178752654,
+        "lng": 22.417153909643126,
+        "match": "name",
+        "gazetteerName": "soklothällan",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Is tas upp för mejeriet",
+      "title": "Istagning för mejeriet",
       "date": {
         "year": 1950,
+        "endYear": 1959,
         "circa": false,
-        "text": "på 50-talet"
+        "text": "ännu på 50-talet"
       },
+      "description": "Bönder tog is på älven nedanför Fåfängan i Nykarleby och körde den med häst och släde till mejeriets isförråd.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby älv",
+        "Fåfängan",
+        "Mejeriet"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "En vinterdag kommer bönderna med häst och släde till älven nedanför kraftverksdammen för att hämta is till mejeriet. Barnen tigger sig upp på slädarna, och när kvällen kommer och bönderna blivit lite påstrukna blir åkturerna allt vildare.",
+    "reason": "En livlig vinterscen med barn, hästar, is och en gnutta fara som passar perfekt för bildserie.",
+    "characters": [
+      "Jorma Metso"
+    ],
+    "places": [
+      "Nykarleby älv",
+      "Mejeriet",
+      "Kraftverksdammen"
+    ]
+  },
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Margareta Storå",
+      "place": "Samskolan",
+      "relation": "worked",
+      "startYear": 1958,
+      "endYear": 1967
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby älv"
+      ]
+    }
+  ],
   "contentHash": "555a924d8c42e8b4c2656a3de773cd5cbce57cfe2c8287d5eef48337cf0d2489",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

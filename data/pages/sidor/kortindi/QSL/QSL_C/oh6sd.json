@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/QSL/QSL_C/oh6sd.htm",
   "title": "Lauri Kangas, OH6SD, QSL-kort",
-  "summary": "Lauri Kangas från Munsala byggde själv sin radioutrustning och hördes ofta på 40 meter. Han blev silent key 1989, och hans son Lars Kangas blev också radioamatör.",
+  "summary": "Bonden Lauri Kangas från Jussila i Munsala var radioamatör med anropet OH6SD. Han byggde en stor quadantenn som han vred för hand genom vindsfönstret, och han sägs ha hörts ända till USA. Han dog 1989, och sonen Lars blev också radioamatör.",
   "topics": [
     "qsl",
     "radioamatörer",
-    "quad",
+    "antenner",
     "munsala"
   ],
   "people": [
@@ -14,36 +14,111 @@
       "alternateNames": [],
       "deathYear": 1989,
       "roles": [
-        "bonde"
+        "bonde",
+        "radioamatör"
       ],
-      "description": "Radioamatör med anropet OH6SD."
+      "description": "Radioamatör med anropet OH6SD, uppvuxen i Jussila i Munsala, senare anställd vid oljedepån i Kanäs. Dog 62 år gammal."
     },
     {
       "name": "Lars Kangas",
       "alternateNames": [],
-      "roles": [],
+      "roles": [
+        "radioamatör"
+      ],
       "description": "Son till Lauri, radioamatör med anropet OH6KD."
+    },
+    {
+      "name": "Arne Nylund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll korten och berättade."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Jussila",
+      "kind": "farm",
+      "alternateNames": [
+        "Jussila i Munsala"
+      ],
+      "description": "Där Lauri Kangas växte upp, i Munsala.",
+      "geo": {
+        "lat": 63.3954227,
+        "lng": 22.5015161,
+        "match": "name",
+        "gazetteerName": "jussila",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Oljedepån i Kanäs",
+      "kind": "building",
+      "alternateNames": [
+        "oljedepån i Munsala Kanäs"
+      ],
+      "uses": [
+        {
+          "use": "oljedepå"
+        }
+      ]
+    }
+  ],
   "events": [
     {
-      "title": "Silent key",
+      "title": "Lauri Kangas dör",
       "date": {
         "year": 1989,
         "circa": false,
         "text": "1989"
       },
-      "description": "Lauri Kangas blir silent key, 62 år gammal.",
+      "description": "Radioamatören Lauri Kangas från Munsala, OH6SD, dör 62 år gammal.",
       "people": [
         "Lauri Kangas"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En bonde i Munsala bygger själv sin radiosändare och en jättelik antenn av bambu, som han vrider för hand genom vindsfönstret. Med bara 50 watt når han ut över havet och sägs vara den enda europén som hörs i USA på 40 meter.",
+    "reason": "Den hemmabyggda antennen och rösten som når över Atlanten ger en visuell och rolig berättelse.",
+    "characters": [
+      "Lauri Kangas"
+    ],
+    "places": [
+      "Jussila"
+    ]
+  },
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Lauri Kangas",
+      "place": "Jussila",
+      "relation": "lived"
+    },
+    {
+      "person": "Lauri Kangas",
+      "place": "Oljedepån i Kanäs",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "7b078150c04ae5ce48a3b2f022f6dba39564ae300b566b6d929f7da687ee6311",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

@@ -1,60 +1,122 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/svedlint_sfv.html",
-  "title": "Minnesruna över Thure Svedlin i Svenska Folkskolans vänners kalender (1960)",
-  "summary": "Minnesruna över Thure Svedlin, som lämnade sin akademiska bana när första världskriget bröt ut och arbetade för jägarrörelsen i Tyskland och Sverige. Han skrev under pseudonym propaganda mot den ryska förvaltningen.",
+  "title": "Minnesruna över Thure Svedlin (1960)",
+  "summary": "Minnesruna över Thure Svedlin från Nykarleby (död 1959), aktivist i jägarrörelsen som 1918 skaffade vapen åt de vita i det röda Helsingfors. Han ledde sedan Holger Schildts förlag i 30 år, och hans bokmärke visade kyrktuppen i födelsestaden.",
   "topics": [
-    "minnesruna",
     "jägarrörelsen",
-    "första världskriget",
-    "frihetskampen"
+    "1918 års krig",
+    "förlag",
+    "litteratur",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Thure Svedlin",
       "alternateNames": [
-        "Sven Puke"
+        "Sven Puke",
+        "Svensson",
+        "Strömberg med polisongerna"
       ],
       "deathYear": 1959,
       "roles": [
-        "fil.kand.",
-        "förlagschef"
+        "förlagschef",
+        "aktivist",
+        "författare"
       ]
+    },
+    {
+      "name": "Sven Donner",
+      "alternateNames": [
+        "Koponen"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Elin Svedlin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Thures hustru, bokbinderska."
+    },
+    {
+      "name": "Hans Ruin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev minnesrunan."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "description": "Kyrktuppen fanns på Svedlins bokägarmärke.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Svedlin deltar i Pfadfinder-kursen i Lockstedter Lager",
+      "title": "Till Lockstedter Lager",
       "date": {
         "year": 1915,
-        "month": 2,
-        "circa": false
+        "circa": false,
+        "text": "l februari 1915"
       },
+      "description": "Thure Svedlin reste till Pfadfinder-kursen i Lockstedter Lager i Tyskland.",
       "people": [
         "Thure Svedlin"
       ],
       "places": []
     },
     {
-      "title": "Svedlin tar sig över gränsen till Finland",
+      "title": "Vapenanskaffning i Helsingfors",
       "date": {
-        "year": 1917,
-        "month": 5,
-        "circa": false
+        "year": 1918,
+        "circa": false,
+        "text": "1918"
       },
+      "description": "Thure Svedlin organiserade i hemlighet vapen till de vita bataljonerna i det röda Helsingfors.",
       "people": [
         "Thure Svedlin"
       ],
       "places": []
     },
     {
-      "title": "Thure Svedlin avlider",
+      "title": "Chef för Schildts förlag",
+      "date": {
+        "year": 1928,
+        "circa": false,
+        "text": "från 1928"
+      },
+      "description": "Thure Svedlin blev chef för Holger Schildts förlag och ledde det till sin död.",
+      "people": [
+        "Thure Svedlin"
+      ],
+      "places": []
+    },
+    {
+      "title": "Thure Svedlin dör",
       "date": {
         "year": 1959,
         "month": 9,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "den 30 september 1959"
       },
+      "description": "Förlagschefen Thure Svedlin från Nykarleby dog hastigt, 68 år gammal.",
       "people": [
         "Thure Svedlin"
       ],
@@ -62,16 +124,20 @@
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Thure Svedlin kastar sin lärda framtid överbord när kriget bryter ut, tränar i Tyskland och slinker i maj 1917 genom passkontrollen in i Finland.",
-    "reason": "Ett äventyr med hemliga uppdrag, falskt namn och gränsövergång.",
+    "potential": "high",
+    "pitch": "En nyutexaminerad magister från Nykarleby blir under täcknamn som Puke och ”Strömberg med polisongerna” vapensmugglare åt de vita i det röda Helsingfors 1918. Han missar sista tåget norrut och måste klara sig med list och sinnesnärvaro.",
+    "reason": "Täcknamn, hemliga uppdrag och fara ger en spänningsserie.",
     "characters": [
-      "Thure Svedlin"
+      "Thure Svedlin",
+      "Sven Donner"
     ],
     "places": []
   },
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "6ee1c0db5a4f8524d4188a1a3cbe669dc3022c5b132e520654b2e1127ef681b0",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

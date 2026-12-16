@@ -1,62 +1,112 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/friberg_max.html",
   "title": "Veterinär Max Friberg",
-  "summary": "Porträtt av veterinären Max Friberg, som kom till Nykarleby 1922 som kommunalveterinär. Texten bygger på ett 60-årsreportage och en minnesbild om hans körning runt i distriktet i en öppen bil.",
+  "summary": "Veterinären Max Friberg kom till Nykarleby 1922 och bodde på telegrafkontorets gård. Han for runt i sitt distrikt i öppen bil och vadmalsdräkt, ägde Marielund en kort tid och flyttade 1927 till Kristinestad.",
   "topics": [
     "veterinär",
-    "djurhälsa",
-    "1920-tal",
-    "minnesbild"
+    "djur",
+    "minnen",
+    "auktion"
   ],
   "people": [
     {
       "name": "Max Friberg",
       "alternateNames": [],
-      "birthYear": 1888,
       "roles": [
         "veterinär",
         "kommunalveterinär",
-        "distriktsveterinär"
-      ],
-      "description": "Född 20 januari 1888. Kommunalveterinär i Sibbo 1914–1922 och i Nykarleby från 1922. Distriktsdjurläkare i Kristinestad från 1927."
+        "distriktsdjurläkare"
+      ]
     },
     {
       "name": "Kaarle Laurell",
       "alternateNames": [],
+      "deathYear": 1920,
       "roles": [
         "veterinär"
-      ],
-      "description": "Veterinär som avled i juni 1920."
+      ]
     },
     {
       "name": "Evald Granlund",
+      "alternateNames": [
+        "V. E. Granlund"
+      ],
+      "roles": [
+        "djurläkare",
+        "stadsveterinär"
+      ]
+    },
+    {
+      "name": "Hägglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Börje Wilkman",
       "alternateNames": [],
       "roles": [
-        "djurläkare"
-      ],
-      "description": "Stadsveterinär i Jakobstad. Annonserade mottagning i Nykarleby 1921."
+        "författare"
+      ]
+    },
+    {
+      "name": "Joel Nilsson",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "W. Kranck",
       "alternateNames": [],
       "roles": [
-        "veterinärkandidat"
+        "veterinärkandidat",
+        "kommunalveterinär"
+      ]
+    },
+    {
+      "name": "Karl Erik Ikäheimonen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Kalle Pekka Ikäheimonen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Esas Liisa",
+      "alternateNames": [
+        "Liisa Markkula"
       ],
-      "description": "Förordnades 1927 att tillfälligt förestå veterinärtjänsten i Nykarleby."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Marielund",
+      "name": "Telegrafkontorets gård",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Gården som Max Friberg köpte 1926 och ägde ett år."
+      "description": "Gård där Max Friberg bodde och tog emot patienter."
+    },
+    {
+      "name": "Gamla stationshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Inrättades till telegraf 1923.",
+      "uses": [
+        {
+          "use": "telegraf",
+          "startYear": 1923
+        }
+      ]
+    },
+    {
+      "name": "Marielund",
+      "kind": "building",
+      "alternateNames": []
     },
     {
       "name": "Borgaregatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Friberg hade sin bostad här 1927.",
       "geo": {
         "lat": 63.5232479,
         "lng": 22.5356973,
@@ -67,22 +117,56 @@
       }
     },
     {
-      "name": "Telegrafkontorets gård",
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Viks resandehem",
       "kind": "building",
       "alternateNames": [],
-      "description": "Där Friberg bodde 1922."
+      "uses": [
+        {
+          "use": "resandehem"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Anländer till Nykarleby och har mottagning",
+      "title": "Djurläkare tar emot hos Hägglund",
+      "date": {
+        "year": 1921,
+        "month": 4,
+        "day": 18,
+        "circa": false,
+        "text": "från och med måndagen den 18 april 1921"
+      },
+      "description": "Djurläkaren Evald Granlund från Jakobstad började ta emot djurpatienter i Nykarleby varje måndag.",
+      "people": [
+        "Evald Granlund",
+        "Hägglund"
+      ],
+      "places": []
+    },
+    {
+      "title": "Max Friberg kommer till Nykarleby",
       "date": {
         "year": 1922,
         "month": 9,
         "day": 15,
         "circa": false,
-        "text": "15 september 1922"
+        "text": "Den 15 september 1922"
       },
+      "description": "Veterinären Max Friberg kom till Nykarleby och tog emot i sin bostad på telegrafkontorets gård.",
       "people": [
         "Max Friberg"
       ],
@@ -91,11 +175,13 @@
       ]
     },
     {
-      "title": "Köper Marielund",
+      "title": "Friberg köper Marielund",
       "date": {
         "year": 1926,
-        "circa": false
+        "circa": false,
+        "text": "1926"
       },
+      "description": "Max Friberg köpte Marielund men ägde den bara ett år.",
       "people": [
         "Max Friberg"
       ],
@@ -104,47 +190,81 @@
       ]
     },
     {
-      "title": "Bortflyttningsauktion på Borgaregatan",
+      "title": "Bortflyttningsauktion",
       "date": {
         "year": 1927,
         "month": 5,
         "day": 21,
         "circa": false,
-        "text": "lördagen den 21 maj 1927"
+        "text": "Lördagen den 21 maj"
       },
+      "description": "Max Friberg höll auktion vid Borgaregatan i Nykarleby innan han flyttade till Kristinestad.",
       "people": [
-        "Max Friberg"
+        "Max Friberg",
+        "Joel Nilsson"
       ],
       "places": [
         "Borgaregatan"
       ]
     },
     {
-      "title": "Fyller 50 år",
+      "title": "Ny veterinär på Viks resandehem",
       "date": {
-        "year": 1938,
-        "month": 1,
-        "day": 20,
+        "year": 1927,
+        "month": 6,
+        "day": 10,
         "circa": false,
-        "text": "20 januari, notis i Suomen eläinlääkärilehti 1938"
+        "text": "Den 10 juni 1927"
       },
+      "description": "W. Kranck förordnades till veterinär i Nykarleby och tog emot på Viks resandehem.",
       "people": [
-        "Max Friberg"
+        "W. Kranck"
       ],
-      "places": []
+      "places": [
+        "Viks resandehem"
+      ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Veterinären Friberg kör runt i distriktet i en öppen bil och kontrollerar noga att alla knappar är knäppta innan han skakar hand. Sedan kommenterar han stammande dagens händelser, bland annat en höna som dött av en hunds bett.",
-    "reason": "En karaktärsbild med tydlig humor, men sidan ger bara några korta rader.",
+    "pitch": "Den stammande, fryntlige veterinären Max Friberg kör runt bland gårdarna i en öppen bil och vadmalsdräkt, kollar diskret att knapparna är knäppta innan han hälsar, och tröstar en bonde med att hönan som hunden bet ihjäl ändå skulle ha dött av ålder.",
+    "reason": "En komisk originalgestalt med tydliga visuella drag och en minnesvärd replik.",
     "characters": [
       "Max Friberg"
     ],
-    "places": []
+    "places": [
+      "Telegrafkontorets gård"
+    ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Max Friberg",
+      "place": "Telegrafkontorets gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Max Friberg",
+      "place": "Marielund",
+      "relation": "owned",
+      "startYear": 1926
+    },
+    {
+      "person": "W. Kranck",
+      "place": "Viks resandehem",
+      "relation": "worked",
+      "startYear": 1927
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1948
+    }
+  ],
   "contentHash": "dba2fdf6bc84e7cc46a8ac314da02508d4add1a705751a82cc6e2638fe0a9ced",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

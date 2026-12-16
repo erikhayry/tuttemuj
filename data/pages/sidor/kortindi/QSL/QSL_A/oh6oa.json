@@ -1,56 +1,153 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/QSL/QSL_A/oh6oa.htm",
-  "title": "Alarik Wiik OH6OA, QSL-kort",
-  "summary": "QSL-kort för Alarik Wiik, bonde i Soklot som byggde sin egen radioutrustning och var bland de första att bygga en SSB-sändare.",
+  "title": "Alarik Wiik, OH6OA QSL-kort",
+  "summary": "QSL-kort från Alarik Wiik, OH6OA, bonde i Socklot som blev radioamatör omkring 1949 och snart hade kontakt med alla kontinenter. Han byggde en av de första SSB-sändarna och var fadder för samskolans DX-klubb från omkring 1961.",
   "topics": [
-    "qsl",
+    "qsl-kort",
     "radioamatörer",
-    "soklot",
-    "ssb"
+    "dx-klubb",
+    "teknik"
   ],
   "people": [
     {
       "name": "Alarik Wiik",
       "alternateNames": [],
+      "deathYear": 1990,
       "roles": [
-        "bonde"
+        "bonde",
+        "radioamatör"
       ],
-      "description": "Byggde sin egen radioutrustning. Blev silent key 1990."
+      "description": "Anropssignal OH6OA, bodde i Socklot."
+    },
+    {
+      "name": "Bror Eng",
+      "alternateNames": [],
+      "roles": [
+        "radioamatör"
+      ],
+      "description": "Anropssignal OH6OB, fadder för DX-klubben."
+    },
+    {
+      "name": "Arne Nylund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om Alarik Wiik."
+    },
+    {
+      "name": "Jimmy Johnsson",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Bertil Bengtsson",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Soklot",
+      "name": "Socklot",
       "kind": "village",
-      "alternateNames": [],
+      "alternateNames": [
+        "Soklot"
+      ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby samskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5236294,
+        "lng": 22.5307873,
+        "match": "name",
+        "gazetteerName": "nykarleby samskola",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "DX-klubb bildas",
+      "title": "Radioamatörlicens",
+      "date": {
+        "year": 1949,
+        "circa": true,
+        "text": "ca 1949"
+      },
+      "description": "Bonden Alarik Wiik i Socklot fick radioamatörlicens och byggde själv sin utrustning.",
+      "people": [
+        "Alarik Wiik"
+      ],
+      "places": [
+        "Socklot"
+      ]
+    },
+    {
+      "title": "DX-klubben grundas",
       "date": {
         "year": 1961,
         "circa": true,
         "text": "ca 1961"
       },
-      "description": "Eleverna vid Nykarleby samskola bildar en DX-klubb, med det konstituerande mötet hemma hos Alarik Wiik.",
+      "description": "Elever vid Nykarleby samskola bildade en DX-klubb med konstituerande möte hemma hos Alarik Wiik, som tillsammans med Bror Eng blev klubbens fadder.",
+      "people": [
+        "Alarik Wiik",
+        "Bror Eng"
+      ],
+      "places": [
+        "Nykarleby samskola",
+        "Socklot"
+      ]
+    },
+    {
+      "title": "Alarik Wiik dör",
+      "date": {
+        "year": 1990,
+        "circa": false,
+        "text": "1990"
+      },
+      "description": "Radioamatören Alarik Wiik från Socklot dog 81 år gammal.",
       "people": [
         "Alarik Wiik"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En lugn bonde i Socklot bygger med hjälp av en engelsk handbok en radio så fin att hustrun låter den stå i vardagsrummet, och snart pratar han med hela världen och lär byns ungdomar telegrafi.",
+    "reason": "Kontrasten mellan bondgården och kontakten med alla kontinenter ger en charmig berättelse.",
+    "characters": [
+      "Alarik Wiik"
+    ],
+    "places": [
+      "Socklot"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Alarik Wiik",
+      "place": "Socklot",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "2f5e3f4b451e41ee95f527c1fdd71d4f4823b168440c03795358655604c4aa55",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

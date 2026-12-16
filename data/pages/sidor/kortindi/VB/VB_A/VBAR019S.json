@@ -1,14 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/VB/VB_A/VBAR019S.HTM",
-  "title": "Vy från Nybroforsen mot kyrkan 1902",
-  "summary": "Vy från Nybroforsen mot kyrkan på ett nyårskort från 1902, skickat från Nykarleby till Viborg. Kortet finns också i Nykarleby stadsbibliotek.",
+  "title": "Vy från Nybroforsen mot kyrkan",
+  "summary": "Vykort med vy från Nybroforsen mot kyrkan, utgivet av V. E. Björkboms bokhandel. Emilia Öhman skickade det med en nyårshälsning till Viborg i december 1902; ett exemplar finns i Nykarleby stadsbiblioteks samling.",
   "topics": [
-    "nybroforsen",
-    "kyrkan",
-    "nyårskort",
-    "1902"
+    "vykort",
+    "älven",
+    "kyrkan"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Emilia Öhman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av vykortet."
+    }
+  ],
   "places": [
     {
       "name": "Nybroforsen",
@@ -24,8 +30,8 @@
       }
     },
     {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
+      "name": "Kyrkan",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5225543,
@@ -35,6 +41,26 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nykarleby stadsbibliotek",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bibliotek"
+        }
+      ]
+    },
+    {
+      "name": "V. E. Björkboms bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
     }
   ],
   "events": [
@@ -47,14 +73,27 @@
         "circa": false,
         "text": "30 december 1902"
       },
-      "description": "Kortet skickas från Nykarleby till Viborg.",
-      "people": [],
+      "description": "Emilia Öhman skickar ett vykort med vy mot kyrkan från Nykarleby till Viborg.",
+      "people": [
+        "Emilia Öhman"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nybroforsen",
+        "Kyrkan"
+      ]
+    }
+  ],
   "contentHash": "ae7377d2c977a6bf13cb9e3c6ffb02ed785dae6d094bdec1197e895e1c8421d3",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

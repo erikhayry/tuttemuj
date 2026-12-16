@@ -1,20 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/juthba05.htm",
   "title": "Panorama från Juthbackaallén 8 juli 2005",
-  "summary": "En panorama från Juthbackaallén, taget 2005. Herrgården på Juthbacka är från 1821.",
+  "summary": "Ett panorama från allén vid Juthbacka herrgård en julikväll 2005. Texten nämner att herrgården är från 1821, att hotellet byggdes på 1980-talet och att Woldemars sommarcafé öppnade här sommaren 2014.",
   "topics": [
     "panorama",
-    "juthbacka",
-    "herrgården",
-    "2005"
+    "herrgård",
+    "juthbacka"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Jeffe",
+      "alternateNames": [],
+      "roles": [
+        "chaufför"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "juthbacka",
+      "name": "Juthbackaallén",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Juthbacka",
       "kind": "farm",
-      "alternateNames": [],
-      "description": "Herrgården från 1821.",
+      "alternateNames": [
+        "Juthbacka herrgård"
+      ],
+      "description": "Herrgård från 1821.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -25,39 +39,83 @@
       }
     },
     {
-      "name": "juthbackaallén",
+      "name": "Juthbacka hotell",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hotell byggt av Byggnadsbyrå Kaustinen och Kattil, kanske 1984.",
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ]
+    },
+    {
+      "name": "Woldemars sommarcafé",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "café",
+          "startYear": 2014
+        }
+      ]
+    },
+    {
+      "name": "Juthasvägen",
       "kind": "street",
       "alternateNames": [],
-      "description": "Fotografiet är taget här."
+      "geo": {
+        "lat": 63.5058416,
+        "lng": 22.5287879,
+        "match": "name",
+        "gazetteerName": "juthasvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Herrgården från 1821",
+      "title": "Herrgården byggs",
       "date": {
         "year": 1821,
         "circa": false,
-        "text": "1821"
+        "text": "Herrgården från 1821"
       },
+      "description": "Juthbacka herrgård i Nykarleby är från 1821.",
       "people": [],
-      "places": []
+      "places": [
+        "Juthbacka"
+      ]
     },
     {
-      "title": "Fotografiet tas",
+      "title": "Hotellet vid Juthbacka byggs",
       "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 8,
-        "circa": false,
-        "text": "8 juli 2005"
+        "year": 1984,
+        "circa": true,
+        "text": "byggdes 1984(?)"
       },
+      "description": "Hotellet vid Juthbacka herrgård byggdes, troligen 1984.",
       "people": [],
-      "places": []
+      "places": [
+        "Juthbacka hotell"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Juthbackaallén"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "2bbcaa6ac2f4e9aa37ce5515b7e76c645176ca39ff80abb8642d6f1eed65659b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

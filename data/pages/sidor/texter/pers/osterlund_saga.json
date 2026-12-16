@@ -1,37 +1,131 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/osterlund_saga.html",
   "title": "Saga väcker uppmärksamhet på stan av Margaretha Sundkvist",
-  "summary": "Reportage om elegant 90-åriga Saga Österlund i Nykarleby, som går i päls och högklackat och har egen stil. Hon pratar om kläder, hår, tro och livsglädje.",
+  "summary": "Saga Österlund från Vexala var barberare i Nykarleby i 70 år och drev Sagas herrfrisering tills hon gick i pension som 86-åring. Kurirens porträtt från 2017 visar en elegant 90-åring i päls och klackar och berättar om sambon Stig, 24 år yngre.",
   "topics": [
-    "reportage",
-    "mode",
-    "porträtt"
+    "barberare",
+    "porträtt",
+    "vardagsliv"
   ],
   "people": [
     {
       "name": "Saga Österlund",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "barberare"
+      ],
+      "description": "Född i Vexala i Munsala i en familj med elva barn; flyttade som 16-åring till Nykarleby som barberarlärling."
     },
     {
-      "name": "Margaretha Sundkvist",
+      "name": "Stig Andersson",
       "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
+      "roles": [],
+      "description": "Saga Österlunds livskamrat sedan 1977."
     },
     {
       "name": "Marie-Louise",
       "alternateNames": [],
       "roles": [],
-      "description": "Sagas dotter, som broderat ordspråk."
+      "description": "Saga Österlunds dotter som broderat ordspråk."
+    },
+    {
+      "name": "Margaretha Sundkvist",
+      "alternateNames": [],
+      "roles": [
+        "journalist"
+      ],
+      "description": "Skrev artikeln i Kuriren."
     }
   ],
-  "places": [],
-  "events": [],
-  "comicCandidate": null,
+  "places": [
+    {
+      "name": "Sagas herrfrisering",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Saga Österlunds frisersalong i Nykarleby, stängd vid årsskiftet 2012–2013.",
+      "uses": [
+        {
+          "use": "herrfrisering",
+          "endYear": 2013
+        }
+      ]
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bad- och tvättinrättningen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Där Saga drev raksalong.",
+      "uses": [
+        {
+          "use": "raksalong"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Saga Österlund går i pension",
+      "date": {
+        "year": 2012,
+        "endYear": 2013,
+        "circa": false,
+        "text": "vid årsskiftet 2012–2013"
+      },
+      "description": "Saga Österlund stängde sin herrfrisering i Nykarleby och gick i pension som 86-åring efter 70 år som barberare.",
+      "people": [
+        "Saga Österlund"
+      ],
+      "places": [
+        "Sagas herrfrisering"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Saga trippar i högklackade stövlar och päls genom vinterns Nykarleby. I 70 år har hennes drop-in-frisering varit stadens samlingsplats, och när hon som 50-åring blir ihop med 26-årige Stig pratar hela stan.",
+    "reason": "En färgstark huvudperson och frisersalongen som social mötesplats ger livliga scener.",
+    "characters": [
+      "Saga Österlund",
+      "Stig Andersson"
+    ],
+    "places": [
+      "Sagas herrfrisering"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Saga Österlund",
+      "place": "Vexala",
+      "relation": "born"
+    },
+    {
+      "person": "Saga Österlund",
+      "place": "Sagas herrfrisering",
+      "relation": "ran"
+    },
+    {
+      "person": "Saga Österlund",
+      "place": "Bad- och tvättinrättningen",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "0d0840c1fe99512a88076f3655d706f7c4051a7ea6a21804af8e18f1bdd7aef5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

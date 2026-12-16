@@ -1,42 +1,70 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/chaffisar.html",
-  "title": "Långtradarchaufförer i Nykarleby",
-  "summary": "Fotografier på lastbilar och chaufförer från Nykarleby, bland annat Magnus och Olof Frostdahl och Erik 'Tusi' Suomivirta. Bilderna är skickade av en släkting.",
+  "title": "Långtradarchaufförer",
+  "summary": "Kenneth Frostdahl delar bilder av tre långtradarchaufförer i släkten: Magnus Frostdahls Scania vid Nykarleby torg, Olof Frostdahl på väg ombord på Silja Serenade 1996 och Erik \"Tusi\" Suomivirta vid sin lastbil i Sverige 1971–72.",
   "topics": [
     "lastbilar",
     "transport",
-    "fotografi"
+    "fotografier"
   ],
   "people": [
     {
       "name": "Magnus Frostdahl",
       "alternateNames": [],
-      "roles": [],
-      "description": "Ägare till en Scania som fotograferades vid torget."
+      "roles": [
+        "långtradarchaufför",
+        "åkare"
+      ]
     },
     {
       "name": "Olof Frostdahl",
       "alternateNames": [],
-      "roles": [],
-      "description": "Körde en Volvo F1210 ombord på en färja år 1996."
+      "roles": [
+        "långtradarchaufför"
+      ]
     },
     {
       "name": "Erik Suomivirta",
       "alternateNames": [
+        "Tusi",
         "Erik \"Tusi\" Suomivirta"
       ],
       "roles": [
         "långtradarchaufför"
-      ],
-      "description": "Körde en långtradare till Norge 1971–72."
+      ]
+    },
+    {
+      "name": "Kenneth Frostdahl",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Rafael Sjöblom",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Leif Söderlund",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Gunnar Willman",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "torget",
+      "name": "Nykarleby torg",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Nykarleby torg, där en av lastbilarna fotograferades.",
+      "alternateNames": [
+        "Torget"
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -50,7 +78,11 @@
       "name": "Föreningsbanken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns i högra kanten på ett foto vid torget.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
       "geo": {
         "lat": 63.522965831833396,
         "lng": 22.529430187205104,
@@ -63,13 +95,27 @@
   ],
   "events": [
     {
-      "title": "Kör långtradare till Norge",
+      "title": "Ombord på Silja Serenade",
+      "date": {
+        "year": 1996,
+        "circa": false,
+        "text": "år 1996"
+      },
+      "description": "Olof Frostdahl körde ombord på Silja Serenade med sin Volvo-långtradare.",
+      "people": [
+        "Olof Frostdahl"
+      ],
+      "places": []
+    },
+    {
+      "title": "Långtradare till Norge",
       "date": {
         "year": 1971,
         "endYear": 1972,
         "circa": false,
-        "text": "1971–72"
+        "text": "år 1971–72"
       },
+      "description": "Erik \"Tusi\" Suomivirta körde långtradare till Norge.",
       "people": [
         "Erik Suomivirta"
       ],
@@ -77,8 +123,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby torg",
+        "Föreningsbanken"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1996
+    }
+  ],
   "contentHash": "7da92fc1f5df277e7800b342cf19fc0934f415123c451ec1f50af59d4e05ddf7",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

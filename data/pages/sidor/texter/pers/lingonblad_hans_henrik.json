@@ -1,34 +1,78 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/lingonblad_hans_henrik.html",
   "title": "Hans Henrik Lingonblad 1803–1888 i Nya Pressen",
-  "summary": "Dödsruna över Hans Henrik Lingonblad, kyrkoväktare i Nykarleby stads och landsförsamlingar i omkring 40 år. Sidan visar också listan över dem som fick medaljer för trogen tjänst samtidigt som han.",
+  "summary": "Dödsruna över Hans Henrik Lingonblad, kyrkoväktare i Nykarlebys församlingar i omkring 40 år, som dog 1888 nästan 85 år gammal. Han tjänade under fem kyrkoherdar och fick 1886 en silvermedalj för det nyttiga, vilket en bifogad notis listar tillsammans med andra belönade.",
   "topics": [
-    "dödsruna",
     "kyrkan",
     "kyrkoväktare",
-    "medaljer"
+    "medalj",
+    "dödsruna",
+    "nya pressen"
   ],
   "people": [
     {
       "name": "Hans Henrik Lingonblad",
-      "alternateNames": [],
+      "alternateNames": [
+        "H. H. Lingonblad"
+      ],
       "birthYear": 1803,
       "deathYear": 1888,
       "roles": [
-        "kyrkoväktare"
+        "kyrkoväktare",
+        "skomakare",
+        "tjärvräkare"
+      ],
+      "description": "Gift fyra gånger; tjänade under fem kyrkoherdar."
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [
+        "Birck"
+      ],
+      "roles": [
+        "författare"
       ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Hans Henrik Lingonblad avlider, 84 år gammal",
+      "title": "Lingonblad får silvermedalj",
+      "date": {
+        "year": 1886,
+        "circa": false,
+        "text": "Finland, 28.04.1886"
+      },
+      "description": "Kyrkoväktaren H. H. Lingonblad i Nykarleby församling fick silvermedalj med påskriften för det nyttiga.",
+      "people": [
+        "Hans Henrik Lingonblad"
+      ],
+      "places": []
+    },
+    {
+      "title": "Hans Henrik Lingonblad dör",
       "date": {
         "year": 1888,
         "month": 8,
         "day": 15,
-        "circa": false
+        "circa": false,
+        "text": "den 15 dennes (Nya Pressen 18.08.1888)"
       },
+      "description": "Kyrkoväktaren Hans Henrik Lingonblad i Nykarleby dog, 84 år och 8 månader gammal.",
       "people": [
         "Hans Henrik Lingonblad"
       ],
@@ -36,8 +80,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hans Henrik Lingonblad",
+      "place": "Nykarleby kyrka",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "a395ef6a88fc6617627ef71422e2a556c0642ea42c7a5ae0ad481734428bbabf",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

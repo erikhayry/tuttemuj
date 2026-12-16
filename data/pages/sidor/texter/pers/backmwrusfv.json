@@ -1,38 +1,47 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/backmwrusfv.htm",
-  "title": "Minnesruna över Woldemar Backman 1946",
-  "summary": "Minnesruna över professor Woldemar Backman, som föddes på släktgården Juthbacka utanför Nykarleby och var provinsialläkare i Nykarleby distrikt. Han skrev också om stadens släkter och historia.",
+  "title": "Minnesruna över Woldemar Backman i Svenska Folkskolans vänners kalender (1946)",
+  "summary": "Minnesord över läkaren Woldemar Backman, född 1870 på släktgården Juthbacka utanför Nykarleby och död 1946 på Malmska sjukhuset som han själv tagit initiativ till. På äldre dagar på det återköpta Juthbacka gjorde han Nykarleby till landets släktforskningsmässigt bäst utforskade stad.",
   "topics": [
     "läkare",
-    "ortshistoria",
     "genealogi",
-    "minnesruna"
+    "lokalhistoria",
+    "minnesord"
   ],
   "people": [
     {
       "name": "Woldemar Backman",
       "alternateNames": [
-        "Wold. Backman",
-        "Herman Woldemar Backman"
+        "Wold. Backman"
       ],
       "birthYear": 1870,
       "deathYear": 1946,
       "roles": [
         "läkare",
+        "kommunalläkare",
+        "stadsläkare",
+        "överläkare",
+        "provinsialläkare",
         "professor",
-        "provinsialläkare"
+        "genealog"
+      ]
+    },
+    {
+      "name": "Einar Hedström",
+      "alternateNames": [
+        "E. H."
       ],
-      "description": "Första ordförande i Svenskösterbottniska samfundet."
+      "roles": [
+        "skribent"
+      ]
     }
   ],
   "places": [
     {
       "name": "Juthbacka",
       "kind": "farm",
-      "alternateNames": [
-        "Jutbacka"
-      ],
-      "description": "Släktgården där han föddes. Han köpte tillbaka gården senare i livet.",
+      "alternateNames": [],
+      "description": "Släktgård strax utanför Nykarleby.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -41,71 +50,115 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Malmska sjukhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I Jakobstad.",
+      "uses": [
+        {
+          "use": "sjukhus",
+          "startYear": 1908
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Blir stadsläkare i Jakobstad",
+      "title": "Woldemar Backman föds",
       "date": {
-        "year": 1907,
-        "circa": false
+        "year": 1870,
+        "month": 3,
+        "day": 9,
+        "circa": false,
+        "text": "den 9 mars 1870"
       },
+      "description": "Läkaren Woldemar Backman föddes på släktgården Juthbacka strax utanför Nykarleby.",
       "people": [
         "Woldemar Backman"
       ],
-      "places": []
+      "places": [
+        "Juthbacka"
+      ]
     },
     {
-      "title": "Blir förste stadsläkare i Vasa",
+      "title": "Malmska sjukhuset öppnar",
       "date": {
-        "year": 1917,
+        "year": 1908,
         "circa": false
       },
+      "description": "Malmska sjukhuset i Jakobstad öppnade med Woldemar Backman som överläkare.",
       "people": [
         "Woldemar Backman"
       ],
-      "places": []
+      "places": [
+        "Malmska sjukhuset"
+      ]
     },
     {
-      "title": "Får professorstitel",
-      "date": {
-        "year": 1918,
-        "circa": false
-      },
-      "people": [
-        "Woldemar Backman"
-      ],
-      "places": []
-    },
-    {
-      "title": "Blir provinsialläkare i Nykarleby distrikt",
+      "title": "Provinsialläkare i Nykarleby",
       "date": {
         "year": 1923,
         "circa": false
       },
+      "description": "Woldemar Backman blev provinsialläkare i Nykarleby distrikt och flyttade till Juthbacka.",
       "people": [
         "Woldemar Backman"
       ],
-      "places": []
+      "places": [
+        "Juthbacka"
+      ]
     },
     {
-      "title": "Avlider",
+      "title": "Woldemar Backman dör",
       "date": {
         "year": 1946,
         "month": 3,
         "day": 18,
         "circa": false,
-        "text": "18 mars 1946"
+        "text": "Den 18 mars"
       },
+      "description": "Woldemar Backman dog efter ett slaganfall på Malmska sjukhuset i Jakobstad.",
       "people": [
         "Woldemar Backman"
       ],
-      "places": []
+      "places": [
+        "Malmska sjukhuset"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Woldemar Backman",
+      "place": "Juthbacka",
+      "relation": "born"
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Juthbacka",
+      "relation": "owned"
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Malmska sjukhuset",
+      "relation": "worked",
+      "startYear": 1908,
+      "endYear": 1917
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Malmska sjukhuset",
+      "relation": "died",
+      "startYear": 1946,
+      "endYear": 1946
+    }
+  ],
+  "images": [],
   "contentHash": "fc8872e3cf9de3069318f22f678167eb12b9cdce0fcab7aa49fa13ad44d4b58b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

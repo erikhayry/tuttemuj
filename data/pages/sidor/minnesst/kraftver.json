@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/kraftver.htm",
   "title": "Minnestavla över Nykarleby kraftverk",
-  "summary": "En minnestavla över Nykarleby kraftverk med texten ”Nykarleby kraftverk anno 1926”. Kraftverkets 80-årsjubileum firades i augusti 2006 med öppet hus och en historik.",
+  "summary": "En tavla med texten ”Nykarleby kraftverk anno 1926” minner om kraftverkets start. Kraftverkets 80-årsjubileum firades i augusti 2006 med öppet hus och laxsoppa på piren.",
   "topics": [
-    "kraftverket",
-    "1926",
+    "kraftverk",
+    "elektricitet",
     "jubileum",
-    "älven"
+    "minnestavlor"
   ],
   "people": [
     {
@@ -14,18 +14,29 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ],
-      "description": "Skrev historiken Nykarleby Kraftverk 1926–2006."
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "nykarleby kraftverk",
+      "name": "Nykarleby kraftverk",
       "kind": "building",
       "alternateNames": [
         "kraftverket"
       ],
-      "description": "Kraftverket i Nykarleby, med minnestavlan från 1926.",
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1926
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -34,40 +45,67 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Piren",
+      "kind": "landmark",
+      "alternateNames": [
+        "kraftverkspiren"
+      ]
     }
   ],
   "events": [
     {
-      "title": "Nykarleby kraftverk anno 1926",
+      "title": "Nykarleby kraftverk byggs",
       "date": {
         "year": 1926,
-        "circa": false
+        "circa": false,
+        "text": "ANNO 1926"
       },
+      "description": "Nykarleby kraftverk togs i bruk.",
       "people": [],
       "places": [
-        "nykarleby kraftverk"
+        "Nykarleby kraftverk"
       ]
     },
     {
-      "title": "Kraftverkets 80-årsjubileum",
+      "title": "Kraftverket firar 80 år",
       "date": {
         "year": 2006,
         "month": 8,
         "circa": false,
-        "text": "augusti 2006"
+        "text": "i augusti 2006"
       },
-      "description": "Firades med öppet hus och laxsoppa på piren.",
+      "description": "Nykarleby kraftverks 80-årsjubileum firades med öppet hus, laxsoppa på piren och en ny historik.",
       "people": [
         "Leif Sjöholm"
       ],
       "places": [
-        "nykarleby kraftverk"
+        "Nykarleby kraftverk",
+        "Piren"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kraftverk"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby kraftverk"
+      ],
+      "year": 2006
+    }
+  ],
   "contentHash": "3883ae9e2eb80c0c8281e12c838dcb1b66b20e611e9fd038093be9e821e205fb",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

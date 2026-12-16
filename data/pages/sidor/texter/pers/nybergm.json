@@ -1,17 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nybergm.htm",
   "title": "Minnesruna över Matts Edvard Nyberg i Österbottniska Posten 1943",
-  "summary": "Dödsruna över skogsvakten Matts Edvard Nyberg, som gick till sjöss som ung och var med om skeppsbrott på Nykarleby-barken Usko. Han tjänade sedan staden som brandvakt, banmästare och skogsvakt.",
+  "summary": "Matts Edvard Nyberg från Nykarleby seglade över 20 år på haven och var med när barken Usko förliste vid Doggerbank 1883. Hemma blev han brandvakt, banmästare vid stadens järnväg och stadens skogsvakt fram till 1929, enligt minnesrunan från 1943.",
   "topics": [
-    "dödsruna",
+    "minnesruna",
     "sjöfart",
     "skeppsbrott",
-    "stadens järnväg"
+    "järnväg",
+    "skogsvakt"
   ],
   "people": [
     {
       "name": "Matts Edvard Nyberg",
       "alternateNames": [
+        "Matts Nyberg",
         "Mats Nyberg"
       ],
       "deathYear": 1943,
@@ -19,8 +21,17 @@
         "sjöman",
         "brandvakt",
         "banmästare",
-        "skogsvakt"
-      ]
+        "lokförare",
+        "skogsvakt",
+        "arbetsledare"
+      ],
+      "description": "Född och uppvuxen i Nykarleby, dog 77 år gammal i sitt hem på Smedsbacka."
+    },
+    {
+      "name": "Karl Nyberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Son till Matts Nyberg, övertog skogsvaktssysslan 1929."
     }
   ],
   "places": [
@@ -28,7 +39,7 @@
       "name": "Smedsbacka",
       "kind": "district",
       "alternateNames": [],
-      "description": "Där Nyberg bodde vid sin död.",
+      "description": "Där Matts Nyberg bodde vid sin död.",
       "geo": {
         "lat": 63.52983378196397,
         "lng": 22.523736715946278,
@@ -42,6 +53,7 @@
       "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
+      "description": "Matts Nyberg bodde också här.",
       "geo": {
         "lat": 63.52508289999999,
         "lng": 22.5386329,
@@ -52,61 +64,72 @@
       }
     },
     {
-      "name": "Torsöfjärden",
-      "kind": "waterbody",
-      "alternateNames": [],
+      "name": "Nykarleby järnväg",
+      "kind": "other",
+      "alternateNames": [
+        "stadens järnväg"
+      ],
+      "description": "Stadens järnväg där Nyberg var banmästare.",
       "geo": {
-        "lat": 63.5953832,
-        "lng": 22.4123875,
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
         "match": "name",
-        "gazetteerName": "torsöfjärden",
-        "gazetteerKind": "waterbody",
-        "source": "nkby-2018"
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Nyberg mönstrar på barken Usko på Torsöfjärden; Usko förliser vid Doggerbank",
+      "title": "Barken Usko förliser",
       "date": {
         "year": 1883,
-        "circa": false
+        "circa": false,
+        "text": "1883"
       },
+      "description": "Nykarleby barken Usko, där Matts Nyberg mönstrat på, förliste vid Doggerbank i Nordsjön.",
       "people": [
         "Matts Edvard Nyberg"
       ],
-      "places": [
-        "Torsöfjärden"
-      ]
+      "places": []
     },
     {
-      "title": "Nyberg lämnar sjömanslivet och blir brandvakt",
+      "title": "Nyberg blir brandvakt",
       "date": {
         "year": 1904,
-        "circa": false
+        "circa": false,
+        "text": "1904"
       },
+      "description": "Matts Nyberg lämnade sjömanslivet och blev brandvakt i Nykarleby.",
       "people": [
         "Matts Edvard Nyberg"
       ],
       "places": []
     },
     {
-      "title": "Nyberg blir banmästare på stadens järnväg och skogsvakt",
+      "title": "Stadens skogsvakt",
       "date": {
         "year": 1905,
-        "circa": false
+        "endYear": 1929,
+        "circa": false,
+        "text": "från 1905 ... till 1929"
       },
+      "description": "Matts Nyberg var Nykarleby stads skogsvakt tills sonen tog över.",
       "people": [
-        "Matts Edvard Nyberg"
+        "Matts Edvard Nyberg",
+        "Karl Nyberg"
       ],
       "places": []
     },
     {
-      "title": "Nyberg går i pension",
+      "title": "Pension",
       "date": {
         "year": 1936,
-        "circa": false
+        "circa": false,
+        "text": "år 1936"
       },
+      "description": "Matts Nyberg gick i pension från stadens tjänst efter fyllda 70 år.",
       "people": [
         "Matts Edvard Nyberg"
       ],
@@ -115,17 +138,47 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En 17-åring från Nykarleby mönstrar på barken Usko, som förliser vid Doggerbank redan på första resan, och blir sjöman i över tjugo år innan han landar som stadens brandvakt.",
-    "reason": "Ett skeppsbrott och ett äventyrligt sjömansliv med kontrast mot ett lugnt jobb i hemstaden.",
+    "pitch": "En 17-åring från Nykarleby mönstrar på barken Usko, som förliser redan vid Doggerbank. Efter 20 år på haven och ännu ett skeppsbrott kommer han hem och blir stadens trogne skogsvakt.",
+    "reason": "Skeppsbrott och återkomst till hemstaden ger en tydlig dramatisk båge.",
     "characters": [
       "Matts Edvard Nyberg"
     ],
-    "places": [
-      "Torsöfjärden"
-    ]
+    "places": []
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Matts Edvard Nyberg",
+      "place": "Smedsbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Matts Edvard Nyberg",
+      "place": "Smedsbacka",
+      "relation": "died",
+      "startYear": 1943,
+      "endYear": 1943
+    },
+    {
+      "person": "Matts Edvard Nyberg",
+      "place": "Källbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Matts Edvard Nyberg",
+      "place": "Nykarleby järnväg",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1936
+    }
+  ],
   "contentHash": "fdd6464f54b6df3028d51bd6712f28445acd4be952048f919701f27dd18f99b1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

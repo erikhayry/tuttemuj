@@ -1,20 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/kampenmotrond16.html",
   "title": "Halvpanorama från Fabriksgatan och Kvarnvägen 11 juli 2016",
-  "summary": "En halvpanorama från Fabriksgatan och Kvarnvägen på Kampen, taget 2016. Sidan visar företag och byggnader i området.",
+  "summary": "Ett halvpanorama över industriområdet på Kampen vid Fabriksgatan och Kvarnvägen en julikväll 2016. Här syns K-supermarket från 2015, Prevex, f.d. Scandi Net och Nykarleby kraftverks ställverk.",
   "topics": [
     "panorama",
-    "kampen",
+    "industri",
     "företag",
-    "2016"
+    "kampen"
   ],
   "people": [],
   "places": [
     {
-      "name": "fabriksgatan",
+      "name": "Fabriksgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Fotografiet är taget här.",
       "geo": {
         "lat": 63.5270731,
         "lng": 22.5457636,
@@ -25,10 +24,9 @@
       }
     },
     {
-      "name": "kvarnvägen",
+      "name": "Kvarnvägen",
       "kind": "street",
       "alternateNames": [],
-      "description": "Fotografiet är taget här.",
       "geo": {
         "lat": 63.5226926,
         "lng": 22.5472926,
@@ -39,10 +37,9 @@
       }
     },
     {
-      "name": "kampen",
+      "name": "Kampen",
       "kind": "district",
       "alternateNames": [],
-      "description": "Området med företagen.",
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
@@ -53,29 +50,56 @@
       }
     },
     {
-      "name": "nykarleby kraftverk",
+      "name": "K-supermarket",
       "kind": "building",
       "alternateNames": [],
-      "description": "Ställverk vid Kvarnvägen."
-    }
-  ],
-  "events": [
+      "description": "Butik vid Kvarnvägen från 2015.",
+      "uses": [
+        {
+          "use": "butik",
+          "startYear": 2015
+        }
+      ]
+    },
     {
-      "title": "Fotografiet tas",
-      "date": {
-        "year": 2016,
-        "month": 7,
-        "day": 11,
-        "circa": false,
-        "text": "11 juli 2016"
-      },
-      "people": [],
-      "places": []
+      "name": "Prevex",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fabrik"
+        }
+      ]
+    },
+    {
+      "name": "Scandi Net",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Före detta Scandi Net med torkningstorn."
+    },
+    {
+      "name": "Nykarleby Kraftverk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kraftverkets anläggning och ställverk vid Kvarnvägen."
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Fabriksgatan",
+        "Kvarnvägen"
+      ],
+      "year": 2016
+    }
+  ],
   "contentHash": "552d71827cd1b9a2e74a67de5779166321a8b94fbb05abaeea676556c4252635",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

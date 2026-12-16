@@ -1,24 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/saltinau.htm",
   "title": "Alexandra Frosterus-Såltin 1837–1916 i Uppslagsverket Finland",
-  "summary": "Uppslagsverksartikel om målarinnan Alexandra Frosterus-Såltin, som målade ett femtiotal altartavlor, bland annat den i Nykarleby kyrka. Sidan har en lista över hennes altartavlor i olika kyrkor.",
+  "summary": "Målarinnan Alexandra Frosterus-Såltin målade genrebilder och ett femtiotal altartavlor, bland dem Kristi förklaring i Nykarleby kyrka 1889. Sidan har en lista över hennes altartavlor i olika kyrkor, också Jeppo 1907.",
   "topics": [
     "konst",
     "altartavla",
-    "kyrkokonst",
-    "Uppslagsverket Finland"
+    "kyrka",
+    "biografi"
   ],
   "people": [
     {
       "name": "Alexandra Frosterus-Såltin",
       "alternateNames": [
-        "Alexandra Theodora Frosterus-Såltin"
+        "Alexandra Theodora Frosterus-Såltin",
+        "Såltin"
       ],
       "birthYear": 1837,
       "deathYear": 1916,
       "roles": [
         "målarinna"
-      ]
+      ],
+      "description": "Född i Ingå, död i Vasa; studerade i Åbo och Düsseldorf."
+    },
+    {
+      "name": "Fredrik Wilhelm Såltin",
+      "alternateNames": [],
+      "deathYear": 1873,
+      "roles": [
+        "läkare"
+      ],
+      "description": "Hennes man från 1866."
     }
   ],
   "places": [
@@ -26,6 +37,11 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -34,15 +50,27 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Jeppo kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Såltin målar altartavlan Kristi förklaring för Nykarleby kyrka",
+      "title": "Altartavla till Nykarleby kyrka",
       "date": {
         "year": 1889,
-        "circa": false
+        "circa": false,
+        "text": "1889"
       },
+      "description": "Alexandra Frosterus-Såltin målade altartavlan Kristi förklaring för Nykarleby kyrka; den degraderades 1928 till vanlig målning.",
       "people": [
         "Alexandra Frosterus-Såltin"
       ],
@@ -51,20 +79,27 @@
       ]
     },
     {
-      "title": "Altartavlan i Nykarleby kyrka degraderas till vanlig målning",
+      "title": "Altartavla till Jeppo kyrka",
       "date": {
-        "year": 1928,
-        "circa": false
+        "year": 1907,
+        "circa": false,
+        "text": "1907"
       },
-      "people": [],
+      "description": "Frosterus-Såltins altartavla för Jeppo kyrka, donerad av Jeppoemigranter i Sydafrika.",
+      "people": [
+        "Alexandra Frosterus-Såltin"
+      ],
       "places": [
-        "Nykarleby kyrka"
+        "Jeppo kyrka"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "3659b424eba7a5e8b6871ff23d43dc2131bb727eecf7a255905ff0e403412101",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

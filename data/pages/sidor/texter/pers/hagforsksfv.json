@@ -1,36 +1,55 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hagforsksfv.htm",
-  "title": "Minnesruna över K. J. Hagfors 1940",
-  "summary": "Minnesruna i Svenska Folkskolans vänners kalender över seminariedirektor K. J. Hagfors, som var lärare i svenska vid Nykarleby seminarium i 39 år. Den beskriver hans stränga men humoristiska undervisning och hans tidningsarbete i Österbottniska Posten.",
+  "title": "Minnesruna över K. J. Hagfors i Svenska Folkskolans vänners kalender (1940)",
+  "summary": "Minnesruna av Joel Rundt över K. J. Hagfors, som var knuten till Nykarleby seminarium i nästan 40 år, från 1916 som direktor. Han var en sträng men varm lärare i svenska, känd för sin röda penna och för läroboken Folkskolans språklära.",
   "topics": [
-    "seminarium",
-    "modersmålsundervisning",
-    "minnesruna",
-    "tidningar"
+    "seminariet",
+    "skola",
+    "svenska språket",
+    "minnesruna"
   ],
   "people": [
     {
-      "name": "Karl Johan Hagfors",
+      "name": "K. J. Hagfors",
       "alternateNames": [
-        "K. J. Hagfors"
+        "Karl Johan Hagfors",
+        "Hagfors"
       ],
       "birthYear": 1860,
       "deathYear": 1939,
       "roles": [
-        "lektor i svenska",
         "direktor",
+        "lektor i svenska",
         "prodirektor",
-        "redaktör",
-        "skriftställare"
+        "redaktör"
       ],
-      "description": "Född i Nedervetil 17 oktober 1860. Elev vid Nykarleby seminarium 1877–1882. Lektor 1891. Prodirektor 1912–1916 och direktor från 1916 enligt denna minnesruna. Donerade en stipendiefond för lärare till SFV 1937. Avled i Helsingfors 26 oktober 1939."
+      "description": "Lärare och direktor vid Nykarleby seminarium, känd för stränghet och humor."
+    },
+    {
+      "name": "Joel Rundt",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev minnesrunan."
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby folkskollärarseminarium",
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "lärarseminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -39,37 +58,96 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nedervetil",
+      "kind": "village",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Donerar en stipendiefond för lärare till Svenska folkskolans vänner",
+      "title": "Hagfors elev vid seminariet",
       "date": {
-        "year": 1937,
-        "circa": false
+        "year": 1877,
+        "endYear": 1882,
+        "circa": false,
+        "text": "åren 1877—82"
       },
+      "description": "K. J. Hagfors var elev vid Nykarleby seminarium 1877–1882.",
       "people": [
-        "Karl Johan Hagfors"
-      ],
-      "places": []
-    },
-    {
-      "title": "Avgår som direktor för seminariet",
-      "date": {
-        "year": 1930,
-        "circa": false
-      },
-      "people": [
-        "Karl Johan Hagfors"
+        "K. J. Hagfors"
       ],
       "places": [
         "Nykarleby seminarium"
       ]
+    },
+    {
+      "title": "Hagfors prodirektor",
+      "date": {
+        "year": 1912,
+        "endYear": 1916,
+        "circa": false,
+        "text": "Under åren 1912—16"
+      },
+      "description": "K. J. Hagfors var prodirektor vid Nykarleby seminarium 1912–1916 och därefter direktor.",
+      "people": [
+        "K. J. Hagfors"
+      ],
+      "places": [
+        "Nykarleby seminarium"
+      ]
+    },
+    {
+      "title": "Hagfors donerar stipendiefond",
+      "date": {
+        "year": 1937,
+        "circa": false,
+        "text": "år 1937"
+      },
+      "description": "K. J. Hagfors donerade 1937 en stipendiefond för lärare till Svenska folkskolans vänner.",
+      "people": [
+        "K. J. Hagfors"
+      ],
+      "places": []
+    },
+    {
+      "title": "Hagfors avlider",
+      "date": {
+        "year": 1939,
+        "month": 10,
+        "day": 26,
+        "circa": false,
+        "text": "den 26 oktober 1939"
+      },
+      "description": "K. J. Hagfors, tidigare direktor för Nykarleby seminarium, dog i Helsingfors den 26 oktober 1939.",
+      "people": [
+        "K. J. Hagfors"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "K. J. Hagfors",
+      "place": "Nedervetil",
+      "relation": "born",
+      "startYear": 1860,
+      "endYear": 1860
+    },
+    {
+      "person": "K. J. Hagfors",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1891,
+      "endYear": 1930
+    }
+  ],
+  "images": [],
   "contentHash": "be088a9def9c626eece3bbfa512ebe8801577f5172f2d0d5dcea8ccd9f1309c3",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

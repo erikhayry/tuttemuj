@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hogbackabarn.html",
   "title": "Högbackabor",
-  "summary": "Ett luckinlägg i adventskalendern 2012 med fotografier av människor från Högbacka vid infarten till familjens gård. Bildtexterna namnger släktingarna och grannarna och nämner det gamla huset som revs 1962.",
+  "summary": "Lucka i adventskalendern 2012 med två foton från Högbacka: Irene Backlund i det gamla huset som revs 1962, och grannar vid infarten till Backlunds gård med Solvins och Mårtens gårdar i bakgrunden.",
   "topics": [
-    "adventskalendern",
-    "Högbacka",
-    "fotografi",
-    "släkt"
+    "adventskalender",
+    "grannar",
+    "gårdar"
   ],
   "people": [
     {
@@ -14,8 +13,7 @@
       "alternateNames": [
         "Irene Finne"
       ],
-      "roles": [],
-      "description": "Född Finne; skildrad i det gamla huset."
+      "roles": []
     },
     {
       "name": "Harald Ekblad",
@@ -27,16 +25,14 @@
       "alternateNames": [
         "Klara Mårtens"
       ],
-      "roles": [],
-      "description": "Född Mårtens."
+      "roles": []
     },
     {
       "name": "Maria Sjöblom",
       "alternateNames": [
         "Maria Backlund"
       ],
-      "roles": [],
-      "description": "Född Backlund; tillhandahöll bilderna."
+      "roles": []
     },
     {
       "name": "Mats Backlund",
@@ -57,15 +53,16 @@
     {
       "name": "Vilhelm Nyby",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev På besök hos Frans och Irene Backlund."
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Högbacka",
       "kind": "district",
-      "alternateNames": [],
+      "alternateNames": [
+        "Högbacken"
+      ],
       "geo": {
         "lat": 63.5329078,
         "lng": 22.5301899,
@@ -76,41 +73,79 @@
       }
     },
     {
+      "name": "Backlunds gamla hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gammalt hus på Högbacka som revs 1962."
+    },
+    {
       "name": "Backlunds gård",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Gården vid vars infart fotografiet togs."
+      "description": "Gård på Högbacka."
     },
     {
       "name": "Solvins gård",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Gård på Högbacka."
     },
     {
-      "name": "Mårtens gård",
+      "name": "Mårtens",
       "kind": "farm",
-      "alternateNames": [
-        "Mårtens"
-      ]
+      "alternateNames": [],
+      "description": "Gård på Högbacka."
     }
   ],
   "events": [
     {
-      "title": "Det gamla huset revs",
+      "title": "Gamla huset rivs",
       "date": {
         "year": 1962,
         "circa": false,
-        "text": "revs 1962"
+        "text": "som revs 1962"
       },
+      "description": "Det gamla huset på Högbacka där Irene Backlund bodde revs 1962.",
       "people": [
         "Irene Backlund"
       ],
-      "places": []
+      "places": [
+        "Backlunds gamla hus"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Irene Backlund",
+      "place": "Backlunds gamla hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Pelle",
+      "place": "Solvins gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Backlunds gamla hus"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Backlunds gård",
+        "Solvins gård",
+        "Mårtens"
+      ]
+    }
+  ],
   "contentHash": "520cf8f5c32d4e95cd00be731c2352c002ae642eddb0aae4e54da03faa333eb0",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

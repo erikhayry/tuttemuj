@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sund_ossian.html",
   "title": "Nekrolog över Ossian Sund i Österbottniska Posten 1950",
-  "summary": "Nekrolog över tulluppsyningsmannen Ossian Sund, som förestod busstationen och verkade i stadsfullmäktige. Barnbarnet Brynolf Blomqvist berättar om arrendemarken i Lippjärv och ovanför Farm-Frys.",
+  "summary": "Nekrolog från 1950 över tulluppsyningsmannen Ossian Sund (1876–1950) av gammal Nykarlebysläkt, som också skötte busstationen och satt i stadsfullmäktige. Dottersonen berättar om lindorna han arrenderade i Lippjärv och ovanför Farm-Frys.",
   "topics": [
-    "nekrolog",
     "tullverket",
+    "jordbruk",
     "busstationen",
-    "arrendemark"
+    "nekrolog"
   ],
   "people": [
     {
@@ -16,21 +16,38 @@
       "deathYear": 1950,
       "roles": [
         "tulluppsyningsman",
-        "stadsfullmäktig",
-        "busstationsföreståndare"
+        "jordbrukare",
+        "busstationsföreståndare",
+        "stadsfullmäktig"
       ]
     },
     {
       "name": "Brynolf Blomqvist",
       "alternateNames": [],
       "roles": [],
-      "description": "Dotterson."
+      "description": "Dotterson till Ossian."
     },
     {
-      "name": "Lars Pensar",
+      "name": "Martha Sund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Digitaliserade nekrologen."
+      "roles": []
+    },
+    {
+      "name": "Julius Sund",
+      "alternateNames": [
+        "Julle Sund"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Karin Sund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Oskar Sund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -38,6 +55,11 @@
       "name": "Busstationen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "busstation"
+        }
+      ],
       "geo": {
         "lat": 63.52222387418698,
         "lng": 22.53014916884063,
@@ -49,9 +71,9 @@
     },
     {
       "name": "Lippjärv",
-      "kind": "village",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Där Sund arrenderade en linda.",
+      "description": "Område där Ossian Sund arrenderade en linda.",
       "geo": {
         "lat": 63.5281064,
         "lng": 22.6058524,
@@ -64,8 +86,7 @@
     {
       "name": "Farm-Frys",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Sund arrenderade en linda ovanför den."
+      "alternateNames": []
     }
   ],
   "events": [
@@ -75,21 +96,25 @@
         "year": 1876,
         "month": 12,
         "day": 25,
-        "circa": false
+        "circa": false,
+        "text": "25.12. 1876"
       },
+      "description": "Tulluppsyningsmannen Ossian Sund föddes i en gammal Nykarlebysläkt.",
       "people": [
         "Ossian Sund"
       ],
       "places": []
     },
     {
-      "title": "Ossian Sund avlider",
+      "title": "Ossian Sund dör",
       "date": {
         "year": 1950,
         "month": 8,
         "day": 21,
-        "circa": false
+        "circa": false,
+        "text": "21.8. 1950"
       },
+      "description": "Förre tulluppsyningsmannen Ossian Sund avled i Nykarleby.",
       "people": [
         "Ossian Sund"
       ],
@@ -97,8 +122,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Ossian Sund",
+      "place": "Busstationen",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Farm-Frys"
+      ]
+    }
+  ],
   "contentHash": "78dd2fbae75f032803c8b69386e25afb73caa7658dc29fe4b349f9d68af2a986",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

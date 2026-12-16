@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/roosas05.htm",
   "title": "Panorama från Roosas lindo 14 juli 2005",
-  "summary": "En panorama från Roosas lindo, taget 2005. Sidan berättar om hur platsen röjdes under hungeråret 1867 och om husen runt den.",
+  "summary": "Ett panorama från Roosas lindo, en åker som handelsman Elias Roos lät röja under hungeråret 1867. Här spelades förr fotboll, och texten pekar ut gårdarna runt omkring och vem som byggt och bott i dem.",
   "topics": [
     "panorama",
-    "roosas lindo",
-    "hungeråret 1867",
-    "2005"
+    "odling",
+    "nödåren",
+    "bostadshus"
   ],
   "people": [
     {
@@ -14,48 +14,68 @@
       "alternateNames": [],
       "roles": [
         "handelsman"
-      ],
-      "description": "Lät röja lindan under hungeråret 1867."
+      ]
     },
     {
       "name": "K. Sundqvist",
       "alternateNames": [],
       "roles": [
         "ingenjör"
-      ],
-      "description": "Byggde annexet mot Grev Tottgatan i början av 1970-talet."
+      ]
     },
     {
       "name": "Einar Hedström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Bodde i gården vid Mathesiusgatan."
+      "roles": []
     },
     {
       "name": "Åke Björklund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Röjde lindan för cirka 20 år sedan."
+      "roles": []
     },
     {
       "name": "Kurt Levlin",
       "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Atto Marklund",
+      "alternateNames": [
+        "Atto"
+      ],
+      "roles": [
+        "skrothandlare"
+      ]
+    },
+    {
+      "name": "Jorma Metso",
+      "alternateNames": [],
       "roles": [],
-      "description": "Hans hus med kalksandstensfasad nämns."
+      "description": "Satte ihop panoramat."
     }
   ],
   "places": [
     {
-      "name": "roosas lindo",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Fotografiet är taget här."
+      "name": "Roosas lindo",
+      "kind": "farm",
+      "alternateNames": [
+        "Roosas lindon"
+      ],
+      "description": "Åker röjd under hungeråret 1867; här spelades förr fotboll.",
+      "uses": [
+        {
+          "use": "åker"
+        },
+        {
+          "use": "fotbollsplan"
+        }
+      ],
+      "nameOrigin": "Lindan bär namn efter handelsman Elias Roos, som lät röja den."
     },
     {
-      "name": "grev tottgatan",
+      "name": "Grev Tottgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Annexet mot gatan.",
       "geo": {
         "lat": 63.5260036,
         "lng": 22.5362541,
@@ -66,10 +86,21 @@
       }
     },
     {
-      "name": "mathesiusgatan",
+      "name": "Sundqvists annex",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Annex mot Grev Tottgatan, byggt i början av 1970-talet av ingenjör K. Sundqvist."
+    },
+    {
+      "name": "Hedströms gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gård vid korsningen med Mathesiusgatan där Einar Hedström bodde."
+    },
+    {
+      "name": "Mathesiusgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Korsningen där Hedström bodde.",
       "geo": {
         "lat": 63.5230674,
         "lng": 22.5377496,
@@ -80,10 +111,9 @@
       }
     },
     {
-      "name": "hugos lindo",
-      "kind": "other",
+      "name": "Hugos lindo",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Ingången finns på andra sidan muren.",
       "geo": {
         "lat": 63.52634160989474,
         "lng": 22.539925921630843,
@@ -92,35 +122,71 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Marklunds hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hus med kalksandstensfasad byggt av skrothandlare Atto Marklund; senare Kurt Levlins barndomshem."
     }
   ],
   "events": [
     {
-      "title": "Lindan röjs under hungeråret",
+      "title": "Roosas lindo röjs",
       "date": {
         "year": 1867,
         "circa": false,
-        "text": "hungeråret 1867"
+        "text": "under hungeråret 1867"
       },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Fotografiet tas",
-      "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 14,
-        "circa": false,
-        "text": "14 juli 2005"
-      },
-      "people": [],
-      "places": []
+      "description": "Handelsman Elias Roos lät röja åkern Roosas lindo i Nykarleby under hungeråret.",
+      "people": [
+        "Elias Roos"
+      ],
+      "places": [
+        "Roosas lindo"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Elias Roos",
+      "place": "Roosas lindo",
+      "relation": "owned"
+    },
+    {
+      "person": "K. Sundqvist",
+      "place": "Sundqvists annex",
+      "relation": "built"
+    },
+    {
+      "person": "Einar Hedström",
+      "place": "Hedströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Atto Marklund",
+      "place": "Marklunds hus",
+      "relation": "built"
+    },
+    {
+      "person": "Kurt Levlin",
+      "place": "Marklunds hus",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Roosas lindo"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "10ad68f43a68112c17fbb3e3ca57c26fc133d6d8c6ece8223dc80122449e6a23",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

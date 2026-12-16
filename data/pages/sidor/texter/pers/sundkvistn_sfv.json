@@ -1,24 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sundkvistn_sfv.html",
-  "title": "Minnesruna över Nils Sundkvist i Svenska Folkskolans vänners kalender (1988)",
-  "summary": "Minnesruna över skolföreståndaren Nils Sundkvist, som lärde i hembyn Soklot och skrev skolans 100-årshistorik. Runan lyfter fram hans engagerade undervisning, körsång och intresse för byns historia.",
+  "title": "Minnesruna över Nils Sundkvist (1988)",
+  "summary": "Minnesruna över läraren Nils Sundkvist (1917–1988), som 1946 kom tillbaka till sin hemby Socklot och efterträdde sin far som lärare. Han skrev Socklot skolas 100-årshistorik och forskade i byns förflutna.",
   "topics": [
-    "minnesruna",
+    "skola",
     "lärare",
-    "Soklot",
-    "skolhistoria"
+    "byhistoria",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Nils Sundkvist",
-      "alternateNames": [
-        "Nisse"
-      ],
+      "alternateNames": [],
       "birthYear": 1917,
       "deathYear": 1988,
       "roles": [
+        "lärare",
         "skolföreståndare",
-        "lärare"
+        "körsångare"
       ]
     },
     {
@@ -26,42 +25,44 @@
       "alternateNames": [],
       "roles": [],
       "description": "Skrev minnesrunan."
-    },
-    {
-      "name": "Carl-Johan Eriksson",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll runan."
     }
   ],
   "places": [
     {
-      "name": "Soklot",
+      "name": "Socklot",
       "kind": "village",
       "alternateNames": [
-        "Socklot"
+        "Soklot"
       ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
     },
     {
-      "name": "Soklot skola",
+      "name": "Socklot skola",
       "kind": "building",
-      "alternateNames": [
-        "Socklot skola"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
       ]
     },
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -75,39 +76,31 @@
   ],
   "events": [
     {
-      "title": "Nils Sundkvist dimitteras från Nykarleby seminarium",
+      "title": "Lärare i Socklot",
       "date": {
-        "year": 1941,
-        "circa": false
+        "year": 1946,
+        "endYear": 1977,
+        "circa": false,
+        "text": "år 1946 ... År 1977"
       },
+      "description": "Nils Sundkvist var lärare i sin hemby Socklot efter sin far, tills han gick i pension.",
       "people": [
         "Nils Sundkvist"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Socklot skola"
       ]
     },
     {
-      "title": "Sundkvist går i pension",
-      "date": {
-        "year": 1977,
-        "circa": false
-      },
-      "people": [
-        "Nils Sundkvist"
-      ],
-      "places": [
-        "Soklot skola"
-      ]
-    },
-    {
-      "title": "Nils Sundkvist avlider",
+      "title": "Nils Sundkvist dör",
       "date": {
         "year": 1988,
         "month": 7,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 juli"
       },
+      "description": "Pensionerade skolföreståndaren Nils Sundkvist från Socklot dog oväntat.",
       "people": [
         "Nils Sundkvist"
       ],
@@ -115,8 +108,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Nils Sundkvist",
+      "place": "Socklot skola",
+      "relation": "worked",
+      "startYear": 1946,
+      "endYear": 1977
+    },
+    {
+      "person": "Nils Sundkvist",
+      "place": "Socklot",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "6de978a878369bacd2f3605ac06b77506a166155c5d284db546ea8e3e5252564",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

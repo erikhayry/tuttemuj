@@ -1,27 +1,32 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/valkommen59.html",
-  "title": "Välkommen till Nykarleby",
-  "summary": "Välkomstskylten vid stadsgränsen från 1959 var flyttad flera gånger. Den fanns vid Brostugan 1959, var borta 1964, var tillbaka vid Brostugan 1970 och stod nära Älvbranten 1981.",
+  "title": "Välkommen till Nykarleby!",
+  "summary": "År 1959 satte Nykarleby upp stora välkomstskyltar i stål med stadsvapnet vid riksvägen norr och söder om staden. Skylten nedanför Brostugan verkar ha flyttats flera gånger och stod 1981 nära Älvbranten. Ett vykort från 1970-talet visar den.",
   "topics": [
+    "skyltar",
     "välkomstskylt",
-    "brostugan",
-    "älvbranten",
-    "1959"
+    "riksvägen"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [],
-      "description": "Tillhandahöll fotot och noterade skyltens flyttningar."
+      "description": "Tillhandahöll vykortet och kommenterade skyltens platser."
+    },
+    {
+      "name": "Joel Rundt",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Statyn över honom syns på vykortet."
     }
   ],
   "places": [
     {
-      "name": "brostugan",
+      "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Platsen där välkomstskylten stod 1959 och igen från 1970.",
+      "description": "Välkomstskylten stod snett nedanför Brostugan 1959 och på 1970-talet.",
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -32,10 +37,14 @@
       }
     },
     {
-      "name": "älvbranten",
-      "kind": "building",
+      "name": "Brostugukorsningen",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Älvbranten",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Platsen där välkomstskylten flyttades 1981.",
       "geo": {
         "lat": 63.52010876583659,
         "lng": 22.521809223128855,
@@ -44,66 +53,78 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Riksvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Gick då genom staden."
+    },
+    {
+      "name": "Statyn över Joel Rundt",
+      "kind": "landmark",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Välkomstskylten vid Brostugan",
+      "title": "Välkomstskyltar sätts upp",
       "date": {
         "year": 1959,
-        "circa": false,
-        "text": "1959"
+        "circa": false
       },
-      "description": "Skylten stod snett nedanför Brostugan.",
-      "people": [
-        "Lars Pensar"
-      ],
+      "description": "Nykarleby stad satte upp välkomstskyltar i stål med stadsvapnet vid riksvägen norr och söder om staden.",
+      "people": [],
       "places": [
-        "brostugan"
+        "Riksvägen",
+        "Brostugan"
       ]
     },
     {
-      "title": "Välkomstskylten försvunnen",
+      "title": "Skylten borta",
       "date": {
         "year": 1964,
         "month": 8,
         "circa": false,
         "text": "augusti 1964"
       },
-      "description": "Fotot från augusti 1964 visar att skylten inte längre fanns på platsen.",
+      "description": "På ett foto från Brostugukorsningen i augusti 1964 syns inte välkomstskylten längre.",
       "people": [],
       "places": [
-        "brostugan"
+        "Brostugukorsningen"
       ]
     },
     {
-      "title": "Välkomstskylten återkommer",
-      "date": {
-        "year": 1970,
-        "circa": true,
-        "text": "början av 1970-talet"
-      },
-      "people": [],
-      "places": [
-        "brostugan"
-      ]
-    },
-    {
-      "title": "Välkomstskylten flyttad till Älvbranten",
+      "title": "Statyn flyttas till Älvbranten",
       "date": {
         "year": 1981,
         "circa": false,
         "text": "våren 1981"
       },
-      "people": [],
+      "description": "Statyn över Joel Rundt flyttades till Älvbranten och välkomstskylten stod nära Älvbranten.",
+      "people": [
+        "Joel Rundt"
+      ],
       "places": [
-        "älvbranten"
+        "Älvbranten",
+        "Statyn över Joel Rundt"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brostugan",
+        "Statyn över Joel Rundt"
+      ]
+    }
+  ],
   "contentHash": "49ead9699303e7104493119db8f392c8d6ebc632e44f3dd0987a4f90b1c5c26a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

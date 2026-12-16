@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/rundtju.htm",
   "title": "Joel Rundt 1879–1971 i Uppslagsverket Finland",
-  "summary": "Uppslagsverksartikel om författaren Joel Rundt från Kovjoki, vars dikt skildrar det österbottniska landskapet. Sidan visar även hans minnesrum på Kovjoki Museigård och en bronsbyst vid Nykarleby kyrka.",
+  "summary": "Skalden Joel Rundt från Kovjoki skrev om det österbottniska landskapet, och 1970 restes en bronsbyst av honom invid Nykarleby kyrka. Sidan visar också hans minnesrum i Kovjoki museigård 2025 och avslöjar att han i hemlighet översatte schlagers för brödfödan.",
   "topics": [
+    "poesi",
     "författare",
-    "lyrik",
-    "Kovjoki",
-    "Uppslagsverket Finland"
+    "kovjoki",
+    "museum"
   ],
   "people": [
     {
@@ -18,8 +18,19 @@
       "deathYear": 1971,
       "roles": [
         "författare",
-        "folkbildare"
-      ]
+        "folkbildare",
+        "folkskollärare",
+        "översättare"
+      ],
+      "description": "Född i Kovjoki, död i Vasa; debuterade 1912 med Ödemark."
+    },
+    {
+      "name": "T. Helenelund",
+      "alternateNames": [],
+      "roles": [
+        "skulptör"
+      ],
+      "description": "Gjorde bronsbysten av Rundt."
     },
     {
       "name": "Lars Pensar",
@@ -27,11 +38,12 @@
       "roles": []
     },
     {
-      "name": "T. Helenelund",
+      "name": "Emil Kjellberg",
       "alternateNames": [],
       "roles": [
-        "skulptör"
-      ]
+        "lärare"
+      ],
+      "description": "Hans porträtt finns i minnesrummet."
     }
   ],
   "places": [
@@ -49,15 +61,20 @@
       }
     },
     {
-      "name": "Kovjoki Museigård",
-      "kind": "building",
+      "name": "Joel Rundts byst",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Här finns Joel Rundts minnesrum."
+      "description": "Bronsbyst rest 1970 invid Nykarleby kyrka."
     },
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -68,10 +85,24 @@
       }
     },
     {
+      "name": "Kovjoki museigård",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Har ett minnesrum över Joel Rundt.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ]
+    },
+    {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -81,38 +112,82 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Lassila",
+      "kind": "farm",
+      "alternateNames": [
+        "lassila i kovjoki"
+      ],
+      "description": "Gård i Kovjoki by."
     }
   ],
   "events": [
     {
-      "title": "Rundt debuterar med diktsamlingen Ödemark",
-      "date": {
-        "year": 1912,
-        "circa": false
-      },
-      "people": [
-        "Joel Rundt"
-      ],
-      "places": []
-    },
-    {
-      "title": "Bronsbyst av Rundt reses invid Nykarleby kyrka",
+      "title": "Bronsbyst över Rundt",
       "date": {
         "year": 1970,
-        "circa": false
+        "circa": false,
+        "text": "1970"
       },
+      "description": "En bronsbyst av skalden Joel Rundt restes invid Nykarleby kyrka.",
       "people": [
         "Joel Rundt",
         "T. Helenelund"
       ],
       "places": [
+        "Joel Rundts byst",
         "Nykarleby kyrka"
       ]
+    },
+    {
+      "title": "Ödemark ges ut",
+      "date": {
+        "year": 1912,
+        "circa": false,
+        "text": "1912"
+      },
+      "description": "Joel Rundt debuterade med diktsamlingen Ödemark.",
+      "people": [
+        "Joel Rundt"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Joel Rundt",
+      "place": "Kovjoki",
+      "relation": "born"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kovjoki museigård"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kovjoki museigård"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 3,
+      "places": [
+        "Kovjoki museigård"
+      ],
+      "year": 2025
+    }
+  ],
   "contentHash": "8ff055114e022cbeb2be0d088cf34486f09b8e8f5943daa4d621c424c17dc2ee",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

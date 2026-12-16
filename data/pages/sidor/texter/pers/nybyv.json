@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nybyv.htm",
   "title": "Vilhelm Nyby 1919–2001",
-  "summary": "Biografi över Vilhelm Nyby, jordbrukare, diktare och redaktör för Österbottniska Posten, med uppgifter från sonen Mats Nyby. Sidan länkar till hans dikter, prosa och minnesruna.",
+  "summary": "Vilhelm Nyby från Vexala i Munsala var bonde, diktare och journalist, redaktör för Österbottniska Posten från 1955 och senare lokalredaktör för Hufvudstadsbladet. Han levde sina sista decennier i Nykarleby och skrev ibland under signaturen Bert.",
   "topics": [
     "journalistik",
-    "dikter",
-    "Österbottniska Posten"
+    "poesi",
+    "biografi",
+    "österbottniska posten"
   ],
   "people": [
     {
@@ -17,15 +18,16 @@
       "deathYear": 2001,
       "roles": [
         "redaktör",
-        "bonde",
-        "diktare"
-      ]
+        "jordbrukare",
+        "poet"
+      ],
+      "description": "Född i Vexala i Munsala, dog i Nykarleby; medlem i kommittén för stadens 350-årsjubileum."
     },
     {
       "name": "Mats Nyby",
       "alternateNames": [],
       "roles": [],
-      "description": "Vilhelm Nybys son."
+      "description": "Vilhelm Nybys son, som lämnat uppgifterna."
     }
   ],
   "places": [
@@ -33,6 +35,7 @@
       "name": "Vexala",
       "kind": "village",
       "alternateNames": [],
+      "description": "Vilhelm Nybys hemby i Munsala, där han köpte ett jordbruk.",
       "geo": {
         "lat": 63.4826,
         "lng": 22.3829,
@@ -45,22 +48,45 @@
   ],
   "events": [
     {
-      "title": "Nyby blir redaktör för Österbottniska Posten",
+      "title": "Vilhelm Nyby föds",
+      "date": {
+        "year": 1919,
+        "month": 12,
+        "day": 26,
+        "circa": false,
+        "text": "den 26 december 1919"
+      },
+      "description": "Vilhelm Nyby föddes i en jordbrukarfamilj i Vexala i Munsala.",
+      "people": [
+        "Vilhelm Nyby"
+      ],
+      "places": [
+        "Vexala"
+      ]
+    },
+    {
+      "title": "Redaktör för Österbottniska Posten",
       "date": {
         "year": 1955,
-        "circa": false
+        "circa": false,
+        "text": "1955"
       },
+      "description": "Vilhelm Nyby blev redaktör för Österbottniska Posten och stannade till 1962.",
       "people": [
         "Vilhelm Nyby"
       ],
       "places": []
     },
     {
-      "title": "Nyby blir lokalredaktör för Hufvudstadsbladet",
+      "title": "Vilhelm Nyby dör i Nykarleby",
       "date": {
-        "year": 1962,
-        "circa": false
+        "year": 2001,
+        "month": 5,
+        "day": 5,
+        "circa": false,
+        "text": "den 5 maj 2001"
       },
+      "description": "Journalisten och poeten Vilhelm Nyby dog i Nykarleby.",
       "people": [
         "Vilhelm Nyby"
       ],
@@ -68,8 +94,22 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Vilhelm Nyby",
+      "place": "Vexala",
+      "relation": "born"
+    },
+    {
+      "person": "Vilhelm Nyby",
+      "place": "Vexala",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "4dfb8253c20c716667730334f985bf6aa0f6ede94c4721c167a9ead839e1e625",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

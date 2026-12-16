@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/ohmans.html",
   "title": "Rosa och Vendla Öhman målar staketet",
-  "summary": "Foton av systrarna Rosa och Vendla Öhman som målar staketet vid sin gård vid Gustav Adolfsgatan 10, troligen i slutet av 1950-talet. I bakgrunden syns skylten Hanséns Cafe och prästgårdens rivna fähus.",
+  "summary": "En fotoserie visar systrarna Rosa och Vendla Öhman när de rensar gräs och målar staketet vid sin gård på Gustav Adolfsgatan 10, troligen i slutet av 1950-talet. I bakgrunden syns skylten till Hanséns café och prästgårdens fähus.",
   "topics": [
-    "fotografi",
-    "Gustav Adolfsgatan",
-    "1950-talet"
+    "vardagsliv",
+    "gårdar"
   ],
   "people": [
     {
@@ -19,19 +18,31 @@
       "roles": []
     },
     {
-      "name": "Elisabet Sund",
+      "name": "Adèle Broman",
       "alternateNames": [],
       "roles": [],
-      "description": "Tillhandahöll bilderna ur Holger Haglunds samlingar."
+      "description": "Nuvarande ägare till tomten."
+    },
+    {
+      "name": "Elof Broman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Nuvarande ägare till tomten."
+    },
+    {
+      "name": "Holger Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bilderna kommer ur hans samlingar."
     }
   ],
   "places": [
     {
-      "name": "Gustav Adolfsgatan 10",
-      "kind": "building",
+      "name": "Öhmans gård",
+      "kind": "farm",
       "alternateNames": [],
       "address": "Gustav Adolfsgatan 10",
-      "description": "Nuvarande Adèle och Elof Bromans hus byggdes 1962.",
+      "description": "Rosa och Vendla Öhmans gård; nuvarande hus på tomten, Adèle och Elof Bromans, byggdes 1962.",
       "geo": {
         "lat": 63.5211648,
         "lng": 22.5322224,
@@ -42,31 +53,88 @@
       }
     },
     {
+      "name": "Hanséns café",
+      "kind": "building",
+      "alternateNames": [
+        "Hanséns cafe"
+      ],
+      "uses": [
+        {
+          "use": "kafé"
+        },
+        {
+          "use": "matservering"
+        }
+      ],
+      "geo": {
+        "lat": 63.522137983947204,
+        "lng": 22.534487562964966,
+        "match": "name",
+        "gazetteerName": "hanséns café",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Prästgården",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Prästgårdens numera rivna fähus syns i bakgrunden.",
+      "geo": {
+        "lat": 63.51948831716835,
+        "lng": 22.5306269771368,
+        "match": "name",
+        "gazetteerName": "prästgården",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Blomströms gård",
       "kind": "farm",
       "alternateNames": []
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
     {
-      "title": "Rosa och Vendla Öhman målar staketet",
-      "date": {
-        "year": 1959,
-        "circa": true,
-        "text": "slutet på 1950-talet"
-      },
-      "people": [
-        "Rosa Öhman",
-        "Vendla Öhman"
-      ],
+      "person": "Rosa Öhman",
+      "place": "Öhmans gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Vendla Öhman",
+      "place": "Öhmans gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
       "places": [
-        "Gustav Adolfsgatan 10"
+        "Öhmans gård"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Öhmans gård",
+        "Hanséns café",
+        "Prästgården"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Öhmans gård",
+        "Blomströms gård"
       ]
     }
   ],
-  "comicCandidate": null,
   "contentHash": "ffb6feeb7919ad0a405cf7cbf12c2f8f3c0a588ddf86806cdee77d5aeb2e89c1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

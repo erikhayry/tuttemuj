@@ -1,39 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/brotag.htm",
-  "title": "Nyykaabibässin på Storbron",
-  "summary": "Ett fotografi från sommaren 1899, när sträckan till Andrasjön byggdes. Bilden visar Storbron med stadskvarnen och Brunnsholmarna.",
+  "title": "”Nyykaabibässin” på Storbron",
+  "summary": "Smalspåriga järnvägens tåg ”Nyykaabibässin” på Storbron sommaren 1899, när banan förlängdes till Andrasjön. Till vänster syns Stadskvarnen och till höger Brunnsholmarna; fotot är taget av J. Schalin.",
   "topics": [
+    "järnväg",
     "storbron",
-    "järnvägen",
-    "1899",
-    "fotografi"
+    "smalspårig järnväg"
   ],
   "people": [
     {
       "name": "J. Schalin",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotograf."
+      "roles": [
+        "fotograf"
+      ]
     },
     {
       "name": "Mikael Schalin",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll bilden."
+      "roles": []
     },
     {
       "name": "Erik Birck",
       "alternateNames": [],
-      "roles": [],
-      "description": "Har tagit med bilden i boken Den smalspåriga järnvägen."
+      "roles": [
+        "historiker"
+      ]
     }
   ],
   "places": [
     {
-      "name": "storbron",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Fotografiet är taget här.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -44,10 +43,27 @@
       }
     },
     {
-      "name": "stadskvarnen",
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns till vänster.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -58,10 +74,9 @@
       }
     },
     {
-      "name": "brunnsholmarna",
-      "kind": "district",
+      "name": "Brunnsholmarna",
+      "kind": "island",
       "alternateNames": [],
-      "description": "Syns till höger.",
       "geo": {
         "lat": 63.5181215,
         "lng": 22.5215525,
@@ -70,23 +85,45 @@
         "gazetteerKind": "island",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kvarndammen",
+      "kind": "waterbody",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Sträckan till Andrasjön byggs",
+      "title": "Järnvägen byggs till Andrasjön",
       "date": {
         "year": 1899,
         "circa": false,
-        "text": "sommaren 1899"
+        "text": "Sommaren 1899"
       },
+      "description": "Den smalspåriga järnvägen i Nykarleby förlängdes över Storbron ner till Andrasjön.",
       "people": [],
-      "places": []
+      "places": [
+        "Storbron",
+        "Andrasjön"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Stadskvarnen",
+        "Brunnsholmarna"
+      ],
+      "year": 1899
+    }
+  ],
   "contentHash": "118e8b3c0e551c58fe8a9ffea942bbcbf453e581ad10121e39209eec0dc617c2",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

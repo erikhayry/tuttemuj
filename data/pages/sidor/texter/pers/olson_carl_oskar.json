@@ -1,29 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/olson_carl_oskar.html",
   "title": "Minnesruna över Carl Oskar Olson i Österbottniska Posten 1907",
-  "summary": "Dödsruna över sjökapten Carl Oskar Olson, som förde fartyg som Österbotten i 16 år och sedan köpte Kuddnäs gård, där han byggde båtar. Han var bror till målarinnan Hilda Olson.",
+  "summary": "Sjökaptenen Carl Oskar Olson förde i 16 år ångaren Österbotten och köpte 1875 Kuddnäs gård, där han byggde båtar. Minnesrunan från 1907 kallar honom ortens siste gamle sjökapten; sidan har också dödsannonsen över hustrun Charlotta.",
   "topics": [
-    "dödsruna",
+    "minnesruna",
+    "sjöfart",
     "sjökapten",
-    "båtbyggeri",
-    "Kuddnäs"
+    "båtbygge"
   ],
   "people": [
     {
       "name": "Carl Oskar Olson",
-      "alternateNames": [],
+      "alternateNames": [
+        "C. O. Olson"
+      ],
       "birthYear": 1822,
       "deathYear": 1907,
       "roles": [
         "sjökapten",
         "båtbyggare"
-      ]
+      ],
+      "description": "Född i Gamlakarleby, befälhavare på Österbotten i 16 år, ägde Kuddnäs gård från 1875."
     },
     {
       "name": "Charlotta von Schantz",
-      "alternateNames": [],
+      "alternateNames": [
+        "Charlotta Olson"
+      ],
+      "deathYear": 1900,
       "roles": [],
-      "description": "Carl Oskar Olsons hustru."
+      "description": "Carl Oskar Olsons hustru, dog på Kuddnäs gård."
     },
     {
       "name": "Hilda Olson",
@@ -31,22 +37,25 @@
       "roles": [
         "målarinna"
       ],
-      "description": "Syster till Carl Oskar Olson."
+      "description": "Carl Oskar Olsons syster, bosatt i utlandet."
+    },
+    {
+      "name": "K. E. Wichmann",
+      "alternateNames": [],
+      "roles": [
+        "lektor"
+      ],
+      "description": "Talade vid begravningen."
     }
   ],
   "places": [
     {
-      "name": "Åminnegård",
-      "kind": "farm",
-      "alternateNames": [],
-      "description": "Där Olson avled."
-    },
-    {
-      "name": "Kuddnäs",
+      "name": "Kuddnäs gård",
       "kind": "farm",
       "alternateNames": [
-        "Kuddnäs gård"
+        "Kuddnäs"
       ],
+      "description": "Gård som Olson köpte 1875 och där hustrun dog 1900.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -55,65 +64,167 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Åminnegård",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Där Olson dog 1907."
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [
+        "normen"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Carl Oskar Olson föds i Gamlakarleby",
-      "date": {
-        "year": 1822,
-        "month": 1,
-        "day": 4,
-        "circa": false
-      },
-      "people": [
-        "Carl Oskar Olson"
-      ],
-      "places": []
-    },
-    {
-      "title": "Olson blir befälhavare på Österbotten",
+      "title": "Olson befälhavare på Österbotten",
       "date": {
         "year": 1857,
-        "circa": false
+        "circa": false,
+        "text": "År 1857"
       },
+      "description": "Carl Oskar Olson blev befälhavare på fartyget Österbotten, som han förde i 16 år.",
       "people": [
         "Carl Oskar Olson"
       ],
       "places": []
     },
     {
-      "title": "Olson köper Kuddnäs gård",
+      "title": "Olson köper Kuddnäs",
       "date": {
         "year": 1875,
-        "circa": false
+        "circa": false,
+        "text": "År 1875"
       },
+      "description": "Sjökaptenen Carl Oskar Olson köpte Kuddnäs gård och började med jordbruk och båtbygge.",
       "people": [
         "Carl Oskar Olson"
       ],
       "places": [
-        "Kuddnäs"
+        "Kuddnäs gård"
       ]
     },
     {
-      "title": "Carl Oskar Olson avlider på Åminnegård",
+      "title": "Charlotta Olson dör",
+      "date": {
+        "year": 1900,
+        "month": 2,
+        "day": 8,
+        "circa": false,
+        "text": "torsdagen den 8 februari"
+      },
+      "description": "Charlotta Olson, född von Schantz, dog på Kuddnäs gård.",
+      "people": [
+        "Charlotta von Schantz"
+      ],
+      "places": [
+        "Kuddnäs gård"
+      ]
+    },
+    {
+      "title": "Carl Oskar Olson dör",
       "date": {
         "year": 1907,
         "month": 8,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "Senaste lördag den 24 dennes [augusti 1907]"
       },
+      "description": "Sjökaptenen Carl Oskar Olson dog på Åminnegård.",
       "people": [
         "Carl Oskar Olson"
       ],
       "places": [
         "Åminnegård"
       ]
+    },
+    {
+      "title": "Nytt stavsätt vid seminariet",
+      "date": {
+        "year": 1907,
+        "circa": false,
+        "text": "1907"
+      },
+      "description": "Det nya stavsättet med v i stället för hv och fv infördes vid seminariet i Nykarleby och normalskolans lägsta klasser.",
+      "people": [],
+      "places": [
+        "Nykarleby seminarium",
+        "Normalskolan"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En nioårig kajutpojke seglar med sin norske far och blir kapten vid tjugo. Som gammal sitter han på Kuddnäs och bygger båt efter båt med egna händer, för sjön släpper aldrig taget.",
+    "reason": "Ett helt liv till sjöss som slutar i längtan vid stranden ger en stark avslutningsbild.",
+    "characters": [
+      "Carl Oskar Olson"
+    ],
+    "places": [
+      "Kuddnäs gård"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Carl Oskar Olson",
+      "place": "Kuddnäs gård",
+      "relation": "owned",
+      "startYear": 1875
+    },
+    {
+      "person": "Carl Oskar Olson",
+      "place": "Åminnegård",
+      "relation": "died",
+      "startYear": 1907,
+      "endYear": 1907
+    },
+    {
+      "person": "Charlotta von Schantz",
+      "place": "Kuddnäs gård",
+      "relation": "died",
+      "startYear": 1900,
+      "endYear": 1900
+    }
+  ],
+  "images": [],
   "contentHash": "1deba4476a836288fc0f69be62279d7ba053ef1a78575818ee37dc2864843abe",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

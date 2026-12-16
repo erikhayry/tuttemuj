@@ -1,54 +1,135 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/bjorkvallhjsfv.html",
-  "title": "Minnesruna över Hjalmar Björkvall 1958",
-  "summary": "Minnesruna över skolrådet Hjalmar Björkvall, överlärare vid seminariets övningsskola i Nykarleby och senare folkskolinspektör på Åland. Han avled 1958.",
+  "title": "Minnesruna över Hjalmar Björkvall (1959)",
+  "summary": "Ålänningen Hjalmar Björkvall (1878–1958) ledde i 33 år lärarkandidaterna i Normen, seminariets övningsskola i Nykarleby. Han blev 1944 skolinspektör på Åland och var en flitig resenär som delade ut karameller och berättelser vid skolbesöken.",
   "topics": [
-    "folkskola",
+    "skola",
+    "lärare",
     "minnesruna",
+    "resor",
     "Åland"
   ],
   "people": [
     {
       "name": "Hjalmar Björkvall",
-      "alternateNames": [],
+      "alternateNames": [
+        "Hj. B."
+      ],
       "birthYear": 1878,
       "deathYear": 1958,
       "roles": [
-        "skolråd",
         "överlärare",
-        "folkskolinspektör"
-      ],
-      "description": "Redigerade Österbottniska Posten i sju år."
+        "skolråd",
+        "folkskolinspektör",
+        "redaktör",
+        "stadsfullmäktig"
+      ]
+    },
+    {
+      "name": "Gundel Stahl",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hjalmar Björkvalls dotter."
+    },
+    {
+      "name": "Rabbe Sandelin",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Nykarleby seminariums övningsskola",
+      "name": "Brändö",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Utskärskommun på Åland."
+    },
+    {
+      "name": "Nykarleby seminarium",
       "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby seminariums övningsskola",
+        "Normalskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Fiskars",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Mariehamn",
+      "kind": "other",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Blir folkskolinspektör på Åland",
+      "title": "Hjalmar Björkvall föds",
+      "date": {
+        "year": 1878,
+        "month": 1,
+        "day": 2,
+        "circa": false,
+        "text": "den 2 jan. 1878"
+      },
+      "description": "Hjalmar Björkvall föddes i Brändö på Åland.",
+      "people": [
+        "Hjalmar Björkvall"
+      ],
+      "places": [
+        "Brändö"
+      ]
+    },
+    {
+      "title": "Skolinspektör på Åland",
       "date": {
         "year": 1944,
-        "circa": false
+        "circa": false,
+        "text": "år 1944"
       },
+      "description": "Hjalmar Björkvall lämnade övningsskolan i Nykarleby och blev inspektör för folkskolorna på Åland.",
       "people": [
         "Hjalmar Björkvall"
       ],
       "places": []
     },
     {
-      "title": "Avlider",
+      "title": "Hjalmar Björkvall dör",
       "date": {
         "year": 1958,
         "month": 10,
         "day": 17,
         "circa": false,
-        "text": "17 okt. 1958"
+        "text": "den 17 okt. 1958"
       },
+      "description": "Skolrådet Hjalmar Björkvall dog, 80 år gammal och fortfarande i tjänst.",
       "people": [
         "Hjalmar Björkvall"
       ],
@@ -56,8 +137,35 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hjalmar Björkvall",
+      "place": "Brändö",
+      "relation": "born"
+    },
+    {
+      "person": "Hjalmar Björkvall",
+      "place": "Fiskars",
+      "relation": "worked"
+    },
+    {
+      "person": "Hjalmar Björkvall",
+      "place": "Normen",
+      "relation": "worked",
+      "endYear": 1944
+    },
+    {
+      "person": "Hjalmar Björkvall",
+      "place": "Mariehamn",
+      "relation": "worked",
+      "startYear": 1948,
+      "endYear": 1958
+    }
+  ],
+  "images": [],
   "contentHash": "00932732856cfb3dc473117cbe59a0180fb3699b4bbf0d8eef029691b3892550",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

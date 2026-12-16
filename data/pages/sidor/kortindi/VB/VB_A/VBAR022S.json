@@ -1,37 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/VB/VB_A/VBAR022S.HTM",
-  "title": "Sommarvärdshuset på Brunnsholmarna före 1984",
-  "summary": "Före dammhöjningen 1984 kunde man fortfarande se holmarna, med stadskvarnen till höger. Kortet ingår i V. E. Björkboms serie 1900-5.",
+  "title": "Sommarvärdshuset på Brunnsholmarna",
+  "summary": "Vykort från V. E. Björkboms bokhandel med sommarvärdshuset på Brunnsholmarna och stadskvarnen till höger, sett mot norr. Holmarna syntes fortfarande fram till dammhöjningen 1984.",
   "topics": [
-    "brunnsholmarna",
-    "dammhöjningen",
-    "stadskvarnen"
+    "vykort",
+    "värdshus",
+    "älven",
+    "dammbygge"
   ],
   "people": [],
   "places": [
     {
-      "name": "Brunnsholmarna",
-      "kind": "island",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5181215,
-        "lng": 22.5215525,
-        "match": "name",
-        "gazetteerName": "brunnsholmarna",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Värdshuset på Brunnsholmarna",
+      "name": "Sommarvärdshuset på Brunnsholmarna",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
       "geo": {
         "lat": 63.51849194746259,
         "lng": 22.521803964142805,
         "match": "name",
         "gazetteerName": "värdshuset på brunnsholmarna",
         "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [
+        "Brunnsholmarne"
+      ],
+      "description": "Holmarna syntes före dammhöjningen 1984.",
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
         "source": "manual"
       }
     },
@@ -47,6 +56,16 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "V. E. Björkboms bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
     }
   ],
   "events": [
@@ -55,9 +74,9 @@
       "date": {
         "year": 1984,
         "circa": false,
-        "text": "1984"
+        "text": "dammhöjningen 1984"
       },
-      "description": "Dammhöjningen täcker holmarna.",
+      "description": "Dammen i älven höjs och Brunnsholmarna hamnar under vatten.",
       "people": [],
       "places": [
         "Brunnsholmarna"
@@ -65,8 +84,20 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sommarvärdshuset på Brunnsholmarna",
+        "Brunnsholmarna",
+        "Stadskvarnen"
+      ]
+    }
+  ],
   "contentHash": "888a3e5e13101e07d1c0e0a4c5f61009713ffe010ff84fd7e599ae898c32c2ec",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

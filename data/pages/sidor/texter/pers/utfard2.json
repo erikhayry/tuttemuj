@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/utfard2.htm",
   "title": "Skärgårdsutflykt",
-  "summary": "Gamla fotografier ur Gunnar Granlunds album av en skärgårdsutflykt, sannolikt en seminarieutflykt till Krokesund 1925, med funderingar kring båtarna och platsen.",
+  "summary": "Tre foton från en seminarieutflykt till Krokesund 1925, ur Gunnar Granlunds album. Sällskapet släpas på en pråm efter en liten bogserare, och läsarna gissar att båten startade vid Djupsten på västra älvstranden.",
   "topics": [
-    "fotografi",
+    "seminariet",
+    "utflykt",
     "skärgård",
-    "seminarister",
-    "1920-talet"
+    "båtar"
   ],
   "people": [
     {
@@ -17,14 +17,16 @@
       ]
     },
     {
-      "name": "Alf Grop",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Kommenterade bilderna."
+    },
+    {
+      "name": "Alf Grop",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade samma bilder."
     }
   ],
   "places": [
@@ -37,7 +39,7 @@
       "name": "Djupsten",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Plats där båtar kan angöra vid stranden.",
+      "description": "Vid västra älvstranden, där båtar kan lägga till nästan vid stranden.",
       "geo": {
         "lat": 63.5677881,
         "lng": 22.4825295,
@@ -48,27 +50,63 @@
       }
     },
     {
-      "name": "Nålörssågen",
+      "name": "Nålö såg",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Nålörssågen"
+      ],
+      "uses": [
+        {
+          "use": "såg"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Seminarietutflykt till Krokesund",
+      "title": "Seminarieutflykt till Krokesund",
       "date": {
         "year": 1925,
-        "circa": false
+        "circa": false,
+        "text": "år 1925"
       },
-      "people": [],
+      "description": "Seminarister från Nykarleby gjorde en båtutflykt till Krokesund i skärgården.",
+      "people": [
+        "Gunnar Granlund"
+      ],
       "places": [
         "Krokesund"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Krokesund"
+      ],
+      "year": 1925
+    },
+    {
+      "image": 2,
+      "places": [
+        "Krokesund"
+      ],
+      "year": 1925
+    },
+    {
+      "image": 3,
+      "places": [
+        "Krokesund"
+      ],
+      "year": 1925
+    }
+  ],
   "contentHash": "5a1cfe649ed723b0d4cf40462a9af82999dfff39c1a335e6225c65ac4a6b176b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/mennnaafsfv.htm",
   "title": "Minnesruna över Adolf Fredrik Mennander i Svenska Folkskolans vänners kalender (1929)",
-  "summary": "Minnesord över Adolf Fredrik Mennander, lektor i matematik och naturvetenskaper i Nykarleby i över trettio år. Texten berättar också om släkten Mennanders ursprung.",
+  "summary": "K. J. Hagfors minnesruna över lektor Adolf Fredrik Mennander, som undervisade i matematik och naturvetenskap vid Nykarleby seminarium 1893–1925. Han var en sträng men finkänslig lärare, skrev en lärobok i fysik och satt i stadsfullmäktige; texten berättar också om släktens ursprung.",
   "topics": [
-    "minnesruna",
+    "seminariet",
     "lärare",
-    "släkthistoria",
-    "Svenska Folkskolans vänner"
+    "matematik",
+    "minnesruna",
+    "släkthistoria"
   ],
   "people": [
     {
@@ -15,57 +16,126 @@
       "birthYear": 1861,
       "deathYear": 1929,
       "roles": [
-        "lektor"
+        "lektor i matematik och naturvetenskaper",
+        "läroboksförfattare",
+        "medlem av stadsfullmäktige"
       ]
+    },
+    {
+      "name": "Edv. Mennander",
+      "alternateNames": [],
+      "roles": [
+        "pastor"
+      ],
+      "description": "Far till Adolf Fredrik Mennander."
+    },
+    {
+      "name": "Maria Fredrika Hornborg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mor till Adolf Fredrik Mennander."
+    },
+    {
+      "name": "Karl Fredrik Mennander",
+      "alternateNames": [],
+      "birthYear": 1712,
+      "deathYear": 1786,
+      "roles": [
+        "professor",
+        "biskop i Åbo",
+        "ärkebiskop"
+      ]
+    },
+    {
+      "name": "E. G. Boström",
+      "alternateNames": [],
+      "roles": [
+        "statsman"
+      ]
+    },
+    {
+      "name": "Gustaf Hedström",
+      "alternateNames": [],
+      "roles": [
+        "läroboksförfattare"
+      ]
+    },
+    {
+      "name": "K. J. Hagfors",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
-  "places": [],
-  "events": [
+  "places": [
     {
-      "title": "Mennander föds i Asikkala",
-      "date": {
-        "year": 1861,
-        "month": 7,
-        "day": 1,
-        "circa": false
-      },
-      "people": [
-        "Adolf Fredrik Mennander"
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
-      "places": []
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
+    {
+      "name": "Fridhem",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Mennander var delägare i Fridhem."
+    }
+  ],
+  "events": [
     {
       "title": "Mennander blir lektor i Nykarleby",
       "date": {
         "year": 1893,
+        "endYear": 1925,
         "circa": false
       },
+      "description": "Adolf Fredrik Mennander blev lektor i matematik och naturvetenskaper vid Nykarleby seminarium och stannade till 1 september 1925.",
       "people": [
         "Adolf Fredrik Mennander"
       ],
-      "places": []
+      "places": [
+        "Nykarleby seminarium"
+      ]
     },
     {
-      "title": "Mennander lämnar sin lektorstjänst",
+      "title": "Lärobok i fysik",
       "date": {
-        "year": 1925,
-        "month": 9,
-        "day": 1,
+        "year": 1928,
         "circa": false
       },
+      "description": "Adolf Fredrik Mennander gav ut en egen lärobok i fysik.",
       "people": [
         "Adolf Fredrik Mennander"
       ],
       "places": []
     },
     {
-      "title": "Adolf Fredrik Mennander avlider",
+      "title": "Mennander dör",
       "date": {
         "year": 1929,
         "month": 4,
         "day": 9,
         "circa": false
       },
+      "description": "Lektor Adolf Fredrik Mennander i Nykarleby dog, 68 år gammal.",
       "people": [
         "Adolf Fredrik Mennander"
       ],
@@ -73,8 +143,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Adolf Fredrik Mennander",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1893,
+      "endYear": 1925
+    },
+    {
+      "person": "Adolf Fredrik Mennander",
+      "place": "Fridhem",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "950da24b47ac6dee19ba720792eff62f24b38bcba39b2396179223dd57008566",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

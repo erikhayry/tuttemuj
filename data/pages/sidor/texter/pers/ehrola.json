@@ -1,26 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/ehrola.htm",
   "title": "Stoor-Ehrola och Engberg",
-  "summary": "Läsarminnen och en fotografi av två originella män, Samuel Arvid Stoor-Ehrola och Alarik Vilhelm Engberg, som arbetade vid busstationen i Nykarleby. Engbergs dödsår och Ehrolas död vid hans grav beskrivs.",
+  "summary": "Två bildade original, \"munkarna\" Samuel Stoor-Ehrola och Alarik Engberg, skötte busstationen vid esplanaden i Nykarleby på 1940- och 50-talen. Läsare minns cykeltransporterna och telefonsvaret \"Hallå pusstatson\", och hur Ehrola tog sitt liv på vännens grav 1954.",
   "topics": [
     "busstation",
+    "original",
     "minnen",
-    "fotografi"
+    "ortodoxa",
+    "begravningsplats"
   ],
   "people": [
     {
       "name": "Samuel Arvid Stoor-Ehrola",
       "alternateNames": [
-        "Stoor-Ehrola",
-        "Ehrola"
+        "Ehrola",
+        "Stoor-Ehrola"
       ],
       "birthYear": 1897,
       "deathYear": 1954,
       "roles": [
         "munk",
         "springpojke"
-      ],
-      "description": "Körde godstransporter med en trehjulig flakcykel vid busstationen. Ägnade sig åt konserter."
+      ]
     },
     {
       "name": "Alarik Vilhelm Engberg",
@@ -32,8 +33,36 @@
       "roles": [
         "munk",
         "arbetsledare"
-      ],
-      "description": "Svarade i telefon vid busstationen."
+      ]
+    },
+    {
+      "name": "Bosse Kronqvist",
+      "alternateNames": [],
+      "roles": [
+        "guide"
+      ]
+    },
+    {
+      "name": "Barbro Hjort",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Karl Wenelius",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -41,7 +70,12 @@
       "name": "Busstationen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Busstationen låg i Glassbaren-Gulf-huset vid esplanaden och Borgaregatan.",
+      "description": "Busstationen låg i byggnaden som senare blev Glassbaren-Gulf och nu Alko.",
+      "uses": [
+        {
+          "use": "busstation"
+        }
+      ],
       "geo": {
         "lat": 63.52222387418698,
         "lng": 22.53014916884063,
@@ -52,32 +86,54 @@
       }
     },
     {
-      "name": "Glassbaren",
-      "kind": "building",
-      "alternateNames": [
-        "Glassbaren-Gulf"
-      ],
-      "description": "Lokalen där busstationen fanns. Nuvarande Alko."
-    },
-    {
-      "name": "gravgården",
-      "kind": "landmark",
+      "name": "Esplanaden",
+      "kind": "street",
       "alternateNames": [],
-      "description": "Där Stoor-Ehrola och Engberg är begravda.",
       "geo": {
-        "lat": 63.5222949,
-        "lng": 22.5316629,
+        "lat": 63.5222646,
+        "lng": 22.5305322,
         "match": "name",
-        "gazetteerName": "gamla begravningsplatsen",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Grundfeldtska gården",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5245713,
+        "lng": 22.5321666,
+        "match": "name",
+        "gazetteerName": "grundfeldtska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Winters hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hus vid Lybecksgatan där Ehrola och Engberg bodde."
     },
     {
       "name": "Lybecksgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Paret bodde nära granne i Winters hus här.",
       "geo": {
         "lat": 63.5242987,
         "lng": 22.536147,
@@ -88,10 +144,24 @@
       }
     },
     {
+      "name": "Nykarleby begravningsplats",
+      "kind": "landmark",
+      "alternateNames": [
+        "Gravgården"
+      ],
+      "geo": {
+        "lat": 63.5222949,
+        "lng": 22.5316629,
+        "match": "name",
+        "gazetteerName": "gamla begravningsplatsen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Juthbacka",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Minnesstund hölls här för Engberg och Ehrola.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -104,51 +174,114 @@
   ],
   "events": [
     {
-      "title": "Engberg avlider",
+      "title": "Filmade vid busstationen",
+      "date": {
+        "year": 1946,
+        "circa": false,
+        "text": "SF-filmavsnittet om Nkby 1946"
+      },
+      "description": "Ehrola och Engberg syns i rörelse vid busstationen i Nykarleby i en SF-film från 1946.",
+      "people": [
+        "Samuel Arvid Stoor-Ehrola",
+        "Alarik Vilhelm Engberg"
+      ],
+      "places": [
+        "Busstationen"
+      ]
+    },
+    {
+      "title": "Engberg dör",
       "date": {
         "year": 1954,
         "month": 4,
         "day": 1,
         "circa": false,
-        "text": "1.4.1954"
+        "text": "d. 1.4.1954"
       },
+      "description": "Alarik Engberg dog, och hans och Ehrolas tillhörigheter auktionerades ut på gårdsplanen vid Winters hus.",
       "people": [
-        "Alarik Vilhelm Engberg"
+        "Alarik Vilhelm Engberg",
+        "Samuel Arvid Stoor-Ehrola"
       ],
-      "places": []
+      "places": [
+        "Winters hus"
+      ]
     },
     {
-      "title": "Ehrola avlider vid Engbergs grav",
+      "title": "Ehrola dör på vännens grav",
       "date": {
         "year": 1954,
         "month": 9,
         "day": 8,
         "circa": false,
-        "text": "8.9.1954"
+        "text": "d. 8.9.1954"
       },
+      "description": "Samuel Stoor-Ehrola tog sitt liv på Engbergs grav på begravningsplatsen i Nykarleby; en minnesstund hölls på Juthbacka.",
       "people": [
         "Samuel Arvid Stoor-Ehrola"
       ],
       "places": [
-        "gravgården"
+        "Nykarleby begravningsplats",
+        "Juthbacka"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "På busstationen i Nykarleby arbetar två originella män: den bildade Engberg, som sköter telefonen och verksamheten, och den konstfulle Ehrola, som kör godset på en trehjulig cykel. När Engberg dör 1954 följer Ehrola honom i döden vid hans grav.",
-    "reason": "Två kontrasterande karaktärer och en stark känslomässig vändning, med vivid detalj från vittnen.",
+    "pitch": "Två bildade munkar sköter den rökiga busstationen i Nykarleby: den äldre svarar i telefon och skriver latinska genitiver, den yngre trampar runt med paket på en trehjulig cykel och går på konserter i aftondräkt. När den äldre dör orkar den yngre inte leva vidare.",
+    "reason": "Ett originellt, tragikomiskt par med många levande detaljer och ett gripande slut.",
     "characters": [
       "Samuel Arvid Stoor-Ehrola",
-      "Alarik Vilhelm Engberg"
+      "Alarik Vilhelm Engberg",
+      "Karl Wenelius"
     ],
     "places": [
       "Busstationen",
-      "gravgården"
+      "Winters hus",
+      "Nykarleby begravningsplats"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Samuel Arvid Stoor-Ehrola",
+      "place": "Busstationen",
+      "relation": "worked"
+    },
+    {
+      "person": "Alarik Vilhelm Engberg",
+      "place": "Busstationen",
+      "relation": "worked"
+    },
+    {
+      "person": "Samuel Arvid Stoor-Ehrola",
+      "place": "Winters hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Alarik Vilhelm Engberg",
+      "place": "Winters hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Samuel Arvid Stoor-Ehrola",
+      "place": "Nykarleby begravningsplats",
+      "relation": "died"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Busstationen",
+        "Esplanaden",
+        "Borgaregatan",
+        "Grundfeldtska gården"
+      ]
+    }
+  ],
   "contentHash": "bbf48308cc0df31bf91456cb9cb45a30c7bdb1037d446c1b9ee0368188f9bf87",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

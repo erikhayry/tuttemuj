@@ -1,41 +1,78 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/kjan2229.htm",
-  "title": "Annonser i Sång- och musikfesten 1914",
-  "summary": "Annonser för G.J. Holländers velocipedaffär och Fröken Edla Korhonens folkkök i programmet för sång- och musikfesten 1914. Velocipedaffären grundades 1910.",
+  "title": "Annonser för G.J. Holländers Velocipedaffär och Fröken Edla Korhonens Folkkök",
+  "summary": "Annonser för G.J. Holländers cykelaffär och fröken Edla Korhonens folkkök ur programmet till sång- och musikfesten 1914. Cykelaffären grundades 1910 och såldes 1915 till John Hermansson. Ett foto från 1963 visar gården där även postkontoret fanns.",
   "topics": [
     "annonser",
-    "1914",
-    "velocipeder",
-    "folkkök"
+    "handel",
+    "sångfest"
   ],
   "people": [
     {
       "name": "G.J. Holländer",
       "alternateNames": [],
-      "roles": [
-        "velocipedhandlare"
-      ],
-      "description": "Ägde velocipedaffären, grundad 1910."
+      "roles": [],
+      "description": "Ägde velocipedaffären."
     },
     {
       "name": "Edla Korhonen",
       "alternateNames": [],
       "roles": [],
-      "description": "Drev folkköket."
+      "description": "Drev ett folkkök."
     },
     {
       "name": "John Hermansson",
       "alternateNames": [],
       "roles": [],
-      "description": "Köpte velocipedaffären i februari 1915."
+      "description": "Köpte velocipedaffären 1915."
+    },
+    {
+      "name": "Don Roy",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "velocipedaffären",
+      "name": "G.J. Holländers Velocipedaffär",
       "kind": "building",
       "alternateNames": [],
-      "description": "Affären grundad 1910 av G.J. Holländer."
+      "uses": [
+        {
+          "use": "cykelaffär",
+          "startYear": 1910
+        }
+      ]
+    },
+    {
+      "name": "Edla Korhonens Folkkök",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "folkkök"
+        }
+      ]
+    },
+    {
+      "name": "Postkontoret",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "postkontor"
+        }
+      ],
+      "geo": {
+        "lat": 63.52378507413313,
+        "lng": 22.528341672141377,
+        "match": "name",
+        "gazetteerName": "posten",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -43,13 +80,15 @@
       "title": "Velocipedaffären grundas",
       "date": {
         "year": 1910,
-        "circa": false,
-        "text": "1910"
+        "circa": false
       },
+      "description": "G.J. Holländers velocipedaffär grundades i Nykarleby.",
       "people": [
         "G.J. Holländer"
       ],
-      "places": []
+      "places": [
+        "G.J. Holländers Velocipedaffär"
+      ]
     },
     {
       "title": "Velocipedaffären säljs",
@@ -59,15 +98,48 @@
         "circa": false,
         "text": "februari 1915"
       },
+      "description": "G.J. Holländers velocipedaffär i Nykarleby såldes till John Hermansson.",
       "people": [
         "John Hermansson"
       ],
-      "places": []
+      "places": [
+        "G.J. Holländers Velocipedaffär"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "G.J. Holländer",
+      "place": "G.J. Holländers Velocipedaffär",
+      "relation": "ran",
+      "startYear": 1910,
+      "endYear": 1915
+    },
+    {
+      "person": "John Hermansson",
+      "place": "G.J. Holländers Velocipedaffär",
+      "relation": "owned",
+      "startYear": 1915
+    },
+    {
+      "person": "Edla Korhonen",
+      "place": "Edla Korhonens Folkkök",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Postkontoret"
+      ],
+      "year": 1963
+    }
+  ],
   "contentHash": "37db6e8edbf664acb7c8bfe1142d4e8fca4dc74f294e4391075d925987ed122e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

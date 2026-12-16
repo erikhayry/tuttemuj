@@ -1,18 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/tottklas.html",
   "title": "Klas Åkesson Tott 1630–1674",
-  "summary": "Lexikonartikel om greve Klas Tott, riksråd och fältmarskalk, vars grevskap Karleborg från 1652 omfattade Nykarleby stad.",
+  "summary": "Två uppslagsartiklar om greve Klas Åkesson Tott (1630–1674), drottning Kristinas gunstling, som 1652 fick grevskapet Karleborg med Nykarleby stad och stora delar av Nykarleby och Lappo socknar. Han blev sedan riksråd, fältmarskalk och ambassadör i Paris.",
   "topics": [
+    "stormaktstiden",
+    "grevskap",
     "adel",
-    "1600-talet",
-    "Karleborg",
-    "grevskap"
+    "Karleborg"
   ],
   "people": [
     {
       "name": "Klas Åkesson Tott",
       "alternateNames": [
-        "Clas Åkesson Tott"
+        "Clas Åkesson Tott",
+        "Claes Tott"
       ],
       "birthYear": 1630,
       "deathYear": 1674,
@@ -20,25 +21,38 @@
         "greve",
         "riksråd",
         "fältmarskalk",
-        "generalguvernör i Livland"
+        "generalguvernör",
+        "ambassadör"
       ]
     },
     {
-      "name": "Drottning Kristina",
+      "name": "Åke Henriksson Tott",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hans far."
+    },
+    {
+      "name": "Kristina",
       "alternateNames": [],
       "roles": [
         "drottning"
       ]
+    },
+    {
+      "name": "Anna Margareta Oxenstierna",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hans hustru, gifta 1665."
     }
   ],
   "places": [
     {
       "name": "Karleborg",
-      "kind": "district",
+      "kind": "other",
       "alternateNames": [
-        "Karleborgs grevskap"
+        "grevskapet Karleborg"
       ],
-      "description": "Grevskap som från början omfattade Ny Karleby stad och delar av Ny Karleby och Lappo socknar.",
+      "description": "Grevskap som omfattade Nykarleby stad och delar av Nykarleby och Lappo socknar.",
       "geo": {
         "lat": 63.52419927115089,
         "lng": 22.536381564668112,
@@ -51,33 +65,50 @@
   ],
   "events": [
     {
-      "title": "Tott upphöjdes till greve med Karleborg till grevskap",
+      "title": "Grevskapet Karleborg",
       "date": {
         "year": 1652,
-        "circa": false
+        "circa": false,
+        "text": "1652"
       },
+      "description": "Klas Åkesson Tott blev greve och fick grevskapet Karleborg med Nykarleby stad, som utvidgades året därpå.",
       "people": [
-        "Klas Åkesson Tott"
+        "Klas Åkesson Tott",
+        "Kristina"
       ],
       "places": [
         "Karleborg"
       ]
     },
     {
-      "title": "Karleborgs grevskap utvidgades",
+      "title": "Tott dör i Paris",
       "date": {
-        "year": 1653,
-        "circa": false
+        "year": 1674,
+        "month": 7,
+        "day": 15,
+        "circa": false,
+        "text": "15 juli 1674"
       },
-      "people": [],
-      "places": [
-        "Karleborg"
-      ]
+      "description": "Greve Klas Åkesson Tott dog som ambassadör i Paris.",
+      "people": [
+        "Klas Åkesson Tott"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Klas Åkesson Tott",
+      "place": "Karleborg",
+      "relation": "owned",
+      "startYear": 1652
+    }
+  ],
+  "images": [],
   "contentHash": "675cb9065dc8e498c5bbb0e9e407df40098238371dbdd16394f92892d1f949ef",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

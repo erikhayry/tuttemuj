@@ -1,55 +1,80 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hausenru.htm",
   "title": "Reinhold Hausen 1850–1942",
-  "summary": "Uppslagsverket Finlands kort om historikern och arkivtjänstemannen Reinhold Hausen, som var statsarkivarie och gav ut källpublikationer om Finlands medeltid. Sidan saknar koppling till Nykarleby i texten.",
+  "summary": "Lexikonartikel om historikern Reinhold Hausen, statsarkivarie 1883–1916, som gav ut viktiga källverk som Finlands medeltidsurkunder. Sidan länkar till en medeltida mirakelberättelse från Pedersöre i det verket.",
   "topics": [
-    "historia",
     "arkiv",
+    "historia",
     "medeltiden",
-    "uppslagsverk"
+    "biografi"
   ],
   "people": [
     {
-      "name": "Reinhold Theodor Hausen",
-      "alternateNames": [],
+      "name": "Reinhold Hausen",
+      "alternateNames": [
+        "Reinhold Theodor Hausen"
+      ],
       "birthYear": 1850,
       "deathYear": 1942,
       "roles": [
         "historiker",
-        "arkivtjänsteman",
-        "statsarkivarie"
+        "statsarkivarie",
+        "fil.dr"
       ],
-      "description": "Född i Sund 9 oktober 1850. Död i Helsingfors 8 januari 1942. Statsarkivarie 1883–1916."
-    }
-  ],
-  "places": [],
-  "events": [
-    {
-      "title": "Anställs vid statsarkivet",
-      "date": {
-        "year": 1872,
-        "circa": false
-      },
-      "people": [
-        "Reinhold Theodor Hausen"
-      ],
-      "places": []
+      "description": "Statsarkivarie och utgivare av Finlands medeltidsurkunder."
     },
     {
-      "title": "Statsarkivet får egen byggnad",
+      "name": "Hans Hausen",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Son till Reinhold Hausen."
+    }
+  ],
+  "places": [
+    {
+      "name": "statsarkivet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fick en egen byggnad 1891.",
+      "uses": [
+        {
+          "use": "arkiv"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Hausen statsarkivarie",
       "date": {
-        "year": 1891,
-        "circa": false
+        "year": 1883,
+        "endYear": 1916,
+        "circa": false,
+        "text": "1883—1916"
       },
+      "description": "Reinhold Hausen var statsarkivarie 1883–1916 och fick arkivet en egen byggnad 1891.",
       "people": [
-        "Reinhold Theodor Hausen"
+        "Reinhold Hausen"
       ],
-      "places": []
+      "places": [
+        "statsarkivet"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Reinhold Hausen",
+      "place": "statsarkivet",
+      "relation": "worked",
+      "startYear": 1872,
+      "endYear": 1916
+    }
+  ],
+  "images": [],
   "contentHash": "0e5e424eb4b0977e104569318a9908d2426baa8c617f0010e044279ec78fe251",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

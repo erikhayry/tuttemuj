@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/helenetu.htm",
-  "title": "Tea Helenelund 1917",
-  "summary": "Kort biografi över skulptören Tea Helenelund, född i Solf, som bland annat skapade minnesmärken över österbottniska kulturpersonligheter och många medaljer. Sidan nämner hennes bronsrelief av Josef Herler och byst av Joel Rundt.",
+  "title": "Tea Helenelund 1917–2010",
+  "summary": "Lexikonartikel om skulptören Tea Helenelund från Solf, som gjorde minnesmärken och medaljer över svenskösterbottniska kulturpersoner. I Nykarleby utformade hon bronsrelieffen av Josef Herler och bronsbysten av Joel Rundt.",
   "topics": [
-    "skulptör",
     "konst",
+    "skulptur",
     "minnesmärken",
     "biografi"
   ],
@@ -13,28 +13,26 @@
       "name": "Tea Helenelund",
       "alternateNames": [
         "Tea Helenelund-Suominen",
-        "Helenelund-Suominen, Tea Regina Emilia"
+        "Tea Regina Emilia Helenelund"
       ],
       "birthYear": 1917,
       "deathYear": 2010,
       "roles": [
         "skulptör",
-        "fil.mag.",
-        "amanuens vid Österbottens museum",
+        "amanuens",
         "läroverkslärare"
-      ]
+      ],
+      "description": "Skulptör som gjorde minnesmärken och medaljer."
     },
     {
       "name": "Josef Herler",
       "alternateNames": [],
-      "roles": [],
-      "description": "Avbildad i en bronsrelief av Helenelund."
+      "roles": []
     },
     {
       "name": "Joel Rundt",
       "alternateNames": [],
-      "roles": [],
-      "description": "Avbildad i en bronsbyst av Helenelund."
+      "roles": []
     }
   ],
   "places": [
@@ -42,29 +40,40 @@
       "name": "Solf",
       "kind": "village",
       "alternateNames": []
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Tea Helenelund föddes i Solf",
-      "date": {
-        "year": 1917,
-        "month": 2,
-        "day": 18,
-        "circa": false,
-        "text": "18/2 1917"
-      },
-      "people": [
-        "Tea Helenelund"
-      ],
-      "places": [
-        "Solf"
+      "name": "Österbottens museum",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "museum"
+        }
       ]
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Tea Helenelund",
+      "place": "Solf",
+      "relation": "born",
+      "startYear": 1917,
+      "endYear": 1917
+    },
+    {
+      "person": "Tea Helenelund",
+      "place": "Österbottens museum",
+      "relation": "worked",
+      "startYear": 1952,
+      "endYear": 1957
+    }
+  ],
+  "images": [],
   "contentHash": "d1bbcac90de03ab979676162a13f4b23d66542c39c275abc306123c58b3dd03c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

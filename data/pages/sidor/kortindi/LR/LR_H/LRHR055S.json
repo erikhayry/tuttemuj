@@ -1,14 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_H/LRHR055S.HTM",
   "title": "Nybroviken",
-  "summary": "Nybroviken från sydost med Haglunds och de Gamlas hem och Lybeckska gården, som döljs av kraftverket och tvättinrättningen. Sidan berättar om striden 1949 när tvättinrättningen skulle byggas.",
+  "summary": "Vykort av Nybroviken mot sydost, där Haglunds hus och de Gamlas hem i dag skyms av kraftverket och tvättinrättningen. Bygget av tvättinrättningen 1949 väckte protester i halva Svenskfinland eftersom den berömda utsikten förstördes.",
   "topics": [
-    "nybroviken",
-    "tvättinrättningen",
-    "utsikten",
-    "kraftverket"
+    "vykort",
+    "stadsbild",
+    "protester",
+    "vinternöje"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Erik Ahlström",
+      "alternateNames": [
+        "Bomba"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Lovisa Österblad",
+      "alternateNames": [
+        "Lovisa"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Topelius",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
       "name": "Nybroviken",
@@ -24,14 +49,42 @@
       }
     },
     {
-      "name": "Tvättinrättningen",
+      "name": "Haglunds hus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Haglunds"
+      ]
+    },
+    {
+      "name": "De Gamlas hem",
+      "kind": "building",
+      "alternateNames": [
+        "Lybeckska gården",
+        "Lybeckska huset"
+      ],
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
+      "geo": {
+        "lat": 63.5250366,
+        "lng": 22.5294727,
+        "match": "name",
+        "gazetteerName": "de gamlas hem",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -42,25 +95,22 @@
       }
     },
     {
-      "name": "Lybeckska gården",
+      "name": "Tvättinrättningen",
       "kind": "building",
-      "alternateNames": [
-        "Lybeckska huset"
-      ],
-      "geo": {
-        "lat": 63.524822180066515,
-        "lng": 22.529184560208723,
-        "match": "name",
-        "gazetteerName": "lybeckska gården",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "tvättinrättning",
+          "startYear": 1949
+        }
+      ]
     },
     {
       "name": "Grundfeldtska huset",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Revs.",
+      "alternateNames": [
+        "Grundfeldts hus"
+      ],
       "geo": {
         "lat": 63.5245713,
         "lng": 22.5321666,
@@ -71,30 +121,77 @@
       }
     },
     {
-      "name": "Hangö",
-      "kind": "other",
+      "name": "Källbacken",
+      "kind": "district",
       "alternateNames": [],
-      "description": "Utrikesresornas avgångshamn för många emigranter."
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Tvättinrättningen ska byggas",
+      "title": "Tvättinrättningen byggs",
       "date": {
         "year": 1949,
         "circa": false,
         "text": "1949"
       },
-      "description": "Bygget av tvättinrättningen väcker stor debatt om den berömda utsikten.",
+      "description": "När tvättinrättningen vid Nybroviken i Nykarleby skulle byggas 1949 protesterade folk i halva Svenskfinland mot att den berömda utsikten fördärvades.",
       "people": [],
       "places": [
-        "Tvättinrättningen"
+        "Tvättinrättningen",
+        "Nybroviken"
+      ]
+    },
+    {
+      "title": "Slängkälke på isen",
+      "date": {
+        "year": 1920,
+        "endYear": 1929,
+        "circa": false,
+        "text": "På tjugotalet"
+      },
+      "description": "På 1920-talet satte man på vintrarna upp en slängkälke på isen nedanför Lybeckska huset vid Nybroviken.",
+      "people": [],
+      "places": [
+        "De Gamlas hem",
+        "Nybroviken"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "1949 ska en tvättinrättning byggas mitt i den utsikt som Topelius skrev om, och halva Svenskfinland rasar. Samtidigt minns stadsborna slängkälken som snurrade på isen nedanför Lybeckska huset om vintrarna.",
+    "reason": "En stadsbild i förändring, en folkstorm och vintrig lek ger både konflikt och vackra bilder.",
+    "characters": [
+      "Topelius"
+    ],
+    "places": [
+      "Tvättinrättningen",
+      "Nybroviken",
+      "De Gamlas hem"
+    ]
+  },
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nybroviken",
+        "Haglunds hus",
+        "De Gamlas hem"
+      ]
+    }
+  ],
   "contentHash": "fd05c57ccc07afe912768503242e89b07e444204ce82741392824e620c38d737",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T07:55:06.838Z"
 }

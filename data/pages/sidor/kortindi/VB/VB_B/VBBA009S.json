@@ -1,18 +1,40 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/VB/VB_B/VBBA009S.HTM",
-  "title": "Skärgårdsmotiv vid Andrasjön",
-  "summary": "Ett skärgårdsmotiv som sidan tror är Andrasjön, som angjordes i slutet av 1800-talet av ångbåtslinjen Uleåborg–Nykarleby–Vasa–Stockholm. Hamnanläggningen finns inte kvar.",
+  "title": "Skärgårdsmotiv",
+  "summary": "Vykort med ett svårlokaliserat skärgårdsmotiv, skickat från Ylihärmä i augusti 1903. Sidan berättar att Andrasjön i slutet av 1800-talet anlöptes av ångbåtslinjen Uleåborg–Nykarleby–Vasa–Stockholm; i dag finns bara stenpiren och ett flyttat magasin kvar.",
   "topics": [
-    "andrasjön",
-    "ångbåtslinjen",
-    "skärgården"
+    "vykort",
+    "skärgård",
+    "ångbåtar",
+    "hamnar"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Hannu",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av kortet."
+    },
+    {
+      "name": "Liisi Oksanen",
+      "alternateNames": [
+        "Liisi"
+      ],
+      "roles": [],
+      "description": "Mottagare av kortet."
+    }
+  ],
   "places": [
     {
       "name": "Andrasjön",
-      "kind": "waterbody",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Hamn som anlöptes av ångbåtslinjen Uleåborg–Nykarleby–Vasa–Stockholm i slutet av 1800-talet.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -23,9 +45,16 @@
       }
     },
     {
-      "name": "Gamla hamn",
+      "name": "Stenpiren i Andrasjön",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Stenpir som förlängdes med en träbrygga; finns kvar."
+    },
+    {
+      "name": "Gamla hamn",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Magasinet i Andrasjön flyttades dit ifrån.",
       "geo": {
         "lat": 63.528147961516225,
         "lng": 22.532372737074724,
@@ -34,26 +63,55 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "V. E. Björkboms bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Ångbåtslinjen angör Andrasjön",
+      "title": "Ångbåtar anlöper Andrasjön",
       "date": {
         "year": 1890,
         "circa": true,
-        "text": "i slutet av 1800-talet"
+        "text": "i slutet på 1800-talet"
       },
-      "description": "Ångbåtslinjen Uleåborg–Nykarleby–Vasa–Stockholm trafikerar hamnen vid Andrasjön.",
+      "description": "Ångbåtslinjen Uleåborg–Nykarleby–Vasa–Stockholm börjar anlöpa Andrasjön, bland annat med fartygen Österbotten, Näcken och Tärnan.",
       "people": [],
       "places": [
         "Andrasjön"
       ]
+    },
+    {
+      "title": "Vykortet skickas",
+      "date": {
+        "year": 1903,
+        "month": 8,
+        "day": 21,
+        "circa": false,
+        "text": "21 augusti 1903"
+      },
+      "description": "Ett vykort med skärgårdsmotiv från Nykarleby skickas från Ylihärmä till Vasa.",
+      "people": [
+        "Hannu",
+        "Liisi Oksanen"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [],
   "contentHash": "95d64e7a87e2f70cf2fa1f0cc1a780d29cf6355d68c5f716b5a2495c84873697",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:25:45.510Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:25:55.891Z"
 }

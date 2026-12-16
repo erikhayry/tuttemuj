@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nylund_isak.html",
   "title": "Isak Nylund i Kovjoki 90 år i Österbottniska Posten 1943",
-  "summary": "Hyllning till förre bonden Isak Nylund i Kovjoki på 90-årsdagen. Som ung arbetade han på skeppsvarv i S:t Petersburg och Kronstadt och reste tre gånger till Amerika, där familjen bodde 13 år.",
+  "summary": "Isak Nylund växte upp i ett torparhem i Kovjoki och fyllde 90 år 1943. Notisen berättar om skeppsbygge i S:t Petersburg och Kronstadt, tre resor över Atlanten och hur han till sist köpte ett eget hemman i hembyn.",
   "topics": [
     "födelsedag",
     "emigration",
     "skeppsbyggeri",
-    "Kovjoki"
+    "torpare"
   ],
   "people": [
     {
@@ -14,8 +14,10 @@
       "alternateNames": [],
       "roles": [
         "bonde",
-        "skeppstimmerman"
-      ]
+        "skeppstimmerman",
+        "snickare"
+      ],
+      "description": "Född och uppvuxen i ett torparhem i Kovjoki; arbetade i S:t Petersburg och Kronstadt och reste tre gånger till Amerika."
     }
   ],
   "places": [
@@ -23,6 +25,7 @@
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Isak Nylunds hemby där han köpte ett hemman.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -31,17 +34,25 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Kronstadt",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Där Nylund arbetade på kronans krigsvarv och gifte sig."
     }
   ],
   "events": [
     {
-      "title": "Isak Nylund fyller 90 år",
+      "title": "Isak Nylund fyller 90",
       "date": {
         "year": 1943,
         "month": 3,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 mars [1943]"
       },
+      "description": "Förre bonden Isak Nylund i Kovjoki fyllde 90 år.",
       "people": [
         "Isak Nylund"
       ],
@@ -52,17 +63,44 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En torparson från Kovjoki åker som 18-åring till S:t Petersburg för att bygga fartyg, gifter sig i Kronstadt och korsar Atlanten tre gånger innan han återvänder hem.",
-    "reason": "En lång resa genom varv, storstad och emigration som ger många scener.",
+    "pitch": "En torparson från Kovjoki snickrar salonger på krigsskepp i S:t Petersburg, gifter sig i Kronstadt med en Pedersöreflicka och korsar Atlanten tre gånger innan han köper ett hemman i hembyn.",
+    "reason": "Ett liv som rör sig mellan byn, tsarens varv och Amerika ger varierade och starka miljöer.",
     "characters": [
       "Isak Nylund"
     ],
     "places": [
-      "Kovjoki"
+      "Kovjoki",
+      "Kronstadt"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Isak Nylund",
+      "place": "Kovjoki",
+      "relation": "born"
+    },
+    {
+      "person": "Isak Nylund",
+      "place": "Kovjoki",
+      "relation": "owned"
+    },
+    {
+      "person": "Isak Nylund",
+      "place": "Kronstadt",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kronstadt"
+      ]
+    }
+  ],
   "contentHash": "ae8edeb03104b45009804d153c27ae12c3e05c3932ab19f99ef83f23a3a6d82b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

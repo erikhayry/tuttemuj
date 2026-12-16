@@ -1,9 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/westberwsfv.htm",
   "title": "Minnesruna över Valdemar Westberg (1944)",
-  "summary": "Minnesruna över prosten, bankdirektören och rektorn Valdemar Westberg, som ledde Nykarleby samskola och drev på en om- och tillbyggnad av skolan.",
+  "summary": "Minnesruna över prosten och bankdirektören Valdemar Westberg (1891–1944), den första rektorn för Nykarlebys mellanskola 1919. Han ledde Nordiska Föreningsbankens kontor i Nykarleby och återkom som rektor 1934, vände elevbristen och lät bygga ut samskolan.",
   "topics": [
-    "skolväsen",
+    "skola",
+    "samskolan",
     "bank",
     "präster",
     "minnesruna"
@@ -13,19 +14,38 @@
       "name": "Valdemar Westberg",
       "alternateNames": [],
       "birthYear": 1891,
+      "deathYear": 1944,
       "roles": [
-        "prost",
-        "bankdirektör",
         "rektor",
-        "kyrkoherde"
+        "präst",
+        "kapellan",
+        "kyrkoherde",
+        "bankdirektör",
+        "kontraktsprost"
       ]
+    },
+    {
+      "name": "Ture Granqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev minnesrunan."
     }
   ],
   "places": [
     {
       "name": "Nykarleby samskola",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "samskolan",
+        "mellanskolan"
+      ],
+      "description": "Startade som mellanskola 1919; om- och tillbyggd före kriget.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1919
+        }
+      ],
       "geo": {
         "lat": 63.5236294,
         "lng": 22.5307873,
@@ -38,16 +58,23 @@
     {
       "name": "Nordiska Föreningsbankens kontor",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Westberg första rektor för mellanskolan i Nykarleby",
+      "title": "Mellanskolan startar",
       "date": {
         "year": 1919,
-        "circa": false
+        "circa": false,
+        "text": "år 1919"
       },
+      "description": "Mellanskolan i Nykarleby startade med kapellanen Valdemar Westberg som första rektor.",
       "people": [
         "Valdemar Westberg"
       ],
@@ -56,11 +83,13 @@
       ]
     },
     {
-      "title": "Westberg föreståndare för Nordiska Föreningsbankens kontor",
+      "title": "Bankföreståndare",
       "date": {
         "year": 1929,
-        "circa": false
+        "circa": false,
+        "text": "från 1929"
       },
+      "description": "Valdemar Westberg lämnade prästämbetet och blev föreståndare för Nordiska Föreningsbankens kontor i Nykarleby.",
       "people": [
         "Valdemar Westberg"
       ],
@@ -69,22 +98,65 @@
       ]
     },
     {
-      "title": "Westberg åter rektor för samskolan",
+      "title": "Rektor igen",
       "date": {
         "year": 1934,
-        "circa": false
+        "endYear": 1944,
+        "circa": false,
+        "text": "1934—44"
       },
+      "description": "Valdemar Westberg blev åter rektor för Nykarleby samskola och fick bukt med elevbristen.",
       "people": [
         "Valdemar Westberg"
       ],
       "places": [
         "Nykarleby samskola"
       ]
+    },
+    {
+      "title": "Westberg dör",
+      "date": {
+        "year": 1944,
+        "month": 2,
+        "day": 14,
+        "circa": false,
+        "text": "Den 14 sistlidne februari"
+      },
+      "description": "Rektorn för Nykarleby samskola Valdemar Westberg dog hastigt av hjärtslag, 52 år gammal.",
+      "people": [
+        "Valdemar Westberg"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Valdemar Westberg",
+      "place": "Nykarleby samskola",
+      "relation": "ran",
+      "startYear": 1919,
+      "endYear": 1922
+    },
+    {
+      "person": "Valdemar Westberg",
+      "place": "Nykarleby samskola",
+      "relation": "ran",
+      "startYear": 1934,
+      "endYear": 1944
+    },
+    {
+      "person": "Valdemar Westberg",
+      "place": "Nordiska Föreningsbankens kontor",
+      "relation": "ran",
+      "startYear": 1929,
+      "endYear": 1944
+    }
+  ],
+  "images": [],
   "contentHash": "7b34c541ec927b0be2c58c23f8331b6e1177e508ef8a20fcb84abb2ea9f1d22d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

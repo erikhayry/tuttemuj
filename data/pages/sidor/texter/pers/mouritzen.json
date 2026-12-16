@@ -1,22 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/mouritzen.html",
   "title": "Den avgående stadsdir. Mouritzen avtackas i Österbottniska Posten 1953",
-  "summary": "Referat från stadsfullmäktiges kaffepaus då avgående stadsdirektören och kraftverkets tekniska ledare J. W. Mouritzen avtackades. Han fick en tavla av Nykarleby Kraftverk målad av Torsten Korsström.",
+  "summary": "Stadsfullmäktige avtackade i december 1953 den avgående stadsdirektören J. W. Mouritzen för hans arbete med staden och Nykarleby Kraftverk. Dansken, som kommit från Viborg efter kriget, fick en målning av kraftverket av Torsten Korsström.",
   "topics": [
-    "stadsförvaltning",
-    "Nykarleby Kraftverk",
+    "stadsdirektör",
+    "kraftverk",
+    "elektricitet",
     "avtackning",
-    "1950-talet"
+    "österbottniska posten"
   ],
   "people": [
     {
       "name": "J. W. Mouritzen",
-      "alternateNames": [],
+      "alternateNames": [
+        "Johannes W. Mouritzen"
+      ],
       "roles": [
         "stadsdirektör",
         "ingenjör",
         "teknisk ledare vid kraftverket"
-      ]
+      ],
+      "description": "Dansk som kom till Nykarleby från Viborg efter kriget."
     },
     {
       "name": "Gunnar Forsander",
@@ -30,7 +34,21 @@
       "name": "Torsten Korsström",
       "alternateNames": [],
       "roles": [
-        "målare"
+        "konstnär"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [
+        "L.P."
+      ],
+      "roles": []
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
       ]
     }
   ],
@@ -38,18 +56,65 @@
     {
       "name": "Nykarleby Kraftverk",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Kraftverket"
+      ],
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Holmströmska gårdsbyggnaden",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gårdsbyggnad längs Kyrkogatan i dess södra ända där Mouritzen bodde."
+    },
+    {
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Stadsdirektör Mouritzen avtackas av stadsfullmäktige",
+      "title": "Mouritzen vald till stadsdirektör",
+      "date": {
+        "year": 1944,
+        "circa": false
+      },
+      "description": "Ingenjör J. W. Mouritzen valdes till stadsdirektör i Nykarleby.",
+      "people": [
+        "J. W. Mouritzen"
+      ],
+      "places": []
+    },
+    {
+      "title": "Mouritzen avtackas",
       "date": {
         "year": 1953,
         "month": 12,
         "day": 8,
         "circa": false
       },
+      "description": "Stadsfullmäktige avtackade avgående stadsdirektören J. W. Mouritzen och gav honom en målning av Nykarleby Kraftverk.",
       "people": [
         "J. W. Mouritzen",
         "Gunnar Forsander",
@@ -61,8 +126,22 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "J. W. Mouritzen",
+      "place": "Nykarleby Kraftverk",
+      "relation": "ran"
+    },
+    {
+      "person": "J. W. Mouritzen",
+      "place": "Holmströmska gårdsbyggnaden",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "e8d1bf4384e50819e618c94cd3834d808bb46ee63b6af72ddc8920216286da29",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

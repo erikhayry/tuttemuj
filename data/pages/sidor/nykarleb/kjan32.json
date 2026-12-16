@@ -1,62 +1,114 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/kjan32.htm",
-  "title": "Annonser för Karl Granberg, Aina Rönning och Serveringen",
-  "summary": "Annonser i programmet för sång- och musikfesten 1914 för Karl Granbergs konditori och café, Aina Rönnings pappers- och diversehandel samt en servering i Axel Herlers gård.",
+  "title": "Annonser för Karl Granberg, Aina Rönnings Pappers- & Diversehandel och Serveringen",
+  "summary": "Annonser ur programmet till sång- och musikfesten 1914 för Karl Granbergs konditori, Aina Rönnings pappershandel och en servering i Axel Herlers gård. Granbergs kafé låg vid korsningen Gustav Adolfsgatan–Sollefteågatan.",
   "topics": [
     "annonser",
-    "1914",
-    "konditori",
+    "kafé",
     "sångfest"
   ],
   "people": [
     {
       "name": "Karl Granberg",
       "alternateNames": [],
-      "roles": [
-        "konditor"
-      ],
-      "description": "Drev konditori och café i korsningen Gustav Adolfsgatan–Sollefteågatan."
+      "roles": []
     },
     {
       "name": "Aina Rönning",
       "alternateNames": [],
-      "roles": [
-        "handlare"
-      ],
-      "description": "Drev pappers- och diversehandel och gav ut en vykortsserie."
+      "roles": [],
+      "description": "Gav ut en vykortsserie."
     },
     {
       "name": "Axel Herler",
       "alternateNames": [],
-      "roles": [
-        "karamellfabrikör"
-      ],
-      "description": "Drev en tid Nykarleby Karamellfabrik. Hans gård hade serveringen."
+      "roles": [],
+      "description": "Drev en tid Nykarleby Karamellfabrik."
     }
   ],
   "places": [
     {
-      "name": "axel herlers gård",
-      "kind": "farm",
-      "alternateNames": [],
-      "description": "Gård med serveringen, ingång från Borgaregatan."
-    }
-  ],
-  "events": [
+      "name": "Granbergs konditori och café",
+      "kind": "building",
+      "alternateNames": [
+        "Granbergs kafé"
+      ],
+      "description": "Vid korsningen Gustav Adolfsgatan–Sollefteågatan, där TB nu finns.",
+      "uses": [
+        {
+          "use": "konditori"
+        },
+        {
+          "use": "kafé"
+        }
+      ]
+    },
     {
-      "title": "Sång- och musikfesten 1914",
-      "date": {
-        "year": 1914,
-        "circa": false,
-        "text": "1914"
-      },
-      "people": [],
-      "places": []
+      "name": "Aina Rönnings Pappers- & Diversehandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "pappershandel"
+        }
+      ]
+    },
+    {
+      "name": "Axel Herlers gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Serveringen fanns i den mindre byggnaden med ingång från Borgaregatan.",
+      "uses": [
+        {
+          "use": "servering"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby Karamellfabrik",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "karamellfabrik"
+        }
+      ]
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Karl Granberg",
+      "place": "Granbergs konditori och café",
+      "relation": "ran"
+    },
+    {
+      "person": "Aina Rönning",
+      "place": "Aina Rönnings Pappers- & Diversehandel",
+      "relation": "ran"
+    },
+    {
+      "person": "Axel Herler",
+      "place": "Nykarleby Karamellfabrik",
+      "relation": "ran"
+    },
+    {
+      "person": "Axel Herler",
+      "place": "Axel Herlers gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1914
+    }
+  ],
   "contentHash": "de636bebbb68467540bd3fdc7958b90c1a470b86d99795c4bd0b924c5a739107",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

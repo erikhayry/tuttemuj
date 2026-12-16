@@ -1,49 +1,101 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/kjan30.htm",
-  "title": "Annonser i Sång- och musikfesten 1914",
-  "summary": "Annonser i programmet för sång- och musikfesten 1914 för Aug. Casén, Fru Sofia Mahers folkkök och Nykterhetscaféet.",
+  "title": "Annonser för Aug. Casén, Fru Sofia Mahers Folkkök och Nykterhetscaféet",
+  "summary": "Annonser ur programmet till sång- och musikfesten 1914 för Aug. Caséns affär, fru Sofia Mahers folkkök och Nykterhetscaféet vid Östra Esplanadgatan, som Maria Harald drev.",
   "topics": [
     "annonser",
-    "1914",
-    "folkkök",
-    "nykterhetscafé"
+    "handel",
+    "sångfest"
   ],
   "people": [
     {
       "name": "Aug. Casén",
       "alternateNames": [],
       "roles": [
-        "handlare"
-      ],
-      "description": "Annonserade sitt varulager i Nykarleby."
+        "handlande"
+      ]
     },
     {
       "name": "Sofia Maher",
       "alternateNames": [],
       "roles": [],
-      "description": "Drev ett folkkök i staden."
+      "description": "Drev ett folkkök."
+    },
+    {
+      "name": "Maria Harald",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Innehavare av Nykterhetscaféet."
+    },
+    {
+      "name": "S. Kruster",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Innehavare av Nya Velocipedaffären i Jakobstad."
     }
   ],
   "places": [
     {
-      "name": "östra esplanadgatan",
-      "kind": "street",
+      "name": "Aug. Caséns affär",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Nykterhetscaféet låg vid östra esplanadgatan.",
-      "geo": {
-        "lat": 63.52383125976564,
-        "lng": 22.531867828384666,
-        "match": "name",
-        "gazetteerName": "östra esplanaden",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "affär"
+        }
+      ]
+    },
+    {
+      "name": "Sofia Mahers Folkkök",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "folkkök"
+        }
+      ]
+    },
+    {
+      "name": "Nykterhetscaféet",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Ö. Esplanadgatan",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Aug. Casén",
+      "place": "Aug. Caséns affär",
+      "relation": "ran"
+    },
+    {
+      "person": "Sofia Maher",
+      "place": "Sofia Mahers Folkkök",
+      "relation": "ran"
+    },
+    {
+      "person": "Maria Harald",
+      "place": "Nykterhetscaféet",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1914
+    }
+  ],
   "contentHash": "307950fe36ddf9b64aabb72e1f967169b95b240e69e36b23c2ea38c258df7576",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T16:07:00.662Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

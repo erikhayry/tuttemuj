@@ -1,32 +1,70 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/blomqvist_j_a.html",
-  "title": "I väntans tider – sommaren 1946",
-  "summary": "En familjebild från juni 1946, då Jan-Anders Blomqvist sitter på trappan till posten i Nykarleby. Sidan berättar också om familjens sommar i staden.",
+  "title": "I väntans tider",
+  "summary": "Femårige Jan-Anders Blomqvist sitter uttråkad på trappan till posten och telegrafen i Nykarleby i juni 1946. Brodern Mats berättar om sommarresorna till Nybo och om pappan som säkert väntade länge på ett telefonsamtal till Helsingfors.",
   "topics": [
     "sommar",
-    "fotografi",
-    "1940-tal"
+    "post",
+    "telegraf",
+    "familjefoton",
+    "minnen"
   ],
   "people": [
     {
       "name": "Jan-Anders Blomqvist",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Fotograferad på trappan till posten i juni 1946."
+      "alternateNames": [
+        "Janne"
+      ],
+      "roles": []
     },
     {
-      "name": "Gerda Mattson",
+      "name": "Mats Blomqvist",
       "alternateNames": [],
       "roles": [],
-      "description": "Fotograferade bilden."
+      "description": "Bror till Jan-Anders, född 14 maj 1946."
+    },
+    {
+      "name": "Gerda Mattsson",
+      "alternateNames": [
+        "Gerda Mattson"
+      ],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Hulda",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gerda Mattssons moster och faster till pappa Blomqvist."
+    },
+    {
+      "name": "Henrik Brunell",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Posten",
+      "name": "Posten och telegrafen",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Posten och telegrafen, vars trappa Jan-Anders sitter på.",
+      "alternateNames": [
+        "Posten",
+        "Telegrafen"
+      ],
+      "uses": [
+        {
+          "use": "post"
+        },
+        {
+          "use": "telegraf"
+        }
+      ],
       "geo": {
         "lat": 63.52378507413313,
         "lng": 22.528341672141377,
@@ -38,9 +76,9 @@
     },
     {
       "name": "Nybo",
-      "kind": "other",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Dit tog familjen taxi från stationen.",
+      "description": "Familjen Blomqvists sommarställe.",
       "geo": {
         "lat": 63.51848187165512,
         "lng": 22.46728739137162,
@@ -49,26 +87,64 @@
         "gazetteerKind": "other",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Familjen anländer till Nykarleby för sommaren",
+      "title": "Sommarresa till Nykarleby",
       "date": {
         "year": 1946,
         "month": 6,
-        "circa": false,
+        "circa": true,
         "text": "tidig juni 1946"
       },
+      "description": "Jan-Anders Blomqvist och hans pappa kom med nattåget från Helsingfors till Nykarleby och väntade vid posten och telegrafen.",
       "people": [
         "Jan-Anders Blomqvist"
       ],
-      "places": []
+      "places": [
+        "Posten och telegrafen",
+        "Nykarleby"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En liten pojke har just kommit med nattåget till Nykarleby och sitter uttråkad på posttrappan medan pappa försöker få telefonförbindelse till den sjuka mamman och nyfödda lillebrodern i Helsingfors.",
+    "reason": "En stillsam men laddad scen om väntan och oro, sedd genom ett barns ögon.",
+    "characters": [
+      "Jan-Anders Blomqvist"
+    ],
+    "places": [
+      "Posten och telegrafen"
+    ]
+  },
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Posten och telegrafen"
+      ],
+      "year": 1946
+    }
+  ],
   "contentHash": "dc3867955f7aca9cb4fa52d916efc73a4d52ea7a33d88e707b06739fdbdf450f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/kjellman_olga.html",
   "title": "Olga Kjellman 1855–1927",
-  "summary": "Dödsruna över Olga Kjellman, född på Juthbacka, som blev första föreståndarinna för kommunalhemmet på Kuddnäs och sedan husmoder vid Kristliga Folkhögskolan i Nykarleby. Eleverna kallade henne \"Mor\". Sidan nämner också att Juthbacka gård såldes till provinsialläkaren Woldemar Backman.",
+  "summary": "Minnesord över Olga Kjellman, född på Jutbacka 1855, som blev första föreståndare för kommunalhemmet på Kuddnäs och sedan husmor vid Kristliga folkhögskolan i Nykarleby. Eleverna kallade henne Mor, och hon lade grunden för hur båda inrättningarna sköttes.",
   "topics": [
-    "dödsruna",
-    "Kuddnäs",
-    "Kristliga folkhögskolan",
-    "Juthbacka",
-    "husmoder"
+    "kommunalhem",
+    "folkhögskola",
+    "minnesruna",
+    "kvinnor",
+    "juthbacka"
   ],
   "people": [
     {
@@ -18,8 +18,8 @@
       "birthYear": 1855,
       "deathYear": 1927,
       "roles": [
-        "första föreståndarinna för kommunalhemmet på Kuddnäs",
-        "husmoder vid Kristliga Folkhögskolan"
+        "föreståndarinna",
+        "husmoder"
       ]
     },
     {
@@ -37,20 +37,21 @@
       "description": "Olgas mor."
     },
     {
-      "name": "J. N.",
+      "name": "Johannes Nyström",
       "alternateNames": [
-        "Johannes Nyström"
+        "J. N."
       ],
       "roles": [],
-      "description": "Skrev minnesorden; namnet Johannes Nyström anges med reservation på sidan."
+      "description": "Troligen skribenten."
     },
     {
       "name": "Woldemar Backman",
-      "alternateNames": [],
+      "alternateNames": [
+        "Wold. Backman"
+      ],
       "roles": [
         "provinsialläkare"
-      ],
-      "description": "Köpte Juthbacka gård tillsammans med Elisabet Backman."
+      ]
     },
     {
       "name": "Elisabet Backman",
@@ -62,12 +63,12 @@
   ],
   "places": [
     {
-      "name": "Juthbacka",
+      "name": "Jutbacka",
       "kind": "farm",
       "alternateNames": [
-        "Jutbacka"
+        "Juthbacka",
+        "Jutbacka gård"
       ],
-      "description": "Olgas födelsehem.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -81,7 +82,13 @@
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kommunalhemmet där Olga var föreståndarinna.",
+      "description": "Kommunalhemmet på Kuddnäs.",
+      "uses": [
+        {
+          "use": "kommunalhem",
+          "startYear": 1900
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -92,10 +99,14 @@
       }
     },
     {
-      "name": "Kristliga Folkhögskolan",
+      "name": "Kristliga folkhögskolan",
       "kind": "building",
       "alternateNames": [],
-      "description": "I Nykarleby; Olga var husmoder där.",
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
       "geo": {
         "lat": 63.5275083,
         "lng": 22.5269437,
@@ -109,51 +120,35 @@
       "name": "Berget",
       "kind": "building",
       "alternateNames": [],
-      "description": "Olga ägde Berget."
-    },
-    {
-      "name": "Helsingfors",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
+      "description": "Ägdes av Olga Kjellman."
     }
   ],
   "events": [
     {
-      "title": "Olga Kjellman föddes på Juthbacka",
+      "title": "Olga Kjellman föds",
       "date": {
         "year": 1855,
         "month": 5,
         "day": 4,
-        "circa": false,
-        "text": "den 4 maj 1855"
+        "circa": false
       },
+      "description": "Olga Kjellman föddes på Jutbacka invid Nykarleby.",
       "people": [
         "Olga Kjellman"
       ],
       "places": [
-        "Juthbacka"
+        "Jutbacka"
       ]
     },
     {
-      "title": "Olga var föreståndarinna för kommunalhemmet på Kuddnäs",
+      "title": "Första föreståndare på Kuddnäs",
       "date": {
         "year": 1900,
+        "endYear": 1907,
         "circa": false,
-        "text": "från 1900 till 1907 och från 1917 till 1921"
+        "text": "från 1900 till 1907"
       },
+      "description": "Olga Kjellman blev den första föreståndarinnan för kommunalhemmet på Kuddnäs.",
       "people": [
         "Olga Kjellman"
       ],
@@ -162,25 +157,117 @@
       ]
     },
     {
-      "title": "Olga Kjellman avled",
+      "title": "Åter föreståndare på Kuddnäs",
       "date": {
-        "year": 1927,
-        "month": 2,
-        "day": 24,
-        "circa": false,
-        "text": "den 24 febr. 1927"
+        "year": 1917,
+        "endYear": 1921,
+        "circa": false
       },
+      "description": "Olga Kjellman var åter föreståndarinna för kommunalhemmet på Kuddnäs.",
       "people": [
         "Olga Kjellman"
       ],
       "places": [
-        "Kristliga Folkhögskolan"
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Husmor vid Kristliga folkhögskolan",
+      "date": {
+        "year": 1921,
+        "circa": false
+      },
+      "description": "Olga Kjellman blev husmoder vid Kristliga folkhögskolan i Nykarleby, en tjänst hon hade till sin död.",
+      "people": [
+        "Olga Kjellman"
+      ],
+      "places": [
+        "Kristliga folkhögskolan"
+      ]
+    },
+    {
+      "title": "Olga Kjellman dör",
+      "date": {
+        "year": 1927,
+        "month": 2,
+        "day": 24,
+        "circa": false
+      },
+      "description": "Olga Kjellman dog och jordfästes vid Kristliga folkhögskolan i Nykarleby.",
+      "people": [
+        "Olga Kjellman"
+      ],
+      "places": [
+        "Kristliga folkhögskolan"
+      ]
+    },
+    {
+      "title": "Jutbacka gård såld",
+      "date": {
+        "year": 1927,
+        "circa": false,
+        "text": "Österbottniska Posten 04.03.1927"
+      },
+      "description": "Jutbacka gård såldes till provinsialläkaren Woldemar Backman och doktor Elisabet Backman.",
+      "people": [
+        "Woldemar Backman",
+        "Elisabet Backman"
+      ],
+      "places": [
+        "Jutbacka"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Olga Kjellman",
+      "place": "Jutbacka",
+      "relation": "born"
+    },
+    {
+      "person": "Olga Kjellman",
+      "place": "Kuddnäs",
+      "relation": "worked",
+      "startYear": 1900,
+      "endYear": 1921
+    },
+    {
+      "person": "Olga Kjellman",
+      "place": "Kristliga folkhögskolan",
+      "relation": "worked",
+      "startYear": 1921,
+      "endYear": 1927
+    },
+    {
+      "person": "Olga Kjellman",
+      "place": "Berget",
+      "relation": "owned"
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Jutbacka",
+      "relation": "owned",
+      "startYear": 1927
+    },
+    {
+      "person": "Elisabet Backman",
+      "place": "Jutbacka",
+      "relation": "owned",
+      "startYear": 1927
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Berget"
+      ]
+    }
+  ],
   "contentHash": "fda4fddc1766b09888dd24a1974ed8aea5385581fff9ed8d6be65a93873a39e2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/damsten_a_o_a.html",
-  "title": "Anton och Aline Damstén",
-  "summary": "Minnesnotiser om bankdirektören Anton Damstén, som var föreståndare för Vasa Aktiebanks kontor i Nykarleby i arton år, och hans hustru Aline Damstén. Ur Österbottniska Posten.",
+  "title": "Anton Damstén 1862–1927 och Aline Damstén f. Malm 1864–1936",
+  "summary": "Bankmannen Anton Damstén ledde Vasa Aktiebanks kontor i Nykarleby 1904–1922 och satt i stadsfullmäktige och drätselkammaren. Dödsrunorna över honom (1927) och hustrun Aline (1936), som dog på De gamlas hem i Nykarleby, kommer ur Österbottniska Posten.",
   "topics": [
     "bank",
-    "dödsannons",
-    "familjehistoria"
+    "dödsruna",
+    "kommunalliv"
   ],
   "people": [
     {
@@ -15,27 +15,47 @@
       "deathYear": 1927,
       "roles": [
         "bankdirektör",
-        "bankman"
-      ],
-      "description": "Föreståndare för Vasa Aktiebanks filialkontor i Nykarleby 1904–1922. Ledamot i drätselkammaren och stadsfullmäktige."
+        "bankföreståndare",
+        "stadsfullmäktig"
+      ]
     },
     {
       "name": "Aline Damstén",
       "alternateNames": [
         "Aline Malm"
       ],
-      "birthYear": 1864,
       "deathYear": 1936,
+      "roles": []
+    },
+    {
+      "name": "Meta Sahlström",
+      "alternateNames": [],
       "roles": [],
-      "description": "Född i Jakobstad. Gift med Anton Damstén 1899."
+      "description": "Dotter till Anton och Aline Damstén."
     }
   ],
   "places": [
     {
+      "name": "Vasa Aktiebanks kontor i Nykarleby",
+      "kind": "building",
+      "alternateNames": [
+        "Wasa Aktiebanks kontor"
+      ],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
+    },
+    {
       "name": "De gamlas hem",
       "kind": "building",
       "alternateNames": [],
-      "description": "Där Aline Damstén avled.",
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -44,48 +64,102 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Damsténs villa",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Gifter sig med Anton Damstén",
-      "date": {
-        "year": 1899,
-        "circa": false
-      },
-      "people": [
-        "Aline Damstén",
-        "Anton Damstén"
-      ],
-      "places": []
-    },
-    {
-      "title": "Blir föreståndare för Vasa Aktiebanks kontor i Nykarleby",
+      "title": "Föreståndare för bankkontoret",
       "date": {
         "year": 1904,
-        "circa": false
+        "endYear": 1922,
+        "circa": false,
+        "text": "År 1904 ... till 1922"
       },
+      "description": "Anton Damstén var föreståndare för Vasa Aktiebanks filialkontor i Nykarleby.",
       "people": [
         "Anton Damstén"
       ],
-      "places": []
+      "places": [
+        "Vasa Aktiebanks kontor i Nykarleby"
+      ]
     },
     {
-      "title": "Avlider i Vasa",
+      "title": "Anton Damstén dör",
       "date": {
         "year": 1927,
         "circa": false,
-        "text": "natten till onsdagen"
+        "text": "Österbottniska Posten, 18.02.1927"
       },
+      "description": "Före detta bankdirektören Anton Damstén dog i Vasa och jordfästes i Nykarleby.",
       "people": [
         "Anton Damstén"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Aline Damstén dör",
+      "date": {
+        "year": 1935,
+        "month": 12,
+        "day": 31,
+        "circa": false,
+        "text": "Den 31 dns (Österbottniska Posten, 04.01.1936)"
+      },
+      "description": "Aline Damstén dog på De gamlas hem i Nykarleby, 71 år gammal.",
+      "people": [
+        "Aline Damstén"
+      ],
+      "places": [
+        "De gamlas hem"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Anton Damstén",
+      "place": "Vasa Aktiebanks kontor i Nykarleby",
+      "relation": "ran",
+      "startYear": 1904,
+      "endYear": 1922
+    },
+    {
+      "person": "Anton Damstén",
+      "place": "Nykarleby",
+      "relation": "lived",
+      "startYear": 1904,
+      "endYear": 1922
+    },
+    {
+      "person": "Aline Damstén",
+      "place": "De gamlas hem",
+      "relation": "died"
+    }
+  ],
+  "images": [],
   "contentHash": "b3d278b9416e9befb65cb775ce0aaebcaaa0d32c273c72ac7dc1482cc20e09ad",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

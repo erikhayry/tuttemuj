@@ -1,20 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/barntr32.htm",
-  "title": "Barnträdgårdsbarn 1932",
-  "summary": "Fotografi från 1932 av barnträdgårdsbarn med May Rosqvist vid korsningen Gustav Adolfsgatan–Borgaregatan. Sidan beskriver också gårdarna i bilden.",
+  "title": "Barnträdgårdsbarn anno 1932",
+  "summary": "May Rosqvist med barnträdgårdsbarn 1932 vid korsningen Gustav Adolfsgatan–Borgaregatan. Till vänster syns Högboms, senare Gleisners gård, och till höger kantor Kristoffer Södermans gård; barnträdgården låg i gården strax intill.",
   "topics": [
     "barnträdgård",
-    "gatubild",
-    "1930-tal"
+    "barn",
+    "gatubild"
   ],
   "people": [
     {
       "name": "May Rosqvist",
-      "alternateNames": [
-        "May Björklund"
-      ],
-      "roles": [],
-      "description": "Gift Björklund. Var med barnträdgårdsbarnen på fotot från 1932."
+      "alternateNames": [],
+      "roles": [
+        "barnträdgårdslärarinna"
+      ]
+    },
+    {
+      "name": "Kristoffer Söderman",
+      "alternateNames": [],
+      "roles": [
+        "kantor"
+      ]
+    },
+    {
+      "name": "Per-Erik Villman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Elisabet Sund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Holger Haglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -49,31 +75,63 @@
       "kind": "building",
       "alternateNames": [
         "Gleisners gård"
-      ],
-      "description": "Gården till vänster i bilden, senare Gleisners gård."
+      ]
     },
     {
-      "name": "Kristoffer Södermans gård",
+      "name": "Kantor Södermans gård",
       "kind": "building",
       "alternateNames": [
         "Per-Erik Villmans gård"
-      ],
-      "description": "Före detta kantor Kristoffer Södermans gård, till höger i bilden."
+      ]
     },
     {
-      "name": "Barnträdgården",
+      "name": "Holstius gård",
       "kind": "building",
       "alternateNames": [
-        "Höglunds gård",
-        "Strandéns gård"
+        "Strandéns gård",
+        "Höglunds gård"
       ],
-      "description": "Barnträdgården låg i den tidigare Holstius/Strandén/Höglunds gård."
+      "uses": [
+        {
+          "use": "barnträdgård"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Kristoffer Söderman",
+      "place": "Kantor Södermans gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Per-Erik Villman",
+      "place": "Kantor Södermans gård",
+      "relation": "owned"
+    },
+    {
+      "person": "May Rosqvist",
+      "place": "Holstius gård",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gustav Adolfsgatan",
+        "Borgaregatan",
+        "Högboms gård",
+        "Kantor Södermans gård"
+      ],
+      "year": 1932
+    }
+  ],
   "contentHash": "073eb7e1c41947813de59399b34139e4ee9efcf0bc63b656a339315d4e5d61da",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

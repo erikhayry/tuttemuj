@@ -1,34 +1,31 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/usu1952.htm",
   "title": "1937 är staden fortfarande en idyll",
-  "summary": "En bildtext om hur datering av en bild från torget ändrats flera gånger. Bilden visar torget och kvarteren mot sydväst och är tagen sommaren 1937.",
+  "summary": "Ett flygfoto över torget och kvarteren runt det mot sydväst, som till slut kunde dateras till sommaren 1937. Mejeriet saknas ännu och grunden till Hanséns café håller på att gjutas. Sidan berättar hur dateringen ändrades flera gånger.",
   "topics": [
-    "1937",
+    "flygfoto",
     "torget",
-    "fotografi",
-    "hanséns café",
-    "mejeriet"
+    "datering"
   ],
   "people": [
     {
       "name": "John Nylund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Minnesskriften över honom nämner bilden."
+      "roles": []
     },
     {
       "name": "Oscar Nikula",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev minnesskriften över John Nylund."
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "torget",
-      "kind": "other",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Bilden visar torget och kvarteren mot sydväst.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -39,10 +36,33 @@
       }
     },
     {
-      "name": "hanséns café",
+      "name": "Mejeriet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Grundarbetena för caféet pågick när bilden togs.",
+      "description": "Började byggas 1937.",
+      "uses": [
+        {
+          "use": "mejeri"
+        }
+      ],
+      "geo": {
+        "lat": 63.52116485527564,
+        "lng": 22.527155272004673,
+        "match": "name",
+        "gazetteerName": "mejeriet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Hanséns café",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ],
       "geo": {
         "lat": 63.522137983947204,
         "lng": 22.534487562964966,
@@ -55,21 +75,35 @@
   ],
   "events": [
     {
-      "title": "Bilden tas",
+      "title": "Hanséns café grundas",
       "date": {
         "year": 1937,
         "circa": false,
         "text": "sommaren 1937"
       },
+      "description": "Grundarbetet för Hanséns café vid torget i Nykarleby pågick.",
       "people": [],
       "places": [
-        "torget"
+        "Hanséns café",
+        "Torget"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "Hanséns café"
+      ],
+      "year": 1937
+    }
+  ],
   "contentHash": "33754d5516ff3216bc797dd07e30e71f006965c1e5f2fb6b313aaeae322b06eb",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

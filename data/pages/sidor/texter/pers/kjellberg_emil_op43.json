@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/kjellberg_emil_op43.html",
   "title": "Emil Kjellberg 70 år i Österbottniska Posten 1943",
-  "summary": "Hyllningsnotis ur Österbottniska Posten till läraren Emil Kjellberg på hans 70-årsdag, som tackar honom för fyra decennier som lärare i Kovjoki och många kommunala och föreningsuppdrag. Han bodde då i Nykarleby, var slöjdlärare vid Kristliga folkhögskolan och inspektör för ett livbolag.",
+  "summary": "Tidningen hyllar läraren Emil Kjellberg på 70-årsdagen i september 1943. Efter fyrtio år vid Kovjoki folkskola bodde han i Nykarleby, var slöjdlärare vid Kristliga folkhögskolan och försäkringsinspektör, och hade lett Kovjoki sångkör och skyddskåren i byn.",
   "topics": [
-    "hyllning",
-    "födelsedag",
     "lärare",
-    "Kovjoki",
-    "föreningsliv"
+    "jubileum",
+    "skyddskår",
+    "körsång",
+    "österbottniska posten"
   ],
   "people": [
     {
@@ -16,7 +16,8 @@
       "birthYear": 1873,
       "roles": [
         "lärare",
-        "slöjdlärare vid Kristliga folkhögskolan",
+        "slöjdlärare",
+        "ordförande i fattigvårdsnämnden",
         "ordförande i vårdnämnden",
         "ledare för Kovjoki sångkör",
         "skyddskårschef i Kovjoki",
@@ -26,29 +27,12 @@
     {
       "name": "Hans von Schantz",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev om Kjellberg i en länkad text."
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
-    {
-      "name": "Kovjoki folkskola",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Kristliga folkhögskolan",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5275083,
-        "lng": 22.5269437,
-        "match": "name",
-        "gazetteerName": "kristliga folkhögskolan i nykarleby",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
     {
       "name": "Kovjoki",
       "kind": "village",
@@ -63,22 +47,52 @@
       }
     },
     {
-      "name": "Nykarleby",
-      "kind": "district",
+      "name": "Kovjoki folkskola",
+      "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Kristliga folkhögskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.5275083,
+        "lng": 22.5269437,
         "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
+        "gazetteerName": "kristliga folkhögskolan i nykarleby",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Emil Kjellberg fyllde 70 år",
+      "title": "Kjellberg lämnar Kovjoki folkskola",
+      "date": {
+        "year": 1940,
+        "circa": false,
+        "text": "för tre år sedan"
+      },
+      "description": "Emil Kjellberg lämnade lärartjänsten vid Kovjoki folkskola och flyttade till Nykarleby.",
+      "people": [
+        "Emil Kjellberg"
+      ],
+      "places": [
+        "Kovjoki folkskola"
+      ]
+    },
+    {
+      "title": "Emil Kjellberg fyller 70",
       "date": {
         "year": 1943,
         "month": 9,
@@ -86,29 +100,30 @@
         "circa": false,
         "text": "i morgon den 11 dennes [september 1943]"
       },
+      "description": "Läraren Emil Kjellberg fyllde 70 år och hyllades i Österbottniska Posten.",
       "people": [
         "Emil Kjellberg"
       ],
       "places": []
-    },
-    {
-      "title": "Kjellberg lämnade sin befattning vid Kovjoki folkskola",
-      "date": {
-        "year": 1940,
-        "circa": false,
-        "text": "för tre år sedan"
-      },
-      "people": [
-        "Emil Kjellberg"
-      ],
-      "places": [
-        "Kovjoki folkskola"
-      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Emil Kjellberg",
+      "place": "Kovjoki folkskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Emil Kjellberg",
+      "place": "Kristliga folkhögskolan",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "eb8079a6f3a978ed6f0b44cfb2d9bf030e264d63369f4d6538337c1360cc1b60",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

@@ -1,71 +1,133 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/nkbystjt.htm",
-  "title": "Julsymbolen Nykarlebystjärnan: en uppsats från 2002",
-  "summary": "En uppsats från 2002 om Nykarlebystjärnans uppkomst, historia och spridning till Stockholmstrakten, skriven av Eva Ottoson. Den bygger på intervjuer och dagboksanteckningar.",
+  "title": "Julsymbolen Nykarlebystjärnan av Eva Ottoson",
+  "summary": "Eva Ottosons uppsats från 2002 utreder Nykarlebystjärnans ursprung, historia och spridning. Stjärnan kallades först lanterna, är belagd redan i Topelius dagbok 1838 från Kuddnäs och kopplas till sjöfartsstaden, där den sades välkomna hemvändande sjömän. Den görs fortfarande för hand av lokala tillverkare.",
   "topics": [
     "nykarlebystjärnan",
     "jul",
-    "uppsats",
-    "drottningholm"
+    "traditioner",
+    "sjöfart"
   ],
   "people": [
     {
       "name": "Eva Ottoson",
       "alternateNames": [],
       "roles": [
-        "författare till uppsatsen"
-      ],
-      "description": "Skrev uppsatsen 2002."
+        "författare"
+      ]
     },
     {
       "name": "Fredrik Liljeström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Intervjuad. Bor i huset med stjärnan."
+      "roles": [
+        "byggnadsingenjör"
+      ]
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Intervjuad."
+      "roles": [
+        "högstadielärare"
+      ]
     },
     {
       "name": "Bo Kronqvist",
       "alternateNames": [],
       "roles": [
         "museiintendent"
-      ],
-      "description": "Museiintendent vid Nykarleby museum. Intervjuad."
+      ]
     },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
-      "roles": [],
-      "description": "Dagbokanteckningar om stjärnan."
+      "roles": []
     },
     {
       "name": "Hilding Celander",
       "alternateNames": [],
-      "roles": [],
-      "description": "Nämner stjärnan i boken Nordisk jul I."
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Jan-Öjvind Swahn",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "O. Wilkman",
+      "alternateNames": [],
+      "roles": [
+        "apotekare"
+      ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Topelius barndomshem där lanternorna tändes först på julafton.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Uppsatsen skrivs",
+      "title": "Lanternor på Kuddnäs",
       "date": {
-        "year": 2002,
+        "year": 1838,
+        "month": 12,
         "circa": false,
-        "text": "vårterminen 2002"
+        "text": "december 1838"
       },
-      "people": [],
-      "places": []
+      "description": "Zacharias Topelius skrev i sin dagbok om lanternorna som lyste på höga stänger vid Kuddnäs på julafton.",
+      "people": [
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Bo Kronqvist",
+      "place": "Nykarleby museum",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "922f4721658953c5a16724f01ce95a6723947918456af6aead290067065b8463",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

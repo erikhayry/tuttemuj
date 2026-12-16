@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/svedbeau.htm",
-  "title": "Anders Svedberg 1832–1889 i Uppslagsverket Finland",
-  "summary": "Uppslagsverksartikel om läraren och tidningsmannen Anders Svedberg från Munsala, som grundade Österbottens första fasta folkskola 1862 och tidningen Österbotten. Hans skola är sedan 1977 skolmuseum.",
+  "title": "Anders Svedberg 1832–1889",
+  "summary": "Uppslagsartikel om läraren och tidningsmannen Anders Svedberg från Munsala (1832–1889), som 1862 grundade Österbottens första fasta folkskola på egen bekostnad. Skolan är sedan 1977 Finlands svenska skolmuseum, och 2001 spelades ett skådespel om hans liv där.",
   "topics": [
+    "skola",
     "folkskola",
-    "tidningsman",
-    "Munsala",
-    "skolmuseum",
-    "Uppslagsverket Finland"
+    "tidningar",
+    "lantdagen",
+    "museum"
   ],
   "people": [
     {
@@ -18,6 +18,7 @@
       "roles": [
         "lärare",
         "tidningsman",
+        "redaktör",
         "lantdagsman"
       ]
     },
@@ -26,94 +27,142 @@
       "alternateNames": [],
       "roles": [
         "arkitekt"
-      ],
-      "description": "Ritade skolan."
+      ]
     },
     {
       "name": "Lars Huldén",
       "alternateNames": [],
       "roles": [],
       "description": "Skrev skådespelet En folkets man."
-    },
-    {
-      "name": "Hugo Svedberg",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Sonson."
     }
   ],
   "places": [
     {
-      "name": "Skolmuseet i Storsved",
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Svedbergs folkskola",
       "kind": "building",
       "alternateNames": [
         "Finlands svenska skolmuseum",
-        "Anders Svedbergs gamla folkskola"
+        "skolmuseet",
+        "Storsved folkskola"
       ],
-      "description": "Svedbergs skola, skolmuseum sedan 1977."
-    },
-    {
-      "name": "Storsved",
-      "kind": "village",
-      "alternateNames": []
+      "description": "Österbottens första fasta folkskola, ritad av A. Setterberg.",
+      "uses": [
+        {
+          "use": "folkskola",
+          "startYear": 1862
+        },
+        {
+          "use": "skolmuseum",
+          "startYear": 1977
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Svedberg blir lärare vid ambulatoriska folkskolan",
+      "title": "Ambulerande folkskola",
       "date": {
         "year": 1856,
-        "circa": false
+        "circa": false,
+        "text": "1856"
       },
-      "people": [
-        "Anders Svedberg"
-      ],
-      "places": []
-    },
-    {
-      "title": "Svedberg grundar en fast folkskola i Munsala",
-      "date": {
-        "year": 1862,
-        "circa": false
-      },
+      "description": "Anders Svedberg blev lärare vid Munsalas nyinrättade ambulerande folkskola.",
       "people": [
         "Anders Svedberg"
       ],
       "places": [
-        "Skolmuseet i Storsved"
+        "Munsala"
       ]
     },
     {
-      "title": "Svedberg är redaktör för Österbotten",
+      "title": "Första fasta folkskolan",
       "date": {
-        "year": 1861,
-        "endYear": 1878,
+        "year": 1862,
         "circa": false,
-        "text": "1861–78"
+        "text": "1862"
       },
+      "description": "Anders Svedberg grundade på egen bekostnad Österbottens första fasta folkskola i Munsala.",
       "people": [
         "Anders Svedberg"
       ],
-      "places": []
+      "places": [
+        "Svedbergs folkskola"
+      ]
     },
     {
-      "title": "Skådespelet En folkets man spelas vid skolmuseet",
+      "title": "Skolmuseum",
+      "date": {
+        "year": 1977,
+        "circa": false,
+        "text": "sedan 1977"
+      },
+      "description": "Svedbergs skola i Munsala blev Finlands svenska skolmuseum.",
+      "people": [],
+      "places": [
+        "Svedbergs folkskola"
+      ]
+    },
+    {
+      "title": "Skådespelet En folkets man",
       "date": {
         "year": 2001,
-        "circa": false
+        "circa": false,
+        "text": "Sommaren 2001"
       },
+      "description": "Lars Huldéns skådespel om Anders Svedberg spelades vid skolmuseet i Munsala.",
       "people": [
-        "Anders Svedberg",
-        "Lars Huldén"
+        "Lars Huldén",
+        "Anders Svedberg"
       ],
       "places": [
-        "Skolmuseet i Storsved"
+        "Svedbergs folkskola"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Anders Svedberg",
+      "place": "Munsala",
+      "relation": "born"
+    },
+    {
+      "person": "Anders Svedberg",
+      "place": "Svedbergs folkskola",
+      "relation": "built",
+      "startYear": 1862,
+      "endYear": 1862
+    },
+    {
+      "person": "Anders Svedberg",
+      "place": "Svedbergs folkskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Anders Svedberg",
+      "place": "Munsala",
+      "relation": "died",
+      "startYear": 1889,
+      "endYear": 1889
+    }
+  ],
+  "images": [],
   "contentHash": "d098f460b39bf478380f7aa74848bbd468715e12c3bab34ebe7f081b7dfa5d03",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

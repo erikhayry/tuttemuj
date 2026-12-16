@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/bjorklum.htm",
-  "title": "May Rosqvist (Björklund)",
-  "summary": "May Rosqvist, som drev en barnträdgård i Nykarleby i slutet av 1920-talet och senare var journalist i Sverige. Sidan innehåller också annonser och notiser från 1927 och 1928.",
+  "title": "May Rosqvist g. Björklund",
+  "summary": "May Rosqvist växte upp hos läkarparet Backman på Juthbacka och öppnade 1927 en privat barnträdgård i Nykarleby, i Karin Sarlins gård. Senare blev hon journalist vid Västerbottens Kuriren under signaturen Mitzi.",
   "topics": [
     "barnträdgård",
     "journalistik",
-    "familjehistoria"
+    "biografi",
+    "barn"
   ],
   "people": [
     {
@@ -18,37 +19,56 @@
       "roles": [
         "barnträdgårdslärare",
         "journalist",
-        "vikarierande redaktör"
-      ],
-      "description": "Växte upp hos Woldemar och Elisabeth Backman på Juthbacka. Gift med Göran Björklund."
+        "redaktör"
+      ]
     },
     {
       "name": "Woldemar Backman",
       "alternateNames": [],
-      "roles": [],
-      "description": "Hos honom och hans fru växte May Rosqvist upp."
+      "roles": [
+        "läkare"
+      ]
     },
     {
       "name": "Elisabeth Backman",
       "alternateNames": [],
+      "roles": [
+        "läkare"
+      ]
+    },
+    {
+      "name": "Göran Björklund",
+      "alternateNames": [],
       "roles": [],
-      "description": "Hos henne och hennes man växte May Rosqvist upp."
+      "description": "May Rosqvists make."
+    },
+    {
+      "name": "Maria Björklund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Syster till Josef Herler."
+    },
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Karin Sarlin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Karin Sarlins gård",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Den mindre byggnaden på gården användes för barnträdgården 1927."
-    },
-    {
       "name": "Juthbacka",
       "kind": "farm",
-      "alternateNames": [
-        "Jutbacka"
-      ],
-      "description": "Gården där May Rosqvist växte upp och vistades under sina lov.",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -57,28 +77,116 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby barnträdgård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Privat barnträdgård i mindre byggnaden på Karin Sarlins gård.",
+      "uses": [
+        {
+          "use": "barnträdgård",
+          "startYear": 1927
+        }
+      ]
+    },
+    {
+      "name": "Karin Sarlins gård",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Öppnar barnträdgård i Nykarleby",
+      "title": "Barnträdgård öppnar",
       "date": {
         "year": 1927,
         "month": 10,
         "circa": false,
-        "text": "början av oktober 1927"
+        "text": "i början av oktober"
       },
+      "description": "May Rosqvist öppnade en barnträdgård för barn 3–7 år i mindre byggnaden på Karin Sarlins gård i Nykarleby.",
+      "people": [
+        "May Rosqvist",
+        "Karin Sarlin"
+      ],
+      "places": [
+        "Nykarleby barnträdgård",
+        "Karin Sarlins gård"
+      ]
+    },
+    {
+      "title": "Barnträdgårdens andra termin",
+      "date": {
+        "year": 1928,
+        "month": 1,
+        "day": 16,
+        "circa": false,
+        "text": "måndagen den 16 januari"
+      },
+      "description": "Nykarleby barnträdgård började sin andra termin.",
       "people": [
         "May Rosqvist"
       ],
       "places": [
-        "Karin Sarlins gård"
+        "Nykarleby barnträdgård"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "May Rosqvist",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "May Rosqvist",
+      "place": "Nykarleby barnträdgård",
+      "relation": "ran",
+      "startYear": 1927
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Elisabeth Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "cadc0965efb74dfe5d05407e9e8d3c2e89912a542898c1476c033125959562d0",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

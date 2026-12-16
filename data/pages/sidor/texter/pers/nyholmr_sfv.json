@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nyholmr_sfv.html",
   "title": "Minnesruna över Runar Nyholm i Svenska Folkskolans vänners kalender (2001)",
-  "summary": "Minnesord över läraren Runar Nyholm, utexaminerad från Nykarleby seminarium, som verkade i Jeppo till 1973 och skrev bygdens historia. Han drev på för hembygdsföreningen, ett hembygdsmuseum och en hembygdsfilm.",
+  "summary": "Läraren Runar Nyholm från Munsala var folkskollärare i Jeppo 1946–1973 och bygdens historiker. Minnesrunan lyfter fram hans skrifter om Jeppo, hembygdsfilmen från 60-talet och att han väckte Jeppo Hornorkester till liv 1954.",
   "topics": [
     "minnesruna",
     "lärare",
     "hembygdsforskning",
-    "Jeppo"
+    "jeppo",
+    "musik"
   ],
   "people": [
     {
@@ -15,18 +16,31 @@
       "birthYear": 1913,
       "deathYear": 1999,
       "roles": [
-        "lärare",
-        "föreståndare",
-        "hembygdsforskare"
-      ]
+        "folkskollärare",
+        "skolföreståndare",
+        "kantor",
+        "hembygdsforskare",
+        "bibliotekarie"
+      ],
+      "description": "Född i Munsala; utexaminerad från Nykarleby seminarium 1936, lärare i Jeppo till 1973."
+    },
+    {
+      "name": "Ole Nordström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Elev till Nyholm som skrev minnesrunan."
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "description": "Där Nyholm utbildade sig till lärare.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -38,42 +52,85 @@
       }
     },
     {
+      "name": "Lotlax folkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Skola i Vörå där Nyholm fick sin första tjänst.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
       "name": "Gunnar folkskola",
       "kind": "building",
       "alternateNames": [],
-      "description": "Skola i Jeppo där Nyholm var lärare och föreståndare."
+      "description": "Folkskola i Jeppo där Nyholm blev lärare och föreståndare 1946.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
       "name": "Jeppo Centralfolkskola",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Nyholm var dess föreståndare de sista åren före pensionen.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
       "name": "Jeppo kyrka",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Nyholm skrev kyrkans historik vid 100-årsjubileet.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ]
+    },
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Runar Nyholm dimitteras från Nykarleby seminarium",
-      "date": {
-        "year": 1936,
-        "circa": false
-      },
-      "people": [
-        "Runar Nyholm"
-      ],
-      "places": [
-        "Nykarleby seminarium"
-      ]
-    },
-    {
-      "title": "Nyholm blir lärare och föreståndare vid Gunnar folkskola i Jeppo",
+      "title": "Nyholm blir lärare i Jeppo",
       "date": {
         "year": 1946,
-        "circa": false
+        "circa": false,
+        "text": "1946"
       },
+      "description": "Runar Nyholm blev lärare och föreståndare för Gunnar folkskola i Jeppo.",
       "people": [
         "Runar Nyholm"
       ],
@@ -82,24 +139,43 @@
       ]
     },
     {
-      "title": "Nyholm går i pension",
+      "title": "Jeppo Hornorkester återupplivas",
       "date": {
-        "year": 1973,
-        "circa": false
+        "year": 1954,
+        "circa": false,
+        "text": "1954"
       },
+      "description": "Runar Nyholm blåste nytt liv i Jeppo Hornorkester.",
+      "people": [
+        "Runar Nyholm"
+      ],
+      "places": [
+        "Jeppo"
+      ]
+    },
+    {
+      "title": "Folktingets medalj",
+      "date": {
+        "year": 1988,
+        "circa": false,
+        "text": "1988"
+      },
+      "description": "Runar Nyholm fick Svenska Finlands folktings medalj för sina insatser.",
       "people": [
         "Runar Nyholm"
       ],
       "places": []
     },
     {
-      "title": "Runar Nyholm avlider",
+      "title": "Runar Nyholm dör",
       "date": {
         "year": 1999,
         "month": 10,
         "day": 5,
-        "circa": false
+        "circa": false,
+        "text": "den 5 oktober 1999"
       },
+      "description": "Den pensionerade läraren Runar Nyholm dog 86 år gammal.",
       "people": [
         "Runar Nyholm"
       ],
@@ -107,8 +183,34 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Runar Nyholm",
+      "place": "Munsala",
+      "relation": "born"
+    },
+    {
+      "person": "Runar Nyholm",
+      "place": "Lotlax folkskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Runar Nyholm",
+      "place": "Gunnar folkskola",
+      "relation": "worked",
+      "startYear": 1946
+    },
+    {
+      "person": "Runar Nyholm",
+      "place": "Jeppo Centralfolkskola",
+      "relation": "worked",
+      "endYear": 1973
+    }
+  ],
+  "images": [],
   "contentHash": "8296939ae07c09aaf95f892fc470450da1b43eb23be198bd6ef04936635d8c1f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

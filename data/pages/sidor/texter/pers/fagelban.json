@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/fagelban.htm",
   "title": "Nelly Fågelbärj 1907–2007",
-  "summary": "Minnesbild av Nelly Fågelbärj, född i Munsala 1907, som ledde butiken och caféet Varma i Nykarleby och var en flitig berättare av livet förr. Texten berättar om hennes uppväxt utan far och hennes bröllop i Vasa länsfängelse.",
+  "summary": "Nelly Fågelbärj (1907–2007) från Storsved i Munsala växte upp utan sin far, som rest till Australien, och läste böcker medan hon vallade kor. Hon gifte sig i Vasa länsfängelse med fredsaktivisten Erik Fågelbärj och ledde affären och kaféet Varma i Nykarleby.",
   "topics": [
-    "minnesbild",
-    "kvinnohistoria",
+    "kvinnoöden",
+    "fredsrörelse",
+    "handel",
     "emigration",
-    "bröllop"
+    "biografi"
   ],
   "people": [
     {
@@ -19,54 +20,120 @@
       "deathYear": 2007,
       "roles": [
         "lärarinna",
-        "föreståndare"
-      ],
-      "description": "Född Svedvall i Storsved by i Munsala 28 oktober 1907. Medverkande i flera böcker om livet förr."
+        "butiksbiträde",
+        "föreståndare",
+        "författare"
+      ]
     },
     {
       "name": "Erik Viljam Fågelbärj",
+      "alternateNames": [],
+      "roles": [
+        "ordförande i Munsala Fredsförening"
+      ],
+      "description": "Nellys make."
+    },
+    {
+      "name": "Valter Svedvall",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Nellys lillebror."
+    },
+    {
+      "name": "Evert Huldén",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Startade Munsala Fredsförening 1918."
+    },
+    {
+      "name": "Stina Mellberg",
       "alternateNames": [
-        "Erik Fågelbärj"
+        "Stina Fågelbärj"
       ],
       "roles": [],
-      "description": "Ordförande för Munsala Fredsförening, som startades av Evert Huldén 1918."
+      "description": "Nellys dotter."
     }
   ],
   "places": [
     {
+      "name": "Storsved",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "By i Munsala."
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Vasa länsfängelse",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Monäs",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
       "name": "Varma",
       "kind": "building",
       "alternateNames": [],
-      "description": "Butik och café i Nykarleby där Nelly Fågelbärj var föreståndare med många anställda."
+      "description": "Butik och kafé i Nykarleby.",
+      "uses": [
+        {
+          "use": "butik"
+        },
+        {
+          "use": "kafé"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Gifter sig med Erik Viljam Fågelbärj i Vasa länsfängelse",
+      "title": "Nelly Fågelbärj föds",
       "date": {
         "year": 1907,
+        "month": 10,
+        "day": 28,
         "circa": false,
-        "text": "inte angivet år, se sidan"
+        "text": "28.10. 1907"
       },
-      "people": [
-        "Nelly Fågelbärj",
-        "Erik Viljam Fågelbärj"
-      ],
-      "places": []
-    },
-    {
-      "title": "Medverkar i Emigrantbreven berättar",
-      "date": {
-        "year": 1985,
-        "circa": false
-      },
+      "description": "Nelly Fågelbärj föddes i Storsved by i Munsala.",
       "people": [
         "Nelly Fågelbärj"
       ],
-      "places": []
+      "places": [
+        "Storsved"
+      ]
     },
     {
-      "title": "Avlider i sömnen",
+      "title": "Munsala Fredsförening grundas",
+      "date": {
+        "year": 1918,
+        "circa": false,
+        "text": "1918"
+      },
+      "description": "Evert Huldén startade Munsala Fredsförening, Finlands äldsta fredsförening.",
+      "people": [
+        "Evert Huldén"
+      ],
+      "places": [
+        "Munsala"
+      ]
+    },
+    {
+      "title": "Nelly Fågelbärj dör",
       "date": {
         "year": 2007,
         "month": 8,
@@ -74,6 +141,7 @@
         "circa": false,
         "text": "natten till den 30 augusti"
       },
+      "description": "Nelly Fågelbärj dog, nästan 100 år gammal.",
       "people": [
         "Nelly Fågelbärj"
       ],
@@ -82,18 +150,39 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Bröllopsdagen är bestämd, men brudgummen Erik blir gripen. Nelly vägrar skjuta upp datumet, och de gifter sig i Vasa länsfängelse.",
-    "reason": "En verklig och absurd bröllopsscen med tydlig konflikt och humor.",
+    "pitch": "En flicka i Munsala vars pappa rest till Australien läser böcker medan hon vallar kor, och mamman går gård för gård för att låna pengar så hon får studera. Som vuxen gifter hon sig i länsfängelset med fredsaktivisten Erik – bröllopsdagen var ju redan bestämd.",
+    "reason": "Ett livsöde med fattigdom, envishet och en oförglömlig bröllopsscen.",
     "characters": [
       "Nelly Fågelbärj",
       "Erik Viljam Fågelbärj"
     ],
     "places": [
+      "Storsved",
+      "Vasa länsfängelse",
       "Varma"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Nelly Fågelbärj",
+      "place": "Storsved",
+      "relation": "born"
+    },
+    {
+      "person": "Nelly Fågelbärj",
+      "place": "Monäs",
+      "relation": "worked"
+    },
+    {
+      "person": "Nelly Fågelbärj",
+      "place": "Varma",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "c545d2992c886ad3f76a6da556f77f2534f34777691191f0bd3abb3e1a65df90",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

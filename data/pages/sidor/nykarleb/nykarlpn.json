@@ -1,38 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/nykarleb/nykarlpn.htm",
   "title": "Nykarleby från norr",
-  "summary": "En pennteckning av Nykarleby från norr. Den har en dagboksnotis från 1840 om återkomsten till Kuddnäs.",
+  "summary": "En pennteckning av G.O. Grisin visar Nykarleby från norr med norra tullporten. Till bilden hör Topelius dagbok från 9 augusti 1840, där han efter fem veckors resa rullar över bron, genom staden och hem till Kuddnäs i kvällssolen.",
   "topics": [
-    "pennteckning",
-    "kuddnäs",
-    "1840"
+    "teckning",
+    "topelius",
+    "tullen"
   ],
   "people": [
     {
-      "name": "G. O. Grisin",
+      "name": "Zacharias Topelius",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tecknade bilden."
+      "roles": []
+    },
+    {
+      "name": "G.O. Grisin",
+      "alternateNames": [],
+      "roles": [
+        "tecknare"
+      ]
+    },
+    {
+      "name": "Broman",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Paul Nyberg",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev boken Från Kuddnäs till Björkudden 1938, där bilden finns."
+      "roles": [
+        "författare"
+      ]
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll ett större utsnitt av teckningen."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "kuddnäs",
-      "kind": "district",
-      "alternateNames": [],
-      "description": "Hemmet som nämns i dagboksnotisen 1840.",
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [
+        "Kudnis"
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -41,28 +53,90 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Bergerska huset",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Norra tullporten",
+      "kind": "landmark",
+      "alternateNames": [
+        "Tullen"
+      ]
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Bron"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Återkomst till Kuddnäs",
+      "title": "Topelius kommer hem",
       "date": {
         "year": 1840,
         "month": 8,
         "day": 9,
         "circa": false,
-        "text": "9.8.1840"
+        "text": "9. 8. 1840"
       },
-      "description": "Beskrivs i en dagbok.",
-      "people": [],
+      "description": "Zacharias Topelius kom tillbaka till Kuddnäs efter en fem veckor lång resa och åkte över bron och genom tullen i Nykarleby.",
+      "people": [
+        "Zacharias Topelius"
+      ],
       "places": [
-        "kuddnäs"
+        "Kuddnäs",
+        "Storbron",
+        "Norra tullporten"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Norra tullporten"
+      ]
+    }
+  ],
   "contentHash": "6b641abb7c80491b83e0d5a16c3bbbbf9d33ec21c7a0c068c0e04a9a141cffe9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:58:49.193Z"
 }

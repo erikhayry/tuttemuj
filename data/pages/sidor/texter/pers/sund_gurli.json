@@ -1,18 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sund_gurli.html",
   "title": "Frälsningsarmén i Nykarleby av Gurli Sund",
-  "summary": "Utdrag ur boken För att jag bryr mig, där Gurli Sund berättar om Frälsningsarméns hjälp till barnfamiljer i Nykarleby med matpaket och kläder.",
+  "summary": "Gurli Sund berättar om ett liv i Frälsningsarmén i Nykarleby, där hon växte upp i kåren på 1930-talet och som 86-åring fortfarande leder den. Hon delar ut matpaket och kläder, sjunger för ensamma äldre och väntar på en efterträdare. Ur boken För att jag bryr mig (2012).",
   "topics": [
     "Frälsningsarmén",
-    "hjälparbete",
-    "barnfamiljer",
-    "bokutdrag"
+    "socialt arbete",
+    "frivilligarbete",
+    "tro",
+    "minnen"
   ],
   "people": [
     {
       "name": "Gurli Sund",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "frälsningsofficer",
+        "kårledare",
+        "provlöjtnant"
+      ],
+      "description": "Leder Frälsningsarméns kår i Nykarleby, drev också Rundkiosken."
     },
     {
       "name": "Anne Manner",
@@ -29,19 +35,103 @@
       ]
     }
   ],
-  "places": [],
-  "events": [],
+  "places": [
+    {
+      "name": "Frälsningsarméns kår i Nykarleby",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarlebykåren",
+        "Frälsningsarmén"
+      ],
+      "description": "En av två svenskspråkiga kårer i Finland.",
+      "uses": [
+        {
+          "use": "frälsningsarmé"
+        }
+      ]
+    },
+    {
+      "name": "Rundkiosken",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Kårfoto 1932",
+      "date": {
+        "year": 1932,
+        "circa": false,
+        "text": "Året är 1932"
+      },
+      "description": "Frälsningsarmén i Nykarleby fotograferades med sexåriga Gurli Sund längst fram och hennes föräldrar bland de vuxna.",
+      "people": [
+        "Gurli Sund"
+      ],
+      "places": [
+        "Frälsningsarméns kår i Nykarleby"
+      ]
+    },
+    {
+      "title": "Officersutbildning",
+      "date": {
+        "year": 1940,
+        "circa": true,
+        "text": "1940-talet lider mot sitt slut"
+      },
+      "description": "Gurli Sund reste till Helsingfors för att utbilda sig till frälsningsofficer.",
+      "people": [
+        "Gurli Sund"
+      ],
+      "places": []
+    },
+    {
+      "title": "Boken För att jag bryr mig",
+      "date": {
+        "year": 2012,
+        "circa": false,
+        "text": "2012"
+      },
+      "description": "Gurli Sunds berättelse om Frälsningsarmén i Nykarleby gavs ut i Anne Manners bok.",
+      "people": [
+        "Gurli Sund",
+        "Anne Manner"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Telefonen ringer precis när Gurli ska gå hemifrån, och en kvinna erkänner att hon inte har någon mat till sina barn.",
-    "reason": "En kort vardagsscen med tydligt behov och en direkt, varm lösning.",
+    "potential": "high",
+    "pitch": "En äldre frälsningsofficer i Nykarleby tar emot ett försiktigt samtal från en mor utan mat åt barnen, och bokar diskret en tid då ingen annan ser. Hennes dag fortsätter med psalmer hos ensamma och en dement kvinna som ändå känner igen henne.",
+    "reason": "Berättelsen har vardagsscener, dialog och värme som bär en hel serie.",
     "characters": [
       "Gurli Sund"
     ],
-    "places": []
+    "places": [
+      "Frälsningsarméns kår i Nykarleby"
+    ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Gurli Sund",
+      "place": "Frälsningsarméns kår i Nykarleby",
+      "relation": "ran"
+    },
+    {
+      "person": "Gurli Sund",
+      "place": "Rundkiosken",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "a52a5745046e0b50babd1e6490cfd7ed14139af0064ec5599582db3702fb8b30",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

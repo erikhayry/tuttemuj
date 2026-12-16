@@ -1,47 +1,74 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/schalinzsfv.htm",
   "title": "Minnesruna över Zacharias Schalin i Svenska Folkskolans vänners kalender (1939)",
-  "summary": "Minnesruna över seminariedirektorn Zacharias Schalin, Topelius systerson, som växte upp med besök hos mormor på Kuddnäs. Runan beskriver hans bana som folkbildare.",
+  "summary": "Zacharias Schalin tog 1886 över Nykarleby seminarium när det kallades ”ett sjunkande skepp” och ledde det till 1904. K. V. Åkerbloms minnesruna berättar om plantskolan och skogsparken han lät anlägga vid seminariet och om hur seminaristerna köpte tillbaka Topelius sommarstuga till Alörn.",
   "topics": [
     "minnesruna",
-    "folkbildning",
     "seminariet",
-    "Topelius",
-    "Kuddnäs"
+    "topelius",
+    "folkbildning"
   ],
   "people": [
     {
       "name": "Zacharias Schalin",
-      "alternateNames": [],
+      "alternateNames": [
+        "Z. Schalin",
+        "Zachris Schalin"
+      ],
       "birthYear": 1854,
       "deathYear": 1938,
       "roles": [
         "seminariedirektor",
-        "folkbildare"
-      ]
+        "präst",
+        "folkskolinspektor",
+        "författare"
+      ],
+      "description": "Född i Kaskö, systerson till Z. Topelius; direktor för Nykarleby seminarium 1886–1904."
     },
     {
       "name": "L. W. Schalin",
       "alternateNames": [],
+      "deathYear": 1882,
       "roles": [
-        "prost",
-        "predikant"
+        "predikant",
+        "prost"
       ],
-      "description": "Fadern."
+      "description": "Zacharias far, präst i Kaskö och Larsmo."
     },
     {
       "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Z. Topelius"
+      ],
+      "roles": [
+        "skald"
+      ],
+      "description": "Zacharias Schalins morbror."
+    },
+    {
+      "name": "Uno Cygnaeus",
+      "alternateNames": [],
+      "roles": [
+        "överinspektör"
+      ],
+      "description": "Uppmanade Schalin att söka direktorstjänsten."
+    },
+    {
+      "name": "K. V. Åkerblom",
       "alternateNames": [],
       "roles": [],
-      "description": "Morbror."
+      "description": "Skrev minnesrunan."
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -53,10 +80,58 @@
       }
     },
     {
-      "name": "Kuddnäs",
+      "name": "Direktorsbostaden",
       "kind": "building",
+      "alternateNames": [
+        "direktorsvåningen"
+      ],
+      "description": "Där Schalin höll soaréer för elever och lärare.",
+      "geo": {
+        "lat": 63.526066698514065,
+        "lng": 22.52407032468966,
+        "match": "name",
+        "gazetteerName": "residenshuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariets plantskola",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Topelius barndomshem; Schalin skrev en bok om det.",
+      "description": "Plantskola som Schalin lät inrätta 1886.",
+      "uses": [
+        {
+          "use": "plantskola",
+          "startYear": 1886
+        }
+      ]
+    },
+    {
+      "name": "Seminariets skogspark",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Tre hektar stor skogspark väster om seminarieplanen, anlagd från 1892.",
+      "uses": [
+        {
+          "use": "park",
+          "startYear": 1892
+        }
+      ],
+      "geo": {
+        "lat": 63.5266819425088,
+        "lng": 22.517727743444205,
+        "match": "name",
+        "gazetteerName": "skogsparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Där Schalins mormor, doktorinnan Topelius, bodde.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -65,50 +140,152 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Topelius sommarstuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Flyttad till Bonäs och tillbakaköpt av seminaristerna till sin plats på Alörn."
+    },
+    {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [
+        "Alören"
+      ],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bonäs",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.42140101603979,
+        "lng": 22.262697788821946,
+        "match": "name",
+        "gazetteerName": "bonäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Zacharias Schalin föds i Kaskö",
+      "title": "Schalin blir seminariedirektor",
       "date": {
-        "year": 1854,
-        "month": 3,
-        "day": 2,
-        "circa": false
+        "year": 1886,
+        "circa": false,
+        "text": "1886"
       },
+      "description": "Zacharias Schalin utnämndes till direktor för Nykarleby seminarium, som då hotades av indragning på grund av sjunkande elevantal.",
+      "people": [
+        "Zacharias Schalin",
+        "Uno Cygnaeus"
+      ],
+      "places": [
+        "Nykarleby seminarium"
+      ]
+    },
+    {
+      "title": "Skogsparken anläggs",
+      "date": {
+        "year": 1892,
+        "circa": false,
+        "text": "År 1892"
+      },
+      "description": "Zacharias Schalin fick stadens tillstånd att anlägga en skogspark väster om seminarieplanen i Nykarleby.",
       "people": [
         "Zacharias Schalin"
       ],
-      "places": []
+      "places": [
+        "Seminariets skogspark"
+      ]
     },
     {
-      "title": "Schalin blir student vid svenska normallyceum",
+      "title": "Topelius sommarstuga köps tillbaka",
       "date": {
-        "year": 1870,
-        "circa": false
+        "year": 1895,
+        "endYear": 1896,
+        "circa": false,
+        "text": "1895 ... Redan följande höst"
       },
+      "description": "Seminaristerna samlade in pengar och flyttade Topelius förra sommarstuga från Bonäs tillbaka till Alörn.",
+      "people": [],
+      "places": [
+        "Topelius sommarstuga",
+        "Alörn",
+        "Bonäs"
+      ]
+    },
+    {
+      "title": "Kristlig förening för unga män",
+      "date": {
+        "year": 1898,
+        "circa": false,
+        "text": "På hösten 1898"
+      },
+      "description": "En kristlig förening för unga män bildades i Nykarleby efter ett föredrag i seminariet.",
       "people": [
         "Zacharias Schalin"
       ],
-      "places": []
+      "places": [
+        "Nykarleby seminarium"
+      ]
     },
     {
-      "title": "Zacharias Schalin avlider i Åbo",
+      "title": "Zacharias Schalin dör",
       "date": {
         "year": 1938,
         "month": 9,
         "day": 21,
-        "circa": false
+        "circa": false,
+        "text": "Den 21 september 1938"
       },
+      "description": "Förre seminariedirektorn Zacharias Schalin dog i Åbo 84 år gammal.",
       "people": [
         "Zacharias Schalin"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Seminariet i Nykarleby är ”ett sjunkande skepp” med bara tre nya elever när unge Zacharias Schalin tar över kommandot. Han planterar träd, lär ut bibelns berättelser med glöd och får seminaristerna att köpa tillbaka Topelius sommarstuga till Alörn.",
+    "reason": "En räddningsberättelse med en tydlig vändpunkt och starka miljöer.",
+    "characters": [
+      "Zacharias Schalin",
+      "Uno Cygnaeus"
+    ],
+    "places": [
+      "Nykarleby seminarium",
+      "Alörn"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Zacharias Schalin",
+      "place": "Nykarleby seminarium",
+      "relation": "ran",
+      "startYear": 1886,
+      "endYear": 1904
+    },
+    {
+      "person": "Zacharias Schalin",
+      "place": "Direktorsbostaden",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "a1f8ce48fe10f2bf3b2b364550d022d09fcfa4a3ad3e834b5383e62502df0ea5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

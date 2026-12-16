@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/mark1920.htm",
   "title": "Bysbor framför Markby samlingshus från 1920",
-  "summary": "Fotografi av bybor framför Markby samlingshus 1920, med numrerad namnlista över de flesta som syns på bilden.",
+  "summary": "Ett gruppfoto av bybor framför Markby samlingshus, med en numrerad lista över dem som har kunnat identifieras. Många av de 32 personerna är ännu okända.",
   "topics": [
-    "fotografi",
-    "Markby",
-    "bybor"
+    "gruppfoto",
+    "ungdomsförening",
+    "markby",
+    "samlingshus"
   ],
   "people": [
     {
@@ -91,33 +92,49 @@
     {
       "name": "Putte Bäck",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll bilden."
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Markby samlingshus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Ungdomsföreningens samlingshus i Markby.",
+      "uses": [
+        {
+          "use": "samlingshus"
+        }
+      ]
+    },
+    {
+      "name": "Markby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4605731,
+        "lng": 22.8216389,
+        "match": "name",
+        "gazetteerName": "markby",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Bybor samlas framför Markby samlingshus",
-      "date": {
-        "year": 1920,
-        "circa": false
-      },
-      "people": [],
+      "image": 1,
       "places": [
         "Markby samlingshus"
       ]
     }
   ],
-  "comicCandidate": null,
   "contentHash": "df5c8c89c11505cd269c43787c447effc82bca65379cc3aabcdb696ab3b9642e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

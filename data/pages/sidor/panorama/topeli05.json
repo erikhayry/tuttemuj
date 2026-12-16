@@ -1,41 +1,76 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/topeli05.htm",
   "title": "Panorama från Topeliusparken 8 juli 2005",
-  "summary": "En panorama från Topeliusparken, taget 2005. Sidan berättar om Topeliusbysten, som avtäcktes 1935, och om husen runt parken.",
+  "summary": "Ett panorama från Topeliusparken en julikväll 2005, där Topeliusbysten avtäcktes 1935. Texten pekar ut gårdarna runt parken och vad de använts till, från Lybeckska gården och Grundfeldtska gården till gårdar som revs när parkhusen byggdes 1967.",
   "topics": [
     "panorama",
-    "topeliusparken",
-    "topeliusbysten",
-    "2005"
+    "topelius",
+    "parker",
+    "gårdar"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Bysten i parken är till hans minne."
+      "alternateNames": [
+        "Topelius"
+      ],
+      "roles": []
     },
     {
       "name": "Holger Haglund",
       "alternateNames": [],
       "roles": [
         "bagarmästare"
-      ],
-      "description": "Hans gård ligger vid parken."
+      ]
+    },
+    {
+      "name": "Åke Åström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Siegfrid",
+      "alternateNames": [],
+      "roles": [
+        "målarmästare"
+      ]
+    },
+    {
+      "name": "doktor Almqvist",
+      "alternateNames": [],
+      "roles": [
+        "doktor"
+      ]
+    },
+    {
+      "name": "Peter Siegfrids",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "R. R. Eklund",
       "alternateNames": [],
       "roles": [],
-      "description": "Hans minnessten ligger bakom buskaget."
+      "description": "Har en minnessten i parken."
+    },
+    {
+      "name": "Carl Synnerberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har en minnestavla på Synnerbergska gårdens tomt."
+    },
+    {
+      "name": "Willman",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "topeliusparken",
-      "kind": "other",
+      "name": "Topeliusparken",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Fotografiet är taget här.",
+      "description": "Park där Topeliusbysten avtäcktes 1935.",
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -46,15 +81,169 @@
       }
     },
     {
-      "name": "florahemmet",
+      "name": "Haglunds gård",
+      "kind": "building",
+      "alternateNames": [
+        "Åströms gård"
+      ],
+      "description": "F.d. bagarmästare Holger Haglunds gård, tidigare Åke Åströms."
+    },
+    {
+      "name": "Siegfrids gård",
       "kind": "building",
       "alternateNames": [],
-      "description": "Tidigare Lybeckska gården.",
+      "description": "F.d. målarmästare Siegfrids gård, ursprungligen byggd av doktor Almqvist."
+    },
+    {
+      "name": "Florahemmet",
+      "kind": "building",
+      "alternateNames": [
+        "Lybeckska gården"
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
         "match": "name",
         "gazetteerName": "florahemmet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bad- och tvättinrättningen",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [
+        "kraftverket"
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Köttkontrollen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Före detta köttkontroll.",
+      "uses": [
+        {
+          "use": "köttkontroll"
+        }
+      ]
+    },
+    {
+      "name": "Synnerbergska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fanns vid korsningen esplanaden–Grev Tottgatan."
+    },
+    {
+      "name": "Grev Tottgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5260036,
+        "lng": 22.5362541,
+        "match": "name",
+        "gazetteerName": "grev tottgatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Willmans gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fanns där norra parkhuset byggdes 1967."
+    },
+    {
+      "name": "Norra parkhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt 1967."
+    },
+    {
+      "name": "Sunds gård vid parken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fanns där södra parkhuset byggdes 1967."
+    },
+    {
+      "name": "Södra parkhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt 1967."
+    },
+    {
+      "name": "Souranderska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Var en gång Nykterhetsföreningens samlingslokal.",
+      "uses": [
+        {
+          "use": "samlingslokal"
+        }
+      ]
+    },
+    {
+      "name": "Glassbaren",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "F.d. Glassbaren och snart f.d. Alko.",
+      "uses": [
+        {
+          "use": "glassbar"
+        },
+        {
+          "use": "alko"
+        }
+      ]
+    },
+    {
+      "name": "Lybecksgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "name",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Grundfeldtska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stod vid korsningen esplanaden–Lybecksgatan.",
+      "geo": {
+        "lat": 63.5245713,
+        "lng": 22.5321666,
+        "match": "name",
+        "gazetteerName": "grundfeldtska gården",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -68,27 +257,80 @@
         "month": 9,
         "day": 29,
         "circa": false,
-        "text": "29 september 1935"
+        "text": "den 29 september 1935"
       },
-      "people": [],
-      "places": []
+      "description": "Bysten av Zacharias Topelius avtäcktes i Topeliusparken i Nykarleby.",
+      "people": [
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Topeliusparken"
+      ]
     },
     {
-      "title": "Fotografiet tas",
+      "title": "Parkhusen byggs",
       "date": {
-        "year": 2005,
-        "month": 7,
-        "day": 8,
+        "year": 1967,
         "circa": false,
-        "text": "8 juli 2005"
+        "text": "byggdes 1967"
       },
+      "description": "Norra och södra parkhuset vid Topeliusparken byggdes där Willmans och Sunds gårdar stått.",
       "people": [],
-      "places": []
+      "places": [
+        "Norra parkhuset",
+        "Södra parkhuset",
+        "Willmans gård",
+        "Sunds gård vid parken"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Holger Haglund",
+      "place": "Haglunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Åke Åström",
+      "place": "Haglunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Siegfrid",
+      "place": "Siegfrids gård",
+      "relation": "owned"
+    },
+    {
+      "person": "doktor Almqvist",
+      "place": "Siegfrids gård",
+      "relation": "built"
+    },
+    {
+      "person": "Willman",
+      "place": "Willmans gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topeliusparken"
+      ],
+      "year": 2005
+    },
+    {
+      "image": 2,
+      "places": [
+        "Topeliusparken"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "74bc6b272852a20932540e5f8663a97ee7cc03828c9199e0643e5b82fd6a76bc",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T18:33:04.789Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

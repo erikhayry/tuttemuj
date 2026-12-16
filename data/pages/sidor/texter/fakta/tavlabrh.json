@@ -1,55 +1,78 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/tavlabrh.htm",
   "title": "Brunnsholmarna, Storbron och Stadskvarnen",
-  "summary": "En oljemålning från 1906 av Fritz Olson som visar Brunnsholmarna, Storbron och Stadskvarnen. Sidan berättar om familjen Olson, som lämnade Kuddnäs omkring 1900.",
+  "summary": "En målning av Fritz Olson från 1906 visar Brunnsholmarna, Storbron och stadskvarnen. Tavlan var en bröllopsgåva till Oskar och Hulda Calamnius och ägs nu av Mikael Eng; Olson flyttade år 1900 från Kuddnäs till Åminnegård.",
   "topics": [
+    "konst",
     "målning",
-    "brunnsholmarna",
-    "storbron",
-    "stadskvarnen",
-    "kuddnäs"
+    "älven"
   ],
   "people": [
     {
       "name": "Fritz Olson",
-      "alternateNames": [],
+      "alternateNames": [
+        "Fr. Olson",
+        "Fr Olson"
+      ],
       "roles": [
         "fiskal",
-        "konstnär"
-      ],
-      "description": "Målade tavlan 1906. Lät bygga Åminnegård."
+        "målare"
+      ]
     },
     {
       "name": "Oskar Calamnius",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fick tavlan i present på bröllopsdagen."
+      "roles": []
     },
     {
       "name": "Hulda Calamnius",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fick tavlan i present på bröllopsdagen."
+      "roles": []
+    },
+    {
+      "name": "Stig Calamnius",
+      "alternateNames": [
+        "Stig"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Eliel Eng",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Mikael Eng",
       "alternateNames": [],
-      "roles": [],
-      "description": "Äger tavlan idag."
+      "roles": []
+    },
+    {
+      "name": "Mikael Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "skald"
+      ]
     },
     {
       "name": "Zachris Schalin",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev om Topelius forna hemgård 1935."
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Hilda Olson",
+      "alternateNames": [],
+      "roles": [
+        "målarinna"
+      ]
     }
   ],
   "places": [
     {
-      "name": "brunnsholmarna",
-      "kind": "district",
+      "name": "Brunnsholmarna",
+      "kind": "island",
       "alternateNames": [],
-      "description": "Motivet för tavlan.",
       "geo": {
         "lat": 63.5181215,
         "lng": 22.5215525,
@@ -60,10 +83,9 @@
       }
     },
     {
-      "name": "storbron",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Motivet för tavlan.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -74,10 +96,9 @@
       }
     },
     {
-      "name": "stadskvarnen",
+      "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Motivet för tavlan.",
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -88,10 +109,9 @@
       }
     },
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kuddnäs",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Familjen Olson lämnade området.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -102,37 +122,79 @@
       }
     },
     {
-      "name": "åminnegård",
+      "name": "Åminnetorpet",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Åminnegård",
       "kind": "building",
       "alternateNames": [],
-      "description": "Residens som Fritz Olson lät bygga vid älvstranden."
+      "nameOrigin": "Fritz Olson gav själv namnet åt sitt nya hus på Åminnetorpets mark."
     }
   ],
   "events": [
     {
-      "title": "Tavlan målas",
-      "date": {
-        "year": 1906,
-        "circa": false,
-        "text": "1906"
-      },
-      "people": [],
-      "places": []
-    },
-    {
       "title": "Familjen Olson lämnar Kuddnäs",
       "date": {
         "year": 1900,
-        "circa": false,
-        "text": "omkring 1900"
+        "circa": false
       },
-      "people": [],
-      "places": []
+      "description": "Fiskalen Fritz Olson och hans familj lämnade Kuddnäs och flyttade till Åminnetorpet, där han lät bygga Åminnegård.",
+      "people": [
+        "Fritz Olson"
+      ],
+      "places": [
+        "Kuddnäs",
+        "Åminnetorpet",
+        "Åminnegård"
+      ]
+    },
+    {
+      "title": "Målningen tillkommer",
+      "date": {
+        "year": 1906,
+        "circa": false
+      },
+      "description": "Fritz Olson målade Brunnsholmarna, Storbron och stadskvarnen.",
+      "people": [
+        "Fritz Olson"
+      ],
+      "places": [
+        "Brunnsholmarna",
+        "Storbron",
+        "Stadskvarnen"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Fritz Olson",
+      "place": "Åminnegård",
+      "relation": "built"
+    },
+    {
+      "person": "Fritz Olson",
+      "place": "Kuddnäs",
+      "relation": "lived",
+      "endYear": 1900
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brunnsholmarna",
+        "Storbron",
+        "Stadskvarnen"
+      ],
+      "year": 1906
+    }
+  ],
   "contentHash": "5a5ac23db443490250b7fade7cf39513867803048787b51dc0026ea8ce0435b5",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

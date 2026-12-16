@@ -1,13 +1,68 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/PK/PK_A/PKAV030S.HTM",
-  "title": "Köpmansgatan och Gustav Adolfsgatan",
-  "summary": "Korsningen Köpmansgatan (Sollefteågatan sedan 1948) och Gustav Adolfsgatan, med före detta Brandkårshuset Asgård och Poliskammaren.",
+  "title": "Köpmansgatan",
+  "summary": "Vykort mot väster från korsningen Köpmansgatan–Gustav Adolfsgatan, med det före detta brandkårshuset och Poliskammaren. Huset till höger har rymt allt från barnträdgård och klädbutik till bilskola och frisering.",
   "topics": [
-    "köpmansgatan",
-    "poliskammaren",
-    "asgård"
+    "vykort",
+    "handel",
+    "brandkår",
+    "polis",
+    "gator"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Karl August Svanbäck",
+      "alternateNames": [],
+      "roles": [
+        "poliskonstapel"
+      ]
+    },
+    {
+      "name": "Höglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade klädbutik i huset."
+    },
+    {
+      "name": "Björk",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Klädbutiken som flyttade 1961."
+    },
+    {
+      "name": "A. Markkula",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade livsmedelsaffär."
+    },
+    {
+      "name": "Ström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade bilskola."
+    },
+    {
+      "name": "Möbel-Kalle",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade möbelaffär."
+    },
+    {
+      "name": "Lisa Blomqvist",
+      "alternateNames": [],
+      "roles": [
+        "frisör"
+      ]
+    },
+    {
+      "name": "Robert Åsbacka",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Har skrivit Döbelns gränd."
+    }
+  ],
   "places": [
     {
       "name": "Köpmansgatan",
@@ -38,10 +93,17 @@
       }
     },
     {
-      "name": "Asgård",
+      "name": "Brandkårshuset",
       "kind": "building",
-      "alternateNames": [
-        "Brandkårshuset"
+      "alternateNames": [],
+      "description": "Hus med torn på taket, länge i Missionsförsamlingens ägo.",
+      "uses": [
+        {
+          "use": "brandkårshus"
+        },
+        {
+          "use": "missionshus"
+        }
       ],
       "geo": {
         "lat": 63.52168882172475,
@@ -56,6 +118,14 @@
       "name": "Poliskammaren",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "poliskammare"
+        },
+        {
+          "use": "brandstation"
+        }
+      ],
       "geo": {
         "lat": 63.5221649,
         "lng": 22.5310114,
@@ -64,35 +134,148 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Huset intill Poliskammaren",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Huset närmast till höger på bilden.",
+      "uses": [
+        {
+          "use": "barnträdgård"
+        },
+        {
+          "use": "klädbutik",
+          "endYear": 1961
+        },
+        {
+          "use": "livsmedelsaffär"
+        },
+        {
+          "use": "bilskola"
+        },
+        {
+          "use": "möbelaffär"
+        },
+        {
+          "use": "frisering"
+        },
+        {
+          "use": "kämppä"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Gatan byter namn",
+      "title": "Köpmansgatan blir Sollefteågatan",
       "date": {
         "year": 1948,
         "circa": false,
-        "text": "1948"
+        "text": "sedan 1948"
       },
-      "description": "Köpmansgatan byter namn till Sollefteågatan.",
+      "description": "Köpmansgatan i Nykarleby fick namnet Sollefteågatan.",
       "people": [],
       "places": [
         "Köpmansgatan"
+      ]
+    },
+    {
+      "title": "Björks klädbutik flyttar",
+      "date": {
+        "year": 1961,
+        "circa": false,
+        "text": "1961"
+      },
+      "description": "Björks klädbutik flyttade från huset vid Köpmansgatan–Gustav Adolfsgatan till Sollefteågatans andra ände.",
+      "people": [
+        "Björk"
+      ],
+      "places": [
+        "Huset intill Poliskammaren"
+      ]
+    },
+    {
+      "title": "Mopedfärd slutar i poliskammaren",
+      "date": {
+        "year": 1978,
+        "circa": true,
+        "text": "i slutet på sjuttiotalet"
+      },
+      "description": "Sidans författare satt på de anklagades bänk i Poliskammaren efter att ha skjutsat en kompis på moped, men slapp böter.",
+      "people": [],
+      "places": [
+        "Poliskammaren"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Berättaren har skjutsat en kompis på sin moped i slutet av sjuttiotalet och hamnar sedan på de anklagades bänk i poliskammaren. Historien slutar lyckligt, med undvikna böter.",
-    "reason": "En ironisk och lätt episod från en ung mans liv, med ett lyckligt slut.",
-    "characters": [
-      "berättaren",
-      "kompisen"
-    ],
-    "places": []
+    "pitch": "En tonåring i slutet av 1970-talet skjutsar en kompis på sin blå Solifer-moppe och hamnar på de anklagades bänk i Poliskammaren, men slipper till sist undan böterna.",
+    "reason": "Ett lättsamt ungdomsminne med spänning och lyckligt slut passar bra som kort serie.",
+    "characters": [],
+    "places": [
+      "Poliskammaren"
+    ]
   },
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Karl August Svanbäck",
+      "place": "Huset intill Poliskammaren",
+      "relation": "lived"
+    },
+    {
+      "person": "Höglund",
+      "place": "Huset intill Poliskammaren",
+      "relation": "ran"
+    },
+    {
+      "person": "Björk",
+      "place": "Huset intill Poliskammaren",
+      "relation": "ran",
+      "endYear": 1961
+    },
+    {
+      "person": "A. Markkula",
+      "place": "Huset intill Poliskammaren",
+      "relation": "ran"
+    },
+    {
+      "person": "Ström",
+      "place": "Huset intill Poliskammaren",
+      "relation": "ran"
+    },
+    {
+      "person": "Möbel-Kalle",
+      "place": "Huset intill Poliskammaren",
+      "relation": "ran"
+    },
+    {
+      "person": "Lisa Blomqvist",
+      "place": "Huset intill Poliskammaren",
+      "relation": "ran"
+    },
+    {
+      "person": "Robert Åsbacka",
+      "place": "Huset intill Poliskammaren",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Köpmansgatan",
+        "Gustav Adolfsgatan",
+        "Brandkårshuset",
+        "Poliskammaren",
+        "Huset intill Poliskammaren"
+      ]
+    }
+  ],
   "contentHash": "f2c843eebf61cb28a55a08ce268d327019d74f429489e60789135ebbd0cb4425",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

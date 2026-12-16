@@ -1,26 +1,45 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/fogelesfv.htm",
-  "title": "Minnesruna över Ellen Fogel 1984",
-  "summary": "Minnesruna i Svenska folkskolans vänners kalender över lärarinnan och folkbildaren Ellen Fogel, född i Nykarleby, som talade för kvinnors frihet och gav föredrag över hela Österbotten. Hon avled på Hagalunds åldringscenter i Nykarleby 1983.",
+  "title": "Minnesruna över Ellen Fogel (1984)",
+  "summary": "Lärarinnan och folkbildaren Ellen Fogel dog 1983 på Hagalunds åldringscenter i Nykarleby, 90 år gammal. Hon undervisade i Vexala i Munsala och var en hyllad talare och kvinnosakskvinna inom martharörelsen i hela Svenskfinland.",
   "topics": [
-    "minnesruna",
-    "kvinnosak",
     "folkbildning",
-    "nykterhet"
+    "marthaföreningar",
+    "kvinnohistoria",
+    "minnesruna",
+    "lärare"
   ],
   "people": [
     {
       "name": "Ellen Fogel",
       "alternateNames": [],
-      "birthYear": 1893,
       "deathYear": 1983,
       "roles": [
         "lärarinna",
         "folkbildare",
         "talare",
         "kvinnosakskvinna"
+      ]
+    },
+    {
+      "name": "Johannes Fogel",
+      "alternateNames": [],
+      "roles": [
+        "bonde"
       ],
-      "description": "Gift med bonden Johannes Fogel. Skola i Vexala i Munsala, som nu tillhör Nykarleby."
+      "description": "Ellen Fogels make."
+    },
+    {
+      "name": "Alf Snellman",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -28,13 +47,16 @@
       "name": "Hagalunds åldringscenter",
       "kind": "building",
       "alternateNames": [],
-      "description": "Där Ellen Fogel avled 1983."
+      "uses": [
+        {
+          "use": "åldringshem"
+        }
+      ]
     },
     {
       "name": "Vexala",
       "kind": "village",
       "alternateNames": [],
-      "description": "Här låg Ellen Fogels skola.",
       "geo": {
         "lat": 63.4826,
         "lng": 22.3829,
@@ -43,18 +65,60 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Soklot",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "soklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Avlider på Hagalunds åldringscenter i Nykarleby",
+      "title": "Ellen Fogel 90 år",
+      "date": {
+        "year": 1983,
+        "month": 10,
+        "day": 2,
+        "circa": false,
+        "text": "Den 2 oktober samma år"
+      },
+      "description": "Ellen Fogel fyllde 90 år och intervjuades i Jakobstads Tidning.",
+      "people": [
+        "Ellen Fogel"
+      ],
+      "places": []
+    },
+    {
+      "title": "Ellen Fogel dör",
       "date": {
         "year": 1983,
         "month": 10,
         "day": 16,
         "circa": false,
-        "text": "16 oktober 1983"
+        "text": "den 16 oktober 1983"
       },
+      "description": "Ellen Fogel dog på Hagalunds åldringscenter i Nykarleby.",
       "people": [
         "Ellen Fogel"
       ],
@@ -64,8 +128,22 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Ellen Fogel",
+      "place": "Vexala",
+      "relation": "worked"
+    },
+    {
+      "person": "Ellen Fogel",
+      "place": "Hagalunds åldringscenter",
+      "relation": "died"
+    }
+  ],
+  "images": [],
   "contentHash": "b48bafa88cdbb15b7e78189a6ae1f7f3f9e1992ef71dae4c8801656bbac9a446",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

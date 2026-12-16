@@ -1,11 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/sjoblomro.htm",
   "title": "New Charles Village",
-  "summary": "Foto av en abiturient-klasströja från Nykarleby gymnasium 1977 på Ronny Sjöblom, tagen utanför Normen 2004. Sidan leker med en engelsk variant av stadens namn.",
+  "summary": "Foto av Ronny Sjöblom utanför Normen i abiturienternas klasströja från 1977 med texten ”New Charles Village”. Bilden togs i juli 2004.",
   "topics": [
-    "fotografi",
     "gymnasiet",
-    "klasströja",
     "stadsnamnet"
   ],
   "people": [
@@ -19,7 +17,9 @@
     {
       "name": "Normen",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Normalskolan"
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -30,9 +30,14 @@
       }
     },
     {
-      "name": "Nykarleby gymnasium",
+      "name": "Nykarleby Gymnasium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "gymnasium"
+        }
+      ],
       "geo": {
         "lat": 63.5267084706711,
         "lng": 22.52658663380648,
@@ -43,22 +48,26 @@
       }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Gymnasiets abiturienter har klasströja",
-      "date": {
-        "year": 1977,
-        "circa": false
-      },
-      "people": [],
+      "image": 1,
       "places": [
-        "Nykarleby gymnasium"
-      ]
+        "Normen"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 2004
     }
   ],
-  "comicCandidate": null,
   "contentHash": "817228b3d8cca9bec1c66cbd8afba1edb7256b57a44671bde5d53b11c2445b63",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

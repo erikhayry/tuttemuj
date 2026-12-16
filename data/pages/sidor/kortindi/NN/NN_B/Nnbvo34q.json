@@ -1,14 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_B/Nnbvo34q.htm",
-  "title": "En försvunnen lada vid Bådasvängen",
-  "summary": "Ladan vid Bådasvängen hade ingången på gaveln, ett ovanligt drag. Taket hade rasat när den fotades den 14 december 1981.",
+  "title": "En försvunnen lada",
+  "summary": "Foton av en ovanlig lada vid Bådasvängen förbi Högbackavägen, med dörren vid ena knuten. Ladan tillhörde Karlssons på Skatan, och mellan hösten 1980 och december 1981 rasade taket in.",
   "topics": [
-    "lada",
-    "bådasvängen",
-    "förfall"
+    "lador",
+    "hö",
+    "byggnadsskick"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Harald Mårtens",
+      "alternateNames": [
+        "Hakki"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Gertrud",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mor till Harald Mårtens, boende på Florahemmet; hjälpte till att föra in hö i ladan."
+    },
+    {
+      "name": "Karlssons på Skatan",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Familjen som ägde ladan."
+    }
+  ],
   "places": [
+    {
+      "name": "Ladan vid Bådasvängen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg ovanför Mäkinens i skogsbrynet.",
+      "uses": [
+        {
+          "use": "lada"
+        }
+      ]
+    },
     {
       "name": "Bådasvängen",
       "kind": "street",
@@ -37,30 +73,80 @@
     },
     {
       "name": "Skatan",
-      "kind": "farm",
+      "kind": "district",
       "alternateNames": []
+    },
+    {
+      "name": "Florahemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5250366,
+        "lng": 22.5294727,
+        "match": "name",
+        "gazetteerName": "florahemmet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Ladans tak rasar",
+      "title": "Ladan fotograferas",
+      "date": {
+        "year": 1980,
+        "circa": false,
+        "text": "Hösten 1980"
+      },
+      "description": "Ladan vid Bådasvängen fotograferades i någorlunda gott skick.",
+      "people": [],
+      "places": [
+        "Ladan vid Bådasvängen"
+      ]
+    },
+    {
+      "title": "Ladans tak har rasat",
       "date": {
         "year": 1981,
         "month": 12,
         "day": 14,
         "circa": false,
-        "text": "14 december 1981"
+        "text": "den 14 december 1981"
       },
-      "description": "Taket har rasat när ladan fotas.",
+      "description": "Vid nästa fotografering hade taket på ladan vid Bådasvängen rasat in.",
       "people": [],
       "places": [
-        "Bådasvängen"
+        "Ladan vid Bådasvängen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Karlssons på Skatan",
+      "place": "Ladan vid Bådasvängen",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ladan vid Bådasvängen"
+      ],
+      "year": 1980
+    },
+    {
+      "image": 2,
+      "places": [
+        "Ladan vid Bådasvängen"
+      ],
+      "year": 1981
+    }
+  ],
   "contentHash": "b60442df5287bb1d5e75a7254710879b97a14cd5ffc13e65e52918c199636957",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

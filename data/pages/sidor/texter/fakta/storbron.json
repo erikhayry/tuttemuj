@@ -1,28 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/storbron.htm",
   "title": "Storbron och kyrkan",
-  "summary": "En torrsommarbild från mellan 1898 och 1926, när järnvägen till Andrasjön byggdes och kraftverksdammen blev klar. Bilden visar Storbron och kyrkan från söder.",
+  "summary": "Storbron och kyrkan från sydväst en torr sommar, mellan 1898 och 1926, med nästan torrlagd älvbotten. Bakom bron syns höga magasin som tillhört G. A. Lindqvist och C. W. Sundström.",
   "topics": [
-    "storbron",
-    "kyrkan",
-    "kraftverksdammen",
-    "1898",
-    "1926"
+    "bro",
+    "älven",
+    "kyrka"
   ],
   "people": [
     {
       "name": "Holger Haglund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Gav fotot till sidan."
+      "roles": []
+    },
+    {
+      "name": "G. A. Lindqvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "C. W. Sundström",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "storbron",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Fotografiet är taget från söder.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -33,24 +39,73 @@
       }
     },
     {
-      "name": "sankta birgitta kyrkan",
+      "name": "Kyrkan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns från bron.",
       "geo": {
-        "lat": 63.522607735052134,
-        "lng": 22.526510424138955,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "sankta birgitta kyrkan",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sundströms magasin",
+      "kind": "building",
+      "alternateNames": [
+        "Holmströms magasin"
+      ],
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ],
+      "geo": {
+        "lat": 63.522933815872186,
+        "lng": 22.526108845346094,
+        "match": "name",
+        "gazetteerName": "holmströms magasin",
         "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
-      "name": "sundströms magasin",
+      "name": "Lindqvists magasin",
       "kind": "building",
       "alternateNames": [],
-      "description": "Låg bortom bron till höger."
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -58,26 +113,51 @@
       "title": "Järnvägen till Andrasjön byggs",
       "date": {
         "year": 1898,
-        "circa": false,
-        "text": "1898"
+        "circa": false
       },
+      "description": "Järnvägen till Andrasjön byggdes och Storbrons bortre fackverk monterades.",
       "people": [],
-      "places": []
+      "places": [
+        "Andrasjön",
+        "Storbron"
+      ]
     },
     {
-      "title": "Kraftverksdammen blir klar",
+      "title": "Kraftverksdammen färdig",
       "date": {
         "year": 1926,
-        "circa": false,
-        "text": "1926"
+        "circa": false
       },
+      "description": "Kraftverksdammen i älven vid Nykarleby stod färdig.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "C. W. Sundström",
+      "place": "Sundströms magasin",
+      "relation": "owned"
+    },
+    {
+      "person": "G. A. Lindqvist",
+      "place": "Lindqvists magasin",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Kyrkan"
+      ]
+    }
+  ],
   "contentHash": "74a0945afe33f22b7a830ce9a464c2d4165ea71b4e12dbc78bf543970e16f666",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

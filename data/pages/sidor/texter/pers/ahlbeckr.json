@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/ahlbeckr.htm",
   "title": "Rafael Ahlbeck 1909–2004",
-  "summary": "Minnesruna över lektor Rafael Ahlbeck, som undervisade många musiklärare vid Nykarleby seminarium och var en energisk dirigent. Han avled 2004.",
+  "summary": "Musiklektorn Rafael Ahlbeck (1909–2004) gjorde musiken till en hörnsten vid Nykarleby seminarium från 1939 till nedläggningen 1971 och utbildade många musikledare. Han var dirigent, tonsättare och violinist, och festsalen där han verkade kallades Ahlbecksalen.",
   "topics": [
     "musik",
-    "seminarium",
-    "minnesruna"
+    "seminariet",
+    "minnesord"
   ],
   "people": [
     {
@@ -14,17 +14,63 @@
       "birthYear": 1909,
       "deathYear": 2004,
       "roles": [
-        "lektor i musik",
-        "dirigent"
+        "musiklektor",
+        "dirigent",
+        "tonsättare",
+        "violinist"
+      ]
+    },
+    {
+      "name": "Leo Fruntek",
+      "alternateNames": [],
+      "roles": [
+        "violinlärare"
+      ]
+    },
+    {
+      "name": "Rabbe Forsman",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
       ],
-      "description": "Lärare vid Nykarleby seminarium från 1939 till pensioneringen 1971."
+      "description": "Svärson till Rafael Ahlbeck."
+    },
+    {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gunnar Levlin",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium",
+          "endYear": 1971
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -35,27 +81,30 @@
       }
     },
     {
-      "name": "Seminariesalen",
+      "name": "Ahlbecksalen",
       "kind": "building",
       "alternateNames": [
-        "Ahlbecksalen"
+        "Seminariesalen",
+        "Seminariets festsal"
       ],
-      "description": "Före detta seminariets festsal. Omdöptes till Seminariesalen 2024."
+      "description": "Seminariets före detta festsal, omdöpt till Seminariesalen 2024.",
+      "nameOrigin": "Salen är uppkallad efter musiklektorn Rafael Ahlbeck."
     },
     {
       "name": "Kubban",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": [],
-      "description": "Sommarstället i Nykarleby skärgård."
+      "description": "I Nykarleby skärgård."
     }
   ],
   "events": [
     {
-      "title": "Utnämns till lektor i musik vid Nykarleby seminarium",
+      "title": "Ahlbeck blir musiklektor",
       "date": {
         "year": 1939,
         "circa": false
       },
+      "description": "Rafael Ahlbeck utnämndes till lektor i musik vid Nykarleby seminarium.",
       "people": [
         "Rafael Ahlbeck"
       ],
@@ -64,22 +113,73 @@
       ]
     },
     {
-      "title": "Pensioneras när seminariet läggs ned",
+      "title": "Seminariet läggs ned",
       "date": {
         "year": 1971,
         "circa": false
       },
+      "description": "Rafael Ahlbeck gick i pension samma år som Nykarleby seminarium lades ned.",
       "people": [
         "Rafael Ahlbeck"
       ],
       "places": [
         "Nykarleby seminarium"
       ]
+    },
+    {
+      "title": "Festsalen döps om",
+      "date": {
+        "year": 2024,
+        "circa": false
+      },
+      "description": "Efter renoveringen döptes Ahlbecksalen, seminariets före detta festsal, om till Seminariesalen.",
+      "people": [],
+      "places": [
+        "Ahlbecksalen"
+      ]
+    },
+    {
+      "title": "Rafael Ahlbeck dör",
+      "date": {
+        "year": 2004,
+        "month": 9,
+        "day": 7,
+        "circa": false,
+        "text": "den 7 september [2004]"
+      },
+      "description": "Musiklektorn Rafael Ahlbeck avled 94 år gammal.",
+      "people": [
+        "Rafael Ahlbeck"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Rafael Ahlbeck",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1939,
+      "endYear": 1971
+    },
+    {
+      "person": "Rafael Ahlbeck",
+      "place": "Kubban",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Ahlbecksalen"
+      ]
+    }
+  ],
   "contentHash": "3101b78238be020f309d54a82d2cf347d46ed05618ac82bf71ef3e5853f057e5",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

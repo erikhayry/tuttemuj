@@ -1,13 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/hellstrt.htm",
   "title": "Torkel Hellström 1890–1945",
-  "summary": "Personhistoria om magister Torkel Hellström, löjtnant och redaktör, som gifte sig med nykarlebybon Marita Granberg. Sidan visar bilder av Grundfeldtska gården på Topeliusesplanaden och länkar till hans prosa, brev och nekrolog.",
+  "summary": "Kort släktuppgift om magister Torkel Hellström från Gamla Karleby, som 1938 gifte sig med Marita Granberg från Nykarleby. Han ägde den gamla Grundfeldtska gården vid Topeliusesplanaden 20, och ett bröllopsfoto visar gårdsfasaden.",
   "topics": [
-    "personhistoria",
     "släkt",
-    "redaktör",
-    "Grundfeldtska gården",
-    "Topeliusbysten"
+    "bröllop",
+    "gårdar"
   ],
   "people": [
     {
@@ -20,16 +18,18 @@
       "roles": [
         "fil. mag.",
         "löjtnant",
-        "redaktör för Österbottniska Pressen",
-        "ordförande för insamlingskommittén för Topeliusbysten"
-      ]
+        "redaktör"
+      ],
+      "description": "Redaktör för Österbottniska Pressen 1934–35 och ägare av Grundfeldtska gården."
     },
     {
       "name": "Marita Granberg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Marita Hellström"
+      ],
       "birthYear": 1912,
       "roles": [],
-      "description": "Gift med Torkel Hellström; född i Nykarleby."
+      "description": "Född i Nykarleby, gift med Torkel Hellström 1938."
     },
     {
       "name": "Karl Arvid Uno Granberg",
@@ -37,13 +37,15 @@
       "roles": [
         "konditor"
       ],
-      "description": "Maritas far, från Nykarleby."
+      "description": "Far till Marita Granberg."
     },
     {
-      "name": "Albertina Harald",
-      "alternateNames": [],
+      "name": "Albertina Granberg",
+      "alternateNames": [
+        "Albertina Harald"
+      ],
       "roles": [],
-      "description": "Maritas mor, född Harald."
+      "description": "Mor till Marita Granberg."
     },
     {
       "name": "Hilma Grundfeldt",
@@ -53,28 +55,35 @@
       ]
     },
     {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll material till sidan."
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Gamla Karleby",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
       "name": "Grundfeldtska gården",
       "kind": "building",
-      "alternateNames": [
-        "Gamla Grundfeldtska gården"
-      ],
-      "address": "Topeliusesplanaden 20 vid korsningen med Lybecksgatan",
-      "description": "Ägdes av magister Torkel Hellström.",
+      "alternateNames": [],
+      "address": "Topeliusesplanaden 20",
+      "description": "Gammal gård vid korsningen Topeliusesplanaden–Lybecksgatan, ägd av Torkel Hellström.",
       "geo": {
-        "lat": 63.5245713,
-        "lng": 22.5321666,
-        "match": "name",
-        "gazetteerName": "grundfeldtska gården",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "lat": 63.5244798,
+        "lng": 22.5314746,
+        "match": "address",
+        "gazetteerName": "topeliusesplanaden 20",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
       }
     },
     {
@@ -105,7 +114,7 @@
     },
     {
       "name": "Nykarleby",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
         "lat": 63.5217598,
@@ -119,33 +128,7 @@
   ],
   "events": [
     {
-      "title": "Torkel Hellström föddes i Gamla Karleby",
-      "date": {
-        "year": 1890,
-        "month": 11,
-        "day": 9,
-        "circa": false,
-        "text": "9/11 1890"
-      },
-      "people": [
-        "Torkel Hellström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Torkel Hellström var redaktör för Österbottniska Pressen",
-      "date": {
-        "year": 1934,
-        "circa": false,
-        "text": "1934—35"
-      },
-      "people": [
-        "Torkel Hellström"
-      ],
-      "places": []
-    },
-    {
-      "title": "Torkel Hellström och Marita Granberg gifte sig",
+      "title": "Torkel Hellström gifter sig med Marita Granberg",
       "date": {
         "year": 1938,
         "month": 6,
@@ -153,16 +136,49 @@
         "circa": false,
         "text": "24/6 1938"
       },
+      "description": "Torkel Hellström gifte sig med Marita Granberg från Nykarleby den 24 juni 1938.",
       "people": [
         "Torkel Hellström",
         "Marita Granberg"
       ],
-      "places": []
+      "places": [
+        "Grundfeldtska gården"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Torkel Hellström",
+      "place": "Gamla Karleby",
+      "relation": "born",
+      "startYear": 1890,
+      "endYear": 1890
+    },
+    {
+      "person": "Torkel Hellström",
+      "place": "Grundfeldtska gården",
+      "relation": "owned"
+    },
+    {
+      "person": "Marita Granberg",
+      "place": "Nykarleby",
+      "relation": "born",
+      "startYear": 1912,
+      "endYear": 1912
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Grundfeldtska gården"
+      ]
+    }
+  ],
   "contentHash": "1d29b24d132ee298eed507df77cf41018ac50afe23d80ed62499c6bbd9b92146",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:09:16.251Z"
 }

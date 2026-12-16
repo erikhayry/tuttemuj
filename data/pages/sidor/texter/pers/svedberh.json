@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/svedberh.htm",
   "title": "Hugo Svedberg 1904–1949",
-  "summary": "Dödsnotis över läraren Hugo Svedberg, som utexaminerades från Nykarleby seminarium 1926 och sedan undervisade i Monå, Storsved och Vexala före Helsingfors.",
+  "summary": "Dödsnotis från 1949 om läraren Hugo Svedberg från Storsved i Munsala, sonson till folkskolegrundaren Anders Svedberg. Han dog på midsommaraftonen i hemsocknen efter att ha undervisat i farfaderns skola, i Monå och i Vexala.",
   "topics": [
-    "dödsnotis",
+    "skola",
     "lärare",
-    "Munsala",
-    "fredsarbete"
+    "nykterhet",
+    "dödsfall"
   ],
   "people": [
     {
@@ -15,16 +15,66 @@
       "birthYear": 1904,
       "deathYear": 1949,
       "roles": [
-        "folkskollärare"
+        "lärare",
+        "freds- och nykterhetsman"
       ]
+    },
+    {
+      "name": "Anders Svedberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Farfar, grundade den första svenska folkskolan i Österbotten."
     }
   ],
   "places": [
     {
+      "name": "Storsved",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Monå folkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Vexala folkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -34,33 +84,17 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Storsved folkskola",
-      "kind": "building",
-      "alternateNames": [
-        "Svedbergska skolan",
-        "Storsved skola"
-      ]
-    },
-    {
-      "name": "Monå folkskola",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Vexala folkskola",
-      "kind": "building",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Svedberg dimitteras från Nykarleby seminarium",
+      "title": "Dimission från seminariet",
       "date": {
         "year": 1926,
-        "circa": false
+        "circa": false,
+        "text": "år 1926"
       },
+      "description": "Hugo Svedberg dimitterades från seminariet i Nykarleby.",
       "people": [
         "Hugo Svedberg"
       ],
@@ -69,11 +103,13 @@
       ]
     },
     {
-      "title": "Svedberg blir lärare vid Vexala folkskola",
+      "title": "Lärare i Vexala",
       "date": {
         "year": 1946,
-        "circa": false
+        "circa": false,
+        "text": "År 1946"
       },
+      "description": "Hugo Svedberg utnämndes till lärare vid Vexala folkskola.",
       "people": [
         "Hugo Svedberg"
       ],
@@ -82,20 +118,51 @@
       ]
     },
     {
-      "title": "Svedberg blir lärare i Helsingfors",
+      "title": "Hugo Svedberg dör",
       "date": {
-        "year": 1947,
-        "circa": false
+        "year": 1949,
+        "circa": false,
+        "text": "Midsommaraftonen ... 1949"
       },
+      "description": "Läraren Hugo Svedberg dog under semestern i sin hemsocken Munsala, 45 år gammal.",
       "people": [
         "Hugo Svedberg"
       ],
-      "places": []
+      "places": [
+        "Munsala"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hugo Svedberg",
+      "place": "Storsved",
+      "relation": "born"
+    },
+    {
+      "person": "Hugo Svedberg",
+      "place": "Monå folkskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Hugo Svedberg",
+      "place": "Vexala folkskola",
+      "relation": "worked",
+      "startYear": 1946
+    },
+    {
+      "person": "Hugo Svedberg",
+      "place": "Munsala",
+      "relation": "died",
+      "startYear": 1949,
+      "endYear": 1949
+    }
+  ],
+  "images": [],
   "contentHash": "f887704d4c016c4d4a0572efba60463008995f4b3883f9c008dad069f05232d3",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

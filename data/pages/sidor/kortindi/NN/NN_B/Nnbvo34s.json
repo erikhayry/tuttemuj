@@ -1,30 +1,44 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_B/Nnbvo34s.htm",
-  "title": "Källbacken",
-  "summary": "Källbacken fotad från korsningen Gustav Adolfsgatan–Källbackgatan mot öster. Huset som Arne Blomqvist byggde syns, och en uthusgavel hör till Hugo Liljeströms hemgård.",
+  "title": "Nykarleby. Källbacken.",
+  "summary": "Vykort av Källbacken sett mot öster från korsningen Gustav Adolfsgatan–Källbackgatan, med uppgifter om vem som bott i gårdarna. Hanna Vidman bodde här på 1930-talet och Lenna Kvist på 1970-talet.",
   "topics": [
-    "källbacken",
+    "vykort",
     "gårdar",
-    "stadsbild"
+    "boende"
   ],
   "people": [
+    {
+      "name": "Lenna Kvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Hanna Vidman",
+      "alternateNames": [],
+      "roles": []
+    },
     {
       "name": "Arne Blomqvist",
       "alternateNames": [],
       "roles": [],
-      "description": "Byggde huset som står där i dag."
+      "description": "Byggde det nuvarande huset."
     },
     {
       "name": "Hugo Liljeström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Hemgårdens uthusgavel syns på bilden."
+      "roles": []
+    },
+    {
+      "name": "Björklund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Källbacken",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
         "lat": 63.52508289999999,
@@ -60,12 +74,76 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Lenna Kvists gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gården till vänster på bilden."
+    },
+    {
+      "name": "Hanna Vidmans gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gården längst bort på bilden."
+    },
+    {
+      "name": "Arne Blomqvists hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Nuvarande hus med träpanel och sadeltak."
+    },
+    {
+      "name": "Björklunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Till höger på bilden."
+    },
+    {
+      "name": "Hugo Liljeströms hemgård",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Lenna Kvist",
+      "place": "Lenna Kvists gård",
+      "relation": "lived",
+      "startYear": 1970,
+      "endYear": 1979
+    },
+    {
+      "person": "Hanna Vidman",
+      "place": "Hanna Vidmans gård",
+      "relation": "lived",
+      "startYear": 1930,
+      "endYear": 1939
+    },
+    {
+      "person": "Arne Blomqvist",
+      "place": "Arne Blomqvists hus",
+      "relation": "built"
+    },
+    {
+      "person": "Hugo Liljeström",
+      "place": "Hugo Liljeströms hemgård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Källbacken"
+      ]
+    }
+  ],
   "contentHash": "eea41489f49dc695237c8f231a71d372f78a88f41d54bc0119d1935a73137fde",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

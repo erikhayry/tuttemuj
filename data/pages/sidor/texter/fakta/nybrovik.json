@@ -1,39 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/nybrovik.htm",
   "title": "Nybroviken",
-  "summary": "En bild av Nybroviken från före 1925, när Nybroforsen fortfarande flödade fritt. Sidan citerar Paul Nyberg om hur älven låg full av pappersved och om familjen Lybeck i Alörn 1895.",
+  "summary": "Ett foto av Nybroviken mot söder, taget före 1925 när Nybroforsen ännu flöt fritt, med Lybeckska gården i bakgrunden. Ett citat berättar hur Topelius 1895 fick hjälpa till att staka båten genom tusentals flottningsstockar på väg till Alörn.",
   "topics": [
-    "nybroviken",
-    "nybroforsen",
-    "lybeckska gården",
+    "flottning",
+    "älven",
     "topelius"
   ],
   "people": [
     {
       "name": "Holger Haglund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Gav fotot till sidan."
+      "roles": []
     },
     {
       "name": "Paul Nyberg",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev Zachris Topelius 1949."
+      "roles": [
+        "författare"
+      ]
     },
     {
-      "name": "Zacharias Topelius",
+      "name": "Zachris Topelius",
+      "alternateNames": [
+        "Topelius"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Lotta",
       "alternateNames": [],
-      "roles": [],
-      "description": "Hjälpte till att staka båten 1895."
+      "roles": []
+    },
+    {
+      "name": "Fjalar Zittra",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
     }
   ],
   "places": [
     {
-      "name": "nybroviken",
+      "name": "Nybroviken",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Fotografiet är taget här.",
       "geo": {
         "lat": 63.5263362,
         "lng": 22.5293878,
@@ -44,10 +55,9 @@
       }
     },
     {
-      "name": "nybroforsen",
+      "name": "Nybroforsen",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Flödade fritt före 1925.",
       "geo": {
         "lat": 63.5263351,
         "lng": 22.5294738,
@@ -58,10 +68,9 @@
       }
     },
     {
-      "name": "lybeckska gården",
+      "name": "Lybeckska gården",
       "kind": "building",
       "alternateNames": [],
-      "description": "I fonden på fotot.",
       "geo": {
         "lat": 63.524822180066515,
         "lng": 22.529184560208723,
@@ -72,16 +81,28 @@
       }
     },
     {
-      "name": "alörn",
+      "name": "Alörn",
       "kind": "island",
       "alternateNames": [],
-      "description": "Familjen Lybeck flyttade hit.",
       "geo": {
         "lat": 63.5748625,
         "lng": 22.4329816,
         "match": "name",
         "gazetteerName": "alörn",
         "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
@@ -94,15 +115,43 @@
         "month": 7,
         "day": 2,
         "circa": false,
-        "text": "2 juli 1895"
+        "text": "Den 2 juli [1895]"
       },
-      "people": [],
-      "places": []
+      "description": "Familjen Lybeck och gästen Zachris Topelius tog sig med båt genom 36 000 flottningsstockar i älven för att flytta till Alörn.",
+      "people": [
+        "Zachris Topelius"
+      ],
+      "places": [
+        "Alörn",
+        "Nybroviken"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Den gamle Topelius sitter fast med familjen Lybeck i en älv full av flottningsstockar och stakar själv i två timmar för att komma ut till Alörn.",
+    "reason": "En känd diktare i en både komisk och desperat kamp mot tusentals stockar.",
+    "characters": [
+      "Zachris Topelius"
+    ],
+    "places": [
+      "Nybroviken",
+      "Alörn"
+    ]
+  },
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nybroviken",
+        "Lybeckska gården"
+      ]
+    }
+  ],
   "contentHash": "7b5af680a25e3719a7f1f34e3f6b0028c3815d119d91fc64727b149055afd4df",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }

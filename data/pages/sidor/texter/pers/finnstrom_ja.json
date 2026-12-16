@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/finnstrom_ja.html",
-  "title": "J. A. Finnström 75 år – 1949",
-  "summary": "Notis i Österbottniska Posten när skräddarmästaren J. A. Finnström fyllde 75 år. Han var en av traktens främsta skräddare, satt i stadsfullmäktige och sjöng i Nykarlebykörer.",
+  "title": "Skräddarmästare J. A. Finnström 75 år i Österbottniska Posten 1949",
+  "summary": "Skräddarmästaren J. A. Finnström i Nykarleby fyllde 75 år 1949. Han lärde sig yrket hos Ahlstedt, fulländade det i Amerika och var i årtionden traktens främsta skräddare, stadsfullmäktig och bas i stadens körer.",
   "topics": [
+    "hantverk",
     "skrädderi",
-    "jubileum",
-    "kommunalpolitik",
+    "bemärkelsedag",
+    "emigration",
     "sång"
   ],
   "people": [
@@ -13,29 +14,90 @@
       "name": "J. A. Finnström",
       "alternateNames": [],
       "roles": [
+        "skräddarmästare",
+        "stadsfullmäktig",
+        "inkvarteringsombud"
+      ]
+    },
+    {
+      "name": "Ahlstedt",
+      "alternateNames": [],
+      "roles": [
         "skräddarmästare"
-      ],
-      "description": "Nykarlebybarn från födseln. Lärling hos skräddarmästare Ahlstedt. Arbetade i USA och genomgick tillskärarakademi där. Satt i stadsfullmäktige och vårdnämnden."
+      ]
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": []
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Finnströms skrädderi",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "J. A. Finnströms skräddarverkstad i Nykarleby.",
+      "uses": [
+        {
+          "use": "skrädderi"
+        }
+      ]
+    },
+    {
+      "name": "Finnströms gård",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Fyller 75 år",
+      "title": "J. A. Finnström 75 år",
       "date": {
         "year": 1949,
+        "month": 9,
         "circa": false,
-        "text": "i går, notis 30 september 1949"
+        "text": "i går (Österbottniska Posten, 30.09.1949)"
       },
+      "description": "Skräddarmästaren J. A. Finnström i Nykarleby fyllde 75 år och uppvaktades av staden och Nykarleby manskör.",
       "people": [
         "J. A. Finnström"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "J. A. Finnström",
+      "place": "Finnströms skrädderi",
+      "relation": "ran"
+    },
+    {
+      "person": "J. A. Finnström",
+      "place": "Nykarleby",
+      "relation": "born"
+    }
+  ],
+  "images": [],
   "contentHash": "35517cdff5f330b922902b350a42888e76634f81e576ac297ea5683f0ca282c8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

@@ -1,13 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_B/NNB.HTM",
   "title": "Premiär för Grundön och Källbacken",
-  "summary": "En serie från 1910 där Grundön och Källbacken visas för första gången. Serien saknar förlag, men det rödmarkerade kortet hör till samlingen.",
+  "summary": "Innehållsförteckning för vykortsserien 1910-9, där de första korten för första gången visar Grundön och Källbacken. Korten är numrerade 513–515 men saknar förlag.",
   "topics": [
-    "1910",
-    "grundön",
-    "källbacken"
+    "vykort",
+    "vykortsserier"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Carl-Johan Eriksson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll bild på ett av korten."
+    }
+  ],
   "places": [
     {
       "name": "Grundön",
@@ -16,7 +22,7 @@
     },
     {
       "name": "Källbacken",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
         "lat": 63.52508289999999,
@@ -26,12 +32,40 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Sjukhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "menu",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sjukhuset"
+      ]
+    }
+  ],
   "contentHash": "f8657a29a283791ee4a2838e227e98f88acf753a861fac97caa095154658a5e8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

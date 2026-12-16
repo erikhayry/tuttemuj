@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/ohls_elof.html",
   "title": "Elof Ohls 1906–1985",
-  "summary": "Minnesruna över länsman Elof Ohls, född på Valsörarna där fadern var fyrvaktare, som var länsman i Nykarleby distrikt till 1973 och sparbanksprincipal. Han var naturvän med en trädgård på älvbranten.",
+  "summary": "Elof Ohls var länsman i Nykarleby från 1950-talet till 1973 och samtidigt stadsfiskal. Minnesrunan berättar att han föddes som fyrvaktarson på Valsörarna, var länsman i Replot i över 20 år och som pensionär skötte trädgården på älvbranten i Nykarleby.",
   "topics": [
     "minnesruna",
     "länsman",
-    "skärgård",
-    "Nykarleby sparbank"
+    "polis",
+    "skärgård"
   ],
   "people": [
     {
@@ -17,21 +17,47 @@
       "roles": [
         "länsman",
         "stadsfiskal",
-        "principal"
-      ]
+        "poliskommissarie",
+        "sparbanksprincipal"
+      ],
+      "description": "Född på Valsörarna; länsman i Replot från 1930, i Korsnäs och sedan i Nykarleby till 1973."
     },
     {
       "name": "Mikaela Rudnäs",
       "alternateNames": [],
       "roles": [],
-      "description": "Dotterdotter som tillhandahöll minnesrunan."
+      "description": "Ohls dotterdotter som hade minnesrunan."
     }
   ],
   "places": [
     {
+      "name": "Valsörarna",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Där Ohls föddes och fadern var fyrvaktare."
+    },
+    {
+      "name": "Gråhara",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Dit familjen flyttade när Elof var några månader."
+    },
+    {
+      "name": "Replot",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Där Ohls var länsman 1930–1952."
+    },
+    {
       "name": "Nykarleby sparbank",
       "kind": "building",
       "alternateNames": [],
+      "description": "Ohls var principal, senare i sparbanken Deposita.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
       "geo": {
         "lat": 63.52386396181246,
         "lng": 22.53077221380886,
@@ -40,61 +66,129 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Ohlska hemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Familjen Ohls hem med trädgård på älvbranten i Nykarleby."
+    },
+    {
+      "name": "Länsmanskansliet",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 13",
+      "uses": [
+        {
+          "use": "länsmanskansli"
+        }
+      ],
+      "geo": {
+        "lat": 63.5222758,
+        "lng": 22.5333665,
+        "match": "address",
+        "gazetteerName": "bankgatan 13",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Elof Ohls föds på Valsörarna",
+      "title": "Elof Ohls föds",
       "date": {
         "year": 1906,
         "month": 1,
         "day": 20,
-        "circa": false
+        "circa": false,
+        "text": "den 20 januari 1906"
       },
+      "description": "Elof Ohls föddes på Valsörarna, där hans far var fyrvaktare.",
       "people": [
         "Elof Ohls"
       ],
-      "places": []
+      "places": [
+        "Valsörarna"
+      ]
     },
     {
-      "title": "Ohls blir länsman i Replot",
+      "title": "Länsman i Replot",
       "date": {
         "year": 1930,
-        "circa": false
+        "endYear": 1952,
+        "circa": false,
+        "text": "Från och med 1930 ... När tjänsten indrogs 1952"
       },
+      "description": "Elof Ohls var länsman i Replot tills tjänsten drogs in.",
       "people": [
         "Elof Ohls"
       ],
-      "places": []
+      "places": [
+        "Replot"
+      ]
     },
     {
-      "title": "Ohls pensioneras som länsman i Nykarleby",
+      "title": "Ohls pensioneras",
       "date": {
         "year": 1973,
-        "circa": false
+        "circa": false,
+        "text": "1973"
       },
+      "description": "Elof Ohls pensionerades officiellt som länsman för Nykarleby distrikt.",
       "people": [
         "Elof Ohls"
       ],
       "places": []
     },
     {
-      "title": "Elof Ohls avlider i sitt hem i Nykarleby",
+      "title": "Elof Ohls dör",
       "date": {
         "year": 1985,
         "month": 5,
         "day": 9,
-        "circa": false
+        "circa": false,
+        "text": "den 9 maj [1985]"
       },
+      "description": "Förre länsmannen Elof Ohls dog plötsligt i sitt hem i Nykarleby.",
       "people": [
         "Elof Ohls"
       ],
-      "places": []
+      "places": [
+        "Ohlska hemmet"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Elof Ohls",
+      "place": "Valsörarna",
+      "relation": "born"
+    },
+    {
+      "person": "Elof Ohls",
+      "place": "Replot",
+      "relation": "worked",
+      "startYear": 1930,
+      "endYear": 1952
+    },
+    {
+      "person": "Elof Ohls",
+      "place": "Ohlska hemmet",
+      "relation": "lived"
+    },
+    {
+      "person": "Elof Ohls",
+      "place": "Ohlska hemmet",
+      "relation": "died",
+      "startYear": 1985,
+      "endYear": 1985
+    }
+  ],
+  "images": [],
   "contentHash": "42d147c128727420e247113cf46062feee3c56102a1f330ef5e6c28c5b21cb4f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

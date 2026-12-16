@@ -1,20 +1,32 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/jt1898nj.htm",
-  "title": "Järnvägsbygget mellan staden och Kovjoki 1898",
-  "summary": "En tidningsnotis från 1898 om järnvägsbygget mellan Nykarleby och Kovjoki, med ballasteringen och järnvägsbron över älven.",
+  "title": "Nykarleby järnvägsbyggnad",
+  "summary": "En tidningsnotis från december 1898 om bygget av Nykarleby järnväg: ballasteringen mellan staden och Kovjoki skulle snart bli klar, och järnvägsbron över älven skulle nitas ihop under vårvintern innan banan drogs vidare till Andrasjön.",
   "topics": [
-    "järnvägen",
-    "1898",
-    "kovjoki",
-    "tidningsartikel"
+    "järnväg",
+    "tidningsnotis",
+    "smalspårig järnväg"
   ],
   "people": [],
   "places": [
     {
-      "name": "kovjoki",
+      "name": "Nykarleby järnväg",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Banan mellan staden och Kovjoki, med fortsättning till Andrasjön.",
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
-      "description": "Banan byggdes mot Kovjoki.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -23,23 +35,80 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Järnvägsbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Järnvägsbro över Nykarleby älv, hopnitad vårvintern 1899."
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Nykarleby älf"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "andra sjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Ballasteringen mellan staden och Kovjoki",
+      "title": "Ballasteringen till Kovjoki blir klar",
       "date": {
         "year": 1898,
+        "month": 12,
         "circa": false,
-        "text": "1898"
+        "text": "Lördagen den 3 december 1898"
       },
+      "description": "Ballasteringen av järnvägen mellan Nykarleby och Kovjoki, med upp till 17 sandtåg om dagen, höll på att bli klar.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby järnväg",
+        "Kovjoki"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "ba12122a857ff6012ff79a8af708c8587ce76665abfca48f22753f12262fdea9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:14:14.774Z"
 }

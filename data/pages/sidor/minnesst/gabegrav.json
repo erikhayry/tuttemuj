@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/gabegrav.htm",
   "title": "Gamla begravningsplatsen",
-  "summary": "Ett minnesmärke över stadens gamla begravningsplats, som avtäcktes 1995 i samband med stadens 375-årsjubileum. Platsen var begravningsplats fram till mitten av 1800-talet.",
+  "summary": "Strax norr om ämbetshuset står en stolpe som visar att stadens begravningsplats låg här fram till mitten av 1800-talet. Minnesmärket avtäcktes 1995 vid stadens 375-årsjubileum efter en motion av kyrkoherde Henry Byskata.",
   "topics": [
-    "gamla begravningsplatsen",
-    "minnesmärke",
+    "begravningsplatser",
+    "minnesmärken",
     "375-årsjubileum"
   ],
   "people": [
@@ -13,28 +13,44 @@
       "alternateNames": [],
       "roles": [
         "kyrkoherde"
-      ],
-      "description": "Ställde motionen om minnesmärket i stadsfullmäktige 1992."
+      ]
     },
     {
-      "name": "Petter Klockars",
+      "name": "Gunilla Kvist",
       "alternateNames": [],
-      "roles": [],
-      "description": "Har ett eget minnesmärke på platsen sedan augusti 2009."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "gamla begravningsplatsen",
+      "name": "Gamla begravningsplatsen",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Platsen norr om ämbetshuset där stadens begravningsplats låg fram till mitten av 1800-talet.",
+      "description": "Stadens begravningsplats fram till mitten av 1800-talet; minnesstolpen står strax norr om ämbetshuset.",
+      "uses": [
+        {
+          "use": "begravningsplats"
+        }
+      ],
       "geo": {
         "lat": 63.5222949,
         "lng": 22.5316629,
         "match": "name",
         "gazetteerName": "gamla begravningsplatsen",
         "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Ämbetshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5221649,
+        "lng": 22.5310114,
+        "match": "name",
+        "gazetteerName": "ämbetshuset",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
@@ -47,13 +63,14 @@
         "month": 11,
         "day": 12,
         "circa": false,
-        "text": "12.11.1992"
+        "text": "Den 12.11.1992"
       },
+      "description": "Kyrkoherde Henry Byskata föreslog i stadsfullmäktige ett minnesmärke över Nykarlebys gamla begravningsplats.",
       "people": [
         "Henry Byskata"
       ],
       "places": [
-        "gamla begravningsplatsen"
+        "Gamla begravningsplatsen"
       ]
     },
     {
@@ -63,18 +80,36 @@
         "month": 9,
         "day": 7,
         "circa": false,
-        "text": "7 september 1995"
+        "text": "den 7 september 1995"
       },
-      "description": "Avtäcktes i samband med stadens 375-årsjubileum.",
+      "description": "Vid stadens 375-årsjubileum avtäcktes ett minnesmärke strax norr om ämbetshuset där stadens gamla begravningsplats låg.",
       "people": [],
       "places": [
-        "gamla begravningsplatsen"
+        "Gamla begravningsplatsen",
+        "Ämbetshuset"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gamla begravningsplatsen"
+      ],
+      "year": 2002
+    },
+    {
+      "image": 2,
+      "places": [
+        "Gamla begravningsplatsen"
+      ]
+    }
+  ],
   "contentHash": "3d4d5892dc7f75e9c70e6843ec40ff842313ab34def9426e78607526f2c68110",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T06:57:56.530Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:43:29.523Z"
 }

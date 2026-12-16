@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/frilund_nvsfv.html",
-  "title": "Minnesruna över M. V. Frilund 1922",
-  "summary": "Minnesruna i Svenska Folkskolans vänners kalender om banmästaren Matts Vilhelm Frilund, född i Nykarleby, som som pojke var roddpojke åt Z. Topelius. Han var en av grundarna av Kervo frivilliga brandkår och avled i Kervo 1922.",
+  "title": "Minnesruna över M. V. Frilund (1922)",
+  "summary": "Banmästaren Matts Vilhelm Frilund, född i Nykarleby 1865, dog i Kervo 1922. Som pojke var han roddare och sällskap åt Topelius på metturerna, och skalden hjälpte honom sedan till byggmästarutbildning i Helsingfors.",
   "topics": [
-    "minnesruna",
-    "Topelius",
     "järnväg",
-    "föreningsliv"
+    "minnesruna",
+    "topelius",
+    "byggmästare",
+    "skola"
   ],
   "people": [
     {
@@ -20,16 +21,16 @@
         "banmästare",
         "byggmästare",
         "banförman"
-      ],
-      "description": "Född i Nykarleby 31 maj 1865. Bosatt i Kervo. Grundare av Kervo frivilliga brandkår."
+      ]
     },
     {
       "name": "Z. Topelius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Topelius"
+      ],
       "roles": [
         "skald"
-      ],
-      "description": "Frilunds barndomsvän, som tog honom under sina vingar och såg till att han fick gå i Industriskolan i Helsingfors."
+      ]
     }
   ],
   "places": [
@@ -37,7 +38,6 @@
       "name": "Nykarleby",
       "kind": "district",
       "alternateNames": [],
-      "description": "Frilunds barndomshem, där han träffade Topelius.",
       "geo": {
         "lat": 63.5217598,
         "lng": 22.5303558,
@@ -50,14 +50,15 @@
   ],
   "events": [
     {
-      "title": "Föds i Nykarleby",
+      "title": "M. V. Frilund föds",
       "date": {
         "year": 1865,
         "month": 5,
         "day": 31,
         "circa": false,
-        "text": "31 maj 1865"
+        "text": "den 31 maj 1865"
       },
+      "description": "Matts Vilhelm Frilund föddes i Nykarleby.",
       "people": [
         "Matts Vilhelm Frilund"
       ],
@@ -66,34 +67,58 @@
       ]
     },
     {
-      "title": "Dimitterad från Industriskolan i Helsingfors",
+      "title": "Dimission från Industriskolan",
       "date": {
         "year": 1886,
-        "circa": false
+        "circa": false,
+        "text": "1886"
       },
+      "description": "Matts Vilhelm Frilund, som genom Topelius hjälp kommit till Industriskolans byggmästaravdelning i Helsingfors, fick sitt dimissionsbetyg.",
       "people": [
-        "Matts Vilhelm Frilund"
+        "Matts Vilhelm Frilund",
+        "Z. Topelius"
       ],
       "places": []
     },
     {
-      "title": "Avlider i sitt hem i Kervo",
+      "title": "M. V. Frilund dör",
       "date": {
         "year": 1922,
         "month": 6,
         "day": 7,
         "circa": false,
-        "text": "7 juni 1922"
+        "text": "den 7 juni 1922"
       },
+      "description": "Banmästaren Matts Vilhelm Frilund från Nykarleby dog i sitt hem i Kervo, 57 år gammal.",
       "people": [
         "Matts Vilhelm Frilund"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En vetgirig pojke i Nykarleby ror båten åt den gamle skalden Topelius på hans metturer och slutar aldrig fråga. Skalden blir hans faderlige vän och skickar honom vidare till byggmästarskolan i Helsingfors.",
+    "reason": "En varm vänskap mellan en pojke och en berömd skald, med tydliga scener på vattnet.",
+    "characters": [
+      "Matts Vilhelm Frilund",
+      "Z. Topelius"
+    ],
+    "places": [
+      "Nykarleby"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Matts Vilhelm Frilund",
+      "place": "Nykarleby",
+      "relation": "born"
+    }
+  ],
+  "images": [],
   "contentHash": "b3ff3e942288510864778200717c265e79fa8295ee902f3dc425cb6349f71952",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

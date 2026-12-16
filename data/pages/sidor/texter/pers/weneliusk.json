@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/weneliusk.htm",
   "title": "Karl Wenelius 1928–2014",
-  "summary": "Kort personpresentation av Karl Wenelius, född i Nykarleby, diplomekonom och mångårig sommargäst i familjevillan vid Andrasjön.",
+  "summary": "Kort presentation av Karl Wenelius (1928–2014), född i Nykarleby och son till Sigurd Wenelius, ekonom hos Jouper och sedan Schauman. Han tillbringade tre månader varje år i familjevillan vid Andrasjön och skrev om lokalhistoria för Nykarlebyvyer.",
   "topics": [
-    "personpresentation",
-    "Andrasjön"
+    "lokalhistoria",
+    "industri",
+    "sommarvilla"
   ],
   "people": [
     {
@@ -19,24 +20,52 @@
     {
       "name": "Sigurd Wenelius",
       "alternateNames": [],
+      "roles": [],
+      "description": "Karls far."
+    },
+    {
+      "name": "Petter Jacob Falck",
+      "alternateNames": [],
       "roles": [
-        "far"
-      ]
+        "tullförvaltare"
+      ],
+      "description": "Ämne för en av Karls artiklar."
     }
   ],
   "places": [
     {
-      "name": "Wenelius villa",
+      "name": "Jouper",
       "kind": "building",
       "alternateNames": [
-        "familjevillan vid Andrasjön"
+        "Oy Jouper Ab",
+        "Joupers"
       ],
-      "description": "Familjevilla vid Andrasjön."
+      "geo": {
+        "lat": 63.51762782406637,
+        "lng": 22.522706368305755,
+        "match": "name",
+        "gazetteerName": "jouperfabriken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Wenelius villa",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Familjevillan vid Andrasjön.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ]
     },
     {
       "name": "Andrasjön",
       "kind": "waterbody",
-      "alternateNames": [],
+      "alternateNames": [
+        "Andra sjön"
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -47,10 +76,43 @@
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Anställd hos Jouper",
+      "date": {
+        "year": 1951,
+        "endYear": 1960,
+        "circa": false,
+        "text": "1951–1960"
+      },
+      "description": "Karl Wenelius arbetade hos Oy Jouper Ab i Nykarleby.",
+      "people": [
+        "Karl Wenelius"
+      ],
+      "places": [
+        "Jouper"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Karl Wenelius",
+      "place": "Jouper",
+      "relation": "worked",
+      "startYear": 1951,
+      "endYear": 1960
+    },
+    {
+      "person": "Karl Wenelius",
+      "place": "Wenelius villa",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "df800258e51331d58cc65cd84e12358fa7ac4284bacc5b12204d80e905515eeb",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

@@ -1,21 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/segerstams_sfv.html",
-  "title": "Minnesruna över Selim Segerstam i Folkskolans vänners kalender (1964)",
-  "summary": "Minnesruna över sångläraren och tonsättaren Selim Segerstam, som utvecklade sina musikaliska anlag vid Nykarleby seminarium och gav ut Vår sångbok.",
+  "title": "Minnesruna över Selim Segerstam (1964)",
+  "summary": "Minnesruna över tonsättaren och sångläraren Selim Segerstam från Soklot, född 1904 och död 1963. Han gick Nykarleby seminarium, där hans musikintresse tog fart, och blev känd för sina körsånger och för »Vår sångbok«.",
   "topics": [
-    "minnesruna",
     "musik",
-    "kompositör",
-    "sångbok"
+    "tonsättare",
+    "sånglärare",
+    "seminariet",
+    "minnesruna"
   ],
   "people": [
     {
       "name": "Selim Segerstam",
       "alternateNames": [],
+      "birthYear": 1904,
+      "deathYear": 1963,
       "roles": [
         "sånglärare",
-        "kompositör"
-      ]
+        "tonsättare",
+        "folkskollärare",
+        "körledare"
+      ],
+      "description": "Föddes i Soklot, dimitterades från Nykarleby seminarium 1926 och gav ut »Vår sångbok«."
     },
     {
       "name": "Gunnar Vikström",
@@ -23,21 +29,41 @@
       "roles": [
         "lektor"
       ],
-      "description": "Vägledde Segerstam vid seminariet."
+      "description": "Hans lärare i musik vid Nykarleby seminarium."
     },
     {
       "name": "Erik Furuhjelm",
       "alternateNames": [],
       "roles": [],
-      "description": "Segerstams kompositionslärare."
+      "description": "Lärde honom komposition."
     }
   ],
   "places": [
     {
+      "name": "Soklot",
+      "kind": "village",
+      "alternateNames": [
+        "Socklot"
+      ],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "soklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby folkskoleseminarium"
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
@@ -51,12 +77,60 @@
   ],
   "events": [
     {
-      "title": "Selim Segerstam avlider plötsligt",
+      "title": "Selim Segerstam föds",
+      "date": {
+        "year": 1904,
+        "month": 3,
+        "day": 4,
+        "circa": false,
+        "text": "den 4 mars 1904"
+      },
+      "description": "Tonsättaren Selim Segerstam föddes i Soklot i Nykarleby landskommun.",
+      "people": [
+        "Selim Segerstam"
+      ],
+      "places": [
+        "Soklot"
+      ]
+    },
+    {
+      "title": "Dimission från seminariet",
+      "date": {
+        "year": 1926,
+        "circa": false,
+        "text": "1926"
+      },
+      "description": "Selim Segerstam dimitterades från Nykarleby seminarium och var sedan ett år t.f. musiklektor där.",
+      "people": [
+        "Selim Segerstam"
+      ],
+      "places": [
+        "Nykarleby seminarium"
+      ]
+    },
+    {
+      "title": "Sånglärare i Helsingfors",
+      "date": {
+        "year": 1947,
+        "circa": false,
+        "text": "Från 1947"
+      },
+      "description": "Selim Segerstam blev sånglärare vid Helsingfors svenska folkskolor.",
+      "people": [
+        "Selim Segerstam"
+      ],
+      "places": []
+    },
+    {
+      "title": "Selim Segerstam dör",
       "date": {
         "year": 1963,
         "month": 10,
-        "circa": false
+        "day": 2,
+        "circa": false,
+        "text": "den 2 oktober 1963"
       },
+      "description": "Selim Segerstam dog plötsligt i Helsingfors.",
       "people": [
         "Selim Segerstam"
       ],
@@ -64,8 +138,29 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Selim Segerstam",
+      "place": "Soklot",
+      "relation": "born",
+      "startYear": 1904,
+      "endYear": 1904
+    },
+    {
+      "person": "Selim Segerstam",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Gunnar Vikström",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "ded62559e8af1c29dcd42114f62dc71d7e13dc398db37e4a9a4d895d42de7f3a",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:22:55.374Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

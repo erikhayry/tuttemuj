@@ -1,32 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_D/NNDS011S.HTM",
   "title": "Direktorsbostaden",
-  "summary": "Seminariets direktorsbostad, färdigställd 1882. Det är det enda kortet i samlingen som visar den, och nedre våningen var internat för eleverna.",
+  "summary": "Det enda vykortet i samlingen av seminariets direktorsbostad, färdig 1882, sett från sydost. Uppe fanns direktorns bostad och kansliet, nere ett internat för eleverna, kallade burkarna.",
   "topics": [
+    "vykort",
     "seminariet",
-    "direktorsbostad",
     "internat"
   ],
   "people": [],
   "places": [
     {
-      "name": "Seminariet",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Direktorsbostaden",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Färdigställd 1882.",
+      "alternateNames": [
+        "Seminariets direktorsbostad"
+      ],
+      "uses": [
+        {
+          "use": "direktorsbostad",
+          "startYear": 1882
+        },
+        {
+          "use": "kansli",
+          "startYear": 1882
+        },
+        {
+          "use": "internat",
+          "startYear": 1882
+        }
+      ],
       "geo": {
         "lat": 63.526066698514065,
         "lng": 22.52407032468966,
@@ -35,17 +37,35 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Direktorsbostaden färdigställs",
+      "title": "Direktorsbostaden färdig",
       "date": {
         "year": 1882,
         "circa": false,
-        "text": "1882"
+        "text": "färdigställd 1882"
       },
-      "description": "Seminariets direktorsbostad blir färdig.",
+      "description": "Seminariets direktorsbostad i Nykarleby stod färdig, med bostad och kansli uppe och elevinternat nere.",
       "people": [],
       "places": [
         "Direktorsbostaden"
@@ -53,8 +73,18 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Direktorsbostaden"
+      ]
+    }
+  ],
   "contentHash": "e85c0782eb1d16231574e7da9762541b583346d249fca50737c2f5bdc7bd7cbd",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

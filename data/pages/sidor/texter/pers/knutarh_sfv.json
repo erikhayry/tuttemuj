@@ -1,14 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/knutarh_sfv.html",
   "title": "Minnesruna över Heimer Knutar i Svenska Folkskolans vänners kalender (1960)",
-  "summary": "Minnesruna över Heimer Knutar, folkskollärare från Terjärv och föreståndare för Kovjoki folkskola, som avled endast 52 år gammal. Han hade många kommunala uppdrag, ledde Nykarleby Andelskassa och deltog i vinterkriget och fortsättningskriget som fältväbel.",
+  "summary": "Minnesruna över Heimer Knutar, föreståndare för Kovjoki folkskola, som dog i sitt hem i Kovjoki 1959, bara 52 år gammal. Han ledde Kovjoki blandade sångkör och Nykarleby Andelskassa, som under honom öppnade eget kontor i staden 1959.",
   "topics": [
-    "minnesruna",
     "lärare",
-    "Kovjoki",
-    "Terjärv",
+    "minnesruna",
     "andelskassa",
-    "krigsdeltagare"
+    "nykterhet",
+    "körsång"
   ],
   "people": [
     {
@@ -20,33 +19,28 @@
       "deathYear": 1959,
       "roles": [
         "folkskollärare",
-        "föreståndare för Kovjoki folkskola",
+        "skolföreståndare",
         "föreståndare för Nykarleby Andelskassa",
-        "ordförande i hälsovårdsnämnden",
+        "körledare",
         "fältväbel"
-      ]
+      ],
+      "description": "Född i Kolam by i Terjärv."
     },
     {
-      "name": "T. G.",
+      "name": "Ture Granqvist",
       "alternateNames": [
-        "Ture Granqvist"
+        "T. G."
       ],
       "roles": [],
-      "description": "Skrev minnesrunan; namnet Ture Granqvist anges med frågetecken på sidan."
+      "description": "Troligen skribenten."
     },
     {
       "name": "Carl-Johan Eriksson",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll materialet."
+      "roles": []
     }
   ],
   "places": [
-    {
-      "name": "Kovjoki folkskola",
-      "kind": "building",
-      "alternateNames": []
-    },
     {
       "name": "Kovjoki",
       "kind": "village",
@@ -61,31 +55,36 @@
       }
     },
     {
-      "name": "Terjärv",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Kolam",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "By i Terjärv där Knutar föddes."
-    },
-    {
-      "name": "Småbönders skola",
+      "name": "Kovjoki folkskola",
       "kind": "building",
       "alternateNames": [],
-      "description": "I Terjärv."
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
       "name": "Nykarleby Andelskassa",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Öppnade eget kontor i Nykarleby stad 1959.",
+      "uses": [
+        {
+          "use": "bank",
+          "startYear": 1959
+        }
+      ]
     },
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -94,37 +93,16 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Nykarleby landskommun",
-      "kind": "district",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Heimer Knutar föddes i Kolam by",
-      "date": {
-        "year": 1907,
-        "month": 9,
-        "day": 30,
-        "circa": false,
-        "text": "den 30 september 1907"
-      },
-      "people": [
-        "Heimer Knutar"
-      ],
-      "places": [
-        "Kolam"
-      ]
-    },
-    {
-      "title": "Knutar dimitterades från Nykarleby seminarium",
+      "title": "Knutar dimitteras",
       "date": {
         "year": 1931,
-        "circa": false,
-        "text": "år 1931"
+        "circa": false
       },
+      "description": "Heimer Knutar dimitterades från Nykarleby seminarium.",
       "people": [
         "Heimer Knutar"
       ],
@@ -133,50 +111,12 @@
       ]
     },
     {
-      "title": "Knutar blev lärare vid kyrkbyns folkskola i Terjärv",
-      "date": {
-        "year": 1934,
-        "circa": false,
-        "text": "år 1934"
-      },
-      "people": [
-        "Heimer Knutar"
-      ],
-      "places": [
-        "Terjärv"
-      ]
-    },
-    {
-      "title": "Knutar deltog i vinterkriget",
-      "date": {
-        "year": 1939,
-        "circa": false,
-        "text": "1939—1940"
-      },
-      "people": [
-        "Heimer Knutar"
-      ],
-      "places": []
-    },
-    {
-      "title": "Knutar deltog i fortsättningskriget",
-      "date": {
-        "year": 1941,
-        "circa": false,
-        "text": "1941—1944"
-      },
-      "people": [
-        "Heimer Knutar"
-      ],
-      "places": []
-    },
-    {
-      "title": "Knutar blev lärare vid Kovjoki folkskola",
+      "title": "Lärare i Kovjoki",
       "date": {
         "year": 1946,
-        "circa": false,
-        "text": "1946"
+        "circa": false
       },
+      "description": "Heimer Knutar blev lärare vid Kovjoki folkskola i Nykarleby landskommun.",
       "people": [
         "Heimer Knutar"
       ],
@@ -185,12 +125,12 @@
       ]
     },
     {
-      "title": "Nykarleby Andelskassa öppnade eget kontor i Nykarleby stad",
+      "title": "Andelskassan öppnar kontor i staden",
       "date": {
         "year": 1959,
-        "circa": false,
-        "text": "under år 1959"
+        "circa": false
       },
+      "description": "Nykarleby Andelskassa öppnade eget kontor i Nykarleby stad under Heimer Knutars ledning.",
       "people": [
         "Heimer Knutar"
       ],
@@ -199,14 +139,14 @@
       ]
     },
     {
-      "title": "Heimer Knutar avled i sitt hem i Kovjoki",
+      "title": "Heimer Knutar dör",
       "date": {
         "year": 1959,
         "month": 11,
         "day": 23,
-        "circa": false,
-        "text": "den 23 november 1959"
+        "circa": false
       },
+      "description": "Skolföreståndaren Heimer Knutar dog i sitt hem i Kovjoki.",
       "people": [
         "Heimer Knutar"
       ],
@@ -216,8 +156,35 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Heimer Knutar",
+      "place": "Kovjoki folkskola",
+      "relation": "worked",
+      "startYear": 1946
+    },
+    {
+      "person": "Heimer Knutar",
+      "place": "Nykarleby Andelskassa",
+      "relation": "ran"
+    },
+    {
+      "person": "Heimer Knutar",
+      "place": "Kovjoki",
+      "relation": "lived"
+    },
+    {
+      "person": "Heimer Knutar",
+      "place": "Kovjoki",
+      "relation": "died",
+      "startYear": 1959,
+      "endYear": 1959
+    }
+  ],
+  "images": [],
   "contentHash": "9c453661188a86315e86a9bcb11da3fc2e185866dccdb24259998cab1d6102d5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:34:15.959Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:27:45.593Z"
 }

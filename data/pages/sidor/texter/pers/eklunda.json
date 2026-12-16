@@ -1,42 +1,102 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/eklunda.html",
-  "title": "Alfons Eklund – dödsnotis 1939",
-  "summary": "Kort dödsnotis om möbelhandlanden Alfons Eklund från Nykarleby, som bedrev en möbel- och tapetserarverksamhet i staden. Han avled 1939 vid 60 års ålder.",
+  "title": "Alfons Eklund död i Österbottniska Posten 1939",
+  "summary": "Kort dödsnotis från 1939 om möbelhandlanden Alfons Eklund, en född nykarlebybo som i årtionden drev möbel- och tapetseraraffär i staden. Han var med i Nykarleby marinskyddskår och ägde huset som senare blev Arken.",
   "topics": [
-    "dödsfall",
     "handel",
-    "1930-tal"
+    "möbler",
+    "dödsruna"
   ],
   "people": [
     {
       "name": "Alfons Eklund",
       "alternateNames": [],
-      "deathYear": 1939,
       "roles": [
-        "möbelhandlare",
+        "möbelhandlande",
         "tapetserare"
-      ],
-      "description": "Föddes i Nykarleby. Intresserad skyddskårsman i Nykarleby marinskyddskår."
+      ]
+    },
+    {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": []
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Alfons Eklunds möbelaffär",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Möbel- och tapetseraraffär i Nykarleby.",
+      "uses": [
+        {
+          "use": "möbelaffär"
+        },
+        {
+          "use": "tapetserare"
+        }
+      ]
+    },
+    {
+      "name": "Arken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fastighet som Alfons Eklund ägde."
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Avlider i hjärtslag",
+      "title": "Alfons Eklund dör",
       "date": {
         "year": 1939,
+        "month": 1,
         "circa": false,
-        "text": "natten till lördagen, notis 27 januari 1939"
+        "text": "Natten till lördagen (Österbottniska Posten, 27 januari 1939)"
       },
+      "description": "Möbelhandlanden Alfons Eklund dog av hjärtslag i Nykarleby, 60 år gammal.",
       "people": [
         "Alfons Eklund"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Alfons Eklund",
+      "place": "Alfons Eklunds möbelaffär",
+      "relation": "ran"
+    },
+    {
+      "person": "Alfons Eklund",
+      "place": "Arken",
+      "relation": "owned"
+    },
+    {
+      "person": "Alfons Eklund",
+      "place": "Nykarleby",
+      "relation": "died"
+    }
+  ],
+  "images": [],
   "contentHash": "7707df910c153a987b8b8f4ae2c87d40c33d1603a5c17f91f7c2baaf718b19de",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

@@ -1,22 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/nordkvista_sfv.html",
   "title": "Minnesruna över Anna Nordkvist i Svenska Folkskolans vänners kalender (1966)",
-  "summary": "Minnesord över barnhemsföreståndarinnan Anna Nordkvist, som grundade \"Tant Annas barnhem\" i Nykarleby och tog hand om närmare 400 barn. Barnhemmet Sparvboet flyttade in i en ny fastighet 1963.",
+  "summary": "Anna Nordkvist grundade ”Tant Annas barnhem” i Nykarleby, som tog hand om närmare 400 barn. Minnesrunan från 1966 berättar hur hon började med tolv fattiga barn och 25 mark, och hur barnhemmet Sparvboet 1963 fick ett nytt hus.",
   "topics": [
-    "barnhem",
     "minnesruna",
-    "socialt arbete",
-    "Svenska Folkskolans vänner"
+    "barnhem",
+    "välgörenhet"
   ],
   "people": [
     {
       "name": "Anna Nordkvist",
-      "alternateNames": [],
+      "alternateNames": [
+        "Tant Anna"
+      ],
       "birthYear": 1878,
       "deathYear": 1966,
       "roles": [
-        "barnhemsföreståndare"
-      ]
+        "barnhemsföreståndarinna"
+      ],
+      "description": "Född i Oravais, grundade barnhemmet i Nykarleby och belönades med förtjänsttecknet av Finlands Vita Ros."
     }
   ],
   "places": [
@@ -24,31 +26,49 @@
       "name": "Sparvboet",
       "kind": "building",
       "alternateNames": [
-        "Tant Annas barnhem"
+        "Tant Annas barnhem",
+        "barnhemmet"
       ],
-      "description": "Barnhem i Nykarleby; flyttade in i en ny fastighet 1963."
+      "description": "Barnhem i Nykarleby grundat av Anna Nordkvist; flyttade 1963 till en ny fastighet.",
+      "uses": [
+        {
+          "use": "barnhem"
+        }
+      ]
+    },
+    {
+      "name": "Oravais",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Anna Nordkvists födelseort."
     }
   ],
   "events": [
     {
-      "title": "Anna Nordkvist föds i Oravais",
+      "title": "Anna Nordkvist föds",
       "date": {
         "year": 1878,
         "month": 1,
         "day": 5,
-        "circa": false
+        "circa": false,
+        "text": "den 5 januari 1878"
       },
+      "description": "Anna Nordkvist, sedermera barnhemsföreståndarinna i Nykarleby, föddes i Oravais.",
       "people": [
         "Anna Nordkvist"
       ],
-      "places": []
+      "places": [
+        "Oravais"
+      ]
     },
     {
-      "title": "Barnhemmet Sparvboet flyttar in i en ny fastighet",
+      "title": "Sparvboet flyttar till ny fastighet",
       "date": {
         "year": 1963,
-        "circa": false
+        "circa": false,
+        "text": "År 1963"
       },
+      "description": "Barnhemmet Sparvboet i Nykarleby flyttade in i en ny, ändamålsenlig fastighet.",
       "people": [
         "Anna Nordkvist"
       ],
@@ -57,13 +77,15 @@
       ]
     },
     {
-      "title": "Anna Nordkvist avlider i Nykarleby",
+      "title": "Anna Nordkvist dör",
       "date": {
         "year": 1966,
         "month": 3,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "Den 13 mars 1966"
       },
+      "description": "Barnhemsföreståndarinnan Anna Nordkvist dog i Nykarleby 87 år gammal.",
       "people": [
         "Anna Nordkvist"
       ],
@@ -72,8 +94,8 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Med bara 25 mark i kassan tar Anna Nordkvist emot tolv fattiga, trasklädda barn i sitt nya barnhem och lyckas med hjälp av vänliga medmänniskor bygga upp \"Tant Annas barnhem\".",
-    "reason": "En envis kvinnas kamp mot fattigdom med tydlig början och ett stort mål.",
+    "pitch": "Med 25 mark i kassan och tolv trasiga, fattiga barn startar Anna Nordkvist ett barnhem i Nykarleby som med tiden ger närmare 400 barn ett hem.",
+    "reason": "En tydlig berättelse om att börja från ingenting och lyckas genom envishet och omsorg.",
     "characters": [
       "Anna Nordkvist"
     ],
@@ -81,8 +103,22 @@
       "Sparvboet"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Anna Nordkvist",
+      "place": "Oravais",
+      "relation": "born"
+    },
+    {
+      "person": "Anna Nordkvist",
+      "place": "Sparvboet",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "a37b0b80061060565c71e61fa141a0ec5905024f9003e84218032e9b7af6066e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T11:53:44.898Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T10:44:52.084Z"
 }

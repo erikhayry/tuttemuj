@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/tanskanen_i.html",
   "title": "Diakonissan Ida Tanskanen",
-  "summary": "Tidningsklipp om diakonissan Ida Tanskanen, som tjänade Nykarleby församling i över tjugo år, fick pension och hölls ett avskedssamkväm 1938.",
+  "summary": "Om diakonissan Ida Tanskanen, som i över 20 år besökte sjuka och fattiga i Nykarleby stads- och landsförsamling. År 1922 gjorde hon över 2 000 sjukbesök. Hon gick i pension 1938 och avtackades i stadens bönehus innan hon lämnade orten.",
   "topics": [
     "diakoni",
+    "sjukvård",
     "församling",
-    "1930-talet"
+    "fattigvård"
   ],
   "people": [
     {
@@ -17,50 +18,128 @@
       ]
     },
     {
+      "name": "Runar Still",
+      "alternateNames": [
+        "pastor Still"
+      ],
+      "roles": [
+        "pastor"
+      ]
+    },
+    {
+      "name": "Hedman",
+      "alternateNames": [],
+      "roles": [
+        "pastor"
+      ]
+    },
+    {
+      "name": "Nyström",
+      "alternateNames": [],
+      "roles": [
+        "pastor"
+      ]
+    },
+    {
       "name": "Maja Krokfors",
       "alternateNames": [],
       "roles": [
         "diakonissa"
-      ]
+      ],
+      "description": "Efterträdde Ida Tanskanen."
     }
   ],
   "places": [
     {
-      "name": "stadens bönehus",
+      "name": "Bönehuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Avskedssamkvämet för diakonissan hölls här."
+      "description": "Stadens bönehus.",
+      "uses": [
+        {
+          "use": "bönehus"
+        }
+      ]
+    },
+    {
+      "name": "Kristliga folkhögskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Kristliga Folkhögskolan"
+      ],
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5275083,
+        "lng": 22.5269437,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan i nykarleby",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Krigargraven",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "På församlingens gravgård."
     }
   ],
   "events": [
     {
-      "title": "Kyrkofullmäktige beviljade Tanskanen pension",
+      "title": "Rekordår för diakonissan",
       "date": {
-        "year": 1938,
-        "circa": false
+        "year": 1922,
+        "circa": false,
+        "text": "år 1922"
       },
+      "description": "Diakonissan Ida Tanskanen gjorde 2 125 sjukbesök hos 188 sjuka i Nykarleby.",
       "people": [
         "Ida Tanskanen"
       ],
       "places": []
     },
     {
-      "title": "Avskedssamkväm för Ida Tanskanen",
+      "title": "Pension beviljas",
       "date": {
         "year": 1938,
-        "circa": false
+        "circa": false,
+        "text": "28.01.1938"
       },
+      "description": "Kyrkofullmäktige i Nykarleby beviljade diakonissan Ida Tanskanen pension efter 25 års tjänst.",
       "people": [
         "Ida Tanskanen"
       ],
+      "places": []
+    },
+    {
+      "title": "Avskedssamkväm i bönehuset",
+      "date": {
+        "year": 1938,
+        "circa": false,
+        "text": "09.09.1938"
+      },
+      "description": "Församlingen tog farväl av diakonissan Ida Tanskanen i stadens bönehus med gåvor och sång.",
+      "people": [
+        "Ida Tanskanen",
+        "Runar Still",
+        "Hedman",
+        "Nyström"
+      ],
       "places": [
-        "stadens bönehus"
+        "Bönehuset"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "7aa0383a028679ca4f52e269299fecb13ea34e3d14d40f273795c8598a4331ee",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T11:00:36.994Z"
 }

@@ -1,29 +1,110 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/QSL/QSL_A/OH6NX-P.HTM",
   "title": "William Knuts OH6NX-P, QSL-kort",
-  "summary": "QSL-kort från 1974 för William Knuts, en av grundarna av Nykarleby radioklubb. Sidan berättar om hans karriär i kraftverk och radio.",
+  "summary": "QSL-kort från 1974 av William Knuts, eldsjälen bakom radioamatörerna i Nykarleby och en av grundarna av radioklubben som träffades i Brostugan. Han var självlärd, ledde kraftverk och skötte biografen i Hirvlax, och dog 1990.",
   "topics": [
-    "qsl",
+    "qsl-kort",
     "radioamatörer",
     "kraftverk",
-    "radioklubb"
+    "biograf"
   ],
   "people": [
     {
       "name": "William Knuts",
-      "alternateNames": [
-        "William Knuts OH6NW"
+      "alternateNames": [],
+      "deathYear": 1990,
+      "roles": [
+        "radioamatör",
+        "kraftverkschef",
+        "förman"
       ],
+      "description": "Anropssignaler OH6NW, OH6NX och SM2ADX; en av grundarna av Nykarleby radioklubb."
+    },
+    {
+      "name": "Häkkinen",
+      "alternateNames": [],
+      "roles": [
+        "sekreterare"
+      ],
+      "description": "Övervakade radioamatörproven."
+    },
+    {
+      "name": "Bror Eng",
+      "alternateNames": [],
+      "roles": [
+        "radioamatör"
+      ]
+    },
+    {
+      "name": "Bjarne Knuts",
+      "alternateNames": [],
+      "roles": [
+        "radioamatör"
+      ],
+      "description": "Son till William, anropssignal SM2FGO i Kiruna."
+    },
+    {
+      "name": "Alf Renvall",
+      "alternateNames": [],
       "roles": [],
-      "description": "Radioamatör, en av grundarna av Nykarleby radioklubb. Blev silent key 1990."
+      "description": "Dotterson till William Knuts."
+    },
+    {
+      "name": "Alf Blomqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll kortet."
+    },
+    {
+      "name": "Arne Nylund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om William Knuts."
+    },
+    {
+      "name": "Vilhelm Nyby",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har intervjuat William Knuts."
     }
   ],
   "places": [
     {
+      "name": "Kiitola kraftverk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I Jeppo.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ]
+    },
+    {
+      "name": "Biografen i Hirvlax",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I Munsala.",
+      "uses": [
+        {
+          "use": "biograf"
+        }
+      ]
+    },
+    {
+      "name": "Hirvlax",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Nykarleby radioklubb hade möte här varje vecka.",
+      "uses": [
+        {
+          "use": "klubblokal"
+        }
+      ],
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -36,24 +117,76 @@
   ],
   "events": [
     {
-      "title": "QSL-kort daterat",
+      "title": "Första radioamatörlicensen",
+      "date": {
+        "year": 1951,
+        "circa": true,
+        "text": "ca 1951"
+      },
+      "description": "William Knuts tog sin första radioamatörlicens efter prov i Helsingfors.",
+      "people": [
+        "William Knuts",
+        "Häkkinen"
+      ],
+      "places": []
+    },
+    {
+      "title": "QSL-kortet dateras",
       "date": {
         "year": 1974,
         "month": 7,
         "day": 27,
         "circa": false,
-        "text": "27 juli 1974"
+        "text": "1974-07-27"
       },
-      "description": "QSL-kortet för OH6NX-P är daterat.",
+      "description": "William Knuts daterade sitt QSL-kort med anropssignalen OH6NX.",
+      "people": [
+        "William Knuts"
+      ],
+      "places": []
+    },
+    {
+      "title": "William Knuts dör",
+      "date": {
+        "year": 1990,
+        "circa": false,
+        "text": "1990"
+      },
+      "description": "Radioamatören William Knuts dog 92 år gammal efter att ha återvänt till Nykarleby.",
       "people": [
         "William Knuts"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Efter kriget reser William Knuts till Salo och köper ryska krigsbytesradioapparater åt Nykarlebys radioamatörer, som sedan samlas varje vecka i Brostugan och når ut över världen.",
+    "reason": "En självlärd eldsjäl som bygger upp en gemenskap kring radio ger en varm och visuell berättelse.",
+    "characters": [
+      "William Knuts",
+      "Bror Eng"
+    ],
+    "places": [
+      "Brostugan"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "William Knuts",
+      "place": "Kiitola kraftverk",
+      "relation": "worked"
+    },
+    {
+      "person": "William Knuts",
+      "place": "Biografen i Hirvlax",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "67d33ac565e2ef8414bbd8b344a6ffe8df3d4b7d3a487d9aec838b32286ac98a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:10:02.982Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T08:16:20.029Z"
 }

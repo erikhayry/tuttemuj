@@ -1,37 +1,120 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/bircke.htm",
-  "title": "Erik Birck – minnen",
-  "summary": "Minnen av historikern Erik Birck som lärare i Brännkyrka gymnasium, med en anekdot om en luciasång i svinottan. Sidan presenterar också hans forskning.",
+  "title": "Erik Birck 1912–1985",
+  "summary": "Erik Birck, som skrev Nykarleby stads historia, var född i Jakobstad men hade sina rötter i Nykarleby. En före detta elev minns hur klassen lussade för honom med spetsat kaffe – och hur Birck tog det med torr humor.",
   "topics": [
     "historia",
-    "skola",
+    "stadshistoria",
+    "lärare",
     "minnen"
   ],
   "people": [
     {
       "name": "Erik Birck",
       "alternateNames": [],
-      "birthYear": 1912,
       "roles": [
         "historiker",
-        "lärare"
-      ],
-      "description": "Författare till Nykarleby stads historia. Son till J. L. Birck."
+        "docent i historia",
+        "lektor",
+        "författare"
+      ]
+    },
+    {
+      "name": "Tommy Hedenström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Före detta elev till Erik Birck vid Brännkyrka gymnasium."
+    },
+    {
+      "name": "J. L. Birck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Erik Bircks far."
     }
   ],
-  "places": [],
-  "events": [],
+  "places": [
+    {
+      "name": "Jakobstad",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brännkyrka gymnasium",
+      "kind": "building",
+      "alternateNames": []
+    }
+  ],
+  "events": [
+    {
+      "title": "Docent i Helsingfors",
+      "date": {
+        "year": 1949,
+        "circa": false,
+        "text": "1949"
+      },
+      "description": "Erik Birck blev docent i historia vid Helsingfors universitet.",
+      "people": [
+        "Erik Birck"
+      ],
+      "places": []
+    },
+    {
+      "title": "Nykarleby stads historia del II",
+      "date": {
+        "year": 1980,
+        "circa": false,
+        "text": "1980"
+      },
+      "description": "Andra delen av Erik Bircks Nykarleby stads historia gavs ut.",
+      "people": [
+        "Erik Birck"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    }
+  ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "En klass väcker sin historielärare med luciasång i svinottan och bjuds in på kaffe. Eleverna hade spetsat kaffet med brännvin, men hustrun fick bara vanligt kaffe ur den andra termosen.",
-    "reason": "En komisk och levande scen med lärare i pyjamas, men kort och utan någon egentlig konflikt.",
+    "potential": "high",
+    "pitch": "En klass gymnasister dyker upp i gryningen för att lussa hos sin stränga historielärare Erik Birck. Han öppnar i pyjamas, lägger sig igen bredvid hustrun och dricker kaffet som pojkarna i hemlighet spetsat – och konstaterar lugnt att det smakar gott.",
+    "reason": "En tydlig scen med kontrast mellan den torre läraren och elevernas bus, och en slutreplik med glimten i ögat.",
     "characters": [
-      "Erik Birck"
+      "Erik Birck",
+      "Tommy Hedenström"
     ],
-    "places": []
+    "places": [
+      "Brännkyrka gymnasium"
+    ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Erik Birck",
+      "place": "Jakobstad",
+      "relation": "born"
+    },
+    {
+      "person": "Erik Birck",
+      "place": "Brännkyrka gymnasium",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "1b9d11258d2c673a619fdbd7122b4bda3600c3f34d7ec7329193983575ef32a7",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T19:04:21.451Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

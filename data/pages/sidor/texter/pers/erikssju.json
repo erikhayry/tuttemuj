@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/erikssju.htm",
-  "title": "Jakob och Erik Eriksson 1689–1761",
-  "summary": "Utdrag ur Uppslagsverket Finland om bröderna Jakob och Erik Eriksson från Kelviå, sekteristledare som förvisades och senare grundade ett samfund på Värmdö. Sidan har ingen egen koppling till Nykarleby utöver en länk.",
+  "title": "Jakob Eriksson 1689–1737 och Erik Eriksson 1695–1761 i Uppslagsverket Finland",
+  "summary": "Uppslagsartikel om bröderna Jakob och Erik Eriksson från Kelviå, som grundade en pietistisk sekt och landsförvisades 1735. Erik återvände 1745 och ledde \"skevikarna\" på Skevik gård på Värmdö.",
   "topics": [
     "religion",
+    "pietism",
     "sekter",
-    "uppslagsverk"
+    "1700-talet"
   ],
   "people": [
     {
@@ -15,8 +16,7 @@
       "deathYear": 1737,
       "roles": [
         "sekterist"
-      ],
-      "description": "Född i Kelviå. Avled i Tyskland."
+      ]
     },
     {
       "name": "Erik Eriksson",
@@ -26,19 +26,52 @@
       "roles": [
         "sekterist",
         "sektledare"
+      ]
+    },
+    {
+      "name": "Erik Essevius",
+      "alternateNames": [],
+      "roles": [
+        "kyrkoherde"
       ],
-      "description": "Född i Kelviå. Ledde samfundet på Skevik gård på Värmdön."
+      "description": "Far till bröderna Eriksson."
+    },
+    {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": []
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Skevik gård",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Gård på Värmdö där skevikarnas samfund fanns till 1798."
+    },
+    {
+      "name": "Nygård",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
+        "match": "name",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Dömda till landsförvisning av Åbo hovrätt",
+      "title": "Landsförvisning",
       "date": {
         "year": 1735,
         "circa": false,
-        "text": "efter trosbekännelse inför hovrätten"
+        "text": "1735"
       },
+      "description": "Bröderna Eriksson dömdes av Åbo hovrätt till landsförvisning.",
       "people": [
         "Jakob Eriksson",
         "Erik Eriksson"
@@ -46,29 +79,65 @@
       "places": []
     },
     {
-      "title": "Erik vänder tillbaka till Sverige och upprättar ett samfund på Skevik gård",
+      "title": "Jakob Eriksson dör",
+      "date": {
+        "year": 1737,
+        "month": 9,
+        "day": 18,
+        "circa": false,
+        "text": "d. 18/9 1737 Altona"
+      },
+      "description": "Jakob Eriksson dog i Altona.",
+      "people": [
+        "Jakob Eriksson"
+      ],
+      "places": []
+    },
+    {
+      "title": "Samfundet på Skevik",
       "date": {
         "year": 1745,
-        "circa": false
+        "endYear": 1798,
+        "circa": false,
+        "text": "1745 ... till 1798"
       },
+      "description": "Erik Eriksson återvände till Sverige och grundade ett klosterliknande samfund på Skevik gård, som fanns till 1798.",
+      "people": [
+        "Erik Eriksson"
+      ],
+      "places": [
+        "Skevik gård"
+      ]
+    },
+    {
+      "title": "Erik Eriksson dör",
+      "date": {
+        "year": 1761,
+        "month": 9,
+        "day": 22,
+        "circa": false,
+        "text": "d. 22/9 1761 Värmdö"
+      },
+      "description": "Erik Eriksson dog på Värmdö.",
       "people": [
         "Erik Eriksson"
       ],
       "places": []
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Bröderna Eriksson stäms för att de inte deltar i nattvarden, bekänner sin tro inför hovrätten och förvisas. De vandrar från Köpenhamn till Amsterdam och sedan från land till land, tills den ena bröderna vänder hem och bygger ett samfund på Värmdön.",
-    "reason": "En tydlig följd av förföljelse och flykt, men texten är kortfattad.",
-    "characters": [
-      "Jakob Eriksson",
-      "Erik Eriksson"
-    ],
-    "places": []
-  },
+  "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Erik Eriksson",
+      "place": "Skevik gård",
+      "relation": "ran",
+      "startYear": 1745
+    }
+  ],
+  "images": [],
   "contentHash": "2a37d9df7bfeb33a2ed654c1b121857027a3bc51519101a022605046a0608879",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-18T20:00:06.078Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:49:42.353Z"
 }

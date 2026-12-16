@@ -1,63 +1,92 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/krono/01orig.html",
-  "title": "Nykarleby Regale Bränneri: beskrivning av byggnaderna 1788",
-  "summary": "Första sidan i den originalbeskrivning av byggnaderna vid Nykarleby Regale Bränneri, upprättad 4 januari 1788 av arrendatorn Eric af Wetterstedt. Sidan är en del av en serie och visar bara inledningen, utan transkriberad text.",
+  "title": "NyCarleby Regale Bränneri. Original: Characteurs Byggningen",
+  "summary": "Första sidan av originalhandlingen från 4 januari 1788 som beskriver husen vid Nykarleby kronobränneri, uppförda av arrendatorn Eric af Wetterstedt. Sidan visar beskrivningen av karaktärsbyggnaden, med transkription.",
   "topics": [
     "bränneri",
-    "1788",
-    "byggnader",
-    "regale bränneriet"
+    "arkivhandling",
+    "1700-talet"
   ],
   "people": [
     {
       "name": "Eric af Wetterstedt",
       "alternateNames": [],
       "roles": [
-        "cammarråd",
+        "kammarråd",
         "arrendator"
-      ],
-      "description": "Arrendator av bränneriet. Lät uppföra byggnaderna."
+      ]
     },
     {
       "name": "J. F. Bergström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Har transkriberat texten."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "nykarleby regale bränneri",
+      "name": "NyCarleby Regale Bränneri",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Bränneriet som beskrivs 1788.",
-      "geo": {
-        "lat": 63.47783111243237,
-        "lng": 22.52906388313408,
-        "match": "name",
-        "gazetteerName": "nykarleby regale bränneri",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "alternateNames": [
+        "Kronobränneriet"
+      ],
+      "uses": [
+        {
+          "use": "bränneri"
+        }
+      ]
+    },
+    {
+      "name": "Characteurs Byggningen",
+      "kind": "building",
+      "alternateNames": [
+        "karaktärsbyggnaden vid kronobränneriet"
+      ],
+      "description": "Karaktärsbyggnaden vid kronobränneriet."
     }
   ],
   "events": [
     {
-      "title": "Beskrivningen av byggnaderna upprättas",
+      "title": "Beskrivning av bränneriets byggnader",
       "date": {
         "year": 1788,
         "month": 1,
         "day": 4,
         "circa": false,
-        "text": "den 4 januari 1788"
+        "text": "Den 4. Januarii, 1788"
       },
-      "people": [],
-      "places": []
+      "description": "En beskrivning av alla hus som arrendatorn Eric af Wetterstedt låtit bygga vid kronobränneriet i Nykarleby upprättades.",
+      "people": [
+        "Eric af Wetterstedt",
+        "J. F. Bergström"
+      ],
+      "places": [
+        "NyCarleby Regale Bränneri"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Eric af Wetterstedt",
+      "place": "NyCarleby Regale Bränneri",
+      "relation": "built"
+    },
+    {
+      "person": "Eric af Wetterstedt",
+      "place": "NyCarleby Regale Bränneri",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1788
+    }
+  ],
   "contentHash": "b6bf26e6d0e45b27e26bf01354843834da104dafadffcb67335dc4fb6f410e3c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-17T20:20:18.133Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T09:28:07.589Z"
 }
