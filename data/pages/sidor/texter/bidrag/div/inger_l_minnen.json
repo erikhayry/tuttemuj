@@ -1,18 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/inger_l_minnen.html",
   "title": "Sommarminnen från Nykarleby av Ingrid Leander",
-  "summary": "Ingrid Leander minns somrarna i Nykarleby på 1940- och 50-talen hos mormor nära Engs vid älven, med kalas i Brostugan och turer i staden.",
+  "summary": "Ingrid Leander från Bromsten vid Stockholm minns somrarna hos mormor Elisabet Skog i Nykarleby i slutet av 1940- och början av 1950-talet. Hon berättar om grannarna på bondgården Engs vid älven, kalaset på Brostugan 1951 och mormors begravning 1952.",
   "topics": [
     "sommarminnen",
-    "barndomsminnen",
-    "1950-talet"
+    "barndom",
+    "släkt",
+    "älven"
   ],
   "people": [
     {
       "name": "Ingrid Leander",
-      "alternateNames": [],
+      "alternateNames": [
+        "Ingrid Sjöqvist"
+      ],
       "roles": [
-        "skribent"
+        "berättare"
       ]
     },
     {
@@ -20,14 +23,15 @@
       "alternateNames": [
         "Mirjam Skog"
       ],
+      "birthYear": 1912,
       "roles": []
     },
     {
-      "name": "Elisabet",
-      "alternateNames": [],
-      "roles": [
-        "mormor"
-      ]
+      "name": "Elisabet Skog",
+      "alternateNames": [
+        "mormor Elisabet"
+      ],
+      "roles": []
     },
     {
       "name": "Anders Skog",
@@ -35,18 +39,51 @@
       "roles": []
     },
     {
-      "name": "Carl-Gustaf Sjöqvist",
+      "name": "Lauri Skog",
       "alternateNames": [
-        "Kalle"
+        "morbror Lauri"
       ],
       "roles": []
+    },
+    {
+      "name": "Carl-Gustaf Sjöqvist",
+      "alternateNames": [
+        "Kalle Sjöqvist"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Olle Sjöqvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "William Knuts",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Elisabet Sund",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Engs gård",
+      "name": "Engs",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Bondgård vid älven där man också tillverkade lädervaror."
+    },
+    {
+      "name": "Skogs gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Mormor Elisabet Skogs hem nära Engs vid älven."
     },
     {
       "name": "Brostugan",
@@ -63,7 +100,7 @@
     },
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -73,26 +110,135 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kalas i Brostugan för barnhemsbarnen",
+      "title": "Barnkalas på Brostugan",
       "date": {
         "year": 1951,
         "month": 7,
+        "day": 30,
         "circa": false,
-        "text": "juli 1951"
+        "text": "30/7 1951"
       },
-      "people": [],
+      "description": "Carl-Gustaf Sjöqvist firade sin tioårsdag med barnhemsbarnen på Brostugan i Nykarleby.",
+      "people": [
+        "Carl-Gustaf Sjöqvist"
+      ],
       "places": [
         "Brostugan"
       ]
+    },
+    {
+      "title": "Elisabet Skog dör",
+      "date": {
+        "year": 1952,
+        "month": 8,
+        "circa": false,
+        "text": "i augusti 1952"
+      },
+      "description": "Elisabet Skog dog i sitt hem i Nykarleby och fördes med hästdragen vagn till kyrkan.",
+      "people": [
+        "Elisabet Skog"
+      ],
+      "places": [
+        "Skogs gård"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Fyra syskon från Stockholm tillbringar somrarna hos mormor i Nykarleby: de handlar i en stad som känns som Vilda Västern, tvättas i älven och firar kalas med barnhemsbarnen. Sommaren 1952 dör mormor medan kusinerna leker ute.",
+    "reason": "Levande barndomsscener med tydliga platser och en gripande vändpunkt.",
+    "characters": [
+      "Ingrid Leander",
+      "Elisabet Skog",
+      "Carl-Gustaf Sjöqvist",
+      "Olle Sjöqvist"
+    ],
+    "places": [
+      "Engs",
+      "Brostugan",
+      "Skogs gård"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Elisabet Skog",
+      "place": "Skogs gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Elisabet Skog",
+      "place": "Skogs gård",
+      "relation": "died",
+      "startYear": 1952,
+      "endYear": 1952
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Skogs gård"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 3,
+      "places": [
+        "Skogs gård"
+      ],
+      "year": 2013
+    }
+  ],
   "contentHash": "8c0fa3e8a2d2fb24efc184c62470d3eb7cf8a5e63e429d51f5bf24ace7a0ff7c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/totti.html",
-  "title": "Några bilder från minnesutställningen Om Totti av Folke Holmström",
-  "summary": "Folke Holmström visar bilder från minnesutställningen Om Totti och minns Torsten Korsström, som hyrde i gården på Kyrkogatan 6.",
+  "title": "Några bilder från minnesutställningen Om Totti",
+  "summary": "Folke Holmström visar bilder från minnesutställningen Om Totti om konstnären Torsten Korsström på Rådhusgalleriet i Nykarleby 2009. Korsström hyrde på 1960-talet bostad i gården på Kyrkogatan 6, där han hittades död 1964.",
   "topics": [
-    "Torsten Korsström",
     "konst",
-    "utställning"
+    "utställning",
+    "konstnärer"
   ],
   "people": [
     {
@@ -20,14 +20,13 @@
     {
       "name": "Tuva Korsström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Torsten Korsströms dotter."
     },
     {
       "name": "Folke Holmström",
       "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -36,6 +35,7 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Kyrkogatan 6",
+      "description": "Holmströms gård, där Torsten Korsström hyrde bostad på 1960-talet.",
       "geo": {
         "lat": 63.52252730000001,
         "lng": 22.5272383,
@@ -48,25 +48,65 @@
     {
       "name": "Rådhusgalleriet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "galleri"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Minnesutställningen Om Totti på Rådhusgalleriet",
+      "title": "Torsten Korsström hittas död",
+      "date": {
+        "year": 1964,
+        "circa": false,
+        "text": "1964"
+      },
+      "description": "Konstnären Torsten Korsström hittades död av en seminarist i sin hyresbostad på Kyrkogatan 6.",
+      "people": [
+        "Torsten Korsström"
+      ],
+      "places": [
+        "Kyrkogatan 6"
+      ]
+    },
+    {
+      "title": "Minnesutställningen Om Totti",
       "date": {
         "year": 2009,
-        "circa": false
+        "circa": false,
+        "text": "2009"
       },
-      "people": [],
+      "description": "Minnesutställningen Om Totti om Torsten Korsström visades på Rådhusgalleriet i Nykarleby.",
+      "people": [
+        "Torsten Korsström"
+      ],
       "places": [
         "Rådhusgalleriet"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Torsten Korsström",
+      "place": "Kyrkogatan 6",
+      "relation": "lived"
+    },
+    {
+      "person": "Torsten Korsström",
+      "place": "Kyrkogatan 6",
+      "relation": "died",
+      "startYear": 1964,
+      "endYear": 1964
+    }
+  ],
+  "images": [],
   "contentHash": "0a9d3eb36a09b3726fe75756db5085a27fecee422df556f73e0c5eca542ab3c9",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

@@ -1,22 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/hugolilj.htm",
   "title": "Minnen av Hugo Liljeström av Karl Wenelius",
-  "summary": "Karl Wenelius minns grannen Hugo Liljeström på Källbacken: hjälpsam, humoristisk och intresserad av lokalhistoria, med kvällsbesök av äldre män.",
+  "summary": "Karl Wenelius minns grannen Hugo Liljeström på Källbacken, en hjälpsam och filosofisk man som högg ved, kunde stadens historia och vars kammare var en träffpunkt för äldre herrar. Som 75-åring drog han ännu årdret när familjen Wenelius satte potatis på Kampen 1981.",
   "topics": [
-    "personminnen",
-    "Källbacken"
+    "grannar",
+    "minnen",
+    "källbacken",
+    "potatisodling"
   ],
   "people": [
     {
       "name": "Hugo Liljeström",
       "alternateNames": [],
       "roles": [
-        "granne"
+        "trädgårdsodlare"
       ]
     },
     {
       "name": "Karl Wenelius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Karl O. J. Wenelius"
+      ],
       "roles": [
         "skribent"
       ]
@@ -24,7 +28,33 @@
     {
       "name": "Håkan Wenelius",
       "alternateNames": [],
+      "roles": [
+        "bror till Karl Wenelius"
+      ]
+    },
+    {
+      "name": "Maj-Lis Wenelius",
+      "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Inga Wenelius",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Söderman",
+      "alternateNames": [],
+      "roles": [
+        "kantor"
+      ]
+    },
+    {
+      "name": "Korsström",
+      "alternateNames": [],
+      "roles": [
+        "lektor"
+      ]
     }
   ],
   "places": [
@@ -45,6 +75,7 @@
       "name": "Kampen",
       "kind": "district",
       "alternateNames": [],
+      "description": "Öster om Prevex fabriker.",
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
@@ -55,8 +86,19 @@
       }
     },
     {
-      "name": "Källbackgatan 3",
+      "name": "Prevex fabriker",
       "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Andells vid Andrasjön",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Systrarna Andells trädgårdsland vid Andra sjön, som Hugo Liljeström skötte."
+    },
+    {
+      "name": "Björklunds stallbacke",
+      "kind": "other",
       "alternateNames": [],
       "address": "Källbackgatan 3",
       "geo": {
@@ -67,18 +109,35 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Källbackgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52501299999999,
+        "lng": 22.5386757,
+        "match": "name",
+        "gazetteerName": "källbackgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Potatistalko på Kampen",
+      "title": "Potatissättning på Kampen",
       "date": {
         "year": 1981,
-        "circa": false
+        "circa": false,
+        "text": "våren 1981"
       },
+      "description": "Den 75-årige Hugo Liljeström drog årdret när familjen Wenelius satte potatis på Kampen.",
       "people": [
         "Hugo Liljeström",
-        "Håkan Wenelius"
+        "Håkan Wenelius",
+        "Maj-Lis Wenelius",
+        "Inga Wenelius"
       ],
       "places": [
         "Kampen"
@@ -86,8 +145,41 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Hugo Liljeström",
+      "place": "Källbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Karl Wenelius",
+      "place": "Källbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Hugo Liljeström",
+      "place": "Andells vid Andrasjön",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kampen"
+      ],
+      "year": 1981
+    },
+    {
+      "image": 2,
+      "places": [
+        "Björklunds stallbacke"
+      ]
+    }
+  ],
   "contentHash": "f64b615cfab124938f831c216504e860b7bc4da99d227868b2450dda00fbd563",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

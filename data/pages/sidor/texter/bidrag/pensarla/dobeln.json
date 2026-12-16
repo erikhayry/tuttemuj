@@ -1,24 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/dobeln.html",
-  "title": "Runeberg lade Döbeln i sjuksäng i Nykarleby av Lars Pensar",
-  "summary": "Lars Pensar redogör för von Döbelns tre besök i Nykarleby 1808, bland annat midsommarnattens kallbad i älven och sjukdomen som följde.",
+  "title": "Runeberg lade Döbeln i sjuksäng i Nykarleby",
+  "summary": "General von Döbeln var i Nykarleby tre gånger 1808, och efter ett kallbad i älven vid midsommar blev han sjuk först på hösten. Lars Pensar visar med Döbelns egen anteckningsbok att han aldrig låg sjuk i staden, så som Runeberg skrev i dikten Döbeln vid Juthas, och räknar upp de gårdar där stadsborna trodde att han legat.",
   "topics": [
-    "von Döbeln",
     "1808–09 års krig",
-    "midsommar"
+    "von döbeln",
+    "runeberg",
+    "slaget vid juthas"
   ],
   "people": [
     {
-      "name": "Georg Carl von Döbeln",
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
+    {
+      "name": "von Döbeln",
       "alternateNames": [
-        "Döbeln"
+        "Döbeln",
+        "Georg Carl von Döbeln"
       ],
-      "roles": []
+      "roles": [
+        "general"
+      ]
+    },
+    {
+      "name": "Johan Ludvig Runeberg",
+      "alternateNames": [
+        "Runeberg"
+      ],
+      "roles": [
+        "skald"
+      ]
     },
     {
       "name": "Klingspor",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "överbefälhavare"
+      ]
     },
     {
       "name": "Kulneff",
@@ -28,18 +50,83 @@
       ]
     },
     {
-      "name": "Lars Pensar",
+      "name": "Koschakoff",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "rysk general"
       ]
+    },
+    {
+      "name": "Rubekov",
+      "alternateNames": [],
+      "roles": [
+        "rysk kapten"
+      ]
+    },
+    {
+      "name": "Georg Mathesius",
+      "alternateNames": [],
+      "roles": [
+        "kyrkoherde"
+      ]
+    },
+    {
+      "name": "Per Hinder",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "von Otter",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Christian Wennerhom",
+      "alternateNames": [],
+      "roles": [
+        "kapten"
+      ]
+    },
+    {
+      "name": "Sikas Antas",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Johan Boman",
+      "alternateNames": [],
+      "roles": [
+        "sjöman"
+      ]
+    },
+    {
+      "name": "Mikael Stenwall",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Södra tullhuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "tullhuset"
+      ],
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -50,9 +137,31 @@
       }
     },
     {
+      "name": "Stora bron",
+      "kind": "landmark",
+      "alternateNames": [
+        "bron"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "stora bron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Idrottsplanerna",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Ängsmark där soldaternas bivacker låg 1808."
+    },
+    {
       "name": "Forsbacka",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Där Döbeln upprättade sitt högkvarter 1808.",
       "geo": {
         "lat": 63.51043758248433,
         "lng": 22.530463770389918,
@@ -66,62 +175,215 @@
       "name": "Mickelstorp",
       "kind": "farm",
       "alternateNames": []
+    },
+    {
+      "name": "Juthas",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Viktigt vägskäl och slagfält 1808.",
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Per Hinders gård",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Gästgiveriet i Juthas",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Wennerhoms gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kapten Christian Wennerhoms gård vid nuvarande Borgaregatan."
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sikas Antas gård",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "På Forsbacka."
+    },
+    {
+      "name": "Högbacken",
+      "kind": "district",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Döbelns första besök i staden",
+      "title": "Döbeln i Nykarleby första gången",
       "date": {
         "year": 1808,
         "month": 3,
         "day": 27,
-        "circa": false
+        "circa": false,
+        "text": "den 27 mars"
       },
-      "people": [],
+      "description": "Den retirerande svenska armén med von Döbeln samlades i Nykarleby efter en hård marsch norrut.",
+      "people": [
+        "von Döbeln"
+      ],
       "places": []
     },
     {
-      "title": "Döbelns försök att inringa ryssarna slutar med ett kallbad i älven",
+      "title": "Slaget vid Nykarleby",
       "date": {
         "year": 1808,
         "month": 6,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "midsommarnatten den 24 juni"
       },
+      "description": "Under försöket att inringa ryssarna i Nykarleby föll von Döbeln i älven och bytte till torra kläder i södra tullhuset.",
       "people": [
-        "Georg Carl von Döbeln"
+        "von Döbeln"
       ],
       "places": [
+        "Nykarleby älv",
         "Södra tullhuset"
       ]
     },
     {
-      "title": "Klingspor kom med högkvarteret till staden",
+      "title": "Högkvarteret till Nykarleby",
       "date": {
         "year": 1808,
         "month": 7,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "den 28 juli"
       },
+      "description": "Klingspor förlade högkvarteret i Nykarleby, medan von Döbeln hade sitt eget högkvarter på Forsbacka.",
       "people": [
-        "Klingspor"
+        "Klingspor",
+        "von Döbeln"
+      ],
+      "places": [
+        "Forsbacka"
+      ]
+    },
+    {
+      "title": "Döbeln till sjukhus i Vasa",
+      "date": {
+        "year": 1808,
+        "month": 8,
+        "day": 26,
+        "circa": false,
+        "text": "Den 26 augusti"
+      },
+      "description": "Den sjuke von Döbeln reste till sjukhus i Vasa och lämnade över sitt befäl.",
+      "people": [
+        "von Döbeln"
+      ],
+      "places": []
+    },
+    {
+      "title": "Slaget vid Juthas",
+      "date": {
+        "year": 1808,
+        "month": 9,
+        "circa": false,
+        "text": "kl. 5 om aftonen attaquerades jag"
+      },
+      "description": "Von Döbeln slog tillbaka den ryske generalen Koschakoffs angrepp vid Juthas och Forsbacka.",
+      "people": [
+        "von Döbeln",
+        "Koschakoff",
+        "Rubekov"
+      ],
+      "places": [
+        "Juthas",
+        "Forsbacka"
+      ]
+    },
+    {
+      "title": "Reträtt genom Nykarleby",
+      "date": {
+        "year": 1808,
+        "month": 9,
+        "day": 16,
+        "circa": false,
+        "text": "Sept. den 16."
+      },
+      "description": "Von Döbelns trupper retirerade genom Nykarleby och broarna förstördes.",
+      "people": [
+        "von Döbeln"
+      ],
+      "places": [
+        "Stora bron"
+      ]
+    },
+    {
+      "title": "Fänrik Ståls sägner",
+      "date": {
+        "year": 1848,
+        "circa": false,
+        "text": "1848"
+      },
+      "description": "Första delen av Runebergs Fänrik Ståls sägner kom ut, med dikten där von Döbeln ligger sjuk i Nykarleby.",
+      "people": [
+        "Johan Ludvig Runeberg"
       ],
       "places": []
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Midsommarnatten 1808 marscherar von Döbeln genom skogen och myggsvärmar för att kringgå ryssarna, men slutar med ett ofrivilligt kallbad i älven och torra kläder i tullhuset.",
-    "reason": "Historisk figur i en komisk och dramatisk situation.",
+    "potential": "high",
+    "pitch": "Den febersjuke generalen von Döbeln låter sig bäras i en bondkärra till Juthas, tar befälet och slår ryssarna på kvällen. Efteråt letar stadsborna efter sängen han ska ha legat i, eftersom Runeberg skrev att han gjorde det.",
+    "reason": "Ett känt hjältedrama ställt mot myten om sjuksängen ger både action och humor.",
     "characters": [
-      "Georg Carl von Döbeln"
+      "von Döbeln",
+      "Johan Ludvig Runeberg",
+      "Koschakoff"
     ],
     "places": [
-      "Södra tullhuset"
+      "Juthas",
+      "Forsbacka",
+      "Nykarleby älv"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Christian Wennerhom",
+      "place": "Wennerhoms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Sikas Antas",
+      "place": "Sikas Antas gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Per Hinder",
+      "place": "Per Hinders gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "7b9bea5a823c465825dab78ddbb0f642669c79467c4c2568b92044753d2eacd7",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/semiorgel_mb.html",
   "title": "Orgeln vid Nykarleby seminarium av Mats Björkstrand",
-  "summary": "Mats Björkstrand beskriver piporgeln vid Nykarleby seminarium, som byggdes 1964–66 av Hans Heinrich och invigdes 1966.",
+  "summary": "Nykarleby seminarium fick 1966 en piporgel med elva stämmor, byggd av Hans Heinrich efter att rektor Hans von Schantz uppvaktat om anslag. Mats Björkstrand berättar om orgelspelet i lärarutbildningen och om invigningsfesten den 30 september 1966.",
   "topics": [
     "orgel",
+    "musik",
     "seminariet",
-    "musikundervisning"
+    "lärarutbildning"
   ],
   "people": [
     {
@@ -13,13 +14,6 @@
       "alternateNames": [],
       "roles": [
         "skribent"
-      ]
-    },
-    {
-      "name": "Hans Heinrich",
-      "alternateNames": [],
-      "roles": [
-        "orgelbyggare"
       ]
     },
     {
@@ -37,10 +31,24 @@
       ]
     },
     {
+      "name": "Hans Heinrich",
+      "alternateNames": [],
+      "roles": [
+        "orgelbyggare"
+      ]
+    },
+    {
       "name": "Göran Wikström",
       "alternateNames": [],
       "roles": [
         "verkmästare"
+      ]
+    },
+    {
+      "name": "Hans Sandell",
+      "alternateNames": [],
+      "roles": [
+        "kyrkomusiker"
       ]
     }
   ],
@@ -48,7 +56,14 @@
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -61,35 +76,72 @@
   ],
   "events": [
     {
-      "title": "Orgeln byggdes",
+      "title": "Seminariets orgel byggs",
       "date": {
         "year": 1964,
         "endYear": 1966,
         "circa": false,
         "text": "1964–66"
       },
+      "description": "Orgelbyggaren Hans Heinrich byggde en piporgel för Nykarleby seminarium, målad av verkmästaren Göran Wikström.",
       "people": [
-        "Hans Heinrich"
+        "Hans Heinrich",
+        "Göran Wikström"
       ],
-      "places": []
+      "places": [
+        "Nykarleby seminarium"
+      ]
     },
     {
-      "title": "Orgeln invigdes",
+      "title": "Orgeln invigs",
       "date": {
         "year": 1966,
         "month": 9,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "fredagen den 30 september 1966"
       },
-      "people": [],
+      "description": "Seminariets nya orgel invigdes med en fest där Hans Sandell, Hans Heinrich och en stråkensemble under Rafael Ahlbeck medverkade.",
+      "people": [
+        "Hans Sandell",
+        "Hans Heinrich",
+        "Rafael Ahlbeck"
+      ],
       "places": [
         "Nykarleby seminarium"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hans von Schantz",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Rafael Ahlbeck",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Göran Wikström",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby seminarium"
+      ],
+      "year": 1977
+    }
+  ],
   "contentHash": "da8dd0ffb22ce2f8647c2812633e1e1d6cac09c82f3074bfe5ab23706d2e8a85",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

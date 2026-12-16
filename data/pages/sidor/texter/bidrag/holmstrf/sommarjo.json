@@ -1,53 +1,174 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/sommarjo.html",
-  "title": "Minnen från ett sommarjobb av Folke Holmström",
-  "summary": "Folke Holmström minns ett sommarjobb på Bröderna Engs Tellfabrik i början av 1960-talet, där betonghålblock och taktegel tillverkades.",
+  "title": "Minnen från ett sommarjobb",
+  "summary": "I början av 1960-talet sommarjobbade studenten Folke Holmström på Bröderna Engs Tellfabrik, som gjorde betonghålblock och taktegel i uthus, ria, ölkällare och gammalt garveri. Han beskriver det tunga ackordsarbetet, arbetskamraterna Frans Vikberg och Richard Ahlskog och en hämndlysten leverans till Kantlax.",
   "topics": [
     "sommarjobb",
-    "tellblock",
-    "industri"
+    "betongblock",
+    "industri",
+    "minnen"
   ],
   "people": [
     {
       "name": "Folke Holmström",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "skribent",
+        "studerande"
       ]
     },
     {
       "name": "Frans Vikberg",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "arbetare"
+      ]
     },
     {
       "name": "Richard Ahlskog",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "arbetare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Bröderna Engs tellfabrik",
+      "name": "Bröderna Engs Tellfabrik",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Engs"
+      ],
+      "description": "Tillverkade Tellblock (betonghålblock) och taktegel.",
+      "uses": [
+        {
+          "use": "betongfabrik"
+        }
+      ]
+    },
+    {
+      "name": "Rian",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ria söder om uthuset vid Engs, där helblock gjordes."
     },
     {
       "name": "Ölkällaren",
       "kind": "building",
       "alternateNames": [],
-      "description": "Nere vid åstranden."
+      "description": "Före detta ölkällare vid åstranden, där helblock gjordes."
     },
     {
-      "name": "Garveriet",
+      "name": "Gamla garveriet",
       "kind": "building",
+      "alternateNames": [],
+      "description": "Bredvid bostadshuset vid Engs, där taktegel gjordes.",
+      "uses": [
+        {
+          "use": "garveri"
+        },
+        {
+          "use": "tegeltillverkning"
+        }
+      ]
+    },
+    {
+      "name": "Kantlax",
+      "kind": "village",
       "alternateNames": []
+    },
+    {
+      "name": "Idrotts- och ungdomsgården",
+      "kind": "building",
+      "alternateNames": [
+        "Idrottsgården"
+      ],
+      "geo": {
+        "lat": 63.52068762498356,
+        "lng": 22.514781434637346,
+        "match": "name",
+        "gazetteerName": "idrotts- och ungdomsgården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Sommarjobb på Tellfabriken",
+      "date": {
+        "year": 1960,
+        "circa": true,
+        "text": "i början av 1960-talet"
+      },
+      "description": "Studenten Folke Holmström arbetade några sommarveckor med betonghålblock på Bröderna Engs Tellfabrik.",
+      "people": [
+        "Folke Holmström",
+        "Frans Vikberg",
+        "Richard Ahlskog"
+      ],
+      "places": [
+        "Bröderna Engs Tellfabrik",
+        "Rian"
+      ]
+    },
+    {
+      "title": "Idrottsgården börjar byggas",
+      "date": {
+        "year": 1966,
+        "circa": false,
+        "text": "1966"
+      },
+      "description": "Bygget av Idrotts- och ungdomsgården i Nykarleby startade, och frivilliga murade väggarna av Tellblock.",
+      "people": [
+        "Folke Holmström"
+      ],
+      "places": [
+        "Idrotts- och ungdomsgården"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En studerande sommarjobbar med betongblock och vill lämpa av ett lass taktegel vid vägkanten hos en gammal plågoande i Kantlax, men chefen insisterar på att följa kundens lapp till punkt och pricka.",
+    "reason": "Slitsamt arbete och ett litet moraliskt dilemma om hämnd ger en enkel men tydlig berättelse.",
+    "characters": [
+      "Folke Holmström"
+    ],
+    "places": [
+      "Bröderna Engs Tellfabrik",
+      "Kantlax"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Folke Holmström",
+      "place": "Bröderna Engs Tellfabrik",
+      "relation": "worked"
+    },
+    {
+      "person": "Frans Vikberg",
+      "place": "Rian",
+      "relation": "worked"
+    },
+    {
+      "person": "Richard Ahlskog",
+      "place": "Rian",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rian"
+      ],
+      "year": 1953
+    }
+  ],
   "contentHash": "e6d569c6856849d3177ffc82580b85fd7233a67aa70934c9f17cb37508e7ea6c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

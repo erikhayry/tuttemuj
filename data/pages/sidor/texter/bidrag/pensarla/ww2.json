@@ -1,11 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/ww2.html",
   "title": "I krigstidens Nykarleby av Lars Pensar",
-  "summary": "Lars Pensar skildrar hur kriget närmade sig Nykarleby hösten 1939 och hur staden förberedde sig, bland annat genom inkallningar och lotsplatser i skärgården.",
+  "summary": "Lars Pensar skildrar hur vinterkriget och fortsättningskriget förvandlade Nykarleby: Normalskolan blev militärsjukhus, evakuerade fördubblade befolkningen och fönstren mörklades. Höjdpunkten är fastlagstisdagen den 22 februari 1944, då ett sovjetiskt plan släppte tio bomber längs den upplysta esplanaden utan att någon skadades.",
   "topics": [
-    "krigstiden",
     "vinterkriget",
-    "beredskap"
+    "fortsättningskriget",
+    "bombningen 1944",
+    "evakuerade",
+    "lotta svärd",
+    "hemmafronten"
   ],
   "people": [
     {
@@ -14,6 +17,106 @@
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Hans von Schantz",
+      "alternateNames": [],
+      "roles": [
+        "direktor"
+      ],
+      "description": "Chef för befolkningsskyddet."
+    },
+    {
+      "name": "Maria Boman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde Burkebo på Seminariegatan 11."
+    },
+    {
+      "name": "Roos",
+      "alternateNames": [],
+      "roles": [
+        "doktor"
+      ]
+    },
+    {
+      "name": "Knutar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Still",
+      "alternateNames": [],
+      "roles": [
+        "kaplan"
+      ]
+    },
+    {
+      "name": "Gunnar Clément",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Målade bilder i Brostugan och i foajén på Viks hotell."
+    },
+    {
+      "name": "S. A. Berger",
+      "alternateNames": [],
+      "roles": [
+        "stadsfullmäktiges ordförande"
+      ]
+    },
+    {
+      "name": "Thure Granqvist",
+      "alternateNames": [
+        "Eos-farbrorn"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Katri Roos",
+      "alternateNames": [],
+      "roles": [
+        "apotekare",
+        "provisor"
+      ]
+    },
+    {
+      "name": "Sylvi",
+      "alternateNames": [],
+      "roles": [
+        "hembiträde"
+      ]
+    },
+    {
+      "name": "Jacob Söderman",
+      "alternateNames": [],
+      "roles": [
+        "riksdagsman",
+        "justitieombudsman"
+      ],
+      "description": "Som sexåring evakuerad hos Katri Roos på apoteket under bombningen."
+    },
+    {
+      "name": "Irmelin Sandman-Lilius",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Alarik Forsblom",
+      "alternateNames": [],
+      "roles": [
+        "prost"
+      ]
+    },
+    {
+      "name": "Ture Casén",
+      "alternateNames": [],
+      "deathYear": 1944,
+      "roles": [],
+      "description": "Nykarlebybo som omkom i Jakobstad under bombnatten."
     }
   ],
   "places": [
@@ -21,6 +124,11 @@
       "name": "Hällgrund",
       "kind": "island",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "lotsplats"
+        }
+      ],
       "geo": {
         "lat": 63.641935178752654,
         "lng": 22.417153909643126,
@@ -33,25 +141,665 @@
     {
       "name": "Stubben",
       "kind": "island",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "lotsplats"
+        }
+      ]
+    },
+    {
+      "name": "Soklot",
+      "kind": "village",
+      "alternateNames": [
+        "Socklot"
+      ],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "soklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sandön",
+      "kind": "island",
       "alternateNames": []
+    },
+    {
+      "name": "Telefoncentralen",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Stora bron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "stora bron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        },
+        {
+          "use": "befolkningsskyddets kansli",
+          "startYear": 1939
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "militärsjukhus",
+          "startYear": 1939
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariets festsalsbyggnad",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "statistiska centralbyrån"
+        }
+      ],
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Centrum för den militära organisationen med luftbevakningstorn på taket.",
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Burkebo",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "Seminariegatan 11",
+      "description": "Maria Bomans gård, där Lotta Svärd hade en arbetsstuga.",
+      "uses": [
+        {
+          "use": "arbetsstuga"
+        }
+      ],
+      "geo": {
+        "lat": 63.52474589999999,
+        "lng": 22.524375,
+        "match": "address",
+        "gazetteerName": "seminariegatan 11",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Dr Roos gård",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Vid Esplanaden; första förbandsstation.",
+      "uses": [
+        {
+          "use": "förbandsstation"
+        }
+      ]
+    },
+    {
+      "name": "Knutars gård",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "Borgaregatan",
+      "uses": [
+        {
+          "use": "förbandsstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "address",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Granbergs",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Nordlings",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Hanséns",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Varma",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Folkhögskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "sömmeri"
+        }
+      ],
+      "geo": {
+        "lat": 63.527452,
+        "lng": 22.5269353,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bönehuset",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Missionshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52168882172475,
+        "lng": 22.532311417528305,
+        "match": "name",
+        "gazetteerName": "brandkårshuset asgård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Keppo gård",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Värnamo",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51745045615829,
+        "lng": 22.514660378336742,
+        "match": "name",
+        "gazetteerName": "värnamogården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kyrkoby skola",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51835179085641,
+        "lng": 22.527190709333077,
+        "match": "name",
+        "gazetteerName": "kyrkoby skola",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Mejeriberget",
+      "kind": "landmark",
+      "alternateNames": [
+        "Bergsten"
+      ],
+      "description": "Här låg folkförsörjningskansliet och den nya mjölkbutiken vid mejeriet."
+    },
+    {
+      "name": "Scala",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "biograf"
+        }
+      ]
+    },
+    {
+      "name": "Viks hotell",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ]
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Prästgården",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51948831716835,
+        "lng": 22.5306269771368,
+        "match": "name",
+        "gazetteerName": "prästgården",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rajåkern",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51610819236524,
+        "lng": 22.535090149581507,
+        "match": "name",
+        "gazetteerName": "rajåkern",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Jeansborg",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5179146,
+        "lng": 22.5329914,
+        "match": "name",
+        "gazetteerName": "jeansborg",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Apoteket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "De första reservisterna avtågade",
+      "title": "Reservisterna tågar iväg",
       "date": {
         "year": 1939,
         "month": 10,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "söndagsmorgon, den 7 oktober"
       },
+      "description": "Den 7 oktober 1939 tågade de första reservisterna från Nykarlebytrakten iväg, och stadens marinskyddskårister besatte lotsplatserna på Hällgrund och Stubben.",
+      "people": [],
+      "places": [
+        "Hällgrund",
+        "Stubben"
+      ]
+    },
+    {
+      "title": "Hästar tas ut för kriget",
+      "date": {
+        "year": 1939,
+        "month": 10,
+        "day": 13,
+        "circa": false,
+        "text": "Den 13 oktober"
+      },
+      "description": "Den 13 oktober 1939 togs de första hästarna från Nykarlebynejden ut för krigsmakten; totalt skickades 132 hästar.",
       "people": [],
       "places": []
+    },
+    {
+      "title": "Första flyglarmet",
+      "date": {
+        "year": 1939,
+        "month": 12,
+        "day": 3,
+        "circa": false,
+        "text": "Den 3 december på kvällen"
+      },
+      "description": "På kvällen den 3 december 1939 tjöt Nykarlebys alarmsirén för första gången.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Normalskolan blir militärsjukhus",
+      "date": {
+        "year": 1939,
+        "month": 12,
+        "circa": false,
+        "text": "i december"
+      },
+      "description": "I december 1939 blev Normalskolan i Nykarleby militärsjukhus, med upp till 180 patienter från bland annat Kuhmo- och Suomussalmifronterna.",
+      "people": [],
+      "places": [
+        "Normalskolan"
+      ]
+    },
+    {
+      "title": "Fred efter vinterkriget",
+      "date": {
+        "year": 1940,
+        "month": 3,
+        "day": 13,
+        "circa": false,
+        "text": "den 13 mars"
+      },
+      "description": "Fredsbudet kom den 13 mars 1940, och Nykarleby blev sedan garnisonsstad när militärutbildningen flyttade från Dragsvik.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Fortsättningskriget börjar",
+      "date": {
+        "year": 1941,
+        "circa": false,
+        "text": "midsommartiden 1941"
+      },
+      "description": "Kring midsommaren 1941 började fortsättningskriget och skolorna i Nykarleby stängdes.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Bomberna över Nykarleby",
+      "date": {
+        "year": 1944,
+        "month": 2,
+        "day": 22,
+        "circa": false,
+        "text": "19-tiden på kvällen den 22 februari 1944"
+      },
+      "description": "Kvällen den 22 februari 1944 släppte ett sovjetiskt bombplan tio bomber längs Nykarlebys upplysta esplanad; de föll mellan prästgården och Juthbacka och ingen skadades.",
+      "people": [
+        "S. A. Berger",
+        "Katri Roos",
+        "Jacob Söderman",
+        "Irmelin Sandman-Lilius",
+        "Thure Granqvist"
+      ],
+      "places": [
+        "Rådhuset",
+        "Prästgården",
+        "Rajåkern",
+        "Juthbacka",
+        "Kyrkoby skola",
+        "Jeansborg",
+        "Apoteket"
+      ]
+    },
+    {
+      "title": "Klockstapelns klocka svetsas",
+      "date": {
+        "year": 1957,
+        "circa": false
+      },
+      "description": "Klockstapelns mellanklocka, som spruckit av klämtning i kylan under kriget, svetsades 1957.",
+      "people": [],
+      "places": [
+        "Klockstapeln"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Fastlagstisdagen 1944 öppnar stadsfullmäktige sitt möte i rådhuset när huset skakar och ljuset slocknar. På apoteket säger provisorn bestämt ”I Nykarleby bombas int!”, medan hennes evakuerade systerson från Helsingfors genast förstår vad smällarna är, och fastlagsbullarna flyger av plåtarna på Jeansborg.",
+    "reason": "Bombnatten ger en stark kväll full av konkreta scener, repliker och kontraster mellan vana och chock.",
+    "characters": [
+      "Katri Roos",
+      "Jacob Söderman",
+      "S. A. Berger",
+      "Sylvi"
+    ],
+    "places": [
+      "Rådhuset",
+      "Apoteket",
+      "Jeansborg",
+      "Esplanaden"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Maria Boman",
+      "place": "Burkebo",
+      "relation": "owned"
+    },
+    {
+      "person": "Roos",
+      "place": "Dr Roos gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Katri Roos",
+      "place": "Apoteket",
+      "relation": "ran"
+    },
+    {
+      "person": "Jacob Söderman",
+      "place": "Apoteket",
+      "relation": "lived",
+      "startYear": 1944,
+      "endYear": 1944
+    },
+    {
+      "person": "Alarik Forsblom",
+      "place": "Prästgården",
+      "relation": "lived"
+    },
+    {
+      "person": "Gunnar Clément",
+      "place": "Brostugan",
+      "relation": "worked"
+    },
+    {
+      "person": "Gunnar Clément",
+      "place": "Viks hotell",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "46b7f9086dc3737a4ff9ae6c94b36fc4e8bc327ba91b2e395c447c1b18b2a9ff",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

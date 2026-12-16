@@ -1,21 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/wik_alarik.html",
-  "title": "Berättelsen om \"Kuus-Pekån\" Radiostansija 6PK – USSR",
-  "summary": "Svenska radioamatörers berättelse om en cykelresa 1952 till Österbotten, där de besökte radioamatören Alarik Wiik i Soklot, som använt delar från en rysk radiostation.",
+  "title": "Berättelsen om ”Kuus-Pekå´n” – radiostationen 6PK",
+  "summary": "Två svenska sextonåringar cyklade 1952 till Soklot norr om Nykarleby och hälsade på radioamatören Alarik Wiik (OH6OA). Utdraget ur en svensk radioamatörs berättelse visar Wiiks enkla utrustning, där en skalratt från en erövrad sovjetisk radiostation kommit till användning.",
   "topics": [
     "radioamatörer",
-    "1950-talet",
-    "Soklot"
+    "vinterkriget",
+    "resor",
+    "soklot"
   ],
   "people": [
     {
       "name": "Alarik Wiik",
       "alternateNames": [
-        "OH6OA"
+        "OH6OA",
+        "Alarik Wik"
       ],
       "roles": [
-        "jordbrukare",
-        "radioamatör"
+        "radioamatör",
+        "jordbrukare"
       ]
     },
     {
@@ -24,7 +26,9 @@
         "SM2BYW"
       ],
       "roles": [
-        "skribent"
+        "radioamatör",
+        "spaltredaktör",
+        "författare"
       ]
     },
     {
@@ -32,16 +36,27 @@
       "alternateNames": [
         "SM6AAL"
       ],
-      "roles": []
+      "roles": [
+        "radioamatör"
+      ]
+    },
+    {
+      "name": "Olle",
+      "alternateNames": [
+        "SM2BFL"
+      ],
+      "roles": [
+        "radioamatör"
+      ],
+      "description": "Författarens kompis på resan."
     }
   ],
   "places": [
     {
       "name": "Soklot",
       "kind": "village",
-      "alternateNames": [
-        "Socklot"
-      ],
+      "alternateNames": [],
+      "description": "By norr om Nykarleby.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -50,27 +65,81 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Suomussalmi",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Umeå",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Vasa",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Två svenska radioamatörer cyklade till Österbotten och besökte Alarik Wiik",
+      "title": "Slaget vid Suomussalmi",
+      "date": {
+        "year": 1940,
+        "circa": false,
+        "text": "vinterkriget 1940"
+      },
+      "description": "Finländarna vann en stor seger över de sovjetiska angriparna vid Suomussalmi under vinterkriget och tog mängder av krigsmateriel.",
+      "people": [],
+      "places": [
+        "Suomussalmi"
+      ]
+    },
+    {
+      "title": "Cykelresa till Soklot",
       "date": {
         "year": 1952,
-        "circa": false
+        "circa": false,
+        "text": "Det har blivit 1952"
       },
+      "description": "Två unga svenska radioamatörer tog ångbåten från Umeå till Vasa och cyklade till Soklot, där de besökte radioamatören Alarik Wiik.",
       "people": [
-        "Alarik Wiik",
-        "Jimmy Johnsson"
+        "Jimmy Johnsson",
+        "Olle",
+        "Alarik Wiik"
       ],
       "places": [
+        "Umeå",
+        "Vasa",
         "Soklot"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Två svenska sextonåringar tar ångbåten över Kvarken och cyklar på svidande grusvägar till Soklot, där en bonde som hellre jagar radiokontakter än plöjer visar dem sin hemmabyggda station med delar från ett erövrat ryskt krigsbyte.",
+    "reason": "En äventyrsresa med unga hjältar och en egensinnig radioentusiast ger en varm och lätt komisk berättelse.",
+    "characters": [
+      "Jimmy Johnsson",
+      "Olle",
+      "Alarik Wiik"
+    ],
+    "places": [
+      "Soklot"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Alarik Wiik",
+      "place": "Soklot",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "5af26d99ea22352abdc70ce13c8179faee862ce619e7c744f4097026716e581a",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

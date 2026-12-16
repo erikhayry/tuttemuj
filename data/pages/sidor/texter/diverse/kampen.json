@@ -1,18 +1,116 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kampen.html",
   "title": "Företagen på Kampen",
-  "summary": "En omfattande genomgång av företagen på Kampen, östra stadsdelen, gata för gata och bransch för bransch, med milstolpar, brandhistorik och hallarnas tillkomst.",
+  "summary": "Kampen var från början åkrarna öster om staden men är i dag Nykarlebys stora industri- och handelsområde. Sidan dokumenterar gata för gata och år för år vilka företag som funnits där sedan järnvägsstationen byggdes 1948–49, med milstolpar, bränder och företagarpris.",
   "topics": [
-    "Kampen",
     "företag",
-    "näringsliv"
+    "industri",
+    "kampen",
+    "järnväg",
+    "stadsutveckling"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Fredrik Liljeström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sammanställde dokumentationen och minns området från slutet av 1960-talet."
+    },
+    {
+      "name": "Armas Mäenpää",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Byggde Westerlunds såg."
+    },
+    {
+      "name": "Gustaf Höglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Etablerade Nålö ångsåg 1919–20."
+    },
+    {
+      "name": "Hilding Ekelund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skissade 1947 på en stadsplan för Kampen."
+    },
+    {
+      "name": "Margite Enlund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Letade fram tidningsartiklar."
+    },
+    {
+      "name": "Rafael Sjöblom",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Peter Gullback",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Färglade bilder."
+    },
+    {
+      "name": "Peter Sundfors",
+      "alternateNames": [],
+      "roles": [
+        "VVS-företagare"
+      ]
+    },
+    {
+      "name": "Ingmar Finne",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Drev Luontaistukku."
+    },
+    {
+      "name": "Marja-Liisa Kennola",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Drev Luontaistukku."
+    },
+    {
+      "name": "Stefan Nyman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Drev Ab PMP Invest Oy."
+    },
+    {
+      "name": "Öyvind Övergaard",
+      "alternateNames": [
+        "Øivind Øvergaard"
+      ],
+      "roles": [],
+      "description": "Grundade snickeriet SOWO 1945."
+    },
+    {
+      "name": "Gunnar Willman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade minkfarm, verkstad och fryseri vid Åminnevägen."
+    },
+    {
+      "name": "Erik Ahlström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hans grishus träffades av blixten."
+    },
+    {
+      "name": "Ralf Ström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Drev Strökeri."
+    }
+  ],
   "places": [
     {
       "name": "Kampen",
       "kind": "district",
       "alternateNames": [],
+      "description": "Ursprungligen åkrar på slättlandet öster om staden, nu industri- och handelsområde.",
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
@@ -52,6 +150,7 @@
       "name": "Frillmossavägen",
       "kind": "street",
       "alternateNames": [],
+      "nameOrigin": "Vägen anlades 1966 och fick ett namn som ansågs passa bättre än det först tänkta Sibeliusgatan.",
       "geo": {
         "lat": 63.5291159,
         "lng": 22.5510306,
@@ -117,6 +216,7 @@
       "name": "Åminnevägen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Användes från 1600-talet och blev en del av postvägen runt Bottenviken.",
       "geo": {
         "lat": 63.5580228,
         "lng": 22.5428763,
@@ -140,15 +240,608 @@
       }
     },
     {
-      "name": "Heselius kvarn",
+      "name": "Conradigatan",
+      "kind": "street",
+      "alternateNames": [],
+      "nameOrigin": "Uppkallad efter seminariets förste direktor.",
+      "geo": {
+        "lat": 63.5426727,
+        "lng": 22.5371728,
+        "match": "name",
+        "gazetteerName": "conradigatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Arbetaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52269310000001,
+        "lng": 22.5509382,
+        "match": "name",
+        "gazetteerName": "arbetaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby järnvägsstation",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Kvarnvägen 13",
+      "uses": [
+        {
+          "use": "järnvägsstation",
+          "startYear": 1948,
+          "endYear": 1982
+        },
+        {
+          "use": "butik",
+          "startYear": 1976
+        }
+      ],
+      "geo": {
+        "lat": 63.5264,
+        "lng": 22.5446,
+        "match": "name",
+        "gazetteerName": "nykarleby järnvägsstation",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Ströms gjuteri",
+      "kind": "building",
+      "alternateNames": [
+        "Gjuteri/Valimo R Ström"
+      ],
+      "address": "Kvarnvägen 2",
+      "uses": [
+        {
+          "use": "gjuteri",
+          "startYear": 1962
+        }
+      ],
+      "geo": {
+        "lat": 63.5225874,
+        "lng": 22.5471876,
+        "match": "address",
+        "gazetteerName": "kvarnvägen 2",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kvarnvägen 2",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kvarnvägen 2",
+      "uses": [
+        {
+          "use": "gjuteri",
+          "startYear": 1962
+        },
+        {
+          "use": "konstskola"
+        },
+        {
+          "use": "ungdomslokal",
+          "startYear": 2013
+        }
+      ],
+      "geo": {
+        "lat": 63.5225874,
+        "lng": 22.5471876,
+        "match": "address",
+        "gazetteerName": "kvarnvägen 2",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Fors & Heselius kvarn",
+      "kind": "building",
+      "alternateNames": [
+        "Heselius kvarn"
+      ],
+      "address": "Jakobstadsvägen 27",
+      "uses": [
+        {
+          "use": "kvarn",
+          "startYear": 1948
+        }
+      ]
+    },
+    {
+      "name": "Cykelaffär B. A. Blomqvist",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Jakobstadsvägen 29",
+      "uses": [
+        {
+          "use": "cykelaffär",
+          "startYear": 1954
+        }
+      ]
+    },
+    {
+      "name": "Lindskogs snickeri",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kvarnvägen 27",
+      "uses": [
+        {
+          "use": "snickeri",
+          "startYear": 1963
+        }
+      ]
+    },
+    {
+      "name": "Prevex",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Jakobstadsvägen 31",
+      "uses": [
+        {
+          "use": "plastfabrik",
+          "startYear": 1958
+        }
+      ]
+    },
+    {
+      "name": "Jakobstadsvägen 24",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Jakobstadsvägen 24",
+      "uses": [
+        {
+          "use": "snickeri"
+        },
+        {
+          "use": "konstskola",
+          "startYear": 1989
+        },
+        {
+          "use": "tryckeri",
+          "startYear": 2017
+        },
+        {
+          "use": "restaurang",
+          "startYear": 2013
+        }
+      ]
+    },
+    {
+      "name": "Karlon",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Jakobstadsvägen 26",
+      "uses": [
+        {
+          "use": "plastfabrik",
+          "startYear": 1961
+        }
+      ]
+    },
+    {
+      "name": "Nyko Frys",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Jakobstadsvägen 36",
+      "uses": [
+        {
+          "use": "fryseri",
+          "startYear": 1964
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby Båtvarv",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Fabriksgatan 1",
+      "uses": [
+        {
+          "use": "båtvarv",
+          "startYear": 1964
+        }
+      ]
+    },
+    {
+      "name": "Jakobstads Byggnadstjänst",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kovjokivägen 1",
+      "uses": [
+        {
+          "use": "byggföretag",
+          "startYear": 1960
+        }
+      ],
+      "geo": {
+        "lat": 63.5214057,
+        "lng": 22.542593,
+        "match": "address",
+        "gazetteerName": "kovjokivägen 1",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby såg och snickeri",
+      "kind": "building",
+      "alternateNames": [
+        "Armas Mäenpääs såg",
+        "Westerlunds såg"
+      ],
+      "address": "Arbetaregatan 1",
+      "uses": [
+        {
+          "use": "såg",
+          "startYear": 1958
+        },
+        {
+          "use": "snickeri",
+          "startYear": 1966
+        }
+      ],
+      "geo": {
+        "lat": 63.52269310000001,
+        "lng": 22.5509382,
+        "match": "address",
+        "gazetteerName": "arbetaregatan 1",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bröderna Sundqvists hönshus",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Frillmossavägen 1",
+      "uses": [
+        {
+          "use": "hönseri",
+          "startYear": 1958
+        }
+      ],
+      "geo": {
+        "lat": 63.53284499999999,
+        "lng": 22.5418171,
+        "match": "address",
+        "gazetteerName": "frillmossavägen 1",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Frillmossavägen 1",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Frillmossavägen 1",
+      "uses": [
+        {
+          "use": "livsmedelsbutik",
+          "startYear": 1992
+        }
+      ],
+      "geo": {
+        "lat": 63.53284499999999,
+        "lng": 22.5418171,
+        "match": "address",
+        "gazetteerName": "frillmossavägen 1",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nålö ångsåg",
+      "kind": "building",
+      "alternateNames": [
+        "Nålörssågen"
+      ],
+      "address": "Åminnevägen 24",
+      "uses": [
+        {
+          "use": "såg",
+          "startYear": 1919
+        }
+      ]
+    },
+    {
+      "name": "Farm-Frys",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Åminnevägen 24",
+      "uses": [
+        {
+          "use": "fryseri",
+          "startYear": 1965
+        }
+      ]
+    },
+    {
+      "name": "K-Supermarket Nykarleby",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kvarnvägen 24",
+      "uses": [
+        {
+          "use": "livsmedelsbutik",
+          "startYear": 2015
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kvarnvägen 20",
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1973
+        }
+      ]
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Guldpennan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Konstverk i rondellen vid Jakobstadsvägen–Åminnevägen–Kvarnvägen, invigt 2017."
+    },
+    {
+      "name": "Mathesiusgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5230674,
+        "lng": 22.5377496,
+        "match": "name",
+        "gazetteerName": "mathesiusgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Åminnevägen börjar användas",
+      "date": {
+        "year": 1600,
+        "endYear": 1699,
+        "circa": false,
+        "text": "På 1600-talet"
+      },
+      "description": "På 1600-talet började Åminnevägen användas och blev en del av postvägen runt Bottenviken.",
+      "people": [],
+      "places": [
+        "Åminnevägen"
+      ]
+    },
+    {
+      "title": "Kovjokivägen rätas ut",
+      "date": {
+        "year": 1890,
+        "endYear": 1899,
+        "circa": false,
+        "text": "På 1890-talet"
+      },
+      "description": "På 1890-talet rätades Kovjokivägen ut och fick sin infart i stadens östra del vid Kampen intill Kuddnäs.",
+      "people": [],
+      "places": [
+        "Kovjokivägen",
+        "Kampen",
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "NIK börjar idrotta på Kampen",
+      "date": {
+        "year": 1917,
+        "circa": false
+      },
+      "description": "År 1917 började idrottsföreningen NIK idrotta på lindan där Fors och Heselius senare byggde kvarnen.",
+      "people": [],
+      "places": [
+        "Fors & Heselius kvarn"
+      ]
+    },
+    {
+      "title": "Nålö ångsåg etableras",
+      "date": {
+        "year": 1919,
+        "endYear": 1920,
+        "circa": false,
+        "text": "1919–20"
+      },
+      "description": "Gustaf Höglund etablerade Nålö ångsåg vid Åminnevägen 1919–20.",
+      "people": [
+        "Gustaf Höglund"
+      ],
+      "places": [
+        "Nålö ångsåg"
+      ]
+    },
+    {
+      "title": "Nålörssågen brinner",
+      "date": {
+        "year": 1926,
+        "month": 12,
+        "day": 3,
+        "circa": false,
+        "text": "3/12 26"
+      },
+      "description": "Den 3 december 1926 brann Nålörssågen på Kampen.",
+      "people": [],
+      "places": [
+        "Nålö ångsåg"
+      ]
+    },
+    {
+      "title": "Järnvägsstationen byggs",
+      "date": {
+        "year": 1948,
+        "endYear": 1949,
+        "circa": false,
+        "text": "1948–49"
+      },
+      "description": "Järnvägsstationen vid Kvarnvägen byggdes 1948–49 i samband med den nya järnvägen, som invigdes 1949.",
+      "people": [],
+      "places": [
+        "Nykarleby järnvägsstation",
+        "Kvarnvägen"
+      ]
+    },
+    {
+      "title": "Jakobstadsvägen färdig",
+      "date": {
+        "year": 1952,
+        "circa": false
+      },
+      "description": "Jakobstadsvägen förbi Kampen färdigställdes 1952.",
+      "people": [],
+      "places": [
+        "Jakobstadsvägen"
+      ]
+    },
+    {
+      "title": "Transformatortornet brinner",
+      "date": {
+        "year": 1954,
+        "month": 7,
+        "day": 17,
+        "circa": false,
+        "text": "17/7 54"
+      },
+      "description": "Den 17 juli 1954 brann transformatortornet på Kampen; det brann igen 1961.",
+      "people": [],
+      "places": [
+        "Kampen"
+      ]
+    },
+    {
+      "title": "Järnvägen läggs ner",
+      "date": {
+        "year": 1982,
+        "endYear": 1983,
+        "circa": false,
+        "text": "1982 upphörde järnvägstrafiken. 1983 revs järnvägen."
+      },
+      "description": "Järnvägstrafiken till Nykarleby upphörde 1982 och banan revs 1983.",
+      "people": [],
+      "places": [
+        "Nykarleby järnvägsstation"
+      ]
+    },
+    {
+      "title": "Rondellen byggs",
+      "date": {
+        "year": 2006,
+        "circa": false
+      },
+      "description": "År 2006 byggdes rondellen i korsningen Jakobstadsvägen–Åminnevägen–Kvarnvägen, där Guldpennan invigdes 2017.",
+      "people": [],
+      "places": [
+        "Jakobstadsvägen",
+        "Åminnevägen",
+        "Kvarnvägen",
+        "Guldpennan"
+      ]
+    },
+    {
+      "title": "K-Supermarket invigs",
+      "date": {
+        "year": 2015,
+        "circa": false,
+        "text": "våren 2015"
+      },
+      "description": "Våren 2015 invigdes K-Supermarket Nykarleby vid Kvarnvägen 24.",
+      "people": [],
+      "places": [
+        "K-Supermarket Nykarleby"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Gustaf Höglund",
+      "place": "Nålö ångsåg",
+      "relation": "built",
+      "startYear": 1919,
+      "endYear": 1920
+    },
+    {
+      "person": "Armas Mäenpää",
+      "place": "Nykarleby såg och snickeri",
+      "relation": "built"
+    },
+    {
+      "person": "Gunnar Willman",
+      "place": "Farm-Frys",
+      "relation": "ran"
+    },
+    {
+      "person": "Öyvind Övergaard",
+      "place": "Jakobstadsvägen 24",
+      "relation": "ran"
+    },
+    {
+      "person": "Ralf Ström",
+      "place": "Jakobstadsvägen 24",
+      "relation": "ran",
+      "startYear": 2014
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kampen",
+        "Nykarleby järnvägsstation",
+        "Ströms gjuteri",
+        "Nykarleby såg och snickeri",
+        "Jakobstads Byggnadstjänst",
+        "Kovjokivägen"
+      ],
+      "year": 1964
+    },
+    {
+      "image": 2,
+      "places": [
+        "Mathesiusgatan",
+        "Grev Tottgatan",
+        "Kampen"
+      ],
+      "year": 1965
+    },
+    {
+      "image": 3,
+      "places": [
+        "Kvarnvägen"
+      ],
+      "year": 2016
+    }
+  ],
   "contentHash": "f5544145a3079903628a84e70462a201e62ed9b3a79b5e42b853bbced567ac62",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

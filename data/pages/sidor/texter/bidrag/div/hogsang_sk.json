@@ -1,18 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/hogsang_sk.html",
   "title": "Högsängen av Seppo Kuusinen",
-  "summary": "Seppo Kuusinen visar en våningssäng som snickaren Rafael Riissanen gjorde 1953 och som flyttade med familjen till Lappfjärd.",
+  "summary": "Seppo Kuusinen visar våningssängen av björk som Rafael Riissanen byggde 1953 åt honom och brodern vid Sowo Ab:s snickeriverkstad på Seminariegatan. Sängen följde med vid flytten till Lappfjärd 1954 och är fortfarande som ny.",
   "topics": [
-    "snickeri",
     "möbler",
-    "barndomsminnen"
+    "snickeri",
+    "barndomsminnen",
+    "hantverk"
   ],
   "people": [
     {
       "name": "Seppo Kuusinen",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "skribent",
+        "fotograf"
       ]
     },
     {
@@ -24,7 +26,25 @@
     },
     {
       "name": "Sakari Kuusinen",
+      "alternateNames": [
+        "Sakari"
+      ],
+      "roles": [
+        "bror till Seppo Kuusinen"
+      ]
+    },
+    {
+      "name": "Kalle Liljeström",
       "alternateNames": [],
+      "roles": [
+        "farbror till Seppo Kuusinen"
+      ]
+    },
+    {
+      "name": "Annikki Kuusinen",
+      "alternateNames": [
+        "mamma Annikki"
+      ],
       "roles": []
     },
     {
@@ -38,7 +58,15 @@
       "name": "Sowo Ab:s snickeriverkstad",
       "kind": "building",
       "alternateNames": [],
-      "description": "På östra sidan av Seminariegatan."
+      "description": "På östra sidan av Seminariegatan, sista byggnaden före seminarieområdet; i dag bostad.",
+      "uses": [
+        {
+          "use": "snickeri"
+        },
+        {
+          "use": "bostad"
+        }
+      ]
     },
     {
       "name": "Seminariegatan",
@@ -56,31 +84,49 @@
   ],
   "events": [
     {
-      "title": "Rafael Riissanen gjorde våningssängen",
+      "title": "Våningssängen byggs",
       "date": {
         "year": 1953,
-        "circa": false
+        "circa": false,
+        "text": "1953"
       },
+      "description": "Rafael Riissanen byggde en våningssäng av björk åt bröderna Kuusinen vid Sowo Ab:s snickeriverkstad på Seminariegatan.",
       "people": [
-        "Rafael Riissanen"
+        "Rafael Riissanen",
+        "Seppo Kuusinen",
+        "Sakari Kuusinen"
       ],
-      "places": []
+      "places": [
+        "Sowo Ab:s snickeriverkstad"
+      ]
     },
     {
-      "title": "Familjen flyttade till Lappfjärd",
+      "title": "Flytten till Lappfjärd",
       "date": {
         "year": 1954,
         "month": 6,
         "circa": false,
-        "text": "juni 1954"
+        "text": "i juni 1954"
       },
-      "people": [],
+      "description": "Kalle Liljeström körde familjen Kuusinens flyttlass med sängen från Nykarleby till Lappfjärd.",
+      "people": [
+        "Kalle Liljeström"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Rafael Riissanen",
+      "place": "Sowo Ab:s snickeriverkstad",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "ad547502cee62c20ba46d0cb3db8c48e51edf6a70a96bb0736e7637ab4ba387c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

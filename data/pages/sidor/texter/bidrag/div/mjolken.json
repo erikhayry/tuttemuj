@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/mjolken.htm",
   "title": "Den goda sommarmjölken av Mats Blomqvist",
-  "summary": "Mats Blomqvist minns hur sommargästerna vid Andrasjön hämtade mjölk från Östmans gård på 1950-talet.",
+  "summary": "Mats Blomqvist minns hur sommargästerna vid Andra sjön hämtade gårdsmjölk hos familjen Östman på 1950-talet. Han berättar om mjölkkannan kallad koskällan, korna som Mildrid Östman vallade längs Bonäsvägen och bytet av hö mot gödsel.",
   "topics": [
-    "sommarminnen",
     "mjölk",
-    "Andrasjön"
+    "sommargäster",
+    "andra sjön",
+    "kor",
+    "barndomsminnen"
   ],
   "people": [
     {
@@ -20,6 +22,31 @@
       "alternateNames": [
         "Mildrid Östman"
       ],
+      "birthYear": 1914,
+      "deathYear": 2009,
+      "roles": [
+        "mjölkleverantör"
+      ]
+    },
+    {
+      "name": "Östman",
+      "alternateNames": [
+        "gubben Östman"
+      ],
+      "roles": [
+        "bonde"
+      ]
+    },
+    {
+      "name": "J. Schalin",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Mikael Schalin",
+      "alternateNames": [],
       "roles": []
     }
   ],
@@ -27,12 +54,35 @@
     {
       "name": "Östmans gård",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Gård vid Andrasjövägen som sålde mjölk till sommargästerna vid Andra sjön.",
+      "uses": [
+        {
+          "use": "mjölkgård"
+        }
+      ]
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Andrasjövägen",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Andra sjövägen"
+      ],
       "geo": {
         "lat": 63.5219692,
         "lng": 22.4894431,
@@ -56,10 +106,69 @@
       }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Gårdsmjölk från Östmans",
+      "date": {
+        "year": 1944,
+        "endYear": 1965,
+        "circa": false,
+        "text": "mellan 1944 till 1965"
+      },
+      "description": "Familjen Blomqvist hämtade sin mjölk hos Östmans gård vid Andra sjön.",
+      "people": [
+        "Mats Blomqvist",
+        "Mildrid Asplund"
+      ],
+      "places": [
+        "Östmans gård"
+      ]
+    },
+    {
+      "title": "Mildrid Asplund dör",
+      "date": {
+        "year": 2009,
+        "month": 8,
+        "day": 25,
+        "circa": false,
+        "text": "avled 25.8 i år"
+      },
+      "description": "Mildrid Asplund, född Östman, som länge sålt mjölk till sommargästerna vid Andra sjön, dog.",
+      "people": [
+        "Mildrid Asplund"
+      ],
+      "places": []
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En sjuårig storstadspojke blir befordrad till mjölkhämtare och måste ta sig in på bondgården där en ko med långa horn kommer fram och nosar. Med den klingande kannan på cykeln trampar han stolt hem till mammas filbunkar.",
+    "reason": "En liten men tydlig vardagsprövning med charm och lokalfärg.",
+    "characters": [
+      "Mats Blomqvist",
+      "Mildrid Asplund"
+    ],
+    "places": [
+      "Östmans gård",
+      "Andrasjövägen"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Mildrid Asplund",
+      "place": "Östmans gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Östman",
+      "place": "Östmans gård",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "1d1286ba9ad53fd0425e38482f87a82618c5a7d76c2e781dfb27363756d722bf",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/jhbokbes.htm",
   "title": "Josef Herlers Bokhandel, Nykarleby",
-  "summary": "Bild av ett affärsbrev från 1917 som visar hur bokhandlare svarade på beställningar till Josef Herlers bokhandel.",
+  "summary": "Ett förtryckt svarskort från Akademiska Bokhandeln i Helsingfors till Josef Herlers bokhandel i Nykarleby, daterat september 1917. Det gäller en beställning av läroböcker som delvis var slut på lagret.",
   "topics": [
     "bokhandel",
-    "brev"
+    "handel",
+    "dokument"
   ],
   "people": [
     {
@@ -20,23 +21,49 @@
       "roles": []
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Josef Herlers Bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    }
+  ],
   "events": [
     {
-      "title": "Brev från Akademiska Bokhandeln",
+      "title": "Svar på bokbeställning",
       "date": {
         "year": 1917,
         "month": 9,
         "day": 22,
-        "circa": false
+        "circa": false,
+        "text": "den 22 sept. 1917"
       },
-      "people": [],
-      "places": []
+      "description": "Akademiska Bokhandeln i Helsingfors svarade Josef Herlers bokhandel i Nykarleby om beställda läroböcker.",
+      "people": [
+        "Josef Herler"
+      ],
+      "places": [
+        "Josef Herlers Bokhandel"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Josef Herler",
+      "place": "Josef Herlers Bokhandel",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "0c91a018aba57a69d4283f506097f5203874ddae8ebb68188fee0057521319ec",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

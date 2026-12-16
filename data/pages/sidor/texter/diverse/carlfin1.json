@@ -1,20 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/carlfin1.htm",
   "title": "Carl Finstroms resebrev",
-  "summary": "Utdrag ur ett brev från Carl Finstrom 1970 efter ett besök i hans barndomsstad under 350-årsjubileet, med släktbesök, sångfest och avslutningsbankett.",
+  "summary": "I ett brev från november 1970 beskriver amerikanen Carl Finstrom, född i huset som nu är Nykarleby museum, sitt besök vid stadens 350-årsjubileum med festbankett på Eden Hotel. Han minns också sin barndom: flottarna som red på stockarna nedför älven och mormor Sanna Liljeström vid Andra sjön.",
   "topics": [
-    "350-årsjubileet",
-    "brev",
-    "Amerika"
+    "emigranter",
+    "jubileum",
+    "350 år",
+    "barndomsminnen",
+    "flottning",
+    "brev"
   ],
   "people": [
     {
       "name": "Carl Finstrom",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "Carl Finnstrom"
+      ],
+      "roles": [],
+      "description": "Född i nuvarande Nykarleby museum, emigrerade till USA."
     },
     {
       "name": "Bruce C. Muller",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll brevet."
+    },
+    {
+      "name": "Ek",
+      "alternateNames": [
+        "Mrs. Ek"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Ester Boman",
       "alternateNames": [],
       "roles": []
     },
@@ -24,16 +43,26 @@
       "roles": []
     },
     {
-      "name": "Ester Boman",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Lybeck",
       "alternateNames": [],
       "roles": [
+        "poet",
         "trubadur"
       ]
+    },
+    {
+      "name": "Sanna Liljeström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Carl Finstroms farmor."
+    },
+    {
+      "name": "Elizabeth",
+      "alternateNames": [
+        "Aunt Elizabeth"
+      ],
+      "roles": [],
+      "description": "Carl Finstroms faster som skötte blomsterträdgården."
     }
   ],
   "places": [
@@ -41,6 +70,7 @@
       "name": "Nykarleby museum",
       "kind": "building",
       "alternateNames": [],
+      "description": "Carl Finstroms födelsehem.",
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -48,6 +78,25 @@
         "gazetteerName": "tullhuset",
         "gazetteerKind": "building",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Lassila",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Gård i Kovjoki."
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
       }
     },
     {
@@ -67,6 +116,11 @@
       "name": "Eden Hotel",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ],
       "geo": {
         "lat": 63.522445654003285,
         "lng": 22.531176547364193,
@@ -77,44 +131,69 @@
       }
     },
     {
-      "name": "Kovjoki",
-      "kind": "village",
-      "alternateNames": [],
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
       "geo": {
-        "lat": 63.54094130000001,
-        "lng": 22.696428,
+        "lat": 63.5202693,
+        "lng": 22.4689706,
         "match": "name",
-        "gazetteerName": "kovjoki",
-        "gazetteerKind": "village",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
         "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Nykarleby stads 350-årsjubileum",
+      "title": "Carl Finstrom besöker jubileet",
       "date": {
         "year": 1970,
         "circa": false
       },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Carl Finstroms brev efter jubileet",
-      "date": {
-        "year": 1970,
-        "month": 11,
-        "day": 30,
-        "circa": false
-      },
-      "people": [],
-      "places": []
+      "description": "År 1970 besökte Carl Finstrom från USA sin barndomsstad Nykarleby under 350-årsjubileet och deltog i festbanketten på Eden Hotel.",
+      "people": [
+        "Carl Finstrom",
+        "Bror Åström"
+      ],
+      "places": [
+        "Eden Hotel",
+        "Tornskär",
+        "Lassila"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En fyraåring står vid fönstret och ser flottarna rida nedför älven på stockarna med sina båtshakar, medan han inte får gå ut. Sjuttio år senare återvänder han från Amerika till stadens 350-årsfest och känner igen allt.",
+    "reason": "Kontrasten mellan barndomens minnesbilder och den gamle emigrantens återkomst ger en vemodig och vacker berättelse.",
+    "characters": [
+      "Carl Finstrom",
+      "Sanna Liljeström"
+    ],
+    "places": [
+      "Nykarleby museum",
+      "Andra sjön"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Carl Finstrom",
+      "place": "Nykarleby museum",
+      "relation": "born"
+    },
+    {
+      "person": "Sanna Liljeström",
+      "place": "Andra sjön",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "bf088f3421877038279254bbcd9597069482db096b17cd66227ea38767770080",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

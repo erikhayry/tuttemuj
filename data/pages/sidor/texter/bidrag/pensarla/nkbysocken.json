@@ -1,11 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/nkbysocken.html",
   "title": "Nykarleby socken av Lars Pensar",
-  "summary": "Lars Pensar skildrar hur Nykarleby socken uppstod ur de gamla storsocknarna i Österbotten och hur sockengränserna drogs.",
+  "summary": "Lars Pensar berättar hur Nykarleby socken bildades 1607 på kung Karl IX:s initiativ, av byar från Pedersöre och Vörå. Texten följer också hur Munsala och Jeppo senare blev egna församlingar och hur kyrkan byggdes vid älven.",
   "topics": [
     "socken",
-    "historia",
-    "sockengränser"
+    "kyrka",
+    "församlingar",
+    "karl ix",
+    "1600-talet",
+    "förvaltning"
   ],
   "people": [
     {
@@ -14,9 +17,51 @@
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Karl IX",
+      "alternateNames": [
+        "Carl"
+      ],
+      "roles": [
+        "kung"
+      ],
+      "description": "Lät bilda Nykarleby socken, som bär hans namn."
+    },
+    {
+      "name": "Kullman",
+      "alternateNames": [],
+      "roles": [
+        "kyrkoherde"
+      ],
+      "description": "Kyrkoherde vars frånfälle föregick Munsalas initiativ 1857."
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby socken",
+      "kind": "district",
+      "alternateNames": [
+        "Nie-Karle-by socken",
+        "Niekarleby socken"
+      ],
+      "nameOrigin": "Socknen fick sitt namn efter kung Karl IX, och sockenvapnet ett krönt C för Carl."
+    },
+    {
+      "name": "Mustasaari",
+      "kind": "district",
+      "alternateNames": []
+    },
+    {
+      "name": "Pedersöre",
+      "kind": "district",
+      "alternateNames": []
+    },
+    {
+      "name": "Vörå",
+      "kind": "district",
+      "alternateNames": []
+    },
     {
       "name": "Monå",
       "kind": "village",
@@ -46,19 +91,43 @@
       "alternateNames": []
     },
     {
-      "name": "Langnäsudden",
-      "kind": "landmark",
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Karby",
+      "kind": "village",
       "alternateNames": []
     },
     {
-      "name": "Sämjostenen",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Pensalamossen",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Läpo",
+      "kind": "village",
+      "alternateNames": [
+        "Lepo"
+      ],
+      "description": "Samma område som Nykarleby stamstad och Kyrkoby."
     },
     {
       "name": "Jeppo",
@@ -98,31 +167,208 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Langnäsudden",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Första gränsmärket, en stor sten, mellan Pedersöre och Vörå."
+    },
+    {
+      "name": "Sämjostenen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Gränssten på Pensalamossen."
+    },
+    {
+      "name": "Pensalamossen",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Polijoki berg",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Sockenkyrkan byggdes på samma plats som den nuvarande kyrkan vid älven.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Jeppo kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1861
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Vörå blev egen socken",
+      "title": "Vörå blir egen socken",
       "date": {
         "year": 1535,
         "circa": false
       },
+      "description": "Vörå blev egen socken 1535, och byarna Monå, Monäs, Hirvlax och Kantlax fördes över från Mustasaari till Vörå.",
       "people": [],
-      "places": []
+      "places": [
+        "Vörå",
+        "Monå",
+        "Monäs",
+        "Hirvlax",
+        "Kantlax"
+      ]
     },
     {
-      "title": "Lagmansdom om gränsen mellan Pedersöre och Vörå",
+      "title": "Gränsen mellan Pedersöre och Vörå fastställs",
       "date": {
         "year": 1607,
+        "circa": false,
+        "text": "enligt en lagmansdom 1607"
+      },
+      "description": "En lagmansdom 1607 fastställde gränsen mellan Pedersöre och Vörå från Langnäsudden via Sämjostenen till Polijoki berg.",
+      "people": [],
+      "places": [
+        "Pedersöre",
+        "Vörå",
+        "Langnäsudden",
+        "Sämjostenen",
+        "Polijoki berg"
+      ]
+    },
+    {
+      "title": "Nykarleby socken bildas",
+      "date": {
+        "year": 1607,
+        "month": 10,
+        "day": 30,
+        "circa": false,
+        "text": "1607 ... samma år den 30 oktober"
+      },
+      "description": "Sockenstämman i Pedersöre beslöt den 30 oktober 1607 att bilda Nykarleby socken enligt Karl IX:s vilja.",
+      "people": [
+        "Karl IX"
+      ],
+      "places": [
+        "Nykarleby socken",
+        "Pedersöre"
+      ]
+    },
+    {
+      "title": "Kovjoki förs över till Nykarleby socken",
+      "date": {
+        "year": 1875,
         "circa": false
       },
+      "description": "Kovjoki fördes 1875 över till Nykarleby socken även i kommunalt avseende, medan Karby blev kvar i Pedersöre.",
       "people": [],
-      "places": []
+      "places": [
+        "Kovjoki",
+        "Karby"
+      ]
+    },
+    {
+      "title": "Munsala vill bli självständig församling",
+      "date": {
+        "year": 1857,
+        "circa": false
+      },
+      "description": "Från Munsala togs 1857 initiativ till att kapellförsamlingen skulle bli självständig efter kyrkoherde Kullmans frånfälle.",
+      "people": [
+        "Kullman"
+      ],
+      "places": [
+        "Munsala"
+      ]
+    },
+    {
+      "title": "Jeppo kyrka byggs",
+      "date": {
+        "year": 1861,
+        "circa": false
+      },
+      "description": "Jeppo kyrka byggdes 1861.",
+      "people": [],
+      "places": [
+        "Jeppo kyrka"
+      ]
+    },
+    {
+      "title": "Jeppo blir kapell",
+      "date": {
+        "year": 1867,
+        "circa": false
+      },
+      "description": "Jeppo blev kapell under Nykarleby 1867, fick eget pastorat 1906 och blev självständig församling 1917.",
+      "people": [],
+      "places": [
+        "Jeppo"
+      ]
+    },
+    {
+      "title": "Nya kyrkoherdar i Nykarleby och Munsala",
+      "date": {
+        "year": 1874,
+        "circa": false
+      },
+      "description": "År 1874 kunde nya kyrkoherdar tillträda i både Nykarleby och Munsala församlingar.",
+      "people": [],
+      "places": [
+        "Munsala"
+      ]
+    },
+    {
+      "title": "Församlingarna förenas",
+      "date": {
+        "year": 2013,
+        "month": 1,
+        "day": 1,
+        "circa": false,
+        "text": "den första januari 2013"
+      },
+      "description": "Enligt beslut i april 2011 förenades Nykarleby, Munsala och Jeppo församlingar den 1 januari 2013.",
+      "people": [],
+      "places": [
+        "Munsala",
+        "Jeppo"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Kung Karl IX besöker för första gången sin nya socken Nykarleby och möts av ett enormt gästabud dit hela socknen bidragit. Sedan får bönderna betala en särskild kungagästabudsskatt i tre år för att täcka kalaset.",
+    "reason": "Kontrasten mellan festens överflöd och den långa skatten efteråt ger en tydlig och lite ironisk berättelse.",
+    "characters": [
+      "Karl IX"
+    ],
+    "places": [
+      "Nykarleby socken"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "9985df3b79805af0ea5e3c296000753663468be23c09132f431124a8823e181d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

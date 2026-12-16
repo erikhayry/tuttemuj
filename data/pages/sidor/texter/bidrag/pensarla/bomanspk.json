@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/bomanspk.htm",
   "title": "Maria Bomans pepparkakor",
-  "summary": "Maria Bomans pepparkaksrecept och en kort levnadsteckning över henne som seminariets husmor och matlagare.",
+  "summary": "Maria Boman (1900–1968) var husmor vid seminariet i Nykarleby och känd för god mat och sina pepparkakor. Lars Pensar delar receptet och berättar att hon hyste och bespisade seminarister i sitt hus på Seminariegatan 11 i Nystan.",
   "topics": [
     "recept",
     "pepparkakor",
+    "mat",
     "seminariet"
   ],
   "people": [
@@ -14,8 +15,7 @@
       "birthYear": 1900,
       "deathYear": 1968,
       "roles": [
-        "husmor",
-        "kokerska"
+        "husmor"
       ]
     },
     {
@@ -27,6 +27,13 @@
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Karin Pensar",
+      "alternateNames": [
+        "Karin"
+      ],
+      "roles": []
     }
   ],
   "places": [
@@ -35,6 +42,7 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Seminariegatan 11",
+      "description": "Maria Bomans hus i Nystan, där seminarister fick mat och husrum.",
       "geo": {
         "lat": 63.52474589999999,
         "lng": 22.524375,
@@ -56,22 +64,72 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Burkebo",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Seminaristernas matbespisning.",
+      "uses": [
+        {
+          "use": "matbespisning"
+        }
+      ]
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Maria Boman kom tillbaka till hemstaden",
+      "title": "Maria Boman återvänder",
       "date": {
         "year": 1943,
-        "circa": false
+        "circa": false,
+        "text": "1943"
       },
-      "people": [],
-      "places": []
+      "description": "Maria Boman kom tillbaka till Nykarleby och tog hand om seminaristernas matbespisning Burkebo.",
+      "people": [
+        "Maria Boman"
+      ],
+      "places": [
+        "Burkebo"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Maria Boman",
+      "place": "Seminariegatan 11",
+      "relation": "lived"
+    },
+    {
+      "person": "Maria Boman",
+      "place": "Burkebo",
+      "relation": "ran",
+      "startYear": 1943
+    },
+    {
+      "person": "Maria Boman",
+      "place": "Seminariet",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "142ca015ca8b31732ebaefa7a9755a561a2a84952b992e33854527145b4e6857",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

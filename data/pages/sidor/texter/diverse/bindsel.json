@@ -1,29 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/bindsel.html",
   "title": "Berättelse om ett bindsel och annat som grävts fram av Kenneth Frostdahl",
-  "summary": "Kenneth Frostdahl hittar ett träbindsel på morfarens vind och reder ut med familjen och bekanta vad det var och var Per Willman grävde fram det.",
+  "summary": "Kenneth Frostdahl hittade ett träbindsel på sin mormors vind på Gustav Adolfsgatan 25, ett knutformat trästycke som användes för att binda ihop bomstockar vid flottningen. Hans morfar Per Willman hade grävt fram det på Bådan vid Lillodjupet eller på Alön, tillsammans med resterna av en tjärtunna.",
   "topics": [
-    "bindsel",
+    "fynd",
     "flottning",
-    "Willman"
+    "bindsel",
+    "skärgården",
+    "minnen"
   ],
   "people": [
     {
       "name": "Kenneth Frostdahl",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "berättare"
+      ]
     },
     {
       "name": "Mirjam Willman",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "Mommo"
+      ],
+      "roles": [],
+      "description": "Kenneth Frostdahls mormor."
     },
     {
       "name": "Per Willman",
       "alternateNames": [
+        "Willmans Per",
         "Moffa"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Kenneth Frostdahls morfar som grävde fram bindslet."
     },
     {
       "name": "Boris Mattsson",
@@ -33,15 +42,22 @@
     {
       "name": "Johan Willman",
       "alternateNames": [],
+      "roles": [],
+      "description": "Kenneth Frostdahls morbror."
+    },
+    {
+      "name": "Edvin Marklund",
+      "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
     {
-      "name": "Gustav Adolfsgatan 25",
-      "kind": "building",
+      "name": "Willmans gård",
+      "kind": "farm",
       "alternateNames": [],
       "address": "Gustav Adolfsgatan 25",
+      "description": "Mommos hem, där bindslet hittades på vinden.",
       "geo": {
         "lat": 63.5239627,
         "lng": 22.5339941,
@@ -52,9 +68,15 @@
       }
     },
     {
+      "name": "Edvin Marklunds uthus",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
       "name": "Bådan",
-      "kind": "landmark",
+      "kind": "island",
       "alternateNames": [],
+      "description": "Platsen för Willmans villa.",
       "geo": {
         "lat": 63.6321026,
         "lng": 22.37423,
@@ -83,10 +105,44 @@
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Utgrävning vid Lillodjupet",
+      "date": {
+        "year": 1980,
+        "circa": true,
+        "text": "i början på 80-talet"
+      },
+      "description": "I början av 1980-talet grävde Per Willman vid Lillodjupet och hittade resterna av en båt under marken.",
+      "people": [
+        "Per Willman"
+      ],
+      "places": [
+        "Lillodjupet",
+        "Bådan"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Mirjam Willman",
+      "place": "Willmans gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Willmans gård",
+        "Edvin Marklunds uthus"
+      ]
+    }
+  ],
   "contentHash": "b01aafe6630d9b6f7e1c93fd2f910432748b39fb288829521f1968fc787eed17",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

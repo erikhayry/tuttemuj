@@ -1,27 +1,42 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/asping.html",
   "title": "Hilding och hans äspingar av Lars Pensar",
-  "summary": "Lars Pensar besöker Hilding Wiklund i augusti 2004 när han tillverkar en äsping, en urholkad båt av asp, på sin linda vid älven i Forsby.",
+  "summary": "I augusti 2004 höll Hilding Wiklund på att hugga ut en äsping, en urholkad båt av en aspstam, på sin linda vid älven nedanför Bro lägenhet i Forsby. Lars Pensar fotograferade hur han svedde och högg ur stocken med ett gammalt verktyg, samtidigt som han kokade tjära i en egen tjärmila.",
   "topics": [
-    "äsping",
     "båtbygge",
-    "hantverk"
+    "äsping",
+    "hantverk",
+    "tjärbränning",
+    "älven"
   ],
   "people": [
     {
       "name": "Hilding Wiklund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Byggde äspingar på sin linda vid älven i Forsby."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "fotograf",
+        "berättare"
       ]
     }
   ],
   "places": [
+    {
+      "name": "Hildings linda",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Linda vid älven nedanför Bro lägenhet i Forsby, en gång en holme."
+    },
+    {
+      "name": "Bro lägenhet",
+      "kind": "farm",
+      "alternateNames": []
+    },
     {
       "name": "Forsby",
       "kind": "village",
@@ -47,26 +62,92 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Pensar besökte Hilding Wiklund och hans äsping",
+      "title": "Hilding Wiklund bygger äsping",
       "date": {
         "year": 2004,
         "month": 8,
-        "circa": false
+        "day": 17,
+        "circa": false,
+        "text": "den 17 augusti 2004"
       },
+      "description": "Den 17 augusti 2004 fotograferade Lars Pensar hur Hilding Wiklund höll på att färdigställa en äsping på sin linda vid älven i Forsby.",
       "people": [
-        "Lars Pensar",
-        "Hilding Wiklund"
+        "Hilding Wiklund",
+        "Lars Pensar"
       ],
-      "places": []
+      "places": [
+        "Hildings linda",
+        "Forsby"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Gamle Hilding med sin påse bananer bjuder hem Lars till lindan vid älven, där han med eld och en gammaldags yxa gröper ur en aspstam till en järnåldersbåt. Båten flyter fint – den är bara lite för kort för honom, så han har redan valt ut nästa stam.",
+    "reason": "En egensinnig hantverkare som återskapar en uråldrig båt ger en varm och visuell berättelse.",
+    "characters": [
+      "Hilding Wiklund",
+      "Lars Pensar"
+    ],
+    "places": [
+      "Hildings linda"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Hilding Wiklund",
+      "place": "Hildings linda",
+      "relation": "worked"
+    },
+    {
+      "person": "Hilding Wiklund",
+      "place": "Hildings linda",
+      "relation": "built"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Hildings linda"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 2,
+      "places": [
+        "Hildings linda"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 3,
+      "places": [
+        "Hildings linda"
+      ],
+      "year": 2004
+    }
+  ],
   "contentHash": "4391e78863f0d4d8f270438ac4f0b2a41315dbd13397daf683e28b9e4b4c8023",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

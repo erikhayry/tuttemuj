@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/fannygyll.html",
-  "title": "Fanny Gylling, född Achrén av Lars Pensar",
-  "summary": "Lars Pensar berättar om Fanny Gylling, född Achrén från Nykarleby, och hennes och maken Edvard Gyllings tragiska öde i Sovjetunionen.",
+  "title": "Fanny Gylling, född Achrén",
+  "summary": "Fanny Achrén, dotter till provinsialläkaren i Nykarleby, gifte sig med den röde politikern Edvard Gylling och följde honom till Sovjetkarelen. Lars Pensar berättar hur båda föll i onåd: Edvard arkebuserades 1938 och Fanny dog i fångläger 1944.",
   "topics": [
-    "Fanny Gylling",
-    "Sovjetunionen",
-    "biografi"
+    "biografi",
+    "1918",
+    "sovjetunionen",
+    "emigration"
   ],
   "people": [
     {
@@ -13,8 +14,12 @@
       "alternateNames": [
         "Fanny Achrén"
       ],
+      "birthYear": 1885,
       "deathYear": 1944,
-      "roles": []
+      "roles": [
+        "chef för statscensuren"
+      ],
+      "description": "Nykarlebyflicka som arbetade i Sovjetstaten och dog i fångläger."
     },
     {
       "name": "Edvard Gylling",
@@ -22,79 +27,89 @@
       "birthYear": 1881,
       "deathYear": 1938,
       "roles": [
-        "filosofie doktor",
-        "politiker"
-      ]
+        "fil.dr",
+        "lantdagsman",
+        "statschef"
+      ],
+      "description": "Född i Kuopio, ekonomichef i den röda regeringen 1918 och sedan ledare för Karelska arbetarkommunen; arkebuserades i Komunarka."
     },
     {
       "name": "Alarik Achrén",
       "alternateNames": [],
       "roles": [
-        "provincialläkare"
+        "provinsialläkare"
+      ],
+      "description": "Fannys far, flyttade från Nykarleby till Ikalis och pensionerades 1913."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
       ]
     }
   ],
   "places": [],
   "events": [
     {
-      "title": "Edvard Gylling avrättades",
+      "title": "Fanny Gylling döms till fångläger",
+      "date": {
+        "year": 1937,
+        "circa": false,
+        "text": "1937"
+      },
+      "description": "Fanny Gylling, född Achrén i Nykarleby, dömdes till åtta år i sovjetiskt fångläger.",
+      "people": [
+        "Fanny Gylling"
+      ],
+      "places": []
+    },
+    {
+      "title": "Edvard Gylling arkebuseras",
       "date": {
         "year": 1938,
         "month": 6,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 juni 1938"
       },
+      "description": "Edvard Gylling avrättades på NKVD:s avrättningsplats Komunarka.",
       "people": [
         "Edvard Gylling"
       ],
       "places": []
     },
     {
-      "title": "Fanny Gylling dömdes till 8 års fånglägervistelse",
-      "date": {
-        "year": 1937,
-        "circa": false
-      },
-      "people": [
-        "Fanny Gylling"
-      ],
-      "places": []
-    },
-    {
-      "title": "Fanny Gylling dog i fånglägret",
+      "title": "Fanny Gylling dör i fånglägret",
       "date": {
         "year": 1944,
         "month": 9,
         "day": 6,
-        "circa": false
+        "circa": false,
+        "text": "den 6 september 1944"
       },
+      "description": "Fanny Gylling avled av umbäranden i fånglägret.",
       "people": [
         "Fanny Gylling"
       ],
-      "places": []
-    },
-    {
-      "title": "Alarik Achrén flyttade till Ikalis och pensionerades",
-      "date": {
-        "year": 1913,
-        "circa": false
-      },
-      "people": [],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En läkardotter från Nykarleby gifter sig med en kommunistisk politiker, flyr till Sverige och hamnar i Sovjetunionen, där hon till sist döms till fånglägret.",
-    "reason": "Ett dramatiskt livsöde över landsgränser, med ett tragiskt slut.",
+    "pitch": "Läkardottern Fanny från Nykarleby gifter sig med en röd politiker, flyr med honom till Sverige och bygger sedan upp Sovjetkarelen vid hans sida – tills Stalins utrensningar slår till mot dem båda.",
+    "reason": "Ett dramatiskt livsöde från småstad till Moskva, men sidan ger bara konturerna.",
     "characters": [
       "Fanny Gylling",
       "Edvard Gylling"
     ],
     "places": []
   },
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "34635329c7b89910a593e6458f8095fccf03f58b2db6d4c86d13b29fb237fc6d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

@@ -1,20 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/alkogard.htm",
   "title": "Gleisners – Alkogården av Kerstin Åström",
-  "summary": "Kerstin Åström berättar om gården vid Borgaregatan som kallades Alkogården eller Gleisners, om dess äldre ägare, Alkos filial från 1937 och hennes barndom där.",
+  "summary": "Alkogården vid Borgaregatan, byggd 1860 av postiljonen Karl Hammarlund, var från 1937 Alkos butik i Nykarleby. Kerstin Åström, vars far Georg Högbom ledde filialen, minns gårdens historia med konsul Carl Nylund, barndomen där fram till 1957 och hur dasset och slasket sköttes.",
   "topics": [
-    "gårdshistoria",
-    "Alko",
-    "Borgaregatan",
-    "barndomsminnen"
+    "stadsgårdar",
+    "alko",
+    "barndomsminnen",
+    "handel",
+    "vardagsliv"
   ],
   "people": [
+    {
+      "name": "Kerstin Åström",
+      "alternateNames": [
+        "Kerstin Högbom"
+      ],
+      "roles": [
+        "skribent"
+      ]
+    },
     {
       "name": "Karl Hammarlund",
       "alternateNames": [],
       "roles": [
-        "postiljon",
-        "ursprunglig ägare"
+        "postiljon"
       ]
     },
     {
@@ -23,7 +32,8 @@
       "roles": [
         "rådman",
         "handlande",
-        "konsul"
+        "konsul",
+        "redare"
       ]
     },
     {
@@ -32,18 +42,31 @@
       "roles": []
     },
     {
+      "name": "C. Alex. Björklund",
+      "alternateNames": [],
+      "roles": [
+        "normalskollärare"
+      ]
+    },
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
       "name": "Oskar Wilkman",
       "alternateNames": [],
       "roles": [
-        "apotekare",
-        "ägare"
+        "apotekare"
       ]
     },
     {
       "name": "Georg Högbom",
       "alternateNames": [],
+      "deathYear": 1957,
       "roles": [
-        "filialföreståndare"
+        "filialföreståndare",
+        "disponent"
       ]
     },
     {
@@ -54,23 +77,40 @@
       ]
     },
     {
-      "name": "Kerstin Åström",
-      "alternateNames": [
-        "Kerstin Högbom"
-      ],
+      "name": "Heidi Nystrand",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Nisse Österlund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gubben Enqvist",
+      "alternateNames": [],
       "roles": [
-        "skribent"
+        "latrintömmare"
       ]
     }
   ],
   "places": [
     {
       "name": "Alkogården",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [
         "Gleisners"
       ],
-      "description": "Gård med fasad mot Borgaregatan och flygel mot Gustav Adolfsgatan."
+      "description": "Stadsgård vid Borgaregatan och Gustav Adolfsgatan, numera riven.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "alkobutik",
+          "startYear": 1937
+        }
+      ]
     },
     {
       "name": "Borgaregatan",
@@ -97,16 +137,39 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Kisors",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Där Alkos filial fanns före 1937.",
+      "uses": [
+        {
+          "use": "alkobutik"
+        }
+      ]
+    },
+    {
+      "name": "Gulf-huset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Senare plats för Alko.",
+      "uses": [
+        {
+          "use": "alkobutik"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Gården byggdes",
+      "title": "Gården byggs",
       "date": {
         "year": 1860,
         "circa": false,
         "text": "byggnadsåret 1860"
       },
+      "description": "Postiljonen Karl Hammarlund byggde gården som senare kallades Alkogården vid Borgaregatan.",
       "people": [
         "Karl Hammarlund"
       ],
@@ -115,36 +178,163 @@
       ]
     },
     {
-      "title": "Alkoholiliikes filial flyttade till gården",
+      "title": "Nylunds handel upphör",
+      "date": {
+        "year": 1903,
+        "circa": false,
+        "text": "som upphörde 1903"
+      },
+      "description": "Konsul Carl Nylunds import-, export- och rederirörelse, som kanske hade sitt säte i gården mot Gustav Adolfsgatan, upphörde.",
+      "people": [
+        "Carl Nylund"
+      ],
+      "places": [
+        "Alkogården",
+        "Gustav Adolfsgatan"
+      ]
+    },
+    {
+      "title": "Alko flyttar in",
       "date": {
         "year": 1937,
-        "circa": false
+        "circa": false,
+        "text": "År 1937"
       },
+      "description": "Alkos filial i Nykarleby flyttade från Kisors till gården vid Borgaregatan, som då ägdes av apotekare Oskar Wilkman; Georg Högbom blev föreståndare och Agnes Fagerholm kassörska.",
       "people": [
-        "Oskar Wilkman"
+        "Oskar Wilkman",
+        "Georg Högbom",
+        "Agnes Fagerholm"
+      ],
+      "places": [
+        "Alkogården",
+        "Kisors"
+      ]
+    },
+    {
+      "title": "Alko köper gården",
+      "date": {
+        "year": 1940,
+        "circa": false,
+        "text": "I början av 1940-talet"
+      },
+      "description": "Alko köpte Alkogården av apotekare Wilkman, och föreståndaren Georg Högbom blev också disponent för fastigheten.",
+      "people": [
+        "Oskar Wilkman",
+        "Georg Högbom"
       ],
       "places": [
         "Alkogården"
       ]
     },
     {
-      "title": "Alko köpte gården av apotekare Wilkman",
+      "title": "Familjen Högbom flyttar",
       "date": {
-        "year": 1940,
-        "circa": true,
-        "text": "i början av 1940-talet"
+        "year": 1957,
+        "circa": false,
+        "text": "1957 då far avled"
       },
+      "description": "Georg Högbom dog och hans familj lämnade Alkogården åt nästa föreståndare.",
       "people": [
-        "Oskar Wilkman"
+        "Georg Högbom",
+        "Kerstin Åström"
       ],
       "places": [
         "Alkogården"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En liten flicka växer upp i Alkogården bland lådor med tomglas, en vild trädgård och ett uthus med frusna 'matschikgubbar', tills den krumbente Gubben Enqvist kommer med häst och kärra på våren. Kassörskan Agnes får ett kärleksbrev adresserat till 'Fröken Agnes Vaken Vaker Vakenholm'.",
+    "reason": "Vardagliga barndomsminnen och en rolig anekdot ger humoristiska och levande scener.",
+    "characters": [
+      "Kerstin Åström",
+      "Gubben Enqvist",
+      "Agnes Fagerholm"
+    ],
+    "places": [
+      "Alkogården"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Karl Hammarlund",
+      "place": "Alkogården",
+      "relation": "built",
+      "startYear": 1860,
+      "endYear": 1860
+    },
+    {
+      "person": "Karl Hammarlund",
+      "place": "Alkogården",
+      "relation": "owned"
+    },
+    {
+      "person": "C. Alex. Björklund",
+      "place": "Alkogården",
+      "relation": "lived"
+    },
+    {
+      "person": "Oskar Wilkman",
+      "place": "Alkogården",
+      "relation": "owned"
+    },
+    {
+      "person": "Georg Högbom",
+      "place": "Alkogården",
+      "relation": "lived",
+      "startYear": 1937,
+      "endYear": 1957
+    },
+    {
+      "person": "Georg Högbom",
+      "place": "Alkogården",
+      "relation": "ran",
+      "startYear": 1937,
+      "endYear": 1957
+    },
+    {
+      "person": "Kerstin Åström",
+      "place": "Alkogården",
+      "relation": "lived",
+      "endYear": 1957
+    },
+    {
+      "person": "Agnes Fagerholm",
+      "place": "Alkogården",
+      "relation": "worked",
+      "startYear": 1937
+    },
+    {
+      "person": "Agnes Fagerholm",
+      "place": "Gulf-huset",
+      "relation": "worked"
+    },
+    {
+      "person": "Heidi Nystrand",
+      "place": "Gulf-huset",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Alkogården",
+        "Borgaregatan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Alkogården"
+      ]
+    }
+  ],
   "contentHash": "5def5ff21e111e453217cba59c819be205c3763b5b34748f3442574012a5244d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

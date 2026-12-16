@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/herrklub.htm",
   "title": "En herrklubb i Nykarleby nedtecknat av Carl Nylund",
-  "summary": "Konsul Carl Nylund berättar om en herrklubb i Nykarleby, som träffades i en finnstuga och där man pratade, rökte och spelade vist, med ett gräl som slutade med att en kapten kastades ut genom fönstret.",
+  "summary": "Konsul Carl Nylund minns en herrklubb där ett tiotal stadsherrar en gång i veckan rökte, pratade, drack och spelade whist, först i rådman Swahns gård vid Lillgatan och sedan i Nylunds finnstuga. En gång slutade det i gräl när August Lybeck kastade kapten Kerrman ut genom fönstret.",
   "topics": [
     "herrklubb",
     "föreningsliv",
-    "branden"
+    "borgare",
+    "1800-talet"
   ],
   "people": [
     {
@@ -13,7 +14,8 @@
       "alternateNames": [],
       "roles": [
         "konsul"
-      ]
+      ],
+      "description": "Berättade om klubben; ägde finnstugan där den senare hölls."
     },
     {
       "name": "Swahn",
@@ -23,9 +25,12 @@
       ]
     },
     {
-      "name": "Fru Wahlström",
-      "alternateNames": [],
-      "roles": []
+      "name": "Wahlström",
+      "alternateNames": [
+        "Fru Wahlström"
+      ],
+      "roles": [],
+      "description": "Bakade i bagarstugan och höll traktering åt herrarna."
     },
     {
       "name": "August Lybeck",
@@ -45,28 +50,90 @@
       "roles": [
         "rådman"
       ]
+    },
+    {
+      "name": "Jogun Sjöberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Sundström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Sandström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Collander",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Digitaliserade texten."
     }
   ],
   "places": [
     {
+      "name": "Swahns gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Rådman Swahns gård vid Lillgatan som klarade sig i branden men revs vid gaturegleringen."
+    },
+    {
       "name": "Lillgatan",
       "kind": "street",
       "alternateNames": []
+    },
+    {
+      "name": "Carl Nylunds finnstuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Nybyggd stuga, 7 x 12 alnar, där herrklubben senare samlades."
     }
   ],
   "events": [],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Stadens herrar samlas en gång i veckan i en liten finnstuga för att prata, röka och spela vist. En kväll blir det gräl, och den starke August Lybeck kastar kapten Kerrman ut genom fönstret.",
-    "reason": "En kort men färgstark scen med tydliga karaktärer och en komisk slutpunkt.",
+    "potential": "high",
+    "pitch": "Ett tiotal stadsherrar samlas varje vecka i en liten stuga för att röka, dricka och spela whist medan fru Wahlström bakar. Men en kväll blir starke August Lybeck arg och kastar kapten Kerrman rakt ut genom fönstret.",
+    "reason": "Ett slutet sällskap, tobaksrök och ett plötsligt handgripligt gräl ger en färgstark scen.",
     "characters": [
       "August Lybeck",
-      "Kerrman"
+      "Kerrman",
+      "Wahlström",
+      "Carl Nylund"
     ],
-    "places": []
+    "places": [
+      "Carl Nylunds finnstuga",
+      "Swahns gård"
+    ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Swahn",
+      "place": "Swahns gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Carl Nylund",
+      "place": "Carl Nylunds finnstuga",
+      "relation": "built"
+    },
+    {
+      "person": "Wahlström",
+      "place": "Carl Nylunds finnstuga",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "240e9c20fb782cb5759b82a5f4bcc5bcb1fac0cd7d599e3b69ff468c7f7fb155",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

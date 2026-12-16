@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/korvkop.html",
-  "title": "Nattkorv med förhinder av Folke Holmström",
-  "summary": "Folke Holmström minns hur han en sommarkväll på 1950-talet blev gripen i korvkön vid Lundqvists korvkiosk för att ha kört motorcykel efter klockan 20.",
+  "title": "Nattkorv med förhinder",
+  "summary": "En sommarkväll i slutet av 1950-talet stod Folke Holmström i kön till Lundqvists korvkiosk på torget när poliserna tog honom till förhör, eftersom det var förbjudet att köra motorcykel i staden efter klockan 20. Länsmannen lade senare ner fallet, och en läsare berättar om en liknande upplevelse 1979.",
   "topics": [
     "korvkiosk",
+    "polis",
+    "motorcykel",
     "torget",
-    "1950-talet",
-    "polis"
+    "minnen"
   ],
   "people": [
     {
@@ -15,6 +16,21 @@
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Lundqvist",
+      "alternateNames": [],
+      "roles": [
+        "korvförsäljare"
+      ]
+    },
+    {
+      "name": "Bjarne Lundqvist",
+      "alternateNames": [
+        "Bjarne"
+      ],
+      "roles": [],
+      "description": "Son till Lundqvist, hade en kiosk på hjul."
     },
     {
       "name": "Antti Vironen",
@@ -38,13 +54,38 @@
       "roles": [
         "länsman"
       ]
+    },
+    {
+      "name": "Ulf Haglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Reijo Karkaus",
+      "alternateNames": [],
+      "roles": [
+        "polis"
+      ]
+    },
+    {
+      "name": "Stig Söderbacka",
+      "alternateNames": [],
+      "roles": [
+        "konstapel"
+      ]
     }
   ],
   "places": [
     {
       "name": "Lundqvists korvkiosk",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Korvkiosk i hörnet av torget.",
+      "uses": [
+        {
+          "use": "korvkiosk"
+        }
+      ]
     },
     {
       "name": "Torget",
@@ -62,7 +103,10 @@
     {
       "name": "Poliskammaren",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "poliskamarn",
+        "polisstationen"
+      ],
       "geo": {
         "lat": 63.5221649,
         "lng": 22.5310114,
@@ -71,13 +115,104 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Gleisners",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gårdsplan vid Borgaregatan."
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan 39",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Gustav Adolfsgatan 39",
+      "geo": {
+        "lat": 63.5263082,
+        "lng": 22.5350963,
+        "match": "address",
+        "gazetteerName": "gustav adolfsgatan 39",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Badhusstigen 1",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Badhusstigen 1",
+      "geo": {
+        "lat": 63.52143030000001,
+        "lng": 22.5220712,
+        "match": "address",
+        "gazetteerName": "badhusstigen 1",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "TB",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Förhör i stället för nattkorv",
+      "date": {
+        "year": 1955,
+        "endYear": 1959,
+        "circa": false,
+        "text": "under senare delen 50-talet"
+      },
+      "description": "Poliserna Antti Vironen och Teodor Lund tog Folke Holmström från korvkön vid torget till förhör för att han kört motorcykel i staden efter klockan 20.",
+      "people": [
+        "Folke Holmström",
+        "Antti Vironen",
+        "Teodor Lund"
+      ],
+      "places": [
+        "Lundqvists korvkiosk",
+        "Torget",
+        "Poliskammaren"
+      ]
+    },
+    {
+      "title": "Mopedförgasaren vid TB",
+      "date": {
+        "year": 1979,
+        "circa": false,
+        "text": "Sommaren 1979"
+      },
+      "description": "Polis Reijo Karkaus tog en ung mopedist till poliskammaren medan han blåste rent förgasaren vid TB, men han släpptes utan böter.",
+      "people": [
+        "Reijo Karkaus",
+        "Ulf Haglund",
+        "Stig Söderbacka"
+      ],
+      "places": [
+        "TB",
+        "Poliskammaren"
+      ]
+    }
+  ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En ung man står i kö vid korvkiosken när polisen kommer springande över esplanaden och för honom till poliskammaren för att ha kört motorcykel efter klockan 20. Någon korv blir det aldrig, men länsmannen ber till slut om ursäkt.",
-    "reason": "Komisk incident med polisjakt, förhör och oväntad upplösning.",
+    "pitch": "En ung motorcyklist står i korvkön på torget en sommarnatt när en hand landar på hans axel: två poliser har sprungit över esplanaden för att gripa honom för att han kört efter klockan 20. I stället för korv blir det förhör, tills länsmannen ber hans far om ursäkt.",
+    "reason": "Komisk konflikt mellan nitiska poliser och en hungrig ung man, med ett ironiskt slut.",
     "characters": [
       "Folke Holmström",
       "Antti Vironen",
@@ -90,8 +225,30 @@
       "Poliskammaren"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Lundqvist",
+      "place": "Lundqvists korvkiosk",
+      "relation": "ran"
+    },
+    {
+      "person": "Ulf Haglund",
+      "place": "Gustav Adolfsgatan 39",
+      "relation": "born"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lundqvists korvkiosk",
+        "Torget"
+      ]
+    }
+  ],
   "contentHash": "a145c37a0ec3706b92b979b49fba44e1f9956d76c5d7cecf823ae44b4699d8f3",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

@@ -1,13 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/nybo.htm",
   "title": "Villa Blomqvist/Nylund/Ahlqvist vid Andra Sjön av Mats Blomqvist",
-  "summary": "Mats Blomqvist berättar om villan Nybo vid Andra sjön och dess ägare från handlanden Ahlqvist och konsul Carl Nylund till familjen Blomqvist.",
+  "summary": "Den röda villan Nybo vid Bonäsvägens avtag till Andra sjön började som ett sommarvärdshus omkring 1864 och köptes på 1880-talet av konsul Carl Nylund. Mats Blomqvist berättar om ryska soldater i villan under första världskriget, familjens köp 1943 och försäljningen 2025.",
   "topics": [
-    "villa",
-    "Andrasjön",
-    "byggnadshistoria"
+    "sommarvillor",
+    "andra sjön",
+    "värdshus",
+    "släkt",
+    "första världskriget"
   ],
   "people": [
+    {
+      "name": "Mats Blomqvist",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
     {
       "name": "Richard Ahlqvist",
       "alternateNames": [],
@@ -18,18 +27,52 @@
     {
       "name": "Carl Nylund",
       "alternateNames": [],
+      "deathYear": 1918,
       "roles": [
+        "handelsman",
         "partsredare",
         "rådman",
-        "vicekonsul"
+        "svensk-norsk vicekonsul"
       ]
     },
     {
-      "name": "Mats Blomqvist",
+      "name": "Ellen Nylund",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "fröken"
       ]
+    },
+    {
+      "name": "Hjalmar Blomqvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mika Heikel",
+      "alternateNames": [],
+      "roles": [
+        "professor"
+      ]
+    },
+    {
+      "name": "Raoul Olsson",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "E. Alex. Westerlund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Anette Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Anders Fors",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -37,8 +80,21 @@
       "name": "Nybo",
       "kind": "building",
       "alternateNames": [
-        "Villa Nybo"
+        "Villa Blomqvist",
+        "Nylundska villan",
+        "Villa Nylund"
       ],
+      "description": "Tvåvånings rödmyllad villa vid Bonäsvägens avtag mot Andra sjön, byggd kring en gammal hustimra.",
+      "uses": [
+        {
+          "use": "sommarvärdshus",
+          "startYear": 1864
+        },
+        {
+          "use": "sommarvilla"
+        }
+      ],
+      "nameOrigin": "Mormodern sade till lantmätarna omkring 1945–46 att stället kallades Nybo, och så kom namnet på kartan.",
       "geo": {
         "lat": 63.51848187165512,
         "lng": 22.46728739137162,
@@ -49,9 +105,19 @@
       }
     },
     {
-      "name": "Marielund",
-      "kind": "building",
-      "alternateNames": []
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Bonäsvägen",
@@ -67,10 +133,33 @@
       }
     },
     {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [
+        "Alören"
+      ],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Marielund",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
       "name": "Sollefteågatan 8",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Torghallen"
+      ],
       "address": "Sollefteågatan 8",
+      "description": "Carl Nylunds gård efter branden; där står nu Torghallen.",
       "geo": {
         "lat": 63.52180139999999,
         "lng": 22.530978,
@@ -81,46 +170,254 @@
       }
     },
     {
-      "name": "Alören",
-      "kind": "island",
+      "name": "Nylunds badhus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid stranden där småbåtsmarinans sydligaste arm börjar."
+    },
+    {
+      "name": "Andra sjövägen",
+      "kind": "street",
       "alternateNames": [],
       "geo": {
-        "lat": 63.58255571909249,
-        "lng": 22.428276413635153,
+        "lat": 63.5219692,
+        "lng": 22.4894431,
         "match": "name",
-        "gazetteerName": "alören",
-        "gazetteerKind": "island",
-        "source": "manual"
+        "gazetteerName": "andrasjövägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Souranders villa",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Granskär",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Vaktstugan",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Hustimran flyttades till Andra sjön",
+      "title": "Hustimran flyttas till Andra sjön",
       "date": {
         "year": 1864,
-        "circa": true
+        "circa": true,
+        "text": "omkring 1864"
       },
+      "description": "Handlanden Richard Ahlqvist flyttade en gammal hustimra till Andra sjön och drev den som sommarvärdshus.",
       "people": [
         "Richard Ahlqvist"
+      ],
+      "places": [
+        "Nybo",
+        "Andra sjön"
+      ]
+    },
+    {
+      "title": "Marielund byggs",
+      "date": {
+        "year": 1870,
+        "circa": true,
+        "text": "troligen 1870"
+      },
+      "description": "Richard Ahlqvist byggde Marielund vid Andra sjön.",
+      "people": [
+        "Richard Ahlqvist"
+      ],
+      "places": [
+        "Marielund"
+      ]
+    },
+    {
+      "title": "Carl Nylund köper villan",
+      "date": {
+        "year": 1880,
+        "circa": true,
+        "text": "I början av 1880-talet"
+      },
+      "description": "Handelsmannen och konsuln Carl Nylund köpte villan och byggde ut den för sina många döttrar.",
+      "people": [
+        "Carl Nylund"
+      ],
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "title": "Rysk kanonbesättning i villan",
+      "date": {
+        "year": 1914,
+        "endYear": 1918,
+        "circa": false,
+        "text": "under första världskriget"
+      },
+      "description": "En rysk kanonbesättning bodde i villan vid Andra sjön och avväpnades i början av frihetskriget.",
+      "people": [],
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "title": "Carl Nylund dör",
+      "date": {
+        "year": 1918,
+        "month": 4,
+        "circa": false,
+        "text": "i april 1918"
+      },
+      "description": "Konsul Carl Nylund dog.",
+      "people": [
+        "Carl Nylund"
       ],
       "places": []
     },
     {
-      "title": "Marielund byggdes troligen",
+      "title": "Villan säljs till Blomqvist",
       "date": {
-        "year": 1870,
-        "circa": true
+        "year": 1943,
+        "month": 5,
+        "day": 7,
+        "circa": false,
+        "text": "den 7 maj 1943"
       },
+      "description": "Ellen Nylund annonserade ut villan vid Andra sjön, och Hjalmar Blomqvist hyrde och köpte den sedan.",
       "people": [
-        "Richard Ahlqvist"
+        "Ellen Nylund",
+        "Hjalmar Blomqvist"
       ],
-      "places": []
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "title": "Granhäcken faller",
+      "date": {
+        "year": 1958,
+        "circa": false,
+        "text": "1958"
+      },
+      "description": "Det mesta av granhäcken norr om villan Nybo föll i en nordvästlig storm.",
+      "people": [],
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "title": "Nybo säljs",
+      "date": {
+        "year": 2025,
+        "month": 9,
+        "day": 1,
+        "circa": false,
+        "text": "Den 1/9 2025"
+      },
+      "description": "Bröderna Blomqvist sålde Nybo till Anette och Anders Fors efter mer än 80 år.",
+      "people": [
+        "Anette Fors",
+        "Anders Fors"
+      ],
+      "places": [
+        "Nybo"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "I en sommarvilla vid Andra sjön inkvarteras en rysk kanonbesättning under första världskriget, och de uttråkade soldaterna klottrar på insidan av en garderob innan de avväpnas när frihetskriget bryter ut.",
+    "reason": "Krigets ankomst till en idyllisk sommarvilla ger en stark kontrast och en hemlighetsfull detalj.",
+    "characters": [],
+    "places": [
+      "Nybo",
+      "Andra sjön"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Richard Ahlqvist",
+      "place": "Nybo",
+      "relation": "ran"
+    },
+    {
+      "person": "Richard Ahlqvist",
+      "place": "Marielund",
+      "relation": "built",
+      "startYear": 1870,
+      "endYear": 1870
+    },
+    {
+      "person": "Carl Nylund",
+      "place": "Nybo",
+      "relation": "owned"
+    },
+    {
+      "person": "Carl Nylund",
+      "place": "Sollefteågatan 8",
+      "relation": "built"
+    },
+    {
+      "person": "Ellen Nylund",
+      "place": "Nybo",
+      "relation": "owned",
+      "endYear": 1943
+    },
+    {
+      "person": "Hjalmar Blomqvist",
+      "place": "Nybo",
+      "relation": "owned",
+      "startYear": 1943
+    },
+    {
+      "person": "Anette Fors",
+      "place": "Nybo",
+      "relation": "owned",
+      "startYear": 2025
+    },
+    {
+      "person": "Anders Fors",
+      "place": "Nybo",
+      "relation": "owned",
+      "startYear": 2025
+    },
+    {
+      "person": "Mats Blomqvist",
+      "place": "Nybo",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nybo"
+      ],
+      "year": 1890
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nybo"
+      ],
+      "year": 1915
+    },
+    {
+      "image": 3,
+      "places": [
+        "Nybo"
+      ],
+      "year": 1996
+    }
+  ],
   "contentHash": "06674ca6fafdcb506d0582f9ba77b0f43f144102904f80f110210f92470d6b06",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

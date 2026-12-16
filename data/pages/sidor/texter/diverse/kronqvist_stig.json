@@ -1,21 +1,47 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kronqvist_stig.html",
   "title": "Bakgrund till Stig Kronqvists innehav av Nykarleby Min barndoms och min ungdomsstad",
-  "summary": "Bakgrund till Stig Kronqvists innehav av Nykarleby Min barndoms och min ungdomsstad, med minnen från besök hos mormorsmor nära barnhemmet och om Josef Herler.",
+  "summary": "Stig Kronqvist berättar om sina barndomshelger hos mormorsmor Hanna Skog mitt emot Sparvboet i Nykarleby. Han minns barnhemsbarnen, Josef Herler och ett tavelbyte mot två äpplen 1967, och om sitt arbete på dagcentret i Missionshuset.",
   "topics": [
-    "barndomsminnen",
-    "barnhemmet",
-    "Josef Herler"
+    "minnen",
+    "släkt",
+    "barnhem",
+    "barndom"
   ],
   "people": [
     {
       "name": "Stig Kronqvist",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skribenten; bor på Älvbranten och är frivillig på Nykarleby Dagcenter."
     },
     {
       "name": "Hanna Skog",
+      "alternateNames": [
+        "gamla mommo",
+        "Tant Hanna"
+      ],
+      "roles": [],
+      "description": "Stig Kronqvists mormorsmor som bodde i Nykarleby."
+    },
+    {
+      "name": "Leif Nessler",
       "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Anna",
+      "alternateNames": [
+        "tant Anna"
+      ],
+      "roles": [],
+      "description": "God vän till Hanna Skog."
+    },
+    {
+      "name": "Adele Tillman",
+      "alternateNames": [
+        "tant Adele Tillman"
+      ],
       "roles": []
     },
     {
@@ -24,19 +50,31 @@
       "roles": []
     },
     {
-      "name": "Leif Nessler",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Adele Tillman",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Carl-Johan Eriksson",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Axel Kronqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Stig Kronqvists morfars far."
+    },
+    {
+      "name": "Nissas-Fi",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Stig Kronqvists morfars mor."
+    },
+    {
+      "name": "Leila Kronqvist",
+      "alternateNames": [
+        "Leila"
+      ],
+      "roles": [
+        "koordinator"
+      ],
+      "description": "Stig Kronqvists hustru, koordinator på Nykarleby Dagcenter."
     }
   ],
   "places": [
@@ -45,23 +83,147 @@
       "kind": "building",
       "alternateNames": [
         "Österbergs hus"
-      ]
+      ],
+      "description": "Numera Österbergs hus."
+    },
+    {
+      "name": "Brännon",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Axel Kronqvist bodde här uppe på backkrönet där ett nytt vitt hus står i dag."
+    },
+    {
+      "name": "Missionshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "dagcenter"
+        }
+      ],
+      "geo": {
+        "lat": 63.52168882172475,
+        "lng": 22.532311417528305,
+        "match": "name",
+        "gazetteerName": "brandkårshuset asgård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby Dagcenter",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Verksamhet för utstötta, missbrukare och människor med mentala problem, i Missionshuset."
+    },
+    {
+      "name": "Älvbranten",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52010876583659,
+        "lng": 22.521809223128855,
+        "match": "name",
+        "gazetteerName": "älvbranten",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Soklot",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "soklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Hanna Skog flyttade till ålderdomshem",
+      "title": "Hanna Skog byter tavla mot äpplen",
       "date": {
         "year": 1967,
-        "circa": false
+        "circa": false,
+        "text": "år 1967"
       },
+      "description": "När Hanna Skog 1967 flyttade till ålderdomshem gav hon Josef Herler en inramad bild av Borgå lantdag i utbyte mot två äpplen.",
+      "people": [
+        "Hanna Skog",
+        "Josef Herler"
+      ],
+      "places": []
+    },
+    {
+      "title": "Morfar flyttar till Jakobstad",
+      "date": {
+        "year": 1936,
+        "circa": false,
+        "text": "år 1936"
+      },
+      "description": "Stig Kronqvists morfar köpte hus i Jakobstad 1936 när han fick tjänst på Jakobstads Cellulosa.",
       "people": [],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Gamla mommo Hanna Skog måste flytta till ålderdomshem och ger bort sin finaste tavla till grannen Josef Herler. Betalningen blir två äpplen, ett till henne och ett till lille Stig.",
+    "reason": "En liten varm scen mellan generationer med ett roligt byte i centrum.",
+    "characters": [
+      "Hanna Skog",
+      "Josef Herler",
+      "Stig Kronqvist"
+    ],
+    "places": [
+      "Sparvboet"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Axel Kronqvist",
+      "place": "Brännon",
+      "relation": "lived"
+    },
+    {
+      "person": "Nissas-Fi",
+      "place": "Brännon",
+      "relation": "lived"
+    },
+    {
+      "person": "Stig Kronqvist",
+      "place": "Älvbranten",
+      "relation": "lived"
+    },
+    {
+      "person": "Leila Kronqvist",
+      "place": "Älvbranten",
+      "relation": "lived"
+    },
+    {
+      "person": "Stig Kronqvist",
+      "place": "Soklot",
+      "relation": "lived"
+    },
+    {
+      "person": "Stig Kronqvist",
+      "place": "Missionshuset",
+      "relation": "worked"
+    },
+    {
+      "person": "Leila Kronqvist",
+      "place": "Missionshuset",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "9e24135d04ac6f639bf1e3f91dac9321b30da95f880ec736f11d7efb05bf19f1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

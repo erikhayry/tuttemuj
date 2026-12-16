@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/vinter.htm",
-  "title": "Vinter med snö och is av Folke Holmström",
-  "summary": "Folke Holmström minns vintrarna som barn: kälkåkning i Apoteksbacken, sparkstötting och bandy.",
+  "title": "Uteliv – barndomsminnen från Nykarleby, del 2: Vinter med snö och is",
+  "summary": "Folke Holmström minns 1940- och 50-talens vintrar i Nykarleby: kälkåkning i Apoteksbacken, sparktåg på Borgaregatan, bandy på älvisen och backhoppning i älvbrinkarna. Han berättar om den enda bandymatchen mot seminaristerna 1957 och om skidtävlingarna med Karleborg som tävlingscentrum.",
   "topics": [
-    "barndomsminnen",
     "vinter",
-    "kälkåkning"
+    "skidåkning",
+    "bandy",
+    "backhoppning",
+    "barndomsminnen"
   ],
   "people": [
     {
@@ -18,16 +20,75 @@
     {
       "name": "Harriet Gleisner",
       "alternateNames": [
-        "Harriet Holmström"
+        "Harriet"
+      ],
+      "roles": [],
+      "description": "Folke Holmströms syster."
+    },
+    {
+      "name": "Ragnar Storå",
+      "alternateNames": [],
+      "roles": [
+        "biologilektor",
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Margareta Storå",
+      "alternateNames": [],
+      "roles": [
+        "teckningslärare"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Helena Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Svanhild Åbonde",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Birgitta Storå",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Rabbe Storå",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ingun Ingo",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Brita Hyyppä",
+      "alternateNames": [
+        "Brita Björkman"
       ],
       "roles": []
     },
     {
-      "name": "Liam Walberg",
+      "name": "Eva Hög",
       "alternateNames": [],
       "roles": [
-        "koloristerade"
+        "skidåkare"
       ]
+    },
+    {
+      "name": "Westerlund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Donerade vandringspokalen i skidåkning."
     }
   ],
   "places": [
@@ -35,12 +96,33 @@
       "name": "Apoteksbacken",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Barnvänlig kälkbacke ner mot älven.",
+      "uses": [
+        {
+          "use": "kälkbacke"
+        }
+      ],
       "geo": {
         "lat": 63.524462187408105,
         "lng": 22.527734294694085,
         "match": "name",
         "gazetteerName": "apoteksbacken",
         "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
         "source": "manual"
       }
     },
@@ -83,12 +165,274 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Skogsparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Med resterna av en damm och preparerade skidspår.",
+      "geo": {
+        "lat": 63.5266819425088,
+        "lng": 22.517727743444205,
+        "match": "name",
+        "gazetteerName": "skogsparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stennästräsket",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Några kilometer söder om staden längs Munsalavägen."
+    },
+    {
+      "name": "Munsalavägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.514881,
+        "lng": 22.5096763,
+        "match": "name",
+        "gazetteerName": "munsalavägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kraftverksdammen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5255386,
+        "lng": 22.5281527,
+        "match": "name",
+        "gazetteerName": "kraftverksdammen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Stora bron"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Ämbetshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På tomten fanns tidigare en skridskobana.",
+      "geo": {
+        "lat": 63.5221649,
+        "lng": 22.5310114,
+        "match": "name",
+        "gazetteerName": "ämbetshuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sockenstuguberget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.521384222901204,
+        "lng": 22.52662328781764,
+        "match": "name",
+        "gazetteerName": "sockenstuguberget",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Floraparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Folkhögskolans elevinternat",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Backlundsstranden",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Folkhögskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.527452,
+        "lng": 22.5269353,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Engs mangårdsbyggnad",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Nygård",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
+        "match": "name",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tävlingscentrum för de lokala skidtävlingarna.",
+      "uses": [
+        {
+          "use": "tävlingscentrum"
+        }
+      ],
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Älvens barn inför sportlovet",
+      "date": {
+        "year": 1950,
+        "circa": false,
+        "text": "inför sportlovet 1950"
+      },
+      "description": "Ragnar Storå fotograferade älvens barn på isen mellan kraftverksdammen och Storbron.",
+      "people": [
+        "Ragnar Storå",
+        "Lars Pensar",
+        "Helena Pensar",
+        "Margareta Storå"
+      ],
+      "places": [
+        "Nykarleby älv",
+        "Kraftverksdammen",
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Bandymatch mot seminaristerna",
+      "date": {
+        "year": 1957,
+        "circa": false,
+        "text": "Vintern 1957"
+      },
+      "description": "Stadens självlärda bandypojkar förlorade med 4–11 mot seminaristerna på skridskobanan där ämbetshuset senare byggdes, och fler bandymatcher spelades aldrig i Nykarleby.",
+      "people": [
+        "Folke Holmström"
+      ],
+      "places": [
+        "Ämbetshuset"
+      ]
+    },
+    {
+      "title": "Seger i byalagsskidningen",
+      "date": {
+        "year": 1956,
+        "circa": false,
+        "text": "1956"
+      },
+      "description": "Staden vann Westerlunds vandringspokal i skidåkning mot byarna, med Folke Holmström i niomannalaget.",
+      "people": [
+        "Folke Holmström"
+      ],
+      "places": [
+        "Karleborg"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Barn kopplar ihop sparkstöttingar till ett långt tåg som rusar nerför Borgaregatan, och pojkar bygger hopp i älvbrinken och lottar om vem som får vara Finland. Bandylaget utmanar seminaristerna och förlorar med 4–11.",
+    "reason": "Fartfyllda vinterlekar och en snöplig storförlust ger flera livfulla och roliga scener.",
+    "characters": [
+      "Folke Holmström"
+    ],
+    "places": [
+      "Borgaregatan",
+      "Backlundsstranden",
+      "Ämbetshuset"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Folke Holmström",
+      "place": "Bankgatan 2",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bankgatan 2"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Nykarleby älv",
+        "Kraftverksdammen",
+        "Storbron"
+      ],
+      "year": 1950
+    }
+  ],
   "contentHash": "71af68f5f7ee5f6a7a9c8d48a1495fa9382b40cfd945aecd99601883fe8029ad",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

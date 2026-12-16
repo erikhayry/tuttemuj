@@ -1,12 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/wik_henrik.html",
   "title": "Henrik Wik 1872–1949",
-  "summary": "Minnesord över läraren, organisten och bankföreståndaren Henrik Wik från Soklot, samt uppgifter om hans hustru Lovisas hotell i Wiks hörnet och Villa Elisa vid Andra sjön.",
+  "summary": "Läraren Henrik Wik (1872–1949) från Soklot var folkskollärare och kulturledare i Munsala och chef för Landtmannabankens kontor i Nykarleby. Minnesorden från Österbottniska Posten berättar om sångkören han startade och hans tidningsskrivande; en kommentar nämner hustrun Lovisas hotell i Wiks hörnet.",
   "topics": [
-    "lärare",
-    "kulturliv",
+    "biografi",
+    "skola",
+    "bank",
     "hotell",
-    "minnesruna"
+    "körsång",
+    "munsala"
   ],
   "people": [
     {
@@ -18,25 +20,34 @@
         "lärare",
         "organist",
         "bankföreståndare",
-        "redaktör"
+        "stadsfullmäktig",
+        "redaktör",
+        "sångare"
       ]
     },
     {
       "name": "Lovisa Wik",
-      "alternateNames": [],
+      "alternateNames": [
+        "Lovisa"
+      ],
       "roles": [
-        "hotellägare",
-        "restauratör"
-      ]
+        "hotellvärdinna",
+        "krögare"
+      ],
+      "description": "Henrik Wiks maka."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Digitaliserade texten."
     }
   ],
   "places": [
     {
       "name": "Soklot",
       "kind": "village",
-      "alternateNames": [
-        "Socklot"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -47,24 +58,114 @@
       }
     },
     {
-      "name": "Wiks hörnet",
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Munsala kyrkoby",
+      "kind": "village",
+      "alternateNames": [
+        "Munsala"
+      ],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Munsala kyrka",
       "kind": "building",
       "alternateNames": [],
-      "address": "Bankgatan–Östra esplanadgatan",
-      "description": "Hörngård där Lovisa Wik drev hotell och restaurang."
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ]
+    },
+    {
+      "name": "Landtmannabankens kontor",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bankkontor i Nykarleby.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
+    },
+    {
+      "name": "Kotka svenska samskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Wiks hörnet",
+      "kind": "building",
+      "alternateNames": [
+        "Wiks hotell"
+      ],
+      "address": "Bankgatan-Östra esplanadgatan",
+      "description": "Hörngård där Lovisa Wik drev hotell och restaurang.",
+      "uses": [
+        {
+          "use": "hotell"
+        },
+        {
+          "use": "restaurang"
+        }
+      ],
+      "geo": {
+        "lat": 63.5227237,
+        "lng": 22.5318378,
+        "match": "name",
+        "gazetteerName": "wiks hotell",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Villa Elisa",
       "kind": "building",
       "alternateNames": [],
-      "description": "Sommarrestaurang och pensionat vid Andra sjön."
+      "description": "Sommarrestaurang och pensionat vid Andra sjön.",
+      "uses": [
+        {
+          "use": "sommarrestaurang"
+        },
+        {
+          "use": "pensionat"
+        }
+      ]
     },
     {
-      "name": "Andrasjön",
+      "name": "Andra sjön",
       "kind": "waterbody",
-      "alternateNames": [
-        "Andra sjön"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -73,51 +174,164 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Wik utdimitterades från seminariet",
+      "title": "Henrik Wik föds",
       "date": {
-        "year": 1894,
-        "circa": false
+        "year": 1872,
+        "month": 8,
+        "day": 4,
+        "circa": false,
+        "text": "4.8 1872"
       },
+      "description": "Henrik Wik föddes i Soklot.",
       "people": [
         "Henrik Wik"
       ],
-      "places": []
+      "places": [
+        "Soklot"
+      ]
     },
     {
-      "title": "Wik föreståndare för Landtmannabankens kontor i Nykarleby",
+      "title": "Lärare och organist i Munsala",
+      "date": {
+        "year": 1894,
+        "circa": false,
+        "text": "utdimitterades 1894. Samma år blev han lärare i Munsala kyrkoby"
+      },
+      "description": "Henrik Wik utexaminerades från seminariet och blev lärare i Munsala kyrkoby och organist i Munsala kyrka, där han också startade sångkören.",
+      "people": [
+        "Henrik Wik"
+      ],
+      "places": [
+        "Nykarleby seminarium",
+        "Munsala kyrkoby",
+        "Munsala kyrka"
+      ]
+    },
+    {
+      "title": "Föreståndare för Landtmannabanken",
       "date": {
         "year": 1915,
         "endYear": 1920,
         "circa": false,
-        "text": "1915–1920"
+        "text": "År 1915 ... till 1920"
       },
+      "description": "Henrik Wik lämnade folkskolan och ledde Landtmannabankens kontor i Nykarleby.",
       "people": [
         "Henrik Wik"
       ],
-      "places": []
+      "places": [
+        "Landtmannabankens kontor"
+      ]
     },
     {
-      "title": "Wik avled i Nykarleby",
+      "title": "Lärare i Kotka",
+      "date": {
+        "year": 1921,
+        "endYear": 1935,
+        "circa": false,
+        "text": "Åren 1921–1935"
+      },
+      "description": "Henrik Wik undervisade i aritmetik, gymnastik och sång vid Kotka svenska samskola och gick sedan i pension.",
+      "people": [
+        "Henrik Wik"
+      ],
+      "places": [
+        "Kotka svenska samskola"
+      ]
+    },
+    {
+      "title": "Henrik Wik dör",
       "date": {
         "year": 1949,
         "month": 8,
         "day": 23,
         "circa": false,
-        "text": "23.8.1949"
+        "text": "23.8. 1949"
       },
+      "description": "Pensionerade läraren Henrik Wik dog hastigt i Nykarleby.",
       "people": [
         "Henrik Wik"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Henrik Wik",
+      "place": "Soklot",
+      "relation": "born",
+      "startYear": 1872,
+      "endYear": 1872
+    },
+    {
+      "person": "Henrik Wik",
+      "place": "Munsala kyrkoby",
+      "relation": "worked",
+      "startYear": 1894,
+      "endYear": 1915
+    },
+    {
+      "person": "Henrik Wik",
+      "place": "Munsala kyrka",
+      "relation": "worked",
+      "startYear": 1894
+    },
+    {
+      "person": "Henrik Wik",
+      "place": "Landtmannabankens kontor",
+      "relation": "ran",
+      "startYear": 1915,
+      "endYear": 1920
+    },
+    {
+      "person": "Henrik Wik",
+      "place": "Kotka svenska samskola",
+      "relation": "worked",
+      "startYear": 1921,
+      "endYear": 1935
+    },
+    {
+      "person": "Henrik Wik",
+      "place": "Nykarleby",
+      "relation": "died",
+      "startYear": 1949,
+      "endYear": 1949
+    },
+    {
+      "person": "Lovisa Wik",
+      "place": "Wiks hörnet",
+      "relation": "ran"
+    },
+    {
+      "person": "Lovisa Wik",
+      "place": "Villa Elisa",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "b1b8485fdf45b3815ff8c6bcbaada8998fa4c03f71e30412c921bd2a899a1e27",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

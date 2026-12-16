@@ -1,19 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/nsainfo.htm",
   "title": "QSL-kort från Nykarleby",
-  "summary": "Alf Blomqvist och sidan presenterar Nykarlebynejdens sändaramatörer r.f., deras bildande 1973–74 och QSL-kort från Nykarleby med länkar till kort från Jeppo och Munsala.",
+  "summary": "Sidan presenterar radioamatörföreningen Nykarlebynejdens sändaramatörer, grundad i Munsala 1973, och förklarar vad QSL-kort är. Alf Blomqvist berättar om föreningens syfte, lokaler i Munsala och styrelse.",
   "topics": [
     "radioamatörer",
     "föreningar",
-    "QSL-kort"
+    "qsl-kort",
+    "munsala"
   ],
   "people": [
     {
       "name": "Alf Blomqvist",
       "alternateNames": [],
       "roles": [
-        "sekreterare",
-        "bidragsgivare"
+        "sekreterare"
       ]
     },
     {
@@ -36,42 +36,88 @@
       "roles": [
         "sekreterare"
       ]
+    },
+    {
+      "name": "Pehr Hending",
+      "alternateNames": [],
+      "roles": [
+        "ordförande"
+      ]
+    },
+    {
+      "name": "Reijo Leppiniemi",
+      "alternateNames": [],
+      "roles": [
+        "kassör"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Munsala kommundel",
-      "kind": "district",
-      "alternateNames": []
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "NSA:s lokaler i Munsala",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Föreningens utrymmen i f.d. Munsala kommuns lokaler.",
+      "uses": [
+        {
+          "use": "föreningslokal"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Föreningen registrerades",
-      "date": {
-        "year": 1974,
-        "month": 3,
-        "day": 14,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Stiftelseurkunden daterades",
+      "title": "NSA grundas",
       "date": {
         "year": 1973,
         "month": 9,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "3.9.1973, Munsala"
       },
+      "description": "Ralf Hästbacka, Bertel Holmlund och Hans Wikman undertecknade stiftelseurkunden för Nykarlebynejdens sändaramatörer i Munsala.",
+      "people": [
+        "Ralf Hästbacka",
+        "Bertel Holmlund",
+        "Hans Wikman"
+      ],
+      "places": [
+        "Munsala"
+      ]
+    },
+    {
+      "title": "NSA registreras",
+      "date": {
+        "year": 1974,
+        "month": 3,
+        "day": 14,
+        "circa": false,
+        "text": "den 14 mars 1974"
+      },
+      "description": "Nykarlebynejdens sändaramatörer skrevs in i föreningsregistret.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "072699554b3a42741ae9c555afe5ff1f88b9c77c46cccf7b2c7bbad041c8336b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

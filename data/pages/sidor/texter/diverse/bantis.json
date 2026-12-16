@@ -1,27 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/bantis.htm",
-  "title": "Lätt att leda barnträdgård i stad av nykarleby-mått",
-  "summary": "Tidningsintervju med Rigmor Schauman, ny lärarinna vid Nykarleby barnträdgård, om kontakten med föräldrarna och den nya byggnaden vid Karleborgsgatan.",
+  "title": "Lätt att leda barnträdgård i stad av Nykarlebymått",
+  "summary": "En tidningsintervju från 1969 med Rigmor Schauman, ny lärarinna vid Nykarleby barnträdgård i en modern enplansbyggnad vid Karleborgsgatan. Hon berättar om 25 barn, mat från Normalskolans kök och nära kontakt med föräldrarna, och sidan visar ett gruppfoto med barn födda 1962–64.",
   "topics": [
     "barnträdgård",
-    "stadens regi",
-    "småstad"
+    "daghem",
+    "barn",
+    "1960-talet",
+    "intervju"
   ],
   "people": [
     {
       "name": "Rigmor Schauman",
       "alternateNames": [
-        "Rigmor Blomqvist"
+        "Rigmor Blomqvist",
+        "Tytti",
+        "Tant Rigmor"
       ],
       "roles": [
         "barnträdgårdslärarinna"
-      ]
+      ],
+      "description": "Utexaminerad från Jakobstads barnträdgårdsseminarium 1961."
     },
     {
       "name": "Monica Andberg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Monika Andberg"
+      ],
       "roles": [
         "barnträdgårdslärarinna"
+      ],
+      "description": "Föregångare till Rigmor Schauman."
+    },
+    {
+      "name": "Fredrik Liljeström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ett av barnen i barnträdgården."
+    },
+    {
+      "name": "Bror Åström",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
       ]
     }
   ],
@@ -29,7 +50,22 @@
     {
       "name": "Nykarleby barnträdgård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Karleborgsgatan",
+      "description": "Modern enplansbyggnad vid Karleborgsgatan, i stadens regi från omkring 1966.",
+      "uses": [
+        {
+          "use": "barnträdgård"
+        }
+      ],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "address",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Karleborgsgatan",
@@ -43,12 +79,84 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Barnträdgårdens mat kom från normalskolans kök.",
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Julfest i barnträdgården",
+      "date": {
+        "year": 1968,
+        "circa": false
+      },
+      "description": "Vid julfesten 1968 i Nykarleby barnträdgård öppnade barnen en julklapp med en lastbil.",
+      "people": [],
+      "places": [
+        "Nykarleby barnträdgård"
+      ]
+    },
+    {
+      "title": "Intervju med Rigmor Schauman",
+      "date": {
+        "year": 1969,
+        "month": 8,
+        "day": 6,
+        "circa": false,
+        "text": "Jakobstads Tidning 6 augusti 1969"
+      },
+      "description": "Jakobstads Tidning intervjuade 1969 Rigmor Schauman, ny lärarinna vid Nykarleby barnträdgård vid Karleborgsgatan.",
+      "people": [
+        "Rigmor Schauman"
+      ],
+      "places": [
+        "Nykarleby barnträdgård"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Rigmor Schauman",
+      "place": "Nykarleby barnträdgård",
+      "relation": "worked"
+    },
+    {
+      "person": "Monica Andberg",
+      "place": "Nykarleby barnträdgård",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby barnträdgård"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby barnträdgård"
+      ],
+      "year": 1968
+    }
+  ],
   "contentHash": "85fb767af94c85126170377a653729b20eb284d9684988b027655186ca949d04",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

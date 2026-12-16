@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/normen.htm",
-  "title": "Hågkomster från min skoltid i Nykarleby, Del 1 Normalskolan av Folke Holmström",
-  "summary": "Folke Holmström minns skolstarten i Normalskolan hösten 1947, byggnaden och skolans vardag.",
+  "title": "Hågkomster från min skoltid i Nykarleby, del 1: Normalskolan",
+  "summary": "Folke Holmström gick i seminariets övningsskola Normen, jugendhuset vid torget från 1908, åren 1946–1950. Han minns det ändlösa köandet, överlärare Virgot som straffade den som gick ut på torget och seminaristerna som övningsundervisade, men också julfester och slöjdtävlingar.",
   "topics": [
-    "Normalskolan",
-    "skolminnen",
-    "1940-talet"
+    "skola",
+    "normalskolan",
+    "seminariet",
+    "barndomsminnen"
   ],
   "people": [
     {
@@ -14,14 +15,58 @@
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Eva Hellman",
+      "alternateNames": [],
+      "roles": [
+        "klasslärare"
+      ]
+    },
+    {
+      "name": "Johannes Åbonde",
+      "alternateNames": [],
+      "roles": [
+        "klasslärare",
+        "folkskolinspektor"
+      ]
+    },
+    {
+      "name": "Otto G. Holmberg",
+      "alternateNames": [
+        "Virgot"
+      ],
+      "roles": [
+        "överlärare",
+        "skolföreståndare"
+      ]
+    },
+    {
+      "name": "Paul Jansson",
+      "alternateNames": [],
+      "roles": [
+        "lärarkandidat",
+        "ackompanjatör",
+        "dirigent",
+        "tonsättare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Normen",
+      "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [
-        "Seminariets övningsskola"
+        "Normen",
+        "Seminariets övningsskola",
+        "Övningsskolan"
+      ],
+      "description": "Jugendhus i fyra våningar vid torget, taget i bruk 1908, länge ortens största stenbyggnad.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1908
+        }
       ],
       "geo": {
         "lat": 63.52274980000001,
@@ -30,6 +75,19 @@
         "gazetteerName": "normen",
         "gazetteerKind": "building",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
       }
     },
     {
@@ -46,33 +104,121 @@
       }
     },
     {
-      "name": "Torget",
-      "kind": "landmark",
+      "name": "Seminariet",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
+        "lat": 63.5263663,
+        "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Idrottsplanen",
+      "kind": "landmark",
+      "alternateNames": [
+        "Sportplanen"
+      ]
     }
   ],
   "events": [
     {
-      "title": "Normalskolan togs i bruk",
+      "title": "Normen tas i bruk",
       "date": {
         "year": 1908,
-        "circa": false
+        "circa": false,
+        "text": "redan 1908"
       },
+      "description": "Seminariets övningsskola Normen, ett jugendhus vid torget i Nykarleby, togs i bruk.",
       "people": [],
-      "places": []
+      "places": [
+        "Normalskolan"
+      ]
+    },
+    {
+      "title": "Skolstart i Normen",
+      "date": {
+        "year": 1946,
+        "circa": false,
+        "text": "hösten 1946"
+      },
+      "description": "Folke Holmström började i seminariets övningsskola Normen med Eva Hellman som klasslärare.",
+      "people": [
+        "Folke Holmström",
+        "Eva Hellman"
+      ],
+      "places": [
+        "Normalskolan"
+      ]
+    },
+    {
+      "title": "Paul Jansson dimitteras",
+      "date": {
+        "year": 1949,
+        "circa": false,
+        "text": "dimissionen från seminariet 1949"
+      },
+      "description": "Lärarkandidaten Paul Jansson dimitterades från seminariet i Nykarleby.",
+      "people": [
+        "Paul Jansson"
+      ],
+      "places": [
+        "Seminariet"
+      ]
+    },
+    {
+      "title": "Gymnastikfest på nya idrottsplanen",
+      "date": {
+        "year": 1950,
+        "month": 6,
+        "day": 17,
+        "circa": false,
+        "text": "den 17–18 juni"
+      },
+      "description": "550 folkskolbarn uppträdde inför 3 000 åskådare på Nykarlebys nya, halvfärdiga idrottsplan.",
+      "people": [],
+      "places": [
+        "Idrottsplanen"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Elever som klivit ut på det förbjudna torget får stå i givakt i korridoren på fredagen medan överlärare Virgot vakar. En pojke som inte håller sig lättar på trycket i en lärares galoscher medan de andra fnissar.",
+    "reason": "Absurd skoldisciplin, en respektingivande lärare och barnsligt bus ger en rolig och tidstypisk scen.",
+    "characters": [
+      "Otto G. Holmberg",
+      "Folke Holmström"
+    ],
+    "places": [
+      "Normalskolan",
+      "Torget"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Eva Hellman",
+      "place": "Normalskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "Johannes Åbonde",
+      "place": "Normalskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "Otto G. Holmberg",
+      "place": "Normalskolan",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "4a799f6bc629c52669601b5f25a7d170ebbc3a0c96eb9f346bfa49d567e6c2b3",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:36.266Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/karlebga.htm",
-  "title": "Östra Lång gatan och Karleborgsgatan",
-  "summary": "Foto av Östra Långgatan från omkring 1900 jämfört med ett nytt foto från januari 2024, där högra sidan nästan är oförändrad.",
+  "title": "Östra Långgatan och Karleborgsgatan",
+  "summary": "Ett vinterfoto från omkring 1900 visar Östra Långgatan, i dag Karleborgsgatan, mot norr vid korsningen med Södra Torggatan, med Karlssons smedja mellan flyttblocken. Ett jämförelsefoto från januari 2024 visar att nästan inget ändrats på högra sidan på 120 år.",
   "topics": [
-    "Östra Långgatan",
-    "jämförelsebild",
-    "gatuvy"
+    "gator",
+    "då och nu",
+    "vinter",
+    "smedja"
   ],
   "people": [
     {
@@ -16,19 +17,23 @@
       ]
     },
     {
+      "name": "Bo Kronqvist",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
+    {
       "name": "Georg Karlsson",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Byggde en gård vid gatan 1961."
     },
     {
       "name": "Bjarne Fors",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Bo Kronqvist",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Byggde gården till vänster i mitten av 1970-talet."
     }
   ],
   "places": [
@@ -36,7 +41,8 @@
       "name": "Östra Långgatan",
       "kind": "street",
       "alternateNames": [
-        "Karleborgsgatan"
+        "Karleborgsgatan",
+        "Östra Lång gatan"
       ],
       "geo": {
         "lat": 63.52146055959843,
@@ -50,7 +56,9 @@
     {
       "name": "Södra Torggatan",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Södra Torg gatan"
+      ],
       "geo": {
         "lat": 63.521850546282025,
         "lng": 22.53077032844419,
@@ -63,34 +71,84 @@
     {
       "name": "Karlssons smedja",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Smedja mellan flyttblocken.",
+      "uses": [
+        {
+          "use": "smedja"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Georg Karlsson byggde en gård",
+      "title": "Georg Karlsson bygger gård",
       "date": {
         "year": 1961,
         "circa": false
       },
-      "people": [],
-      "places": []
+      "description": "Georg Karlsson byggde 1961 en gård vid Karleborgsgatan.",
+      "people": [
+        "Georg Karlsson"
+      ],
+      "places": [
+        "Östra Långgatan"
+      ]
     },
     {
-      "title": "Jämförelsefoto togs under Topeliusveckan",
+      "title": "Bjarne Fors bygger gård",
+      "date": {
+        "year": 1974,
+        "endYear": 1976,
+        "circa": true,
+        "text": "i mitten på sjuttiotalet"
+      },
+      "description": "I mitten av 1970-talet byggde Bjarne Fors en gård vid Karleborgsgatan.",
+      "people": [
+        "Bjarne Fors"
+      ],
+      "places": [
+        "Östra Långgatan"
+      ]
+    },
+    {
+      "title": "Jämförelsefoto under Topeliusveckan",
       "date": {
         "year": 2024,
         "month": 1,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 januari 2024"
       },
+      "description": "Den 13 januari 2024 togs ett jämförelsefoto av Karleborgsgatan under Topeliusveckan.",
       "people": [],
-      "places": []
+      "places": [
+        "Östra Långgatan"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Östra Långgatan",
+        "Södra Torggatan",
+        "Karlssons smedja"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Östra Långgatan"
+      ],
+      "year": 2024
+    }
+  ],
   "contentHash": "66a4111088841c4158a204c86399424051e227bbdd8e5ed0dde5291758ce45fa",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

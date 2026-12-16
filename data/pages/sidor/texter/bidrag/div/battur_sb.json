@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/battur_sb.html",
   "title": "En roddtur på älven sommaren 1972 av Sven Bertlin",
-  "summary": "Fotoserie från en roddtur på älven 1972 med stopp vid Brunnsholmarna, stadskvarnen, storbron, kyrkan, Floraparken, kraftverket, Kuddnäs och hamnen, med kommentarer om hur miljön förändrats.",
+  "summary": "Sommaren 1972 rodde Sven Bertlin och Lars Pensar på älven mellan Brunnsholmarna och kraftverket i Nykarleby och fotograferade. Bilderna visar bland annat stadskvarnen, storbron och kyrkan, Floraparken, kraftverkets dammluckor, Kuddnäs vind, Frihetsmonumentet och Gamla hamn.",
   "topics": [
     "älven",
     "fotografi",
     "kraftverket",
+    "roddtur",
     "1970-talet"
   ],
   "people": [
@@ -20,15 +21,14 @@
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "bidragsgivare"
+        "skribent"
       ]
     },
     {
       "name": "Peter Gullback",
       "alternateNames": [],
-      "roles": [
-        "kolorerade fotona"
-      ]
+      "roles": [],
+      "description": "Kolorerade bilderna."
     },
     {
       "name": "Fredrik Eng",
@@ -46,9 +46,62 @@
       "roles": [
         "skulptör"
       ]
+    },
+    {
+      "name": "Rabbe Storå",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ragnar Storå",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Margareta Storå",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
     }
   ],
   "places": [
+    {
+      "name": "Forsvik",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Nedanför Badhusstigen."
+    },
+    {
+      "name": "Badhusstigen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52254449999999,
+        "lng": 22.5185687,
+        "match": "name",
+        "gazetteerName": "badhusstigen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Brunnsholmarna",
       "kind": "island",
@@ -63,14 +116,32 @@
       }
     },
     {
-      "name": "Engs garveri",
+      "name": "Kraftverket",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -81,9 +152,23 @@
       }
     },
     {
+      "name": "Engs garveri",
+      "kind": "building",
+      "alternateNames": [
+        "Engs"
+      ],
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ]
+    },
+    {
       "name": "Herlerska gården",
-      "kind": "farm",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "Herlers"
+      ],
       "geo": {
         "lat": 63.52093372972557,
         "lng": 22.525638386685962,
@@ -97,7 +182,6 @@
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bro från 1817.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -113,7 +197,11 @@
       "alternateNames": [
         "Sankta Birgitta kyrka"
       ],
-      "description": "Kyrka från 1708.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -122,6 +210,11 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Kyrkstranden",
+      "kind": "other",
+      "alternateNames": []
     },
     {
       "name": "Holmströms magasin",
@@ -135,6 +228,11 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Normens pumphus",
+      "kind": "building",
+      "alternateNames": []
     },
     {
       "name": "Gråstenskällaren",
@@ -151,8 +249,18 @@
     },
     {
       "name": "Holmströmska gården",
-      "kind": "farm",
-      "alternateNames": []
+      "kind": "building",
+      "alternateNames": [
+        "Holmströms"
+      ],
+      "geo": {
+        "lat": 63.52334137631144,
+        "lng": 22.526668366978203,
+        "match": "name",
+        "gazetteerName": "holmströms gård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Floraparken",
@@ -160,7 +268,7 @@
       "alternateNames": [
         "Fåfängan"
       ],
-      "description": "Statyn Flora restes 1937.",
+      "nameOrigin": "Kallades Fåfängan till minne av Lihéns trädgård tills Malmbergs staty Flora restes 1937.",
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -171,21 +279,44 @@
       }
     },
     {
-      "name": "Kraftverket",
-      "kind": "building",
+      "name": "Stockrännan",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Brännskata fiskehamn",
+      "kind": "other",
       "alternateNames": [],
+      "description": "I Vexala; dit flyttades fackverksbron."
+    },
+    {
+      "name": "Seminariets byggnad för övningsämnen",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Kristliga folkhögskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Folkhögskolan"
+      ],
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
       "geo": {
-        "lat": 63.5253938,
-        "lng": 22.528767,
+        "lat": 63.5275083,
+        "lng": 22.5269437,
         "match": "name",
-        "gazetteerName": "kraftverket",
+        "gazetteerName": "kristliga folkhögskolan i nykarleby",
         "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
       "name": "Tullstranden",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
       "geo": {
         "lat": 63.5278562,
@@ -197,8 +328,13 @@
       }
     },
     {
-      "name": "Kuddnäs",
+      "name": "Seminariets verkstadsbyggnad",
       "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -212,34 +348,96 @@
     {
       "name": "Frihetsmonumentet",
       "kind": "landmark",
+      "alternateNames": [],
+      "description": "Vid gravgården."
+    },
+    {
+      "name": "Gamla hamn",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.528147961516225,
+        "lng": 22.532372737074724,
+        "match": "name",
+        "gazetteerName": "gamla hamn",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Beckbruket",
+      "kind": "other",
       "alternateNames": []
     },
     {
-      "name": "Forsvik",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Nedanför Badhusstigen."
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [
+        "nykarleby samskola"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Roddtur på älven med båten Joh-Anna",
+      "title": "Kyrkan byggs",
       "date": {
-        "year": 1972,
-        "circa": false
+        "year": 1708,
+        "circa": false,
+        "text": "Sankta Birgitta kyrka från 1708"
       },
-      "people": [
-        "Sven Bertlin",
-        "Lars Pensar"
-      ],
-      "places": []
+      "description": "Nykarleby kyrka, Sankta Birgitta kyrka, byggdes.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
     },
     {
-      "title": "Floraparken fick statyn Flora",
+      "title": "Storbron byggs",
+      "date": {
+        "year": 1817,
+        "circa": false,
+        "text": "Storbron från 1817"
+      },
+      "description": "Storbron över älven i Nykarleby byggdes.",
+      "people": [],
+      "places": [
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Frihetsmonumentet",
+      "date": {
+        "year": 1920,
+        "circa": false,
+        "text": "Frihetsmonumentet från 1920"
+      },
+      "description": "Frihetsmonumentet vid gravgården i Nykarleby restes.",
+      "people": [],
+      "places": [
+        "Frihetsmonumentet"
+      ]
+    },
+    {
+      "title": "Florastatyn reses",
       "date": {
         "year": 1937,
-        "circa": false
+        "circa": false,
+        "text": "Flora restes 1937"
       },
+      "description": "Viktor Malmbergs staty Flora restes i parken som sedan kallats Floraparken.",
       "people": [
         "Viktor Malmberg"
       ],
@@ -248,20 +446,194 @@
       ]
     },
     {
-      "title": "Kraftverket byggdes ut",
+      "title": "Folkhögskolans internat",
       "date": {
-        "year": 1984,
-        "circa": false
+        "year": 1945,
+        "circa": false,
+        "text": "internatet från 1945"
       },
+      "description": "Kristliga folkhögskolans internat vid älven byggdes.",
+      "people": [],
+      "places": [
+        "Kristliga folkhögskolan"
+      ]
+    },
+    {
+      "title": "Dammen höjs och gångbron byggs",
+      "date": {
+        "year": 1962,
+        "circa": false,
+        "text": "dammen höjdes och gångbron byggdes 1962"
+      },
+      "description": "Dammen vid kraftverket i Nykarleby höjdes och en gångbro byggdes.",
       "people": [],
       "places": [
         "Kraftverket"
       ]
+    },
+    {
+      "title": "Seminariets övningsämnesbyggnad",
+      "date": {
+        "year": 1963,
+        "circa": false,
+        "text": "stod färdig 1963"
+      },
+      "description": "Seminariets byggnad för övningsämnen vid älven blev klar.",
+      "people": [],
+      "places": [
+        "Seminariets byggnad för övningsämnen"
+      ]
+    },
+    {
+      "title": "Roddtur på älven",
+      "date": {
+        "year": 1972,
+        "circa": false,
+        "text": "Sommaren -72"
+      },
+      "description": "Sven Bertlin och Lars Pensar rodde båten Joh-Anna på älven mellan Brunnsholmarna och kraftverket och fotograferade.",
+      "people": [
+        "Sven Bertlin",
+        "Lars Pensar"
+      ],
+      "places": [
+        "Forsvik",
+        "Brunnsholmarna",
+        "Kraftverket"
+      ]
+    },
+    {
+      "title": "Kraftverket byggs ut",
+      "date": {
+        "year": 1984,
+        "circa": false,
+        "text": "kraftverksbygget 1984"
+      },
+      "description": "Vid kraftverksbygget byggdes en fem meter hög vall och Floraparken skövlades; kraftverkets nedersta fönsterrad sattes igen.",
+      "people": [],
+      "places": [
+        "Kraftverket",
+        "Floraparken"
+      ]
+    },
+    {
+      "title": "Kuddnäs renoveras",
+      "date": {
+        "year": 2017,
+        "endYear": 2018,
+        "circa": false,
+        "text": "renoveringen 2017–18"
+      },
+      "description": "Kuddnäs renoverades och husmodellerna från torget före stadsbranden flyttades på vinden.",
+      "people": [],
+      "places": [
+        "Kuddnäs"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Ragnar Storå",
+      "place": "Samskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "Margareta Storå",
+      "place": "Samskolan",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brunnsholmarna",
+        "Stadskvarnen",
+        "Engs garveri"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Stadskvarnen",
+        "Herlerska gården"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Storbron",
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Kyrkstranden",
+        "Holmströms magasin",
+        "Normens pumphus",
+        "Gråstenskällaren"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Holmströmska gården"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Floraparken"
+      ]
+    },
+    {
+      "image": 7,
+      "places": [
+        "Kraftverket",
+        "Stockrännan",
+        "Seminariets byggnad för övningsämnen",
+        "Kristliga folkhögskolan"
+      ]
+    },
+    {
+      "image": 8,
+      "places": [
+        "Tullstranden"
+      ]
+    },
+    {
+      "image": 9,
+      "places": [
+        "Kraftverket",
+        "Seminariets verkstadsbyggnad"
+      ]
+    },
+    {
+      "image": 10,
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "image": 11,
+      "places": [
+        "Frihetsmonumentet"
+      ]
+    },
+    {
+      "image": 12,
+      "places": [
+        "Gamla hamn",
+        "Beckbruket"
+      ],
+      "year": 1973
+    }
+  ],
   "contentHash": "6d730e33b89fe471eab529ee868fef8ee655aeaaaef38edd1537e673ea5aaefa",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

@@ -1,32 +1,117 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/falck.html",
-  "title": "Smådrag från 1850-talets Nykarleby av Lars Pensar.",
-  "summary": "Anteckningar ur tullförvaltaren Petter Jacob Falcks gamla statskalendrar ger glimtar av livet i Nykarleby på 1850-talet, bland annat en överraskning vid hans 50-årsfest på Kuddnäs.",
+  "title": "Smådrag från 1850-talets Nykarleby",
+  "summary": "Tullförvaltaren Petter Jacob Falck skrev korta dagboksnoteringar i sina statskalendrar på 1850- och 1860-talen. K. V. Åkerblom gick 1911 igenom dem och visar ett livligt sällskapsliv i Nykarleby, med baler, jakter, båtar som sjösattes på Alörn och möten med Topelius och Runeberg.",
   "topics": [
-    "tullförvaltare",
+    "tullen",
+    "sällskapsliv",
     "1850-talet",
-    "dagboksanteckningar"
+    "dagbok",
+    "skeppsbyggnad"
   ],
   "people": [
     {
       "name": "Petter Jacob Falck",
-      "alternateNames": [],
+      "alternateNames": [
+        "P. J. Falck",
+        "Petter Falck"
+      ],
+      "birthYear": 1804,
       "roles": [
         "tullförvaltare"
-      ]
+      ],
+      "description": "Tullförvaltare i Nykarleby från 1841, bodde på Kuddnäs och fick krigsmedalj för tjänster under krigsåren 1854–55."
+    },
+    {
+      "name": "Ulla Lönnroth",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Petter Jacob Falcks hustru."
+    },
+    {
+      "name": "Eva Lönnroth",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Falcks svärmor, avled i oktober 1857."
+    },
+    {
+      "name": "Dorothe Lönnroth",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Släkting till Falcks hustru, dog i Borgå 1854 innan hennes trolovade hunnit hem."
+    },
+    {
+      "name": "Frans Falck",
+      "alternateNames": [],
+      "roles": [
+        "kapten"
+      ],
+      "description": "Falcks son, fick 1865 rätt att föra finskt ångfartyg."
+    },
+    {
+      "name": "Knut Falck",
+      "alternateNames": [],
+      "birthYear": 1837,
+      "deathYear": 1863,
+      "roles": [
+        "student"
+      ],
+      "description": "Falcks son, född i Helsingfors, dog under en badresa i Stockholm."
+    },
+    {
+      "name": "Alexandra Falck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Falcks dotter, gift med assessor Oskar Leonard Lindbohm."
+    },
+    {
+      "name": "Oskar Leonard Lindbohm",
+      "alternateNames": [],
+      "roles": [
+        "assessor"
+      ],
+      "description": "Gift med Alexandra Falck; paret donerade en altartavla."
     },
     {
       "name": "P. Lundmark",
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
+      ],
+      "description": "Falcks företrädare som tullförvaltare."
+    },
+    {
+      "name": "Catharina Sofia Calamnius",
+      "alternateNames": [
+        "doktorinnan Topelius"
+      ],
+      "roles": [],
+      "description": "Skalden Topelius mor."
+    },
+    {
+      "name": "Z. Topelius",
+      "alternateNames": [
+        "Topelius"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Runeberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "K. V. Åkerblom",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
       ]
     },
     {
-      "name": "V. Ahlskog",
+      "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "seminarist"
+        "redaktör"
       ]
     }
   ],
@@ -34,7 +119,10 @@
     {
       "name": "Kuddnäs",
       "kind": "farm",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kuddnäs gård",
+        "Kuddnäs egendom"
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -43,56 +131,188 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Alörn",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Prostgården",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Pörkenäs",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Kubban",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Juthas",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Ragnörn",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51797704112232,
+        "lng": 22.52131347383679,
+        "match": "name",
+        "gazetteerName": "ragnörn",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Falck fick fullmakt som tullförvaltare",
+      "title": "Falck blir tullförvaltare",
       "date": {
         "year": 1841,
-        "circa": false
+        "month": 4,
+        "day": 14,
+        "circa": false,
+        "text": "D 14 april ... [1841]"
       },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Falck övertog tullförvaltartjänsten av P. Lundmark",
-      "date": {
-        "year": 1845,
-        "circa": false
-      },
-      "people": [],
+      "description": "Petter Jacob Falck fick fullmakt som tullförvaltare i Nykarleby.",
+      "people": [
+        "Petter Jacob Falck"
+      ],
       "places": []
     },
     {
       "title": "Falcks 50-årsfest på Kuddnäs",
       "date": {
         "year": 1851,
-        "month": 10,
-        "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "I kalender för 1851 ... D. 13 oktober"
       },
-      "people": [],
+      "description": "Tullförvaltare Falck firade sin femtioårsdag på Kuddnäs med dans och supé, och stadens ungdom överraskade honom med ett utklätt bröllopsfölje.",
+      "people": [
+        "Petter Jacob Falck"
+      ],
       "places": [
         "Kuddnäs"
       ]
     },
     {
-      "title": "Falck fick krigsmedaljen",
+      "title": "Falck tar avsked av Runeberg i Juthas",
+      "date": {
+        "year": 1854,
+        "circa": false,
+        "text": "Kalendern för 1854 ... D. 24"
+      },
+      "description": "Efter ett besök med Topelius vid Runebergs torp i Jakobstad tog Falck avsked av Runeberg i Juthas.",
+      "people": [
+        "Petter Jacob Falck",
+        "Z. Topelius",
+        "Runeberg"
+      ],
+      "places": [
+        "Juthas"
+      ]
+    },
+    {
+      "title": "Briggen Onni sjösätts på Alörn",
       "date": {
         "year": 1857,
-        "month": 7,
-        "day": 30,
-        "circa": false
+        "month": 8,
+        "day": 25,
+        "circa": false,
+        "text": "D. 25 augusti"
       },
+      "description": "Briggen Onni gick av stapeln på varvet vid Alörn.",
       "people": [],
+      "places": [
+        "Alörn"
+      ]
+    },
+    {
+      "title": "Skeppet Alku sjösätts på Alörn",
+      "date": {
+        "year": 1857,
+        "month": 9,
+        "day": 4,
+        "circa": false,
+        "text": "D. 4 september"
+      },
+      "description": "Skeppet Alku sköts ut från stapeln på Alörn.",
+      "people": [],
+      "places": [
+        "Alörn"
+      ]
+    },
+    {
+      "title": "Knut Falck dör i Stockholm",
+      "date": {
+        "year": 1863,
+        "month": 11,
+        "day": 5,
+        "circa": false,
+        "text": "den 5 nov. 1863"
+      },
+      "description": "Tullförvaltare Falcks son Knut dog under en badresa i Stockholm.",
+      "people": [
+        "Knut Falck"
+      ],
+      "places": []
+    },
+    {
+      "title": "Frans Falck får ångfartygspatent",
+      "date": {
+        "year": 1865,
+        "month": 12,
+        "day": 20,
+        "circa": false,
+        "text": "D. 20 december"
+      },
+      "description": "Frans Falck kom hem från Helsingfors med rätt att föra finskt ångfartyg.",
+      "people": [
+        "Frans Falck"
+      ],
       "places": []
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "På tullförvaltare Falcks 50-årsfest dyker plötsligt ett brudpar med gäster och spelman i kostym upp, stadens ungdom, och gör honom helt stum av rörelse.",
-    "reason": "En överraskningsscen med fest och kostymer.",
+    "potential": "high",
+    "pitch": "Tullförvaltaren Falck fyller femtio och har samlat över åttio gäster på Kuddnäs. Mitt i festen kliver ett utklätt brudpar med gäster och spelman in – stadens ungdom har i hemlighet ordnat en överraskning som gör den vane festprissen stum av rörelse.",
+    "reason": "En färgstark festscen med kostymer, musik och en oväntad känsloreaktion, berättad av huvudpersonen själv.",
     "characters": [
       "Petter Jacob Falck"
     ],
@@ -100,8 +320,17 @@
       "Kuddnäs"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Petter Jacob Falck",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "2172aa767a338fa0f3b53f38878de053ca3b8186222cb2112046d73ea02f4da2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

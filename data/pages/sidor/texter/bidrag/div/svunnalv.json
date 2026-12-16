@@ -1,26 +1,62 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/svunnalv.htm",
   "title": "Minnen från en försvunnen älv av Lars Olav Schalin",
-  "summary": "Lars O. Schalin minns älven under sin barndom 1922–1930, med den första kraftverksdammen, forsen Ragnörn och prästgården Vernamo.",
+  "summary": "Lars O. Schalin minns Nykarleby älv som den var 1922–1930, innan kraftverksdammarna tog forsarna. Han berättar om islossningen och stockflottarna i Juthforsen, bröderna som föll i strömmen vid kvarnen vid Vernamo och netingarna som såldes levande på torget.",
   "topics": [
     "älven",
-    "kraftverket",
-    "barndomsminnen"
+    "forsar",
+    "kraftverk",
+    "stockflottning",
+    "barndomsminnen",
+    "nejonögon"
   ],
   "people": [
     {
-      "name": "Lars Olav Schalin",
-      "alternateNames": [],
+      "name": "Lars O. Schalin",
+      "alternateNames": [
+        "Lars Olav Schalin"
+      ],
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Ture Schalin",
+      "alternateNames": [
+        "Ture"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Rafael Schalin",
+      "alternateNames": [
+        "Rafael"
+      ],
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Lappo å",
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Nybroforsen",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Fors nedströms bron där den första kraftverksdammen byggdes.",
       "geo": {
         "lat": 63.5263351,
         "lng": 22.5294738,
@@ -31,9 +67,24 @@
       }
     },
     {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Första kraftverket på östra älvstranden, startat 1926.",
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1926
+        }
+      ]
+    },
+    {
       "name": "Ragnörn",
       "kind": "waterbody",
-      "alternateNames": [],
+      "alternateNames": [
+        "Ragnören"
+      ],
+      "description": "Strömmande älvfåra nedströms kraftverksdammen, rensad vid kraftverksbygget.",
       "geo": {
         "lat": 63.51797704112232,
         "lng": 22.52131347383679,
@@ -44,28 +95,33 @@
       }
     },
     {
-      "name": "Vernamo",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Prästgård.",
-      "geo": {
-        "lat": 63.51745045615829,
-        "lng": 22.514660378336742,
-        "match": "name",
-        "gazetteerName": "värnamogården",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Heikelska gården",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.52168176762176,
         "lng": 22.525897480773796,
         "match": "name",
         "gazetteerName": "heikelska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Vernamo",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Inrett till prästgård av församlingen.",
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ],
+      "geo": {
+        "lat": 63.51745045615829,
+        "lng": 22.514660378336742,
+        "match": "name",
+        "gazetteerName": "värnamogården",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -86,9 +142,7 @@
     {
       "name": "Stadsforsen",
       "kind": "waterbody",
-      "alternateNames": [
-        "Juthforsen"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.518901957916576,
         "lng": 22.52209451221638,
@@ -97,31 +151,186 @@
         "gazetteerKind": "waterbody",
         "source": "manual"
       }
+    },
+    {
+      "name": "Juthforsen",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Rajåkersforsen"
+      ],
+      "geo": {
+        "lat": 63.52084241328539,
+        "lng": 22.52395539238511,
+        "match": "name",
+        "gazetteerName": "juthforsen",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka gård",
+      "kind": "farm",
+      "alternateNames": [
+        "Jutbacka gård"
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kvarnen vid Vernamo",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
+    },
+    {
+      "name": "Joupers mekaniska verkstad",
+      "kind": "building",
+      "alternateNames": [
+        "Joupers smidesverkstad"
+      ],
+      "uses": [
+        {
+          "use": "smedja"
+        }
+      ]
+    },
+    {
+      "name": "Nålörn",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.542340705307474,
+        "lng": 22.532501198257712,
+        "match": "name",
+        "gazetteerName": "nålörn",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kraftverket startades",
+      "title": "Kraftverket startar",
       "date": {
         "year": 1926,
-        "circa": false
+        "circa": false,
+        "text": "År 1926"
       },
-      "people": [],
-      "places": []
+      "description": "Det första kraftverket vid Nybroforsen i Nykarleby älv startades, och Lars Schalin såg den första elektriska lampan tändas i Heikelska gården.",
+      "people": [
+        "Lars O. Schalin"
+      ],
+      "places": [
+        "Nykarleby kraftverk",
+        "Nybroforsen",
+        "Heikelska gården"
+      ]
     },
     {
-      "title": "Familjen flyttade till Vernamo",
+      "title": "Familjen Schalin flyttar till Vernamo",
       "date": {
         "year": 1926,
-        "circa": false
+        "circa": false,
+        "text": "År 1926"
       },
+      "description": "Familjen Schalin flyttade till Vernamo prästgård vid älven och bodde där till våren 1930.",
+      "people": [
+        "Lars O. Schalin"
+      ],
+      "places": [
+        "Vernamo"
+      ]
+    },
+    {
+      "title": "Ragnörn utplånas",
+      "date": {
+        "year": 1983,
+        "month": 1,
+        "day": 22,
+        "circa": false,
+        "text": "den 22 januari 1983"
+      },
+      "description": "Forsen i Ragnörn hade rensats och utplånats vid kraftverksbygget.",
       "people": [],
-      "places": []
+      "places": [
+        "Ragnörn"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Fyra prästpojkar leker vid den brusande älven i 1920-talets Nykarleby: en bror faller i kvarnrännan, en annan i strömmen mellan stenarna. På våren ser de isflaken resa sig i forsen och stockflottarna hoppa från stock till stock för att lösa upp bröten.",
+    "reason": "Dramatiska naturscener och barnens farliga lekar ger starka bilder av en försvunnen värld.",
+    "characters": [
+      "Lars O. Schalin",
+      "Ture Schalin",
+      "Rafael Schalin"
+    ],
+    "places": [
+      "Juthforsen",
+      "Kvarnen vid Vernamo",
+      "Vernamo"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Lars O. Schalin",
+      "place": "Heikelska gården",
+      "relation": "lived",
+      "startYear": 1926,
+      "endYear": 1926
+    },
+    {
+      "person": "Lars O. Schalin",
+      "place": "Vernamo",
+      "relation": "lived",
+      "startYear": 1926,
+      "endYear": 1930
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ragnörn"
+      ],
+      "year": 1983
+    },
+    {
+      "image": 2,
+      "places": [
+        "Stadsforsen",
+        "Storbron"
+      ],
+      "year": 1984
+    }
+  ],
   "contentHash": "cc0ebfba800f6ed25306c2da22be290e095b0bdabca4b7d2dd598f81592c11bb",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

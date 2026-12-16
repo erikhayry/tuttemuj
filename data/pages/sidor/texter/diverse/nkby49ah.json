@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/nkby49ah.html",
-  "title": "Nykarleby av Alfred Huldén.",
-  "summary": "Alfred Huldéns översikt av Nykarleby, dess grundande, läge vid Lappo älv, grannkommuner och att staden numera är Finlands minsta.",
+  "title": "Nykarleby av Alfred Huldén",
+  "summary": "Alfred Huldéns stadsbeskrivning, troligen från 1949, av Nykarleby som Finlands minsta stad med drygt 1000 invånare. Han nämner elverket som stadens lyckokvarn, järnvägen till Kovjoki, Kuddnäs, Juthas slagfält och skolorna.",
   "topics": [
-    "översikt",
-    "stadens grundande",
-    "Lappo älv"
+    "stadsbeskrivning",
+    "stadens historia",
+    "skolstad",
+    "järnväg"
   ],
   "people": [
     {
@@ -16,15 +17,29 @@
     {
       "name": "Gustav II Adolf",
       "alternateNames": [],
+      "roles": [
+        "kung"
+      ]
+    },
+    {
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "Döbeln"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
     {
-      "name": "Lappo älv",
+      "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [
-        "Nykarleby älv"
+        "Lappo älv"
       ],
       "geo": {
         "lat": 63.52143194693046,
@@ -36,46 +51,166 @@
       }
     },
     {
-      "name": "Munsala",
-      "kind": "village",
+      "name": "Elverket",
+      "kind": "building",
+      "alternateNames": [
+        "elektricitetsverk"
+      ],
+      "uses": [
+        {
+          "use": "elverk"
+        }
+      ]
+    },
+    {
+      "name": "Kovjoki station",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
+        "lat": 63.5240598,
+        "lng": 22.6970429,
         "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
+        "gazetteerName": "kovjoki station",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthas slagfält",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Med en minnesvård över Döbeln och slaget 1808.",
+      "geo": {
+        "lat": 63.4877989,
+        "lng": 22.5227033,
+        "match": "name",
+        "gazetteerName": "juthas slagfält",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Barnskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Seminariets övningsskola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bredvid kyrkan.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
         "source": "nkby-2018"
       }
     },
     {
-      "name": "Jeppo",
-      "kind": "village",
+      "name": "Nykarleby seminarium",
+      "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
-        "lat": 63.4079847,
-        "lng": 22.6471336,
+        "lat": 63.5263663,
+        "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "jeppo",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kristliga folkhögskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5275083,
+        "lng": 22.5269437,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan i nykarleby",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Nykarleby fick stadsprivilegier",
+      "title": "Stadsprivilegier",
       "date": {
         "year": 1620,
-        "circa": false
+        "circa": false,
+        "text": "år 1620"
       },
-      "people": [],
+      "description": "Nykarleby fick stadsprivilegier av kung Gustav II Adolf.",
+      "people": [
+        "Gustav II Adolf"
+      ],
       "places": []
+    },
+    {
+      "title": "Slaget vid Juthas",
+      "date": {
+        "year": 1808,
+        "month": 9,
+        "day": 13,
+        "circa": false,
+        "text": "den 13 september 1808"
+      },
+      "description": "Döbeln segrade i striden vid Juthas, som en minnesvård på slagfältet påminner om.",
+      "people": [
+        "Georg Carl von Döbeln"
+      ],
+      "places": [
+        "Juthas slagfält"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "8823c9757fe4a9bbd8f94ea04d2649a36eb34ccbb9440e60540e1617b3fe0091",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

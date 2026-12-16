@@ -1,18 +1,59 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kulhisvm.htm",
   "title": "Kultur- och byggnadshistoriskt värdefulla objekt i Nykarleby",
-  "summary": "Förteckning över kultur- och byggnadshistoriskt värdefulla objekt i Nykarleby med katalogiseringsgrunder och skyddsrekommendationer, bland annat seminariebyggnaderna och gamla trästaden.",
+  "summary": "Nykarlebyobjekten ur Regionplaneförbundet för Vasa läns förteckning från 1978 över kultur- och byggnadshistoriskt värdefulla miljöer. Här finns seminariet, gamla trästaden, Nygård, Kuddnäs, kyrkan och kvarnarna, med webbplatsens rättelser om vad som sedan rivits.",
   "topics": [
-    "byggnadsskydd",
-    "kulturmiljö",
-    "byggnadshistoria"
+    "byggnadsvård",
+    "kulturarv",
+    "inventering",
+    "rivning"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": [
+        "skådespelare",
+        "bokhandlare"
+      ]
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Född på Kuddnäs 14.1.1818."
+    },
+    {
+      "name": "Per Brahe",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Grundade trivialskolan 1640."
+    },
+    {
+      "name": "Elias Brenner",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Planerade S:t Birgitta kyrka."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Seminariet"
+      ],
+      "description": "Huvudbyggnaden är ett vitmålat tvåvåningshus påbörjat 1873 och färdigt 1875.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -26,6 +67,7 @@
       "name": "Seminariegatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Grupper av trähus från slutet av 1800-talet på båda sidor.",
       "geo": {
         "lat": 63.5261522,
         "lng": 22.5248821,
@@ -62,22 +104,17 @@
       }
     },
     {
-      "name": "Nygård",
-      "kind": "farm",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5182477084895,
-        "lng": 22.52465889479854,
-        "match": "name",
-        "gazetteerName": "nygårds hemman",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Apoteket",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby stamapotek",
+        "Gamla apoteket"
+      ],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -88,9 +125,24 @@
       }
     },
     {
-      "name": "Florahemmet",
+      "name": "Restaurang von Döbeln",
       "kind": "building",
       "alternateNames": [],
+      "geo": {
+        "lat": 63.522418769115106,
+        "lng": 22.531700963103503,
+        "match": "name",
+        "gazetteerName": "restaurang von döbeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Florahemmet",
+      "kind": "building",
+      "alternateNames": [
+        "Lybecks"
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -99,22 +151,425 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nygård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tvåvåningshus från 1700-talet nära stadens kvarn; rivningslov beviljades i februari 2019.",
+      "geo": {
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
+        "match": "name",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Jeansborgs prästgård",
+      "kind": "farm",
+      "alternateNames": [
+        "Jeansborg"
+      ],
+      "description": "Huvudbyggnad av trä; drängstuga från 1800-talet.",
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ],
+      "geo": {
+        "lat": 63.5179146,
+        "lng": 22.5329914,
+        "match": "name",
+        "gazetteerName": "jeansborg",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Topelius födelsehem; huvudbyggnaden flyttades från Sundby 1804.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sundby",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Trivialskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Den äldsta delen är södra flygeln från 1729; västra flygeln rymmer rådhuset.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "rådhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.521920603003906,
+        "lng": 22.52700863939408,
+        "match": "name",
+        "gazetteerName": "trivialskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Herlers museum",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby Museum"
+      ],
+      "description": "Träbyggnad vid stadens norra infart.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "herlers museum",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka gård",
+      "kind": "farm",
+      "alternateNames": [
+        "Juthbacka"
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Döbelns hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ett av få hus kvar från före branden.",
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "S:t Birgitta kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "St. Birgitta kyrkan",
+        "Nykarleby kyrka"
+      ],
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1708
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Klockstapel i tre avsatser från 1702 bredvid kyrkan.",
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gamla begravningsplatsen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "begravningsplats",
+          "startYear": 1831
+        }
+      ],
+      "geo": {
+        "lat": 63.5222949,
+        "lng": 22.5316629,
+        "match": "name",
+        "gazetteerName": "gamla begravningsplatsen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadens kvarn",
+      "kind": "building",
+      "alternateNames": [
+        "Kvarnen"
+      ],
+      "description": "Vattenkvarn av gråsten från 1700-talet; revs 1984.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
+      "geo": {
+        "lat": 63.5209475,
+        "lng": 22.5250358,
+        "match": "name",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gamla hamnen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Stadens tidigare hamn vid älven ca 2,5 km från centrum; stenkajen är från omkring 1700.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ]
+    },
+    {
+      "name": "Gasängs kvarn",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kvarn från 1800-talet vid Lappo å; revs 1973.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
+    },
+    {
+      "name": "Lappo å",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Jutas slagfält",
+      "kind": "landmark",
+      "alternateNames": [
+        "Jutas"
+      ],
+      "description": "Slaget vid Jutas stod här på västra sidan av Lappo å.",
+      "geo": {
+        "lat": 63.4877989,
+        "lng": 22.5227033,
+        "match": "name",
+        "gazetteerName": "juthas slagfält",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Seminariets huvudbyggnad uppfördes",
+      "title": "Seminariets huvudbyggnad byggs",
       "date": {
         "year": 1873,
-        "circa": false
+        "endYear": 1875,
+        "circa": false,
+        "text": "år 1873 [färdigställd 1875]"
       },
+      "description": "Huvudbyggnaden för Nykarleby seminarium uppfördes 1873–1875.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby seminarium"
+      ]
+    },
+    {
+      "title": "Kuddnäs huvudbyggnad flyttas",
+      "date": {
+        "year": 1804,
+        "circa": false,
+        "text": "Flyttad från Sundby 1804"
+      },
+      "description": "Huvudbyggnaden på Kuddnäs flyttades från Sundby.",
+      "people": [],
+      "places": [
+        "Kuddnäs",
+        "Sundby"
+      ]
+    },
+    {
+      "title": "Trivialskolan grundas",
+      "date": {
+        "year": 1640,
+        "circa": false,
+        "text": "år 1640"
+      },
+      "description": "Per Brahe grundade trivialskolan i Nykarleby.",
+      "people": [
+        "Per Brahe"
+      ],
+      "places": [
+        "Trivialskolan"
+      ]
+    },
+    {
+      "title": "Kyrkan byggs",
+      "date": {
+        "year": 1708,
+        "endYear": 1710,
+        "circa": false,
+        "text": "1708-1710"
+      },
+      "description": "S:t Birgitta kyrka byggdes efter Elias Brenners plan.",
+      "people": [
+        "Elias Brenner"
+      ],
+      "places": [
+        "S:t Birgitta kyrka"
+      ]
+    },
+    {
+      "title": "Slaget vid Jutas",
+      "date": {
+        "year": 1808,
+        "month": 9,
+        "day": 13,
+        "circa": false,
+        "text": "13.9.1808"
+      },
+      "description": "Slaget vid Jutas utkämpades på västra sidan av Lappo å.",
+      "people": [],
+      "places": [
+        "Jutas slagfält",
+        "Lappo å"
+      ]
+    },
+    {
+      "title": "Minnesmärke vid Jutas invigs",
+      "date": {
+        "year": 1885,
+        "month": 9,
+        "day": 25,
+        "circa": false,
+        "text": "25.9.1885"
+      },
+      "description": "Ett minnesmärke över slaget invigdes vid Jutas slagfält.",
+      "people": [],
+      "places": [
+        "Jutas slagfält"
+      ]
+    },
+    {
+      "title": "Gasängs kvarn rivs",
+      "date": {
+        "year": 1973,
+        "circa": false,
+        "text": "Revs 1973"
+      },
+      "description": "Gasängs kvarn vid Lappo å revs.",
+      "people": [],
+      "places": [
+        "Gasängs kvarn"
+      ]
+    },
+    {
+      "title": "Stadens kvarn rivs",
+      "date": {
+        "year": 1984,
+        "circa": false,
+        "text": "Revs 1984"
+      },
+      "description": "Stadens gamla vattenkvarn av gråsten revs.",
+      "people": [],
+      "places": [
+        "Stadens kvarn"
+      ]
+    },
+    {
+      "title": "Rivningslov för Nygård",
+      "date": {
+        "year": 2019,
+        "month": 2,
+        "circa": false,
+        "text": "I februari 2019"
+      },
+      "description": "Rivningslov beviljades för Nygård nära stadens kvarn.",
+      "people": [],
+      "places": [
+        "Nygård"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Josef Herler",
+      "place": "Nygård",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born",
+      "startYear": 1818,
+      "endYear": 1818
+    }
+  ],
+  "images": [],
   "contentHash": "0fb6e82014c1056f8d23a938f9492b714e6354dd09742fc04c544841e91b13b4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

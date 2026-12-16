@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/bioscala.htm",
-  "title": "Några filmminnen - ur ett historiskt perspektiv av Folke Holmström",
-  "summary": "Folke Holmström berättar om filmens historia och om biograferna i Nykarleby, bland annat Anttilas biograf från 1921 vid Karleborgsgatan 1.",
+  "title": "Några filmminnen – ur ett historiskt perspektiv",
+  "summary": "Folke Holmström minns biobesöken på Bio Scala i Nykarleby under 1940- och 50-talen, med Tarzan, Zorro och James Dean. Han berättar också biografens historia, från A. Anttilas biograf i Ringska gården 1921 till familjen Tallbäck som tog över 1936.",
   "topics": [
-    "film",
     "biograf",
+    "film",
+    "minnen",
     "nöjesliv"
   ],
   "people": [
@@ -17,18 +18,48 @@
     },
     {
       "name": "A. Anttila",
-      "alternateNames": [],
+      "alternateNames": [
+        "Anttila"
+      ],
       "roles": [
         "biografägare"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
       ]
     }
   ],
   "places": [
     {
+      "name": "Bio Scala",
+      "kind": "building",
+      "alternateNames": [
+        "Scala"
+      ],
+      "description": "Familjen Tallbäcks biograf, i en ny byggnad från 1945.",
+      "uses": [
+        {
+          "use": "biograf",
+          "startYear": 1945
+        }
+      ]
+    },
+    {
       "name": "Ringska gården",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
       "address": "Karleborgsgatan 1",
+      "description": "Före detta Ringska gården, där A. Anttila startade en fast biograf 1921.",
+      "uses": [
+        {
+          "use": "biograf",
+          "startYear": 1921
+        }
+      ],
       "geo": {
         "lat": 63.5198641,
         "lng": 22.5342084,
@@ -37,15 +68,54 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Karleborgsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Busstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "A. Anttila startade biograf i f.d. Ringska gården",
+      "title": "Första biografförsöket",
+      "date": {
+        "year": 1908,
+        "circa": false,
+        "text": "starten 1908"
+      },
+      "description": "Ett första försök med en fast biograf i Nykarleby lades ner kort efter starten 1908 eftersom den inte lönade sig.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Anttilas biograf startar",
       "date": {
         "year": 1921,
-        "circa": false
+        "circa": false,
+        "text": "1921"
       },
+      "description": "A. Anttila startade en fast biografteater i före detta Ringska gården vid Karleborgsgatan 1.",
       "people": [
         "A. Anttila"
       ],
@@ -54,18 +124,67 @@
       ]
     },
     {
-      "title": "Ett försök till biograf lades ner",
+      "title": "Anttilas biograf i konkurs",
       "date": {
-        "year": 1908,
-        "circa": false
+        "year": 1930,
+        "circa": false,
+        "text": "1930"
       },
+      "description": "A. Anttilas biografföretag i Nykarleby gick i konkurs, och Nykarleby ungdomsförening skötte sedan verksamheten några år.",
+      "people": [
+        "A. Anttila"
+      ],
+      "places": []
+    },
+    {
+      "title": "Familjen Tallbäck köper biografen",
+      "date": {
+        "year": 1936,
+        "circa": false,
+        "text": "1936"
+      },
+      "description": "Familjen Tallbäck köpte biografen i Nykarleby och drev den i flera decennier.",
       "people": [],
       "places": []
+    },
+    {
+      "title": "Bio Scala öppnar",
+      "date": {
+        "year": 1945,
+        "circa": false,
+        "text": "från och med 1945"
+      },
+      "description": "Familjen Tallbäcks biograf flyttade till en ny byggnad, Bio Scala.",
+      "people": [],
+      "places": [
+        "Bio Scala"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En pojke i 1950-talets Nykarleby beställer biljetter till en barnförbjuden film per telefon och hämtar dem på dagen för att slippa den enögda biljettförsäljaren, och hjälper ibland kamraten i maskinrummet att byta filmrullar.",
+    "reason": "Biografens atmosfär och pojkarnas listiga knep ger en varm, nostalgisk scen.",
+    "characters": [
+      "Folke Holmström"
+    ],
+    "places": [
+      "Bio Scala"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "A. Anttila",
+      "place": "Ringska gården",
+      "relation": "ran",
+      "startYear": 1921,
+      "endYear": 1930
+    }
+  ],
+  "images": [],
   "contentHash": "3793fe745e732064a9b79fa434851505eeae2a91159d39c6ca2b0dcf50c8431b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

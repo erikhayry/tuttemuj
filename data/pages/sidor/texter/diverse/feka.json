@@ -1,24 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/feka.htm",
   "title": "Den sista färden",
-  "summary": "Två vänner paddlade kanot nedför älven den 16 juni 1984 för att uppleva forsarna innan de försvann i dammhöjningen, och fick bland annat kämpa vid den halvrivna dammen.",
+  "summary": "I juni 1984 paddlade Fredrik Liljeström och Stefan Karlström kanot från Ytterjeppo ner genom älvens forsar, innan dammhöjningen skulle dränka dem. Vid den gamla halvrivna dammen sjönk Stefan ner i dyn, och färden slutade med en vattenfylld kanot vid Madagaskar.",
   "topics": [
-    "kanotfärd",
+    "kanot",
     "forsar",
-    "dammhöjning"
+    "lappo å",
+    "dammbygge",
+    "minnen"
   ],
   "people": [
     {
       "name": "Stefan Karlström",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Fredrik Liljeström",
+      "alternateNames": [
+        "FL"
+      ],
+      "roles": [],
+      "description": "Skribenten och fotografen."
     }
   ],
   "places": [
     {
       "name": "Riksåttan",
-      "kind": "landmark",
-      "alternateNames": []
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Riksväg 8 i Ytterjeppo där kanoten sjösattes."
     },
     {
       "name": "Ytterjeppo",
@@ -36,7 +47,8 @@
     {
       "name": "Gasängskvarn",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Rester av en kvarn vid älven."
     },
     {
       "name": "Haraldsforsen",
@@ -62,6 +74,12 @@
       }
     },
     {
+      "name": "Gamla dammen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Halvriven betongdamm i älven."
+    },
+    {
       "name": "Klappbryggan",
       "kind": "landmark",
       "alternateNames": [],
@@ -76,39 +94,66 @@
     },
     {
       "name": "Madagaskar",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Den sista färden med kanot genom forsarna",
+      "title": "Den sista kanotfärden genom forsarna",
       "date": {
         "year": 1984,
         "month": 6,
         "day": 16,
-        "circa": false
+        "circa": false,
+        "text": "Den 16 juni 1984"
       },
-      "people": [],
+      "description": "Den 16 juni 1984 paddlade Stefan Karlström och Fredrik Liljeström kanot från Ytterjeppo genom forsarna ner till Madagaskar, innan forsarna skulle försvinna genom dammhöjningen.",
+      "people": [
+        "Stefan Karlström",
+        "Fredrik Liljeström"
+      ],
       "places": [
-        "Stadsforsen"
+        "Riksåttan",
+        "Ytterjeppo",
+        "Gasängskvarn",
+        "Haraldsforsen",
+        "Forsbackaforsen",
+        "Stadsforsen",
+        "Gamla dammen",
+        "Klappbryggan",
+        "Madagaskar"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Två vänner paddlar kanot nedför älven en sista gång innan forsarna dränks av dammhöjningen. Vid den halvrivna dammen sjunker den ene ner i dyn, och sedan fylls kanoten med vatten tills de flyter jämns med ytan och strandar vid Madagaskar.",
-    "reason": "En äventyrlig och komisk färd med tydliga missöden och ett vemodigt tema.",
+    "pitch": "Två unga män paddlar genom stadens forsar en sista gång innan dammen dränker dem. Vid den sönderbrutna dammen kliver den ena i land och sjunker rakt ner i dyn, och efter en vild färd i rännan flyter den vattenfyllda kanoten till slut i land vid Madagaskar.",
+    "reason": "Äventyr, komik och en tydlig dramatisk kurva med ett avsked till ett försvinnande landskap.",
     "characters": [
-      "Stefan Karlström"
+      "Stefan Karlström",
+      "Fredrik Liljeström"
     ],
     "places": [
       "Stadsforsen",
+      "Gamla dammen",
+      "Klappbryggan",
       "Madagaskar"
     ]
   },
+  "pageType": "story",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gamla dammen"
+      ],
+      "year": 1984
+    }
+  ],
   "contentHash": "940fceefd45591376a5b59ecbf4db03d14596efbfacf9f8b6a42e0faf792bca2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

@@ -1,20 +1,65 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/mackarlp.htm",
-  "title": "Bensinmackarna i Nykarleby av Lars Pensar",
-  "summary": "Lars Pensar går igenom Nykarlebys bensinmackar, från den första vid Norrtull till de handpumpade mackarna vid Bankgatan på 1920-talet.",
+  "title": "Bensinmackarna i Nykarleby",
+  "summary": "Nykarlebys första bensinförsäljning fanns vid Norrtull, och kring 1920 fick K. J. Pensar och Mantere handpumpmackar vid Bankgatan. Lars Pensar går igenom stadens mackar fram till 1950-talets TB, Gulf, Esso och Shell.",
   "topics": [
     "bensinstationer",
     "bilar",
-    "Bankgatan"
+    "handel",
+    "1950-talet"
   ],
   "people": [
     {
       "name": "K. J. Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Lars Pensars far, hade Standard-mack vid Bankgatan 4."
     },
     {
       "name": "Mantere",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade bensinmack vid Bankgatan."
+    },
+    {
+      "name": "Elmer Holm",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Startade stadens första servicestation i Granbergs uthus i mitten av 1950-talet."
+    },
+    {
+      "name": "Sven Sundholm",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Öppnade en Gulf-station vid gamla busstationen."
+    },
+    {
+      "name": "Greta Sundholm",
+      "alternateNames": [
+        "Greta"
+      ],
+      "roles": [],
+      "description": "Öppnade glassbar vid Gulf-stationen."
+    },
+    {
+      "name": "Kurt Solvin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Arbetade på Handelslaget och tömde Esso-mackens cisterner."
+    },
+    {
+      "name": "Gunnar Willman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade en Shell-mack utanför sin gård på Östra Esplanadgatan."
+    },
+    {
+      "name": "Thure Sandvik",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Runar Still",
       "alternateNames": [],
       "roles": []
     },
@@ -30,13 +75,35 @@
     {
       "name": "Norrtull",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här fanns stadens första bensinförsäljning."
     },
     {
-      "name": "Bankgatan 4",
+      "name": "Köttkontrollen",
+      "kind": "building",
+      "alternateNames": [
+        "Tekniska museet"
+      ],
+      "uses": [
+        {
+          "use": "köttkontroll"
+        },
+        {
+          "use": "museum"
+        }
+      ]
+    },
+    {
+      "name": "Pensars mack",
       "kind": "building",
       "alternateNames": [],
       "address": "Bankgatan 4",
+      "description": "Vid korsningen Kyrkogatan–Bankgatan.",
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
+      ],
       "geo": {
         "lat": 63.5229781,
         "lng": 22.5281705,
@@ -47,31 +114,236 @@
       }
     },
     {
-      "name": "Köttkontrollen",
+      "name": "Manteres mack",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Bankgatan 12",
+      "description": "Vid korsningen Gustav Adolfsgatan–Bankgatan.",
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.52261249999999,
+        "lng": 22.5324447,
+        "match": "address",
+        "gazetteerName": "bankgatan 12",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Tekniska museet",
+      "name": "TB-macken",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Granbergs uthus"
+      ],
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
+      ]
+    },
+    {
+      "name": "Gulf-stationen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid gamla busstationen.",
+      "uses": [
+        {
+          "use": "bensinstation"
+        },
+        {
+          "use": "glassbar"
+        }
+      ]
+    },
+    {
+      "name": "Handelslagets Esso-mack",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På gräsmattan framför poliskammaren.",
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
+      ]
+    },
+    {
+      "name": "Willmans Shell-mack",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Östra Esplanadgatan",
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.52383125976564,
+        "lng": 22.531867828384666,
+        "match": "address",
+        "gazetteerName": "östra esplanaden",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Normen"
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Församlingshemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.520578859366424,
+        "lng": 22.53289007604204,
+        "match": "name",
+        "gazetteerName": "församlingshemmet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "K. J. Pensar och Mantere skaffade bensinförsäljningstillstånd",
+      "title": "De första riktiga mackarna",
       "date": {
         "year": 1920,
         "circa": true,
-        "text": "vid decennieskiftet 1920"
+        "text": "Vid decennieskiftet 1920"
       },
-      "people": [],
-      "places": []
+      "description": "K. J. Pensar och Mantere fick tillstånd att sälja bensin och byggde mackar med underjordiska cisterner vid Bankgatan.",
+      "people": [
+        "K. J. Pensar",
+        "Mantere"
+      ],
+      "places": [
+        "Pensars mack",
+        "Manteres mack"
+      ]
+    },
+    {
+      "title": "Konfirmandtåg förbi TB-macken",
+      "date": {
+        "year": 1956,
+        "circa": false,
+        "text": "anno 1956"
+      },
+      "description": "Elmer Holm såg på när konfirmandtåget gick från kyrkan till församlingshemmet förbi hans servicestation.",
+      "people": [
+        "Elmer Holm",
+        "Thure Sandvik",
+        "Runar Still"
+      ],
+      "places": [
+        "TB-macken",
+        "Nykarleby kyrka",
+        "Församlingshemmet"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "K. J. Pensar",
+      "place": "Pensars mack",
+      "relation": "ran"
+    },
+    {
+      "person": "Mantere",
+      "place": "Manteres mack",
+      "relation": "ran"
+    },
+    {
+      "person": "Elmer Holm",
+      "place": "TB-macken",
+      "relation": "ran"
+    },
+    {
+      "person": "Sven Sundholm",
+      "place": "Gulf-stationen",
+      "relation": "ran"
+    },
+    {
+      "person": "Greta Sundholm",
+      "place": "Gulf-stationen",
+      "relation": "ran"
+    },
+    {
+      "person": "Kurt Solvin",
+      "place": "Handelslagets Esso-mack",
+      "relation": "worked"
+    },
+    {
+      "person": "Gunnar Willman",
+      "place": "Willmans Shell-mack",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Manteres mack"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Pensars mack"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "TB-macken"
+      ],
+      "year": 1956
+    },
+    {
+      "image": 4,
+      "places": [
+        "Gulf-stationen"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Handelslagets Esso-mack",
+        "Normalskolan"
+      ]
+    }
+  ],
   "contentHash": "43985fefdab4b52719e4b6d3a7efec1832c9e22b70d2771c00414b4b61fc905e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

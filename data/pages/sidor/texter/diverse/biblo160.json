@@ -1,29 +1,95 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/biblo160.htm",
   "title": "Nykarleby stadsbibliotek 160 år 1865–2025",
-  "summary": "Affisch över de platser där Nykarleby stadsbibliotek funnits sedan 1865, med adresser och årtal, när biblioteket firar 160 år.",
+  "summary": "En affisch från bibliotekets personal visar alla platser där Nykarleby stadsbibliotek funnits sedan 1865, från privata hem och Fattigskolan på Källbacken till rådhuset, Döbelns gård och Pensars gård. Sedan 2016 finns biblioteket på Topeliusesplanaden 10.",
   "topics": [
-    "stadsbiblioteket",
-    "1865–2025",
-    "lokaler"
+    "bibliotek",
+    "jubileum",
+    "byggnader",
+    "160 år"
   ],
   "people": [
     {
       "name": "Lena Dahlbacka",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Tillhandahöll affischen."
     }
   ],
   "places": [
     {
+      "name": "Nykarleby stadsbibliotek",
+      "kind": "building",
+      "alternateNames": [
+        "Biblioteket",
+        "stadens bibliotek"
+      ],
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 1865
+        }
+      ],
+      "geo": {
+        "lat": 63.523042627586705,
+        "lng": 22.53046318427079,
+        "match": "name",
+        "gazetteerName": "stadsbiblioteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lindqvistska gården",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Möjligen bibliotekets första plats."
+    },
+    {
+      "name": "Fattigskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Backlunds skola"
+      ],
+      "description": "På Källbacken.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "bibliotek"
+        }
+      ]
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 1890,
+          "endYear": 1918
+        },
+        {
+          "use": "bibliotek",
+          "startYear": 1930,
+          "endYear": 1961
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -35,8 +101,15 @@
     },
     {
       "name": "Döbelns gård",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 1918,
+          "endYear": 1919
+        }
+      ],
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -48,8 +121,15 @@
     },
     {
       "name": "Pensars gård",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 1919,
+          "endYear": 1929
+        }
+      ],
       "geo": {
         "lat": 63.52300251896424,
         "lng": 22.528289334287365,
@@ -64,6 +144,14 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Lybecksgatan 5",
+      "description": "Entré mot Östra Esplanadgatan 15.",
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 1962,
+          "endYear": 1974
+        }
+      ],
       "geo": {
         "lat": 63.52476779999999,
         "lng": 22.5305087,
@@ -76,9 +164,17 @@
     {
       "name": "Östra Esplanaden 11",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Topeliusesplanaden 11"
+      ],
       "address": "Östra Esplanaden 11",
-      "description": "Topeliusesplanaden.",
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 1975,
+          "endYear": 1980
+        }
+      ],
       "geo": {
         "lat": 63.52383125976564,
         "lng": 22.531867828384666,
@@ -93,6 +189,13 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Topeliusesplanaden 7",
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 1981,
+          "endYear": 2016
+        }
+      ],
       "geo": {
         "lat": 63.521946,
         "lng": 22.5308876,
@@ -107,6 +210,12 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Topeliusesplanaden 10",
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 2016
+        }
+      ],
       "geo": {
         "lat": 63.5229453,
         "lng": 22.5305088,
@@ -115,41 +224,66 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Fattigskolan",
-      "kind": "building",
-      "alternateNames": [
-        "Backlunds skola"
-      ],
-      "description": "På Källbacken."
     }
   ],
   "events": [
     {
-      "title": "Stadsbiblioteket grundades",
+      "title": "Stadsbiblioteket grundas",
       "date": {
         "year": 1865,
         "circa": false
       },
+      "description": "Nykarleby stadsbibliotek grundades 1865 och inhystes först i privata hem.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby stadsbibliotek"
+      ]
     },
     {
-      "title": "Biblioteket flyttade till Topeliusesplanaden 10",
+      "title": "Biblioteket flyttar till Topeliusesplanaden 10",
       "date": {
         "year": 2016,
         "circa": false
       },
+      "description": "År 2016 flyttade Nykarleby stadsbibliotek från Topeliusesplanaden 7 till Topeliusesplanaden 10.",
       "people": [],
       "places": [
+        "Topeliusesplanaden 7",
         "Topeliusesplanaden 10"
+      ]
+    },
+    {
+      "title": "Biblioteket fyller 160 år",
+      "date": {
+        "year": 2025,
+        "circa": false
+      },
+      "description": "År 2025 firade Nykarleby stadsbibliotek 160 år med en affisch över alla platser där biblioteket funnits.",
+      "people": [],
+      "places": [
+        "Nykarleby stadsbibliotek"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rådhuset",
+        "Döbelns gård",
+        "Pensars gård",
+        "Lybecksgatan 5",
+        "Östra Esplanaden 11",
+        "Topeliusesplanaden 7",
+        "Topeliusesplanaden 10"
+      ]
+    }
+  ],
   "contentHash": "c5adad8b9cc7b82723764301a0dd5af26ed877d82120fb883a593a6adb3c788f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

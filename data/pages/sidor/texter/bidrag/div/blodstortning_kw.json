@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/blodstortning_kw.html",
   "title": "Blodstörtning av Karl Wenelius",
-  "summary": "Karl Wenelius minns hur han och en kamrat under krigsåren välte en kälke med en hink kreatursblod på en vit trottoar och hur pappan, poliskommissarien, först trodde att något hänt.",
+  "summary": "Under krigsåren omkring 1940 skulle Karl Wenelius och kompisen Göran dra en hink slaktblod på kälke från Gleisners slakteri på Källbacken till köttboden vid Bankgatan. Kälken välte i hörnet av Gustav Adolfsgatan och Topeliusgatan, och den stora röda fläcken i snön skrämde Karls pappa, poliskommissarien.",
   "topics": [
     "barndomsminnen",
-    "krigstiden",
     "slakteri",
-    "Källbacken"
+    "krigsåren",
+    "polis",
+    "humor"
   ],
   "people": [
     {
@@ -26,22 +27,28 @@
     },
     {
       "name": "Göran Gleisner",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "Göran"
+      ],
+      "roles": [],
+      "description": "Son till Hugo Gleisner, Karl Wenelius kompis."
     },
     {
       "name": "Hugo Strandberg",
       "alternateNames": [],
       "roles": [
-        "kolonialvaruhandlare"
+        "kolonialhandlare"
       ]
     },
     {
       "name": "Sigurd Wenelius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Pappa"
+      ],
       "roles": [
         "poliskommissarie"
-      ]
+      ],
+      "description": "Karl Wenelius far."
     }
   ],
   "places": [
@@ -59,10 +66,36 @@
       }
     },
     {
+      "name": "Gleisners slakteri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uthus på Källbacken.",
+      "uses": [
+        {
+          "use": "slakteri"
+        }
+      ]
+    },
+    {
       "name": "Köttboden",
       "kind": "building",
       "alternateNames": [],
-      "description": "Bakom Hugo Strandbergs butik vid Bankgatan."
+      "description": "Bakom Hugo Strandbergs kolonialvarubutik vid Bankgatan.",
+      "uses": [
+        {
+          "use": "köttbutik"
+        }
+      ]
+    },
+    {
+      "name": "Strandbergs kolonialvarubutik",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kolonialvarubutik"
+        }
+      ]
     },
     {
       "name": "Bankgatan",
@@ -106,12 +139,18 @@
     {
       "name": "Dimi Knutars",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Vid korsningen Gustav Adolfsgatan–Topeliusgatan."
     },
     {
-      "name": "poliskammaren",
+      "name": "Poliskammaren",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "polisstation"
+        }
+      ],
       "geo": {
         "lat": 63.5221649,
         "lng": 22.5310114,
@@ -124,26 +163,30 @@
   ],
   "events": [
     {
-      "title": "Blodhinken välte på trottoaren vid Topeliusgatan",
+      "title": "Blodhinken välter",
       "date": {
         "year": 1940,
         "circa": true,
-        "text": "under något av krigsåren"
+        "text": "för ungefär 70 år sedan [ca 1940]"
       },
+      "description": "En midvinterdag under krigsåren välte Karl Wenelius och Göran Gleisner en hink kreatursblod på trottoaren i korsningen Gustav Adolfsgatan–Topeliusgatan, vilket fick poliskommissarien att tro att ett brott begåtts.",
       "people": [
         "Karl Wenelius",
-        "Göran Gleisner"
+        "Göran Gleisner",
+        "Hugo Gleisner",
+        "Sigurd Wenelius"
       ],
       "places": [
+        "Gustav Adolfsgatan",
         "Topeliusgatan",
-        "Gustav Adolfsgatan"
+        "Dimi Knutars"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Två småpojkar får dra en hink kreatursblod på en vattenkälke genom staden en midvinterdag, men kälken välter och en enorm blodröd fläck sprider sig över den vita snön. Pappan, som är poliskommissarie, undrar om ett mord har skett.",
-    "reason": "Sidan har en komplett komisk berättelse med scen, misstag och uppföljning.",
+    "pitch": "Två småpojkar får i uppdrag att dra en hink slaktblod på kälke genom Nykarleby mitt i vintern. Kälken välter, snön färgas illröd, och snart kommer pojkens pappa, poliskommissarien, hem och frågar oroligt om det skett ett mord på gatan.",
+    "reason": "En enkel, tydlig scen med missöde, skräck och komisk upplösning passar perfekt för en serie.",
     "characters": [
       "Karl Wenelius",
       "Göran Gleisner",
@@ -151,12 +194,47 @@
       "Sigurd Wenelius"
     ],
     "places": [
+      "Gustav Adolfsgatan",
       "Topeliusgatan",
-      "Gustav Adolfsgatan"
+      "Gleisners slakteri"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Hugo Gleisner",
+      "place": "Källbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Hugo Gleisner",
+      "place": "Gleisners slakteri",
+      "relation": "ran"
+    },
+    {
+      "person": "Hugo Gleisner",
+      "place": "Köttboden",
+      "relation": "ran"
+    },
+    {
+      "person": "Hugo Strandberg",
+      "place": "Strandbergs kolonialvarubutik",
+      "relation": "ran"
+    },
+    {
+      "person": "Karl Wenelius",
+      "place": "Gustav Adolfsgatan",
+      "relation": "lived"
+    },
+    {
+      "person": "Sigurd Wenelius",
+      "place": "Poliskammaren",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "8c8cc66f1152ce5864c639fce39193feec76bbbb2f4b592fa04e57c9e8e5c9c8",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

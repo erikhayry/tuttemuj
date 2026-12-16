@@ -1,27 +1,44 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/tradgard_mb.html",
   "title": "Nybo – bärskörden 1948 från egna odlingar av Mats Blomqvist",
-  "summary": "Mats Blomqvist berättar om köksträdgården på Nybo, som hans far Hjalmar Blomqvist anlade 1944, och bärskörden 1948 som skickades till Helsingfors.",
+  "summary": "Läraren Hjalmar Blomqvist anlade efter köpet av villan Nybo vid Andra sjön 1944 en köksträdgård på cirka 500 kvadratmeter. Sonen Mats berättar om jordgubbarna, gödseln från Östmans kor och 1948 års skördebok, och om bekämpningsmedlen som användes på 1950-talet.",
   "topics": [
     "trädgård",
-    "Nybo",
-    "1940-talet"
+    "odling",
+    "jordgubbar",
+    "andra sjön",
+    "självhushållning"
   ],
   "people": [
+    {
+      "name": "Mats Blomqvist",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
     {
       "name": "Hjalmar Blomqvist",
       "alternateNames": [],
       "birthYear": 1907,
       "deathYear": 2005,
       "roles": [
-        "lärare"
+        "lärare",
+        "odlare"
       ]
     },
     {
-      "name": "Mats Blomqvist",
+      "name": "Tomas Blomqvist",
+      "alternateNames": [
+        "Tomas"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Elisabet Sund",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "fotograf"
       ]
     }
   ],
@@ -29,7 +46,11 @@
     {
       "name": "Nybo",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nylunds villa",
+        "Nylundska villan"
+      ],
+      "description": "Villan vid Andra sjön där Hjalmar Blomqvist anlade en köksträdgård på cirka 500 kvadratmeter.",
       "geo": {
         "lat": 63.51848187165512,
         "lng": 22.46728739137162,
@@ -40,9 +61,11 @@
       }
     },
     {
-      "name": "Andrasjön",
+      "name": "Andra sjön",
       "kind": "waterbody",
-      "alternateNames": [],
+      "alternateNames": [
+        "Andrasjön"
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -55,16 +78,87 @@
     {
       "name": "Östmans gård",
       "kind": "farm",
+      "alternateNames": [],
+      "description": "Liten gård med kor en bit från Nybo."
+    },
+    {
+      "name": "Gamla banvallen",
+      "kind": "landmark",
       "alternateNames": []
+    },
+    {
+      "name": "Nykarleby järnvägsstation",
+      "kind": "building",
+      "alternateNames": [
+        "järnvägsstationen i Nykarleby"
+      ],
+      "geo": {
+        "lat": 63.5264,
+        "lng": 22.5446,
+        "match": "name",
+        "gazetteerName": "nykarleby järnvägsstation",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Apoteket i Nykarleby",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Hjalmar Blomqvist köpte f.d. Nylunds villa",
+      "title": "Köksträdgården anläggs",
       "date": {
         "year": 1944,
-        "circa": false
+        "circa": false,
+        "text": "1944"
       },
+      "description": "Hjalmar Blomqvist köpte villan Nybo vid Andra sjön och grävde upp en köksträdgård på cirka 500 kvadratmeter.",
+      "people": [
+        "Hjalmar Blomqvist"
+      ],
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "title": "Skördeboken 1948",
+      "date": {
+        "year": 1948,
+        "circa": false,
+        "text": "1948"
+      },
+      "description": "Hjalmar Blomqvist förde bok över allt som odlingarna på Nybo gav under sommaren.",
+      "people": [
+        "Hjalmar Blomqvist"
+      ],
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "title": "Trädgårdslandet läggs ner",
+      "date": {
+        "year": 1956,
+        "circa": true,
+        "text": "ungefär 1956"
+      },
+      "description": "Hjalmar Blomqvist slutade med det stora trädgårdslandet på Nybo.",
       "people": [
         "Hjalmar Blomqvist"
       ],
@@ -74,8 +168,31 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Hjalmar Blomqvist",
+      "place": "Nybo",
+      "relation": "owned",
+      "startYear": 1944
+    }
+  ],
+  "images": [
+    {
+      "image": 3,
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Nybo"
+      ]
+    }
+  ],
   "contentHash": "6f89e52f5d5ce99f2242b20129bf6a949d150e978554af922753fef2c2c0ea59",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

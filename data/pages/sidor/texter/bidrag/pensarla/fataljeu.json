@@ -1,10 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/fataljeu.htm",
-  "title": "Nykarlebys kända och okända tidmätare av Lars Pensar",
-  "summary": "Lars Pensar skriver om stadens ur och tidmätare, framför allt Carl Brockmans urverk i rådhustornet som förstördes i branden 1858.",
+  "title": "Nykarlebys kända och okända tidmätare",
+  "summary": "Lars Pensar berättar om Nykarlebys offentliga klockor: smeden Carl Brockmans järnur i rådhustornet, som brann 1858, det opålitliga fataljeuret på gamla rådhuset och Glasbergs tornur i kyrktornet från 1889.",
   "topics": [
-    "ur",
+    "klockor",
+    "tornur",
     "rådhuset",
+    "kyrkan",
     "stadsbranden 1858"
   ],
   "people": [
@@ -14,34 +16,83 @@
       "birthYear": 1716,
       "deathYear": 1782,
       "roles": [
-        "smed"
-      ]
+        "smed",
+        "fiskare"
+      ],
+      "description": "Smidde urverket i rådhustornet."
     },
     {
       "name": "Anders Träsk",
       "alternateNames": [],
       "roles": [
         "bonde"
-      ]
+      ],
+      "description": "Bonde från Hirvlax som köpte urets slaghjul på auktion efter branden."
     },
     {
       "name": "Johan Träsk",
       "alternateNames": [],
       "roles": [
         "bonde"
-      ]
+      ],
+      "description": "Anders Träsks son, sålde slaghjulet vidare."
     },
     {
       "name": "Iivari E. Koskimies",
       "alternateNames": [],
       "roles": [
         "lektor"
-      ]
+      ],
+      "description": "Skänkte slaghjulet till seminariets samlingar 1916."
     },
     {
       "name": "Anders Gästrin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Har gjort modeller av rådhuset."
+    },
+    {
+      "name": "Henrik Häggblom",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Renoverade rådhusets brädfodring och tätade hålet efter urets axel."
+    },
+    {
+      "name": "Glasberg",
+      "alternateNames": [],
+      "roles": [
+        "urmakare"
+      ],
+      "description": "Urmakare från Storkyro som byggde tornuret i kyrktornet."
+    },
+    {
+      "name": "Bäck-Matt",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bror till folkkirurgen Jakob Bäck, drev på frågan om tornuret."
+    },
+    {
+      "name": "Jakob Bäck",
+      "alternateNames": [],
+      "roles": [
+        "folkkirurg"
+      ]
+    },
+    {
+      "name": "Lennart Blomström",
+      "alternateNames": [],
+      "roles": [
+        "urmakare"
+      ],
+      "description": "Den siste urmakaren som skötte tornuret."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "skribent",
+        "fotograf"
+      ]
     }
   ],
   "places": [
@@ -49,7 +100,14 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Det andra rådhuset, byggt 1736.",
+      "description": "Det andra rådhuset, byggt 1736 vid dåvarande torget, med Brockmans ur i tornet; brann 1858.",
+      "uses": [
+        {
+          "use": "rådhus",
+          "startYear": 1736,
+          "endYear": 1858
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -60,9 +118,36 @@
       }
     },
     {
-      "name": "Nykarleby museum",
+      "name": "Apotekarens tomt",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Nuvarande bostadsbolaget Apotekarens tomt, där det dåvarande torget och rådhuset låg."
+    },
+    {
+      "name": "Turdinska huset",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Trivialskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Lodstenen från Brockmans ur står på den f.d. trivialskolans gårdsplan.",
+      "geo": {
+        "lat": 63.521920603003906,
+        "lng": 22.52700863939408,
+        "match": "name",
+        "gazetteerName": "trivialskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [
+        "Kuddnäs"
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -73,31 +158,86 @@
       }
     },
     {
-      "name": "Kuddnäs",
-      "kind": "farm",
+      "name": "Gamla rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Rådhuset som byggdes efter branden; här satt fataljeuret med urtavla mot Södra Torggatan.",
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "gamla rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Södra Torggatan",
+      "kind": "street",
+      "alternateNames": [
+        "Sollefteågatan"
+      ],
+      "geo": {
+        "lat": 63.521850546282025,
+        "lng": 22.53077032844419,
+        "match": "name",
+        "gazetteerName": "södra torggatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrktornet"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Hirvlax",
+      "kind": "village",
+      "alternateNames": [
+        "Hirflax"
+      ]
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
+        "lat": 63.5263663,
+        "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Rådhuset byggdes",
+      "title": "Rådhuset byggs",
       "date": {
         "year": 1736,
-        "circa": false
+        "circa": false,
+        "text": "byggts 1736"
       },
+      "description": "Stadens andra rådhus byggdes vid dåvarande torget och fick senare Carl Brockmans järnur i tornet.",
       "people": [],
-      "places": []
+      "places": [
+        "Rådhuset"
+      ]
     },
     {
-      "title": "Stadsbranden förstörde rådhuset och Brockmans ur",
+      "title": "Stadsbranden förstör rådhusuret",
       "date": {
         "year": 1858,
         "month": 1,
@@ -105,26 +245,131 @@
         "circa": false,
         "text": "12–13 januari 1858"
       },
+      "description": "I stadsbranden brann rådhuset med Brockmans ur och största delen av Nykarleby.",
       "people": [],
-      "places": []
+      "places": [
+        "Rådhuset"
+      ]
     },
     {
-      "title": "Slaghjulet skänktes till seminariets samlingar",
+      "title": "Kyrkorådet föreslår tornur",
+      "date": {
+        "year": 1888,
+        "month": 4,
+        "day": 8,
+        "circa": false,
+        "text": "Den 8 april 1888"
+      },
+      "description": "Kyrkorådet föreslog att ett tornur skulle sättas upp i Nykarleby kyrkas torn.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Glasbergs tornur sätts upp",
+      "date": {
+        "year": 1889,
+        "circa": false,
+        "text": "1889"
+      },
+      "description": "Urmakare Glasbergs tornur med fyra svarta urtavlor sattes upp i kyrktornet och godkändes.",
+      "people": [
+        "Glasberg"
+      ],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Slaghjulet skänks till seminariet",
       "date": {
         "year": 1916,
         "month": 5,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 maj 1916"
       },
+      "description": "Lektor Iivari E. Koskimies skänkte slaghjulet från det gamla rådhusuret till seminariets samlingar.",
       "people": [
         "Iivari E. Koskimies"
       ],
-      "places": []
+      "places": [
+        "Seminariet"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Efter branden får Nykarleby ett rådhusur som går precis som det vill. Stadsborna skrattar och svär, en justerare anställs förgäves, och till slut drivs ett tornur igenom i kyrktornet trots protester från landsförsamlingen.",
+    "reason": "En humoristisk småstadshistoria om en envis klocka och lokala gräl.",
+    "characters": [
+      "Glasberg",
+      "Bäck-Matt"
+    ],
+    "places": [
+      "Gamla rådhuset",
+      "Nykarleby kyrka"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Carl Brockman",
+      "place": "Rådhuset",
+      "relation": "built"
+    },
+    {
+      "person": "Glasberg",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1889,
+      "endYear": 1889
+    },
+    {
+      "person": "Lennart Blomström",
+      "place": "Nykarleby kyrka",
+      "relation": "worked"
+    },
+    {
+      "person": "Anders Träsk",
+      "place": "Hirvlax",
+      "relation": "lived"
+    },
+    {
+      "person": "Johan Träsk",
+      "place": "Hirvlax",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 3,
+      "places": [
+        "Rådhuset"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Gamla rådhuset"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Nykarleby museum"
+      ]
+    }
+  ],
   "contentHash": "730010a8a62bb0abce178a447be6937a38ef97c588975a61dab44d916df842c2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

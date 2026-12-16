@@ -1,19 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/juthba_si_lp.html",
-  "title": "8. Ny krögare på Juthbacka och nya ideér av Lars Pensar",
-  "summary": "Lars Pensar berättar hur Svante Isomaa hyrde Juthbacka 1977 och byggde upp restaurang, hotell och camping där, tills staden ville sälja 1989.",
+  "title": "Ny krögare på Juthbacka och nya idéer",
+  "summary": "År 1977 hyrde krögaren Svante Isomaa Juthbacka av staden och byggde 1983–84 ett nytt hotell, med camping, minigolf och en restaurang med 200 platser. Lars Pensar berättar hur verksamheten växte och hur lågkonjunkturen ledde till konkurs 1992.",
   "topics": [
-    "Juthbacka",
+    "juthbacka",
     "hotell",
-    "restaurang"
+    "restaurang",
+    "camping",
+    "konkurs"
   ],
   "people": [
     {
       "name": "Svante Isomaa",
       "alternateNames": [],
       "roles": [
-        "krögare"
-      ]
+        "krögare",
+        "hovmästare"
+      ],
+      "description": "Kom från Jakobstad och drev Juthbacka från 1977."
     },
     {
       "name": "Börje Nygård",
@@ -23,8 +27,36 @@
       ]
     },
     {
+      "name": "Gunilla Saari",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Delägare i Fastighets Ab Juthbacka."
+    },
+    {
+      "name": "Ingmar Berg",
+      "alternateNames": [],
+      "roles": [
+        "byggmästare"
+      ],
+      "description": "Delägare i Fastighets Ab Juthbacka; hans byrå i Kvevlax byggde bl.a. hälsovårdscentralen och högstadiet."
+    },
+    {
       "name": "Harry Backlund",
       "alternateNames": [],
+      "roles": [],
+      "description": "Hans byggnadsbyrå i Vasa byggde det nya hotellet."
+    },
+    {
+      "name": "Mats Sabel",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Från Oravais Wärdshus, höll verksamheten igång efter konkursen."
+    },
+    {
+      "name": "Signhild Hernberg",
+      "alternateNames": [
+        "Singa Hernberg"
+      ],
       "roles": []
     },
     {
@@ -39,7 +71,20 @@
     {
       "name": "Juthbacka",
       "kind": "farm",
-      "alternateNames": [],
+      "alternateNames": [
+        "Juthbacka herrgård"
+      ],
+      "uses": [
+        {
+          "use": "hotell"
+        },
+        {
+          "use": "restaurang"
+        },
+        {
+          "use": "camping"
+        }
+      ],
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -50,44 +95,138 @@
       }
     },
     {
-      "name": "Hotell Juthbacka",
+      "name": "Juthbacka hotell",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt på platsen för den gamla personalbostaden, med 16 rum.",
+      "uses": [
+        {
+          "use": "hotell",
+          "startYear": 1984
+        }
+      ]
+    },
+    {
+      "name": "Hälsovårdscentralen",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Högstadiet",
       "kind": "building",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Hyresavtal för Juthbacka skrevs med Isomaa",
+      "title": "Svante Isomaa hyr Juthbacka",
       "date": {
         "year": 1977,
         "month": 5,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 maj"
       },
+      "description": "Staden hyrde ut Juthbacka till krögaren Svante Isomaa sedan Semesterfrämjandet gått i konkurs.",
       "people": [
-        "Svante Isomaa"
+        "Svante Isomaa",
+        "Börje Nygård"
       ],
       "places": [
         "Juthbacka"
       ]
     },
     {
-      "title": "Det nya hotellet byggdes",
+      "title": "Nytt hotell på Juthbacka",
       "date": {
         "year": 1983,
         "endYear": 1984,
         "circa": false,
         "text": "1983–84"
       },
-      "people": [],
+      "description": "Ett nytt hotell byggdes på Juthbacka där personalbostaden tidigare stått.",
+      "people": [
+        "Harry Backlund"
+      ],
       "places": [
-        "Hotell Juthbacka"
+        "Juthbacka hotell"
+      ]
+    },
+    {
+      "title": "Juthbacka säljs",
+      "date": {
+        "year": 1989,
+        "circa": false,
+        "text": "År 1989"
+      },
+      "description": "Staden sålde Juthbacka till Fastighets Ab Juthbacka, där Svante Isomaa var delägare.",
+      "people": [
+        "Svante Isomaa",
+        "Gunilla Saari",
+        "Ingmar Berg"
+      ],
+      "places": [
+        "Juthbacka"
+      ]
+    },
+    {
+      "title": "Juthbacka går i konkurs",
+      "date": {
+        "year": 1992,
+        "circa": false,
+        "text": "1992"
+      },
+      "description": "Höga räntor och förlorade storkunder under lågkonjunkturen ledde till konkurs för verksamheten på Juthbacka.",
+      "people": [
+        "Svante Isomaa"
+      ],
+      "places": [
+        "Juthbacka"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Svante Isomaa",
+      "place": "Juthbacka",
+      "relation": "ran",
+      "startYear": 1977,
+      "endYear": 1992
+    },
+    {
+      "person": "Svante Isomaa",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Svante Isomaa",
+      "place": "Juthbacka",
+      "relation": "owned",
+      "startYear": 1989
+    },
+    {
+      "person": "Harry Backlund",
+      "place": "Juthbacka hotell",
+      "relation": "built",
+      "startYear": 1983,
+      "endYear": 1984
+    },
+    {
+      "person": "Ingmar Berg",
+      "place": "Hälsovårdscentralen",
+      "relation": "built"
+    },
+    {
+      "person": "Ingmar Berg",
+      "place": "Högstadiet",
+      "relation": "built"
+    }
+  ],
+  "images": [],
   "contentHash": "98b585f3567201eaaa452dd5fc4ca9b766eebd22d8988c6b0669742062c29e86",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

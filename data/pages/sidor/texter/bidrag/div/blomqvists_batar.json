@@ -1,41 +1,44 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/blomqvists_batar.html",
   "title": "Blomqvists båtar av Mats Blomqvist",
-  "summary": "Familjen Blomqvists båtar genom tiderna, från farens motorbåt på 1950-talet till roddbåten som vilar på Barlastgrundet, med kommentar av holmens nuvarande ägare.",
+  "summary": "Mats Blomqvist visar familjens båtar vid villan Nybo vid Andra sjön: en motorbåt med A-Fordsmotor vid Barlastgrundet omkring 1954, en mahognybåt från 1960–70-talen och en gammal roddbåt av Larsmotyp. Lena Sjöskog berättar att hennes familj köpte Barlastgrundet 1982.",
   "topics": [
     "båtar",
+    "andra sjön",
     "skärgård",
-    "Andrasjön",
-    "familjeminnen"
+    "fotografi"
   ],
   "people": [
     {
       "name": "Mats Blomqvist",
       "alternateNames": [],
-      "roles": [
-        "bidragsgivare"
-      ]
+      "roles": []
     },
     {
       "name": "Hjalmar Blomqvist",
-      "alternateNames": [],
+      "alternateNames": [
+        "Pappa Hjalmar"
+      ],
       "roles": [
         "båtägare"
       ]
     },
     {
+      "name": "Tomas Blomqvist",
+      "alternateNames": [
+        "Tomas"
+      ],
+      "roles": []
+    },
+    {
       "name": "Solveig Sjöskog",
       "alternateNames": [],
-      "roles": [
-        "ägare till Barlastgrundet"
-      ]
+      "roles": []
     },
     {
       "name": "Lena Sjöskog",
       "alternateNames": [],
-      "roles": [
-        "ägare till Barlastgrundet"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -43,14 +46,30 @@
       "name": "Barlastgrundet",
       "kind": "island",
       "alternateNames": [
+        "Barlastgrund",
         "Lövgrund"
       ]
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjöstranden"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Nybo",
       "kind": "building",
       "alternateNames": [],
-      "description": "Båtskjul.",
+      "description": "Familjen Blomqvists villa vid Andra sjön med båtskjul.",
       "geo": {
         "lat": 63.51848187165512,
         "lng": 22.46728739137162,
@@ -61,38 +80,25 @@
       }
     },
     {
-      "name": "Andrasjöstranden",
-      "kind": "landmark",
+      "name": "Grannholmen",
+      "kind": "island",
       "alternateNames": []
     },
     {
       "name": "Spitilinkgrundet",
       "kind": "island",
-      "alternateNames": [
-        "Grannholmen"
-      ]
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Hjalmar Blomqvist ägde motorbåten",
-      "date": {
-        "year": 1953,
-        "endYear": 1962,
-        "circa": false,
-        "text": "1953–1962"
-      },
-      "people": [
-        "Hjalmar Blomqvist"
-      ],
-      "places": []
-    },
-    {
-      "title": "Familjen Sjöskog köpte Barlastgrundet",
+      "title": "Barlastgrundet köps",
       "date": {
         "year": 1982,
-        "circa": false
+        "circa": false,
+        "text": "1982"
       },
+      "description": "Lena Sjöskog och hennes syskon köpte holmen Barlastgrundet genom sina föräldrar.",
       "people": [
         "Lena Sjöskog"
       ],
@@ -102,8 +108,51 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Lena Sjöskog",
+      "place": "Barlastgrundet",
+      "relation": "owned",
+      "startYear": 1982
+    },
+    {
+      "person": "Solveig Sjöskog",
+      "place": "Barlastgrundet",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Barlastgrundet"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Barlastgrundet"
+      ],
+      "year": 2010
+    },
+    {
+      "image": 4,
+      "places": [
+        "Barlastgrundet",
+        "Grannholmen",
+        "Spitilinkgrundet"
+      ]
+    }
+  ],
   "contentHash": "5138e52eb216f4de4d91a5657ebef3f9978e58536f361be09bd82fd7265d6d45",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

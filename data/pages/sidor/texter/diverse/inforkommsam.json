@@ -1,17 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/inforkommsam.html",
   "title": "Inför kommunsammanslagningen av Stig Haglund",
-  "summary": "Stig Haglund sammanställer uppgifter som Nykarleby stad, Jeppo, Munsala och landskommunen lämnade inför kommunsammanslagningen, med areal, befolkning, skolor, ekonomi och mer, mest från 1960-talet.",
+  "summary": "Stig Haglund har sammanställt de uppgifter som Nykarleby stad, Jeppo, Munsala och Nykarleby landskommun lämnade in inför kommunsammanslagningen 1975. Tabellerna visar areal, befolkning, språk, näringar, skolor, ekonomi och tjänster, mest från 1960-talet.",
   "topics": [
     "kommunsammanslagning",
     "statistik",
-    "1960-talet"
+    "befolkning",
+    "skolor",
+    "kommunal ekonomi"
   ],
   "people": [
     {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Sammanställde uppgifterna."
     },
     {
       "name": "Nils Levlin",
@@ -23,7 +26,22 @@
     {
       "name": "Kurt Levlin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Nils Levlins son."
+    },
+    {
+      "name": "Anna Sund",
+      "alternateNames": [],
+      "roles": [
+        "frihemsföreståndare"
+      ]
+    },
+    {
+      "name": "John Storsved",
+      "alternateNames": [],
+      "roles": [
+        "vattenverksskötare"
+      ]
     }
   ],
   "places": [
@@ -52,22 +70,335 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nykarleby landskommun",
+      "kind": "district",
+      "alternateNames": []
+    },
+    {
+      "name": "Kyrkoby",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Tätort närmast staden med 289 invånare 1960.",
+      "geo": {
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "name",
+        "gazetteerName": "kyrkoby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Markby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4605731,
+        "lng": 22.8216389,
+        "match": "name",
+        "gazetteerName": "markby",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Stadskansliet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uppfört 1729 enligt sidans rättelse; inrymde stadskansli, arkiv, sessionssal, magistrat och byggnadskontor.",
+      "uses": [
+        {
+          "use": "stadskansli"
+        }
+      ]
+    },
+    {
+      "name": "Frihemmet",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [
+        "Seminariets övningsskola"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Jeppo centralfolkskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1966
+        }
+      ]
+    },
+    {
+      "name": "Jungar skola",
+      "kind": "building",
+      "alternateNames": [
+        "Medborgarskolan i Jeppo"
+      ],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1878
+        }
+      ]
+    },
+    {
+      "name": "Pensala skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1956
+        }
+      ]
+    },
+    {
+      "name": "Kantlax skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1930
+        }
+      ]
+    },
+    {
+      "name": "Monå skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1916
+        }
+      ]
+    },
+    {
+      "name": "Monäs skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1921
+        }
+      ]
+    },
+    {
+      "name": "Munsala östra skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1962
+        }
+      ]
+    },
+    {
+      "name": "Vexala skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1894
+        }
+      ]
+    },
+    {
+      "name": "Storsved skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1862
+        }
+      ]
+    },
+    {
+      "name": "Hirvlax skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1894
+        }
+      ]
+    },
+    {
+      "name": "Kyrkoby gamla skola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I Munsala.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1854
+        }
+      ]
+    },
+    {
+      "name": "Kovjoki skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1885
+        }
+      ]
+    },
+    {
+      "name": "Markby skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1904
+        }
+      ]
+    },
+    {
+      "name": "Soklot skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1956
+        }
+      ]
+    },
+    {
+      "name": "Ytterjeppo skola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1955
+        }
+      ]
+    },
+    {
+      "name": "Keppo minkgård",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Minkgård i Jeppo med omkring 150 anställda."
+    },
+    {
+      "name": "Nykarleby sjukhus",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Uppgifter lämnades inför kommunsammanslagningen",
+      "title": "Uppgifter inför kommunsammanslagningen",
+      "date": {
+        "year": 1967,
+        "circa": false,
+        "text": "Åldersfördelningen 1.1.1967"
+      },
+      "description": "Inför sammanslagningen lämnade Nykarleby stad, Jeppo, Munsala och Nykarleby landskommun in uppgifter om befolkning, ekonomi och service, många från 1966–1967.",
+      "people": [],
+      "places": [
+        "Jeppo",
+        "Munsala",
+        "Nykarleby landskommun"
+      ]
+    },
+    {
+      "title": "Jeppo centralfolkskola byggs",
+      "date": {
+        "year": 1966,
+        "circa": false
+      },
+      "description": "Jeppo centralfolkskola med fem klassrum byggdes 1966.",
+      "people": [],
+      "places": [
+        "Jeppo centralfolkskola"
+      ]
+    },
+    {
+      "title": "Stadsbyggmästare Nils Levlin fotograferas",
       "date": {
         "year": 1967,
         "circa": false
       },
-      "people": [],
+      "description": "Stadsbyggmästare Nils Levlin fotograferades 1967.",
+      "people": [
+        "Nils Levlin"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Anna Sund",
+      "place": "Frihemmet",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1967
+    }
+  ],
   "contentHash": "f912fb8c65a788a7885220121a75c307af56f596ee1c83d0b288fec989e5ecb7",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

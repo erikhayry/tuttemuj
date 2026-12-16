@@ -1,24 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/koskibrev.html",
   "title": "Ett affärsbrev anno 1864",
-  "summary": "Ett affärsbrev från 1864 där ölbryggaren Fredr. Forssén på Nykarleby Koski ber en kollega i Gamlakarleby om humle, med bakgrund om brevhuvudet och reliefstämpeln.",
+  "summary": "Ett brev från Fredr. Forssén i Nykarleby & Koski 1864 där han ber Viktor Donner i Gamlakarleby om humla. Ölet hade gått åt oväntat snabbt och kunderna betalade dåligt. Sidan visar också bilder av Värnamostranden och Koski bryggerikällare.",
   "topics": [
-    "affärsbrev",
     "bryggeri",
-    "humle"
+    "brev",
+    "handel",
+    "öl"
   ],
   "people": [
     {
       "name": "Fredr. Forssén",
-      "alternateNames": [],
-      "roles": [
-        "bryggare"
-      ]
+      "alternateNames": [
+        "Fredrik Forssén"
+      ],
+      "roles": [],
+      "description": "Skrev brevet från Nykarleby & Koski 1864."
     },
     {
       "name": "Viktor Donner",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Mottagare av brevet i Gamlakarleby."
     },
     {
       "name": "Krohn",
@@ -31,33 +34,135 @@
       "name": "Birgitta Nars",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Martin Nars",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Still",
+      "alternateNames": [],
+      "roles": [
+        "pastor"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby Koski",
-      "kind": "district",
+      "name": "Koski",
+      "kind": "other",
       "alternateNames": [
-        "Koski"
+        "Nykarleby Koski"
+      ],
+      "description": "Platsen anges som Nykarleby & Koski i brevet."
+    },
+    {
+      "name": "Koski bryggeri",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
       ]
+    },
+    {
+      "name": "Koski bryggerikällare",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stor gråstenskällare med träöverbyggnad; i dag syns bara stenblocken i vattenranden efter dammhöjningen."
+    },
+    {
+      "name": "Värnamo",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51745045615829,
+        "lng": 22.514660378336742,
+        "match": "name",
+        "gazetteerName": "värnamogården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Värnamostranden",
+      "kind": "landmark",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Brevet skrevs",
+      "title": "Forssén ber om humla",
       "date": {
         "year": 1864,
         "month": 3,
         "day": 16,
-        "circa": false
+        "circa": false,
+        "text": "den 16 Mars 1864"
       },
-      "people": [],
-      "places": []
+      "description": "Fredr. Forssén skrev från Nykarleby & Koski till Viktor Donner i Gamlakarleby och bad att få köpa humla på kredit eftersom ölet gått åt oväntat fort.",
+      "people": [
+        "Fredr. Forssén",
+        "Viktor Donner"
+      ],
+      "places": [
+        "Koski"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Bryggaren Forssén i Koski har sålt mer öl än väntat och humlan tar slut. Kunderna dricker gärna men betalar dåligt, så han skriver ett artigt men pressat brev till Gamlakarleby och ber om hjälp på kredit.",
+    "reason": "Ett vardagligt affärsbekymmer från 1860-talet med humor i krogkundernas dåliga betalningsmoral.",
+    "characters": [
+      "Fredr. Forssén",
+      "Viktor Donner"
+    ],
+    "places": [
+      "Koski bryggeri"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Värnamostranden",
+        "Koski bryggerikällare",
+        "Koski bryggeri"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Koski bryggerikällare"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Värnamo"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Värnamo"
+      ]
+    }
+  ],
   "contentHash": "7462b9a5f690098c2614543513b58df5db562a618d20382a0e16fb0bd3c91dfb",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

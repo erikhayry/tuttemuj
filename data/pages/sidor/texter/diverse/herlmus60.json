@@ -1,29 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/herlmus60.html",
   "title": "Nykarleby Museiförening r.f. 60 år",
-  "summary": "Program och bilder från Nykarleby Museiförenings 60-årsfest i Ahlbecksalen 2013, med allsång, filmvisning och en jubileumsskrift om Josef Herler.",
+  "summary": "Nykarleby Museiförening firade sitt 60-årsjubileum den 7 september 2013 med fest i Ahlbecksalen och långbord på museigården. Intendent Bo Kronqvist presenterade jubileumsskriften om Josef Herler och hans museum.",
   "topics": [
-    "Museiföreningen",
+    "museum",
+    "förening",
     "jubileum",
-    "2013"
+    "fest"
   ],
   "people": [
     {
       "name": "Anna-Maria von Schantz",
       "alternateNames": [],
       "roles": [
-        "ordförande"
+        "styrelseordförande"
       ]
     },
     {
       "name": "David Hellman",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "pianist"
+      ]
     },
     {
       "name": "Rebecca Holmgård",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "sångare"
+      ]
     },
     {
       "name": "Bo Kronqvist",
@@ -35,7 +40,8 @@
     {
       "name": "Josef Herler",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Grundare av museet som jubileumsskriften handlar om."
     },
     {
       "name": "Folke Holmström",
@@ -49,12 +55,22 @@
     {
       "name": "Ahlbecksalen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Ahlbeckssalen"
+      ]
     },
     {
       "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Herlers museum",
+        "Museumet"
+      ],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -67,22 +83,80 @@
   ],
   "events": [
     {
-      "title": "Museiföreningens jubileumsfest",
+      "title": "Museiföreningen grundas",
+      "date": {
+        "year": 1953,
+        "circa": false
+      },
+      "description": "Nykarleby Museiförening r.f. grundades 1953.",
+      "people": [],
+      "places": [
+        "Nykarleby museum"
+      ]
+    },
+    {
+      "title": "Museiföreningens 60-årsfest",
       "date": {
         "year": 2013,
         "month": 9,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "Lördagen den 7 september 2013"
       },
-      "people": [],
+      "description": "Den 7 september 2013 firade Nykarleby Museiförening 60 år med fest i Ahlbecksalen och långbord på museets gårdsplan, med 118 gäster.",
+      "people": [
+        "Anna-Maria von Schantz",
+        "Bo Kronqvist",
+        "David Hellman",
+        "Rebecca Holmgård"
+      ],
       "places": [
-        "Ahlbecksalen"
+        "Ahlbecksalen",
+        "Nykarleby museum"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Bo Kronqvist",
+      "place": "Nykarleby museum",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Ahlbecksalen"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 3,
+      "places": [
+        "Ahlbecksalen"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 4,
+      "places": [
+        "Nykarleby museum"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 5,
+      "places": [
+        "Nykarleby museum"
+      ],
+      "year": 2013
+    }
+  ],
   "contentHash": "e078a88fa42f47a4ea628dc6d9dd45bec5f5c35ed0f737799de61591cd5920f4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

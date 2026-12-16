@@ -1,16 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/kyrkbran.htm",
   "title": "När kyrkan brann av Lars Olav Schalin",
-  "summary": "Lars O. Schalin minns som åttaåring branden i Nykarleby kyrka 1929, hur familjen såg röken från vinden och släckningen med hinkkedjor.",
+  "summary": "Lars O. Schalin minns branden i Nykarleby kyrka 1929, som han som åttaåring såg från vindsfönstret i Vernamo prästgård. Langarkedjor bar vatten från älven till handdrivna sprutor, och branden i takfyllningen kunde släckas innan kyrkan förstördes.",
   "topics": [
-    "kyrkbrand",
+    "brand",
+    "kyrka",
     "barndomsminnen",
     "brandkår"
   ],
   "people": [
     {
-      "name": "Lars Olav Schalin",
-      "alternateNames": [],
+      "name": "Lars O. Schalin",
+      "alternateNames": [
+        "Lars Olav Schalin"
+      ],
       "roles": [
         "skribent"
       ]
@@ -27,7 +30,14 @@
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -40,40 +50,79 @@
     {
       "name": "Vernamo prästgård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ]
     },
     {
-      "name": "Jakobstad",
-      "kind": "village",
-      "alternateNames": []
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kyrkan brann",
+      "title": "Kyrkbranden 1929",
       "date": {
         "year": 1929,
-        "circa": false
+        "circa": false,
+        "text": "Året var 1929"
       },
+      "description": "Nykarleby kyrka brann i takfyllningen; frivilliga langade vatten från älven och Jakobstads brandkår kom till hjälp, och kyrkan räddades.",
       "people": [],
       "places": [
-        "Nykarleby kyrka"
+        "Nykarleby kyrka",
+        "Nykarleby älv"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Barn ser röken stiga från kyrktornet från vindskammaren, tills modern tar dem till brandplatsen där hinkkedjor och handdrivna sprutor kämpar.",
-    "reason": "Dramatisk scen sedd med barnets ögon.",
+    "potential": "high",
+    "pitch": "En vårdag 1929 ser fyra prästpojkar från vindsfönstret hur kyrktornet sveps in i svart rök. När de till sist får gå dit ser de långa kedjor av människor som langar hinkar från älven och sin första brandbil.",
+    "reason": "Ett barns blick på en dramatisk brand ger starka och tydliga bilder.",
     "characters": [
-      "Lars Olav Schalin"
+      "Lars O. Schalin"
     ],
     "places": [
-      "Nykarleby kyrka"
+      "Vernamo prästgård",
+      "Nykarleby kyrka",
+      "Nykarleby älv"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Lars O. Schalin",
+      "place": "Vernamo prästgård",
+      "relation": "lived",
+      "startYear": 1929,
+      "endYear": 1929
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 1978
+    }
+  ],
   "contentHash": "f656adb9c36d33308dfb6bce0e7601c6b8e193b42ac331d58ffe6c74e4e93a33",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

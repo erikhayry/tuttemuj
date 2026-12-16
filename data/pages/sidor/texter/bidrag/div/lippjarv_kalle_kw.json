@@ -1,17 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/lippjarv_kalle_kw.html",
   "title": "Lippjärv-Kalle av Karl Wenelius",
-  "summary": "Karl Wenelius skildrar originalet Lippjärv-Kalle på Källbacken, känd för sina vilda skrönor om jakt och sparsamhet.",
+  "summary": "Karl Wenelius minns Lippjärv-Kalle, Karl Granlund, som bodde vid Grev Tottgatan och var känd för sina vilda skrönor. Han sålde abborrar från roddbåten vid Andra sjön och berättade om fyra orrar som han fick med ett enda skott.",
   "topics": [
     "original",
     "skrönor",
-    "Källbacken"
+    "jakt",
+    "fiske",
+    "minnen"
   ],
   "people": [
     {
       "name": "Karl Granlund",
       "alternateNames": [
-        "Lippjärv-Kalle"
+        "Lippjärv-Kalle",
+        "Lipjäkaal",
+        "Kaal"
       ],
       "roles": [
         "berättare"
@@ -19,10 +23,10 @@
     },
     {
       "name": "Maria Granlund",
-      "alternateNames": [],
-      "roles": [
-        "hustru"
-      ]
+      "alternateNames": [
+        "Mari"
+      ],
+      "roles": []
     },
     {
       "name": "Karl Wenelius",
@@ -33,6 +37,12 @@
     }
   ],
   "places": [
+    {
+      "name": "Lippjärv-Kalles stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Egen stuga vid Grev Tottgatan, väster om Ahlströmska huset."
+    },
     {
       "name": "Grev Tottgatan",
       "kind": "street",
@@ -52,9 +62,11 @@
       "alternateNames": []
     },
     {
-      "name": "Andrasjön",
+      "name": "Andra sjön",
       "kind": "waterbody",
-      "alternateNames": [],
+      "alternateNames": [
+        "Andrasjön"
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -63,6 +75,17 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Frillmossa",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Matapall",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Lindor vid NURK."
     },
     {
       "name": "Källbacken",
@@ -81,18 +104,38 @@
   "events": [],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Lippjärv-Kalle berättar hur han fick fyra orrar uppträdda på en brandstake med ett enda skott, och hur hustrun Mari lyfts av en vindpust och seglar över honom medan han ropar att hon ska släppa höfånget.",
-    "reason": "Absurda skrönor med stark komisk potential.",
+    "pitch": "Lippjärv-Kalle ser fyra orrar på en gärdsgård, springer hem efter bössan, laddar den med brandstaken och spetsar alla fyra i ett skott. Och när en virvelvind lyfter hustrun Mari med ett fång hö ropar han bara att hon inte ska släppa höet.",
+    "reason": "Absurda skrönor med en färgstark berättare passar perfekt som serie.",
     "characters": [
       "Karl Granlund",
       "Maria Granlund"
     ],
     "places": [
-      "Grev Tottgatan"
+      "Matapall",
+      "Lippjärv-Kalles stuga"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Karl Granlund",
+      "place": "Lippjärv-Kalles stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Maria Granlund",
+      "place": "Lippjärv-Kalles stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Karl Granlund",
+      "place": "Lippjärv-Kalles stuga",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "c55d6ee13ab0e77b5d1670a361634287d15aa0f57b438051662d01837c68a1e8",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

@@ -1,22 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/brodans2010.html",
   "title": "Brodans den 7 augusti 2010",
-  "summary": "Lars Pensar dokumenterar brodansen på bron den 7 augusti 2010, arrangerad av Brostugans innehavare, med nio dansande par vid 21-tiden.",
+  "summary": "Den 7 augusti 2010 ordnade Brostugans innehavare Anna Sundsten och Anna Svarvar dans på den avspärrade Storbron i Nykarleby, med scen vid östra brofästet. Dansen var dåligt besökt, och vid niotiden dansade nio par.",
   "topics": [
-    "brodans",
-    "Brostugan",
-    "2010"
+    "dans",
+    "storbron",
+    "brostugan",
+    "2010",
+    "evenemang"
   ],
   "people": [
     {
       "name": "Anna Sundsten",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Innehavare av Brostugan."
     },
     {
       "name": "Anna Svarvar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Innehavare av Brostugan."
     },
     {
       "name": "Lars Pensar",
@@ -28,9 +32,29 @@
   ],
   "places": [
     {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Stora bron"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ],
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -39,39 +63,61 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Stora bron",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
-        "match": "name",
-        "gazetteerName": "stora bron",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Brodansen på bron",
+      "title": "Brodans på Storbron",
       "date": {
         "year": 2010,
         "month": 8,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "den 7 augusti 2010"
       },
-      "people": [],
+      "description": "Den 7 augusti 2010 ordnade Brostugans innehavare dans på den avspärrade Storbron i Nykarleby.",
+      "people": [
+        "Anna Sundsten",
+        "Anna Svarvar"
+      ],
       "places": [
-        "Stora bron"
+        "Storbron",
+        "Brostugan"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Anna Sundsten",
+      "place": "Brostugan",
+      "relation": "ran"
+    },
+    {
+      "person": "Anna Svarvar",
+      "place": "Brostugan",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron"
+      ],
+      "year": 2010
+    },
+    {
+      "image": 2,
+      "places": [
+        "Storbron"
+      ],
+      "year": 2010
+    }
+  ],
   "contentHash": "66347670ceec22695cb54b9fa668c873497df16837f1d129c5969f35cf39e6a4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

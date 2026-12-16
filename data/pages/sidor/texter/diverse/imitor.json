@@ -1,24 +1,142 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/imitor.htm",
   "title": "Reklamblad för Imitor",
-  "summary": "Finskspråkigt reklamblad för firman Imitor, som erbjuder galvanoplastik för att täcka gips- och terrakottaskulpturer med koppar som alternativ till brons, med prisexempel.",
+  "summary": "Ett finskspråkigt reklamblad för Imitor, K. Å. Åströms galvanoplastiska metallindustri i Nykarleby, som erbjöd billigare alternativ till bronsgjutning av skulpturer. Bilder visar Åströms arbeten, bland dem en Topeliusbyst och en relief på gården vid Lybecksgatan 5.",
   "topics": [
-    "Imitor",
+    "företag",
     "galvanoplastik",
-    "skulptur"
+    "skulptur",
+    "industri"
   ],
   "people": [
+    {
+      "name": "Karl-Åke Åström",
+      "alternateNames": [
+        "K. Å. Åström"
+      ],
+      "roles": [
+        "företagare",
+        "tandtekniker"
+      ],
+      "description": "Grundade Imitor och blev senare tandtekniker i Mariehamn."
+    },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Kauko Ensio Seppänen",
+      "alternateNames": [],
+      "birthYear": 1924,
+      "roles": [
+        "konstnär"
+      ]
+    },
+    {
+      "name": "Holger Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Köpte gården av Åström."
+    },
+    {
+      "name": "Helena Haglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
-  "places": [],
-  "events": [],
+  "places": [
+    {
+      "name": "Imitor",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Galvanoplastisk metallindustri i Nykarleby.",
+      "uses": [
+        {
+          "use": "metallindustri",
+          "startYear": 1954
+        }
+      ]
+    },
+    {
+      "name": "Lybecksgatan 5",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Lybecksgatan 5",
+      "geo": {
+        "lat": 63.52476779999999,
+        "lng": 22.5305087,
+        "match": "address",
+        "gazetteerName": "lybecksgatan 5",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": "Imitor grundas",
+      "date": {
+        "year": 1954,
+        "circa": false
+      },
+      "description": "K. Å. Åström grundade 1954 den galvanoplastiska metallindustrin Imitor i Nykarleby.",
+      "people": [
+        "Karl-Åke Åström"
+      ],
+      "places": [
+        "Imitor"
+      ]
+    },
+    {
+      "title": "Reliefen Möylynmiehet",
+      "date": {
+        "year": 1957,
+        "circa": false
+      },
+      "description": "Kauko Ensio Seppänen gjorde 1957 reliefen Möylynmiehet för Kemin työväenyhdistys; en version står på gården vid Lybecksgatan 5.",
+      "people": [
+        "Kauko Ensio Seppänen"
+      ],
+      "places": [
+        "Lybecksgatan 5"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Karl-Åke Åström",
+      "place": "Imitor",
+      "relation": "ran"
+    },
+    {
+      "person": "Karl-Åke Åström",
+      "place": "Lybecksgatan 5",
+      "relation": "owned"
+    },
+    {
+      "person": "Holger Haglund",
+      "place": "Lybecksgatan 5",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 5,
+      "places": [
+        "Lybecksgatan 5"
+      ]
+    }
+  ],
   "contentHash": "700f9f6528283efa3cc193844090f03ebff220add457d9d8cb8e39a83c296556",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

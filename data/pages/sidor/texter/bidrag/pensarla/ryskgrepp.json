@@ -1,34 +1,77 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/ryskgrepp.html",
   "title": "Det ryska greppet höll av Lars Pensar",
-  "summary": "Lars Pensar berättar hur den ryska militären hade sitt högkvarter i Normalskolan och var den bodde i staden 1916–1917.",
+  "summary": "År 1917 hade ryska militären sitt högkvarter i Normalskolan i Nykarleby, och soldaterna var inkvarterade i gårdar runt om i staden. Lars Pensar berättar om officersfesterna i K. J. Pensars gård och om den självsvåldiga husundersökningen hos kantor Nessler i april 1917.",
   "topics": [
     "ryska militären",
-    "första världskriget",
-    "inkvartering"
+    "1917",
+    "inkvartering",
+    "frihetskriget",
+    "revolution"
   ],
   "people": [
-    {
-      "name": "K. J. Pensar",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Hugo Liljeström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "V.K.E. Wichmann",
-      "alternateNames": [],
-      "roles": []
-    },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "K. J. Pensar",
+      "alternateNames": [
+        "Karl Johan Pensar",
+        "K.J. Pensar"
+      ],
+      "roles": [
+        "handlande"
+      ]
+    },
+    {
+      "name": "Hugo Liljeström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gick i skola i klassrummet i Pensars gård."
+    },
+    {
+      "name": "V.K.E. Wichmann",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hyrde ut ett möblemang till den ryske befälhavaren."
+    },
+    {
+      "name": "Nylund",
+      "alternateNames": [],
+      "roles": [
+        "konsul"
+      ]
+    },
+    {
+      "name": "Antti Tuuri",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev romanen Surmanpelto (2008) med scener i Pensars butik."
+    },
+    {
+      "name": "Tekla Pensar",
+      "alternateNames": [
+        "Tekla"
+      ],
+      "roles": [
+        "butiksföreståndare"
+      ],
+      "description": "K. J. Pensars äldsta dotter, som bodde i hörnrummet intill de ryska officerarnas festsal."
+    },
+    {
+      "name": "Nessler",
+      "alternateNames": [],
+      "roles": [
+        "kantor",
+        "ingenjör"
+      ],
+      "description": "Hans gård genomsöktes av ryska soldater i april 1917."
     }
   ],
   "places": [
@@ -36,7 +79,13 @@
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [
-        "Normen"
+        "normen"
+      ],
+      "uses": [
+        {
+          "use": "militärhögkvarter",
+          "startYear": 1916
+        }
       ],
       "geo": {
         "lat": 63.52274980000001,
@@ -48,46 +97,111 @@
       }
     },
     {
-      "name": "Bankgatan 4",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Bankgatan 4",
+      "name": "K. J. Pensars gård",
+      "kind": "farm",
+      "alternateNames": [
+        "Bankgatan 4",
+        "Pensarin puoti"
+      ],
+      "address": "Norra Torggatan",
+      "description": "Handlande K. J. Pensars gård, nuvarande Bankgatan 4, med butik i gårdsbyggnaden mot Kyrkogatan.",
+      "uses": [
+        {
+          "use": "rådstuga"
+        },
+        {
+          "use": "skola"
+        },
+        {
+          "use": "butik"
+        },
+        {
+          "use": "officersbostad",
+          "startYear": 1917,
+          "endYear": 1917
+        }
+      ],
       "geo": {
-        "lat": 63.5229781,
-        "lng": 22.5281705,
+        "lat": 63.52270006915547,
+        "lng": 22.530149332227236,
         "match": "address",
-        "gazetteerName": "bankgatan 4",
-        "gazetteerKind": "address",
+        "gazetteerName": "norra torggatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rings",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "Södra Staketgatan 6",
+      "uses": [
+        {
+          "use": "kasern"
+        }
+      ]
+    },
+    {
+      "name": "Frostes",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "Nybroboulevarden 66",
+      "uses": [
+        {
+          "use": "kasern"
+        }
+      ]
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andra sjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
         "source": "nkby-2018"
       }
     },
     {
-      "name": "Södra Staketgatan 6",
+      "name": "Packhuset vid Andrasjön",
       "kind": "building",
       "alternateNames": [],
-      "address": "Södra Staketgatan 6"
-    },
-    {
-      "name": "Nybroboulevarden 66",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Nybroboulevarden 66"
-    },
-    {
-      "name": "Packhuset",
-      "kind": "building",
-      "alternateNames": []
+      "uses": [
+        {
+          "use": "kasern"
+        }
+      ]
     },
     {
       "name": "Marielund",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Segelpaviljong vid Andrasjön.",
+      "uses": [
+        {
+          "use": "segelpaviljong"
+        },
+        {
+          "use": "kasern"
+        }
+      ]
     },
     {
       "name": "Nybo",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Konsul Nylunds villa.",
+      "alternateNames": [
+        "konsul Nylunds villa"
+      ],
+      "uses": [
+        {
+          "use": "kasern"
+        }
+      ],
       "geo": {
         "lat": 63.51848187165512,
         "lng": 22.46728739137162,
@@ -96,24 +210,199 @@
         "gazetteerKind": "other",
         "source": "manual"
       }
+    },
+    {
+      "name": "Döbelns gård",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Forsbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51043758248433,
+        "lng": 22.530463770389918,
+        "match": "name",
+        "gazetteerName": "forsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadshotellet",
+      "kind": "building",
+      "alternateNames": [
+        "Hanssons gård"
+      ],
+      "address": "Kyrkogatan 45",
+      "uses": [
+        {
+          "use": "hotell",
+          "startYear": 1916
+        }
+      ],
+      "geo": {
+        "lat": 63.5248934,
+        "lng": 22.5289806,
+        "match": "address",
+        "gazetteerName": "kyrkogatan 45",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nesslers gård",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "Rådhusboulevarden, tomt 12",
+      "uses": [
+        {
+          "use": "tryckeri"
+        }
+      ]
+    },
+    {
+      "name": "Grossön",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Grisselön",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.61206729765105,
+        "lng": 22.492223954581956,
+        "match": "name",
+        "gazetteerName": "griselön",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Normalskolan blev rysk militärs högkvarter",
+      "title": "Ryska militären tar Normalskolan",
       "date": {
         "year": 1916,
         "circa": false
       },
+      "description": "Från 1916 var Normalskolan i Nykarleby den ryska militärens högkvarter.",
       "people": [],
       "places": [
         "Normalskolan"
       ]
+    },
+    {
+      "title": "Stadshotellet flyttar",
+      "date": {
+        "year": 1916,
+        "month": 7,
+        "circa": false,
+        "text": "i juli 1916"
+      },
+      "description": "I juli 1916 flyttade stadshotellet med sitt lager till Kyrkogatan 45, senare Hanssons gård.",
+      "people": [],
+      "places": [
+        "Stadshotellet"
+      ]
+    },
+    {
+      "title": "Husundersökning hos kantor Nessler",
+      "date": {
+        "year": 1917,
+        "month": 4,
+        "day": 22,
+        "circa": false,
+        "text": "Tisdagen den 22 april"
+      },
+      "description": "Sent på kvällen den 22 april 1917 trängde fem beväpnade ryska soldater in i kantor Nesslers gård vid Rådhusboulevarden och genomsökte bostaden och tryckeriet.",
+      "people": [
+        "Nessler"
+      ],
+      "places": [
+        "Nesslers gård"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Våren 1917 ligger unga Tekla Pensar vaken i sitt hörnrum medan ryska officerare festar med vodka på andra sidan väggen, rädd för att de ska upptäcka henne. Samtidigt växer oron i staden när beväpnade soldater mitt i natten genomsöker kantor Nesslers hem där barnen sover.",
+    "reason": "Spänningen bakom en tunn vägg och nattliga husundersökningar ger starka scener av rädsla i en ockuperad småstad.",
+    "characters": [
+      "Tekla Pensar",
+      "Nessler"
+    ],
+    "places": [
+      "K. J. Pensars gård",
+      "Nesslers gård"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "K. J. Pensar",
+      "place": "K. J. Pensars gård",
+      "relation": "owned"
+    },
+    {
+      "person": "K. J. Pensar",
+      "place": "K. J. Pensars gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Tekla Pensar",
+      "place": "K. J. Pensars gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Tekla Pensar",
+      "place": "K. J. Pensars gård",
+      "relation": "worked"
+    },
+    {
+      "person": "Nessler",
+      "place": "Nesslers gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Nylund",
+      "place": "Nybo",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "K. J. Pensars gård"
+      ]
+    }
+  ],
   "contentHash": "d985ef882a9ca054baaa7bd6f01df7e991ec27a1f00dc9873bb1e6c7494f3c1d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

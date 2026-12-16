@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/hallo2bw.htm",
-  "title": "Hällgrund, pärlan i vår skärgård av Bjarne Wikström, illustrationer.",
-  "summary": "Bildsida med fotografier av ledfyren på Hällgrund och tidningsnotiser från 1883 om byggandet av en ny fyr.",
+  "title": "Hällgrund, pärlan i vår skärgård, illustrationer av Bjarne Wikström",
+  "summary": "Bilder från Hällgrund i augusti 2003: ledfyren som byggdes för fartyg på väg till Nykarleby hamn, ett röse vid Storgrundet och djävulsåkern på Pentzinsgrundet. En tidningsnotis från 1883 berättar om den nya gasoljefyren.",
   "topics": [
     "fyr",
     "skärgård",
-    "sjöfart"
+    "sjöfart",
+    "fotografi"
   ],
   "people": [
     {
@@ -18,10 +19,17 @@
     {
       "name": "John Wikström",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "farbror till Bjarne Wikström"
+      ]
     },
     {
       "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Nils Pentzin",
       "alternateNames": [],
       "roles": []
     }
@@ -31,6 +39,7 @@
       "name": "Hällgrund",
       "kind": "island",
       "alternateNames": [],
+      "description": "En av de yttersta klipporna norr om Torsö.",
       "geo": {
         "lat": 63.641935178752654,
         "lng": 22.417153909643126,
@@ -41,8 +50,33 @@
       }
     },
     {
+      "name": "Ledfyren på Hällgrund",
+      "kind": "landmark",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fyr"
+        }
+      ]
+    },
+    {
+      "name": "Storgrundet",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
       "name": "Pentzinsgrundet",
       "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Djävulsåkern på Pentzinsgrundet",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Nils Pentzins hamn",
+      "kind": "landmark",
       "alternateNames": []
     },
     {
@@ -53,27 +87,64 @@
   ],
   "events": [
     {
-      "title": "Ny gasoljefyr uppfördes på Hällgrund",
+      "title": "Ny fyr på Hällgrund",
       "date": {
         "year": 1883,
-        "circa": false
+        "circa": false,
+        "text": "1883"
       },
+      "description": "En gasoljefyr byggdes på klipporna vid Hällgrund för fartyg som sökte hamn i Nykarleby.",
       "people": [],
-      "places": []
+      "places": [
+        "Ledfyren på Hällgrund",
+        "Hällgrund"
+      ]
     },
     {
-      "title": "Nuvarande ledfyren byggdes enligt John Wikström",
+      "title": "Nuvarande ledfyren byggs",
       "date": {
         "year": 1903,
-        "circa": false
+        "circa": false,
+        "text": "1903"
       },
-      "people": [],
-      "places": []
+      "description": "Enligt John Wikström byggdes den nuvarande ledfyren på Hällgrund, då fotogendriven.",
+      "people": [
+        "John Wikström"
+      ],
+      "places": [
+        "Ledfyren på Hällgrund"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ledfyren på Hällgrund"
+      ],
+      "year": 2003
+    },
+    {
+      "image": 2,
+      "places": [
+        "Storgrundet"
+      ],
+      "year": 2003
+    },
+    {
+      "image": 3,
+      "places": [
+        "Djävulsåkern på Pentzinsgrundet",
+        "Nils Pentzins hamn"
+      ],
+      "year": 2003
+    }
+  ],
   "contentHash": "7e7bff0dd8f71ecfcaa36d31f5731c48e56cb861a9b1cc6959bee3573477195b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

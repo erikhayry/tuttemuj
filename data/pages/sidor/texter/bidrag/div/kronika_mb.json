@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/kronika_mb.html",
   "title": "När hände vad på Nybo och kring Nykarleby av Mats Blomqvist",
-  "summary": "Mats Blomqvists kronologi över vad som hände på familjens villa Nybo vid Andrasjön och i Nykarleby, från första sommaren 1943 och framåt.",
+  "summary": "Mats Blomqvists krönika år för år från 1943 till 2018 över familjens sommarvilla Nybo vid Andra sjön och vad som hände i Nykarleby under tiden. Här finns allt från brunnsgrävning med slagruta och ovädret 1967 till rivna hus, nya broar och stadens jubileum 1970.",
   "topics": [
-    "villa Nybo",
-    "Andrasjön",
-    "familjehistoria",
-    "kronologi"
+    "sommarvillor",
+    "andra sjön",
+    "krönika",
+    "stadsutveckling",
+    "släkt"
   ],
   "people": [
     {
@@ -15,6 +16,13 @@
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Alba Piha",
+      "alternateNames": [
+        "Murre"
+      ],
+      "roles": []
     },
     {
       "name": "Mika Heikel",
@@ -28,6 +36,45 @@
       "name": "Dagny Hedström",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Joel Rundt",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mathilda Nylund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mildrid Asplund",
+      "alternateNames": [
+        "Mildrid Östman"
+      ],
+      "birthYear": 1914,
+      "deathYear": 2009,
+      "roles": []
+    },
+    {
+      "name": "Doris Dumell",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Solveig Sjöskog",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Torsten Grön",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mathias Hertén",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -35,7 +82,8 @@
       "name": "Nybo",
       "kind": "building",
       "alternateNames": [],
-      "description": "Familjen Blomqvists villa.",
+      "description": "Familjen Blomqvists sommarvilla vid Andra sjön; namnet gavs åt lantmätarna 1944.",
+      "nameOrigin": "Namnet Nybo gavs av Alba Piha (Murre) åt lantmätarna 1944, och sedan dess finns det på kartorna.",
       "geo": {
         "lat": 63.51848187165512,
         "lng": 22.46728739137162,
@@ -46,56 +94,420 @@
       }
     },
     {
-      "name": "Barlastgrundet",
-      "kind": "island",
+      "name": "Andra sjön",
+      "kind": "waterbody",
       "alternateNames": [
-        "Lövgrundet"
-      ]
+        "Andrasjön",
+        "A-Sjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Hällören",
       "kind": "island",
       "alternateNames": []
+    },
+    {
+      "name": "Barlastgrundet",
+      "kind": "island",
+      "alternateNames": [
+        "Lövgrundet",
+        "Holmen"
+      ]
+    },
+    {
+      "name": "Nabban",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Gård i Kovjoki."
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bonäsvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.50741889999999,
+        "lng": 22.4570607,
+        "match": "name",
+        "gazetteerName": "bonäsvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Andra sjövägen",
+      "kind": "street",
+      "alternateNames": [
+        "Andra Sjö vägen",
+        "Andra-Sjövägen"
+      ],
+      "geo": {
+        "lat": 63.5219692,
+        "lng": 22.4894431,
+        "match": "name",
+        "gazetteerName": "andrasjövägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bankgatan 2",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 2",
+      "description": "Skribentens farfars f.d. gård; renoverad till bostäder 2012.",
+      "geo": {
+        "lat": 63.52305989999999,
+        "lng": 22.5271176,
+        "match": "address",
+        "gazetteerName": "bankgatan 2",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gamla apoteket",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Halvt nedbrunnet apotek som revs 1997; apotekstomten började bebyggas 2002."
+    },
+    {
+      "name": "Tullmagasinet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.518896720912444,
+        "lng": 22.462341587638846,
+        "match": "name",
+        "gazetteerName": "tullmagasinet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Vaktstugan",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kraftverksdammen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5255386,
+        "lng": 22.5281527,
+        "match": "name",
+        "gazetteerName": "kraftverksdammen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka bro",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Ny bro över älven vid Juthbacka, färdig 1986."
+    },
+    {
+      "name": "Bergfeldts butikshus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gammalt butikshus vid Topeliusesplanaden, rivet 2005."
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kyrkbron",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Krokösundssanden",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "I Vexala."
+    },
+    {
+      "name": "Skrivars",
+      "kind": "farm",
+      "alternateNames": [
+        "skrivars i vexala"
+      ],
+      "description": "Doris Dumells hemgård i Vexala, riven 2014–2015."
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nybo köptes för 40 000 mark",
+      "title": "Nybo köps",
       "date": {
         "year": 1943,
         "endYear": 1944,
         "circa": false,
-        "text": "1943–44"
+        "text": "1943-44"
       },
+      "description": "Familjen Blomqvist köpte sommarvillan Nybo vid Andra sjön för 40 000 mark.",
       "people": [],
       "places": [
         "Nybo"
       ]
     },
     {
-      "title": "Brunn grävdes med hjälp av slagruta",
+      "title": "Brunn grävs med slagruta",
       "date": {
         "year": 1945,
-        "circa": false
+        "circa": false,
+        "text": "1945"
       },
+      "description": "Professor Mika Heikel letade med slagruta fram brunnsplatsen på Nybo, och brunnen fungerade väl.",
+      "people": [
+        "Mika Heikel"
+      ],
+      "places": [
+        "Nybo"
+      ]
+    },
+    {
+      "title": "Holmen köps",
+      "date": {
+        "year": 1953,
+        "circa": false,
+        "text": "1953"
+      },
+      "description": "Familjen Blomqvist köpte holmen Barlastgrundet av Dagny Hedström; den såldes 1983.",
+      "people": [
+        "Dagny Hedström"
+      ],
+      "places": [
+        "Barlastgrundet"
+      ]
+    },
+    {
+      "title": "Ovädret 1967",
+      "date": {
+        "year": 1967,
+        "month": 8,
+        "day": 7,
+        "circa": false,
+        "text": "den 7 augusti"
+      },
+      "description": "En regnstorm med cirka 150 mm regn på 12 timmar sköljde bort vägtrummor på riksåttan kring Nykarleby.",
       "people": [],
       "places": []
     },
     {
-      "title": "Familjen köpte holmen Barlastgrundet av Dagny Hedström",
+      "title": "Nykarleby 350 år",
       "date": {
-        "year": 1953,
-        "circa": false
+        "year": 1970,
+        "circa": false,
+        "text": "1970"
       },
+      "description": "Nykarleby firade 350 år och en staty av Joel Rundt avtäcktes.",
+      "people": [
+        "Joel Rundt"
+      ],
+      "places": []
+    },
+    {
+      "title": "Kraftverksdammen höjs",
+      "date": {
+        "year": 1984,
+        "endYear": 1985,
+        "circa": false,
+        "text": "1984–85"
+      },
+      "description": "Kraftverksdammen i Nykarleby höjdes med 2,5 meter.",
       "people": [],
       "places": [
-        "Barlastgrundet"
+        "Kraftverksdammen"
+      ]
+    },
+    {
+      "title": "Nya bron vid Juthbacka",
+      "date": {
+        "year": 1986,
+        "circa": false,
+        "text": "1986"
+      },
+      "description": "Den nya bron över älven vid Juthbacka blev färdig.",
+      "people": [],
+      "places": [
+        "Juthbacka bro"
+      ]
+    },
+    {
+      "title": "Gamla apoteket rivs",
+      "date": {
+        "year": 1997,
+        "circa": false,
+        "text": "1997"
+      },
+      "description": "Det delvis nedbrunna gamla apoteket i Nykarleby revs.",
+      "people": [],
+      "places": [
+        "Gamla apoteket"
+      ]
+    },
+    {
+      "title": "Kyrkan får nytt koppartak",
+      "date": {
+        "year": 1991,
+        "circa": false,
+        "text": "1991"
+      },
+      "description": "Nykarleby kyrka och klockstapeln fick nytt koppartak.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Bergfeldts butikshus rivs",
+      "date": {
+        "year": 2005,
+        "circa": false,
+        "text": "2005"
+      },
+      "description": "Bergfeldts gamla butikshus vid Topeliusesplanaden revs.",
+      "people": [],
+      "places": [
+        "Bergfeldts butikshus",
+        "Topeliusesplanaden"
+      ]
+    },
+    {
+      "title": "Nybo säljs",
+      "date": {
+        "year": 2025,
+        "circa": false,
+        "text": "Hösten 2025"
+      },
+      "description": "Familjen Blomqvist sålde sommarvillan Nybo vid Andra sjön efter mer än åttio år.",
+      "people": [],
+      "places": [
+        "Nybo"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Mats Blomqvist",
+      "place": "Nybo",
+      "relation": "lived"
+    },
+    {
+      "person": "Doris Dumell",
+      "place": "Skrivars",
+      "relation": "owned"
+    },
+    {
+      "person": "Mildrid Asplund",
+      "place": "Andra sjön",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "96b92b1b7bbb9451856675c3d59b682648e2d19c2c3313f8aa418048c0bb6c24",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

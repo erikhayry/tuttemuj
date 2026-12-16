@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/langorlo.htm",
   "title": "Minnen från Långörn av Lars Östman",
-  "summary": "Lars Östman minns farfars torp på Långörn med huggormar, mygg och möss, och hur han och en kamrat rev det omkring 1959–61.",
+  "summary": "Lars Östman minns farfars torp på Långörn med slåtterängar, lador, huggormar och ettriga myggor. Som ung rev han det murkna torpet tillsammans med Rainer Nyman kring 1960, och han nämner att korna en gång flottades dit på pråm.",
   "topics": [
-    "Långörn",
-    "skärgård",
     "torp",
-    "barndomsminnen"
+    "slåtter",
+    "barndomsminnen",
+    "skärgård"
   ],
   "people": [
     {
@@ -23,7 +23,9 @@
     },
     {
       "name": "Nils-Olof Östman",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nils-Olof"
+      ],
       "roles": []
     }
   ],
@@ -31,9 +33,8 @@
     {
       "name": "Långörn",
       "kind": "island",
-      "alternateNames": [
-        "Långön"
-      ],
+      "alternateNames": [],
+      "description": "Med slåtterängar, lador och ett torp; rester efter en tjärdal ska finnas där.",
       "geo": {
         "lat": 63.5372586,
         "lng": 22.4354097,
@@ -42,28 +43,40 @@
         "gazetteerKind": "island",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Östmans torp på Långörn",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Farfaderns torp med två fönster och en spismur; rivet omkring 1959–1961."
     }
   ],
   "events": [
     {
-      "title": "Torpet på Långörn revs",
+      "title": "Torpet på Långörn rivs",
       "date": {
-        "year": 1960,
-        "circa": true,
-        "text": "någon gång mellan 1959 och 1961"
+        "year": 1959,
+        "endYear": 1961,
+        "circa": false,
+        "text": "någon gång mellan -59 och -61"
       },
+      "description": "Lars Östman och Rainer Nyman rev det murkna torpet på Långörn på faderns uppdrag.",
       "people": [
         "Lars Östman",
         "Rainer Nyman"
       ],
       "places": [
+        "Östmans torp på Långörn",
         "Långörn"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [],
+  "images": [],
   "contentHash": "4c83cbe4c9b4bb5b04f835c2ec317111394ae1a647b73fe48003ee39a153d74b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

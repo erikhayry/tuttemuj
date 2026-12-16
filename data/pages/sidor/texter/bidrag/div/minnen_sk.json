@@ -1,10 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/minnen_sk.html",
   "title": "Barndomsminnen från Nykaabi av Seppo Kuusinen",
-  "summary": "Seppo Kuusinen delar barndomsminnen från Nykarleby i början av 1950-talet, till exempel hur han som treåring försvann på sin trehjuling och besök hos slaktarna Eng.",
+  "summary": "Seppo Kuusinen minns sin barndom i Nykarleby kring 1950, då han cyklade runt på trehjuling, drack blod hos slaktarna Engs och kallades pojken med antennmössan. Han minns också butiksärenden med ransoneringskort och olyckor som när våghuset vältes vid flytten från torget.",
   "topics": [
     "barndomsminnen",
-    "1950-talet"
+    "1950-talet",
+    "ransonering",
+    "olyckor",
+    "butiker"
   ],
   "people": [
     {
@@ -27,28 +30,103 @@
     {
       "name": "Fredrik Liljeström",
       "alternateNames": [],
+      "roles": [
+        "webbredaktör"
+      ]
+    },
+    {
+      "name": "Kalle Liljeström",
+      "alternateNames": [],
       "roles": []
     },
     {
       "name": "Annikki Kuusinen",
+      "alternateNames": [
+        "mamma Annikki"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Viktor Kuusinen",
+      "alternateNames": [],
+      "roles": [
+        "skogsarbetsledare"
+      ]
+    },
+    {
+      "name": "Sakari Kuusinen",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Vieno Huovinen",
+      "alternateNames": [],
+      "roles": [
+        "köksbiträde"
+      ]
+    },
+    {
+      "name": "Rafael Riissanen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Heikki Häggblom",
+      "alternateNames": [
+        "Henrik Häggblom"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Camilla Heikius",
+      "alternateNames": [
+        "Camilla Sundell"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Aura Bertlin",
+      "alternateNames": [],
+      "roles": [
+        "handlare"
+      ]
+    },
+    {
+      "name": "Sigfrid Bertlin",
+      "alternateNames": [],
+      "roles": [
+        "handlare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby seminariums övningsskola",
+      "name": "Kuusinens hus vid Smedsbacken",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Hernbergs hus"
+      ],
+      "description": "Huset nedanför Smedsbacken där familjen Kuusinen bodde; i dag bor familjen Hernberg där."
     },
     {
       "name": "Smedsbacken",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": []
     },
     {
+      "name": "Engs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Engs bröders slakteri en bit från familjen Kuusinen.",
+      "uses": [
+        {
+          "use": "slakteri"
+        }
+      ]
+    },
+    {
       "name": "Juthbacka",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5157,
@@ -58,42 +136,273 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby seminariums övningsskola",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Holmströms butik",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
+    },
+    {
+      "name": "Mejeriet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "mejeri"
+        }
+      ],
+      "geo": {
+        "lat": 63.52116485527564,
+        "lng": 22.527155272004673,
+        "match": "name",
+        "gazetteerName": "mejeriet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rådgivningen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "rådgivning"
+        }
+      ]
+    },
+    {
+      "name": "Mangelstugan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Seminariegatan.",
+      "uses": [
+        {
+          "use": "mangelstuga"
+        }
+      ]
+    },
+    {
+      "name": "Seminariegatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bertlins butik",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I källarvåningen vid Borgaregatan norr om sjukhuset.",
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Brostugubacken",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugubacken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Våghuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stod på torget tills busstationen skulle byggas."
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Busstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Handelslaget",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Seppo började skolan",
+      "title": "Skolstart i övningsskolan",
       "date": {
         "year": 1953,
-        "circa": false
+        "circa": false,
+        "text": "År 1953"
       },
-      "people": [],
-      "places": []
+      "description": "Seppo Kuusinen började i en sammansatt klass 1–3 i Nykarleby seminariums övningsskola.",
+      "people": [
+        "Seppo Kuusinen"
+      ],
+      "places": [
+        "Nykarleby seminariums övningsskola"
+      ]
     },
     {
-      "title": "Familjens flyttlass kördes till Lappfjärd",
+      "title": "Våghuset välter",
+      "date": {
+        "year": 1953,
+        "endYear": 1954,
+        "circa": false,
+        "text": "Då jag var på första klassen i skolan (1953–1954)"
+      },
+      "description": "När våghuset drogs bort från torget för att ge plats åt busstationen välte traktorn och föraren skadades.",
+      "people": [],
+      "places": [
+        "Våghuset",
+        "Torget",
+        "Busstationen"
+      ]
+    },
+    {
+      "title": "Flytten till Lappfjärd",
       "date": {
         "year": 1954,
-        "circa": false
+        "circa": false,
+        "text": "1954"
       },
-      "people": [],
+      "description": "Kalle Liljeström körde familjen Kuusinens flyttlass från Nykarleby till Lappfjärd.",
+      "people": [
+        "Kalle Liljeström",
+        "Seppo Kuusinen"
+      ],
       "places": []
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "En liten pojke kommer hem med blodigt ansikte efter att ha druckit varmt slaktarblod hos bröderna Eng, och modern blir chockad.",
-    "reason": "Humoristisk barndomsscen.",
+    "potential": "high",
+    "pitch": "En liten pojke i antennmössa går på egna ärenden i 1950-talets Nykarleby: han dricker varmt blod hos slaktarna och kommer hem blodig i ansiktet, och han ser våghuset välta när det dras bort från torget.",
+    "reason": "Livfulla barndomsscener med humor och dramatik i en tydlig småstadsmiljö.",
     "characters": [
       "Seppo Kuusinen",
       "Annikki Kuusinen"
     ],
     "places": [
-      "Smedsbacken"
+      "Engs",
+      "Våghuset",
+      "Torget",
+      "Holmströms butik"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Seppo Kuusinen",
+      "place": "Kuusinens hus vid Smedsbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Vieno Huovinen",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Aura Bertlin",
+      "place": "Bertlins butik",
+      "relation": "ran"
+    },
+    {
+      "person": "Sigfrid Bertlin",
+      "place": "Bertlins butik",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby seminariums övningsskola"
+      ],
+      "year": 1953
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 1952
+    }
+  ],
   "contentHash": "486faa09d81a429255dcfc4b8c4f52a6b4662788b487e94494a48d2dbfe0a94a",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

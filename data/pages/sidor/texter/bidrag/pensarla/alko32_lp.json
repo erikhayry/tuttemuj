@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/alko32_lp.html",
-  "title": "Ett 80-årsminne: Alko i Nykarleby 1932 av Lars Pensar",
-  "summary": "Lars Pensar minns hur Alko öppnade i Nykarleby i april 1932 efter att förbudslagen avskaffats, och var försäljningsstället sedan flyttade.",
+  "title": "Ett 80-årsminne: Alko i Nykarleby 1932",
+  "summary": "När förbudslagen avskaffades 1932 öppnade Alkoholiliike sin första butik i Nykarleby den 5 april i Kisors gård, granne med Normalskolan. Lars Pensar följer hur butiken sedan flyttade till hörnet av Borgaregatan och Gustav Adolfsgatan, till Glassbarshuset och vidare till Ostro-center på Kampen.",
   "topics": [
-    "alkohol",
-    "Alko",
-    "1930-talet"
+    "alko",
+    "förbudslagen",
+    "handel",
+    "alkohol"
   ],
   "people": [
     {
@@ -21,21 +22,28 @@
       "roles": [
         "direktör"
       ]
+    },
+    {
+      "name": "K-G Olin",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Kisors gård",
-      "kind": "farm",
-      "alternateNames": []
-    },
-    {
-      "name": "Ostro-center",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Kisors före detta butikslokal, Alkos första butik i Nykarleby.",
+      "uses": [
+        {
+          "use": "alkobutik",
+          "startYear": 1932
+        }
+      ]
     },
     {
-      "name": "Normen",
+      "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
       "geo": {
@@ -46,37 +54,162 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Alkos andra butik",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gården i hörnet av Borgaregatan och Gustav Adolfsgatan.",
+      "uses": [
+        {
+          "use": "alkobutik"
+        }
+      ]
+    },
+    {
+      "name": "Glassbarshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "alkobutik"
+        }
+      ]
+    },
+    {
+      "name": "Ostro-center",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På Kampen, där KPO etablerade sig.",
+      "uses": [
+        {
+          "use": "alkobutik"
+        }
+      ]
+    },
+    {
+      "name": "Kampen",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5313258,
+        "lng": 22.5384526,
+        "match": "name",
+        "gazetteerName": "kampen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kesko Supermarkets lokal",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Mittemot Kuddnäs.",
+      "uses": [
+        {
+          "use": "alkobutik",
+          "startYear": 2016
+        }
+      ]
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nya alkohollagen godkändes och förbudslagen avskaffades",
+      "title": "Förbudslagen avskaffas",
       "date": {
         "year": 1932,
         "month": 1,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "Den 30 januari 1932"
       },
+      "description": "Den urtima riksdagen godkände lagen om alkoholhandel, och förbudslagen från 1919 avskaffades.",
       "people": [],
       "places": []
     },
     {
-      "title": "Alkoholiliike öppnade i Kisors gård i Nykarleby",
+      "title": "Alko öppnar i Nykarleby",
       "date": {
         "year": 1932,
         "month": 4,
         "day": 5,
-        "circa": false
+        "circa": false,
+        "text": "sedan den 5 april"
       },
-      "people": [],
+      "description": "Oy Alkoholiliike Ab öppnade sin första butik i Nykarleby i Kisors gård, med Georg Högbom som direktör.",
+      "people": [
+        "Georg Högbom"
+      ],
       "places": [
         "Kisors gård"
+      ]
+    },
+    {
+      "title": "Alko flyttar till Kesko",
+      "date": {
+        "year": 2016,
+        "circa": false,
+        "text": "Hösten 2016"
+      },
+      "description": "Alko i Nykarleby flyttade till Kesko Supermarkets lokal mittemot Kuddnäs.",
+      "people": [],
+      "places": [
+        "Kesko Supermarkets lokal"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Georg Högbom",
+      "place": "Kisors gård",
+      "relation": "ran",
+      "startYear": 1932
+    }
+  ],
+  "images": [],
   "contentHash": "b411d8e7a28e2ed982720ada733ae644a4dab386f94f1b300446f50a9ecfc546",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/flintan_sk.html",
   "title": "Flintstenen som jag hittade två gånger av Seppo Kuusinen",
-  "summary": "Seppo Kuusinen hittar en gammal flintsten och andra barndomssaker och får reda på att stenen troligen kom med barlast till Andra sjön.",
+  "summary": "Seppo Kuusinen hittade bland barndomsminnena från Nykarleby en sten som visade sig vara flinta, troligen barlast från segelfartyg. Hos familjen Hernberg såg han en liknande sten som dottern hittat vid Andra sjön, där den gamla hamnen låg.",
   "topics": [
     "barndomsminnen",
     "barlast",
-    "Andrasjön"
+    "flinta",
+    "andra sjön"
   ],
   "people": [
     {
@@ -14,6 +15,25 @@
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Onni",
+      "alternateNames": [
+        "farbror Onni"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Ulla-Maija Sjövall",
+      "alternateNames": [
+        "Ulla-Maija Nilsson"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Rafael Riissanen",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Canne Lundberg",
@@ -29,37 +49,29 @@
     },
     {
       "name": "Tanja Hernberg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Tanja"
+      ],
       "roles": []
     },
     {
       "name": "Annikki Kuusinen",
-      "alternateNames": [],
+      "alternateNames": [
+        "mamma Annikki"
+      ],
       "roles": []
     }
   ],
   "places": [
     {
-      "name": "Andrasjön",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Andra sjön"
-      ],
-      "geo": {
-        "lat": 63.5202693,
-        "lng": 22.4689706,
-        "match": "name",
-        "gazetteerName": "andra sjön",
-        "gazetteerKind": "district",
-        "source": "nkby-2018"
-      }
+      "name": "Smedsbacken",
+      "kind": "district",
+      "alternateNames": []
     },
     {
-      "name": "Västanlid",
-      "kind": "street",
-      "alternateNames": [
-        "Västanlind"
-      ],
+      "name": "Västanlind",
+      "kind": "district",
+      "alternateNames": [],
       "geo": {
         "lat": 63.52898070000001,
         "lng": 22.5233536,
@@ -70,33 +82,80 @@
       }
     },
     {
-      "name": "Smedsbacken",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Nybergska huset",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Ägs numera av familjen Hernberg."
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Här låg förr en stor hamn för segelfartyg.",
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kuusinen hittade flintstenen",
+      "title": "Flintan hittas",
       "date": {
         "year": 1950,
         "circa": true,
         "text": "troligtvis i början av 1950-talet"
       },
+      "description": "Seppo Kuusinen hittade som barn en flintsten, kanske vid Andra sjön, troligen barlast från ett segelfartyg.",
       "people": [
         "Seppo Kuusinen"
       ],
-      "places": []
+      "places": [
+        "Andra sjön"
+      ]
+    },
+    {
+      "title": "Tanja hittar en flinta",
+      "date": {
+        "year": 1970,
+        "circa": true,
+        "text": "någon gång i början av 1970-talet"
+      },
+      "description": "Tanja Hernberg hittade en liknande flintsten bland vackra stenar vid Andra sjön.",
+      "people": [
+        "Tanja Hernberg"
+      ],
+      "places": [
+        "Andra sjön"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Seppo Kuusinen",
+      "place": "Västanlind",
+      "relation": "lived"
+    },
+    {
+      "person": "Signhild Hernberg",
+      "place": "Västanlind",
+      "relation": "lived"
+    },
+    {
+      "person": "Signhild Hernberg",
+      "place": "Nybergska huset",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "4eca2e35e75d6ddf6deadea43590e9985de9013e89e03940f74b7e28e03455e2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

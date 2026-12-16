@@ -1,72 +1,142 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/auktioner.html",
-  "title": "En sterbhusauktion 1917 och en flyttningsauktion av Lars Pensar",
-  "summary": "Lars Pensar visar två auktionsannonser från 1917, ett dödsbo efter en rådman och en lektors flyttning, och kommenterar vad som såldes.",
+  "title": "En sterbhusauktion och en flyttningsauktion 1917",
+  "summary": "Två auktionsannonser från Nykarleby 1917 med Lars Pensars kommentarer: rådman C. F. Öhrlings sterbhus med målarverktyg och färgstoft, och seminarielektor Koskimies flyttauktion i gården vid norra tullen. Föremålen ger en bild av vardagen, från petroleumlampor och zinkbadkar till en gåtfull cirkelsåg.",
   "topics": [
-    "auktioner",
-    "1917",
-    "vardagsliv"
+    "auktion",
+    "vardagsliv",
+    "målare",
+    "seminariet"
   ],
   "people": [
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "skribent",
+        "fotograf"
+      ]
+    },
     {
       "name": "C. F. Öhrling",
       "alternateNames": [],
       "roles": [
-        "rådman"
+        "rådman",
+        "målare"
       ]
     },
     {
       "name": "J. G. Birck",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Koskimies",
-      "alternateNames": [],
       "roles": [
-        "lektor"
+        "auktionsförrättare"
       ]
     },
     {
-      "name": "Lars Pensar",
-      "alternateNames": [],
+      "name": "Iivari Eemeli Koskimies",
+      "alternateNames": [
+        "Koskimies",
+        "Forsman"
+      ],
       "roles": [
-        "skribent"
+        "seminarielektor",
+        "musiklärare"
       ]
     }
   ],
   "places": [
     {
+      "name": "Koskimies gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Lektor Koskimies före detta gård vid norra tullen."
+    },
+    {
       "name": "Norra tullen",
       "kind": "landmark",
       "alternateNames": []
+    },
+    {
+      "name": "Juthbacka gård",
+      "kind": "building",
+      "alternateNames": [
+        "Juthbacka"
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [
+        "Seminariet"
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Auktion efter rådman Öhrling",
-      "date": {
-        "year": 1917,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Flyttningsauktion hos lektor Koskimies",
+      "title": "Koskimies flyttauktion",
       "date": {
         "year": 1917,
         "month": 5,
         "day": 19,
-        "circa": false
+        "circa": false,
+        "text": "lördagen den 19 maj"
       },
-      "people": [],
+      "description": "Seminarielektor Koskimies sålde sitt lösöre på auktion i sin gård vid norra tullen när han flyttade från Nykarleby.",
+      "people": [
+        "Iivari Eemeli Koskimies",
+        "J. G. Birck"
+      ],
+      "places": [
+        "Koskimies gård"
+      ]
+    },
+    {
+      "title": "Koskimies byter namn",
+      "date": {
+        "year": 1906,
+        "circa": false,
+        "text": "fram till 1906"
+      },
+      "description": "Musiklektorn vid Nykarleby seminarium bytte namn från Forsman till Koskimies.",
+      "people": [
+        "Iivari Eemeli Koskimies"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Iivari Eemeli Koskimies",
+      "place": "Koskimies gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Iivari Eemeli Koskimies",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "b19eae674bb56d8536651c8adb1e145ef7a35e659717c340eb4098cded418d97",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

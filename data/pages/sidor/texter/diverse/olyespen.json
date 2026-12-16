@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/olyespen.htm",
   "title": "Bilolyckor vid esplanaden på 1950-talet",
-  "summary": "Foton av bilolyckor vid esplanaden på 1950-talet, bland annat en lastbil med lokomobil som välte vid Gulf-stationen.",
+  "summary": "Holger Haglunds bilder av olyckor vid esplanaden på 1950-talet: en bil från Lappland i diket vid Sunds gård, en välta lastbil med lokomobil vid Gulf-stationen och en buss i det djupa diket nära Samskolan.",
   "topics": [
-    "olyckor",
-    "trafik",
+    "trafikolyckor",
+    "esplanaden",
     "1950-talet"
   ],
   "people": [
@@ -23,14 +23,23 @@
   ],
   "places": [
     {
-      "name": "Topeliusesplanaden 17",
-      "kind": "building",
-      "alternateNames": []
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     },
     {
-      "name": "Gulf-stationen",
+      "name": "Sunds gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Vid korsningen esplanaden–Lybecksgatan."
     },
     {
       "name": "Lybecksgatan",
@@ -42,6 +51,25 @@
         "match": "name",
         "gazetteerName": "lybecksgatan",
         "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gulf-stationen",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Topeliusesplanaden 17",
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5238156,
+        "lng": 22.5317698,
+        "match": "address",
+        "gazetteerName": "topeliusesplanaden 17",
+        "gazetteerKind": "address",
         "source": "nkby-2018"
       }
     },
@@ -59,24 +87,34 @@
       }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Lastbil med lokomobil välter",
-      "date": {
-        "year": 1950,
-        "endYear": 1959,
-        "circa": true,
-        "text": "1950-talet"
-      },
-      "people": [],
+      "image": 1,
+      "places": [
+        "Sunds gård",
+        "Esplanaden"
+      ]
+    },
+    {
+      "image": 2,
       "places": [
         "Gulf-stationen"
       ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Esplanaden",
+        "Samskolan"
+      ]
     }
   ],
-  "comicCandidate": null,
   "contentHash": "fa337572ef392bc888fe21f0a595d7ec522c5df0b16f64c3422f7dd0741f1c48",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

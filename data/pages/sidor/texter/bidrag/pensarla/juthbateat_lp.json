@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/juthbateat_lp.html",
-  "title": "7. Juthbacka Teater på Juthbacka av Lars Pensar",
-  "summary": "Lars Pensar berättar om Juthbacka Teaterförening som bildades 1971 efter succén med pjäsen Österbottningar under Nykarlebydagarna.",
+  "title": "Juthbacka Teater på Juthbacka",
+  "summary": "Juthbacka Teaterförening bildades 1971 efter succén med pjäsen Österbottningar på gräsbacken nedanför Juthbacka gård. Under fjorton somrar spelade föreningen nio pjäser i parken inför omkring 40 000 åskådare, innan dammbygget 1984 fick den att köpa Bio Scala.",
   "topics": [
     "teater",
-    "Juthbacka",
-    "Nykarlebydagarna"
+    "juthbacka",
+    "sommarteater",
+    "föreningar"
   ],
   "people": [
     {
@@ -13,7 +14,24 @@
       "alternateNames": [],
       "roles": [
         "ordförande"
+      ],
+      "description": "Teaterföreningens första ordförande."
+    },
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": [
+        "teaterledare",
+        "skådespelare"
       ]
+    },
+    {
+      "name": "Benedikt Zilliacus",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev pjäsen Åttan och besökte Juthbacka semesterhem 1957."
     },
     {
       "name": "Lars Pensar",
@@ -27,7 +45,20 @@
     {
       "name": "Juthbacka",
       "kind": "farm",
-      "alternateNames": [],
+      "alternateNames": [
+        "Juthbacka gård",
+        "Juthbacka semesterhem"
+      ],
+      "uses": [
+        {
+          "use": "semesterhem"
+        },
+        {
+          "use": "sommarteater",
+          "startYear": 1971,
+          "endYear": 1984
+        }
+      ],
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -36,35 +67,141 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Juthbackaparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Grässluttningen nedanför Juthbacka gård, där teatern spelade."
+    },
+    {
+      "name": "Juthas ungdomsförenings lokal",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Riven; golvet från serveringsrummet blev Juthbacka Teaters första scen."
+    },
+    {
+      "name": "Juthbackabron",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Bio Scala",
+      "kind": "building",
+      "alternateNames": [
+        "Kulturhuset Scala",
+        "Scala"
+      ],
+      "uses": [
+        {
+          "use": "biograf"
+        },
+        {
+          "use": "teater",
+          "startYear": 1984
+        }
+      ]
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Pjäsen Österbottningar spelades under Nykarlebydagarna",
+      "title": "Österbottningar spelas på Juthbacka",
       "date": {
         "year": 1971,
-        "circa": false
+        "circa": false,
+        "text": "Våren 1971"
       },
+      "description": "Under Nykarlebydagarna spelades pjäsen Österbottningar på gräsbacken nedanför Juthbacka gård inför omkring tvåtusen personer.",
       "people": [],
+      "places": [
+        "Juthbackaparken"
+      ]
+    },
+    {
+      "title": "Juthbacka Teaterförening bildas",
+      "date": {
+        "year": 1971,
+        "month": 10,
+        "day": 27,
+        "circa": false,
+        "text": "Den 27 okt. 1971"
+      },
+      "description": "Juthbacka Teaterförening konstituerade sig med Boris Bränn som ordförande.",
+      "people": [
+        "Boris Bränn"
+      ],
       "places": [
         "Juthbacka"
       ]
     },
     {
-      "title": "Juthbacka Teaterförening konstituerade sig",
+      "title": "Stockflottarna lockar rekordpublik",
       "date": {
-        "year": 1971,
-        "month": 10,
-        "day": 27,
-        "circa": false
+        "year": 1975,
+        "endYear": 1976,
+        "circa": false,
+        "text": "spelåren 1975–76"
       },
+      "description": "Över åtta tusen personer såg pjäsen Stockflottarna på Juthbacka.",
       "people": [],
-      "places": []
+      "places": [
+        "Juthbackaparken"
+      ]
+    },
+    {
+      "title": "Dammhöjning och ny bro",
+      "date": {
+        "year": 1984,
+        "circa": false,
+        "text": "1984"
+      },
+      "description": "Staden började höja dammen och bygga om kraftverket, och den nya Juthbackabron drogs fram vid teaterns vridscen.",
+      "people": [],
+      "places": [
+        "Juthbackabron",
+        "Kraftverket",
+        "Juthbackaparken"
+      ]
+    },
+    {
+      "title": "Teaterföreningen köper Bio Scala",
+      "date": {
+        "year": 1984,
+        "circa": false,
+        "text": "1984"
+      },
+      "description": "Juthbacka Teaterförening köpte Bio Scala, som blev Kulturhuset Scala.",
+      "people": [],
+      "places": [
+        "Bio Scala"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Josef Herler",
+      "place": "Juthas ungdomsförenings lokal",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "4135eabb6ca002554c02fe5ccdfc76fe594ff2d7f23ac3857d4ec8a26f2bf343",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

@@ -1,23 +1,25 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/fhsomnol.htm",
-  "title": "Ernst Lennart Holmström (f. 21.4.1904. d. 29.12.1964) alias \"Sömno-Lennart\"",
-  "summary": "Folke Holmström berättar om sin släkting Ernst Lennart Holmström, kallad Sömno-Lennart, en blygsam reparatör och handlare som bodde ensam i en stuga i Nystan.",
+  "title": "Ernst Lennart Holmström alias \"Sömno-Lennart\" (1904–1964)",
+  "summary": "Ernst Lennart Holmström, kallad Sömno-Lennart, bodde ensam i en stuga i Nystan och klarade sig på småjobb och handel med lagade klockor, radioapparater och instrument. Släktingen Folke Holmström och andra minns en snäll och barnkär udda figur, som på 1950-talet blev barnskötare hos familjen Ljung.",
   "topics": [
-    "personminnen",
-    "Nystan",
-    "handel"
+    "originaler",
+    "minnen",
+    "skräddare",
+    "barnskötare"
   ],
   "people": [
     {
       "name": "Ernst Lennart Holmström",
       "alternateNames": [
-        "Sömno-Lennart"
+        "Sömno-Lennart",
+        "Lennart H.",
+        "Lennart"
       ],
       "birthYear": 1904,
       "deathYear": 1964,
       "roles": [
-        "reparatör",
-        "handlare"
+        "barnskötare"
       ]
     },
     {
@@ -29,16 +31,82 @@
     },
     {
       "name": "Victor Holmström",
+      "alternateNames": [
+        "Victor H."
+      ],
+      "roles": [],
+      "description": "Folke Holmströms farfar, Lennarts halvbror."
+    },
+    {
+      "name": "Edward Holmström",
+      "alternateNames": [
+        "Edward H."
+      ],
+      "roles": [],
+      "description": "Lennarts äldre bror, verksam i Jakobstad."
+    },
+    {
+      "name": "Skräddarmästare Finström",
+      "alternateNames": [
+        "Finström"
+      ],
+      "roles": [
+        "skräddarmästare"
+      ]
+    },
+    {
+      "name": "Ljung",
+      "alternateNames": [],
+      "roles": [
+        "föreståndare för busstationen"
+      ]
+    },
+    {
+      "name": "Svea Ljung",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Edward Holmström",
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Janet",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Folke Holmströms syster."
+    },
+    {
+      "name": "Heidi Nystrand",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gunilla Teckenberg",
+      "alternateNames": [
+        "Gunilla Damberg"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Karl Nyberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "H. Hernberg",
       "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Sömno-Lennarts stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Liten stuga på Smedsbacka väster om stadsträdgårdsmästarbostaden, riven i slutet av 1990-talet."
+    },
     {
       "name": "Nystan",
       "kind": "district",
@@ -51,35 +119,169 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    }
-  ],
-  "events": [
-    {
-      "title": "Lennart föddes",
-      "date": {
-        "year": 1904,
-        "month": 4,
-        "day": 21,
-        "circa": false
-      },
-      "people": [],
-      "places": []
     },
     {
-      "title": "Lennart avled",
-      "date": {
-        "year": 1964,
-        "month": 12,
-        "day": 29,
-        "circa": false
-      },
-      "people": [],
-      "places": []
+      "name": "Smedsbacka",
+      "kind": "district",
+      "alternateNames": [
+        "Smedsbacken"
+      ],
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadsträdgårdsmästarbostaden",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Skrädderiet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Skräddarmästare Finströms skrädderi.",
+      "uses": [
+        {
+          "use": "skrädderi"
+        }
+      ]
+    },
+    {
+      "name": "Busstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg först i ett trähus där Alko senare låg och flyttade sedan till en ny byggnad på torget.",
+      "uses": [
+        {
+          "use": "busstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Storbacken",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Hamnvaktsstugan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Andra sjön."
     }
   ],
-  "comicCandidate": null,
+  "events": [],
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Sömno-Lennart cyklar sävligt genom Nykarleby med klockor och radioapparater på pakethållaren och blir oväntat barnskötare. En sommardag leder han cykeln med tre barn rakt ut framför Folkes motorcykel, och kollisionen blir ett skrikande kaos.",
+    "reason": "En originell och varm huvudperson, ett smeknamn med flera förklaringar och en tragikomisk krock ger gott serieunderlag.",
+    "characters": [
+      "Ernst Lennart Holmström",
+      "Folke Holmström",
+      "Lars Pensar"
+    ],
+    "places": [
+      "Sömno-Lennarts stuga",
+      "Andra sjön"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Ernst Lennart Holmström",
+      "place": "Sömno-Lennarts stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Ernst Lennart Holmström",
+      "place": "Skrädderiet",
+      "relation": "worked"
+    },
+    {
+      "person": "Skräddarmästare Finström",
+      "place": "Skrädderiet",
+      "relation": "ran"
+    },
+    {
+      "person": "Ljung",
+      "place": "Busstationen",
+      "relation": "ran"
+    },
+    {
+      "person": "Heidi Nystrand",
+      "place": "Hamnvaktsstugan",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "21a719b7260f3b93ec84cacfca1e67083f805766a020eb185f27f5a67d77f284",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

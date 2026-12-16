@@ -1,17 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/segling_ls.html",
   "title": "Navigare necesse est av Leif Söderlund",
-  "summary": "Leif Söderlund minns segling på Andra sjön, från Comet-båtar och Oslojolle till Snipes och en kantring under en tävling.",
+  "summary": "Leif Söderlund, som växte upp som hamnvaktarson vid Andra sjön, minns seglingen i SSÄ från Cometernas tid till de hemmabyggda Snipe-jollarna. Han berättar också om isjakterna han byggde och DN-jakten som fick honom att susa fram över isen.",
   "topics": [
     "segling",
-    "Andrasjön",
-    "barndomsminnen"
+    "isjakt",
+    "andra sjön",
+    "föreningar",
+    "fritid"
   ],
   "people": [
     {
       "name": "Leif Söderlund",
       "alternateNames": [],
       "roles": [
+        "seglare",
         "skribent"
       ]
     },
@@ -28,14 +31,23 @@
       "roles": [
         "seglare"
       ]
+    },
+    {
+      "name": "Dan Backlund",
+      "alternateNames": [],
+      "roles": [
+        "tandtekniker",
+        "isjaktsseglare",
+        "världsomseglare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Andrasjön",
+      "name": "Andra sjön",
       "kind": "waterbody",
       "alternateNames": [
-        "Andra sjön"
+        "Andrasjön"
       ],
       "geo": {
         "lat": 63.5202693,
@@ -48,7 +60,7 @@
     },
     {
       "name": "Loppan",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
       "geo": {
         "lat": 63.5189373,
@@ -58,22 +70,39 @@
         "gazetteerKind": "island",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "SSÄ",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Seglarföreningen vid Andra sjön."
     }
   ],
   "events": [],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Två bröder seglar en hemmabyggd Snipe med halva båten full av vatten eftersom de inte hade råd med självlänsar, kommer först till kryssmärket men kantrar på slören.",
-    "reason": "Humoristisk seglingsmiss med tydligt förlopp.",
+    "pitch": "I hård vind avbryter alla utom två seglare kappseglingen vid Andra sjön. Bröderna Söderlund når kryssmärket först med båten halvfull av vatten, kantrar på slören och trasslar in sig i ankartrossen tills pappa kommer och hämtar dem.",
+    "reason": "En komisk och spännande kappsegling med tydliga scener.",
     "characters": [
-      "Leif Söderlund"
+      "Leif Söderlund",
+      "Stefan Winqvist"
     ],
     "places": [
-      "Andrasjön"
+      "Andra sjön",
+      "Loppan"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Leif Söderlund",
+      "place": "Andra sjön",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "2dc8cc9a09503d06090319f97208d249bb19724162071b1f3c3a7da694750d52",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

@@ -1,17 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/kuusinens_minnen.html",
   "title": "Familjen Kuusinen i Nykarleby av Seppo Kuusinen",
-  "summary": "Seppo Kuusinen berättar om familjens liv i Nykarleby på 1940- och 50-talen, fadern Viktors väg från Kanada och Nedervetil, bostäderna och vännerna.",
+  "summary": "Seppo Kuusinen berättar om sin finskspråkiga familj som bodde i Nykarleby fram till 1954, bland annat vid nuvarande Smedsgränd. Pappa Viktor var skogsarbetsledare för Vapo, och Seppo minns lekkamraterna, lekskolan vid gamla järnvägsstationen och skolstarten 1953.",
   "topics": [
-    "familjehistoria",
     "barndomsminnen",
-    "1950-talet"
+    "familj",
+    "finskspråkiga",
+    "1950-talet",
+    "skola"
   ],
   "people": [
     {
       "name": "Seppo Kuusinen",
       "alternateNames": [],
       "roles": [
+        "tidningsredaktör",
         "skribent"
       ]
     },
@@ -19,16 +22,64 @@
       "name": "Viktor Kuusinen",
       "alternateNames": [],
       "roles": [
-        "skogsarbetsledare"
+        "skogsarbetare",
+        "polis",
+        "skogsarbetsledare",
+        "sergeant"
       ]
     },
     {
       "name": "Annikki Kuusinen",
+      "alternateNames": [
+        "Annikki Soinia"
+      ],
+      "roles": [
+        "hemmafru"
+      ]
+    },
+    {
+      "name": "Sakari Kuusinen",
       "alternateNames": [],
+      "roles": [
+        "långtradarchaufför"
+      ]
+    },
+    {
+      "name": "Onni",
+      "alternateNames": [
+        "farbror Onni"
+      ],
       "roles": []
     },
     {
       "name": "Vieno Huovinen",
+      "alternateNames": [],
+      "roles": [
+        "köksbiträde"
+      ]
+    },
+    {
+      "name": "Håkan Hernberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Rafael Riissanen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Anni Riissanen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Sigfrid Bertlin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Aura Bertlin",
       "alternateNames": [],
       "roles": []
     },
@@ -38,7 +89,26 @@
       "roles": []
     },
     {
-      "name": "Sven Bertlin",
+      "name": "Greta Lobbas",
+      "alternateNames": [],
+      "roles": [
+        "lärarinna"
+      ]
+    },
+    {
+      "name": "Camilla Heikius",
+      "alternateNames": [
+        "Camilla Sundell"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Ulla-Maj Sjövall",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Karl Liljeström",
       "alternateNames": [],
       "roles": []
     }
@@ -48,6 +118,27 @@
       "name": "Döbelnsgränd",
       "kind": "street",
       "alternateNames": []
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kuusinens hus vid Smedsgränd",
+      "kind": "building",
+      "alternateNames": [
+        "Hernbergs hus"
+      ],
+      "description": "Huset vid nuvarande Smedsgränd där familjen Kuusinen bodde; i dag bor familjen Håkan Hernberg där."
     },
     {
       "name": "Smedsgränd",
@@ -63,13 +154,18 @@
       }
     },
     {
+      "name": "Sundells gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
       "name": "Nybergska huset",
       "kind": "building",
       "alternateNames": []
     },
     {
       "name": "Juthbacka",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5157,
@@ -79,50 +175,249 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Gamla järnvägsstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "lekskola"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby seminariums övningsskola",
+      "kind": "building",
+      "alternateNames": [
+        "Normen"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [
+        "seminariet"
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Jouperska huset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Skogsparken."
+    },
+    {
+      "name": "Skogsparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5266819425088,
+        "lng": 22.517727743444205,
+        "match": "name",
+        "gazetteerName": "skogsparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Munsalavägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.514881,
+        "lng": 22.5096763,
+        "match": "name",
+        "gazetteerName": "munsalavägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bennäs",
+      "kind": "village",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Viktor reste till Kanada för att söka sin far",
-      "date": {
-        "year": 1929,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Viktor kom tillbaka till Finland",
-      "date": {
-        "year": 1937,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Viktor och Annikki gifte sig i Helsingfors",
+      "title": "Viktor och Annikki gifter sig",
       "date": {
         "year": 1944,
-        "circa": false
+        "circa": false,
+        "text": "1944"
       },
-      "people": [],
+      "description": "Viktor Kuusinen och Annikki Soinia gifte sig i Helsingfors, innan familjen flyttade till Nykarleby.",
+      "people": [
+        "Viktor Kuusinen",
+        "Annikki Kuusinen"
+      ],
+      "places": []
+    },
+    {
+      "title": "Seppo försvinner med trehjulingen",
+      "date": {
+        "year": 1950,
+        "circa": false,
+        "text": "ett år tidigare som treåring"
+      },
+      "description": "Treårige Seppo Kuusinen följde seminaristerna på sin trehjuling till ett sånguppträdande på Juthbacka och var borta i flera timmar.",
+      "people": [
+        "Seppo Kuusinen"
+      ],
+      "places": [
+        "Juthbacka"
+      ]
+    },
+    {
+      "title": "Skolstart i övningsskolan",
+      "date": {
+        "year": 1953,
+        "circa": false,
+        "text": "1953"
+      },
+      "description": "Seppo Kuusinen började i en sammansatt klass hos Greta Lobbas i seminariets övningsskola.",
+      "people": [
+        "Seppo Kuusinen",
+        "Greta Lobbas"
+      ],
+      "places": [
+        "Nykarleby seminariums övningsskola"
+      ]
+    },
+    {
+      "title": "Flytt till Lappfjärd",
+      "date": {
+        "year": 1954,
+        "circa": false,
+        "text": "På försommaren 1954"
+      },
+      "description": "Familjen Kuusinen flyttade från Nykarleby till Lappfjärd; flyttlasset kördes av Karl Liljeström.",
+      "people": [
+        "Viktor Kuusinen",
+        "Karl Liljeström"
+      ],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Treåriga Seppo försvinner på sin trehjuling i flera timmar efter att ha följt med seminaristerna till Juthbacka.",
-    "reason": "Kort men tydlig episod med humor och oro.",
+    "pitch": "En treåring cyklar efter seminaristerna på sin trehjuling hela vägen till Juthbacka för att höra dem sjunga, och är försvunnen i flera timmar.",
+    "reason": "En kort men levande barndomsscen med en tydlig spänning och lyckligt slut.",
     "characters": [
-      "Seppo Kuusinen"
+      "Seppo Kuusinen",
+      "Annikki Kuusinen"
     ],
     "places": [
       "Juthbacka"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Viktor Kuusinen",
+      "place": "Kuusinens hus vid Smedsgränd",
+      "relation": "lived"
+    },
+    {
+      "person": "Seppo Kuusinen",
+      "place": "Kuusinens hus vid Smedsgränd",
+      "relation": "lived",
+      "endYear": 1954
+    },
+    {
+      "person": "Håkan Hernberg",
+      "place": "Kuusinens hus vid Smedsgränd",
+      "relation": "lived"
+    },
+    {
+      "person": "Vieno Huovinen",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
+    },
+    {
+      "person": "Karl Liljeström",
+      "place": "Munsalavägen",
+      "relation": "lived"
+    },
+    {
+      "person": "Viktor Kuusinen",
+      "place": "Döbelnsgränd",
+      "relation": "lived",
+      "startYear": 1946,
+      "endYear": 1946
+    },
+    {
+      "person": "Greta Lobbas",
+      "place": "Nykarleby seminariums övningsskola",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1953
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1952
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 1951
+    },
+    {
+      "image": 4,
+      "places": [
+        "Kuusinens hus vid Smedsgränd"
+      ],
+      "year": 1953
+    },
+    {
+      "image": 5,
+      "places": [
+        "Sundells gård"
+      ],
+      "year": 1953
+    },
+    {
+      "image": 6,
+      "places": [
+        "Nybergska huset"
+      ],
+      "year": 1951
+    },
+    {
+      "image": 7,
+      "places": [],
+      "year": 1952
+    }
+  ],
   "contentHash": "f55e832f0fd828d4d4c02c484dd6372db8574de1d2581440569d2154aa03bec5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

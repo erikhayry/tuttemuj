@@ -1,18 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/bagarstug_sk.html",
   "title": "Bagarstugan som blev bostad av Seppo Kuusinen",
-  "summary": "Seppo Kuusinen undersöker historien för huset vid Västanlid nedanför Smedsbacken, som varit bagarstuga till Nybergska huset och sedan bostad för bland annat familjerna Paulsen och Hernberg.",
+  "summary": "Huset vid Västanlid nedanför Smedsbacken, där familjen Hernberg bor, byggdes omkring 1850 som bagarstuga till det Nybergska huset. Seppo Kuusinen, som bodde där som barn, berättar hur det byggdes om till bostad och undrar om Ulla Paulsens målning från 1969 visar gården rätt.",
   "topics": [
-    "gårdshistoria",
+    "bostadshus",
     "bagarstuga",
-    "Smedsbacken"
+    "barndomsminnen",
+    "konst",
+    "ombyggnad"
   ],
   "people": [
     {
       "name": "Seppo Kuusinen",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "skribent",
+        "fotograf"
       ]
     },
     {
@@ -29,7 +32,7 @@
       "name": "Ulla Paulsen",
       "alternateNames": [],
       "roles": [
-        "konstnärinna"
+        "konstnär"
       ]
     },
     {
@@ -39,16 +42,29 @@
     },
     {
       "name": "Viktor Kuusinen",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "pappa Viktor"
+      ],
+      "roles": [],
+      "description": "Seppo Kuusinens far."
     }
   ],
   "places": [
     {
       "name": "Bagarstugan vid Västanlid",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Hus nedanför Smedsbacken som tillhört Nybergska huset."
+      "alternateNames": [
+        "Hernbergs hus"
+      ],
+      "description": "Tidigare bagarstuga till det Nybergska huset.",
+      "uses": [
+        {
+          "use": "bagarstuga"
+        },
+        {
+          "use": "bostad"
+        }
+      ]
     },
     {
       "name": "Västanlid",
@@ -65,29 +81,106 @@
     },
     {
       "name": "Smedsbacken",
-      "kind": "landmark",
+      "kind": "district",
+      "alternateNames": [
+        "Smedsbacka"
+      ],
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nybergska huset",
+      "kind": "building",
       "alternateNames": []
+    },
+    {
+      "name": "Skogsparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5266819425088,
+        "lng": 22.517727743444205,
+        "match": "name",
+        "gazetteerName": "skogsparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Huset byggdes",
+      "title": "Bagarstugan byggs",
       "date": {
         "year": 1850,
         "circa": true,
         "text": "kring 1850-talet"
       },
+      "description": "En bagarstuga till det Nybergska huset vid Västanlid byggdes; den gjordes senare om till bostad.",
+      "people": [],
+      "places": [
+        "Bagarstugan vid Västanlid",
+        "Nybergska huset"
+      ]
+    },
+    {
+      "title": "Källaren gjuts",
+      "date": {
+        "year": 1934,
+        "circa": false,
+        "text": "årtalet 1934 i betonggjutningen i källaren"
+      },
+      "description": "Årtalet 1934 i källarens betong visar när huset vid Västanlid byggdes om eller till.",
       "people": [],
       "places": [
         "Bagarstugan vid Västanlid"
       ]
     },
     {
-      "title": "Familjen Hernberg flyttade in",
+      "title": "Uthusen rivs",
+      "date": {
+        "year": 1968,
+        "endYear": 1969,
+        "circa": false,
+        "text": "1968 eller 1969"
+      },
+      "description": "Gamla uthus vid huset vid Västanlid revs, bland annat för att familjen Heikius skulle bygga nytt hus på granntomten.",
+      "people": [
+        "Camilla Heikius"
+      ],
+      "places": [
+        "Bagarstugan vid Västanlid"
+      ]
+    },
+    {
+      "title": "Ulla Paulsens målning",
+      "date": {
+        "year": 1969,
+        "circa": false,
+        "text": "målat 1969"
+      },
+      "description": "Konstnären Ulla Paulsen målade gården vid Västanlid från Skogsparkssidan.",
+      "people": [
+        "Ulla Paulsen"
+      ],
+      "places": [
+        "Bagarstugan vid Västanlid",
+        "Skogsparken"
+      ]
+    },
+    {
+      "title": "Hernbergs flyttar in",
       "date": {
         "year": 1970,
-        "circa": false
+        "circa": false,
+        "text": "Hernbergs flyttade in i huset 1970"
       },
+      "description": "Familjen Hernberg flyttade in i den före detta bagarstugan vid Västanlid efter familjen Paulsen.",
       "people": [
         "Signhild Hernberg"
       ],
@@ -97,8 +190,49 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Seppo Kuusinen",
+      "place": "Bagarstugan vid Västanlid",
+      "relation": "lived"
+    },
+    {
+      "person": "Viktor Kuusinen",
+      "place": "Bagarstugan vid Västanlid",
+      "relation": "lived"
+    },
+    {
+      "person": "Ernst Paulsen",
+      "place": "Bagarstugan vid Västanlid",
+      "relation": "lived",
+      "endYear": 1970
+    },
+    {
+      "person": "Signhild Hernberg",
+      "place": "Bagarstugan vid Västanlid",
+      "relation": "lived",
+      "startYear": 1970
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bagarstugan vid Västanlid"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 5,
+      "places": [
+        "Bagarstugan vid Västanlid"
+      ],
+      "year": 1969
+    }
+  ],
   "contentHash": "ff54895fa9cbc308e072b7d6c7dca4bf904ebfe9de315468bcab3756576525ec",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

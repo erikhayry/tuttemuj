@@ -1,29 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/ehbrev1.html",
-  "title": "Einar Hedström",
-  "summary": "Brev från Einar Hedström på Helsingfors Aktiebank 1937 där han tackar för en karta över Nykarleby stad från 1750 och frågar efter gamla skärgårdskartor.",
+  "title": "Einar Hedströms brev om 1750 års karta",
+  "summary": "I ett brev från oktober 1937 tackar Einar Hedström kontorschef G. Sundberg i Vasa för en karta över Nykarleby från 1750. Kartan visar att stadens egen karta, daterad 1841, i själva verket är en kopia av en mycket äldre, och Hedström frågar efter gamla skärgårdskartor.",
   "topics": [
     "kartor",
     "brev",
-    "1750 års karta"
+    "skärgård",
+    "landhöjning",
+    "lokalhistoria"
   ],
   "people": [
     {
       "name": "Einar Hedström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Brevskrivare som intresserade sig för stadens gamla kartor och skärgårdsnamn."
     },
     {
       "name": "G. Sundberg",
       "alternateNames": [],
       "roles": [
         "kontorschef"
-      ]
-    },
-    {
-      "name": "Henning Hellund",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Kontorschef i Vasa som skänkte 1750 års karta."
     },
     {
       "name": "Boucht",
@@ -31,25 +30,77 @@
       "roles": [
         "häradshövding"
       ]
+    },
+    {
+      "name": "Henning Hellund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll brevet."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Helsingfors Aktiebank",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bankkontor i Nykarleby vars brevpapper brevet är skrivet på."
+    },
+    {
+      "name": "Nykarleby skärgård",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Hedströms tackbrev för kartan över Nykarleby",
+      "title": "Hedström tackar för 1750 års karta",
       "date": {
         "year": 1937,
         "month": 10,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "Nykarleby den 2 oktober 1937"
       },
+      "description": "Einar Hedström tackade i ett brev kontorschef G. Sundberg i Vasa för en karta över Nykarleby från 1750 och bad om hjälp att hitta gamla kartor över Nykarleby skärgård.",
+      "people": [
+        "Einar Hedström",
+        "G. Sundberg"
+      ],
+      "places": [
+        "Nykarleby skärgård"
+      ]
+    },
+    {
+      "title": "Den äldsta kartan över staden",
+      "date": {
+        "year": 1750,
+        "circa": false,
+        "text": "1750-års Karta"
+      },
+      "description": "Kartan från 1750 anses vara den äldsta över Nykarleby stad; stadens karta daterad 1841 är i stort sett en kopia av den.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "d8fa05099577a92c261c2f44b62fd747737bb915a1d96c5129efcb37d15e0d4a",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

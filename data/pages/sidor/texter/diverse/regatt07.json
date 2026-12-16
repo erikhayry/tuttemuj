@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/regatt07.htm",
   "title": "Snipe-regatta på älven i augusti 2007",
-  "summary": "Bilder från Snipe-regattor på älven mellan Storbron och kraftverksdammen i augusti 2007 och 2011, med notiser om hus och fjärrvärmegrävning.",
+  "summary": "Bilder från snipe-regattan på älven mellan Storbron och kraftverksdammen under Kulturveckan i augusti 2007, och från en ny regatta 2011. I bakgrunden syns hus byggda av Johannes Swels och Oskar Kronqvist.",
   "topics": [
     "segling",
     "regatta",
-    "älven"
+    "älven",
+    "kulturveckan"
   ],
   "people": [
     {
@@ -27,6 +28,21 @@
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
     {
       "name": "Storbron",
       "kind": "landmark",
@@ -52,23 +68,100 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Swels hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt av Johannes Swels."
+    },
+    {
+      "name": "Kronqvists hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt av Oskar Kronqvist."
     }
   ],
   "events": [
     {
-      "title": "Snipe-regatta under Kulturveckan",
+      "title": "Snipe-regatta på älven",
       "date": {
         "year": 2007,
         "month": 8,
-        "circa": false
+        "circa": false,
+        "text": "i augusti 2007"
       },
+      "description": "Under Kulturveckan seglades en snipe-regatta på älven mellan Storbron och kraftverksdammen.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby älv",
+        "Storbron",
+        "Kraftverksdammen"
+      ]
+    },
+    {
+      "title": "Snipe-regatta 2011",
+      "date": {
+        "year": 2011,
+        "month": 8,
+        "circa": false,
+        "text": "i augusti 2011"
+      },
+      "description": "En ny snipe-regatta seglades på älven i Nykarleby.",
+      "people": [],
+      "places": [
+        "Nykarleby älv"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Johannes Swels",
+      "place": "Swels hus",
+      "relation": "built"
+    },
+    {
+      "person": "Oskar Kronqvist",
+      "place": "Kronqvists hus",
+      "relation": "built"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby älv",
+        "Swels hus",
+        "Kronqvists hus"
+      ],
+      "year": 2007
+    },
+    {
+      "image": 6,
+      "places": [
+        "Nykarleby älv"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 7,
+      "places": [
+        "Nykarleby älv"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 8,
+      "places": [
+        "Nykarleby älv"
+      ],
+      "year": 2011
+    }
+  ],
   "contentHash": "b1b5c06aa77d7fd28b2c86b676503e2cebf823b25de0b3d6bfeb89c0a297a1c6",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

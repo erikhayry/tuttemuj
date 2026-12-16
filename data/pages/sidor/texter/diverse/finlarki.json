@@ -1,39 +1,68 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/finlarki.htm",
-  "title": "Nykarleby och Kuddnäs i Arktitekturguide till Finland",
-  "summary": "Utdrag ur Arkitekturguide till Finland om Nykarleby centrum och Kuddnäs, med kommentarer och rättelser av sidans författare.",
+  "title": "Nykarleby och Kuddnäs i Arkitekturguide till Finland",
+  "summary": "Arkitekturguide till Finland (1997) beskriver Nykarlebys centrum med rutplanen efter branden 1858, träkyrkan från 1708–10 och trivialskolan, samt Kuddnäs och Nykarleby museum. Sidan rättar några av guidens uppgifter inom hakparentes.",
   "topics": [
     "arkitektur",
     "stadsplan",
-    "guidebok"
+    "kyrka",
+    "museum",
+    "byggnadshistoria"
   ],
   "people": [
     {
       "name": "Carl Albert Edelfeldt",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Gjorde stadens rutplan efter branden 1858."
     },
     {
       "name": "Elias Brenner",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Ritade träkyrkan."
     },
     {
       "name": "Daniel Hjulström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Målade kyrkans valv 1749."
     },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Föddes och växte upp på Kuddnäs."
+    },
+    {
+      "name": "Jouni Kaipia",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Lauri Putkonen",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll texten."
     }
   ],
   "places": [
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Träkyrkan i Nykarleby"
+      ],
+      "description": "Långkyrka med västtorn och korsarmar, byggd 1708–10.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -47,6 +76,7 @@
       "name": "Klockstapeln",
       "kind": "building",
       "alternateNames": [],
+      "description": "Fristående klockstapel från 1702.",
       "geo": {
         "lat": 63.5228438,
         "lng": 22.527364,
@@ -60,6 +90,12 @@
       "name": "Trivialskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Gammal skolbyggnad av trä nära kyrkan, enligt sidan från 1729.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.521920603003906,
         "lng": 22.52700863939408,
@@ -70,9 +106,38 @@
       }
     },
     {
-      "name": "Kuddnäs",
-      "kind": "farm",
+      "name": "Brovaktarstugan",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Stuga på andra sidan ån."
+    },
+    {
+      "name": "Seminarieområdet",
+      "kind": "district",
+      "alternateNames": [
+        "Nykarleby seminarium"
+      ],
+      "description": "Grundat 1873.",
+      "geo": {
+        "lat": 63.52644342970428,
+        "lng": 22.52616251450928,
+        "match": "name",
+        "gazetteerName": "seminarieområdet",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Topelius födelse- och barndomshem, vitrappat hus från slutet av 1700-talet; museum sedan 1934.",
+      "uses": [
+        {
+          "use": "museum",
+          "startYear": 1934
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -85,7 +150,18 @@
     {
       "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Herlers museum"
+      ],
+      "description": "Inrymt i en gammal tullstuga som möjligen går tillbaka till 1600-talet.",
+      "uses": [
+        {
+          "use": "tullstuga"
+        },
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -94,57 +170,148 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Nykarleby seminarium",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "nykarleby seminarium",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Branden i Nykarleby",
+      "title": "Nykarleby grundas",
       "date": {
-        "year": 1858,
-        "circa": false
+        "year": 1620,
+        "circa": false,
+        "text": "1617 [skall vara 1620]"
       },
+      "description": "Nykarleby grundades nära en gammal handelsplats; guiden anger 1617 men sidan rättar till 1620.",
       "people": [],
       "places": []
     },
     {
-      "title": "Kyrkan byggdes",
+      "title": "Branden 1858 och den nya rutplanen",
+      "date": {
+        "year": 1858,
+        "circa": false
+      },
+      "description": "Efter den förödande branden 1858 fick Nykarleby en brandsäker rutplan av Carl Albert Edelfeldt.",
+      "people": [
+        "Carl Albert Edelfeldt"
+      ],
+      "places": []
+    },
+    {
+      "title": "Trähusbebyggelsen uppförs",
+      "date": {
+        "year": 1860,
+        "endYear": 1879,
+        "circa": false,
+        "text": "1860- och 1870-talen"
+      },
+      "description": "Den gamla trähusbebyggelsen i Nykarleby centrum är från 1860- och 1870-talen.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Klockstapeln byggs",
+      "date": {
+        "year": 1702,
+        "circa": false
+      },
+      "description": "Kyrkans fristående klockstapel är från 1702.",
+      "people": [],
+      "places": [
+        "Klockstapeln"
+      ]
+    },
+    {
+      "title": "Kyrkan byggs",
       "date": {
         "year": 1708,
         "endYear": 1710,
         "circa": false,
-        "text": "1708–10"
+        "text": "1708—10"
       },
-      "people": [],
+      "description": "Nykarleby träkyrka, ritad av Elias Brenner, byggdes 1708–10.",
+      "people": [
+        "Elias Brenner"
+      ],
       "places": [
         "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Seminarieområdet grundades",
+      "title": "Valvmålningarna i kyrkan",
+      "date": {
+        "year": 1749,
+        "circa": false
+      },
+      "description": "Daniel Hjulström målade trävalven i Nykarleby kyrka 1749.",
+      "people": [
+        "Daniel Hjulström"
+      ],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Trivialskolans byggnad",
+      "date": {
+        "year": 1729,
+        "circa": false,
+        "text": "från 1640 [från 1729]"
+      },
+      "description": "Trivialskolans träbyggnad nära kyrkan är enligt sidans rättelse från 1729.",
+      "people": [],
+      "places": [
+        "Trivialskolan"
+      ]
+    },
+    {
+      "title": "Seminarieområdet grundas",
       "date": {
         "year": 1873,
         "circa": false
       },
+      "description": "Seminarieområdet norr om brovaktarstugan grundades 1873.",
       "people": [],
-      "places": []
+      "places": [
+        "Seminarieområdet"
+      ]
+    },
+    {
+      "title": "Kuddnäs blir museum",
+      "date": {
+        "year": 1934,
+        "circa": false
+      },
+      "description": "Topelius födelsehem Kuddnäs har varit museum sedan 1934.",
+      "people": [
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Elias Brenner",
+      "place": "Nykarleby kyrka",
+      "relation": "built"
+    }
+  ],
+  "images": [],
   "contentHash": "b2396a25e5a1b8597e3044fedb68b241406df89c00d428fdcfcdc68d32c90792",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

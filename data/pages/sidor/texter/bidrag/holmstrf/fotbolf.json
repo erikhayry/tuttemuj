@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/fotbolf.htm",
-  "title": "En halvsekellång fotbollskrönika från Nykarleby av Folke Holmström",
-  "summary": "Folke Holmström skriver en krönika över fotbollen i Nykarleby, från NIK:s grundande 1917 till spel på torget med våghuset som omklädningsrum.",
+  "title": "En halvsekellång fotbollskrönika från Nykarleby",
+  "summary": "I decennier spelades fotboll i Nykarleby på torget, med våghuset som omklädningsrum och torgbrunnen som dusch. Folke Holmström följer Nykarleby IK från starten 1917 via seriespel, sportplanen som invigdes 1950 och kriserna fram till Skogsvallen.",
   "topics": [
     "fotboll",
     "idrott",
+    "föreningar",
     "torget"
   ],
   "people": [
@@ -14,6 +15,35 @@
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Jan Widd",
+      "alternateNames": [],
+      "roles": [
+        "fotbollsspelare"
+      ]
+    },
+    {
+      "name": "Erik Stenwall",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Kenneth Myntti",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Johannes Åbonde",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -21,6 +51,12 @@
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Stadens torg, i decennier fotbollsplan.",
+      "uses": [
+        {
+          "use": "fotbollsplan"
+        }
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -33,12 +69,66 @@
     {
       "name": "Våghuset",
       "kind": "building",
+      "alternateNames": [],
+      "description": "Användes som omklädningsrum och finns numera vid Borgaregatan.",
+      "uses": [
+        {
+          "use": "omklädningsrum"
+        }
+      ]
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Torgbrunnen",
+      "kind": "landmark",
       "alternateNames": []
     },
     {
-      "name": "Älvbranten",
+      "name": "Rummelbacken",
       "kind": "landmark",
       "alternateNames": [],
+      "geo": {
+        "lat": 63.526907,
+        "lng": 22.52727,
+        "match": "name",
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kampen",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "En linda norr om staden.",
+      "geo": {
+        "lat": 63.5313258,
+        "lng": 22.5384526,
+        "match": "name",
+        "gazetteerName": "kampen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lybecks linda",
+      "kind": "other",
+      "alternateNames": [
+        "Älvbranten"
+      ],
+      "description": "På älvens sydvästra strand.",
       "geo": {
         "lat": 63.52010876583659,
         "lng": 22.521809223128855,
@@ -49,33 +139,198 @@
       }
     },
     {
-      "name": "Kampen",
+      "name": "Seminariets plan",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Roosas lindon",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Äga på Källbacken omgiven av hög stenmur, pojkarnas fotbollsplan."
+    },
+    {
+      "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5313258,
-        "lng": 22.5384526,
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
         "match": "name",
-        "gazetteerName": "kampen",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Sportplanen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "I korsningen mellan Munsalavägen och vägen till Andra sjön, invigd 1950.",
+      "uses": [
+        {
+          "use": "idrottsplats",
+          "startYear": 1950
+        }
+      ]
+    },
+    {
+      "name": "Munsalavägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.514881,
+        "lng": 22.5096763,
+        "match": "name",
+        "gazetteerName": "munsalavägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Idrottsgården",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Skogsvallen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Idrottsarena invid idrottsgården.",
+      "uses": [
+        {
+          "use": "idrottsarena"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Nykarleby Idrottsklubb grundades",
+      "title": "Nykarleby Idrottsklubb grundas",
       "date": {
         "year": 1917,
-        "circa": false
+        "circa": false,
+        "text": "Tio år senare"
       },
+      "description": "Nykarleby Idrottsklubb (NIK) grundades och ställde genast upp två lag för fotboll.",
       "people": [],
+      "places": []
+    },
+    {
+      "title": "NIK:s första internationella match",
+      "date": {
+        "year": 1945,
+        "circa": false,
+        "text": "År 1945"
+      },
+      "description": "NIK:s representationslag spelade i Torneå och reste till Haparanda, men förlorade matchen med 5–2.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Seger mot engelskt lag",
+      "date": {
+        "year": 1946,
+        "circa": false,
+        "text": "redan följande år"
+      },
+      "description": "Ett engelskt lag som besökte Nykarleby besegrades sensationellt med 5–2.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Nykarleby Idrottsbröder bildas",
+      "date": {
+        "year": 1948,
+        "circa": false,
+        "text": "1948"
+      },
+      "description": "Nykarleby Idrottsbröder (NIB) bildades och blev en lokal konkurrent till NIK i fotboll.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Sportplanen invigs",
+      "date": {
+        "year": 1950,
+        "month": 6,
+        "day": 17,
+        "circa": false,
+        "text": "gymnastikfesten 17—18/6 1950"
+      },
+      "description": "Den halvfärdiga sportplanen vid Munsalavägen invigdes i samband med gymnastikfesten sommaren 1950.",
+      "people": [],
+      "places": [
+        "Sportplanen"
+      ]
+    },
+    {
+      "title": "NIK till Landskapsserien",
+      "date": {
+        "year": 1957,
+        "circa": false,
+        "text": "1957"
+      },
+      "description": "NIK:s seniorlag vann distriktsserien och kvalet till Landskapsserien men degraderades efter två säsonger.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Kris för seniorfotbollen",
+      "date": {
+        "year": 1967,
+        "circa": false,
+        "text": "våren 1967"
+      },
+      "description": "ÖP rapporterade att NIK tvingades sluta med seniorfotbollen, men verksamheten överlevde krisen.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Bollen fäller änder",
+      "date": {
+        "year": 1970,
+        "circa": true,
+        "text": "i början på 1970-talet"
+      },
+      "description": "Jan Widd sköt ner några änder med fotbollen under en NIK-match.",
+      "people": [
+        "Jan Widd"
+      ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Tioåriga pojkar kalkar planen och hämtar bollar ur brännässlorna när vuxna spelar match på torget, och sparkar sedan själva med bollar av tidningspapper på Roosas lindon tills solen går ner.",
+    "reason": "Fotboll på torget med våghuset som omklädningsrum och trassliga telefontrådar är en färgstark och lekfull miljö.",
+    "characters": [
+      "Folke Holmström"
+    ],
+    "places": [
+      "Torget",
+      "Roosas lindon"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Roosas lindon"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Sportplanen"
+      ],
+      "year": 1950
+    }
+  ],
   "contentHash": "0c01616cae24741b5e28ba0a4699125e3d18d91c00ecc1f810b5ba44d6b733d4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

@@ -1,17 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/paskbras.htm",
-  "title": "Rökmoln över Nykarleby - om påskbrasor av Lars Pensar",
-  "summary": "Lars Pensar minns hur barnen på 1940-talet samlade ris och bråte till påskbrasor i stadens utkanter och hur traditionen utvecklades.",
+  "title": "Rökmoln över Nykarleby – om påskbrasor av Lars Pensar",
+  "summary": "Lars Pensar berättar om påskbrasorna i Nykarleby från 1940-talet, då barn samlade bråte i stadens utkanter. På 1950-talet ordnade Else Almqvist en stor brasa på isen nedanför kyrkan vid Stora bron, tills röken som svärtade kyrkan satte stopp för den på 1960-talet.",
   "topics": [
     "påsk",
-    "påskbrasor",
-    "barndomsminnen"
+    "påskbrasa",
+    "traditioner",
+    "barndomsminnen",
+    "påskhäxor"
   ],
   "people": [
     {
-      "name": "Else Almqvist",
+      "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "skribent",
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Else Almqvist",
+      "alternateNames": [
+        "fru Almqvist"
+      ],
+      "roles": [],
+      "description": "Ordnade påskbrasor vid Stora bron för barnträdgården i Gamla station på 1950-talet."
     },
     {
       "name": "Maria Nyman",
@@ -34,23 +47,64 @@
       "roles": []
     },
     {
-      "name": "Lars Pensar",
+      "name": "Jan Widdas",
       "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
+      "roles": []
+    },
+    {
+      "name": "Per Hauta-aho",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Var med på bilden av påskbrasan vid Floraparken som pojke."
+    },
+    {
+      "name": "Stig Ole Haglund",
+      "alternateNames": [
+        "Stig-Ole",
+        "Stig Haglund"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Sture Sund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Heidi Nystrand",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Minns hur påskhäxorna stoppade en buss på Stora bron."
+    },
+    {
+      "name": "Alf Renvall",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Tom Johansson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Körde busstationens paketcykel på 1970-talet."
     }
   ],
   "places": [
     {
       "name": "Sunds bäcken",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Återkommande plats för större påskbrasor."
     },
     {
       "name": "Kyrkoby skola",
       "kind": "building",
       "alternateNames": [],
+      "description": "Lindan vid skolan var en återkommande brasplats.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.51835179085641,
         "lng": 22.527190709333077,
@@ -63,12 +117,20 @@
     {
       "name": "Gamla station",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här startade en barnträdgård på 1950-talet.",
+      "uses": [
+        {
+          "use": "barnträdgård"
+        }
+      ]
     },
     {
       "name": "Stora bron",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "storabron"
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -77,12 +139,176 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Floraparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Apoteket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "De gamlas hem",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
+      "geo": {
+        "lat": 63.5250366,
+        "lng": 22.5294727,
+        "match": "name",
+        "gazetteerName": "de gamlas hem",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbackabron",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Forsby byagård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Varma",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Drottningholm",
+      "kind": "district",
+      "alternateNames": []
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Påskbrasorna återkommer efter kriget",
+      "date": {
+        "year": 1940,
+        "endYear": 1949,
+        "circa": false,
+        "text": "på 1940-talet efter kriget"
+      },
+      "description": "Efter kriget började man på 1940-talet åter tända påskbrasor i Nykarlebys utkanter, byggda av bråte som barn samlat.",
+      "people": [],
+      "places": [
+        "Sunds bäcken",
+        "Kyrkoby skola"
+      ]
+    },
+    {
+      "title": "Barnträdgårdens påskbrasa på isen",
+      "date": {
+        "year": 1950,
+        "endYear": 1959,
+        "circa": false,
+        "text": "På 1950-talet"
+      },
+      "description": "På 1950-talet ordnade Else Almqvist påskbrasor på älvens is nedanför kyrkan vid Stora bron för att samla pengar till barnträdgården i Gamla station.",
+      "people": [
+        "Else Almqvist"
+      ],
+      "places": [
+        "Stora bron",
+        "Nykarleby kyrka",
+        "Gamla station"
+      ]
+    },
+    {
+      "title": "Påskhäxor 1984",
+      "date": {
+        "year": 1984,
+        "circa": false
+      },
+      "description": "Maria Nyman, Annika Bertlin, Pia Nyman och Lotta Salonen fotograferades som påskhäxor 1984.",
+      "people": [
+        "Maria Nyman",
+        "Annika Bertlin",
+        "Pia Nyman",
+        "Lotta Salonen"
+      ],
+      "places": []
+    }
+  ],
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Stadens pojkar släpar i veckor bildäck och bråte ut på älvens is för barnträdgårdens påskbrasa, medan fruarna klär ut sig till häxor. En påsk stoppar häxgänget till och med bussen på Stora bron för att tigga pengar, och den svarta röken lägger sig över hela stan.",
+    "reason": "Utklädda häxor, en jättebrasa och en bussöverraskning ger färgstarka och humoristiska scener.",
+    "characters": [
+      "Else Almqvist",
+      "Per Hauta-aho",
+      "Sture Sund",
+      "Stig Ole Haglund"
+    ],
+    "places": [
+      "Stora bron",
+      "Nykarleby kyrka",
+      "Floraparken"
+    ]
+  },
+  "pageType": "story",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1984
+    },
+    {
+      "image": 3,
+      "places": [
+        "Juthbackabron"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "4ca7ff40ce05ab22dbfbd2b665b51fa23a658598845e9033119382e2f1d6e7ec",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

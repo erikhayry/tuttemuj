@@ -1,22 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/juloppn11.html",
   "title": "Julöppning den 26 november 2011",
-  "summary": "Lars Pensars bilder och kommentarer från julöppningen 2011, med ponnyridning, gröt och funderingar kring stadens planerade nya bibliotek.",
+  "summary": "Snöfri julöppning på torget den 26 november 2011 med ponnyridning, tomte, julsånger och risgrynsgröt. Kjell Lindroos höll öppningsanförandet, och Lars Pensar funderar över var stadens nya bibliotek ska ligga.",
   "topics": [
+    "jul",
     "julöppning",
-    "2011",
-    "gröt"
+    "torget"
   ],
   "people": [
     {
       "name": "Kjell Lindroos",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Höll öppningsanförandet."
     },
     {
       "name": "Christian Westerqvist",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Sjöng julsånger."
     },
     {
       "name": "Gösta Willman",
@@ -38,9 +40,8 @@
     {
       "name": "Kjell Forsgård",
       "alternateNames": [],
-      "roles": [
-        "årets Jeppobo"
-      ]
+      "roles": [],
+      "description": "Årets Jeppobo."
     },
     {
       "name": "Lars Pensar",
@@ -51,6 +52,19 @@
     }
   ],
   "places": [
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
     {
       "name": "Normen",
       "kind": "building",
@@ -65,37 +79,64 @@
       }
     },
     {
-      "name": "Torget",
-      "kind": "landmark",
+      "name": "Nykarleby Centralmejeri",
+      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "mejeri"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Julöppningen",
+      "title": "Julöppning 2011",
       "date": {
         "year": 2011,
         "month": 11,
         "day": 26,
-        "circa": false
+        "circa": false,
+        "text": "den 26 november 2011"
       },
-      "people": [],
+      "description": "Den 26 november 2011 hölls julöppning på torget i Nykarleby med ponnyridning, tomtebesök och gröt, och Kjell Lindroos höll öppningsanförandet.",
+      "people": [
+        "Kjell Lindroos",
+        "Christian Westerqvist"
+      ],
       "places": [
         "Torget"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 5,
+      "places": [
+        "Torget"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 7,
+      "places": [
+        "Normen"
+      ],
+      "year": 2011
+    }
+  ],
   "contentHash": "9f0b5c95874f093ce7411f106b361238713e44906d2319df4ee273759508d3fb",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

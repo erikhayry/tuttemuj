@@ -1,39 +1,78 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/salminen_sally.html",
   "title": "Celebert författarbesök på ”Villa Elisa” vid Andrasjön av Lars Pensar",
-  "summary": "Lars Pensar berättar om uppståndelsen i Nykarleby när författaren Sally Salminen bodde på pensionat Villa Elisa vid Andrasjön i juli 1938, och om hennes genombrottsroman Katrina.",
+  "summary": "I juli 1938 bodde författaren Sally Salminen, känd för romanen Katrina, på pensionat Villa Elisa vid Andrasjön. Lars Pensar berättar hur småstadens societet drack kaffe på verandan varje dag i hopp om att få se henne.",
   "topics": [
-    "Sally Salminen",
     "författare",
-    "Villa Elisa"
+    "kändisbesök",
+    "andrasjön",
+    "pensionat",
+    "1938"
   ],
   "people": [
-    {
-      "name": "Sally Salminen",
-      "alternateNames": [],
-      "birthYear": 1906,
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Anni Blomqvist",
-      "alternateNames": [],
-      "roles": []
-    },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "skribent",
+        "fotograf"
       ]
+    },
+    {
+      "name": "Sally Salminen",
+      "alternateNames": [],
+      "birthYear": 1906,
+      "deathYear": 1976,
+      "roles": [
+        "författare",
+        "hembiträde"
+      ],
+      "description": "Född i Vargata på Vårdö, vann romanpris 1936 med debutromanen Katrina."
+    },
+    {
+      "name": "Anni Blomqvist",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Författarinna till Stormskärs-Maja."
+    },
+    {
+      "name": "Henrik Wik",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fotot av Sally ingår i hans minnesalbum."
+    },
+    {
+      "name": "Einar Hagman",
+      "alternateNames": [
+        "Einar ”Neger” Hagman"
+      ],
+      "roles": [
+        "redaktör"
+      ],
+      "description": "Redaktör i Vasabladet."
+    },
+    {
+      "name": "Johannes Dührkopf",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Sally Salminens make."
     }
   ],
   "places": [
     {
       "name": "Villa Elisa",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Pensionat vid Andrasjön.",
+      "uses": [
+        {
+          "use": "pensionat"
+        }
+      ]
     },
     {
       "name": "Andrasjön",
@@ -47,38 +86,86 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Markusholmen",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303554,
+        "lng": 22.4512775,
+        "match": "name",
+        "gazetteerName": "markusholmen",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Långörn",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5372586,
+        "lng": 22.4354097,
+        "match": "name",
+        "gazetteerName": "långörn",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Sally Salminen bodde på pensionat Villa Elisa",
+      "title": "Sally Salminen bor på Villa Elisa",
       "date": {
         "year": 1938,
         "month": 7,
-        "circa": false
+        "circa": false,
+        "text": "i juli 1938"
       },
+      "description": "Författaren Sally Salminen bodde i juli 1938 på pensionat Villa Elisa vid Andrasjön, vilket väckte stor uppståndelse i Nykarleby.",
       "people": [
         "Sally Salminen"
       ],
       "places": [
-        "Villa Elisa"
+        "Villa Elisa",
+        "Andrasjön"
       ]
-    },
-    {
-      "title": "Sally Salminen vann det finsk-svenska romanpriset",
-      "date": {
-        "year": 1936,
-        "circa": false
-      },
-      "people": [
-        "Sally Salminen"
-      ],
-      "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Sommaren 1938 sprider djungeltelegrafen att världskända författaren Sally Salminen bor på Villa Elisa. Stadens fina damer dricker eftermiddagskaffe på verandan dag efter dag i hopp om att få växla ett ord med henne.",
+    "reason": "Småstadens nyfikenhet på en kändis ger en lättsam och humoristisk berättelse.",
+    "characters": [
+      "Sally Salminen"
+    ],
+    "places": [
+      "Villa Elisa",
+      "Andrasjön"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Sally Salminen",
+      "place": "Villa Elisa",
+      "relation": "lived",
+      "startYear": 1938,
+      "endYear": 1938
+    }
+  ],
+  "images": [
+    {
+      "image": 4,
+      "places": [
+        "Villa Elisa",
+        "Markusholmen"
+      ]
+    }
+  ],
   "contentHash": "ef4df5debae2000478974c1ad7ddc1105acdcb5d1ec7020383fa7865588eb3f4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

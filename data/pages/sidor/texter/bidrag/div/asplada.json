@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/asplada.html",
   "title": "F.d. Fröjdmans fiskeläge på Aspskär",
-  "summary": "Bilder av fiskare Fröjdmans gamla fiskeläge på Aspskär med en stockstuga som är en av de äldsta bevarade fiskarstugorna i skärgården, och uppgifter om senare ägare.",
+  "summary": "Bilder från fiskaren Fröjdmans gamla fiskeläge på Aspskärs sydöstra sida, med ett foto från seklets början och samma lada 2009. Fiskarstugan sägs vara en av de äldsta bevarade i Nykarleby skärgård.",
   "topics": [
-    "skärgård",
     "fiskeläge",
-    "Aspskär"
+    "skärgård",
+    "fiskarstuga",
+    "fotografi"
   ],
   "people": [
     {
@@ -13,13 +14,6 @@
       "alternateNames": [],
       "roles": [
         "fiskare"
-      ]
-    },
-    {
-      "name": "Gerda Eklund",
-      "alternateNames": [],
-      "roles": [
-        "barnmorska"
       ]
     },
     {
@@ -33,11 +27,33 @@
       "roles": []
     },
     {
-      "name": "Brynolf Blomqvist",
+      "name": "Gerda Eklund",
+      "alternateNames": [],
+      "roles": [
+        "barnmorska"
+      ]
+    },
+    {
+      "name": "Brita Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Anders Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Spolander",
       "alternateNames": [],
       "roles": [
         "fotograf"
       ]
+    },
+    {
+      "name": "Elisabet Sund",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Jalle Blomqvist",
@@ -47,7 +63,7 @@
       ]
     },
     {
-      "name": "Spolander",
+      "name": "Brynolf Blomqvist",
       "alternateNames": [],
       "roles": [
         "fotograf"
@@ -57,9 +73,14 @@
   "places": [
     {
       "name": "Fröjdmans fiskeläge",
-      "kind": "building",
+      "kind": "other",
       "alternateNames": [],
-      "description": "På Aspskärs sydöstra sida."
+      "description": "På Aspskärs sydöstra sida.",
+      "uses": [
+        {
+          "use": "fiskeläge"
+        }
+      ]
     },
     {
       "name": "Aspskär",
@@ -82,8 +103,69 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Fröjdman",
+      "place": "Fröjdmans fiskeläge",
+      "relation": "worked"
+    },
+    {
+      "person": "Gerda Eklund",
+      "place": "Fröjdmans fiskeläge",
+      "relation": "owned"
+    },
+    {
+      "person": "Stig Caldén",
+      "place": "Fröjdmans fiskeläge",
+      "relation": "owned"
+    },
+    {
+      "person": "Marianne Caldén",
+      "place": "Fröjdmans fiskeläge",
+      "relation": "owned"
+    },
+    {
+      "person": "Brita Fors",
+      "place": "Fröjdmans fiskeläge",
+      "relation": "owned",
+      "startYear": 2013
+    },
+    {
+      "person": "Anders Fors",
+      "place": "Fröjdmans fiskeläge",
+      "relation": "owned",
+      "startYear": 2013
+    },
+    {
+      "person": "Jalle Blomqvist",
+      "place": "Laxön",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Fröjdmans fiskeläge"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Fröjdmans fiskeläge"
+      ],
+      "year": 2009
+    },
+    {
+      "image": 3,
+      "places": [
+        "Fröjdmans fiskeläge"
+      ]
+    }
+  ],
   "contentHash": "0a1a707812f5cd052ec7c0563ffa21a848783886926d52cd3d46f4509cd09877",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

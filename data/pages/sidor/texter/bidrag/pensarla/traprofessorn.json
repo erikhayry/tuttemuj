@@ -1,43 +1,58 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/traprofessorn.html",
   "title": "Träprofessorn av Lars Pensar",
-  "summary": "Lars Pensar berättar om ångfartyget Träprofessorn, som byggdes på Alön 1873 och uppkallades efter Topelius, och om rederiets misslyckade satsning.",
+  "summary": "Fartyget Zacharias Topelius, kallat Träprofessorn, byggdes på Alön och sjösattes sommaren 1873 under kapten Sarlins tillsyn. Med en svag ångmaskin och en försiktig kapten blev det ett fiasko som efter tre år såldes, och alla delägare förlorade sina pengar.",
   "topics": [
-    "Träprofessorn",
-    "skeppsbyggeri",
-    "Topelius"
+    "fartyg",
+    "sjöfart",
+    "ångbåt",
+    "topelius",
+    "1870-talet"
   ],
   "people": [
-    {
-      "name": "Sarlin",
-      "alternateNames": [],
-      "roles": [
-        "kapten"
-      ]
-    },
-    {
-      "name": "Zacharias Topelius",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Hedström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "C. O. Olson",
-      "alternateNames": [],
-      "roles": [
-        "kapten"
-      ]
-    },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Sarlin",
+      "alternateNames": [
+        "Kapten Sarlin"
+      ],
+      "roles": [
+        "kapten"
+      ],
+      "description": "Övervakade bygget av Träprofessorn och förlorade 14 000 mark på företaget."
+    },
+    {
+      "name": "Hedström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Initiativtagare till ångbåtsföretaget."
+    },
+    {
+      "name": "C.O. Olson",
+      "alternateNames": [
+        "kapten Olson"
+      ],
+      "roles": [
+        "kapten"
+      ],
+      "description": "Förde befälet på Träprofessorn."
+    },
+    {
+      "name": "Zachris Topelius",
+      "alternateNames": [
+        "Topelius",
+        "Zacharias Topelius"
+      ],
+      "roles": [
+        "författare"
+      ],
+      "description": "Gav motvilligt sitt namn åt fartyget."
     }
   ],
   "places": [
@@ -45,6 +60,12 @@
       "name": "Alön",
       "kind": "island",
       "alternateNames": [],
+      "description": "Här byggdes Träprofessorn.",
+      "uses": [
+        {
+          "use": "varv"
+        }
+      ],
       "geo": {
         "lat": 63.58288673778681,
         "lng": 22.426419952651553,
@@ -55,11 +76,21 @@
       }
     },
     {
-      "name": "Norra Tvärgatan 4",
+      "name": "Sarlins gård",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Borgaregatan 4"
+      ],
       "address": "Norra Tvärgatan 4",
-      "description": "Idag Borgaregatan."
+      "description": "Kapten Sarlins hem i staden, står kvar.",
+      "geo": {
+        "lat": 63.52394092740199,
+        "lng": 22.529852667959084,
+        "match": "name",
+        "gazetteerName": "sarlinska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Myggan",
@@ -69,32 +100,71 @@
   ],
   "events": [
     {
-      "title": "Träprofessorn gick av stapeln",
+      "title": "Träprofessorn sjösätts",
       "date": {
         "year": 1873,
-        "circa": false
+        "circa": false,
+        "text": "sommaren 1873"
       },
-      "people": [],
+      "description": "Fartyget Zacharias Topelius, kallat Träprofessorn, byggdes på Alön och sjösattes sommaren 1873 under kapten Sarlins tillsyn.",
+      "people": [
+        "Sarlin"
+      ],
       "places": [
         "Alön"
       ]
+    },
+    {
+      "title": "Ångmaskin monteras",
+      "date": {
+        "year": 1874,
+        "circa": false,
+        "text": "Följande vår"
+      },
+      "description": "Våren 1874 fick Träprofessorn en auxiliär ångmaskin.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "När rederiet ber Topelius om hans namn till stadens egen ångbåt tackar han motvilligt och erkänner att han aldrig haft lyckan till sjöss. Fartyget blir en flopp, kaptenen kryper längs kusten och rederiet får betala dyra bastuberäkningar för manskapet.",
-    "reason": "En ironisk historia med en berömd replik och en ångbåt som aldrig lyckas.",
+    "pitch": "Stadens herrar reser till Helsingfors och ber Topelius låna sitt namn till hemstadens ångbåt; han säger ja men varnar att han aldrig haft tur till sjöss. Den försiktige kaptenen vågar inte ut i blåst, manskapet badar bastu i hamnarna på rederiets bekostnad, och efter tre år är alla pengar borta.",
+    "reason": "Topelius ödesmättade replik och den komiska raden av motgångar ger en tydlig tragikomisk berättelse.",
     "characters": [
-      "Zacharias Topelius",
+      "Zachris Topelius",
       "Sarlin",
-      "C. O. Olson"
+      "C.O. Olson",
+      "Hedström"
     ],
     "places": [
       "Alön"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Sarlin",
+      "place": "Sarlins gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Sarlin",
+      "place": "Myggan",
+      "relation": "lived",
+      "startYear": 1873,
+      "endYear": 1873
+    },
+    {
+      "person": "Sarlin",
+      "place": "Alön",
+      "relation": "worked",
+      "startYear": 1873,
+      "endYear": 1873
+    }
+  ],
+  "images": [],
   "contentHash": "c4ad2796f3157b76e576670488814146374157440e5a567f811101cdc5c7ae94",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

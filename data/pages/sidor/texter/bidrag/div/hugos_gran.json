@@ -1,26 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/hugos_gran.html",
   "title": "Hugos gran",
-  "summary": "En gammal gran vid Gustav Adolfsgatan 31 som Hugo Liljeström minns att hans far planterade fälldes 2025; sidan följer fällningen i bilder.",
+  "summary": "Hugo Liljeströms stora gran vid Gustav Adolfsgatan 31, ett landmärke på Källbacken, fälldes av staden den 3 juni 2025. Granen hade 105 årsringar och hade planterats av Hugos far Fredrik, som hämtat plantan från Långön.",
   "topics": [
     "träd",
-    "landmärke",
-    "Källbacken"
+    "märkesträd",
+    "källbacken",
+    "stadsmiljö"
   ],
   "people": [
     {
       "name": "Hugo Liljeström",
-      "alternateNames": [],
+      "alternateNames": [
+        "Äppel-Hugo"
+      ],
       "birthYear": 1906,
       "roles": []
     },
     {
       "name": "Fredrik Liljeström",
       "alternateNames": [],
+      "roles": [
+        "far till Hugo Liljeström"
+      ]
+    },
+    {
+      "name": "Demetri Knutar",
+      "alternateNames": [],
       "roles": []
     },
     {
       "name": "Jim Björklund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Åke Björklund",
       "alternateNames": [],
       "roles": []
     },
@@ -34,10 +49,32 @@
   ],
   "places": [
     {
+      "name": "Hugos gran",
+      "kind": "landmark",
+      "alternateNames": [],
+      "address": "Gustav Adolfsgatan 31",
+      "description": "Gran på knappt 20 meter, fälld 2025."
+    },
+    {
       "name": "Gustav Adolfsgatan 31",
       "kind": "building",
       "alternateNames": [],
       "address": "Gustav Adolfsgatan 31"
+    },
+    {
+      "name": "Gustav Adolfsgatan 28",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Gustav Adolfsgatan 28",
+      "description": "Där Demetri Knutar en gång bodde.",
+      "geo": {
+        "lat": 63.52466440000001,
+        "lng": 22.5338978,
+        "match": "address",
+        "gazetteerName": "gustav adolfsgatan 28",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Långön",
@@ -45,37 +82,128 @@
       "alternateNames": []
     },
     {
-      "name": "Kampen",
+      "name": "Fjärrvärmeverket på Kampen",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5313258,
-        "lng": 22.5384526,
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
         "match": "name",
-        "gazetteerName": "kampen",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Granen fälldes",
+      "title": "Hugos gran fälls",
       "date": {
         "year": 2025,
         "month": 6,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 juni 2025"
       },
-      "people": [],
+      "description": "Staden fällde Hugo Liljeströms lutande gran vid Gustav Adolfsgatan 31; den flisades för fjärrvärmeverket på Kampen.",
+      "people": [
+        "Hugo Liljeström"
+      ],
       "places": [
-        "Gustav Adolfsgatan 31"
+        "Hugos gran",
+        "Gustav Adolfsgatan 31",
+        "Fjärrvärmeverket på Kampen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Hugo Liljeström",
+      "place": "Gustav Adolfsgatan 31",
+      "relation": "lived"
+    },
+    {
+      "person": "Demetri Knutar",
+      "place": "Gustav Adolfsgatan 28",
+      "relation": "lived"
+    },
+    {
+      "person": "Jim Björklund",
+      "place": "Gustav Adolfsgatan 31",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Hugos gran"
+      ],
+      "year": 2024
+    },
+    {
+      "image": 2,
+      "places": [
+        "Hugos gran"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Gustav Adolfsgatan 31"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Hugos gran"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 7,
+      "places": [
+        "Hugos gran"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 8,
+      "places": [
+        "Vattentornet"
+      ],
+      "year": 2012
+    },
+    {
+      "image": 9,
+      "places": [
+        "Hugos gran"
+      ],
+      "year": 2025
+    }
+  ],
   "contentHash": "e1ef9aeb23613a4cdd8d98d11fb51b48f0ac4096e66ca97fcc4ce8cfde55abbb",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

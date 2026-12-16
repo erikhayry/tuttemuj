@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/klassrifh.htm",
-  "title": "Sagan om ringen - Nykarleby samskolas klassring anno 1955 av Folke Holmström",
-  "summary": "Folke Holmström berättar om klassringen för Nykarleby samskolas utexaminerade 1955, formgiven av Henry Helsing efter en teckningstävling.",
+  "title": "Sagan om ringen – Nykarleby samskolas klassring anno 1955",
+  "summary": "Klassringen för dem som tog studenten från Nykarleby samskola 1955 ritades av eleven Henry Helsing från Vexala. Folke Holmström berättar hur förslaget valdes och porträtterar Henry, en skicklig tecknare och mekaniker som skidade hem över isen.",
   "topics": [
-    "samskolan",
+    "skola",
     "klassring",
-    "skolminnen"
+    "samskolan",
+    "minnen"
   ],
   "people": [
     {
@@ -19,15 +20,15 @@
       "name": "Henry Helsing",
       "alternateNames": [],
       "roles": [
-        "tecknare",
-        "maskintekniker"
+        "maskintekniker",
+        "tecknare"
       ]
     },
     {
       "name": "Margareta Storå",
       "alternateNames": [],
       "roles": [
-        "lärare"
+        "teckningslärare"
       ]
     }
   ],
@@ -35,7 +36,14 @@
     {
       "name": "Nykarleby samskola",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Samskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.5236294,
         "lng": 22.5307873,
@@ -48,7 +56,12 @@
     {
       "name": "Rudnäs affär",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "affär"
+        }
+      ]
     },
     {
       "name": "Vexala",
@@ -66,18 +79,39 @@
   ],
   "events": [
     {
-      "title": "Klassen utdimitterades",
+      "title": "Dimission med egen klassring",
       "date": {
         "year": 1955,
-        "circa": false
+        "circa": false,
+        "text": "utdimitterades 1955"
       },
-      "people": [],
-      "places": []
+      "description": "Eleverna som tog studenten från Nykarleby samskola 1955 fick en klassring ritad av klasskamraten Henry Helsing.",
+      "people": [
+        "Henry Helsing",
+        "Folke Holmström"
+      ],
+      "places": [
+        "Nykarleby samskola"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Henry Helsing",
+      "place": "Vexala",
+      "relation": "lived"
+    },
+    {
+      "person": "Margareta Storå",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "ada0ef42ad3170c3e2fea2c7bee3d73a80df86ef30df4aefb2b9a64f559b0462",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

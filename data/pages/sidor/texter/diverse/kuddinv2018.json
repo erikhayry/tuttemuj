@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kuddinv2018.html",
-  "title": "Invigningstal vid återinvigningen av Kuddnäs Museum 25.6.2018 av stadsdirektör Gösta Willman",
-  "summary": "Stadsdirektör Gösta Willmans tal vid återinvigningen av Kuddnäs museum 2018, med gårdens historia från 1700-talet och Topelius barndomshem till museet.",
+  "title": "Invigningstal vid återinvigningen av Kuddnäs Museum 25.6.2018",
+  "summary": "Stadsdirektör Gösta Willmans tal när Kuddnäs museum återinvigdes 25.6.2018 efter tre års renovering. Talet går igenom gårdens historia: kronofogden Basilier, läkaren Topelius, fattiggården från 1899 och museet sedan 1934.",
   "topics": [
-    "Kuddnäs",
-    "Topelius",
     "museum",
-    "invigningstal"
+    "topelius",
+    "renovering",
+    "fattiggård"
   ],
   "people": [
     {
@@ -26,14 +26,65 @@
     {
       "name": "Zachris Topelius",
       "alternateNames": [],
+      "deathYear": 1831,
       "roles": [
-        "stads- och provinsialläkare"
-      ]
+        "stadsläkare",
+        "provinsialläkare"
+      ],
+      "description": "Köpte Kuddnäs 1813; far till skalden Zacharias Topelius."
     },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
-      "roles": []
+      "birthYear": 1818,
+      "roles": [],
+      "description": "Föddes på Kuddnäs 14 januari 1818."
+    },
+    {
+      "name": "Carl-Erik Thors",
+      "alternateNames": [],
+      "roles": [
+        "professor"
+      ],
+      "description": "Stiftelsens sista ordförande."
+    },
+    {
+      "name": "Olav S Melin",
+      "alternateNames": [],
+      "roles": [
+        "chefredaktör"
+      ],
+      "description": "Stiftelsens sista sekreterare."
+    },
+    {
+      "name": "Yngve Häger",
+      "alternateNames": [],
+      "roles": [
+        "hantverkare"
+      ]
+    },
+    {
+      "name": "Johnny Häger",
+      "alternateNames": [],
+      "roles": [
+        "hantverkare"
+      ]
+    },
+    {
+      "name": "Laura Holm",
+      "alternateNames": [],
+      "roles": [
+        "museiamanuens"
+      ]
+    },
+    {
+      "name": "Bo Kronqvist",
+      "alternateNames": [
+        "Bosse"
+      ],
+      "roles": [
+        "intendent"
+      ]
     }
   ],
   "places": [
@@ -41,8 +92,20 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [
-        "Kuddnissas hemman"
+        "Kuddnäs museum",
+        "Kuddnissas"
       ],
+      "uses": [
+        {
+          "use": "fattiggård",
+          "startYear": 1899
+        },
+        {
+          "use": "museum",
+          "startYear": 1934
+        }
+      ],
+      "nameOrigin": "Namnet går tillbaka på hemmanet Kuddnissas som nämns i 1700-talets kyrkböcker.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -53,81 +116,188 @@
       }
     },
     {
+      "name": "Gula huset",
+      "kind": "building",
+      "alternateNames": [
+        "den gula byggnaden",
+        "gula huset vid kuddnäs"
+      ],
+      "description": "Byggnad på Kuddnäs som flyttades dit från Haralden."
+    },
+    {
       "name": "Sundby",
       "kind": "village",
       "alternateNames": []
     },
     {
       "name": "Haralden",
-      "kind": "landmark",
-      "alternateNames": []
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Söder om staden."
+    },
+    {
+      "name": "Zachrisskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På det gamla residensområdet, där folkskollärarseminariet förlades."
     }
   ],
   "events": [
     {
-      "title": "Kuddnäs invigdes som museum",
-      "date": {
-        "year": 1934,
-        "month": 6,
-        "day": 25,
-        "circa": false
-      },
-      "people": [],
-      "places": [
-        "Kuddnäs"
-      ]
-    },
-    {
-      "title": "Kuddnäs såldes på exekutiv auktion",
+      "title": "Kuddnäs såld på exekutiv auktion",
       "date": {
         "year": 1813,
         "month": 11,
-        "circa": false
+        "circa": false,
+        "text": "i november 1813"
       },
-      "people": [],
+      "description": "Kronofogden Carl Basiliers egendom Kuddnäs såldes på exekutiv auktion och ropades in av stadsläkaren Zachris Topelius.",
+      "people": [
+        "Carl Basilier",
+        "Zachris Topelius"
+      ],
       "places": [
         "Kuddnäs"
       ]
     },
     {
-      "title": "Zacharias Topelius föddes",
+      "title": "Zacharias Topelius föds",
       "date": {
         "year": 1818,
         "month": 1,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "Den 14 januari 1818"
       },
+      "description": "Zacharias Topelius föddes på Kuddnäs.",
+      "people": [
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Landskommunen köper Kuddnäs",
+      "date": {
+        "year": 1899,
+        "circa": false,
+        "text": "År 1899"
+      },
+      "description": "Nykarleby landskommun köpte Kuddnäs för att göra en fattiggård där.",
       "people": [],
       "places": [
         "Kuddnäs"
       ]
     },
     {
-      "title": "Stadsbranden",
+      "title": "Stiftelsen grundas",
       "date": {
-        "year": 1858,
-        "circa": false
+        "year": 1931,
+        "month": 1,
+        "day": 14,
+        "circa": false,
+        "text": "Den 14 januari 1931"
       },
+      "description": "Stiftelsen Zachris Topelius barndomshem grundades för att bevara Kuddnäs.",
       "people": [],
-      "places": []
+      "places": [
+        "Kuddnäs"
+      ]
     },
     {
-      "title": "Återinvigning av museet",
+      "title": "Kuddnäs invigs som museum",
+      "date": {
+        "year": 1934,
+        "month": 6,
+        "day": 25,
+        "circa": false,
+        "text": "Året var 1934"
+      },
+      "description": "Kuddnäs invigdes som museum, förvaltat av Stiftelsen Z. Topelius barndomshem.",
+      "people": [],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Staden tar över Kuddnäs",
+      "date": {
+        "year": 1983,
+        "month": 1,
+        "circa": false,
+        "text": "I januari 1983"
+      },
+      "description": "Kuddnäs överläts till Nykarleby stad och stiftelsen upplöstes.",
+      "people": [],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Kuddnäs återinvigs",
       "date": {
         "year": 2018,
         "month": 6,
         "day": 25,
-        "circa": false
+        "circa": false,
+        "text": "25.6.2018"
       },
-      "people": [],
+      "description": "Kuddnäs museum återinvigdes efter tre års renovering, med tal av stadsdirektör Gösta Willman.",
+      "people": [
+        "Gösta Willman"
+      ],
       "places": [
         "Kuddnäs"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Carl Basilier",
+      "place": "Kuddnäs",
+      "relation": "owned",
+      "endYear": 1813
+    },
+    {
+      "person": "Zachris Topelius",
+      "place": "Kuddnäs",
+      "relation": "owned",
+      "startYear": 1813,
+      "endYear": 1831
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born",
+      "startYear": 1818,
+      "endYear": 1818
+    },
+    {
+      "person": "Bo Kronqvist",
+      "place": "Gula huset",
+      "relation": "lived",
+      "startYear": 1978,
+      "endYear": 1991
+    },
+    {
+      "person": "Bo Kronqvist",
+      "place": "Kuddnäs",
+      "relation": "worked",
+      "startYear": 1978,
+      "endYear": 1991
+    },
+    {
+      "person": "Laura Holm",
+      "place": "Kuddnäs",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "8eb26a47cd0e40fa3da67931f909e8d26182ed7bd2cb8df26cf47c127d19797f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

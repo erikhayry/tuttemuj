@@ -1,42 +1,124 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/lakarpar.html",
-  "title": "4 Juthbackas läkarpar – Elisabet och Woldemar Backman.",
-  "summary": "Lars Pensar skildrar läkarparet Elisabet och Woldemar Backman som flyttade tillbaka till Nykarleby 1923 och blev stadsläkare och provinsialläkare.",
+  "title": "Juthbackas läkarpar – Elisabet och Woldemar Backman",
+  "summary": "Läkarparet Woldemar och Elisabet Backman blev 1923 provinsialläkare och stadsläkare i Nykarleby och köpte 1927 Juthbacka, som de gjorde till ett kulturcentrum. Lars Pensar tecknar ett levande porträtt: den generöse doktorn som älskade munkar och Wagner men också beundrade Hitler.",
   "topics": [
+    "juthbacka",
     "läkare",
-    "Backman",
-    "Juthbacka"
+    "biografi",
+    "sjukvård",
+    "1920-talet"
   ],
   "people": [
     {
       "name": "Woldemar Backman",
       "alternateNames": [],
+      "deathYear": 1946,
       "roles": [
         "provinsialläkare",
-        "skriftställare"
-      ]
+        "stadsläkare",
+        "professor",
+        "lantdagsman"
+      ],
+      "description": "Skapade Malmska sjukhuset i Jakobstad, provinsialläkare i Nykarleby från 1923."
     },
     {
       "name": "Elisabet Backman",
       "alternateNames": [],
+      "deathYear": 1950,
       "roles": [
-        "stadsläkare"
+        "stadsläkare",
+        "skolläkare"
+      ],
+      "description": "Skapade barnbördshuset på Kvarnbacken i Jakobstad, stadsläkare i Nykarleby från 1923."
+    },
+    {
+      "name": "Ester Backman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Helga Backman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Anni Backman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Alfons Hagnäs",
+      "alternateNames": [],
+      "roles": [
+        "chaufför"
+      ]
+    },
+    {
+      "name": "May Rosqvist",
+      "alternateNames": [],
+      "roles": [
+        "barnträdgårdslärare"
+      ],
+      "description": "Paret Backmans fosterdotter, drev en privat barnträdgård i Nykarleby."
+    },
+    {
+      "name": "O. Schalin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Elise Söderström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Öhman",
+      "alternateNames": [],
+      "roles": [
+        "läkare"
       ]
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "skribent",
+        "fotograf"
       ]
     }
   ],
   "places": [
     {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [
+        "Juthbacka gård"
+      ],
+      "uses": [
+        {
+          "use": "läkarmottagning"
+        }
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Borgaregatan 3",
       "kind": "building",
       "alternateNames": [],
       "address": "Borgaregatan 3",
+      "uses": [
+        {
+          "use": "läkarmottagning"
+        }
+      ],
       "geo": {
         "lat": 63.52377,
         "lng": 22.5295899,
@@ -51,6 +133,11 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Kyrkogatan 12",
+      "uses": [
+        {
+          "use": "läkarmottagning"
+        }
+      ],
       "geo": {
         "lat": 63.5238519,
         "lng": 22.5278865,
@@ -59,36 +146,320 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Stadssjukhuset",
+      "kind": "building",
+      "alternateNames": [
+        "Hälsovårdscentralen",
+        "Nykarleby välfärdscentral"
+      ],
+      "description": "Låg där Hälsovårdscentralen, sedan 2019 Nykarleby välfärdscentral, finns idag."
+    },
+    {
+      "name": "Granbergs café",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Forsbergs kiosk",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "biograf"
+        }
+      ],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Arbetarföreningens lokal",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "biograf"
+        }
+      ],
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Anttilas biografsalong",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Schalins villa",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Villa på Berget söder om ångbåtsbryggan."
+    },
+    {
+      "name": "Berget",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "De Gamlas Hem",
+      "kind": "building",
+      "alternateNames": [
+        "Florahemmet"
+      ],
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
+      "geo": {
+        "lat": 63.5250366,
+        "lng": 22.5294727,
+        "match": "name",
+        "gazetteerName": "de gamlas hem",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Backmans tillträdde sina läkartjänster i Nykarleby",
+      "title": "Läkarparet tillträder i Nykarleby",
       "date": {
         "year": 1923,
         "month": 2,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "den 1 februari 1923"
       },
+      "description": "Woldemar Backman blev provinsialläkare och Elisabet Backman stadsläkare i Nykarleby.",
       "people": [
         "Woldemar Backman",
         "Elisabet Backman"
       ],
       "places": []
+    },
+    {
+      "title": "Backmans köper villa på Berget",
+      "date": {
+        "year": 1925,
+        "circa": false,
+        "text": "Våren 1925"
+      },
+      "description": "Paret Backman köpte O. Schalins villa på Berget söder om ångbåtsbryggan som sommarställe.",
+      "people": [
+        "Woldemar Backman",
+        "Elisabet Backman",
+        "O. Schalin"
+      ],
+      "places": [
+        "Schalins villa",
+        "Berget"
+      ]
+    },
+    {
+      "title": "Juthbacka gård löses in",
+      "date": {
+        "year": 1927,
+        "month": 6,
+        "day": 1,
+        "circa": false,
+        "text": "Den 1 juni 1927"
+      },
+      "description": "Woldemar och Elisabet Backman köpte Juthbacka gård av Woldemars systrar och började reparera herrgården.",
+      "people": [
+        "Woldemar Backman",
+        "Elisabet Backman",
+        "Ester Backman",
+        "Helga Backman",
+        "Anni Backman"
+      ],
+      "places": [
+        "Juthbacka"
+      ]
+    },
+    {
+      "title": "Bomber nedanför Juthbacka",
+      "date": {
+        "year": 1944,
+        "month": 2,
+        "day": 22,
+        "circa": false,
+        "text": "Den 22 februari 1944"
+      },
+      "description": "Ryska bomber föll nedanför Juthbacka herrgård och blåste in fönsterrutor.",
+      "people": [],
+      "places": [
+        "Juthbacka"
+      ]
+    },
+    {
+      "title": "Woldemar Backman dör",
+      "date": {
+        "year": 1946,
+        "month": 3,
+        "day": 18,
+        "circa": false,
+        "text": "den 18 mars"
+      },
+      "description": "Woldemar Backman dog av hjärnblödning på Malmska sjukhuset i Jakobstad, som han själv byggt upp.",
+      "people": [
+        "Woldemar Backman"
+      ],
+      "places": []
+    },
+    {
+      "title": "Elisabet Backman dör",
+      "date": {
+        "year": 1950,
+        "month": 4,
+        "day": 7,
+        "circa": false,
+        "text": "den 7 april 1950"
+      },
+      "description": "Elisabet Backman dog på De Gamlas Hem i Nykarleby.",
+      "people": [
+        "Elisabet Backman"
+      ],
+      "places": [
+        "De Gamlas Hem"
+      ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "På en bjudning i Vasa ropar Elisabet Backman över bordet att servitrisen inte ska fylla på mer vin åt Woldemar, och uttrycket blev bevingat.",
-    "reason": "En kort men färgstark scen mellan ett läkarpar.",
+    "potential": "high",
+    "pitch": "Professor Woldemar Backman delar ut gratis läkarbesök, spelar Wagner för pratsjuka gäster och smiter till Forsbergs kiosk för munkar när hustrun Elisabet inte ser. Men bakom den godmodige doktorn döljer sig en beundran för Hitler som hans omgivning aldrig förstår.",
+    "reason": "Ett mångbottnat porträtt med humoristiska scener och en mörk underton.",
     "characters": [
+      "Woldemar Backman",
       "Elisabet Backman",
-      "Woldemar Backman"
+      "Alfons Hagnäs"
     ],
-    "places": []
+    "places": [
+      "Juthbacka",
+      "Forsbergs kiosk",
+      "Torget"
+    ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Woldemar Backman",
+      "place": "Borgaregatan 3",
+      "relation": "lived"
+    },
+    {
+      "person": "Elisabet Backman",
+      "place": "Borgaregatan 3",
+      "relation": "lived"
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Kyrkogatan 12",
+      "relation": "worked"
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Juthbacka",
+      "relation": "owned",
+      "startYear": 1927
+    },
+    {
+      "person": "Elisabet Backman",
+      "place": "Juthbacka",
+      "relation": "owned",
+      "startYear": 1927
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Elisabet Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Elisabet Backman",
+      "place": "Stadssjukhuset",
+      "relation": "worked"
+    },
+    {
+      "person": "Ester Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Helga Backman",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "May Rosqvist",
+      "place": "Juthbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "Woldemar Backman",
+      "place": "Schalins villa",
+      "relation": "owned",
+      "startYear": 1925
+    },
+    {
+      "person": "Elisabet Backman",
+      "place": "De Gamlas Hem",
+      "relation": "lived",
+      "endYear": 1950
+    },
+    {
+      "person": "Elisabet Backman",
+      "place": "De Gamlas Hem",
+      "relation": "died",
+      "startYear": 1950,
+      "endYear": 1950
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Juthbacka"
+      ]
+    }
+  ],
   "contentHash": "626d098aec05ec38f874e6d22f0b1875e6775d3bacd5459f1a967188290ef20e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

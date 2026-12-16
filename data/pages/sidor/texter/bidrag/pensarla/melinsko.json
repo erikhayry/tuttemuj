@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/melinsko.html",
-  "title": "Melins kompani av Lars Pensar",
-  "summary": "Lars Pensar skriver om Melins kompani, ryktbart från stormningen av Tammerfors 1918, och Gunnar Melins besök på Laxön och Andrasjön 1938.",
+  "title": "Melins kompani",
+  "summary": "Jägaröverste Gunnar Melin, vars svenskösterbottniska kompani stormade Näsilinna i Tammerfors 1918, besökte Andrasjön och Laxön i augusti 1938. Lars Pensar listar de 24 män från Nykarleby stad och landskommun som stred i kompaniet.",
   "topics": [
-    "Melins kompani",
     "1918",
-    "jägare"
+    "inbördeskriget",
+    "jägarrörelsen",
+    "veteraner"
   ],
   "people": [
     {
@@ -15,17 +16,50 @@
       "deathYear": 1951,
       "roles": [
         "jägaröverste"
-      ]
+      ],
+      "description": "Ledde Melins kompani vid stormningen av Tammerfors 1918."
     },
     {
       "name": "Konrad Vestlin",
-      "alternateNames": [],
+      "alternateNames": [
+        "Westlin"
+      ],
       "roles": [
         "författare"
+      ],
+      "description": "Skrev boken Melins kompani, utgiven 1938."
+    },
+    {
+      "name": "Claes Olsson",
+      "alternateNames": [],
+      "roles": [
+        "regissör"
       ]
     },
     {
       "name": "Väinö Valve",
+      "alternateNames": [],
+      "roles": [
+        "kommendör"
+      ]
+    },
+    {
+      "name": "Oskar Nordling",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ],
+      "description": "Lärare i Markby, född i Munsala; förblödde på Näsilinna 1918."
+    },
+    {
+      "name": "Johan Edvin Häger",
+      "alternateNames": [
+        "Sorfvist"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Karl Albert Lassander",
       "alternateNames": [],
       "roles": []
     },
@@ -39,16 +73,6 @@
   ],
   "places": [
     {
-      "name": "Laxön",
-      "kind": "island",
-      "alternateNames": []
-    },
-    {
-      "name": "Villa Elisa",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [],
@@ -60,39 +84,92 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Villa Elisa",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Laxön",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Markby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4605731,
+        "lng": 22.8216389,
+        "match": "name",
+        "gazetteerName": "markby",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Högbacken",
+      "kind": "district",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Melins kompani trängde in i Tammerfors",
+      "title": "Melins kompani stormar Näsilinna",
       "date": {
         "year": 1918,
         "month": 4,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 april 1918"
       },
-      "people": [],
+      "description": "Melins kompani, med 24 man från Nykarleby, trängde in i Tammerfors och besatte Näsilinna.",
+      "people": [
+        "Gunnar Melin",
+        "Oskar Nordling"
+      ],
       "places": []
     },
     {
-      "title": "Gunnar Melin besökte Andrasjön och Laxön",
+      "title": "Gunnar Melin besöker Nykarleby",
       "date": {
         "year": 1938,
         "month": 8,
-        "circa": false
+        "circa": false,
+        "text": "i augusti 1938"
       },
+      "description": "Gunnar Melin besökte Andrasjön, Villa Elisa och Laxön och träffade överlevande ur sitt kompani.",
       "people": [
         "Gunnar Melin"
       ],
       "places": [
-        "Laxön",
-        "Andrasjön"
+        "Andrasjön",
+        "Villa Elisa",
+        "Laxön"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Oskar Nordling",
+      "place": "Markby",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 3,
+      "places": [
+        "Laxön"
+      ],
+      "year": 1938
+    }
+  ],
   "contentHash": "ac4adc6b1f727afc6929b3676d176e13429983adb6ae9b9d907ef55ec955efa4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

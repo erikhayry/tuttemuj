@@ -1,17 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/ellampa.htm",
   "title": "Den första ellampan vi sett",
-  "summary": "En man från Jeppo berättade 1960 om en vakttjänst i Nykarleby 1918, då han och en granne gick fel och stannade för att beundra en ellampa, den första de sett.",
+  "summary": "Två 50-åriga män från Jeppo skickades 1918 till Nykarleby som vakter och gick vilse på väg till norra tullen. När vaktgranskaren hittade dem stod de och stirrade på den första ellampa de sett, vid dagens tekniska museum.",
   "topics": [
-    "ellampa",
     "1918",
-    "vakttjänst"
+    "vaktmanskap",
+    "gatubelysning",
+    "elektricitet",
+    "minnen"
   ],
   "people": [
     {
       "name": "Thurman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Mindes lyktan utanför Häggbloms butik."
     },
     {
       "name": "Björkman",
@@ -21,13 +24,32 @@
       "roles": [
         "polis"
       ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll och kommenterade berättelsen."
     }
   ],
   "places": [
     {
       "name": "Normen",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Normalskolan"
+      ],
+      "description": "Skola som var högvakt för vaktmanskapet 1918.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "högvakt",
+          "startYear": 1918,
+          "endYear": 1918
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -38,8 +60,15 @@
       }
     },
     {
+      "name": "Norra tullen",
+      "kind": "landmark",
+      "alternateNames": [
+        "norrtullen"
+      ]
+    },
+    {
       "name": "Kuddnäs",
-      "kind": "district",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -51,55 +80,116 @@
       }
     },
     {
-      "name": "Nykarleby seminarium",
+      "name": "Köttkontrollen",
+      "kind": "building",
+      "alternateNames": [
+        "Tekniska museet"
+      ],
+      "description": "Byggnaden inrymmer idag Nykarleby museums tekniska museum.",
+      "uses": [
+        {
+          "use": "köttkontroll"
+        },
+        {
+          "use": "museum"
+        }
+      ]
+    },
+    {
+      "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "nykarleby seminarium",
+        "gazetteerName": "seminariet",
         "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
-      "name": "Norra tullen",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Häggbloms butik",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Butik i esplanadhörnet."
+    },
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Vaktmanskap från Jeppo kommenderades till Nykarleby",
+      "title": "Jeppobor på vakt i Nykarleby",
       "date": {
         "year": 1918,
         "circa": false
       },
+      "description": "År 1918 beordrades två 50-åriga män från Jeppo till Nykarleby som vaktmanskap i en vecka, med högvakt i Normen.",
       "people": [],
-      "places": []
+      "places": [
+        "Normen",
+        "Jeppo"
+      ]
+    },
+    {
+      "title": "Vakterna ser sin första ellampa",
+      "date": {
+        "year": 1918,
+        "circa": false
+      },
+      "description": "Vakterna från Jeppo hittades av vaktgranskaren och polis Björkman när de stod och beundrade en ellampa vid nuvarande köttkontrollen, den första de sett.",
+      "people": [
+        "Björkman"
+      ],
+      "places": [
+        "Köttkontrollen",
+        "Kuddnäs",
+        "Norra tullen"
+      ]
+    },
+    {
+      "title": "Berättelsen återges",
+      "date": {
+        "year": 1960,
+        "circa": false
+      },
+      "description": "En gammal man från Jeppo berättade 1960 om sin vakttjänst i Nykarleby 1918.",
+      "people": [],
+      "places": [
+        "Jeppo"
+      ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Två femtioåriga bönder från Jeppo kommenderas som vakter till Nykarleby 1918, men hittar inte norra tullen. De vandrar vilse med gevären på axlarna tills granskaren möter dem vid en ellampa, den första de sett, och släpper dem lindrigt.",
-    "reason": "En humoristisk situation med tydliga karaktärer och ett komiskt vändpunktsögonblick.",
+    "pitch": "Två bönder från Jeppo skickas 1918 med gevär till Nykarleby för att vakta, men ingen av dem vet var norra tullen ligger. När vaktgranskaren äntligen hittar dem står de förtrollade under stadens första ellampa, och förklaringen räddar dem.",
+    "reason": "Komisk vilsenhet, ett möte med modern teknik och en tydlig poäng gör scenen lätt att teckna.",
     "characters": [
-      "Thurman"
+      "Björkman"
     ],
     "places": [
       "Normen",
+      "Köttkontrollen",
       "Kuddnäs",
-      "Norra tullen"
+      "Seminariet"
     ]
   },
+  "pageType": "story",
+  "relations": [],
+  "images": [],
   "contentHash": "5457cceeacb4c72e0847a00dfede95f4f7076bee44d905e7f19639113f27f042",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

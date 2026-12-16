@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/cafeer.htm",
-  "title": "Liten caféhistoria från Nykarleby av Lars Pensar",
-  "summary": "Lars Pensar berättar om stadens caféer, särskilt Smaldöraboden och Ida Granlunds café, och om caféerna längs Köpmansgatan på 1920–30-talen.",
+  "title": "Liten caféhistoria från Nykarleby",
+  "summary": "Lars Pensar går igenom Nykarlebys kaféer, från \"Smaldöraboden\" i gamla skolbyggnaden och Ida Granlunds café till Granbergs, Nordlings café Central och Varma-caféet vid Köpmansgatan på 1920–40-talen. Han nämner också Nykterhetscaféet där NIK grundades 1917, Hanséns café från 1938 och senare kaféer som Kyrktuppen.",
   "topics": [
-    "caféer",
+    "kaféer",
     "handel",
-    "lokalhistoria"
+    "nöjesliv"
   ],
   "people": [
     {
@@ -21,10 +21,15 @@
       "roles": []
     },
     {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
       "name": "Ida Granlund",
       "alternateNames": [],
       "roles": [
-        "caféinnehavare"
+        "kaféinnehavare"
       ]
     },
     {
@@ -32,6 +37,21 @@
       "alternateNames": [],
       "roles": [
         "urmakare"
+      ]
+    },
+    {
+      "name": "Ingeborg Åbonde",
+      "alternateNames": [
+        "Ingeborg Granlund"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Johannes Åbonde",
+      "alternateNames": [],
+      "roles": [
+        "folkskollärare",
+        "folkskolinspektör"
       ]
     },
     {
@@ -43,16 +63,53 @@
       ]
     },
     {
-      "name": "Ingrid Nordling",
+      "name": "Joel Nordling",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Johannes Åbonde",
+      "name": "Ingrid Nordling",
       "alternateNames": [],
       "roles": [
-        "folkskollärare",
-        "folkskoleinspektör"
+        "kaféföreståndare"
+      ]
+    },
+    {
+      "name": "Bror Sandström",
+      "alternateNames": [],
+      "roles": [
+        "stadsträdgårdsmästare"
+      ]
+    },
+    {
+      "name": "Karin Sandström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gunilla Nylund",
+      "alternateNames": [],
+      "roles": [
+        "kaféinnehavare"
+      ]
+    },
+    {
+      "name": "Greta Sundholm",
+      "alternateNames": [],
+      "roles": [
+        "kaféföreståndare"
+      ]
+    },
+    {
+      "name": "Barbro Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Fia Lindén",
+      "alternateNames": [],
+      "roles": [
+        "kaféinnehavare"
       ]
     }
   ],
@@ -60,7 +117,21 @@
     {
       "name": "Gamla rådhuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "skolbyggnaden"
+      ],
+      "description": "Rymde lånebiblioteket, den första telefoncentralen och ett hembageri.",
+      "uses": [
+        {
+          "use": "bibliotek"
+        },
+        {
+          "use": "telefoncentral"
+        },
+        {
+          "use": "hembageri"
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -71,9 +142,43 @@
       }
     },
     {
+      "name": "Smaldöraboden",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hembageri med smal dörr mot Kyrkogatan.",
+      "nameOrigin": "Landsborna gav hembageriet namnet efter dess smala ytterdörr."
+    },
+    {
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Björkvalls gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
       "name": "Nordlings gård",
       "kind": "building",
       "alternateNames": [],
+      "description": "Med fasad mot Köpmansgatan och torget.",
+      "uses": [
+        {
+          "use": "kafé"
+        },
+        {
+          "use": "uraffär"
+        }
+      ],
       "geo": {
         "lat": 63.52166921690244,
         "lng": 22.529908755695946,
@@ -84,7 +189,20 @@
       }
     },
     {
-      "name": "Västra Esplanaden",
+      "name": "Smaladörr Idas café",
+      "kind": "building",
+      "alternateNames": [
+        "Granlunds café",
+        "Smala dörr caféet"
+      ],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Västra esplanaden",
       "kind": "street",
       "alternateNames": []
     },
@@ -104,6 +222,25 @@
       }
     },
     {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Granlunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På Bankgatan mellan Nystedts resandehem och skomakar Asplund."
+    },
+    {
       "name": "Bankgatan",
       "kind": "street",
       "alternateNames": [],
@@ -117,15 +254,470 @@
       }
     },
     {
+      "name": "Nystedts resandehem",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Manteres bensinpump",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Granbergs café",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I hörnet av Köpmansgatan och Gustav Adolfsgatan.",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
       "name": "Marielund",
       "kind": "building",
       "alternateNames": []
+    },
+    {
+      "name": "Nordlings café Central",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Laqvists café",
+      "kind": "building",
+      "alternateNames": [
+        "Nya caféet",
+        "Varma-caféet"
+      ],
+      "description": "På nuvarande Esso-servicestationens plats.",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Döbelns gård",
+      "kind": "building",
+      "alternateNames": [
+        "Döbelns hus"
+      ],
+      "uses": [
+        {
+          "use": "kafé"
+        },
+        {
+          "use": "matkök"
+        },
+        {
+          "use": "jeansaffär"
+        },
+        {
+          "use": "tandläkarmottagning"
+        }
+      ],
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Café Kyrktuppen",
+      "kind": "building",
+      "alternateNames": [
+        "Nylundska",
+        "Pensarska gården"
+      ],
+      "address": "Bankgatan 4",
+      "uses": [
+        {
+          "use": "kafé"
+        },
+        {
+          "use": "turistinformation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5229781,
+        "lng": 22.5281705,
+        "match": "address",
+        "gazetteerName": "bankgatan 4",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykterhetscaféet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I hörnet av Topeliusesplanaden och Borgaregatan, där NIK grundades 1917.",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Glassbaren",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "glassbar"
+        }
+      ]
+    },
+    {
+      "name": "Wiks hotell",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "hotell"
+        },
+        {
+          "use": "kafé"
+        }
+      ],
+      "geo": {
+        "lat": 63.5227237,
+        "lng": 22.5318378,
+        "match": "name",
+        "gazetteerName": "wiks hotell",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Aaltonens café",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Hanséns café",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé",
+          "startYear": 1938
+        }
+      ],
+      "geo": {
+        "lat": 63.522137983947204,
+        "lng": 22.534487562964966,
+        "match": "name",
+        "gazetteerName": "hanséns café",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Busstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kafé",
+          "startYear": 1953
+        }
+      ],
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "building",
+      "alternateNames": [
+        "Café Panorama"
+      ],
+      "uses": [
+        {
+          "use": "sommarkafé"
+        }
+      ],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Café Emeli i gula byggningen.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Packhuset",
+      "kind": "building",
+      "alternateNames": [
+        "Café Tullmagasinet"
+      ],
+      "uses": [
+        {
+          "use": "kafé",
+          "startYear": 2001
+        }
+      ],
+      "geo": {
+        "lat": 63.518896720912444,
+        "lng": 22.462341587638846,
+        "match": "name",
+        "gazetteerName": "tullmagasinet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Ämbetshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5221649,
+        "lng": 22.5310114,
+        "match": "name",
+        "gazetteerName": "ämbetshuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Café Fia",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I hörnet av Bangatan och Topeliusesplanaden.",
+      "uses": [
+        {
+          "use": "kafé",
+          "startYear": 2010
+        }
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "NIK grundas",
+      "date": {
+        "year": 1917,
+        "circa": false,
+        "text": "1917"
+      },
+      "description": "Nykarleby Idrottsklubb grundades i Nykterhetscaféet i hörnet av Topeliusesplanaden och Borgaregatan.",
+      "people": [],
+      "places": [
+        "Nykterhetscaféet"
+      ]
+    },
+    {
+      "title": "Varma-caféet öppnar",
+      "date": {
+        "year": 1943,
+        "month": 2,
+        "day": 11,
+        "circa": false,
+        "text": "sedan den 11 febr. 1943"
+      },
+      "description": "Andelsaffären Varma öppnade ett café med surrogatkaffe vid Köpmansgatan.",
+      "people": [],
+      "places": [
+        "Laqvists café"
+      ]
+    },
+    {
+      "title": "Hanséns café öppnar",
+      "date": {
+        "year": 1938,
+        "circa": false,
+        "text": "från 1938"
+      },
+      "description": "Hanséns café och matservering öppnade vid Gustav Adolfsgatan.",
+      "people": [],
+      "places": [
+        "Hanséns café"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Ida Granlund",
+      "place": "Smaladörr Idas café",
+      "relation": "ran"
+    },
+    {
+      "person": "Ida Granlund",
+      "place": "Granlunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Anders Rudnäs",
+      "place": "Nordlings gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Karl Granberg",
+      "place": "Granbergs café",
+      "relation": "ran"
+    },
+    {
+      "person": "Karl Granberg",
+      "place": "Marielund",
+      "relation": "ran"
+    },
+    {
+      "person": "Joel Nordling",
+      "place": "Nordlings gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Ingrid Nordling",
+      "place": "Nordlings café Central",
+      "relation": "ran"
+    },
+    {
+      "person": "Gunilla Nylund",
+      "place": "Café Kyrktuppen",
+      "relation": "ran"
+    },
+    {
+      "person": "Greta Sundholm",
+      "place": "Glassbaren",
+      "relation": "ran"
+    },
+    {
+      "person": "Fia Lindén",
+      "place": "Café Fia",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gustav Adolfsgatan",
+        "Bankgatan",
+        "Granlunds gård",
+        "Manteres bensinpump"
+      ],
+      "year": 1960
+    },
+    {
+      "image": 3,
+      "places": [
+        "Café Kyrktuppen"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 4,
+      "places": [
+        "Café Kyrktuppen"
+      ],
+      "year": 1996
+    }
+  ],
   "contentHash": "8607fa842b45dbe7716823c13446e76c1457c0d155c03013ec492665b3e656f2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

@@ -1,19 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/forstmaj.htm",
-  "title": "Förstamajfirande i Nykarleby av Lars Pensar",
-  "summary": "Lars Pensar beskriver hur seminaristerna sjöng in första maj i Nykarleby under 1900-talet, på torget, i parken och vid Brostugan.",
+  "title": "Förstamajfirande i Nykarleby",
+  "summary": "Seminaristerna sjöng in våren i Nykarleby varje första maj fram till 1970, först på torget och i parken, sedan från trappan till Brostugan. Lars Pensar berättar om traditionen, om musiklektor Maria Castrén och om vem som tog över sången.",
   "topics": [
     "första maj",
     "sång",
-    "seminariet"
+    "seminariet",
+    "traditioner"
   ],
   "people": [
     {
-      "name": "Lars Pensar",
+      "name": "Josef Herler",
       "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
+      "roles": [],
+      "description": "Hyrde Brostugan i mitten av 1920-talet och öppnade café där."
     },
     {
       "name": "Maria Castrén",
@@ -26,30 +26,20 @@
       ]
     },
     {
-      "name": "Josef Herler",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Susanne Branner",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "skribent",
+        "fotograf"
+      ]
     }
   ],
   "places": [
-    {
-      "name": "Brostugan",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522469,
-        "lng": 22.5233788,
-        "match": "name",
-        "gazetteerName": "brostugan",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
     {
       "name": "Torget",
       "kind": "landmark",
@@ -66,7 +56,10 @@
     {
       "name": "Topeliusparken",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Parken"
+      ],
+      "nameOrigin": "Parken fick namnet Topeliusparken vid sångfesten 1914.",
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -77,9 +70,28 @@
       }
     },
     {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "café"
+        }
+      ],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Rummelbacken",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Här finns ett stort flyttblock dit förstamajtåget gick för att sjunga.",
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -90,15 +102,21 @@
       }
     },
     {
-      "name": "Kuddnäs",
-      "kind": "farm",
+      "name": "Kommunalhemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kommunalhemmet vid Kuddnäs."
+    },
+    {
+      "name": "Sjukhuset",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
         "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
@@ -106,6 +124,11 @@
       "name": "Juthbacka",
       "kind": "farm",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "semesterhem"
+        }
+      ],
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -127,25 +150,153 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Stora bron"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Josef Herler hyrde Brostugan och öppnade café",
+      "title": "Seminaristernas förstamajsång",
       "date": {
-        "year": 1925,
-        "circa": true,
-        "text": "i mitten på 1920-talet"
+        "year": 1900,
+        "endYear": 1970,
+        "circa": false,
+        "text": "under hela 1900-talet fram till 1970"
       },
+      "description": "Seminarister sjöng och spelade för nykarlebyborna varje första maj, länge på torget och i Topeliusparken och senare vid Brostugan.",
       "people": [],
+      "places": [
+        "Torget",
+        "Topeliusparken",
+        "Brostugan",
+        "Seminariet"
+      ]
+    },
+    {
+      "title": "Seminariets kör sjunger vid Brostugan",
+      "date": {
+        "year": 1960,
+        "month": 5,
+        "day": 1,
+        "circa": false,
+        "text": "1960"
+      },
+      "description": "Seminariets kör sjöng vid Brostugan och förstamajtåget gick sedan till sjukhuset.",
+      "people": [],
+      "places": [
+        "Brostugan",
+        "Sjukhuset"
+      ]
+    },
+    {
+      "title": "Ingen förstamajsång",
+      "date": {
+        "year": 2020,
+        "month": 5,
+        "day": 1,
+        "circa": false,
+        "text": "första maj 2020"
+      },
+      "description": "På grund av coronaviruset blev det ingen förstamajsång i Nykarleby.",
+      "people": [],
+      "places": []
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Varje första maj stämmer seminaristerna upp vid Brostugan, och när de kommer till vårsången byter de ett ord så att den handlar om musiklektorn Maria, \"Majson\", som står och ler bland åhörarna.",
+    "reason": "En varm och lekfull scen med sång och ett hemligt skämt mellan elever och lärare.",
+    "characters": [
+      "Maria Castrén"
+    ],
+    "places": [
+      "Brostugan"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Josef Herler",
+      "place": "Brostugan",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
       "places": [
         "Brostugan"
       ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Brostugan"
+      ],
+      "year": 1960
+    },
+    {
+      "image": 3,
+      "places": [
+        "Sjukhuset"
+      ],
+      "year": 1960
+    },
+    {
+      "image": 4,
+      "places": [
+        "Bankgatan"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Bankgatan"
+      ],
+      "year": 2015
     }
   ],
-  "comicCandidate": null,
   "contentHash": "54c4dfeaf4e0a1b8ef3c54cbc8e18b1d9889c48cdcc3d5c8795bf292d1aeb8e9",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/takmalmn.htm",
   "title": "Takmålningar i Nykarleby kyrka",
-  "summary": "Sida om takmålningarna i Nykarleby kyrka, målade av Daniel Hjulström 1749, med en bild av treenighetssymbolen.",
+  "summary": "En takmålning i Nykarleby kyrka, målad av Daniel Hjulström 1749, visar en symbol för den heliga treenigheten. Runt ett moln finns bibelcitat, bland annat ur Psaltarens 150:e psalm; fotot är från 2003.",
   "topics": [
     "kyrka",
+    "kyrkokonst",
     "takmålningar",
-    "konst"
+    "1700-talet"
   ],
   "people": [
     {
@@ -33,6 +34,11 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -45,11 +51,13 @@
   ],
   "events": [
     {
-      "title": "Takmålningarna målades",
+      "title": "Takmålningarna målas",
       "date": {
         "year": 1749,
-        "circa": false
+        "circa": false,
+        "text": "1749"
       },
+      "description": "Daniel Hjulström målade takmålningarna i Nykarleby kyrka, bland annat en symbol för den heliga treenigheten.",
       "people": [
         "Daniel Hjulström"
       ],
@@ -59,8 +67,27 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Daniel Hjulström",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1749,
+      "endYear": 1749
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 2003
+    }
+  ],
   "contentHash": "a31d6215c3f7730935a03075abfafe3d4629c764f5761bcd3efec0118afbfdcf",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

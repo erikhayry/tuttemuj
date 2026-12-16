@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/bonhuset.htm",
-  "title": "Bönehuset som hemvist för söndags- och skriftskolan av Folke Holmström",
-  "summary": "Folke Holmström minns söndagsskolan i det gamla bönehuset vid Gustav Adolfsgatan och Bangatan på 1940-talet.",
+  "title": "Bönehuset som hemvist för söndags- och skriftskolan",
+  "summary": "Det gamla bönehuset i hörnet av Gustav Adolfsgatan och Bangatan var söndagsskola och skriftskola för Nykarlebys barn. Folke Holmström minns söndagsskolan på 1940-talet med Edit Ahlnäs och Svea Forsbacka och skriftskolan 1955 som slutade med konfirmation på midsommar.",
   "topics": [
-    "bönehus",
     "söndagsskola",
-    "barndomsminnen"
+    "skriftskola",
+    "konfirmation",
+    "kyrka",
+    "minnen"
   ],
   "people": [
     {
@@ -17,7 +19,9 @@
     },
     {
       "name": "Aina Rönning",
-      "alternateNames": [],
+      "alternateNames": [
+        "tant Aina"
+      ],
       "roles": [
         "pappershandlare"
       ]
@@ -25,12 +29,58 @@
     {
       "name": "Edit Ahlnäs",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "söndagsskollärare"
+      ]
     },
     {
       "name": "Svea Forsbacka",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "söndagsskollärare"
+      ]
+    },
+    {
+      "name": "Håkan Nyberg",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Christoffer Ingberg",
+      "alternateNames": [],
+      "roles": [
+        "sjökapten"
+      ]
+    },
+    {
+      "name": "Runar Still",
+      "alternateNames": [],
+      "roles": [
+        "pastor"
+      ]
+    },
+    {
+      "name": "Ebert Strömblad",
+      "alternateNames": [],
+      "roles": [
+        "kantor"
+      ]
+    },
+    {
+      "name": "Thure Sandvik",
+      "alternateNames": [],
+      "roles": [
+        "kyrkoherde"
+      ]
     }
   ],
   "places": [
@@ -38,13 +88,53 @@
       "name": "Bönehuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "I hörnet mellan Gustav Adolfsgatan och Bangatan."
+      "description": "Trähus från slutet av 1800-talet i hörnet av Gustav Adolfsgatan och Bangatan.",
+      "uses": [
+        {
+          "use": "söndagsskola"
+        },
+        {
+          "use": "skriftskola"
+        }
+      ]
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bangatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5196402,
+        "lng": 22.5392551,
+        "match": "name",
+        "gazetteerName": "bangatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Bankgatan 2",
       "kind": "building",
       "alternateNames": [],
       "address": "Bankgatan 2",
+      "description": "Aina Rönnings hus med pappershandel.",
+      "uses": [
+        {
+          "use": "pappershandel"
+        }
+      ],
       "geo": {
         "lat": 63.52305989999999,
         "lng": 22.5271176,
@@ -53,12 +143,160 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nystan",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5221564,
+        "lng": 22.5200469,
+        "match": "name",
+        "gazetteerName": "nystan",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Smedsbacken",
+      "kind": "district",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Söndagsskolans julfest",
+      "date": {
+        "year": 1945,
+        "circa": true,
+        "text": "(1945?)"
+      },
+      "description": "Barnen i söndagsskolan i bönehuset firade julfest med julevangelium, sång och godispåsar.",
+      "people": [
+        "Edit Ahlnäs",
+        "Svea Forsbacka"
+      ],
+      "places": [
+        "Bönehuset"
+      ]
+    },
+    {
+      "title": "Skriftskola i bönehuset",
+      "date": {
+        "year": 1955,
+        "circa": false,
+        "text": "Nådens år 1955"
+      },
+      "description": "Församlingens ungdomar gick skriftskola i bönehusets stora sal under ledning av pastor Runar Still, kantor Ebert Strömblad och kyrkoherde Thure Sandvik.",
+      "people": [
+        "Folke Holmström",
+        "Runar Still",
+        "Ebert Strömblad",
+        "Thure Sandvik"
+      ],
+      "places": [
+        "Bönehuset"
+      ]
+    },
+    {
+      "title": "Konfirmation",
+      "date": {
+        "year": 1955,
+        "month": 6,
+        "day": 25,
+        "circa": false,
+        "text": "den 25 juni 1955"
+      },
+      "description": "Konfirmanderna tågade ut från Nykarleby kyrka med pastor Runar Still och kyrkoherde Thure Sandvik.",
+      "people": [
+        "Runar Still",
+        "Thure Sandvik"
+      ],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Under skriftskolan 1955 somnar en trött kamrat efter nattskiftet på fabriken, och Folke knuffar honom och viskar att det är hans tur att läsa högt. Han reser sig yrvaken inför kyrkoherden och det blir alldeles tyst i salen.",
+    "reason": "Ett litet spratt i en högtidlig miljö ger en rolig och tidstypisk scen.",
+    "characters": [
+      "Folke Holmström",
+      "Thure Sandvik"
+    ],
+    "places": [
+      "Bönehuset"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Aina Rönning",
+      "place": "Bankgatan 2",
+      "relation": "lived"
+    },
+    {
+      "person": "Aina Rönning",
+      "place": "Bankgatan 2",
+      "relation": "ran"
+    },
+    {
+      "person": "Edit Ahlnäs",
+      "place": "Bönehuset",
+      "relation": "worked"
+    },
+    {
+      "person": "Svea Forsbacka",
+      "place": "Bönehuset",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Bönehuset"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 1955
+    }
+  ],
   "contentHash": "6a233a0127d784711c67199eb7f7bcd074fc23330814c459856a4fa3502fa69f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

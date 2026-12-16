@@ -1,18 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/nykabi.htm",
   "title": "Nykabi",
-  "summary": "Samling bilder med namnvarianten Nykabi, bland annat ett motorsågsskrivet bänkbudskap vid Skogsvallen och motiv ur Albert Brauns fotoutställning.",
+  "summary": "”Nykabi” skrivet med motorsåg på en bänk vid ingången till Skogsvallen, fotograferad av Albert Braun 2004 och visad på hans utställning i Björneborg 2006. Sidan visar också Brauns vykort med Nykarlebymotiv.",
   "topics": [
-    "stadsnamn",
+    "stadsnamnet",
     "fotografi",
-    "utställning"
+    "vykort",
+    "konst"
   ],
   "people": [
     {
       "name": "Albert Braun",
       "alternateNames": [],
       "roles": [
-        "fotograf"
+        "fotograf",
+        "konstnär"
       ]
     },
     {
@@ -20,7 +22,7 @@
       "alternateNames": [],
       "roles": [
         "faktor",
-        "nätingfiskare"
+        "nättingfiskare"
       ]
     }
   ],
@@ -28,11 +30,25 @@
     {
       "name": "Skogsvallen",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Nykabi-bänken står nära kassabyggnaden vid ingången."
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Kuddnäs",
-      "kind": "district",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -41,6 +57,55 @@
         "gazetteerName": "kuddnäs",
         "gazetteerKind": "farm",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Hannes Nylunds gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Topeliusesplanaden 17",
+      "kind": "building",
+      "alternateNames": [
+        "Bostads Ab Topeliusesplanaden 17"
+      ],
+      "address": "Topeliusesplanaden 17",
+      "geo": {
+        "lat": 63.5238156,
+        "lng": 22.5317698,
+        "match": "address",
+        "gazetteerName": "topeliusesplanaden 17",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
       }
     },
     {
@@ -57,39 +122,67 @@
       }
     },
     {
-      "name": "Topeliusesplanaden 17",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Andrasjön",
-      "kind": "waterbody",
+      "name": "Andrasjöterrängen",
+      "kind": "other",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5202693,
-        "lng": 22.4689706,
-        "match": "name",
-        "gazetteerName": "andra sjön",
-        "gazetteerKind": "district",
-        "source": "nkby-2018"
-      }
+      "description": "Skidspår med skyltar för snöskoterleden."
     }
   ],
   "events": [
     {
-      "title": "Albert Brauns fotoutställning visas i Björneborg",
+      "title": "Albert Brauns utställning i Rådhuset",
       "date": {
         "year": 2006,
         "circa": false,
-        "text": "27/1–19/3 2006"
+        "text": "hösten 2006"
       },
-      "people": [],
-      "places": []
+      "description": "Albert Brauns fotoutställning Me, Myself, Nykarleby [the World] and I visades i Rådhuset efter Björneborg.",
+      "people": [
+        "Albert Braun"
+      ],
+      "places": [
+        "Rådhuset"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Hannes Nylund",
+      "place": "Hannes Nylunds gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Skogsvallen"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kuddnäs",
+        "Hannes Nylunds gård"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Topeliusesplanaden 17",
+        "Vattentornet",
+        "Nykarleby kyrka",
+        "Floraparken",
+        "Andrasjöterrängen"
+      ],
+      "year": 2006
+    }
+  ],
   "contentHash": "5a8f0c69fba53618dc6d54896925019b23328caae40a584bb4b2bc21f9c4c630",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

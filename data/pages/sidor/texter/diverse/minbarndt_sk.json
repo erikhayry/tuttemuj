@@ -1,17 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/minbarndt_sk.html",
-  "title": "Gamla böcker berättar sin egen historia av Seppo Kuusinen",
-  "summary": "Seppo Kuusinen berättar hur han köpte två begagnade exemplar av Einar Hedströms bok om Nykarleby och vad ägarnas anteckningar avslöjar.",
+  "title": "Gamla böcker berättar sin egen historia",
+  "summary": "Seppo Kuusinen köpte 2020 två begagnade exemplar av Einar Hedströms bok om barndomsstaden Nykarleby. Spåren efter de tidigare ägarna, Inga Kaukola född Hedström och Judit Kauppinen på Juthbacka, blir en egen liten detektivhistoria.",
   "topics": [
-    "antikvariat",
-    "Einar Hedström",
-    "böcker"
+    "böcker",
+    "einar hedström",
+    "släkt",
+    "seminariet"
   ],
   "people": [
     {
       "name": "Seppo Kuusinen",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Bodde i Nykarleby i slutet av 1940- och början av 1950-talet."
     },
     {
       "name": "Einar Hedström",
@@ -19,54 +21,128 @@
       "birthYear": 1880,
       "deathYear": 1951,
       "roles": [
-        "redaktör"
+        "redaktör",
+        "författare"
       ]
     },
     {
       "name": "Sigrid Starck",
       "alternateNames": [],
+      "roles": [],
+      "description": "Einar Hedströms första hustru, från Kristinestad."
+    },
+    {
+      "name": "Inga Kaukola",
+      "alternateNames": [
+        "Inga Maria Hedström",
+        "Inga Hedström"
+      ],
+      "birthYear": 1916,
+      "roles": [],
+      "description": "Einar Hedströms kusin."
+    },
+    {
+      "name": "Olavi Kaukola",
+      "alternateNames": [],
+      "birthYear": 1912,
+      "deathYear": 1982,
+      "roles": [
+        "prost",
+        "kyrkoherde",
+        "författare"
+      ]
+    },
+    {
+      "name": "Judit Kauppinen",
+      "alternateNames": [],
       "roles": []
     },
     {
-      "name": "A. V. Stark",
+      "name": "J. W. Nessler",
       "alternateNames": [],
       "roles": [
-        "konsul"
+        "humorist"
       ]
+    },
+    {
+      "name": "Gustav Hedström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Einar Hedströms far."
+    },
+    {
+      "name": "Selim Klockars",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Kari Nyqvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Kristinestad",
-      "kind": "other",
-      "alternateNames": []
-    }
-  ],
-  "events": [
-    {
-      "title": "Hedström arbetade som redaktör i Kristinestad",
-      "date": {
-        "year": 1907,
-        "endYear": 1908,
-        "circa": false,
-        "text": "1907–1908"
-      },
-      "people": [],
-      "places": []
+      "name": "Grantorp",
+      "kind": "building",
+      "alternateNames": [
+        "Sextanten"
+      ],
+      "description": "Villa som byggdes av Gustav Hedströms systrar.",
+      "nameOrigin": "Smeknamnet Sextanten kommer av de sex fröknarna Hedström som byggde villan."
     },
     {
-      "title": "Hedström gifte sig första gången",
-      "date": {
-        "year": 1906,
-        "circa": false
-      },
-      "people": [],
-      "places": []
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [
+        "Seminariet"
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Inga Kaukola",
+      "place": "Grantorp",
+      "relation": "owned"
+    },
+    {
+      "person": "Olavi Kaukola",
+      "place": "Grantorp",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "6635d07e47b4e219efe1478b40a11453fbd3c7f946f54232e04d2eeab708cea8",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

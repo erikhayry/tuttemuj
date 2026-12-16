@@ -1,25 +1,74 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/normenkavalkad.html",
-  "title": "Normalskolan / NORMEN 1908–2018 av Maria Sjöblom m.fl.",
-  "summary": "Manus till en minnesfest 2018 som berättar Normalskolans historia från 1908, med krigsåren, ryska soldater och lösenord på Stora bron.",
+  "title": "Normalskolan / Normen 1908–2018",
+  "summary": "En kavalkad över Normalskolan vid torget 1908–2018, skriven av lärare för minnesfesten 2 juni 2018. Skolan blev rysk kasern 1916, krigssjukhus under krigen och fick mögelproblem på 2010-talet innan eleverna flyttade till den nya Zachrisskolan 2017.",
   "topics": [
-    "Normalskolan",
     "skola",
-    "första världskriget"
+    "normen",
+    "krigssjukhus",
+    "skolhistoria"
   ],
   "people": [
     {
       "name": "Maria Sjöblom",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Lena Frilund",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Gun-May Kangas",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Ulla-Maj Broo",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Greta Wiklund",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Normalskolan",
+      "name": "Normen",
       "kind": "building",
       "alternateNames": [
-        "Normen"
+        "Normalskolan",
+        "Normens skola"
+      ],
+      "description": "Skolhus vid torget med ingångar mot Bankgatan och torget.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1908,
+          "endYear": 2014
+        },
+        {
+          "use": "kasern",
+          "startYear": 1916
+        },
+        {
+          "use": "krigssjukhus",
+          "startYear": 1940,
+          "endYear": 1944
+        }
       ],
       "geo": {
         "lat": 63.52274980000001,
@@ -31,14 +80,56 @@
       }
     },
     {
-      "name": "Stora bron",
+      "name": "Seminarieområdet",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Den gamla Normalskolan låg här på andra sidan älven.",
+      "geo": {
+        "lat": 63.52644342970428,
+        "lng": 22.52616251450928,
+        "match": "name",
+        "gazetteerName": "seminarieområdet",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Stora bron"
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
         "match": "name",
-        "gazetteerName": "stora bron",
+        "gazetteerName": "storbron",
         "gazetteerKind": "landmark",
         "source": "manual"
       }
@@ -65,51 +156,169 @@
       "name": "Högbackan",
       "kind": "district",
       "alternateNames": []
+    },
+    {
+      "name": "Skogsparkens skola",
+      "kind": "building",
+      "alternateNames": [
+        "Skogsparken"
+      ],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1974
+        }
+      ],
+      "geo": {
+        "lat": 63.5266819425088,
+        "lng": 22.517727743444205,
+        "match": "name",
+        "gazetteerName": "skogsparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Zachrisskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 2017
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Nya Normalskolan invigs på torget",
+      "title": "Nya Normalskolan invigs",
       "date": {
         "year": 1908,
-        "circa": false
+        "circa": false,
+        "text": "1908"
       },
+      "description": "Den nya Normalskolan med centralvärme och rinnande vatten invigdes vid torget.",
       "people": [],
-      "places": []
+      "places": [
+        "Normen",
+        "Torget"
+      ]
     },
     {
-      "title": "Skolan används som kasern av ryska soldater",
+      "title": "Skolan blir kasern",
       "date": {
         "year": 1916,
-        "circa": false
+        "circa": false,
+        "text": "1916"
       },
+      "description": "Normalskolan togs i bruk som kasern för ryska soldater, som övade hästar på skolgården.",
       "people": [],
-      "places": []
+      "places": [
+        "Normen"
+      ]
     },
     {
-      "title": "Minnesfest när skolorna slås samman till Zachrisskolan",
+      "title": "Lösenord på Storbron",
+      "date": {
+        "year": 1917,
+        "circa": false,
+        "text": "1917"
+      },
+      "description": "Barn från Nystan, Smedsbackan och Högbackan måste säga ett lösenord till ryska soldater för att få gå över Storbron till skolan.",
+      "people": [],
+      "places": [
+        "Storbron",
+        "Nystan",
+        "Smedsbackan",
+        "Högbackan"
+      ]
+    },
+    {
+      "title": "Normen blir krigssjukhus",
+      "date": {
+        "year": 1940,
+        "endYear": 1944,
+        "circa": false,
+        "text": "Vinterkriget 1940 och Fortsättningskriget 1941–44"
+      },
+      "description": "Under krigen användes Normen som krigssjukhus med omkring 200 sårade i klassrummen och festsalen.",
+      "people": [],
+      "places": [
+        "Normen"
+      ]
+    },
+    {
+      "title": "Skogsparkens skola öppnar",
+      "date": {
+        "year": 1974,
+        "circa": false,
+        "text": "1974"
+      },
+      "description": "Årskurs 1 och 2 flyttade från Normen till en egen skola, Skogsparkens skola.",
+      "people": [],
+      "places": [
+        "Skogsparkens skola"
+      ]
+    },
+    {
+      "title": "Normens skolhus är sjukt",
+      "date": {
+        "year": 2013,
+        "circa": false,
+        "text": "2013"
+      },
+      "description": "Det bekräftades att Normens skolhus var sjukt, och skolan beslöt flytta till baracker.",
+      "people": [],
+      "places": [
+        "Normen"
+      ]
+    },
+    {
+      "title": "Flytt till nya skolan",
+      "date": {
+        "year": 2017,
+        "circa": false,
+        "text": "Hösten 2017"
+      },
+      "description": "Normens elever flyttade till den nya Zachrisskolan.",
+      "people": [],
+      "places": [
+        "Zachrisskolan"
+      ]
+    },
+    {
+      "title": "Minnesfest för Normen",
       "date": {
         "year": 2018,
         "month": 6,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 juni 2018"
       },
+      "description": "En minnesfest hölls när flera skolor slagits samman till Zachrisskolan.",
       "people": [],
-      "places": []
+      "places": [
+        "Zachrisskolan",
+        "Normen"
+      ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Skolbarn måste säga ett lösenord till ryska soldater för att komma över Stora bron till skolan.",
-    "reason": "Barnens vardag möter krigstida maktutövning med en tydlig, visuell detalj.",
+    "pitch": "1917 måste skolbarnen från Nystan och Smedsbackan säga ett hemligt lösenord till ryska soldater på Storbron, både på morgonen och på väg hem. Samtidigt övar soldaterna sina hästar på skolgården.",
+    "reason": "Barnens vardag mitt i en historisk omvälvning ger en spännande scen.",
     "characters": [],
     "places": [
-      "Stora bron",
-      "Normalskolan"
+      "Storbron",
+      "Normen"
     ]
   },
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "e423a313349277273740ce1a7d846271fd554597bdd1c51158c3cf33d36eaafc",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

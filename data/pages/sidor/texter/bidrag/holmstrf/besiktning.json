@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/besiktning.html",
-  "title": "I backspegeln – bilbesiktning av Folke Holmström",
-  "summary": "Folke Holmström minns bilbesiktning på torget i Nykarleby och bakgrunden till fordonsbesiktningen i Finland.",
+  "title": "I backspegeln – bilbesiktning",
+  "summary": "Förr besiktades bilarna i Nykarleby utomhus på torget, medan kön ringlade längs Sollefteågatan. Folke Holmström minns när han i början av 1960-talet besiktade sin VW-bubbla hos den kraftfulle besiktningsmannen G. M. Bergroth, och berättar kort om besiktningens historia i Finland.",
   "topics": [
     "bilbesiktning",
-    "torget",
-    "bilism"
+    "bilar",
+    "fordon",
+    "minnen"
   ],
   "people": [
     {
@@ -17,10 +18,31 @@
     },
     {
       "name": "G. M. Bergroth",
+      "alternateNames": [
+        "Bergroth"
+      ],
+      "roles": [
+        "besiktningsman"
+      ]
+    },
+    {
+      "name": "Toivo Storskrubb",
+      "alternateNames": [],
+      "roles": [
+        "bilmontör"
+      ]
+    },
+    {
+      "name": "Alef Björk",
       "alternateNames": [],
       "roles": [
         "besiktningsman"
       ]
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -28,6 +50,12 @@
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Nykarleby torg, där bilbesiktningen förr hölls utomhus.",
+      "uses": [
+        {
+          "use": "bilbesiktning"
+        }
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -49,31 +77,94 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Normens vedlider",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Besiktning av fordon började i Helsingfors",
+      "title": "Besiktning av VW-bubbla på torget",
       "date": {
-        "year": 1907,
-        "circa": false
+        "year": 1960,
+        "circa": true,
+        "text": "i början av 1960-talet"
       },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Landsomfattande förordning om fordonstrafik",
-      "date": {
-        "year": 1922,
-        "circa": false
-      },
-      "people": [],
-      "places": []
+      "description": "Folke Holmström besiktade sin VW-bubbla på torget i Nykarleby hos besiktningsman G. M. Bergroth, och bilmontör Toivo Storskrubb vände rätt en felvänd lampa.",
+      "people": [
+        "Folke Holmström",
+        "G. M. Bergroth",
+        "Toivo Storskrubb"
+      ],
+      "places": [
+        "Torget"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Bilar köar längs Sollefteågatan till besiktningen på torget, där den storväxte besiktningsmannen Bergroth dundrar med nyländsk dialekt. Folke ska få sin nya VW-bubbla godkänd, men halvljuset fungerar inte, och en bilmontör ur publiken får rädda situationen.",
+    "reason": "Folkvimmel, en respektingivande figur och ett pinsamt litet missöde ger en rolig och vardagsnära scen.",
+    "characters": [
+      "Folke Holmström",
+      "G. M. Bergroth",
+      "Toivo Storskrubb"
+    ],
+    "places": [
+      "Torget",
+      "Sollefteågatan"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "G. M. Bergroth",
+      "place": "Torget",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [
+        "Kyrkogatan",
+        "Nykarleby kyrka",
+        "Normens vedlider"
+      ]
+    }
+  ],
   "contentHash": "9ab872d52a6f2a6a7c50782ea8f1528b4061f0de0e11969825360668b0249994",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

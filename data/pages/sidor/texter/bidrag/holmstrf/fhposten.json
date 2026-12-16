@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/fhposten.htm",
-  "title": "Posten i Nykarleby - en historisk tillbakablick av Folke Holmström",
-  "summary": "Folke Holmström ger en historisk tillbakablick på postväsendet och på posten i Nykarleby, som han som barn bodde bredvid.",
+  "title": "Posten i Nykarleby – en historisk tillbakablick",
+  "summary": "Nykarleby fick Österbottens första postkontor 1642, och verksamheten pågick i 359 år tills kontoret stängde i maj 2001. Folke Holmström växte upp vägg i vägg med posten på Kyrkogatan 6 och minns personalen, postiljonerna och postbussen till Kovjoki station.",
   "topics": [
     "post",
-    "postväsen",
-    "historia"
+    "postkontor",
+    "postbuss",
+    "barndomsminnen"
   ],
   "people": [
     {
@@ -21,40 +22,382 @@
       "roles": [
         "generalguvernör"
       ]
+    },
+    {
+      "name": "Viola Udd",
+      "alternateNames": [],
+      "roles": [
+        "postfunktionär"
+      ]
+    },
+    {
+      "name": "Alfa Strandén",
+      "alternateNames": [],
+      "roles": [
+        "postfunktionär"
+      ]
+    },
+    {
+      "name": "Dagny Mäkelä",
+      "alternateNames": [],
+      "roles": [
+        "postföreståndare"
+      ]
+    },
+    {
+      "name": "Pirkko Salonen",
+      "alternateNames": [
+        "Pirkko Tuorila"
+      ],
+      "roles": [
+        "postfunktionär"
+      ]
+    },
+    {
+      "name": "Rafael Sjöblom",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Arthur Löwing",
+      "alternateNames": [],
+      "roles": [
+        "postiljon"
+      ],
+      "description": "Folke Holmströms gudfar."
+    },
+    {
+      "name": "Nanny Schwela",
+      "alternateNames": [],
+      "roles": [
+        "postföreståndare"
+      ]
+    },
+    {
+      "name": "Karl Ahlström",
+      "alternateNames": [],
+      "roles": [
+        "bussägare"
+      ]
+    },
+    {
+      "name": "Jarl Blomqvist",
+      "alternateNames": [],
+      "roles": [
+        "fiskare"
+      ]
+    },
+    {
+      "name": "Arvo Salonen",
+      "alternateNames": [
+        "Arvo"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Viklund",
+      "alternateNames": [],
+      "roles": [
+        "postiljon"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Postkontoret",
+      "name": "Holmströms lilla byggning",
       "kind": "building",
       "alternateNames": [],
-      "description": "Låg i Holmströms gård längs Kyrkogatan.",
+      "address": "Kyrkogatan 6",
+      "description": "Rymde postkontoret på 1940-talet.",
+      "uses": [
+        {
+          "use": "postkontor"
+        }
+      ],
       "geo": {
-        "lat": 63.52378507413313,
-        "lng": 22.528341672141377,
+        "lat": 63.52252730000001,
+        "lng": 22.5272383,
+        "match": "address",
+        "gazetteerName": "kyrkogatan 6",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
         "match": "name",
-        "gazetteerName": "posten",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kovjoki järnvägsstation",
+      "kind": "building",
+      "alternateNames": [
+        "järnvägsstationen i Kovjoki"
+      ],
+      "geo": {
+        "lat": 63.5240598,
+        "lng": 22.6970429,
+        "match": "name",
+        "gazetteerName": "kovjoki station",
         "gazetteerKind": "building",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bankgatan 7",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 7",
+      "uses": [
+        {
+          "use": "postkontor",
+          "startYear": 1959
+        }
+      ],
+      "geo": {
+        "lat": 63.5224808,
+        "lng": 22.5312825,
+        "match": "address",
+        "gazetteerName": "bankgatan 7",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden 7",
+      "kind": "building",
+      "alternateNames": [
+        "Ämbetshuset"
+      ],
+      "address": "Topeliusesplanaden 7",
+      "uses": [
+        {
+          "use": "postkontor",
+          "endYear": 2001
+        }
+      ],
+      "geo": {
+        "lat": 63.521946,
+        "lng": 22.5308876,
+        "match": "address",
+        "gazetteerName": "topeliusesplanaden 7",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Liljedahls affärshus",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "postkontor"
+        }
+      ],
+      "geo": {
+        "lat": 63.522441186534955,
+        "lng": 22.531521938766957,
+        "match": "name",
+        "gazetteerName": "liljedahls affärshus",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Juthas monumentet",
+      "kind": "landmark",
+      "alternateNames": [
+        "von Döbelns minnesmärke"
+      ]
+    },
+    {
+      "name": "Sollefteågatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52178359999999,
+        "lng": 22.5301266,
+        "match": "name",
+        "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Finlands postväsen grundades",
+      "title": "Finlands postväsen grundas",
       "date": {
         "year": 1638,
-        "circa": false
+        "circa": false,
+        "text": "1638"
       },
+      "description": "Generalguvernör Per Brahe grundade officiellt Finlands postväsen.",
       "people": [
         "Per Brahe"
       ],
       "places": []
+    },
+    {
+      "title": "Österbottens första postkontor",
+      "date": {
+        "year": 1642,
+        "circa": false,
+        "text": "Redan år 1642"
+      },
+      "description": "Nykarleby fick Österbottens första postkontor, ett av de allra första i Finland.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Posten flyttar till Bankgatan 7",
+      "date": {
+        "year": 1959,
+        "circa": false,
+        "text": "År 1959"
+      },
+      "description": "Postkontoret i Nykarleby flyttade från Kyrkogatan 6 till större lokaler på Bankgatan 7.",
+      "people": [],
+      "places": [
+        "Holmströms lilla byggning",
+        "Bankgatan 7"
+      ]
+    },
+    {
+      "title": "Postkontoret stänger",
+      "date": {
+        "year": 2001,
+        "month": 5,
+        "circa": false,
+        "text": "maj 2001"
+      },
+      "description": "Postkontoret på Topeliusesplanaden 7 stängde trots protestlistor, och en 359-årig postepok i Nykarleby tog slut.",
+      "people": [],
+      "places": [
+        "Topeliusesplanaden 7"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Pojken Folke följer med Ahlströms postbuss mot Vexala när bussen går sönder på den dåliga vägen. Han tar sig hem med fiskaren Jarl Blomqvist i båt till Andra sjön och sedan på cykel, sent på kvällen till oroliga föräldrar.",
+    "reason": "En liten äventyrsresa med fordonshaveri, båtfärd och hemkomst passar bra som serieavsnitt.",
+    "characters": [
+      "Folke Holmström",
+      "Jarl Blomqvist",
+      "Karl Ahlström"
+    ],
+    "places": [
+      "Vexala",
+      "Andra sjön"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Folke Holmström",
+      "place": "Holmströms lilla byggning",
+      "relation": "lived"
+    },
+    {
+      "person": "Dagny Mäkelä",
+      "place": "Holmströms lilla byggning",
+      "relation": "worked"
+    },
+    {
+      "person": "Alfa Strandén",
+      "place": "Holmströms lilla byggning",
+      "relation": "worked"
+    },
+    {
+      "person": "Viola Udd",
+      "place": "Holmströms lilla byggning",
+      "relation": "worked"
+    },
+    {
+      "person": "Pirkko Salonen",
+      "place": "Holmströms lilla byggning",
+      "relation": "worked"
+    },
+    {
+      "person": "Jarl Blomqvist",
+      "place": "Vexala",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Holmströms lilla byggning"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Holmströms lilla byggning"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Juthas monumentet"
+      ]
+    }
+  ],
   "contentHash": "ccc567d36f6f495a106862ac565d4bb62ca36831a66a33ffdf19c48a49957667",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

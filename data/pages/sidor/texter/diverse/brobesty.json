@@ -1,13 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/brobesty.htm",
   "title": "Brobestyr för sockenstämman i Nykarleby",
-  "summary": "Utdrag ur protokoll från 1804 om hur mycket sten och stockar Kyrkoby skulle bidra med till bron över älven, och funderingar kring Storbrons byggande.",
+  "summary": "Utdrag ur protokoll från 1804–1829 visar hur Kyrkoby och Nykarleby socken bråkade om sten och stockar till Storbron över älven och sedan reparerade den gång på gång. Lars Pensar kommenterar brons öden, från branden midsommaren 1808 till invigningen 1817 och den stora reparationen 1828.",
   "topics": [
-    "Stora bron",
+    "storbron",
+    "broar",
     "sockenstämma",
-    "brobygge"
+    "1800-talet",
+    "protokoll",
+    "1808–09 års krig"
   ],
   "people": [
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Digitaliserade och kommenterade protokollen."
+    },
     {
       "name": "Mathesius",
       "alternateNames": [],
@@ -17,7 +26,9 @@
     },
     {
       "name": "Erik Thomaeson Ohls",
-      "alternateNames": [],
+      "alternateNames": [
+        "Erik Thoma´son Ohls"
+      ],
       "roles": [
         "ålderman"
       ]
@@ -28,18 +39,65 @@
       "roles": [
         "landsfiskal"
       ]
+    },
+    {
+      "name": "Rijf",
+      "alternateNames": [],
+      "roles": [
+        "byggmästare"
+      ]
+    },
+    {
+      "name": "Kerrman",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ]
+    },
+    {
+      "name": "Calamnius",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Anders Hints",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Från Soklot; skulle köpa spik i Jakobstad 1826."
+    },
+    {
+      "name": "Yrjäs",
+      "alternateNames": [],
+      "roles": [
+        "häradsdomare"
+      ]
+    },
+    {
+      "name": "Josef Werfving",
+      "alternateNames": [],
+      "roles": [
+        "inspektor",
+        "byggmästare"
+      ],
+      "description": "Byggmästare vid Storbrons reparation 1828."
     }
   ],
   "places": [
     {
-      "name": "Stora bron",
+      "name": "Storbron",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Stora bron",
+        "Bro öfver Nykarleby Elf"
+      ],
+      "description": "Bron över Nykarleby älv, 108 alnar lång och 17 alnar bred.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
         "match": "name",
-        "gazetteerName": "stora bron",
+        "gazetteerName": "storbron",
         "gazetteerKind": "landmark",
         "source": "manual"
       }
@@ -58,29 +116,200 @@
       }
     },
     {
+      "name": "Fånghuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Socknens fånghus på stadens mark väster om älven nära bron, med straffpåle; flyttades till Domarbacka.",
+      "uses": [
+        {
+          "use": "fängelse"
+        }
+      ]
+    },
+    {
       "name": "Domarbacka",
-      "kind": "farm",
+      "kind": "landmark",
       "alternateNames": []
+    },
+    {
+      "name": "Tingshuset",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Sockenstugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52121940637777,
+        "lng": 22.52634999385902,
+        "match": "name",
+        "gazetteerName": "sockenstugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Raiibacken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "I Kyrkoby."
+    },
+    {
+      "name": "Soklot",
+      "kind": "village",
+      "alternateNames": [
+        "Socklot"
+      ],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "soklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Vuokoski",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Byamännen i Kyrkoby granskade beräkningarna för brobygget",
+      "title": "Byastämma om brobygget",
       "date": {
         "year": 1804,
         "month": 3,
         "day": 15,
-        "circa": false
+        "circa": false,
+        "text": "År 1804, Martii den 15"
       },
+      "description": "Den 15 mars 1804 granskade Kyrkobys byamän beräkningarna av sten och stockar till bron över Nykarleby älv och fann sin andel alldeles för stor.",
+      "people": [
+        "Mathesius",
+        "Erik Thomaeson Ohls",
+        "Kjöpingson",
+        "Rijf"
+      ],
+      "places": [
+        "Kyrkoby",
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Bron brinner",
+      "date": {
+        "year": 1808,
+        "circa": false,
+        "text": "midsommar 1808"
+      },
+      "description": "Midsommaren 1808 brann en tredjedel av bron över Nykarleby älv.",
       "people": [],
       "places": [
-        "Kyrkoby"
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Bron invigs",
+      "date": {
+        "year": 1817,
+        "circa": false
+      },
+      "description": "År 1817 invigdes Storbron i Nykarleby med stora festligheter.",
+      "people": [],
+      "places": [
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Fånghuset ska flyttas",
+      "date": {
+        "year": 1824,
+        "month": 8,
+        "day": 10,
+        "circa": false,
+        "text": "10 aug. 1824"
+      },
+      "description": "Den 10 augusti 1824 krävde borgmästare Calamnius att socknens fånghus och straffpåle intill Storbron skulle flyttas bort.",
+      "people": [
+        "Calamnius"
+      ],
+      "places": [
+        "Fånghuset",
+        "Domarbacka"
+      ]
+    },
+    {
+      "title": "Storbron repareras",
+      "date": {
+        "year": 1828,
+        "month": 2,
+        "day": 5,
+        "circa": false,
+        "text": "Arbetet börjar 5 febr."
+      },
+      "description": "Den 5 februari 1828 började reparationen av Storbron under byggmästare Josef Werfving med 20 man om dagen från socknen.",
+      "people": [
+        "Josef Werfving",
+        "Calamnius"
+      ],
+      "places": [
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Brofästena stenläggs",
+      "date": {
+        "year": 1828,
+        "month": 5,
+        "day": 28,
+        "circa": false,
+        "text": "28 dennes, som är 4 dag pingst"
+      },
+      "description": "Den 28 maj 1828 började stenläggningen av vägen vid Storbrons båda ändar.",
+      "people": [],
+      "places": [
+        "Storbron"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Josef Werfving",
+      "place": "Storbron",
+      "relation": "worked",
+      "startYear": 1828,
+      "endYear": 1828
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "7e8f27780610641079b2800502a40724b8a991ee2e51e4e6f3c988f029a6a37d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

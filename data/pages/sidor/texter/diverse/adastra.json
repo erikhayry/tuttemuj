@@ -1,25 +1,31 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/adastra.htm",
   "title": "Finlands högsta väggmålning Per aspera ad astra",
-  "summary": "Beskrivning av Finlands högsta väggmålning, Per aspera ad astra, i hisstrumman i vattentornet, och konstnärernas egna tankar om verket.",
+  "summary": "Väggmålningen Per aspera ad astra i hisstrumman i Nykarlebys vattentorn är 46 meter hög och målades 1996 av konstskoleeleverna Peter Damlin och Ann-Christine Krooks. Den skildrar vattnets kretslopp från havets botten till stjärnorna.",
   "topics": [
-    "Per aspera ad astra",
+    "konst",
+    "väggmålning",
     "vattentornet",
-    "konst"
+    "konstskolan",
+    "1996"
   ],
   "people": [
     {
       "name": "Peter Damlin",
       "alternateNames": [],
       "roles": [
-        "konstnär"
+        "konstnär",
+        "studerande"
       ]
     },
     {
       "name": "Ann-Christine Krooks",
-      "alternateNames": [],
+      "alternateNames": [
+        "Ann Christine Krooks"
+      ],
       "roles": [
-        "konstnär"
+        "konstnär",
+        "studerande"
       ]
     },
     {
@@ -32,35 +38,76 @@
   ],
   "places": [
     {
-      "name": "Nykarleby vattentorn",
+      "name": "Vattentornet",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby stads vattentorn"
+      ],
+      "uses": [
+        {
+          "use": "vattentorn"
+        }
+      ],
       "geo": {
-        "lat": 63.52427410771508,
-        "lng": 22.537208828429847,
+        "lat": 63.524336,
+        "lng": 22.5377093,
         "match": "name",
-        "gazetteerName": "nykarleby vattentorn",
+        "gazetteerName": "vattentornet",
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Konstskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby konstskola"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Målningen Per aspera ad astra utfördes i vattentornets hisstrumma",
+      "title": "Väggmålningen Per aspera ad astra",
       "date": {
         "year": 1996,
         "circa": false
       },
-      "people": [],
+      "description": "År 1996 målade Peter Damlin och Ann-Christine Krooks från konstskolan den 46 meter höga väggmålningen Per aspera ad astra i vattentornets hisstrumma.",
+      "people": [
+        "Peter Damlin",
+        "Ann-Christine Krooks"
+      ],
       "places": [
-        "Nykarleby vattentorn"
+        "Vattentornet"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Peter Damlin",
+      "place": "Vattentornet",
+      "relation": "worked",
+      "startYear": 1996,
+      "endYear": 1996
+    },
+    {
+      "person": "Ann-Christine Krooks",
+      "place": "Vattentornet",
+      "relation": "worked",
+      "startYear": 1996,
+      "endYear": 1996
+    }
+  ],
+  "images": [],
   "contentHash": "9df4ddcca956dea45d39a6b3f631c136cd278f114e50cfb020bef91d8aed0d0c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

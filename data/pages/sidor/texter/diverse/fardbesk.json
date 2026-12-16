@@ -1,34 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/fardbesk.htm",
-  "title": "Färdbeskrivning Nykarleby-Helsingfors",
-  "summary": "Zacharias Topelius färdbeskrivning för en småkusin från Nykarleby till Helsingfors med gästgivargårdar, hållens längd och kostnad.",
+  "title": "Färdbeskrivning Nykarleby–Helsingfors",
+  "summary": "Zacharias Topelius skrev en färdbeskrivning åt sin småkusin Louise Kerrman-Granholm inför hennes första resa från Nykarleby till Helsingfors. Den räknar upp gästgivargårdar, avstånd, kyrkor och backar längs kärrvägen till Tavastehus och därifrån järnvägen, och vad skjutsen kostade.",
   "topics": [
-    "Topelius",
-    "färdväg",
-    "gästgivargårdar"
+    "resor",
+    "gästgiverier",
+    "topelius",
+    "vägar",
+    "järnväg"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "ZT"
+      ],
+      "roles": [
+        "författare"
+      ]
     },
     {
       "name": "Louise Kerrman-Granholm",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Topelius småkusin."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Digitaliserade och kommenterade färdbeskrivningen."
     }
   ],
   "places": [
     {
       "name": "Juthas",
-      "kind": "village",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Första gästgivargården på vägen söderut, 3,5 verst från Nykarleby.",
+      "uses": [
+        {
+          "use": "gästgivargård"
+        }
+      ],
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -37,12 +51,40 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Tavastehus",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Helsingfors",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Järnvägen Helsingfors–Tavastehus öppnas",
+      "date": {
+        "year": 1862,
+        "circa": false,
+        "text": "från år 1861 (1862 öppnad för trafik)"
+      },
+      "description": "Järnvägen mellan Helsingfors och Tavastehus, byggd 1861, öppnades för trafik 1862 och gjorde resan från Nykarleby till Helsingfors snabbare.",
+      "people": [],
+      "places": [
+        "Tavastehus",
+        "Helsingfors"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "c0be9adfeae7eda3a42a701077d360a232723cfcc4fb8af8130e80922e9159b3",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:43:17.891Z"
 }

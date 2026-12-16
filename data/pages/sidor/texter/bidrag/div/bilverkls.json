@@ -1,19 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/bilverkls.html",
   "title": "Bildverk över Nykarleby på gång",
-  "summary": "Fotografen Leif Sjöholm presenterar planerna på en bildbok om Nykarleby med skärgård, älv, natur och jungfrudanser, utgiven hösten 2009.",
+  "summary": "Fotografen Leif Sjöholm berättade 2009 om sitt planerade bildverk över Nykarleby, från Hällgrunds klippor till Råmossen och Storsands sandstrand. Han visar jungfrudansen på Lotan och jämför Spolanders bild av Nybroforsen från för hundra år sedan med dagens vy; boken kom ut i oktober 2009.",
   "topics": [
     "fotografi",
+    "bildverk",
+    "natur",
     "skärgård",
-    "jungfrudanser",
-    "bok"
+    "jungfrudans"
   ],
   "people": [
     {
       "name": "Leif Sjöholm",
       "alternateNames": [],
       "roles": [
-        "fotograf"
+        "fotograf",
+        "författare"
       ]
     },
     {
@@ -40,25 +42,40 @@
     },
     {
       "name": "Jöussan",
-      "kind": "landmark",
+      "kind": "island",
       "alternateNames": []
     },
     {
       "name": "Råmossen",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": []
     },
     {
       "name": "Storsand",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Över två kilometer lång sandstrand."
+      "description": "Drygt två kilometer lång sandstrand i Monäs."
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     },
     {
       "name": "Lotan",
       "kind": "island",
       "alternateNames": [],
-      "description": "Här finns en jungfrudans."
+      "description": "Utanför Storsand i Monäs; här finns en jungfrudans."
     },
     {
       "name": "Monäs",
@@ -81,13 +98,14 @@
   ],
   "events": [
     {
-      "title": "Leif Sjöholms bok om Nykarleby utkom",
+      "title": "Bildverket kommer ut",
       "date": {
         "year": 2009,
         "month": 10,
         "circa": false,
-        "text": "oktober 2009"
+        "text": "Boken kom ut i oktober 2009"
       },
+      "description": "Leif Sjöholms fotografiska bildverk över Nykarleby gavs ut.",
       "people": [
         "Leif Sjöholm"
       ],
@@ -95,8 +113,30 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lotan"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nybroforsen"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Nybroforsen"
+      ]
+    }
+  ],
   "contentHash": "e1860d57da6b7b05fc0ee5e56721a2b940769251829add5b8d8ae03904eea087",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

@@ -1,12 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/wohllebe.html",
-  "title": "Blinda spelman av Zacharias Topelius (1887)",
-  "summary": "Topelius berättelse om den blinde klarinettisten Wohllebe, som fick omvårdnad på en blindanstalt i Dresden, skänkte sina sparpengar vidare och tålmodigt trodde på ljuset i himlen.",
+  "title": "Blinda spelman av Zacharias Topelius i Nya Trollsländan",
+  "summary": "Topelius minns den blinde tyske klarinettisten Wohllebe, som bodde i Helsingfors och en midsommarnatt spelade på en bro över forsen i Nykarleby. Berättelsen handlar också om hur blinda barn i Dresden bara kände till Helsingfors som staden där Wohllebe bodde.",
   "topics": [
-    "Topelius",
-    "berättelse",
-    "blindhet",
-    "barntidning"
+    "musik",
+    "blinda",
+    "topelius",
+    "midsommar",
+    "forsen",
+    "brunnsholmarna"
   ],
   "people": [
     {
@@ -16,22 +18,156 @@
         "blinda spelman"
       ],
       "roles": [
-        "klarinettist"
-      ]
+        "klarinettist",
+        "musiker"
+      ],
+      "description": "Blind tysk spelman som bosatte sig i Helsingfors."
     },
     {
       "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Z. T."
+      ],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Minchen",
       "alternateNames": [],
       "roles": [
-        "berättare"
-      ]
+        "elev"
+      ],
+      "description": "Blind flicka på elva år vid blindanstalten i Dresden."
+    },
+    {
+      "name": "Carl-Johan Eriksson",
+      "alternateNames": [],
+      "roles": []
     }
   ],
-  "places": [],
-  "events": [],
-  "comicCandidate": null,
+  "places": [
+    {
+      "name": "Helsingfors",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Blindanstalten i Dresden",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "blindskola"
+        }
+      ]
+    },
+    {
+      "name": "Senatstorget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "I Helsingfors."
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [
+        "holme i forsen"
+      ],
+      "description": "Holme i forsen i Nykarleby där Wohllebe spelade efter en midsommarkonsert.",
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Forsen",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Nykarleby forsen"
+      ]
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": "Wohllebe besöker Brunnsholmarna",
+      "date": {
+        "year": 1852,
+        "circa": false,
+        "text": "Åtminstone 1852 besökte Wohllebe Brunnsholmarna"
+      },
+      "description": "Den blinde spelmannen Wohllebe besökte Brunnsholmarna i Nykarleby.",
+      "people": [
+        "Wohllebe"
+      ],
+      "places": [
+        "Brunnsholmarna"
+      ]
+    },
+    {
+      "title": "Berättelsen publiceras",
+      "date": {
+        "year": 1886,
+        "circa": false,
+        "text": "Nya Trollsländan N:o 1 1886"
+      },
+      "description": "Zacharias Topelius berättelse om den blinde spelmannen Wohllebe trycktes i Nya Trollsländan.",
+      "people": [
+        "Zacharias Topelius",
+        "Wohllebe"
+      ],
+      "places": []
+    }
+  ],
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "En midsommarnatt i Nykarleby leds den blinde klarinettisten Wohllebe ut på en smal bro över forsen och börjar härma forsens sång. Åren senare får Topelius höra en blind flicka i Dresden säga att i Helsingfors bor Wohllebe.",
+    "reason": "Berättelsen har starka scener, dialog och en rörande slutpoäng om ljus och musik.",
+    "characters": [
+      "Wohllebe",
+      "Zacharias Topelius",
+      "Minchen"
+    ],
+    "places": [
+      "Brunnsholmarna",
+      "Forsen",
+      "Helsingfors",
+      "Blindanstalten i Dresden"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Wohllebe",
+      "place": "Helsingfors",
+      "relation": "lived"
+    },
+    {
+      "person": "Wohllebe",
+      "place": "Blindanstalten i Dresden",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "43fdd40edf48900a895c6547a10583f74e8cdb4b0dd01dfee9b4ebcd54423db3",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

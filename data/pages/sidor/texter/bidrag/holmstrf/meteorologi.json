@@ -1,18 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/meteorologi.html",
-  "title": "Skyddskårens meteorologiska instrument av Folke Holmström",
-  "summary": "Folke Holmström visar meteorologiska instrument som Nykarleby skyddskår använde under fortsättningskriget, med vindmätning på torget 1942.",
+  "title": "Skyddskårens meteorologiska instrument",
+  "summary": "Nykarleby skyddskår gjorde väderobservationer i staden under fortsättningskriget, bland annat vindmätning med ballong på torget 1942. Folke Holmström hade instrumenten hemma och skänkte dem 2009 till Krigsveteranmuseet i Vasa.",
   "topics": [
     "skyddskåren",
-    "väderobservationer",
-    "krigstiden"
+    "meteorologi",
+    "fortsättningskriget",
+    "instrument"
   ],
   "people": [
     {
       "name": "Folke Holmström",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "skribent",
+        "donator"
       ]
     },
     {
@@ -25,9 +27,17 @@
     {
       "name": "Peter Gullback",
       "alternateNames": [],
-      "roles": [
-        "kolorerade"
-      ]
+      "roles": []
+    },
+    {
+      "name": "Gustav Geust",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "P-E Fant",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -58,22 +68,90 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby samskola"
+      ],
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Vindmätning med ballong på torget",
+      "title": "Vindmätning på torget",
       "date": {
         "year": 1942,
-        "circa": false
+        "circa": false,
+        "text": "1942"
       },
+      "description": "Nykarleby skyddskår mätte vinden med ballong på torget vid Södra Torggatan.",
+      "people": [
+        "Erik Åhman"
+      ],
+      "places": [
+        "Torget",
+        "Södra Torggatan"
+      ]
+    },
+    {
+      "title": "Väderobservation",
+      "date": {
+        "year": 1942,
+        "month": 1,
+        "day": 4,
+        "circa": false,
+        "text": "den 4 januari 1942 klockan 7 och 9"
+      },
+      "description": "Skyddskåren i Nykarleby noterade väderobservationer klockan 7 och 9.",
       "people": [],
+      "places": []
+    },
+    {
+      "title": "Instrumenten doneras",
+      "date": {
+        "year": 2009,
+        "circa": false,
+        "text": "2009 donerade jag dem"
+      },
+      "description": "Folke Holmström skänkte skyddskårens meteorologiska instrument till Krigsveteranmuseet i Vasa.",
+      "people": [
+        "Folke Holmström",
+        "Gustav Geust",
+        "P-E Fant"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Erik Åhman",
+      "place": "Samskolan",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "Södra Torggatan"
+      ],
+      "year": 1942
+    }
+  ],
   "contentHash": "d91233840b7725c93f5d52227832af3756a3291fc573cd18f1082eb69bd6800f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

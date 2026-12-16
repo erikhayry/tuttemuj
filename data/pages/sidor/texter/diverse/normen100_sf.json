@@ -1,32 +1,59 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/normen100_sf.html",
   "title": "Festtal vid Normens 100-årsjubileum av Steven Frostdahl",
-  "summary": "Festtal vid Normalskolans 100-årsjubileum 2008 som följer pojken Otto på väg till sin första skoldag i det nybyggda skolhuset vid torget.",
+  "summary": "Steven Frostdahls festtal 17.4.2008 när Normen fyllde 100 år. Det börjar med den påhittade pojken Otto som går till första skoldagen i den nya stenskolan vid torget 30 januari 1908 och blandar sedan skolans uppgift med egna minnen från 1980-talet.",
   "topics": [
-    "Normalskolan",
     "skola",
-    "1900-talet"
+    "normen",
+    "jubileum",
+    "minnen"
   ],
   "people": [
     {
       "name": "Steven Frostdahl",
       "alternateNames": [],
       "roles": [
-        "talare"
+        "lärare"
+      ],
+      "description": "Tidigare elev vid Normen."
+    },
+    {
+      "name": "Karl Alexander Björklund",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ],
+      "description": "Normens första ordinarie lärare."
+    },
+    {
+      "name": "Wichmann",
+      "alternateNames": [],
+      "roles": [
+        "prodirektor"
       ]
     },
     {
-      "name": "Otto",
+      "name": "Oskar",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "vaktmästare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Normalskolan",
+      "name": "Normen",
       "kind": "building",
       "alternateNames": [
-        "Normen"
+        "Normalskolan",
+        "Normens skola"
+      ],
+      "description": "Stor stenbyggnad invid torget.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1908
+        }
       ],
       "geo": {
         "lat": 63.52274980000001,
@@ -35,6 +62,34 @@
         "gazetteerName": "normen",
         "gazetteerKind": "building",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [
+        "seminariebyggnaden"
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     },
     {
@@ -51,57 +106,119 @@
       }
     },
     {
-      "name": "Stora bron",
+      "name": "Storbron",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "stora bron"
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
         "match": "name",
-        "gazetteerName": "stora bron",
+        "gazetteerName": "storbron",
         "gazetteerKind": "landmark",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Sollefteågatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52178359999999,
+        "lng": 22.5301266,
+        "match": "name",
+        "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Normalskolans 100-årsjubileum firas",
-      "date": {
-        "year": 2008,
-        "month": 4,
-        "day": 17,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Första skoldagen i det nya skolhuset",
+      "title": "Första skoldagen i Normen",
       "date": {
         "year": 1908,
         "month": 1,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "den 30:e januari 1908"
       },
-      "people": [],
-      "places": []
+      "description": "Barnen flyttade från seminariebyggnaden på andra sidan ån till det nybyggda stenskolhuset Normen vid torget.",
+      "people": [
+        "Karl Alexander Björklund"
+      ],
+      "places": [
+        "Normen",
+        "Nykarleby seminarium",
+        "Torget"
+      ]
+    },
+    {
+      "title": "Festtal vid Normens jubileum",
+      "date": {
+        "year": 2008,
+        "month": 4,
+        "day": 17,
+        "circa": false,
+        "text": "17.4.2008"
+      },
+      "description": "Steven Frostdahl höll festtal vid Normens 100-årsjubileum.",
+      "people": [
+        "Steven Frostdahl"
+      ],
+      "places": [
+        "Normen"
+      ]
+    },
+    {
+      "title": "Kalla vintern",
+      "date": {
+        "year": 1985,
+        "circa": false,
+        "text": "Vintern 1985"
+      },
+      "description": "Vintern 1985 var så kall att eleverna värmde sig i telefonkiosken på torget tills vaktmästaren öppnade Normens dörrar.",
+      "people": [
+        "Steven Frostdahl",
+        "Oskar"
+      ],
+      "places": [
+        "Normen",
+        "Torget"
+      ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "En liten pojke går i vintermorgonen till sin första skoldag i det nybyggda skolhuset vid torget.",
-    "reason": "Stämningsfull barnperspektiv-scen i en stad i förändring.",
+    "potential": "high",
+    "pitch": "En snöig januarimorgon 1908 smyger lille Otto i vadmalsrock förbi stora hästar på bron för att gå sin första dag i den nya stenskolan vid torget. Hundra år senare åker en annan Otto i familjens Volvo till samma skola.",
+    "reason": "Två parallella skolmorgnar med hundra års mellanrum ger en tydlig och rörande ram.",
     "characters": [
-      "Otto"
+      "Karl Alexander Björklund"
     ],
     "places": [
-      "Normalskolan",
-      "Stora bron"
+      "Normen",
+      "Storbron",
+      "Torget"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Karl Alexander Björklund",
+      "place": "Normen",
+      "relation": "worked",
+      "startYear": 1908
+    },
+    {
+      "person": "Oskar",
+      "place": "Normen",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "09adcd44987fda914f7b8e89eb29b0d399ece0647ae1826f2c2d1583f6298b90",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

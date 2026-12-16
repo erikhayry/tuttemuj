@@ -1,14 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/barnarov_so.html",
   "title": "Bortrövade under Stora ofreden",
-  "summary": "Förteckning över barn och annat folk från Nykarleby med omnejd som ryssarna bortförde under Stora ofreden, med antal per by och namn, kopplad till nutida bortrövanden i Ukraina.",
+  "summary": "En förteckning daterad den 11 november 1721 över 301 barn och vuxna som ryssarna förde bort från Nykarleby stad och socken under Stora ofreden. Listan, upprättad av Petrus Uhlberg, är ordnad efter by, från staden och Jeppo till Munsala, Vexala och Härmä kapell.",
   "topics": [
-    "Stora ofreden",
-    "bortrövade",
-    "släktforskning"
+    "stora ofreden",
+    "bortförda",
+    "1700-talet",
+    "krig",
+    "register"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Petrus Uhlberg",
+      "alternateNames": [],
+      "roles": [
+        "präst"
+      ],
+      "description": "Upprättade förteckningen 1721."
+    },
+    {
+      "name": "Joakim Förars",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev av arkivmaterialet i Sveriges Riksarkiv."
+    }
+  ],
   "places": [
+    {
+      "name": "Nykarleby stad",
+      "kind": "district",
+      "alternateNames": [
+        "Ny Carleby Stadh"
+      ],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
     {
       "name": "Jeppo",
       "kind": "village",
@@ -20,6 +52,88 @@
         "lng": 22.6471336,
         "match": "name",
         "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Ytterjeppo",
+      "kind": "village",
+      "alternateNames": [
+        "Ytter Jepå by"
+      ],
+      "geo": {
+        "lat": 63.44318990000001,
+        "lng": 22.5643332,
+        "match": "name",
+        "gazetteerName": "ytterjeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kyrkoby",
+      "kind": "village",
+      "alternateNames": [
+        "Kyrckbyn"
+      ],
+      "geo": {
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "name",
+        "gazetteerName": "kyrkoby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Harjuxela",
+      "kind": "village",
+      "alternateNames": [
+        "Harjuxela By"
+      ],
+      "geo": {
+        "lat": 63.36075220000001,
+        "lng": 22.4772403,
+        "match": "name",
+        "gazetteerName": "harjux",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [
+        "Såcklåt by"
+      ],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Karby",
+      "kind": "village",
+      "alternateNames": [
+        "Caar by"
+      ]
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [
+        "Kåfjåki by"
+      ],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
@@ -82,19 +196,44 @@
       "alternateNames": [
         "Cant Lax By"
       ]
-    },
+    }
+  ],
+  "events": [
     {
-      "name": "Härmä",
-      "kind": "village",
-      "alternateNames": [
-        "Härmä Capell"
+      "title": "Förteckning över bortrövade",
+      "date": {
+        "year": 1721,
+        "month": 11,
+        "day": 11,
+        "circa": false,
+        "text": "Ny Carle by d 11 Novemb: 1721"
+      },
+      "description": "Den 11 november 1721 upprättade Petrus Uhlberg en förteckning över 301 personer från Nykarleby stad och socken som ryssarna fört bort under Stora ofreden.",
+      "people": [
+        "Petrus Uhlberg"
+      ],
+      "places": [
+        "Nykarleby stad",
+        "Jeppo",
+        "Ytterjeppo",
+        "Kyrkoby",
+        "Socklot",
+        "Karby",
+        "Kovjoki",
+        "Munsala",
+        "Vexala",
+        "Hirvlax",
+        "Monå",
+        "Kantlax"
       ]
     }
   ],
-  "events": [],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [],
+  "images": [],
   "contentHash": "a4471a17a9cf52e37a88c4cd51d4026a2efe28f31f117915e42cb62ba3e19596",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

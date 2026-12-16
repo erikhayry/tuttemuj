@@ -1,26 +1,44 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/luftskyd.htm",
   "title": "Luftskyddschefen",
-  "summary": "Luftskyddschefens skrivelse 1944 med förslag på kustbevakning vid Nykarleby skärgård, med vilka fiskare och poster som kunde rapportera.",
+  "summary": "Luftskyddschefen Hans F. v. Schantz förslag 27.6.1944 om hur kusten vid Nykarleby skulle bevakas. Lotsar och fiskare på Hällgrund, Furuskärshällan, Kubban och Grisselören skulle hålla utkik och rapportera via telefon.",
   "topics": [
+    "fortsättningskriget",
     "luftskydd",
     "kustbevakning",
-    "1944"
+    "skärgården"
   ],
   "people": [
+    {
+      "name": "Hans F. v. Schantz",
+      "alternateNames": [
+        "Hans F.v.Schantz",
+        "Hans v Schantz"
+      ],
+      "roles": [
+        "luftskyddschef"
+      ]
+    },
     {
       "name": "V. Willman",
       "alternateNames": [],
       "roles": [
         "fiskare"
-      ]
+      ],
+      "description": "Fiskare på Furuskärshällan."
     },
     {
       "name": "Olof Mårtens",
       "alternateNames": [],
       "roles": [
         "fiskare"
-      ]
+      ],
+      "description": "Fiskare på Kubban."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -55,14 +73,8 @@
     {
       "name": "Furuskärshällan",
       "kind": "island",
-      "alternateNames": []
-    },
-    {
-      "name": "Frösön",
-      "kind": "island",
-      "alternateNames": [
-        "Frösö"
-      ]
+      "alternateNames": [],
+      "description": "Vid Torsös västra strand mot Frösö."
     },
     {
       "name": "Torsö",
@@ -70,13 +82,19 @@
       "alternateNames": []
     },
     {
-      "name": "Kubban",
+      "name": "Frösö",
       "kind": "island",
       "alternateNames": []
     },
     {
+      "name": "Kubban",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Nordost om Frösö."
+    },
+    {
       "name": "Åminne",
-      "kind": "district",
+      "kind": "other",
       "alternateNames": [],
       "geo": {
         "lat": 63.55428336823829,
@@ -91,6 +109,7 @@
       "name": "Grisselören",
       "kind": "island",
       "alternateNames": [],
+      "description": "I Socklot.",
       "geo": {
         "lat": 63.61204689999999,
         "lng": 22.4921221,
@@ -101,8 +120,13 @@
       }
     },
     {
+      "name": "Sandören",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
       "name": "Bonäs",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
         "lat": 63.42140101603979,
@@ -114,9 +138,11 @@
       }
     },
     {
-      "name": "Andra sjön",
+      "name": "Andrasjön",
       "kind": "waterbody",
-      "alternateNames": [],
+      "alternateNames": [
+        "Andra sjön"
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -125,29 +151,38 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Sandören",
-      "kind": "island",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Skrivelse om kustbevakning",
+      "title": "Förslag om kustbevakning",
       "date": {
         "year": 1944,
         "month": 6,
         "day": 27,
-        "circa": false
+        "circa": false,
+        "text": "27.6.44"
       },
-      "people": [],
-      "places": []
+      "description": "Luftskyddschefen Hans F. v. Schantz föreslog att lotsar och fiskare i Nykarlebys skärgård skulle bevaka farlederna och rapportera via telefon.",
+      "people": [
+        "Hans F. v. Schantz",
+        "V. Willman",
+        "Olof Mårtens"
+      ],
+      "places": [
+        "Soklothällan",
+        "Furuskärshällan",
+        "Kubban",
+        "Grisselören"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "e2d3ecd5a580f09a67abd08b5bad3574e8e8cef66aabf31cb4b9d92fd2a8879a",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

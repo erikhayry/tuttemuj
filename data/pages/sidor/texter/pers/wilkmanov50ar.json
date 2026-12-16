@@ -1,12 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/wilkmanov50ar.html",
-  "title": "Oskar Wilkman 50 år (1937)",
-  "summary": "Hyllningsartikel till apotekaren och stadsdirektören Oskar Wilkman på 50-årsdagen, med hans affärsföretag, kommunala uppdrag och rollen vid avväpningen av de ryska trupperna i Nykarleby.",
+  "title": "Oskar Wilkman 50 år – Österbottniska Posten 1937",
+  "summary": "Apotekaren och stadsdirektören Oskar Wilkman fyllde 50 år 1937, och tidningen hyllar hans insatser i Nykarleby. Den nämner hans apotek sedan 1917, stuveribolagen och den blodlösa avväpningen av de ryska trupperna i staden 1918, varefter han blev chef för fånglägret.",
   "topics": [
-    "stadsförvaltning",
+    "biografi",
     "apotek",
+    "stadsdirektör",
     "skyddskår",
-    "1910-talet"
+    "frihetskriget",
+    "stuveri"
   ],
   "people": [
     {
@@ -18,16 +20,38 @@
       "roles": [
         "apotekare",
         "stadsdirektör",
-        "skyddskårschef"
+        "verkställande direktör",
+        "skyddskårschef",
+        "fånglägerchef"
       ]
     }
   ],
   "places": [
     {
-      "name": "stamapoteket",
+      "name": "Lovisa",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "I:sta apoteket i Kotka",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ]
+    },
+    {
+      "name": "Apoteket i Nykarleby",
       "kind": "building",
       "alternateNames": [
         "apoteket"
+      ],
+      "uses": [
+        {
+          "use": "apotek"
+        }
       ],
       "geo": {
         "lat": 63.5241233,
@@ -39,59 +63,144 @@
       }
     },
     {
-      "name": "Nykarleby Stevedoring Ab",
-      "kind": "other",
-      "alternateNames": []
+      "name": "Nykarleby samskola",
+      "kind": "building",
+      "alternateNames": [
+        "samskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5236294,
+        "lng": 22.5307873,
+        "match": "name",
+        "gazetteerName": "nykarleby samskola",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
-      "name": "fånglägret för avväpnade ryska trupper",
+      "name": "Fånglägret i Nykarleby",
       "kind": "other",
       "alternateNames": [],
-      "description": "Nykarleby var förläggningsort; Wilkman var första chef."
+      "description": "Läger för de avväpnade ryska trupperna.",
+      "uses": [
+        {
+          "use": "fångläger"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Jakobstad",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Wilkman chef för Nykarleby skyddskår",
+      "title": "Oskar Wilkman får apoteket",
       "date": {
         "year": 1917,
         "circa": false,
-        "text": "1917—19"
+        "text": "Sedan 1917"
       },
+      "description": "Oskar Wilkman tog över apoteket i Nykarleby.",
       "people": [
         "Oskar Wilkman"
       ],
-      "places": []
+      "places": [
+        "Apoteket i Nykarleby"
+      ]
     },
     {
-      "title": "Ryska trupper avväpnades i Nykarleby utan blodsutgjutelse",
+      "title": "Avväpningen av de ryska trupperna",
       "date": {
-        "year": 1918,
-        "circa": true,
-        "text": "i samband med skyddskårens tid"
+        "year": 1917,
+        "endYear": 1919,
+        "circa": false,
+        "text": "Åren 1917—19"
       },
+      "description": "Som chef för Nykarleby skyddskår var Oskar Wilkman med och planerade avväpningen av de ryska trupperna i staden, som lyckades utan blodsutgjutelse; han blev sedan förste chef för fånglägret för de avväpnade.",
       "people": [
         "Oskar Wilkman"
       ],
-      "places": []
+      "places": [
+        "Nykarleby",
+        "Fånglägret i Nykarleby"
+      ]
     },
     {
-      "title": "Wilkman grundade Nykarleby Stevedoring Ab",
+      "title": "Stuveribolag grundas",
       "date": {
         "year": 1920,
-        "circa": false
+        "circa": false,
+        "text": "år 1920"
       },
+      "description": "Oskar Wilkman grundade Nykarleby Stevedoring Ab och Jakobstads Stevedoring.",
       "people": [
         "Oskar Wilkman"
       ],
-      "places": []
+      "places": [
+        "Nykarleby",
+        "Jakobstad"
+      ]
     },
     {
-      "title": "Wilkman utsågs till stadsdirektör",
+      "title": "Wilkman & Lenander grundas",
+      "date": {
+        "year": 1924,
+        "circa": false,
+        "text": "År 1924"
+      },
+      "description": "Oskar Wilkman grundade skeppsmäkleri- och speditionsfirman Ab Wilkman & Lenander i Jakobstad.",
+      "people": [
+        "Oskar Wilkman"
+      ],
+      "places": [
+        "Jakobstad"
+      ]
+    },
+    {
+      "title": "Stadsdirektör",
       "date": {
         "year": 1931,
-        "circa": false
+        "circa": false,
+        "text": "sistnämnda år utsågs han till stadsdirektör"
       },
+      "description": "Efter stadsfullmäktige sedan 1919 utsågs Oskar Wilkman till stadsdirektör i Nykarleby.",
+      "people": [
+        "Oskar Wilkman"
+      ],
+      "places": [
+        "Nykarleby"
+      ]
+    },
+    {
+      "title": "Oskar Wilkman 50 år",
+      "date": {
+        "year": 1937,
+        "month": 9,
+        "day": 17,
+        "circa": false,
+        "text": "i dag den 17 sept."
+      },
+      "description": "Apotekaren och stadsdirektören Oskar Wilkman fyllde 50 år.",
       "people": [
         "Oskar Wilkman"
       ],
@@ -100,17 +209,39 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Skyddskårens män planerar att avväpna de ryska trupperna i staden och genomför det utan att ett skott avlossas; därefter förvandlas Nykarleby till fångläger för de avväpnade soldaterna, med apotekaren Wilkman som första chef.",
-    "reason": "Spännande vändpunkt med planering, risk och ovanlig utgång, men sidan ger bara några rader.",
+    "pitch": "Vintern 1918 planerar stadens apotekare, chef för skyddskåren, i hemlighet hur de ryska trupperna i Nykarleby ska avväpnas – och lyckas utan att ett skott avlossas. Sedan får han själv ansvaret för fånglägret.",
+    "reason": "En lugn apotekare i en spänd krigssituation ger en stark vändpunkt och ett oväntat slut.",
     "characters": [
       "Oskar Wilkman"
     ],
     "places": [
-      "fånglägret för avväpnade ryska trupper"
+      "Nykarleby",
+      "Fånglägret i Nykarleby"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Oskar Wilkman",
+      "place": "I:sta apoteket i Kotka",
+      "relation": "worked",
+      "startYear": 1904
+    },
+    {
+      "person": "Oskar Wilkman",
+      "place": "Apoteket i Nykarleby",
+      "relation": "ran",
+      "startYear": 1917
+    },
+    {
+      "person": "Oskar Wilkman",
+      "place": "Fånglägret i Nykarleby",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "5e41f5819ae6aaca331738f8077b6f61566e6aa9f218ae27d283b4298d5c96fa",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

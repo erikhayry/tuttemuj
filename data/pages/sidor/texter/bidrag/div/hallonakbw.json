@@ -1,20 +1,162 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/hallonakbw.html",
   "title": "Socklothällans båk 200 år av Bjarne Wikström",
-  "summary": "Bjarne Wikströms föredrag om farlederna i Nykarleby skärgård och om Socklothällans båk, som byggdes 1824, samt om de andra båkarna i området.",
+  "summary": "Bjarne Wikström berättar historien om båken på Socklothällan, byggd 1824 och en av Bottenvikens högsta, kallad ”kärringen” efter Werfvingas Stin. Han återger dramatiska händelser vid båken, som Krimkrigets engelska fartyg, tre fiskares drunkning 1854 och den sista lotsningen 1954.",
   "topics": [
     "båk",
-    "sjöfart",
+    "sjömärken",
+    "lotsar",
+    "krimkriget",
     "skärgård",
-    "farleder"
+    "socklot"
   ],
   "people": [
     {
       "name": "Bjarne Wikström",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "skribent",
+        "fotograf"
       ]
+    },
+    {
+      "name": "Thomas Wikström",
+      "alternateNames": [],
+      "roles": [
+        "modellbyggare"
+      ]
+    },
+    {
+      "name": "John Wikström",
+      "alternateNames": [],
+      "roles": [
+        "fiskare"
+      ]
+    },
+    {
+      "name": "Evert Wikström",
+      "alternateNames": [],
+      "roles": [
+        "fiskare"
+      ]
+    },
+    {
+      "name": "Erik Wikström",
+      "alternateNames": [],
+      "roles": [
+        "fiskare",
+        "lots"
+      ]
+    },
+    {
+      "name": "Kristina Werfving",
+      "alternateNames": [
+        "Wervingas Stin",
+        "Werfvingas Stina"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Franz Jakob Mattsson",
+      "alternateNames": [],
+      "roles": [
+        "reparatör"
+      ]
+    },
+    {
+      "name": "Johan Viik",
+      "alternateNames": [],
+      "roles": [
+        "lots"
+      ]
+    },
+    {
+      "name": "Daniel Björklund",
+      "alternateNames": [],
+      "roles": [
+        "lots"
+      ]
+    },
+    {
+      "name": "Frans Högbacka",
+      "alternateNames": [],
+      "roles": [
+        "ordningslots"
+      ]
+    },
+    {
+      "name": "Håkan Knip",
+      "alternateNames": [],
+      "roles": [
+        "sektorchef vid Sjöfartsstyrelsen"
+      ]
+    },
+    {
+      "name": "Gustaf Nyman",
+      "alternateNames": [],
+      "roles": [
+        "sjökapten"
+      ]
+    },
+    {
+      "name": "Anders Jakobsson",
+      "alternateNames": [],
+      "roles": [
+        "lots"
+      ]
+    },
+    {
+      "name": "Matts Jungell",
+      "alternateNames": [],
+      "roles": [
+        "lots"
+      ]
+    },
+    {
+      "name": "Johan Danielsson Sigfrids",
+      "alternateNames": [],
+      "birthYear": 1834,
+      "deathYear": 1854,
+      "roles": [
+        "bondson"
+      ]
+    },
+    {
+      "name": "Isak Mickelsson Mickelä",
+      "alternateNames": [],
+      "birthYear": 1791,
+      "deathYear": 1854,
+      "roles": [
+        "bonde"
+      ]
+    },
+    {
+      "name": "Erik Jakobsson Smeds",
+      "alternateNames": [],
+      "birthYear": 1814,
+      "deathYear": 1854,
+      "roles": [
+        "fiskare"
+      ]
+    },
+    {
+      "name": "Jakob Rijf",
+      "alternateNames": [],
+      "roles": [
+        "kyrkobyggare"
+      ]
+    },
+    {
+      "name": "O. Schalin",
+      "alternateNames": [],
+      "roles": [
+        "pastor"
+      ]
+    },
+    {
+      "name": "A. Löving",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -22,7 +164,45 @@
       "name": "Socklothällan",
       "kind": "island",
       "alternateNames": [
+        "Hällgrund",
+        "Hällan",
         "Socklot Hällarne"
+      ],
+      "geo": {
+        "lat": 63.641935178752654,
+        "lng": 22.417153909643126,
+        "match": "name",
+        "gazetteerName": "soklothällan",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Socklothällans båk",
+      "kind": "landmark",
+      "alternateNames": [
+        "Hällgrund båk",
+        "kärringen"
+      ],
+      "uses": [
+        {
+          "use": "sjömärke",
+          "startYear": 1824
+        }
+      ],
+      "nameOrigin": "Båken kallades kärringen efter Kristina Werfving, där det svarta taket var hennes huvudduk, det vita ansiktet och det röda kjolen."
+    },
+    {
+      "name": "Socklothällans lotsstation",
+      "kind": "building",
+      "alternateNames": [
+        "lotsstugan"
+      ],
+      "uses": [
+        {
+          "use": "lotsstation",
+          "endYear": 1954
+        }
       ]
     },
     {
@@ -43,13 +223,23 @@
       }
     },
     {
-      "name": "Stubben",
+      "name": "Torsön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [
+        "Torsö"
+      ],
+      "geo": {
+        "lat": 63.6093081,
+        "lng": 22.3860427,
+        "match": "name",
+        "gazetteerName": "torsön",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Mässkär",
-      "kind": "island",
+      "name": "Alörshålet",
+      "kind": "waterbody",
       "alternateNames": []
     },
     {
@@ -66,6 +256,42 @@
       }
     },
     {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stubben",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Mässkär",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Djupsten",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5677881,
+        "lng": 22.4825295,
+        "match": "name",
+        "gazetteerName": "djupsten",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Grisselön",
       "kind": "island",
       "alternateNames": [],
@@ -77,54 +303,237 @@
         "gazetteerKind": "island",
         "source": "manual"
       }
+    },
+    {
+      "name": "Tuvan",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Sandören",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Pörkenäs",
+      "kind": "village",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Borgerskapet uppsatte ett litet torn som båk på Tornskär",
+      "title": "Båken på Tornskär",
       "date": {
         "year": 1693,
-        "circa": false
+        "circa": false,
+        "text": "1693"
       },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Ny båk byggdes på Socklothällan",
-      "date": {
-        "year": 1824,
-        "circa": false
-      },
+      "description": "Nykarlebys borgerskap satte upp ett litet torn av trä och sten som båk på södra udden av Tornskär.",
       "people": [],
       "places": [
+        "Tornskär"
+      ]
+    },
+    {
+      "title": "Socklothällans båk byggs",
+      "date": {
+        "year": 1824,
+        "circa": false,
+        "text": "1824"
+      },
+      "description": "Nykarlebys borgerskap byggde en ny, drygt 21 meter hög båk på Socklothällan, den näst högsta i Bottenviken.",
+      "people": [],
+      "places": [
+        "Socklothällans båk",
         "Socklothällan"
       ]
     },
     {
-      "title": "Båkarna på Stubben och Mässkär revs under Krimkriget",
+      "title": "Kronan löser in båken",
       "date": {
-        "year": 1854,
-        "endYear": 1855,
+        "year": 1849,
         "circa": false,
-        "text": "1854–55"
+        "text": "1849"
       },
+      "description": "Kronan köpte båken på Socklothällan för 500 silverrubel och lotsstugan för 100.",
       "people": [],
-      "places": []
+      "places": [
+        "Socklothällans båk",
+        "Socklothällans lotsstation"
+      ]
     },
     {
-      "title": "Grisselöfesten med föredrag om båken",
+      "title": "Kapten Nyman lurar engelsmännen",
       "date": {
-        "year": 2024,
+        "year": 1854,
         "circa": false,
-        "text": "28 juli"
+        "text": "1854"
       },
-      "people": [],
-      "places": []
+      "description": "Sjökapten Gustaf Nyman, gripen av ett engelskt krigsfartyg med en saltlast, påstod att Socklothällans båk var Jakobstads kyrktorn och ljög om stadens försvar.",
+      "people": [
+        "Gustaf Nyman"
+      ],
+      "places": [
+        "Socklothällans båk"
+      ]
+    },
+    {
+      "title": "Lotsen som flydde engelsmännen",
+      "date": {
+        "year": 1854,
+        "circa": false,
+        "text": "Samma år, 1854"
+      },
+      "description": "Lotsen Anders Jakobsson vittjade sina skötar vid Tuvan trots en engelsk eskader och lockade en förföljande barkass upp på en sandbank vid Alörsfjärden.",
+      "people": [
+        "Anders Jakobsson",
+        "Matts Jungell"
+      ],
+      "places": [
+        "Tuvan",
+        "Alörsfjärden",
+        "Alörn"
+      ]
+    },
+    {
+      "title": "Tre fiskare drunknar vid Tuvan",
+      "date": {
+        "year": 1854,
+        "month": 10,
+        "day": 18,
+        "circa": false,
+        "text": "morgonen den 18 oktober"
+      },
+      "description": "Tre Socklotfiskare drunknade i storm vid Tuvan medan Werfvingas Stin såg på från båken och blev kvar ensam på Socklothällan.",
+      "people": [
+        "Kristina Werfving",
+        "Johan Danielsson Sigfrids",
+        "Isak Mickelsson Mickelä",
+        "Erik Jakobsson Smeds"
+      ],
+      "places": [
+        "Socklothällans båk",
+        "Tuvan"
+      ]
+    },
+    {
+      "title": "Båkens 100-årsjubileum",
+      "date": {
+        "year": 1924,
+        "month": 8,
+        "day": 10,
+        "circa": false,
+        "text": "10 augusti 1924"
+      },
+      "description": "Två–trehundra gäster firade båkens 100-årsjubileum på Socklothällan med gudstjänst av pastor O. Schalin.",
+      "people": [
+        "Evert Wikström",
+        "O. Schalin",
+        "A. Löving"
+      ],
+      "places": [
+        "Socklothällan",
+        "Socklothällans båk"
+      ]
+    },
+    {
+      "title": "Den sista lotsningen",
+      "date": {
+        "year": 1954,
+        "month": 7,
+        "day": 7,
+        "circa": false,
+        "text": "Den 7 juli 1954"
+      },
+      "description": "Fiskarbröderna Wikström hindrade skutan Westkust från att gå på grund vid Pörkenäs och lotsade den till Mässkär, den sista lotsningen från Socklothällan.",
+      "people": [
+        "Evert Wikström",
+        "Erik Wikström",
+        "John Wikström",
+        "Bjarne Wikström"
+      ],
+      "places": [
+        "Socklothällan",
+        "Pörkenäs",
+        "Mässkär"
+      ]
+    },
+    {
+      "title": "Båken renoveras",
+      "date": {
+        "year": 2000,
+        "circa": false,
+        "text": "År 2000"
+      },
+      "description": "Båken på Socklothällan totalrenoverades med ny brädfodring och nya bjälkar.",
+      "people": [
+        "Håkan Knip"
+      ],
+      "places": [
+        "Socklothällans båk"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "En stormig oktobermorgon 1854 klättrar Werfvingas Stin upp i båken och ser tre fiskare kantra och drunkna. Ensam på klippan i tre dagar skriver hon en lapp, binder ihop två träfat och kastar dem i havet i hopp om räddning.",
+    "reason": "Sidan bjuder på flera dramatiska scener, från drunkningsolyckan till lotsen som lurar engelsmännen upp på grund.",
+    "characters": [
+      "Kristina Werfving",
+      "Anders Jakobsson",
+      "Gustaf Nyman"
+    ],
+    "places": [
+      "Socklothällans båk",
+      "Socklothällan",
+      "Tuvan"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Thomas Wikström",
+      "place": "Socklothällan",
+      "relation": "lived"
+    },
+    {
+      "person": "Johan Viik",
+      "place": "Socklothällans båk",
+      "relation": "worked",
+      "startYear": 1886,
+      "endYear": 1886
+    },
+    {
+      "person": "Daniel Björklund",
+      "place": "Socklothällans båk",
+      "relation": "worked",
+      "startYear": 1886,
+      "endYear": 1886
+    },
+    {
+      "person": "Erik Wikström",
+      "place": "Socklothällans lotsstation",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 4,
+      "places": [
+        "Socklothällans båk"
+      ],
+      "year": 2000
+    },
+    {
+      "image": 5,
+      "places": [
+        "Socklothällan"
+      ],
+      "year": 1918
+    }
+  ],
   "contentHash": "02712773d0f0e929029b259808511056d691e388fdb7a284f133e91c4e959a16",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

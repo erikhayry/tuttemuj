@@ -1,20 +1,60 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kuddnasbrf1839.html",
-  "title": "BESKRIFNING och WÄRDERING af Åbyggnaderne på underskrifvens ägande K U D D N I S S Hemman, N:o 8 i NyCarleby Sockens Kyrkoby",
-  "summary": "Beskrivning och värdering av byggnaderna på Kuddnis hemman nr 8 i Kyrkoby för brandförsäkring, med huvudbyggnad från 1814 och brandredskap.",
+  "title": "Beskrivning och värdering av åbyggnaderna på Kuddnis hemman nr 8 i Nykarleby sockens kyrkby 1839",
+  "summary": "En brandförsäkringsvärdering från januari 1839 av byggnaderna på Kuddnis hemman, dagens Kuddnäs, undertecknad S. Topelius. Den beskriver huvudbyggnaden från 1814, flygeln från 1828, bagarstugan och stallet rum för rum, med en tomtplan.",
   "topics": [
-    "Kuddnäs",
     "brandförsäkring",
-    "byggnader"
+    "byggnader",
+    "topelius",
+    "värdering"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "S. Topelius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägare av Kuddnis hemman som undertecknade värderingen 1839."
+    },
+    {
+      "name": "Engström",
+      "alternateNames": [
+        "Enkefru Engström"
+      ],
+      "roles": [],
+      "description": "Ägde en äldre trädbyggnad intill tomten."
+    },
+    {
+      "name": "M. Lithén",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "I. Lindqvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "C. Berger",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
       "name": "Kuddnis hemman",
       "kind": "farm",
       "alternateNames": [
-        "Kuddnäs"
+        "Kuddnäs",
+        "Kudnis",
+        "Kuddnis"
       ],
+      "address": "N:o 8 i NyCarleby Sockens Kyrkoby",
+      "description": "Skattehemman på 7/24 mantal, sambo med Frill, en tredjedels verst norr om staden.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -25,22 +65,10 @@
       }
     },
     {
-      "name": "Kyrkoby",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52242678353371,
-        "lng": 22.529290896854878,
-        "match": "name",
-        "gazetteerName": "kyrkoby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Frill",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Skattehemman på 11/24 mantal, sambo med Kuddnis.",
       "geo": {
         "lat": 63.52744458331194,
         "lng": 22.535213407320192,
@@ -49,22 +77,90 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kyrkoby",
+      "kind": "village",
+      "alternateNames": [
+        "NyCarleby Sockens Kyrkoby"
+      ],
+      "geo": {
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "name",
+        "gazetteerName": "kyrkoby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Huvudbyggnaden uppfördes och rappades",
+      "title": "Huvudbyggnaden på Kuddnis uppförs",
       "date": {
         "year": 1814,
-        "circa": false
+        "circa": false,
+        "text": "uppsatt år 1814"
       },
+      "description": "Huvudbyggnaden på Kuddnis hemman uppfördes av äldre grantimmer och rappades.",
       "people": [],
-      "places": []
+      "places": [
+        "Kuddnis hemman"
+      ]
+    },
+    {
+      "title": "Trädbyggnad på Kuddnis timras",
+      "date": {
+        "year": 1828,
+        "circa": false,
+        "text": "upptimrad af grantimmer 1828"
+      },
+      "description": "En andra bostadsbyggnad med valvd stenkällare timrades på Kuddnis och målades med rödmylla 1836.",
+      "people": [],
+      "places": [
+        "Kuddnis hemman"
+      ]
+    },
+    {
+      "title": "Kuddnis värderas för brandförsäkring",
+      "date": {
+        "year": 1839,
+        "month": 1,
+        "day": 17,
+        "circa": false,
+        "text": "NyCarleby, den 17 Januarii 1839"
+      },
+      "description": "S. Topelius anmälde byggnaderna på Kuddnis hemman till Allmänna Brandstodsbolaget med beskrivning och värdering.",
+      "people": [
+        "S. Topelius"
+      ],
+      "places": [
+        "Kuddnis hemman"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "S. Topelius",
+      "place": "Kuddnis hemman",
+      "relation": "owned",
+      "startYear": 1839,
+      "endYear": 1839
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnis hemman"
+      ],
+      "year": 1839
+    }
+  ],
   "contentHash": "a6a2755c1accf8346362efb66c7ac791229fee23ead9b7548960a5e32353ba89",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

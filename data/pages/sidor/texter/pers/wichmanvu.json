@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/pers/wichmanvu.htm",
-  "title": "V. K. E. Wichmann alias Gånge Rolf 1856–1938",
-  "summary": "Uppslagsverkets artikel om pedagogen och skalden Wichmann, med uppgift om hans gravsten vid gamla begravningsplatsen och en lång lista med länkar till texter om honom.",
+  "title": "V. K. E. Wichmann alias Gånge Rolf 1856–1938 i Uppslagsverket Finland",
+  "summary": "V. K. E. Wichmann (1856–1938), lektor och direktor vid Nykarleby seminarium, skrev dikter som Gånge Rolf och Nykarleby stads historia. Sidan har också hans gravsten i Helsingfors, rest av tacksamma elever 1939, och en lång lista över texter om honom.",
   "topics": [
-    "skolväsen",
+    "biografi",
+    "seminariet",
     "litteratur",
-    "svenskhetsrörelsen",
-    "Nykarleby seminarium"
+    "språkstriden",
+    "gravsten"
   ],
   "people": [
     {
@@ -21,7 +22,8 @@
         "pedagog",
         "författare",
         "lektor",
-        "seminariedirektor"
+        "seminariedirektor",
+        "skald"
       ]
     },
     {
@@ -29,9 +31,15 @@
       "alternateNames": [],
       "birthYear": 1891,
       "deathYear": 1967,
+      "roles": []
+    },
+    {
+      "name": "A. Brommels",
+      "alternateNames": [],
       "roles": [
-        "hustru"
-      ]
+        "lärare"
+      ],
+      "description": "Höll talet när gravvården avtäcktes."
     },
     {
       "name": "Mats Blomqvist",
@@ -43,16 +51,40 @@
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "bidragsgivare"
-      ]
+      "roles": []
+    },
+    {
+      "name": "Gertrud Wichmann",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Wichmanns dotter, skrev Min far."
     }
   ],
   "places": [
     {
+      "name": "Lumijoki",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "20 km sydväst om Uleåborg."
+    },
+    {
+      "name": "Helsingfors",
+      "kind": "other",
+      "alternateNames": [
+        "Hfrs"
+      ]
+    },
+    {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "seminariet"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -65,8 +97,15 @@
     {
       "name": "Gamla begravningsplatsen",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Wichmanns gravsten finns på nya delen, nära Sandudds begravningskapell.",
+      "alternateNames": [
+        "nya begravningsplatsen i Helsingfors"
+      ],
+      "description": "I Helsingfors; graven ligger nära Sandudds begravningskapell.",
+      "uses": [
+        {
+          "use": "begravningsplats"
+        }
+      ],
       "geo": {
         "lat": 63.5222949,
         "lng": 22.5316629,
@@ -77,19 +116,8 @@
       }
     },
     {
-      "name": "Sandudds begravningskapell",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Granholmen",
-      "kind": "island",
-      "alternateNames": [],
-      "description": "Wichmann ägde Granholmen."
-    },
-    {
       "name": "Högbacka",
-      "kind": "district",
+      "kind": "farm",
       "alternateNames": [],
       "description": "Wichmann hyrde den vita gården här efter landsförvisningen.",
       "geo": {
@@ -100,16 +128,60 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Direktorsbostaden",
+      "kind": "building",
+      "alternateNames": [
+        "seminariets direktorsbostad"
+      ],
+      "geo": {
+        "lat": 63.526066698514065,
+        "lng": 22.52407032468966,
+        "match": "name",
+        "gazetteerName": "residenshuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Granholmen",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Sjöhaga",
+      "kind": "farm",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Wichmann direktor vid Nykarleby seminarium",
+      "title": "V. K. E. Wichmann föds",
       "date": {
-        "year": 1912,
+        "year": 1856,
+        "month": 8,
+        "day": 24,
         "circa": false,
-        "text": "1912—16"
+        "text": "f. 24/8 1856 Lumijoki"
       },
+      "description": "Viktor Karl Emil Wichmann föddes i Lumijoki.",
+      "people": [
+        "V. K. E. Wichmann"
+      ],
+      "places": [
+        "Lumijoki"
+      ]
+    },
+    {
+      "title": "Lektor vid Nykarleby seminarium",
+      "date": {
+        "year": 1885,
+        "endYear": 1912,
+        "circa": false,
+        "text": "1885—1912"
+      },
+      "description": "V. K. E. Wichmann var lektor i historia, pedagogik och geografi vid Nykarleby seminarium.",
       "people": [
         "V. K. E. Wichmann"
       ],
@@ -118,18 +190,53 @@
       ]
     },
     {
-      "title": "Boken Svenskt studentliv i Finland för femtio år sedan utkom",
+      "title": "Direktor för seminariet",
       "date": {
-        "year": 1932,
-        "circa": false
+        "year": 1912,
+        "endYear": 1916,
+        "circa": false,
+        "text": "1912—16"
       },
+      "description": "V. K. E. Wichmann var direktor för Nykarleby seminarium.",
+      "people": [
+        "V. K. E. Wichmann"
+      ],
+      "places": [
+        "Nykarleby seminarium"
+      ]
+    },
+    {
+      "title": "Nykarleby stads historia",
+      "date": {
+        "year": 1920,
+        "circa": false,
+        "text": "Nykarleby stads (1920)"
+      },
+      "description": "V. K. E. Wichmann gav ut Nykarleby stads historia.",
       "people": [
         "V. K. E. Wichmann"
       ],
       "places": []
     },
     {
-      "title": "Wichmanns minnesvård avtäcktes i Helsingfors",
+      "title": "V. K. E. Wichmann dör",
+      "date": {
+        "year": 1938,
+        "month": 1,
+        "day": 21,
+        "circa": false,
+        "text": "d. 21/1 1938 Hfrs"
+      },
+      "description": "V. K. E. Wichmann dog i Helsingfors.",
+      "people": [
+        "V. K. E. Wichmann"
+      ],
+      "places": [
+        "Helsingfors"
+      ]
+    },
+    {
+      "title": "Minnesvård avtäcks",
       "date": {
         "year": 1939,
         "month": 1,
@@ -137,15 +244,66 @@
         "circa": false,
         "text": "onsdagen den 4 jan."
       },
+      "description": "En gravvård rest av tacksamma elever avtäcktes på V. K. E. Wichmanns grav på nya begravningsplatsen i Helsingfors, med tal av lärare A. Brommels.",
       "people": [
-        "V. K. E. Wichmann"
+        "V. K. E. Wichmann",
+        "A. Brommels"
       ],
-      "places": []
+      "places": [
+        "Gamla begravningsplatsen"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "V. K. E. Wichmann",
+      "place": "Lumijoki",
+      "relation": "born",
+      "startYear": 1856,
+      "endYear": 1856
+    },
+    {
+      "person": "V. K. E. Wichmann",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1885,
+      "endYear": 1916
+    },
+    {
+      "person": "V. K. E. Wichmann",
+      "place": "Helsingfors",
+      "relation": "died",
+      "startYear": 1938,
+      "endYear": 1938
+    },
+    {
+      "person": "V. K. E. Wichmann",
+      "place": "Högbacka",
+      "relation": "lived"
+    },
+    {
+      "person": "V. K. E. Wichmann",
+      "place": "Direktorsbostaden",
+      "relation": "lived"
+    },
+    {
+      "person": "V. K. E. Wichmann",
+      "place": "Granholmen",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gamla begravningsplatsen"
+      ]
+    }
+  ],
   "contentHash": "aa68cf40ab8678e2ea5df04747009f68d4dc6edecc94e5a522b554923e36582e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

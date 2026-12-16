@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/fhgraste.htm",
-  "title": "Gråstenskällaren av Folke Holmström",
-  "summary": "Folke Holmström minns gråstenskällaren nedanför kyrkan, en lekplats och vattenkälla för Holmströms gård, som försvann när vattennivån höjdes på 1980-talet.",
+  "title": "Gråstenskällaren",
+  "summary": "Gråstenskällaren låg vid älvstranden nedanför kyrkan tills den lades under vatten när dammen var klar 1984. Folke Holmström minns hur familjen och hyresgästerna på Holmströms gård hämtade dricksvatten ur farfaderns källbassäng där fram till dammhöjningen 1962, och hur barnen lekte på källartaket.",
   "topics": [
-    "gråstenskällare",
+    "källare",
+    "dricksvatten",
     "älven",
-    "barndomsminnen"
+    "barndomsminnen",
+    "kraftverk"
   ],
   "people": [
     {
@@ -17,13 +19,31 @@
     },
     {
       "name": "Victor Holmström",
-      "alternateNames": [],
-      "roles": [
-        "farfar"
-      ]
+      "alternateNames": [
+        "Victor H."
+      ],
+      "roles": [],
+      "description": "Folke Holmströms farfar, som köpte Sundströms gård."
     },
     {
       "name": "Einar Hedström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lea Ignatius",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
+    },
+    {
+      "name": "Peter Gullback",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
       "alternateNames": [],
       "roles": []
     }
@@ -33,6 +53,13 @@
       "name": "Gråstenskällaren",
       "kind": "building",
       "alternateNames": [],
+      "description": "Underjordisk källare vid älvstranden nedanför kyrkan, delad mellan familjen Holmström och staden. Försvann under vatten när dammen byggdes färdigt 1984.",
+      "uses": [
+        {
+          "use": "vattenkälla",
+          "endYear": 1962
+        }
+      ],
       "geo": {
         "lat": 63.52279354021227,
         "lng": 22.525871754292172,
@@ -43,9 +70,26 @@
       }
     },
     {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Holmströms gård",
-      "kind": "farm",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "Sundströms gård"
+      ],
       "geo": {
         "lat": 63.52334137631144,
         "lng": 22.526668366978203,
@@ -56,28 +100,133 @@
       }
     },
     {
-      "name": "Sundströms gård",
-      "kind": "farm",
-      "alternateNames": []
+      "name": "Juthbacka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Källaren försvann vid vattennivåhöjning",
+      "title": "Dammhöjningen 1962",
       "date": {
-        "year": 1980,
-        "circa": true,
-        "text": "början på 1980-talet"
+        "year": 1962,
+        "circa": false,
+        "text": "dammhöjningen 1962"
       },
+      "description": "Vid dammhöjningen 1962 förstördes källvattnet i gråstenskällaren och vattenhämtningen där upphörde.",
+      "people": [],
+      "places": [
+        "Gråstenskällaren",
+        "Nykarleby älv"
+      ]
+    },
+    {
+      "title": "Sista stockflottningsåret",
+      "date": {
+        "year": 1962,
+        "circa": false,
+        "text": "sista stockflottningsåret 1962"
+      },
+      "description": "1962 var sista året med stockflottning på älven vid kyrkan.",
+      "people": [],
+      "places": [
+        "Nykarleby älv",
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Gråstenskällaren hamnar under vatten",
+      "date": {
+        "year": 1984,
+        "circa": false,
+        "text": "dammbygget som stod färdigt år 1984"
+      },
+      "description": "Gråstenskällaren nedanför kyrkan lades under vatten för gott när dammbygget blev färdigt 1984.",
       "people": [],
       "places": [
         "Gråstenskällaren"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "En sommarkväll tågar gårdsfolk och hyresgäster med hinkar längs stigen till gråstenskällaren vid älven, och pojken Folke går först med den stora nyckeln och lien. Vintertid vågar de modigaste åka skidor från källartaket ut på isen.",
+    "reason": "Vardagsritualen, den farliga lekplatsen och källaren som senare försvinner under vattnet ger en stark miljö och en sorgsen slutpunkt.",
+    "characters": [
+      "Folke Holmström",
+      "Victor Holmström"
+    ],
+    "places": [
+      "Gråstenskällaren",
+      "Holmströms gård"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Victor Holmström",
+      "place": "Holmströms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Folke Holmström",
+      "place": "Holmströms gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Victor Holmström",
+      "place": "Gråstenskällaren",
+      "relation": "built"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gråstenskällaren"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Holmströms gård"
+      ],
+      "year": 1952
+    },
+    {
+      "image": 3,
+      "places": [
+        "Nykarleby kyrka",
+        "Gråstenskällaren"
+      ],
+      "year": 1962
+    }
+  ],
   "contentHash": "bc38cf94690b62852f2424a141b4dce7c4523a5825c5dbe9beec0071aaf66c11",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

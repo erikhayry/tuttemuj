@@ -1,29 +1,56 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kovjojul.htm",
-  "title": "Julafton 1953 i Kovjoki av Sven Lind",
-  "summary": "Sven Lind skildrar julafton 1953 i Kovjoki, från julstöket i hemmet till ett besök på Kovjoki station.",
+  "title": "Julafton 1953 i Kovjoki",
+  "summary": "Sven Lind beskriver julaftonen 1953 i Kovjoki, från julstöket hemma till en kväll på Kovjoki station. Där stod för första gången en julgran när två tåg möttes i mörkret. Sidan har en akvarell av stationen av Leif Sjöholm.",
   "topics": [
-    "julafton",
-    "Kovjoki",
-    "1953"
+    "jul",
+    "järnväg",
+    "minnen",
+    "kovjoki"
   ],
   "people": [
     {
       "name": "Sven Lind",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skrev dagboksanteckningen om julafton 1953."
     },
     {
       "name": "Jan",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Sven Linds sexårige son."
+    },
+    {
+      "name": "Linnea",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Moster som en gång gjort ljusstaken."
     },
     {
       "name": "Runar Romar",
       "alternateNames": [],
+      "roles": [],
+      "description": "Ensam i tjänst på Kovjoki station på julaftonen."
+    },
+    {
+      "name": "Nyström",
+      "alternateNames": [],
       "roles": [
-        "stationspersonal"
+        "banvakt"
       ]
+    },
+    {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -44,6 +71,11 @@
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
@@ -55,28 +87,76 @@
     },
     {
       "name": "Timmerbackan",
-      "kind": "landmark",
-      "alternateNames": []
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Härifrån hämtades julgranen."
+    },
+    {
+      "name": "Herlers",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Affär där silkespappret köptes.",
+      "uses": [
+        {
+          "use": "affär"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Julafton i Kovjoki",
+      "title": "Första julgranen på Kovjoki station",
       "date": {
         "year": 1953,
         "month": 12,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "24 dec: Julafton, fredag, 1953"
       },
-      "people": [],
+      "description": "På julaftonen 1953 stod en julgran framför Kovjoki station, enligt Sven Lind troligen den första, medan lilltåget och posttåget möttes där kl. 18.40.",
+      "people": [
+        "Sven Lind",
+        "Runar Romar"
+      ],
       "places": [
-        "Kovjoki"
+        "Kovjoki station"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "En mild julafton 1953 går Sven Lind från sitt julpyntade hem till Kovjoki station. Där står en ensam stationsman, en liten julgran lyser och två ångande tåg möts i mörkret innan allt blir tyst igen.",
+    "reason": "Stämningsfull scen med ljus, gnistor och stillhet som passar bra som serie.",
+    "characters": [
+      "Sven Lind",
+      "Jan",
+      "Runar Romar"
+    ],
+    "places": [
+      "Kovjoki station",
+      "Kovjoki"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Runar Romar",
+      "place": "Kovjoki station",
+      "relation": "worked",
+      "startYear": 1953,
+      "endYear": 1953
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kovjoki station"
+      ]
+    }
+  ],
   "contentHash": "1c3db8e1897a85bc678c43458471c01516454084f3bced670003c1719a3d30d4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/mariabeb.html",
-  "title": "Fresken i Nykarleby församlingshem av Charlotte von Essen.",
-  "summary": "Charlotte von Essen berättar om freskomålningen i församlingshemmet, en fri kopia av Fra Angelicos Bebådelsen som hon gjorde som slutarbete.",
+  "title": "Fresken i Nykarleby församlingshem av Charlotte von Essen",
+  "summary": "Charlotte von Essen målade 2003–2004 en fresk i Nykarleby församlingshem, en fri kopia av Fra Angelicos Bebådelsen. Hon berättar hur hon lärde sig den gamla tekniken genom försök och misstag under 23 dagsverk, och fresken invigdes på Marie bebådelse 2004.",
   "topics": [
-    "fresk",
     "konst",
-    "församlingshemmet"
+    "freskomåleri",
+    "kyrka",
+    "församlingshem"
   ],
   "people": [
     {
@@ -16,22 +17,117 @@
       ]
     },
     {
-      "name": "Fra Angelico",
+      "name": "Algot Nylund",
+      "alternateNames": [],
+      "roles": [
+        "vaktmästare"
+      ]
+    },
+    {
+      "name": "Alexander Wikström",
+      "alternateNames": [],
+      "roles": [
+        "ikonmålare"
+      ]
+    },
+    {
+      "name": "Helge Hedman",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Bo Ossian Lindberg",
+      "alternateNames": [],
+      "roles": [
+        "professor i konstvetenskap"
+      ]
     }
   ],
   "places": [
     {
       "name": "Nykarleby församlingshem",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "församlingshemmet"
+      ],
+      "uses": [
+        {
+          "use": "församlingshem"
+        }
+      ],
+      "geo": {
+        "lat": 63.520578859366424,
+        "lng": 22.53289007604204,
+        "match": "name",
+        "gazetteerName": "församlingshemmet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Freskomålningen påbörjas",
+      "date": {
+        "year": 2003,
+        "month": 12,
+        "circa": false,
+        "text": "I december 2003"
+      },
+      "description": "Charlotte von Essen började förbereda en väggyta i Nykarleby församlingshem för sin fresk, med hjälp av vaktmästaren Algot Nylund.",
+      "people": [
+        "Charlotte von Essen",
+        "Algot Nylund"
+      ],
+      "places": [
+        "Nykarleby församlingshem"
+      ]
+    },
+    {
+      "title": "Fresken invigs",
+      "date": {
+        "year": 2004,
+        "month": 3,
+        "day": 28,
+        "circa": false,
+        "text": "den 28:de mars 2004 på Marie bebådelse"
+      },
+      "description": "Charlotte von Essens fresk efter Fra Angelicos Bebådelsen invigdes i Nykarleby församlingshem.",
+      "people": [
+        "Charlotte von Essen",
+        "Alexander Wikström",
+        "Helge Hedman"
+      ],
+      "places": [
+        "Nykarleby församlingshem"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Charlotte von Essen",
+      "place": "Nykarleby församlingshem",
+      "relation": "worked",
+      "startYear": 2003,
+      "endYear": 2004
+    },
+    {
+      "person": "Algot Nylund",
+      "place": "Nykarleby församlingshem",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 2004
+    }
+  ],
   "contentHash": "e8b638a51efbbbb23a51531c6e12b1ebb9910ed1ccfdeb264e1a54e0d0d0abad",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

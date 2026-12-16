@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/ahngerba.htm",
   "title": "Ahngers lyxmotorkryssare",
-  "summary": "Bild och fakta om en lyxmotorkryssare byggd av Allan Jonsson vid Åminne och dess senare öden som representations- och fiskebåt.",
+  "summary": "En lyxmotorkryssare som Allan Jonsson byggde vid Åminne sjösattes 1961 och fotograferades året efter i Helsingfors. Valio köpte den som representationsbåt Viola, och president Kekkonen var ofta ombord på fisketurer.",
   "topics": [
-    "båtar",
-    "motorkryssare",
-    "Åminne"
+    "båtbygge",
+    "motorbåt",
+    "åminne",
+    "1960-talet"
   ],
   "people": [
     {
@@ -19,6 +20,13 @@
       ]
     },
     {
+      "name": "Age Ahnger",
+      "alternateNames": [
+        "Age A."
+      ],
+      "roles": []
+    },
+    {
       "name": "Anders Ahnger",
       "alternateNames": [],
       "roles": []
@@ -29,12 +37,7 @@
       "roles": []
     },
     {
-      "name": "Age Ahnger",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Pertti Aho",
+      "name": "Stig Haglund",
       "alternateNames": [],
       "roles": []
     },
@@ -47,13 +50,32 @@
       "name": "Siv Nylund",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Pertti Aho",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägare till båten från 1990-talet."
+    },
+    {
+      "name": "Kekkonen",
+      "alternateNames": [],
+      "roles": [
+        "president"
+      ]
     }
   ],
   "places": [
     {
       "name": "Åminne",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [],
+      "description": "Här byggdes motorkryssaren.",
+      "uses": [
+        {
+          "use": "båtbyggeri"
+        }
+      ],
       "geo": {
         "lat": 63.55428336823829,
         "lng": 22.522567420169104,
@@ -66,18 +88,39 @@
   ],
   "events": [
     {
-      "title": "Båten sjösattes",
+      "title": "Motorkryssaren sjösätts",
       "date": {
         "year": 1961,
-        "circa": false
+        "circa": false,
+        "text": "året efter sjösättningen (foto 1962)"
       },
-      "people": [],
-      "places": []
+      "description": "Lyxmotorkryssaren som Allan Jonsson byggt vid Åminne sjösattes 1961.",
+      "people": [
+        "Allan Jonsson"
+      ],
+      "places": [
+        "Åminne"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Allan Jonsson",
+      "place": "Åminne",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1962
+    }
+  ],
   "contentHash": "3f79944b12828cd5b128155befce5b0b2f05fc0c81596f761fd11735bcfbcad4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

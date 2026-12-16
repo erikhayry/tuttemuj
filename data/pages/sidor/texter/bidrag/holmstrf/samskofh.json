@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/samskofh.htm",
-  "title": "Hågkomster från min skoltid i Nykarleby, Del 2 Samskolan av Folke Holmström",
-  "summary": "Folke Holmström minns tiden i Nykarleby samskola från hösten 1950, med byggnaden, lärarna och livet för elever från landsorten.",
+  "title": "Hågkomster från min skoltid i Nykarleby, del 2: Samskolan",
+  "summary": "Nykarleby samskola höll till i ett gammalt trähus i hörnet av Topeliusesplanaden och Borgaregatan, och Folke Holmström gick där 1950–1955. Han minns rektor Erik Åhman, lärarna, varma grisar från kiosken och torsdagsdanserna på Karleborg, fram till dimissionen i maj 1955.",
   "topics": [
+    "skola",
     "samskolan",
-    "skolminnen",
-    "1950-talet"
+    "1950-talet",
+    "minnen"
   ],
   "people": [
     {
@@ -14,14 +15,100 @@
       "roles": [
         "skribent"
       ]
+    },
+    {
+      "name": "Erik Åhman",
+      "alternateNames": [
+        "E. Åhman"
+      ],
+      "roles": [
+        "rektor",
+        "lärare"
+      ]
+    },
+    {
+      "name": "Ragnar Storå",
+      "alternateNames": [
+        "R. Storå"
+      ],
+      "roles": [
+        "klassföreståndare",
+        "lärare"
+      ]
+    },
+    {
+      "name": "Runar Still",
+      "alternateNames": [
+        "pastor Still",
+        "R. Still"
+      ],
+      "roles": [
+        "lärare",
+        "pastor"
+      ]
+    },
+    {
+      "name": "K. Olin",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "E. Ekman",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "H. Nylund",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "U. Andersson",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "M. Storå",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "E. Siegfrids",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Henry Helsing",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Nykarleby samskola",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Trähus i hörnet mellan Topeliusesplanaden och Borgaregatan.",
+      "alternateNames": [
+        "Samskolan"
+      ],
+      "description": "Gammalt trähus i hörnet av Topeliusesplanaden och Borgaregatan, tillbyggt 1937.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1920
+        }
+      ],
       "geo": {
         "lat": 63.5236294,
         "lng": 22.5307873,
@@ -32,35 +119,228 @@
       }
     },
     {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Knarkon",
       "kind": "building",
       "alternateNames": [],
-      "description": "Elevhem."
+      "description": "Elevhem med matservering.",
+      "uses": [
+        {
+          "use": "elevhem"
+        }
+      ]
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Normen"
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Knutars gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Kiosken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kiosk mittemot skolan där eleverna köpte varma grisar."
+    },
+    {
+      "name": "Hotellet",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariets skolträdgård",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Bio Scala",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "biograf"
+        }
+      ]
+    },
+    {
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Torsdagsdanserna var populära här på 1950-talet.",
+      "uses": [
+        {
+          "use": "dansställe"
+        }
+      ],
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Folke började i samskolan",
+      "title": "Samskolan flyttar in i trähuset",
       "date": {
-        "year": 1950,
-        "circa": false
+        "year": 1920,
+        "circa": false,
+        "text": "sedan 1920"
       },
+      "description": "Nykarleby samskola började verka i ett gammalt trähus i hörnet av Topeliusesplanaden och Borgaregatan.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby samskola"
+      ]
     },
     {
-      "title": "Samskolan fick tillbyggnad i två våningar",
+      "title": "Tillbyggnad av samskolan",
       "date": {
         "year": 1937,
-        "circa": false
+        "circa": false,
+        "text": "år 1937"
       },
+      "description": "Samskolans hus förstorades med en tillbyggnad i två våningar.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby samskola"
+      ]
+    },
+    {
+      "title": "Erik Åhman blir rektor",
+      "date": {
+        "year": 1944,
+        "circa": false,
+        "text": "1944"
+      },
+      "description": "Erik Åhman blev rektor för Nykarleby samskola efter tio år som lärare i svenska och tyska.",
+      "people": [
+        "Erik Åhman"
+      ],
+      "places": [
+        "Nykarleby samskola"
+      ]
+    },
+    {
+      "title": "Bästa skidskola",
+      "date": {
+        "year": 1955,
+        "circa": false,
+        "text": "vintern 1955"
+      },
+      "description": "Skidåkare från Nykarleby samskola vann tävlingen om bästa skidskola inom Svenska Finlands Skolidrottsförbund.",
+      "people": [],
+      "places": [
+        "Nykarleby samskola"
+      ]
+    },
+    {
+      "title": "Dimission 1955",
+      "date": {
+        "year": 1955,
+        "month": 5,
+        "circa": false,
+        "text": "En tisdag i slutet av maj 1955"
+      },
+      "description": "Eleverna som avlagt mellanskolexamen vid Nykarleby samskola fotograferades på skolgården med sina klassringar.",
+      "people": [],
+      "places": [
+        "Nykarleby samskola"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Erik Åhman",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Ragnar Storå",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Runar Still",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    },
+    {
+      "person": "K. Olin",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 4,
+      "places": [
+        "Nykarleby samskola"
+      ],
+      "year": 1955
+    }
+  ],
   "contentHash": "c730834e9e5f46113e5621f8c1e6ea170412c11de1a40716ecbfd3e0f13d76c4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

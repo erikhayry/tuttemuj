@@ -1,12 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/alorndb.htm",
   "title": "Alörn av Dage Byggmästar",
-  "summary": "Dage Byggmästar skildrar sin sommarstuga på Alören i Nykarleby skärgård och öns historia: Donila Brita, stenar från segelfartygens barlast, ryska kanoner och Topelius vistelse.",
+  "summary": "Dage Byggmästar har sommarstuga på Alören i Nykarleby skärgård, en stuga som hans svärfar Gunnar Grahn byggde upp 1971 efter att ha köpt den av Donila Brita. Han berättar om barlaststenar från England, C. J. Bergers initialer i en sten, ryska kanoner vid inloppet och om tiden då Alören var två öar.",
   "topics": [
     "skärgård",
-    "Alören",
-    "Topelius",
-    "sommarstuga"
+    "sommarstugor",
+    "sjöfart",
+    "barlast",
+    "topelius",
+    "krimkriget"
   ],
   "people": [
     {
@@ -17,11 +19,17 @@
       ]
     },
     {
+      "name": "Gunnel Byggmästar",
+      "alternateNames": [
+        "Gunnel"
+      ],
+      "roles": []
+    },
+    {
       "name": "Gunnar Grahn",
       "alternateNames": [],
-      "roles": [
-        "byggde sommarstugan"
-      ]
+      "roles": [],
+      "description": "Dage Byggmästars svärfar."
     },
     {
       "name": "Brita Broo",
@@ -31,8 +39,17 @@
       "roles": []
     },
     {
-      "name": "Carl Johan Berger",
+      "name": "Mjölnar Otto",
       "alternateNames": [],
+      "roles": [
+        "mjölnare"
+      ]
+    },
+    {
+      "name": "Carl Johan Berger",
+      "alternateNames": [
+        "C. J. Berger"
+      ],
       "roles": []
     },
     {
@@ -41,16 +58,20 @@
       "roles": []
     },
     {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Z. Topelius"
+      ],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
       "name": "M. G. Fillmer",
       "alternateNames": [],
       "roles": [
         "lantmätare"
       ]
-    },
-    {
-      "name": "Zacharias Topelius",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
@@ -58,11 +79,9 @@
       "name": "Alören",
       "kind": "island",
       "alternateNames": [
-        "Alörn",
-        "Stora Alören",
-        "Lilla Alören"
+        "Alörn"
       ],
-      "description": "Var förr två öar, Lilla och Stora Alören.",
+      "description": "Ö i Nykarleby skärgård; förr två öar, Lilla och Stora Alören.",
       "geo": {
         "lat": 63.58255571909249,
         "lng": 22.428276413635153,
@@ -73,8 +92,61 @@
       }
     },
     {
+      "name": "Donila Britas stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stuga på Alörens östra sida."
+    },
+    {
+      "name": "Frihemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Revs i slutet av 1980-talet."
+    },
+    {
+      "name": "Herlers hemman",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Alö-fjärden",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Alöfjärden"
+      ]
+    },
+    {
+      "name": "Gråsören",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Läppogubben",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här byggdes ett batteri under Krimkriget.",
+      "uses": [
+        {
+          "use": "batteri"
+        }
+      ]
+    },
+    {
       "name": "Majniemi",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
       "description": "På Lilla Alören, där Topelius bodde.",
       "geo": {
@@ -87,53 +159,140 @@
       }
     },
     {
-      "name": "Frihemmet",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Gråsören",
+      "name": "Lilla Alören",
       "kind": "island",
       "alternateNames": []
     },
     {
-      "name": "Läppogubben",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Här byggdes ett batteri under Krimkriget."
-    },
-    {
-      "name": "Andrasjön",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5202693,
-        "lng": 22.4689706,
-        "match": "name",
-        "gazetteerName": "andra sjön",
-        "gazetteerKind": "district",
-        "source": "nkby-2018"
-      }
+      "name": "Stora Alören",
+      "kind": "island",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Gunnar Grahn byggde upp stugan på Alören",
+      "title": "Stugan på Alören byggs upp",
       "date": {
         "year": 1971,
-        "circa": false
+        "circa": false,
+        "text": "år 1971"
       },
+      "description": "Gunnar Grahn byggde upp stugan på Alören som han köpt av Brita Broo, kallad Donila Brita.",
       "people": [
-        "Gunnar Grahn"
+        "Gunnar Grahn",
+        "Brita Broo"
+      ],
+      "places": [
+        "Alören",
+        "Donila Britas stuga"
+      ]
+    },
+    {
+      "title": "Frihemmet rivs",
+      "date": {
+        "year": 1980,
+        "endYear": 1989,
+        "circa": false,
+        "text": "nån gång i slutet på 1980-talet"
+      },
+      "description": "Staden rev Frihemmet och huset bakom det där Donila Brita och Mjölnar Otto bott.",
+      "people": [
+        "Brita Broo",
+        "Mjölnar Otto"
+      ],
+      "places": [
+        "Frihemmet"
+      ]
+    },
+    {
+      "title": "Berättelse om ryska kanoner",
+      "date": {
+        "year": 1985,
+        "circa": false,
+        "text": "år 1985"
+      },
+      "description": "Frans Granvik berättade för Dage Byggmästar om de ryska kanoner som vaktat infarten till Nykarleby vid viken mot Gråsören.",
+      "people": [
+        "Frans Granvik",
+        "Dage Byggmästar"
+      ],
+      "places": [
+        "Gråsören"
+      ]
+    },
+    {
+      "title": "Grund efter Bergers stuga hittas",
+      "date": {
+        "year": 2002,
+        "circa": false,
+        "text": "sent på hösten 2002"
+      },
+      "description": "Vid skogsavverkning på Alören kom grunden fram till vad som kan ha varit C. J. Bergers sommarstuga från mitten av 1800-talet.",
+      "people": [
+        "Carl Johan Berger"
       ],
       "places": [
         "Alören"
       ]
+    },
+    {
+      "title": "Karta över Alören",
+      "date": {
+        "year": 1898,
+        "month": 8,
+        "day": 27,
+        "circa": false,
+        "text": "daterad den 27 augusti 1898"
+      },
+      "description": "En karta från 1898 visar att det funnits bosättning eller besökare på Stora Alören.",
+      "people": [],
+      "places": [
+        "Stora Alören"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Gunnar Grahn",
+      "place": "Donila Britas stuga",
+      "relation": "built",
+      "startYear": 1971,
+      "endYear": 1971
+    },
+    {
+      "person": "Gunnar Grahn",
+      "place": "Donila Britas stuga",
+      "relation": "owned"
+    },
+    {
+      "person": "Brita Broo",
+      "place": "Donila Britas stuga",
+      "relation": "owned"
+    },
+    {
+      "person": "Dage Byggmästar",
+      "place": "Alören",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Donila Britas stuga",
+        "Alören"
+      ]
+    }
+  ],
   "contentHash": "5d6252ed19979a8f218bf673ae44091f928c8ae607ae25c0343d58af79b3a07f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:40:45.053Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:27:58.034Z"
 }

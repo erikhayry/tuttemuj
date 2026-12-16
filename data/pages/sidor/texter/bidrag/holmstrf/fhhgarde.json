@@ -1,34 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/fhhgarde.htm",
   "title": "Holmströms trädgård",
-  "summary": "Folke Holmström minns farfar Victors trädgård på Holmströms gård vid Kyrkogatan, med tomathuset och lekstugan, som numera är borta.",
+  "summary": "Victor Holmström odlade ek, fruktträd och dalior på innergården vid Kyrkogatan, där posten också hade sina lokaler. Folke Holmström minns farfaderns tomathus, lekstugan och tvättstugan som bandyspelarna bytte om i.",
   "topics": [
     "trädgård",
-    "Holmströms gård",
-    "barndomsminnen"
+    "odling",
+    "barndomsminnen",
+    "posten"
   ],
   "people": [
     {
-      "name": "Folke Holmström",
-      "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
-    },
-    {
       "name": "Victor Holmström",
       "alternateNames": [],
-      "roles": [
-        "farfar"
-      ]
+      "roles": [],
+      "description": "Folke Holmströms farfar, trädgårdsodlare."
     },
     {
-      "name": "Harriet Holmström",
+      "name": "Folke Holmström",
       "alternateNames": [],
       "roles": []
     },
     {
+      "name": "Harriet Holmström",
+      "alternateNames": [
+        "Harriet"
+      ],
+      "roles": [],
+      "description": "Folke Holmströms syster."
+    },
+    {
       "name": "Rudolf Holmström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Folke Holmströms far."
+    },
+    {
+      "name": "Peter Gullback",
       "alternateNames": [],
       "roles": []
     }
@@ -36,8 +43,11 @@
   "places": [
     {
       "name": "Holmströms gård",
-      "kind": "farm",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "Holmströms gårdar"
+      ],
+      "description": "Gård vid Kyrkogatan med trädgård, växthus, lekstuga och tvättstuga.",
       "geo": {
         "lat": 63.52334137631144,
         "lng": 22.526668366978203,
@@ -61,6 +71,64 @@
       }
     },
     {
+      "name": "Posten",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Inrymd i Holmströms gård längs Kyrkogatan.",
+      "uses": [
+        {
+          "use": "postkontor"
+        }
+      ],
+      "geo": {
+        "lat": 63.52378507413313,
+        "lng": 22.528341672141377,
+        "match": "name",
+        "gazetteerName": "posten",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Tomathuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Litet växthus framför uthusets södra sida på Holmströms gård."
+    },
+    {
+      "name": "Lekstugan",
+      "kind": "building",
+      "alternateNames": [
+        "Lekstugan Tomtebo"
+      ],
+      "description": "Lekstuga som senare flyttades till Gleisners på Borgaregatan."
+    },
+    {
+      "name": "Gleisners",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gård vid Borgaregatan."
+    },
+    {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Tvättstugan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tvättstuga på Holmströms gård, riven på 1940-talet."
+    },
+    {
       "name": "Holmströms magasin",
       "kind": "building",
       "alternateNames": [],
@@ -72,12 +140,59 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normalskolans maskinistbostad",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Victor Holmström",
+      "place": "Holmströms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Folke Holmström",
+      "place": "Holmströms gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 3,
+      "places": [
+        "Tomathuset"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Holmströms gård",
+        "Tvättstugan",
+        "Holmströms magasin"
+      ]
+    }
+  ],
   "contentHash": "083a06be4331cec3af4b158ba4ebcdd848effc0594d07db642828b6de113a8ff",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

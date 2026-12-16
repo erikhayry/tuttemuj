@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/holmtb.htm",
   "title": "Elmer Holms servicestation",
-  "summary": "Bilder och noteringar om Elmer Holms servicestation, TB-macken, vid Gustav Adolfsgatan och Sollefteågatan och dess senare ägare.",
+  "summary": "Elmer Holms TB-mack låg i korsningen Gustav Adolfsgatan–Sollefteågatan och fotograferades på 1950- och 60-talet. Senare drev Holger Sund stationen, och 2003 var den obemannad.",
   "topics": [
     "bensinstationer",
-    "TB-macken",
-    "fotografi"
+    "handel",
+    "gatuvy"
   ],
   "people": [
     {
@@ -16,7 +16,8 @@
     {
       "name": "Holger Sund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drev bensinstationen till mitten av 1970-talet."
     },
     {
       "name": "Rafael Sjöblom",
@@ -28,10 +29,15 @@
   ],
   "places": [
     {
-      "name": "Elmer Holms servicestation",
+      "name": "TB-macken",
       "kind": "building",
       "alternateNames": [
-        "TB-macken"
+        "Elmer Holms servicestation"
+      ],
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
       ]
     },
     {
@@ -63,12 +69,37 @@
     {
       "name": "Granbergs café",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "café"
+        }
+      ]
+    },
+    {
+      "name": "Renvaktars gård",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kemikalieaffär"
+        }
+      ]
     },
     {
       "name": "Missionshuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Brandkårshuset"
+      ],
+      "uses": [
+        {
+          "use": "brandkårshus"
+        },
+        {
+          "use": "missionshus"
+        }
+      ],
       "geo": {
         "lat": 63.52168882172475,
         "lng": 22.532311417528305,
@@ -81,8 +112,41 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Elmer Holm",
+      "place": "TB-macken",
+      "relation": "ran"
+    },
+    {
+      "person": "Holger Sund",
+      "place": "TB-macken",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "TB-macken"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "TB-macken",
+        "Gustav Adolfsgatan",
+        "Sollefteågatan",
+        "Granbergs café",
+        "Renvaktars gård",
+        "Missionshuset"
+      ],
+      "year": 1960
+    }
+  ],
   "contentHash": "24b02a09c9a1c8b5cea5950f9e37b388914bfd996e8c467fb7ddb1078c103209",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }

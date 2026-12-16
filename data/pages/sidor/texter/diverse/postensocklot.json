@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/postensocklot.html",
   "title": "Smått och gott om posten i Socklot av Leif Sjöholm",
-  "summary": "Leif Sjöholms minnen och uppgifter om postväsendet i Socklot, från gästgiveriet i Lillsocklot och postföreståndare i hemmen till ett rån på 1950-talet.",
+  "summary": "Leif Sjöholm berättar om posten i Socklot, från gästgiveriet i Lillsocklot på 1700-talet till Brita Sofia Smeds stuga och ”Post-Mia” som drog posten i kärra in på 1960-talet. Läsare fyller i med minnen av lantbrevbärarna fram till 1993.",
   "topics": [
     "post",
-    "Socklot",
-    "lokalhistoria"
+    "socklot",
+    "brevbärare",
+    "minnen"
   ],
   "people": [
     {
@@ -31,31 +32,121 @@
     {
       "name": "Brita Sofia Smeds",
       "alternateNames": [],
+      "birthYear": 1875,
+      "roles": [],
+      "description": "En av de första som skötte posten i Socklot."
+    },
+    {
+      "name": "Anna Lovisa Smeds",
+      "alternateNames": [
+        "Anna Lovisa"
+      ],
       "roles": [
-        "postföreståndare"
+        "lärarinna"
       ]
     },
     {
-      "name": "Anna Lovisa",
-      "alternateNames": [],
+      "name": "Arthur Liljedahl",
+      "alternateNames": [
+        "Arthur Liljedal"
+      ],
       "roles": [
-        "pensionerad lärarinna"
+        "handlande"
       ]
     },
     {
       "name": "Maria Eliasdotter Wik",
       "alternateNames": [
         "Post Mia",
-        "Eljesas Mari"
+        "Eljesas Mari",
+        "Ella Mia",
+        "Maria Wik"
       ],
       "birthYear": 1883,
       "deathYear": 1976,
+      "roles": [
+        "postförare"
+      ]
+    },
+    {
+      "name": "Ragnar Fors",
+      "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Arthur Liljedahl",
+      "name": "Alma Frilund",
+      "alternateNames": [
+        "Alma Nylund",
+        "Alma Linnea Nylund"
+      ],
+      "birthYear": 1909,
+      "deathYear": 1982,
+      "roles": [
+        "lantbrevbärare"
+      ]
+    },
+    {
+      "name": "Henrik Valdemar Frilund",
+      "alternateNames": [
+        "Valde"
+      ],
+      "birthYear": 1899,
+      "deathYear": 1970,
+      "roles": []
+    },
+    {
+      "name": "Jakob Axel Jakobsson Nylund",
+      "alternateNames": [],
+      "birthYear": 1878,
+      "deathYear": 1952,
+      "roles": [
+        "bonde"
+      ]
+    },
+    {
+      "name": "Helmi Sofia Nylund",
+      "alternateNames": [],
+      "birthYear": 1904,
+      "deathYear": 1985,
+      "roles": [
+        "föreståndarinna"
+      ]
+    },
+    {
+      "name": "Holger Haglund",
+      "alternateNames": [],
+      "roles": [
+        "bagare"
+      ]
+    },
+    {
+      "name": "Elisabet Sund",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Ann-Mari Backlund",
+      "alternateNames": [],
+      "roles": [
+        "postutdelare"
+      ]
+    },
+    {
+      "name": "Ralf Gleisner",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Tor Gleisner",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gunborg Wikblad",
+      "alternateNames": [],
+      "roles": [
+        "postutdelare"
+      ]
     }
   ],
   "places": [
@@ -73,25 +164,242 @@
       }
     },
     {
+      "name": "Lillsocklot gästgiveri",
+      "kind": "building",
+      "alternateNames": [
+        "gästgiveriet i Lillsocklot"
+      ],
+      "uses": [
+        {
+          "use": "gästgiveri"
+        },
+        {
+          "use": "post"
+        }
+      ]
+    },
+    {
       "name": "Lillsocklot",
       "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Brita Sofia Smeds stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Cirka 3 km från Jakobstadsvägen; nyrenoverad.",
+      "uses": [
+        {
+          "use": "post"
+        }
+      ]
+    },
+    {
+      "name": "Liljedahls butik",
+      "kind": "building",
+      "alternateNames": [
+        "Ragnar Fors gård",
+        "Arthur Liljedals butik"
+      ],
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
+    },
+    {
+      "name": "Vitboden",
+      "kind": "building",
+      "alternateNames": [
+        "handelslagets butik"
+      ],
+      "description": "Socklots handelslagsbutik med två postskyltar av emalj på väggen.",
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
+    },
+    {
+      "name": "Rank",
+      "kind": "farm",
+      "alternateNames": [
+        "rank i soklot"
+      ],
+      "address": "Rank 16",
+      "description": "Hemman i Socklot."
+    },
+    {
+      "name": "Korona-kiosken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Strax före Grisselören."
+    },
+    {
+      "name": "Grisselören",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.61204689999999,
+        "lng": 22.4921221,
+        "match": "name",
+        "gazetteerName": "grisselören",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kanäshamnen",
+      "kind": "landmark",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Gästgivaren Anders Jöransson omnämns",
+      "title": "Gästgivare i Lillsocklot",
       "date": {
         "year": 1723,
-        "circa": false
+        "circa": false,
+        "text": "År 1723"
       },
-      "people": [],
-      "places": []
+      "description": "Anders Jöransson nämns som gästgivare vid gästgiveriet i Lillsocklot, där den första posten i Socklot fanns.",
+      "people": [
+        "Anders Jöransson"
+      ],
+      "places": [
+        "Lillsocklot gästgiveri"
+      ]
+    },
+    {
+      "title": "Rån hos Anna Lovisa Smeds",
+      "date": {
+        "year": 1955,
+        "circa": true,
+        "text": "i mitten av 1950-talet"
+      },
+      "description": "Den pensionerade lärarinnan Anna Lovisa Smeds rånades och misshandlades i sitt hem i Socklot; rånarna greps i Bennäs.",
+      "people": [
+        "Anna Lovisa Smeds"
+      ],
+      "places": [
+        "Brita Sofia Smeds stuga"
+      ]
+    },
+    {
+      "title": "Alma Frilund slutar som lantbrevbärare",
+      "date": {
+        "year": 1967,
+        "circa": false,
+        "text": "på våren 1967"
+      },
+      "description": "Alma Frilund slutade dela ut post i Socklot.",
+      "people": [
+        "Alma Frilund"
+      ],
+      "places": [
+        "Socklot"
+      ]
+    },
+    {
+      "title": "Ann-Mari Backlund blir lantbrevbärare",
+      "date": {
+        "year": 1968,
+        "month": 2,
+        "day": 1,
+        "circa": false,
+        "text": "Från 1 februari 1968"
+      },
+      "description": "Ann-Mari Backlund tog över posttjänsten i Socklot och skötte den till 1976.",
+      "people": [
+        "Ann-Mari Backlund"
+      ],
+      "places": [
+        "Socklot"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Varje vardag drar åttioåriga Post-Mia sin lilla kärra med byns post mellan butikerna i Socklot, utan ett enda misstag. På en annan gård blir den gamla lärarinnan Anna Lovisa rånad men lyckas krypa ut genom ett fönster och slå larm.",
+    "reason": "Byns trogna brevbärare och ett dramatiskt rån ger både värme och spänning.",
+    "characters": [
+      "Maria Eliasdotter Wik",
+      "Anna Lovisa Smeds"
+    ],
+    "places": [
+      "Vitboden",
+      "Brita Sofia Smeds stuga"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Anders Jöransson",
+      "place": "Lillsocklot gästgiveri",
+      "relation": "ran",
+      "startYear": 1723,
+      "endYear": 1723
+    },
+    {
+      "person": "Brita Sofia Smeds",
+      "place": "Brita Sofia Smeds stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Anna Lovisa Smeds",
+      "place": "Brita Sofia Smeds stuga",
+      "relation": "lived"
+    },
+    {
+      "person": "Arthur Liljedahl",
+      "place": "Liljedahls butik",
+      "relation": "ran"
+    },
+    {
+      "person": "Jakob Axel Jakobsson Nylund",
+      "place": "Rank",
+      "relation": "owned",
+      "startYear": 1909
+    },
+    {
+      "person": "Ann-Mari Backlund",
+      "place": "Socklot",
+      "relation": "worked",
+      "startYear": 1968,
+      "endYear": 1976
+    },
+    {
+      "person": "Gunborg Wikblad",
+      "place": "Socklot",
+      "relation": "worked",
+      "startYear": 1976,
+      "endYear": 1993
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Brita Sofia Smeds stuga"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Vitboden"
+      ],
+      "year": 2005
+    },
+    {
+      "image": 5,
+      "places": [
+        "Korona-kiosken",
+        "Grisselören"
+      ]
+    }
+  ],
   "contentHash": "c06bb80addc8ef65fca243dff53d9e3c9bed9090c173cd560e82b595973115e5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

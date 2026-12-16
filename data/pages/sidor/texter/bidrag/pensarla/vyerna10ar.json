@@ -1,34 +1,74 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/vyerna10ar.html",
   "title": "Nykarlebyvyerna – 10 år i rymden, jovisst, men hur kom det sig?",
-  "summary": "Lars Pensar berättar hur Nykarlebyvyerna kom till efter ett möte om vykort med Sanna och hennes bror Fredrik, en vykortssamlare.",
+  "summary": "Lars Pensar berättar 2012 hur webbplatsen Nykarlebyvyer kom till, efter en sommarkväll då han och Fredrik Liljeström bläddrade i vykortspärmar på Gustav Adolfsgatan. Fredrik Liljeström svarar om de tusentals brev och mejl med Nykarlebymaterial som Lars skickat under tio år.",
   "topics": [
-    "Nykarlebyvyerna",
+    "nykarlebyvyer",
     "vykort",
-    "hembygdsforskning"
+    "samlare",
+    "webbplats",
+    "lokalhistoria"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
+        "lärare",
         "skribent"
       ]
     },
     {
-      "name": "Sanna",
+      "name": "Fredrik Liljeström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Samlar Nykarlebyvykort och startade Nykarlebyvyer från Stockholm."
     },
     {
-      "name": "Fredrik",
+      "name": "Sanna",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fredrik Liljeströms syster."
+    },
+    {
+      "name": "Josef Herler",
       "alternateNames": [],
       "roles": [
-        "vykortssamlare"
+        "bokhandlare"
       ]
+    },
+    {
+      "name": "Karhumäki",
+      "alternateNames": [],
+      "roles": [
+        "flygfotograf"
+      ]
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Var länge mycket engagerad i Nykarlebyvyer."
+    },
+    {
+      "name": "Hugo Grundfeldt",
+      "alternateNames": [
+        "Hugo Grundfelsdt"
+      ],
+      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Högstadieskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
     {
       "name": "Gustav Adolfsgatan",
       "kind": "street",
@@ -43,15 +83,101 @@
       }
     },
     {
-      "name": "Högstadieskolan",
+      "name": "Klockaregränd",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51818359999999,
+        "lng": 22.5337715,
+        "match": "name",
+        "gazetteerName": "klockaregränd",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Josef Herlers bokhandel",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Markusholmen",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303554,
+        "lng": 22.4512775,
+        "match": "name",
+        "gazetteerName": "markusholmen",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Hugo Grundfeldts sommarvilla",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På Markusholmens sydvästra udde, senare Grandéns och numera Sundstens."
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Tioårsjubileum för Nykarlebyvyer",
+      "date": {
+        "year": 2012,
+        "month": 11,
+        "day": 21,
+        "circa": false,
+        "text": "21 november 2012"
+      },
+      "description": "I november 2012 skrev Lars Pensar och Fredrik Liljeström om de tio första åren av webbplatsen Nykarlebyvyer.",
+      "people": [
+        "Lars Pensar",
+        "Fredrik Liljeström"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Lars Pensar",
+      "place": "Högstadieskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "Josef Herler",
+      "place": "Josef Herlers bokhandel",
+      "relation": "ran"
+    },
+    {
+      "person": "Hugo Grundfeldt",
+      "place": "Hugo Grundfeldts sommarvilla",
+      "relation": "owned"
+    }
+  ],
+  "images": [],
   "contentHash": "d032f0b4ba91f106632421f843801a4cd9ef0b9042943141e7881b3ff331f19e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

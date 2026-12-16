@@ -1,25 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/urverklp.htm",
   "title": "Tornuret av år 1889 av Lars Pensar",
-  "summary": "Lars Pensar klättrar upp i kyrktornet 2003 och beskriver tornuret från 1889 och dess lod.",
+  "summary": "I augusti 2003 klättrade Lars Pensar upp i Nykarleby kyrktorn och fotograferade tornuret från 1889, tillverkat av urmakaren Carl Glasberg. Där fann han tunga lod, gamla konfirmationsminnen och en notering om att kyrkan målades 1957.",
   "topics": [
+    "kyrka",
     "tornur",
-    "kyrkan",
-    "klockor"
+    "urmakare",
+    "1889"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "skribent",
+        "fotograf"
       ]
     },
     {
       "name": "Carl Glasberg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Carl Oskar Glasberg",
+        "Glasberg"
+      ],
       "birthYear": 1821,
       "deathYear": 1891,
+      "roles": [
+        "urmakare"
+      ],
+      "description": "Tillverkade Nykarleby kyrkas tornur 1889."
+    },
+    {
+      "name": "Johan Johansson Yli-Könni",
+      "alternateNames": [],
       "roles": [
         "urmakare"
       ]
@@ -27,19 +40,26 @@
     {
       "name": "Nils Frelander",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "målare"
+      ]
     },
     {
       "name": "Arthur Asplund",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "målare"
+      ]
     }
   ],
   "places": [
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "kyrktornet"
+      ],
+      "description": "Kyrktornet rymmer tornuret från 1889.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -48,44 +68,106 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Rådhusuret hade ett hemsmitt urverk med ett lod på 300 kg.",
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Tornuret installerades",
+      "title": "Tornuret installeras",
       "date": {
         "year": 1889,
         "circa": false
       },
-      "people": [],
+      "description": "År 1889 fick Nykarleby kyrka ett tornur tillverkat av urmakaren Carl Glasberg.",
+      "people": [
+        "Carl Glasberg"
+      ],
       "places": [
         "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Frelander och Asplund målade kyrkan",
+      "title": "Kyrkan målas",
       "date": {
         "year": 1957,
         "circa": false
       },
-      "people": [],
-      "places": []
+      "description": "Nils Frelander och Arthur Asplund målade Nykarleby kyrka 1957.",
+      "people": [
+        "Nils Frelander",
+        "Arthur Asplund"
+      ],
+      "places": [
+        "Nykarleby kyrka"
+      ]
     },
     {
-      "title": "Pensar besåg urverket",
+      "title": "Besök i kyrktornet",
       "date": {
         "year": 2003,
         "month": 8,
         "day": 25,
-        "circa": false
+        "circa": false,
+        "text": "2003-08-25"
       },
-      "people": [],
-      "places": []
+      "description": "Den 25 augusti 2003 klättrade Lars Pensar upp i Nykarleby kyrktorn och dokumenterade tornuret.",
+      "people": [
+        "Lars Pensar"
+      ],
+      "places": [
+        "Nykarleby kyrka"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Nils Frelander",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1957,
+      "endYear": 1957
+    },
+    {
+      "person": "Arthur Asplund",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1957,
+      "endYear": 1957
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 2003
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 2003
+    }
+  ],
   "contentHash": "a62a43b7f33ff06959c8f4bf9b37b3264fc9d0456300f6f19727e1ecf06e68af",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

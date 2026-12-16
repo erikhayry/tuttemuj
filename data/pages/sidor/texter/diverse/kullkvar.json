@@ -1,15 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kullkvar.htm",
-  "title": "En färd över Kvarken i januari 1917 av Evert Kull",
-  "summary": "Evert Kull skildrar för Vasabladet hur fem ynglingar gav sig av över Kvarkens isar från Nykarleby en kväll i januari 1917, utan kompass och med dålig utrustning.",
+  "title": "En färd över Kvarken i januari 1917",
+  "summary": "Evert Kull beskriver hur fem unga män i januari 1917 smög ut från Nykarleby och skidade över Kvarkens is mot Sverige för att bli jägare. Utan kompass irrade de omkring 40 timmar bland isblock och öppna vakar innan de nådde Fjäderäggs fyr.",
   "topics": [
-    "Kvarken",
     "jägarrörelsen",
-    "1917"
+    "kvarken",
+    "1917",
+    "seminariet"
   ],
   "people": [
     {
       "name": "Evert Kull",
+      "alternateNames": [
+        "K. Evert Kull"
+      ],
+      "roles": [],
+      "description": "En av de fem ynglingarna; skrev dagboken och artikeln i Vasabladet 1924."
+    },
+    {
+      "name": "Magnus Kull",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Evert Kulls son, som skrivit om seminariet och jägarrörelsen."
+    },
+    {
+      "name": "Guido Nylander",
+      "alternateNames": [],
+      "roles": [
+        "kapten"
+      ],
+      "description": "Deltog i färden och intervjuades 1973."
+    },
+    {
+      "name": "Lars Pensar",
       "alternateNames": [],
       "roles": []
     }
@@ -19,31 +42,104 @@
       "name": "Kvarken",
       "kind": "waterbody",
       "alternateNames": []
+    },
+    {
+      "name": "Fjäderägg fyrplats",
+      "kind": "landmark",
+      "alternateNames": [
+        "Fjäderägg"
+      ],
+      "description": "Fyr på svenska sidan där ynglingarna kom i land."
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älvstranden"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Fem ynglingar gav sig av över Kvarken",
+      "title": "Fem ynglingar ger sig ut på Kvarken",
       "date": {
         "year": 1917,
         "month": 1,
-        "circa": false
+        "day": 24,
+        "circa": false,
+        "text": "[24.1.17]"
       },
-      "people": [],
+      "description": "Fem unga män från Nykarleby lämnade staden en kväll i januari 1917 och skidade ut på Kvarkens is mot Sverige utan kompass.",
+      "people": [
+        "Evert Kull",
+        "Guido Nylander"
+      ],
+      "places": [
+        "Kvarken",
+        "Nykarleby älv"
+      ]
+    },
+    {
+      "title": "Ynglingarna når Fjäderägg",
+      "date": {
+        "year": 1917,
+        "month": 1,
+        "day": 26,
+        "circa": false,
+        "text": "[26.1.17]"
+      },
+      "description": "Efter omkring 40 timmar på isen nådde de fem ynglingarna Fjäderäggs fyrplats på svenska sidan.",
+      "people": [
+        "Evert Kull",
+        "Guido Nylander"
+      ],
+      "places": [
+        "Fjäderägg fyrplats",
+        "Kvarken"
+      ]
+    },
+    {
+      "title": "Skildringen publiceras",
+      "date": {
+        "year": 1924,
+        "month": 1,
+        "day": 29,
+        "circa": false,
+        "text": "Vasabladet 29.1 1924"
+      },
+      "description": "Evert Kulls skildring av Kvarkenfärden trycktes i Vasabladet och senare i Österbottniska Posten.",
+      "people": [
+        "Evert Kull"
+      ],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En januarikväll 1917 packar fem ynglingar tidningspapper och smörgåsar i ryggsäckarna och lämnar staden för att gå över Kvarkens isar, utan kompass. De smyger längs älvstranden medan en rysk trupp sjunger på andra sidan.",
-    "reason": "Ett spännande äventyr med fara, hemlighetsfullhet och ett starkt avskedsögonblick.",
-    "characters": [],
+    "pitch": "En januarikväll 1917 smyger fem unga män ut ur Nykarleby med strumpor inlindade i tidningspapper och utan kompass. Över Kvarkens is går de vilse bland isberg och öppna vakar, sover i snöhålor och dricker saltvatten, jagade av ryska kavallerister, tills Fjäderäggs fyr dyker upp.",
+    "reason": "En dramatisk flykt med fara, kyla, hopp och förtvivlan i tydliga scener.",
+    "characters": [
+      "Evert Kull",
+      "Guido Nylander"
+    ],
     "places": [
-      "Kvarken"
+      "Kvarken",
+      "Fjäderägg fyrplats"
     ]
   },
+  "pageType": "story",
+  "relations": [],
+  "images": [],
   "contentHash": "af49bb2562954ebdfdcee2eeba7b3ddf5123eb3a3df0287ceafda268c13f8db2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T19:56:46.504Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T15:01:34.493Z"
 }

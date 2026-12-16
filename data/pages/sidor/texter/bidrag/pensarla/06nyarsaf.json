@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/06nyarsaf.htm",
   "title": "Nyårsafton 2006",
-  "summary": "Lars Pensars nyårsbilder från Andrasjön 2006 under en ovanligt varm vinter, med notiser om platser och villor.",
+  "summary": "Lars Pensars bilder från en snöfri nyårsafton 2006 i Nykarleby. Han visar ångbåtsbryggan från 1865 vid Andrasjön och Hugo Grundfeldts före detta sommarvilla på Markusholmens sydvästra udde.",
   "topics": [
-    "fotografi",
-    "Andrasjön",
-    "vinter"
+    "vinter",
+    "fotografier",
+    "andrasjön"
   ],
   "people": [
     {
@@ -19,9 +19,24 @@
       "name": "Tomas Indal",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Hugo Grundfeldt",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Ruddammen",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Bostads Ab Ebba Brahe",
+      "kind": "building",
+      "alternateNames": []
+    },
     {
       "name": "Andrasjön",
       "kind": "waterbody",
@@ -36,15 +51,10 @@
       }
     },
     {
-      "name": "Ruddammen",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
       "name": "Ångbåtsbryggan",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Brygga från 1865."
+      "description": "Ångbåtsbryggan vid Andrasjön, från 1865."
     },
     {
       "name": "Markusholmen",
@@ -58,26 +68,67 @@
         "gazetteerKind": "island",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Grundfeldts sommarvilla",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Före detta Hugo Grundfeldts, senare Grandéns och numera Sundstens sommarvilla på Markusholmens sydvästra udde."
     }
   ],
   "events": [
     {
-      "title": "Fotografering vid Andrasjön",
+      "title": "Ångbåtsbryggan byggs",
       "date": {
-        "year": 2006,
-        "month": 12,
-        "day": 31,
-        "circa": false
+        "year": 1865,
+        "circa": false,
+        "text": "ångåtsbryggan från 1865"
       },
-      "people": [
-        "Lars Pensar"
-      ],
-      "places": []
+      "description": "Ångbåtsbryggan vid Andrasjön byggdes.",
+      "people": [],
+      "places": [
+        "Ångbåtsbryggan",
+        "Andrasjön"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Hugo Grundfeldt",
+      "place": "Grundfeldts sommarvilla",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ruddammen",
+        "Bostads Ab Ebba Brahe"
+      ],
+      "year": 2006
+    },
+    {
+      "image": 2,
+      "places": [
+        "Ångbåtsbryggan",
+        "Andrasjön"
+      ],
+      "year": 2006
+    },
+    {
+      "image": 5,
+      "places": [
+        "Grundfeldts sommarvilla",
+        "Markusholmen"
+      ],
+      "year": 2006
+    }
+  ],
   "contentHash": "db3cf027f8745a8dc47f418a93b718ad3efc7182ba17fa9b71db950f355b2824",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:47:14.839Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T13:57:56.198Z"
 }

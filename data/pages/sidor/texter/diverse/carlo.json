@@ -1,24 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/carlo.htm",
   "title": "Broschyr för Karlö 28",
-  "summary": "Broschyr för båtmodellen Karlö 28 från Nykarleby båtbyggeri, med tekniska data, och minnen från båtbyggeriets tid.",
+  "summary": "En reklambroschyr för motorbåten Karlö 28, en klinkbyggd glasfiberbåt som tillverkades vid Nykarleby båtbyggeri och kunde göra 16 knop. Bilderna visar båten och personer från båtbyggeriet, och några av båtarna sjösattes vid Nålörn.",
   "topics": [
-    "båtbyggeri",
-    "Karlö 28",
-    "fritidsbåtar"
+    "båtbygge",
+    "industri",
+    "glasfiber",
+    "motorbåt",
+    "1960-talet"
   ],
   "people": [
     {
-      "name": "Sune Storbjörk",
+      "name": "Tor Hinders",
       "alternateNames": [],
       "roles": [
-        "båtbyggeriägare"
-      ]
-    },
-    {
-      "name": "Håkan Storbjörk",
-      "alternateNames": [],
-      "roles": []
+        "tecknare"
+      ],
+      "description": "Signerade teckningen 1968."
     },
     {
       "name": "Bo Eklund",
@@ -26,26 +24,57 @@
       "roles": []
     },
     {
-      "name": "Karl-Gustav Broo",
+      "name": "Marita Wikman",
+      "alternateNames": [
+        "Marita Johnsson"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Karl-Erik Sund",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Stig Haglund",
+      "name": "Sune Storbjörk",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägare till båtbyggeriet."
+    },
+    {
+      "name": "Håkan Storbjörk",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Karl-Gustav Broo",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Arbetade på Nykarleby båtbyggeri."
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Digitaliserade broschyren."
     }
   ],
   "places": [
     {
       "name": "Nykarleby båtbyggeri",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "båtbyggeri"
+        }
+      ]
     },
     {
       "name": "Nålörn",
       "kind": "island",
       "alternateNames": [],
+      "description": "Här sjösattes en del av båtarna.",
       "geo": {
         "lat": 63.542340705307474,
         "lng": 22.532501198257712,
@@ -54,12 +83,45 @@
         "gazetteerKind": "other",
         "source": "manual"
       }
+    },
+    {
+      "name": "Järnvägsstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524753685542436,
+        "lng": 22.550952612276298,
+        "match": "name",
+        "gazetteerName": "järnvägsstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Sune Storbjörk",
+      "place": "Nykarleby båtbyggeri",
+      "relation": "owned"
+    },
+    {
+      "person": "Karl-Gustav Broo",
+      "place": "Nykarleby båtbyggeri",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 2,
+      "places": [],
+      "year": 1968
+    }
+  ],
   "contentHash": "ffe1e3d2aa49d80d3180bd495a3e496f7016efaa62fb8362d33799efe6d90b67",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T18:07:10.999Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:20:25.759Z"
 }

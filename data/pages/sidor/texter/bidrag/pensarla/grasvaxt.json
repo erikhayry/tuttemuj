@@ -1,31 +1,75 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/grasvaxt.html",
-  "title": "Gräsväxtauktioner och bärgningsrätter av Lars Pensar",
-  "summary": "Lars Pensar skildrar hur stan var tyst på 20–50-talen och hur invånarna höll djur i uthusen, med barnens grässamlande och stadens auktioner av gräsväxten.",
+  "title": "Gräsväxtauktioner och bärgningsrätter",
+  "summary": "Ända in på 1950-talet höll många i Nykarleby får, höns och kor i sina uthus, och gräset på stadens brandgator, esplanader och älvstränder var eftertraktat foder. Lars Pensar berättar hur staden auktionerade ut bärgningsrätten och minns Skata-Hjalmar, som slog gräset på Bankgatan 4.",
   "topics": [
     "djurhållning",
+    "auktioner",
     "vardagsliv",
-    "gräsauktioner"
+    "1940-talet",
+    "1950-talet"
   ],
   "people": [
+    {
+      "name": "Joel Nilsson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har byggt en stadsmodell av Nykarleby före första världskriget."
+    },
+    {
+      "name": "Skata-Hjalmar",
+      "alternateNames": [
+        "Hjalmar"
+      ],
+      "roles": [],
+      "description": "Bärgade gräset på Bankgatan 4 och hade torp i Skatan."
+    },
+    {
+      "name": "Valfrid Kling",
+      "alternateNames": [],
+      "roles": [
+        "forman"
+      ],
+      "description": "Yngre släkting till Skata-Hjalmar som fortsatte med gräsbärgningen och tömde slaskhögar."
+    },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
         "skribent"
       ]
-    },
-    {
-      "name": "Joel Nilsson",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Bangatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5196402,
+        "lng": 22.5392551,
+        "match": "name",
+        "gazetteerName": "bangatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Pilna",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Joupers",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg egentligen i kyrkbyn."
+    },
+    {
       "name": "Kampen",
       "kind": "district",
       "alternateNames": [],
+      "description": "Fick mot slutet av 1950-talet fiskfryseri och snickeri.",
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
@@ -36,23 +80,134 @@
       }
     },
     {
-      "name": "Bankgatan",
-      "kind": "street",
+      "name": "Burkebo",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bespisning"
+        }
+      ]
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5222074,
-        "lng": 22.5351597,
+        "lat": 63.5202693,
+        "lng": 22.4689706,
         "match": "name",
-        "gazetteerName": "bankgatan",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Frillmossen",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Rikilimossen",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Källbackgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Den avstängda delen mellan Gustav Adolfsgatan och Esplanaden.",
+      "geo": {
+        "lat": 63.52501299999999,
+        "lng": 22.5386757,
+        "match": "name",
+        "gazetteerName": "källbackgatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bankgatan 4",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 4",
+      "description": "Lars Pensars barndomshem.",
+      "geo": {
+        "lat": 63.5229781,
+        "lng": 22.5281705,
+        "match": "address",
+        "gazetteerName": "bankgatan 4",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Skatan",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Högbacken",
+      "kind": "district",
+      "alternateNames": []
+    },
+    {
+      "name": "Åminne",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.55428336823829,
+        "lng": 22.522567420169104,
+        "match": "name",
+        "gazetteerName": "åminne",
+        "gazetteerKind": "other",
+        "source": "manual"
       }
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Varje sommar dyker Skata-Hjalmar upp på gården på Bankgatan för att slå gräset med lie. Han ror över älven, cyklar in till stan, släpar hem höet i säck och kärra och betalar på vårvintern med en gädda eller lite smör.",
+    "reason": "En levande gestalt och en byteshandel som visar småstadslivet utan pengar.",
+    "characters": [
+      "Skata-Hjalmar"
+    ],
+    "places": [
+      "Bankgatan 4",
+      "Skatan",
+      "Åminne"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Lars Pensar",
+      "place": "Bankgatan 4",
+      "relation": "lived"
+    },
+    {
+      "person": "Skata-Hjalmar",
+      "place": "Bankgatan 4",
+      "relation": "worked"
+    },
+    {
+      "person": "Skata-Hjalmar",
+      "place": "Skatan",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Källbackgatan"
+      ],
+      "year": 2016
+    }
+  ],
   "contentHash": "f28bf48e28d94701d721a90979e7eae44299240453a207906382c2a3fd2285a4",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T12:54:53.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T14:00:29.983Z"
 }
