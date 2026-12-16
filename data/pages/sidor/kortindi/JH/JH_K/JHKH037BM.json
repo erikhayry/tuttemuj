@@ -1,44 +1,79 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_K/JHKH037BM.HTML",
-  "title": "Burk från Nykarleby karamellfabrik",
-  "summary": "En bleckplåtsburk från Nykarleby karamellfabrik som hittades i en fyllning och visades vid ett föredrag på biblioteket i januari 2024. Sidan hänvisar till Erik Birck, som skrivit om fabriken.",
+  "title": "Burk från Nykarleby Karamellfabrik",
+  "summary": "Bilder av en bleckplåtsburk från Nykarleby Karamellfabrik som hittats i fyllnadsmassor, cirka 15 x 40 cm. Boris Mattsson visade burken vid ett föredrag på biblioteket i januari 2024.",
   "topics": [
     "karamellfabrik",
-    "burk",
-    "fynd"
+    "föremål",
+    "industri"
   ],
   "people": [
+    {
+      "name": "Boris Mattsson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Visade burken vid ett föredrag på biblioteket."
+    },
     {
       "name": "Erik Birck",
       "alternateNames": [],
       "roles": [
         "författare"
       ],
-      "description": "Har skrivit om Nykarleby karamellfabrik."
+      "description": "Har skrivit om Nykarleby Karamellfabrik."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby karamellfabrik",
+      "name": "Nykarleby Karamellfabrik",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "karamellfabrik"
+        }
+      ]
+    },
+    {
+      "name": "Biblioteket",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby stadsbibliotek"
+      ],
+      "geo": {
+        "lat": 63.523042627586705,
+        "lng": 22.53046318427079,
+        "match": "name",
+        "gazetteerName": "stadsbiblioteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Burken visas på biblioteket",
+      "date": {
+        "year": 2024,
+        "month": 1,
+        "circa": false,
+        "text": "januari 2024"
+      },
+      "description": "Boris Mattsson visade en plåtburk från Nykarleby Karamellfabrik vid ett föredrag på biblioteket.",
+      "people": [
+        "Boris Mattsson"
+      ],
+      "places": [
+        "Biblioteket"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "photo",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "40b6d40e1785f8e93f3cf71bae6fccecb57ad838b289487d396f0229cb9d409b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

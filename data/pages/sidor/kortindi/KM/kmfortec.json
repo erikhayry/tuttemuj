@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/KM/kmfortec.htm",
-  "title": "Flygbilder över Nykarleby och vyer från vattentornet",
-  "summary": "En genomgång av flygbilder över Nykarleby och vyer från vattentornet, med en tabell över Veljekset Karhumäkis kort och hur de daterats. Firman började fotografera flygbilder 1929.",
+  "title": "Flygbilder över Nykarleby samt vyer från vattentornet",
+  "summary": "Samlarens förteckning över flygbildsvykort av Nykarleby och vyer från vattentornet, från Veljekset Karhumäkis kort 1934 till ett kort från 2002. Varje kort dateras med hjälp av hus som syns under bygge, som Hanséns café, Liljedahls affärshus och Andelsringen.",
   "topics": [
+    "vykort",
     "flygbilder",
-    "vattentornet",
     "karhumäki",
-    "datering",
-    "samlande"
+    "vattentornet",
+    "datering"
   ],
   "people": [
     {
@@ -16,32 +16,58 @@
       "roles": [
         "flygpionjär"
       ],
-      "description": "Grundade firman Veljekset Karhumäki tillsammans med bröderna Valto och Uuno."
+      "description": "Grundade firman Veljekset Karhumäki tillsammans med sina yngre bröder."
     },
     {
       "name": "Valto Karhumäki",
       "alternateNames": [],
       "roles": [],
-      "description": "Bror till Niilo Karhumäki och medgrundare av firman."
+      "description": "Bror till Niilo och med och grundade firman."
     },
     {
       "name": "Uuno Karhumäki",
       "alternateNames": [],
       "roles": [],
-      "description": "Bror till Niilo Karhumäki och medgrundare av firman."
+      "description": "Bror till Niilo och med och grundade firman."
     },
     {
       "name": "Peter Helenius",
       "alternateNames": [],
       "roles": [],
-      "description": "Gav en förteckning över korten."
+      "description": "Bidrog med en förteckning över korten med fotograferingsår och andra fakta."
+    },
+    {
+      "name": "Regina Sjöblom",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gav samlaren kort 17521."
+    },
+    {
+      "name": "Björklund",
+      "alternateNames": [],
+      "roles": [
+        "byggmästare"
+      ],
+      "description": "Uppförde gården söder om Floraparken."
+    },
+    {
+      "name": "Erik Sund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Joel Rundt",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hans staty saknas på kortet från omkring 1970."
     }
   ],
   "places": [
     {
       "name": "Vattentornet",
-      "kind": "landmark",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Nyuppfört när Karhumäkis kort fotograferades 1964; många vyer är tagna därifrån.",
       "geo": {
         "lat": 63.524336,
         "lng": 22.5377093,
@@ -65,9 +91,21 @@
       }
     },
     {
+      "name": "Björklunds gård söder om Floraparken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uppförd av byggmästare Björklund; syns på korten från 1934."
+    },
+    {
       "name": "Hanséns café",
       "kind": "building",
       "alternateNames": [],
+      "description": "Under uppförande 1936 och färdigt 1948 enligt korten.",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ],
       "geo": {
         "lat": 63.522137983947204,
         "lng": 22.534487562964966,
@@ -78,9 +116,24 @@
       }
     },
     {
+      "name": "Busstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fanns inte 1953 men fanns 1955.",
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Liljedahls affärshus",
       "kind": "building",
       "alternateNames": [],
+      "description": "Under uppförande 1958.",
       "geo": {
         "lat": 63.522441186534955,
         "lng": 22.531521938766957,
@@ -91,40 +144,475 @@
       }
     },
     {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Hade ett provisoriskt räcke sensommaren 1958.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lövhyddan",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Sollefteågatan 3",
+      "description": "Under uppförande 1960.",
+      "geo": {
+        "lat": 63.5220274,
+        "lng": 22.5268653,
+        "match": "address",
+        "gazetteerName": "sollefteågatan 3",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bankgatan 32",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 32",
+      "description": "Uppfördes 1962.",
+      "geo": {
+        "lat": 63.5216187,
+        "lng": 22.540861,
+        "match": "address",
+        "gazetteerName": "bankgatan 32",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Parkhusen",
       "kind": "building",
+      "alternateNames": [],
+      "description": "Under uppförande 1966."
+    },
+    {
+      "name": "Andelsringen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Under uppförande 1967 och färdig 1968–69."
+    },
+    {
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fanns kvar 1968–69.",
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kristliga folkhögskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Folkhögskolan"
+      ],
+      "description": "Folkhögskolans huvudbyggnad revs 1981.",
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5275083,
+        "lng": 22.5269437,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan i nykarleby",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Pensars",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52300251896424,
+        "lng": 22.528289334287365,
+        "match": "name",
+        "gazetteerName": "pensars gård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra Nystan",
+      "kind": "district",
       "alternateNames": []
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nygård",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
+        "match": "name",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Älvbranten",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52010876583659,
+        "lng": 22.521809223128855,
+        "match": "name",
+        "gazetteerName": "älvbranten",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Erik Sunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ej byggd omkring 1965, under uppförande 1967."
+    },
+    {
+      "name": "Wiks hotell",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fanns kvar omkring 1965.",
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ],
+      "geo": {
+        "lat": 63.5227237,
+        "lng": 22.5318378,
+        "match": "name",
+        "gazetteerName": "wiks hotell",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Asfalterades 1967.",
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Grönhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Under uppförande och färdigbyggt 1967.",
+      "geo": {
+        "lat": 63.52289328655638,
+        "lng": 22.531447179848815,
+        "match": "name",
+        "gazetteerName": "gröna huset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Västra Esplanadgatan 24",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Västra Esplanadgatan 24",
+      "description": "Ej påbörjat 1967."
+    },
+    {
+      "name": "Bröderna Sjöholms affärs- och bostadshus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Under uppförande 1982."
     }
   ],
   "events": [
     {
-      "title": "Firman börjar fotografera flygbilder",
+      "title": "Veljekset Karhumäki börjar fotografera flygbilder",
       "date": {
         "year": 1929,
         "circa": false,
         "text": "1929"
       },
-      "description": "Veljekset Karhumäki börjar fotografera flygbilder.",
+      "description": "Firman Veljekset Karhumäki, som senare gav ut minst 37 flygbildskort över Nykarleby, började fotografera flygbilder 1929.",
       "people": [
         "Niilo Karhumäki"
       ],
       "places": []
+    },
+    {
+      "title": "Hanséns café byggs",
+      "date": {
+        "year": 1936,
+        "circa": false,
+        "text": "1936"
+      },
+      "description": "Hanséns café i Nykarleby var under uppförande när Karhumäki fotograferade staden 1936.",
+      "people": [],
+      "places": [
+        "Hanséns café"
+      ]
+    },
+    {
+      "title": "Liljedahls affärshus byggs",
+      "date": {
+        "year": 1958,
+        "circa": false,
+        "text": "1958"
+      },
+      "description": "Liljedahls affärshus i Nykarleby var under uppförande 1958, då Storbron också hade ett provisoriskt räcke.",
+      "people": [],
+      "places": [
+        "Liljedahls affärshus",
+        "Storbron"
+      ]
+    },
+    {
+      "title": "Lövhyddan byggs",
+      "date": {
+        "year": 1960,
+        "circa": false,
+        "text": "1960"
+      },
+      "description": "Lövhyddan vid Sollefteågatan 3 i Nykarleby var under uppförande 1960.",
+      "people": [],
+      "places": [
+        "Lövhyddan"
+      ]
+    },
+    {
+      "title": "Bankgatan 32 uppförs",
+      "date": {
+        "year": 1962,
+        "circa": false,
+        "text": "1962"
+      },
+      "description": "Huset Bankgatan 32 i Nykarleby uppfördes 1962.",
+      "people": [],
+      "places": [
+        "Bankgatan 32"
+      ]
+    },
+    {
+      "title": "Vattentornet nyuppfört",
+      "date": {
+        "year": 1964,
+        "circa": false,
+        "text": "1964"
+      },
+      "description": "Vattentornet i Nykarleby var nyuppfört när Karhumäki fotograferade staden 1964.",
+      "people": [],
+      "places": [
+        "Vattentornet"
+      ]
+    },
+    {
+      "title": "Parkhusen byggs",
+      "date": {
+        "year": 1966,
+        "circa": false,
+        "text": "1966"
+      },
+      "description": "Parkhusen i Nykarleby var under uppförande 1966.",
+      "people": [],
+      "places": [
+        "Parkhusen"
+      ]
+    },
+    {
+      "title": "Esplanaden asfalteras",
+      "date": {
+        "year": 1967,
+        "circa": false,
+        "text": "1967"
+      },
+      "description": "Esplanaden i Nykarleby asfalterades 1967, samtidigt som Andelsringen och Grönhuset byggdes.",
+      "people": [],
+      "places": [
+        "Esplanaden",
+        "Andelsringen",
+        "Grönhuset"
+      ]
+    },
+    {
+      "title": "Folkhögskolans huvudbyggnad rivs",
+      "date": {
+        "year": 1981,
+        "circa": false,
+        "text": "1981"
+      },
+      "description": "Kristliga folkhögskolans huvudbyggnad i Nykarleby revs 1981.",
+      "people": [],
+      "places": [
+        "Kristliga folkhögskolan"
+      ]
+    },
+    {
+      "title": "Bröderna Sjöholms hus byggs",
+      "date": {
+        "year": 1982,
+        "circa": false,
+        "text": "1982"
+      },
+      "description": "Bröderna Sjöholms affärs- och bostadshus i Nykarleby var under uppförande 1982.",
+      "people": [],
+      "places": [
+        "Bröderna Sjöholms affärs- och bostadshus"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "list",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "relations": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
+      "person": "Björklund",
+      "place": "Björklunds gård söder om Floraparken",
+      "relation": "built"
     }
   ],
+  "images": [],
   "contentHash": "f3cba63441aa74fa753cbab78a77f5b47062b6243bf4229cf4f0ee9f8a0db3e7",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

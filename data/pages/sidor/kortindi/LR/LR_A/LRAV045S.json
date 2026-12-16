@@ -1,15 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAV045S.HTM",
   "title": "Kyrkogatan från klockstapeln",
-  "summary": "Utsikt från klockstapeln mot norr. Det grönmålade staketet runt Stenhustomten finns kvar. Kortet är skickat som julhälsning.",
+  "summary": "Utsikt norrut över Kyrkogatan från klockstapeln, med det grönmålade staketet kring Stenhustomten. Fotografen tog bara denna riktning, så sidans författare klättrade själv upp och fotograferade mot väster och söder.",
   "topics": [
-    "kyrkogatan",
+    "vykort",
     "klockstapeln",
-    "stenhustomten",
-    "jul"
+    "gatuvy",
+    "rosenbach"
   ],
   "people": [],
   "places": [
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Kyrkogatan",
       "kind": "street",
@@ -24,22 +37,10 @@
       }
     },
     {
-      "name": "Klockstapeln",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5228438,
-        "lng": 22.527364,
-        "match": "name",
-        "gazetteerName": "klockstapeln",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Stenhustomten",
-      "kind": "building",
-      "alternateNames": []
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Omgavs av ett grönmålat staket."
     }
   ],
   "events": [],
@@ -55,16 +56,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "ebd2c04ceb3eeb50142af68f85d05773acb10fd9e634ac48b250132ba500b3b4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

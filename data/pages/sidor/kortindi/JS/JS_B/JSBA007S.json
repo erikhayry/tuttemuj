@@ -1,14 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JS/JS_B/JSBA007S.HTM",
   "title": "Skärgård",
-  "summary": "Ett typiskt kort från Nykarlebys skärgård med långgrunda stränder. Sidan berättar om ett badhus som låg bakom en av villorna och som bara lämnat grunden kvar i vattnet.",
+  "summary": "Hemmagjort vykort från 1901 med Nykarleby skärgård, låga holmar och något som liknar en badhytt. Stefan Fors berättar att badhuset låg nära hans villa, att apotekare Wilkman ägde den gula villan och att bilden är tagen mot Bådan och Alören.",
   "topics": [
-    "skärgården",
+    "vykort",
+    "skärgård",
     "badhus",
-    "alören",
-    "bådan"
+    "villa"
   ],
   "people": [
+    {
+      "name": "Ossi",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av kortet."
+    },
+    {
+      "name": "Stefan Fors",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kommenterade kortet 2004."
+    },
     {
       "name": "Wilkman",
       "alternateNames": [],
@@ -16,29 +28,37 @@
         "apotekare"
       ],
       "description": "Ägde den gula villan ovanför vägen."
+    },
+    {
+      "name": "Erik Grahn",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Nuvarande innehavare av villan."
+    },
+    {
+      "name": "Carl-Johan Eriksson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har ett kort med samma motiv märkt Lybecks badhus."
     }
   ],
   "places": [
     {
       "name": "Lybecks badhus",
       "kind": "building",
-      "alternateNames": [
-        "Badhuset"
-      ],
-      "description": "Badhuset låg 100 meter från villan."
+      "alternateNames": [],
+      "description": "Badhus i skärgården; betongblock av grunden finns kvar under vattnet.",
+      "uses": [
+        {
+          "use": "badhus"
+        }
+      ]
     },
     {
-      "name": "Alören",
-      "kind": "island",
+      "name": "Wilkmans villa",
+      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.58255571909249,
-        "lng": 22.428276413635153,
-        "match": "name",
-        "gazetteerName": "alören",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
+      "description": "Gul villa ovanför vägen som apotekare Wilkman ägde."
     },
     {
       "name": "Bådan",
@@ -52,32 +72,39 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Alören",
+      "kind": "island",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.58255571909249,
+        "lng": 22.428276413635153,
+        "match": "name",
+        "gazetteerName": "alören",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
-  "images": [
+  "relations": [
     {
-      "image": 1,
-      "places": [
-        "Lybecks badhus",
-        "Bådan",
-        "Alören"
-      ]
+      "person": "Wilkman",
+      "place": "Wilkmans villa",
+      "relation": "owned"
+    },
+    {
+      "person": "Erik Grahn",
+      "place": "Wilkmans villa",
+      "relation": "owned"
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-08T03:29:25.175Z"
-    }
-  ],
+  "images": [],
   "contentHash": "f9d516a973cdbedfddca827fe9a25326f24ceb02ff1c857096d4f585626bf464",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

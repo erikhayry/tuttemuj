@@ -1,31 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_F/LRFQ051S.HTM",
   "title": "Kuddnäs",
-  "summary": "Kuddnäs fotat från öster. Tillbyggnaden till vänster och farstun revs när mangården 1934 gjordes om till museum.",
+  "summary": "Kuddnäs mangård sedd från öster, med tillbyggnaden och farstun som revs 1934 när gården gick från fattiggård till museum.",
   "topics": [
+    "vykort",
     "kuddnäs",
-    "mangården",
-    "museum",
-    "1934"
+    "fattiggård",
+    "museum"
   ],
   "people": [],
   "places": [
     {
       "name": "Kuddnäs",
       "kind": "farm",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Mangården på Kuddnäs",
-      "kind": "building",
       "alternateNames": [],
       "uses": [
         {
@@ -36,21 +23,29 @@
           "use": "museum",
           "startYear": 1934
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Mangården görs om till museum",
+      "title": "Kuddnäs blir museum",
       "date": {
         "year": 1934,
         "circa": false,
         "text": "1934"
       },
-      "description": "Mangården ändras från fattiggård till museum; tillbyggnaden revs.",
+      "description": "När Kuddnäs mangård blev museum 1934 revs tillbyggnaden och farstun.",
       "people": [],
       "places": [
-        "Mangården på Kuddnäs"
+        "Kuddnäs"
       ]
     }
   ],
@@ -61,21 +56,12 @@
     {
       "image": 1,
       "places": [
-        "Kuddnäs",
-        "Mangården på Kuddnäs"
+        "Kuddnäs"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "a9c034f865b20b041f795bfe4f54111f7731c9f6bbb7a35ce515d7385436f33b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

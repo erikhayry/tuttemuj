@@ -1,22 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/FG/FG_A/FGAQ050S.HTM",
   "title": "Topeliuskavalkad 2",
-  "summary": "Ett kort med Majniemi, Topelius sommarvilla, och lusthuset i Kuddnäs trädgård. Det är ett av de Topeliuskort som ingår i en serie.",
+  "summary": "Vinjettvykort med Topelius sommarvilla Majniemi, Kuddnäs sett från älven och lusthuset i Kuddnäs trädgård. Kortet skickades inom Nykarleby som en gratulation till Aina från Toini och Astrid.",
   "topics": [
+    "vykort",
     "topelius",
-    "majniemi",
     "kuddnäs",
-    "lusthuset",
-    "vykort"
+    "vinjettkort"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Topelius",
+        "Topelii"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Aina Broman",
+      "alternateNames": [
+        "Aina"
+      ],
+      "roles": [
+        "fröken"
+      ],
+      "description": "Mottagare av kortet."
+    },
+    {
+      "name": "Toini",
+      "alternateNames": [],
+      "roles": [],
+      "description": "En av avsändarna."
+    },
+    {
+      "name": "Astrid",
+      "alternateNames": [],
+      "roles": [],
+      "description": "En av avsändarna."
+    },
+    {
+      "name": "F. B. Göhler",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ],
-      "description": "Hade sin sommarvilla Majniemi."
+        "förläggare"
+      ]
     }
   ],
   "places": [
@@ -41,9 +69,8 @@
     },
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Kuddnäs från älven och lusthuset i trädgården.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -54,36 +81,35 @@
       }
     },
     {
-      "name": "Lusthuset på Kuddnäs",
+      "name": "Lusthuset i Kuddnäs trädgård",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Lusthuset i Kuddnäs trädgård."
+      "alternateNames": [
+        "Kuddnäs lusthus"
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "owned"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
         "Majniemi",
         "Kuddnäs",
-        "Lusthuset på Kuddnäs"
+        "Lusthuset i Kuddnäs trädgård"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "a4c89b310bd7ce6db6a26b0a05f418d35ca3e172dcb4c1b932e96b6e9b916a97",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

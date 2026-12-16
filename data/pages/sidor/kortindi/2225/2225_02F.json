@@ -1,21 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/2225/2225_02F.html",
   "title": "2225-2 Torget från sydväst",
-  "summary": "Flygbild över torget i Nykarleby sett från sydväst, med skolan, bankhuset, rundkiosken och busstationen. Många av husen runt torget och esplanaden är sedan dess rivna.",
+  "summary": "Flygvykort över torget i Nykarleby sett från sydväst, med Normalskolan, Rundkiosken och busstationen. Runt esplanaderna syns bland annat Liljedahls då nybyggda affärshus, Sparbanken och Samskolan. Kvarteren öster om esplanaden och söder om torget har sedan rivits helt.",
   "topics": [
     "flygbilder",
+    "vykort",
     "torget",
     "esplanaden",
-    "rivning",
-    "2225"
+    "rivning"
   ],
   "people": [],
   "places": [
     {
       "name": "Torget",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": [],
-      "description": "Stadens torg, som är motiv för flygbilden.",
+      "description": "Stadens torg, motiv för flygbilden.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -29,9 +29,8 @@
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [
-        "normen"
+        "Normen"
       ],
-      "description": "Syns i bilden kring torget.",
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -42,16 +41,34 @@
       }
     },
     {
-      "name": "Rundkiosken",
-      "kind": "landmark",
+      "name": "Helsingfors aktiebank",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Syns i bilden kring torget."
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
+    },
+    {
+      "name": "Rundkiosken",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
     },
     {
       "name": "Busstationen",
-      "kind": "other",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Syns i bilden kring torget.",
+      "uses": [
+        {
+          "use": "busstation"
+        }
+      ],
       "geo": {
         "lat": 63.52222387418698,
         "lng": 22.53014916884063,
@@ -65,7 +82,6 @@
       "name": "Östra Esplanadgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Gatan syns från norr i bilden.",
       "geo": {
         "lat": 63.52383125976564,
         "lng": 22.531867828384666,
@@ -79,7 +95,6 @@
       "name": "Västra Esplanadgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Gatan syns från norr i bilden, med Samskolan.",
       "geo": {
         "lat": 63.52218544975374,
         "lng": 22.530324736737978,
@@ -90,10 +105,83 @@
       }
     },
     {
+      "name": "Lundqvists gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Östra Esplanadgatan."
+    },
+    {
+      "name": "Bergfeldts gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Östra Esplanadgatan."
+    },
+    {
+      "name": "Hagfors gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Före detta Hagfors gård vid Östra Esplanadgatan."
+    },
+    {
+      "name": "Stadshotellet",
+      "kind": "building",
+      "alternateNames": [
+        "Pihlainens gård"
+      ],
+      "description": "Före detta Stadshotellet, vid tiden för bilden Pihlainens gård.",
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ]
+    },
+    {
+      "name": "Liljedahls affärshus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Nyligen uppfört när bilden togs.",
+      "uses": [
+        {
+          "use": "affär"
+        }
+      ],
+      "geo": {
+        "lat": 63.522441186534955,
+        "lng": 22.531521938766957,
+        "match": "name",
+        "gazetteerName": "liljedahls affärshus",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sparbanken",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
+      "geo": {
+        "lat": 63.52386396181246,
+        "lng": 22.53077221380886,
+        "match": "name",
+        "gazetteerName": "sparbanken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Samskolan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns vid Västra Esplanadgatan i bilden.",
+      "description": "Vid Västra Esplanadgatan.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52368880279052,
         "lng": 22.530872162678012,
@@ -118,26 +206,14 @@
         "Busstationen",
         "Östra Esplanadgatan",
         "Västra Esplanadgatan",
+        "Liljedahls affärshus",
+        "Sparbanken",
         "Samskolan"
       ]
-    },
-    {
-      "image": 2,
-      "places": [
-        "Torget"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-30T03:33:37.482Z"
     }
   ],
   "contentHash": "b80d1b66e3b2fefacb44ac246e3226b2c2835699b093b71982c31bcef596daec",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T17:51:38.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

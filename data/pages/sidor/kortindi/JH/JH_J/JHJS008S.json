@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_J/JHJS008S.HTM",
   "title": "Vindarnas tempel",
-  "summary": "Lusthuset i Skogsparken var en prydnad för parken men har förfallit. En motion våren 2002 ledde till uppsnyggning våren 2006.",
+  "summary": "Vykort med lusthuset Vindarnas tempel i Skogsparken, sett mot norr. Tjärnen har vuxit igen och lusthuset förföll, men en motion av stadsfullmäktigeledamot Heinonen våren 2002 ledde till upprustning vårvintern 2006.",
   "topics": [
-    "skogsparken",
     "lusthus",
-    "motion",
-    "2006"
+    "park",
+    "upprustning"
   ],
   "people": [
     {
@@ -15,10 +14,17 @@
       "roles": [
         "stadsfullmäktigeledamot"
       ],
-      "description": "Motionerade våren 2002 om uppsnyggning av lusthuset."
+      "description": "Motionerade 2002 om att rusta upp lusthuset."
     }
   ],
   "places": [
+    {
+      "name": "Vindarnas tempel",
+      "kind": "building",
+      "alternateNames": [
+        "Lusthuset i Skogsparken"
+      ]
+    },
     {
       "name": "Skogsparken",
       "kind": "landmark",
@@ -33,27 +39,39 @@
       }
     },
     {
-      "name": "Lusthuset i Skogsparken",
-      "kind": "building",
-      "alternateNames": [
-        "Vindarnas tempel"
-      ]
+      "name": "Tjärnen i Skogsparken",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Igenvuxen sedan lång tid."
     }
   ],
   "events": [
     {
-      "title": "Motionen ger resultat",
+      "title": "Motion om lusthuset",
       "date": {
-        "year": 2006,
-        "circa": true,
-        "text": "vårvintern 2006"
+        "year": 2002,
+        "circa": false,
+        "text": "våren 2002"
       },
-      "description": "Motionen om uppsnyggning av lusthuset ger resultat.",
+      "description": "Stadsfullmäktigeledamot Heinonen motionerade om att rusta upp lusthuset Vindarnas tempel i Skogsparken.",
       "people": [
         "Heinonen"
       ],
       "places": [
-        "Lusthuset i Skogsparken"
+        "Vindarnas tempel"
+      ]
+    },
+    {
+      "title": "Lusthuset rustas upp",
+      "date": {
+        "year": 2006,
+        "circa": false,
+        "text": "Vårvintern 2006"
+      },
+      "description": "Motionen om lusthuset Vindarnas tempel i Skogsparken ledde till resultat.",
+      "people": [],
+      "places": [
+        "Vindarnas tempel"
       ]
     }
   ],
@@ -64,21 +82,12 @@
     {
       "image": 1,
       "places": [
-        "Lusthuset i Skogsparken",
-        "Skogsparken"
+        "Vindarnas tempel"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "8a164a6d7988c494c7d1436cb40ad33985dfcf3e8a85da4b64086114dcfde0d9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

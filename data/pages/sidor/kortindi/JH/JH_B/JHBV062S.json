@@ -1,25 +1,51 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_B/JHBV062S.HTM",
   "title": "Nykarleby Jernvägs personvagnar",
-  "summary": "Personvagnar för Nykarleby Jernväg, fotograferade vid Kovjoki station. Bolaget köpte en passagerarvagn från Tyskland och lät tillverka kopior i Helsingfors.",
+  "summary": "Vykort med Nykarleby Jernvägs personvagnar vid Kovjoki station. Bolaget köpte en tredjeklassvagn för 28 sittande och 10 stående från Artur Koppel i Tyskland och lät sedan bygga kopior i Helsingfors.",
   "topics": [
+    "vykort",
     "järnväg",
-    "personvagnar",
-    "kovjoki"
+    "personvagnar"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Artur Koppel",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tysk tillverkare av järnvägsvagnar."
+    }
+  ],
   "places": [
     {
       "name": "Kovjoki järnvägsstation",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Platsen där vagnarna fotograferades.",
+      "alternateNames": [
+        "Kovjoki station"
+      ],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
         "match": "name",
         "gazetteerName": "kovjoki station",
         "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby Jernväg",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
         "source": "manual"
       }
     }
@@ -36,16 +62,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "2a52bb9e7d63b090ba5e5fa259bf2703be69f447798a4f179eb011e138be4991",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

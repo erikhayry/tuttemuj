@@ -1,30 +1,78 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_A/JHAQ045T.HTM",
-  "title": "Adresserat brevkort, Helsingfors",
-  "summary": "Ett adresserat kort från Nykarleby till Helsingfors, avsänt i april 1913. Sidan förklarar det gamla ordet kofvan, som betyder penningsumma.",
+  "title": "Fröken Maria Söderström",
+  "summary": "Vykort skickat från Nykarleby den 9 april 1913 till fröken Maria Söderström i Helsingfors. Avsändaren Lisi, troligen Lisi Söderström på Juthbacka, undrar om \"kofvan\", alltså pengarna hon skickat, har kommit fram.",
   "topics": [
-    "brevkort",
-    "1913",
-    "kofvan",
+    "vykort",
+    "brev",
+    "pengar",
     "ordförklaring"
   ],
-  "people": [],
-  "places": [],
-  "events": [],
-  "comicCandidate": null,
-  "pageType": "postcard",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "people": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
+      "name": "Maria Söderström",
+      "alternateNames": [],
+      "roles": [
+        "fröken"
+      ],
+      "description": "Mottagare av kortet i Helsingfors."
+    },
+    {
+      "name": "Lisi Söderström",
+      "alternateNames": [
+        "Lisi"
+      ],
+      "roles": [],
+      "description": "Avsändare, bör vara Lisi Söderström som bodde på Juthbacka."
     }
   ],
+  "places": [
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [
+        "Juthbacka herrgård"
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": "Lisi skickar kort till Maria",
+      "date": {
+        "year": 1913,
+        "month": 4,
+        "day": 9,
+        "circa": false,
+        "text": "den 9 april 1913"
+      },
+      "description": "Lisi skickade ett vykort från Nykarleby till Maria Söderström i Helsingfors för att fråga om pengarna kommit fram.",
+      "people": [
+        "Lisi Söderström",
+        "Maria Söderström"
+      ],
+      "places": []
+    }
+  ],
+  "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Lisi Söderström",
+      "place": "Juthbacka",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "3ba531f91722ada28e8c921cf009949ff0184b96969ac93ab18f8d3d1125c930",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

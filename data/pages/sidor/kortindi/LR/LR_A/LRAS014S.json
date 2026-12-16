@@ -1,24 +1,74 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAS014S.HTM",
   "title": "Seminariet",
-  "summary": "Seminariet fotat från Topeliusparken mot väster, med verkstadsbyggnaden och Normalskolan på vinden, huvudbyggnaden och kosthållet. Kortet är skickat 1905.",
+  "summary": "Seminariet sett mot väster från Topeliusparken: verkstadsbyggnaden med Normalskolan på vinden, huvudbyggnaden och kosthållet. Kortet är en gratulation från 1905 till lilla Maria från tant Hilda.",
   "topics": [
+    "vykort",
     "seminariet",
-    "normalskolan",
-    "topeliusparken",
-    "1905"
+    "skola",
+    "rosenbach"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Hilda",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skickade kortet som gratulation till lilla Maria 1905."
+    }
+  ],
   "places": [
     {
       "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
         "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariets verkstadsbyggnad",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hade Normalskolan på vinden.",
+      "uses": [
+        {
+          "use": "verkstad"
+        },
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Seminariets huvudbyggnad",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Kosthållet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Seminariets kosthåll.",
+      "uses": [
+        {
+          "use": "kosthåll"
+        }
+      ],
+      "geo": {
+        "lat": 63.526229379193424,
+        "lng": 22.525960855692333,
+        "match": "name",
+        "gazetteerName": "seminariets kosthåll",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -64,20 +114,14 @@
       "image": 1,
       "places": [
         "Seminariet",
-        "Normalskolan"
+        "Seminariets verkstadsbyggnad",
+        "Seminariets huvudbyggnad",
+        "Kosthållet"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "ff1ba23059fbc23d1101b88f43fe0bf926b8a0af7154b80e7941437181597277",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

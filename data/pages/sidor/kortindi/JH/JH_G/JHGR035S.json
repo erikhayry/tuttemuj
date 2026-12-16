@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_G/JHGR035S.HTM",
   "title": "Storbron och Brostugan",
-  "summary": "En vinterdag med rimfrost i träden och en häst med släde på Storbron. Tallarna på andra sidan älven fälldes i samband med kraftverksbygget 1984.",
+  "summary": "Vintervykort med Storbron och Brostugan, rimfrost i träden och en häst med släde på bron. Tallarna på andra sidan älven växte sig stora men fälldes vid kraftverksbygget 1984.",
   "topics": [
-    "storbron",
+    "bro",
     "vinter",
-    "kraftverket",
-    "1984"
+    "häst och släde",
+    "kraftverk"
   ],
   "people": [],
   "places": [
@@ -35,19 +35,36 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kraftverket byggdes 1984.",
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Tallarna fälls vid kraftverksbygget",
+      "title": "Tallar fälls vid kraftverksbygget",
       "date": {
         "year": 1984,
         "circa": false,
-        "text": "1984"
+        "text": "kraftverksbygget 1984"
       },
-      "description": "Tallarna på andra sidan älven fälls i samband med kraftverksbygget.",
+      "description": "Stora tallar på andra sidan älven mittemot Storbron fälldes när kraftverket byggdes 1984.",
       "people": [],
-      "places": []
+      "places": [
+        "Kraftverket",
+        "Storbron"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -62,16 +79,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
-    }
-  ],
   "contentHash": "86e5537f9de195549fadcc418439c71eb12bd7d340b732f8f336e6818276c512",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_K/JHKK031S.HTM",
-  "title": "Kyrkan och elstolpen",
-  "summary": "Kyrkan från väster, med stadens första telefonförbindelse 1890 mellan Kovjoki station och gästgiveriet. Redan 1891 fanns femton abonnenter.",
+  "title": "Kyrkan",
+  "summary": "Vykort med kyrkan och en elstolpe med plattform för telemontörer, sett från väster. Sidan berättar att staden fick telefon 1890, mellan Kovjoki station och gästgiveriet, och hade 15 abonnenter redan 1891.",
   "topics": [
-    "kyrkan",
+    "kyrka",
     "telefon",
-    "kovjoki",
-    "gästgiveriet"
+    "teknik",
+    "vykort"
   ],
   "people": [
     {
@@ -15,14 +15,16 @@
       "roles": [
         "författare"
       ],
-      "description": "Har skrivit historiken om Jakobstads Telefonbolag, som också behandlar Nykarleby."
+      "description": "Skrev historiken om Jakobstads Telefonbolag."
     }
   ],
   "places": [
     {
       "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -48,18 +50,23 @@
     {
       "name": "Gästgiveriet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Stadens första telefonförbindelse",
+      "title": "Första telefonförbindelsen",
       "date": {
         "year": 1890,
         "circa": false,
         "text": "1890"
       },
-      "description": "Telefonförbindelsen går mellan Kovjoki station och gästgiveriet.",
+      "description": "Nykarleby fick sin första telefonförbindelse, mellan Kovjoki station och gästgiveriet i staden.",
       "people": [],
       "places": [
         "Kovjoki station",
@@ -67,13 +74,13 @@
       ]
     },
     {
-      "title": "Femton telefonabonnenter",
+      "title": "15 telefonabonnenter",
       "date": {
         "year": 1891,
         "circa": false,
-        "text": "1891"
+        "text": "år 1891"
       },
-      "description": "Det finns femton abonnenter i staden.",
+      "description": "År 1891 hade Nykarleby redan 15 telefonabonnenter.",
       "people": [],
       "places": []
     }
@@ -89,16 +96,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "90a502e32beed18ee585017a3fc91512eaf31830b80b5cd4d15dd46c785446b5",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

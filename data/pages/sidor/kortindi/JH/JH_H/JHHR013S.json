@@ -1,19 +1,17 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_H/JHHR013S.HTM",
   "title": "Korsåkers kvarn",
-  "summary": "Korsåkers kvarn såldes i juli 1918 av J. W. Nesslers dödsbo och såldes i oktober 1920 vidare till en bonde från Oravais. Uppgifterna är hämtade ur Birck (1988).",
+  "summary": "Vykort med Korsåkers kvarn. J.W. Nesslers sterbhus sålde kvarnen i juli 1918 till Johan Forsbacka och Johan Johansson från Kyrkoby, och i oktober 1920 köptes den av en bonde från Oravais.",
   "topics": [
-    "korsåkers kvarn",
-    "försäljning",
-    "1918",
-    "1920"
+    "kvarn",
+    "ägarbyte"
   ],
   "people": [
     {
-      "name": "J. W. Nessler",
+      "name": "J.W. Nessler",
       "alternateNames": [],
       "roles": [],
-      "description": "Dödsboet sålde kvarnen 1918."
+      "description": "Hans sterbhus sålde kvarnen 1918."
     },
     {
       "name": "Johan Forsbacka",
@@ -26,56 +24,86 @@
     {
       "name": "Johan Johansson",
       "alternateNames": [],
-      "roles": [
-        "bonde"
-      ],
-      "description": "Köpte kvarnen 1918 tillsammans med Johan Forsbacka."
+      "roles": [],
+      "description": "Från Kyrkoby, köpte kvarnen 1918."
     }
   ],
   "places": [
     {
       "name": "Korsåkers kvarn",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
+    },
+    {
+      "name": "Kyrkoby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "name",
+        "gazetteerName": "kyrkoby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Oravais",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Hemort för bonden som köpte kvarnen 1920."
     }
   ],
   "events": [
     {
-      "title": "Korsåkers kvarn såld",
+      "title": "Kvarnen säljs 1918",
       "date": {
         "year": 1918,
         "month": 7,
         "circa": false,
-        "text": "slutet av juli 1918"
+        "text": "i slutet av juli 1918"
       },
-      "description": "Kvarnen säljs av J. W. Nesslers dödsbo.",
+      "description": "J.W. Nesslers sterbhus sålde Korsåkers kvarn till Johan Forsbacka och Johan Johansson från Kyrkoby.",
       "people": [
-        "J. W. Nessler",
+        "J.W. Nessler",
         "Johan Forsbacka",
         "Johan Johansson"
       ],
       "places": [
-        "Korsåkers kvarn"
+        "Korsåkers kvarn",
+        "Kyrkoby"
       ]
     },
     {
-      "title": "Korsåkers kvarn såld på nytt",
+      "title": "Kvarnen säljs 1920",
       "date": {
         "year": 1920,
         "month": 10,
         "circa": false,
-        "text": "oktober 1920"
+        "text": "I oktober 1920"
       },
-      "description": "Kvarnen säljs till en bonde från Oravais.",
+      "description": "Korsåkers kvarn såldes till en bonde från Oravais.",
       "people": [],
       "places": [
-        "Korsåkers kvarn"
+        "Korsåkers kvarn",
+        "Oravais"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "postcard",
   "relations": [
+    {
+      "person": "J.W. Nessler",
+      "place": "Korsåkers kvarn",
+      "relation": "owned",
+      "endYear": 1918
+    },
     {
       "person": "Johan Forsbacka",
       "place": "Korsåkers kvarn",
@@ -99,16 +127,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
-    }
-  ],
   "contentHash": "a2995deb2d28aad8052e89a4a73ad4e2037fafe5848dc6221dd937ff3b2adc2e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

@@ -1,19 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_F/LRFQ020S.HTM",
   "title": "Kuddnäsinteriör",
-  "summary": "Zacharias Topelius vagga på Kuddnäs, placerad på en ställning för att skydda barnet från golvdrag. Kortet är stämplat 1910, men Kuddnäs blev museum först 1934. Sidan förklarar att en vindskammare redan då fungerade som ett litet Topeliusmuseum.",
+  "summary": "Zacharias Topelius vagga på Kuddnäs, upphöjd för att skydda barnet från golvdrag, på ett kort stämplat 1910. Fast Kuddnäs blev museum först 1934 fanns ett litet Topeliusmuseum i vindskammaren redan när gården var fattiggård.",
   "topics": [
+    "vykort",
     "kuddnäs",
     "topelius",
-    "interiör",
-    "museum"
+    "museum",
+    "fattiggård"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
-      "roles": [],
-      "description": "Vaggan på Kuddnäs var hans."
+      "roles": []
     }
   ],
   "places": [
@@ -21,7 +21,7 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Topelius barndomshem.",
+      "description": "Fattiggård som omvandlades till museum 1934; vindskammaren var tidigare ett litet Topeliusmuseum.",
       "uses": [
         {
           "use": "fattiggård",
@@ -44,13 +44,28 @@
   ],
   "events": [
     {
+      "title": "Kortet stämplas",
+      "date": {
+        "year": 1910,
+        "month": 5,
+        "day": 14,
+        "circa": false,
+        "text": "den 14 maj 1910"
+      },
+      "description": "Vykortet med Topelius vagga på Kuddnäs stämplades.",
+      "people": [],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
       "title": "Kuddnäs blir museum",
       "date": {
         "year": 1934,
         "circa": false,
         "text": "1934"
       },
-      "description": "Kuddnäs omvandlas från fattiggård till museum över Topelius.",
+      "description": "Kuddnäs i Nykarleby omvandlades från fattiggård till museum.",
       "people": [],
       "places": [
         "Kuddnäs"
@@ -68,16 +83,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "e42ebd82387e9186b11881d5d285d176dd8afaf67dceaf1b1041588a26aadf33",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

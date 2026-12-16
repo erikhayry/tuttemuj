@@ -1,22 +1,45 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_P/JHPK029S.HTM",
   "title": "Kyrkan och Storbron",
-  "summary": "Kyrkan och Storbron med en cyklist på bilden. Sidan berättar att Gustaf Hedström blev den förste i staden med en velociped 1882, och att cykeln snart blev vanlig.",
+  "summary": "Vykort med kyrkan och Storbron där en cyklist äntligen syns i bild. Det ger anledning att berätta att Gustaf Hedström 1882 blev först i staden med en velociped.",
   "topics": [
+    "vykort",
     "cykel",
-    "kyrkan",
-    "storbron",
-    "velociped"
+    "kyrka",
+    "bro"
   ],
   "people": [
     {
       "name": "Gustaf Hedström",
       "alternateNames": [],
       "roles": [],
-      "description": "Den förste i staden med en velociped, 1882."
+      "description": "Den förste i staden som skaffade en velociped, år 1882."
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev Nykarleby stads historia del III (1988)."
     }
   ],
   "places": [
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Storbron",
       "kind": "landmark",
@@ -29,58 +52,45 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
-    },
-    {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [
     {
-      "title": "Första velocipeden i staden",
+      "title": "Första cykeln i staden",
       "date": {
         "year": 1882,
         "circa": false,
-        "text": "1882"
+        "text": "År 1882"
       },
-      "description": "Gustaf Hedström blir den förste i staden med en velociped.",
+      "description": "Gustaf Hedström blev 1882 den förste i Nykarleby som skaffade en velociped.",
       "people": [
         "Gustaf Hedström"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "År 1882 rullar Gustaf Hedström fram genom Nykarleby på stadens första velociped, och folk stannar och stirrar. Snart ska cykeln bli var mans och kvinnas.",
+    "reason": "En tydlig vändpunkt med en konkret person och ett visuellt nytt föremål.",
+    "characters": [
+      "Gustaf Hedström"
+    ],
+    "places": []
+  },
   "pageType": "postcard",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Nykarleby kyrka",
+        "Kyrkan",
         "Storbron"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-07T06:50:06.437Z"
-    }
-  ],
   "contentHash": "cfa92f17bf99ba1afd73208233fc2ee05c1a181654eb2ca69ea45255386a114a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

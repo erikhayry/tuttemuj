@@ -1,24 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_K/JHK.HTM",
   "title": "Äntligen spräcktes tolvan!",
-  "summary": "Ett albumblad fyllt med en serie från 1920. De gamlas hem och Saarela kvarn avbildas för första gången, och korten följer en tänkt vandring från Esplanaden via kyrkan till Nystaden och vidare mot Juthas.",
+  "summary": "Innehållsförteckning över en vykortsserie från Josef Herlers Bokhandel, ordnad som en vandring från Esplanaden via kyrkan till Nystaden och mot Juthas.",
   "topics": [
-    "josef herler",
-    "serie 1920",
-    "saarela kvarn",
-    "de gamlas hem"
+    "vykort",
+    "vykortsserie"
   ],
-  "people": [
-    {
-      "name": "Josef Herler",
-      "alternateNames": [],
-      "roles": [
-        "bokhandlare"
-      ],
-      "description": "Bokhandeln Josef Herlers Bokhandel i Nykarleby stod bakom serien."
-    }
-  ],
+  "people": [],
   "places": [
+    {
+      "name": "Josef Herlers Bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    },
     {
       "name": "De gamlas hem",
       "kind": "building",
@@ -35,7 +34,9 @@
     {
       "name": "Saarela kvarn",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Värnamo kvarn"
+      ]
     },
     {
       "name": "Esplanaden",
@@ -51,19 +52,6 @@
       }
     },
     {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
@@ -75,36 +63,15 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Juthas",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
     }
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "postcard",
+  "pageType": "menu",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "b6f2ad4637f2d48ee7cf932b56ac60179072c1ec1ca0c4e6bddf5a9121991113",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

@@ -1,20 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/FG/FG_A/FGAJ003S.HTM",
   "title": "Vy över slagfältet vid Juthas",
-  "summary": "En vinjettbild över slagfältet vid Juthas, där minnesmärket syns som en vit kon vid skogsbrynet. Kortet är tryckt i Tyskland.",
+  "summary": "Vykort över slagfältet vid Juthas, där monumentet syns som en vit kon vid skogsbrynet. Kortet har en vinjett med korslagda flaggor och hillebard och skickades från Åbo nyårsaftonen 1899.",
   "topics": [
+    "vykort",
     "juthas",
     "slagfält",
-    "1808–09 års krig",
-    "vykort"
+    "monument"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Aini",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare som hälsar på finska."
+    },
+    {
+      "name": "F. B. Göhler",
+      "alternateNames": [],
+      "roles": [
+        "förläggare"
+      ]
+    }
+  ],
   "places": [
     {
       "name": "Slagfältet vid Juthas",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Platsen med minnesmärket vid skogsbrynet.",
+      "alternateNames": [
+        "Juthas"
+      ],
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -25,21 +40,30 @@
       }
     },
     {
-      "name": "Juthas",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "Byn där slagfältet ligger.",
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "name": "Juthas monument",
+      "kind": "landmark",
+      "alternateNames": [
+        "Monumentet"
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Kortet avsänt från Åbo",
+      "date": {
+        "year": 1899,
+        "month": 12,
+        "day": 31,
+        "circa": false,
+        "text": "31 december 1899"
+      },
+      "description": "Ett vykort med slagfältet vid Juthas skickades från Åbo till Kausala nyårsaftonen 1899.",
+      "people": [],
+      "places": [
+        "Slagfältet vid Juthas"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "postcard",
   "relations": [],
@@ -48,20 +72,12 @@
       "image": 1,
       "places": [
         "Slagfältet vid Juthas",
-        "Juthas"
+        "Juthas monument"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "762559c3f03d021ee52001c357aa932a34abf4b1d707b3733b90d571eb2d1a85",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

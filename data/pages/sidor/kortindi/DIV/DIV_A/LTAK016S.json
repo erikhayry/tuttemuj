@@ -1,21 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/DIV/DIV_A/LTAK016S.HTM",
-  "title": "Nykarleby kyrkan",
-  "summary": "Nykarleby kyrkan från väster. Riksväg 8 gick förbi kyrkan fram till slutet av 1960-talet.",
+  "title": "Nykarleby kyrka",
+  "summary": "Julkort med Nykarleby kyrka och Storbron från väster, skickat av Selim Haglund. Samlaren minns hur ungdomarna samlades vid brofästena och fick hälsa på nästan alla som passerade. Riksväg 8 gick över bron till slutet av 1960-talet.",
   "topics": [
+    "vykort",
     "kyrkan",
-    "riksväg 8",
-    "vykort"
+    "storbron",
+    "ungdomsminnen",
+    "julkort"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Selim Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skickade kortet; farfar till Stig Haglund."
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Engagerad i Nykarlebyvyer."
+    }
+  ],
   "places": [
     {
-      "name": "Sankta Birgitta kyrka",
-      "kind": "landmark",
-      "alternateNames": [
-        "Nykarleby kyrka"
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Samlaren döptes och konfirmerades här.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
       ],
-      "description": "Kyrkan som syns från väster.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -24,23 +42,29 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Riksväg 8 går förbi kyrkan",
-      "date": {
-        "year": 1969,
-        "circa": true,
-        "text": "fram till slutet av 1960-talet"
-      },
-      "description": "Riksväg 8 går förbi kyrkan fram till slutet av 1960-talet.",
-      "people": [],
-      "places": [
-        "Sankta Birgitta kyrka"
-      ]
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Utvidgningarna vid brofästena var en samlingsplats för ungdomar; gamla räcken av gråstensplintar finns kvar.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Riksväg 8",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Gick över Storbron till slutet av 1960-talet."
     }
   ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
   "relations": [],
@@ -48,20 +72,13 @@
     {
       "image": 1,
       "places": [
-        "Sankta Birgitta kyrka"
+        "Nykarleby kyrka",
+        "Storbron"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "4911b5d14f5e0ec2c3ebc73994584a444ae782e098c91081b54fe9fdfe090988",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

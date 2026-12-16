@@ -1,23 +1,51 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/2225/2225_06F.html",
   "title": "2225-6 Norra Nystan och seminarieområdet",
-  "summary": "Flygbild över Norra Nystan och seminarieområdet, med gårdarna längs Seminariegatan och seminariets byggnader. Kortet har också kommentarer från läsare som minns området som barn.",
+  "summary": "Flygvykort över norra Nystan och seminarieområdet, med gårdarna längs Seminariegatan och seminariets kosthållsbyggnad längst bort. Samlaren namnger husen ett för ett, bland dem Burkebo och Övergards gård som tullförvaltare Petter Jacob Falck en gång ägde. Solveig Sjöskog minns hallonsnår, en ängslada och en tant som betade sin ko vid vägkanten.",
   "topics": [
     "flygbilder",
-    "nystaden",
+    "vykort",
+    "nystan",
     "seminariet",
-    "seminariegatan",
-    "minnen",
-    "2225"
+    "barndomsminnen"
   ],
   "people": [
+    {
+      "name": "Lasse Wiklund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ursprunglig ägare till gården vid Residensgatan."
+    },
+    {
+      "name": "Valdemar Westerlund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Byggde nytt på sin tomt vid Seminariegatan på 1960-talet."
+    },
+    {
+      "name": "Mona Fors",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Familjen Fors hade det gamla Westerlundska huset som sommarvilla."
+    },
+    {
+      "name": "Ragnar Fors",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Familjen Fors hade det gamla Westerlundska huset som sommarvilla."
+    },
+    {
+      "name": "Maria Boman",
+      "alternateNames": [],
+      "roles": []
+    },
     {
       "name": "Petter Jacob Falck",
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
       ],
-      "description": "Ägde en gång gården som syns på kortet."
+      "description": "Ägde en gång Övergards gård."
     },
     {
       "name": "Edman",
@@ -25,35 +53,33 @@
       "roles": [
         "lärare"
       ],
-      "description": "Byggde den nya gården vid Seminariegatan på 1970-talet."
+      "description": "Byggde en ny gård vid Seminariegatan på 1970-talet."
+    },
+    {
+      "name": "Solveig Sjöskog",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kommenterade bilden med barndomsminnen på Facebook."
+    },
+    {
+      "name": "Pehr Tonberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Samlaren fick kortet av honom 2007."
     }
   ],
   "places": [
     {
-      "name": "Seminariegatan",
-      "kind": "street",
+      "name": "Nystan",
+      "kind": "district",
       "alternateNames": [],
-      "description": "Gatan går längs vänster sida av bilden.",
+      "description": "Norra delen av stadsdelen syns på bilden.",
       "geo": {
-        "lat": 63.5261522,
-        "lng": 22.5248821,
+        "lat": 63.5221564,
+        "lng": 22.5200469,
         "match": "name",
-        "gazetteerName": "seminariegatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Residensgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "description": "Gården vid Residensgatan syns i bilden.",
-      "geo": {
-        "lat": 63.525761,
-        "lng": 22.5216271,
-        "match": "name",
-        "gazetteerName": "residensgatan",
-        "gazetteerKind": "street",
+        "gazetteerName": "nystan",
+        "gazetteerKind": "district",
         "source": "nkby-2018"
       }
     },
@@ -61,7 +87,12 @@
       "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Huvudbyggnad och uthus syns i bilden, med kosthållsbyggnaden längst bort.",
+      "description": "Seminarieområdet med kosthållsbyggnad och uthus.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -72,75 +103,177 @@
       }
     },
     {
-      "name": "Övergaards uthus",
+      "name": "Seminariegatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Tripp, trapp, trullhusen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Uthus i Nystan som brann 1982."
+      "description": "Husrad vid Seminariegatans vänstra sida."
+    },
+    {
+      "name": "Edmans gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Seminariegatan, byggd på 1970-talet."
+    },
+    {
+      "name": "Sjöskogs gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vid Seminariegatan."
+    },
+    {
+      "name": "Residensgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.525761,
+        "lng": 22.5216271,
+        "match": "name",
+        "gazetteerName": "residensgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Westerlunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tomt där Valdemar Westerlund byggde nytt på 1960-talet; det gamla huset blev familjen Fors sommarvilla.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ]
+    },
+    {
+      "name": "Burkebo",
+      "kind": "building",
+      "alternateNames": [
+        "Maria Bomans gård"
+      ]
+    },
+    {
+      "name": "Riissanens gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Övergards gård",
+      "kind": "building",
+      "alternateNames": [
+        "Övergaards gård"
+      ],
+      "description": "Gårdens uthus brann 1982."
+    },
+    {
+      "name": "Seminariets kosthållsbyggnad",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Lindbohms trädgård",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Trädgård längs åbranten i början av 1900-talet; hallonen växte kvar."
+    },
+    {
+      "name": "Bircks/Kronqvists",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gård längre upp längs älvstranden, med en äng och lada nedanför."
     }
   ],
   "events": [
+    {
+      "title": "Westerlund bygger nytt",
+      "date": {
+        "year": 1960,
+        "endYear": 1969,
+        "circa": false,
+        "text": "på sextiotalet"
+      },
+      "description": "Valdemar Westerlund byggde ett nytt hus på sin tomt vid Seminariegatan i Nystan på 1960-talet.",
+      "people": [
+        "Valdemar Westerlund"
+      ],
+      "places": [
+        "Westerlunds gård"
+      ]
+    },
+    {
+      "title": "Edman bygger ny gård",
+      "date": {
+        "year": 1970,
+        "endYear": 1979,
+        "circa": false,
+        "text": "på 1970-talet"
+      },
+      "description": "Lärare Edman byggde en ny gård vid Seminariegatan på 1970-talet.",
+      "people": [
+        "Edman"
+      ],
+      "places": [
+        "Edmans gård",
+        "Seminariegatan"
+      ]
+    },
     {
       "title": "Övergaards uthus brinner",
       "date": {
         "year": 1982,
         "circa": false,
-        "text": "1982"
+        "text": "brann 1982"
       },
-      "description": "Uthuset i Nystan brinner.",
+      "description": "Uthuset på Övergards gård i Nystan brann 1982.",
       "people": [],
       "places": [
-        "Övergaards uthus"
-      ]
-    },
-    {
-      "title": "Ny gård byggs vid Seminariegatan",
-      "date": {
-        "year": 1970,
-        "endYear": 1979,
-        "circa": false,
-        "text": "1970-talet"
-      },
-      "description": "Lärare Edman bygger den nya gården vid Seminariegatan.",
-      "people": [
-        "Edman"
-      ],
-      "places": [
-        "Seminariegatan"
+        "Övergards gård"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Petter Jacob Falck",
+      "place": "Övergards gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Valdemar Westerlund",
+      "place": "Westerlunds gård",
+      "relation": "built"
+    },
+    {
+      "person": "Edman",
+      "place": "Edmans gård",
+      "relation": "built"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
+        "Nystan",
         "Seminariegatan",
-        "Residensgatan",
-        "Seminariet",
-        "Övergaards uthus"
+        "Seminariet"
       ]
-    },
-    {
-      "image": 2,
-      "places": [
-        "Seminariegatan",
-        "Seminariet",
-        "Övergaards uthus"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-30T03:33:37.482Z"
     }
   ],
   "contentHash": "238c5e166e83e033999b754fdb1dc94d70e138cdbbf1e06bc01318a0d7749a41",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T17:54:55.660Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

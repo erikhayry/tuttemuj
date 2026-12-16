@@ -1,32 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/KM/KMA/KM_10349.html",
   "title": "Karhumäki 10349",
-  "summary": "En del av Nystaden med kyrkan och staden i bakgrunden, fotat från sydväst.",
+  "summary": "Flygbildskort nr 10349 från Veljekset Karhumäki, 1953, med en del av Nystan och kyrkan och staden i bakgrunden, sett från sydväst. Kortet skickades 1955 av Oskar på norska till fru O. Ostersen i Hägersten.",
   "topics": [
-    "karhumäki",
-    "nystaden",
-    "kyrkan",
-    "1953"
+    "vykort",
+    "flygbild",
+    "karhumäki"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Oskar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare som skrev på norska."
+    },
+    {
+      "name": "O. Ostersen",
+      "alternateNames": [],
+      "roles": [
+        "stiftskonsulent"
+      ],
+      "description": "Mottagare i Hägersten, Stockholm."
+    }
+  ],
   "places": [
     {
-      "name": "Nystaden",
+      "name": "Nystan",
       "kind": "district",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5223479,
-        "lng": 22.5198902,
+        "lat": 63.5221564,
+        "lng": 22.5200469,
         "match": "name",
-        "gazetteerName": "nystaden",
+        "gazetteerName": "nystan",
         "gazetteerKind": "district",
-        "source": "manual"
+        "source": "nkby-2018"
       }
     },
     {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -45,22 +61,14 @@
     {
       "image": 1,
       "places": [
-        "Nystaden",
-        "Nykarleby kyrka"
+        "Nystan",
+        "Kyrkan"
       ],
       "year": 1953
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-08T03:29:25.175Z"
-    }
-  ],
   "contentHash": "e24519b9a5e4136428baa81b076ceed4355ce044011e0e60f98fa5652a356582",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

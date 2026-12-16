@@ -1,13 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/AA/AA_A/AAAB001S.HTM",
   "title": "Korsningen Topeliusesplanaden–Bankgatan",
-  "summary": "Ett vykort från mitten av 1940-talet som visar Bankgatan upp mot Källbacken vid esplanaden. Den som skickade kortet minns hotellet, skräddaren och den enda bensinmacken i staden.",
+  "summary": "Vykort av Albin Aaltonen som visar Bankgatan upp mot Källbacken vid esplanaden, troligen från mitten eller slutet av 1940-talet. Kjell Övergaard, som skickade in bilden, pekar ut Wiks hotell, Finnströms skrädderi, en kiosk, stadens enda gatlykta och dess enda bensinmack.",
   "topics": [
     "vykort",
     "bankgatan",
-    "topeliusesplanaden",
-    "källbacken",
-    "1940-tal"
+    "esplanaden",
+    "hotell",
+    "bensinmackar",
+    "kiosker"
   ],
   "people": [
     {
@@ -16,7 +17,13 @@
       "roles": [
         "fotograf"
       ],
-      "description": "Vykortet är tagit av honom."
+      "description": "Gav ut vykortet."
+    },
+    {
+      "name": "Kjell Övergaard",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skickade in kortet till webbplatsen."
     }
   ],
   "places": [
@@ -24,7 +31,6 @@
       "name": "Bankgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Gatan som visas på kortet.",
       "geo": {
         "lat": 63.5222074,
         "lng": 22.5351597,
@@ -38,7 +44,6 @@
       "name": "Topeliusesplanaden",
       "kind": "street",
       "alternateNames": [],
-      "description": "Korsningen med Bankgatan visas på kortet.",
       "geo": {
         "lat": 63.523653,
         "lng": 22.531456,
@@ -52,7 +57,6 @@
       "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
-      "description": "Området bakom esplanaden som syns i bilden.",
       "geo": {
         "lat": 63.52508289999999,
         "lng": 22.5386329,
@@ -66,7 +70,7 @@
       "name": "Wiks hotell",
       "kind": "building",
       "alternateNames": [],
-      "description": "Hotell på Bankgatans vänstra sida.",
+      "description": "Till vänster i bilden, då i drift.",
       "uses": [
         {
           "use": "hotell"
@@ -85,10 +89,47 @@
       "name": "Finnströms skrädderi",
       "kind": "building",
       "alternateNames": [],
-      "description": "Skrädderi på Bankgatans högra sida.",
+      "description": "Till höger i bilden; står fortfarande kvar.",
       "uses": [
         {
           "use": "skrädderi"
+        }
+      ]
+    },
+    {
+      "name": "Forsbergs/Aaltonens kiosk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kiosken blev senare uthus vid Andra sjön.",
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bensinmacken vid Bankgatan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stadens enda bensinmack då, troligen Esso eller Standard Oil.",
+      "uses": [
+        {
+          "use": "bensinstation"
         }
       ]
     }
@@ -103,22 +144,14 @@
       "places": [
         "Bankgatan",
         "Topeliusesplanaden",
-        "Källbacken",
         "Wiks hotell",
-        "Finnströms skrädderi"
+        "Finnströms skrädderi",
+        "Forsbergs/Aaltonens kiosk"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-01T03:24:57.702Z"
-    }
-  ],
   "contentHash": "d58c181bdbe8e1e2b9c08c06e3739fc297a217457a28e4d8252ff23435699821",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:15:41.091Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

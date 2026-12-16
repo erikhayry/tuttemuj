@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/KM/KMA/KM_15433.html",
   "title": "Karhumäki 15433",
-  "summary": "Andrasjöhamnen med Långörn och Markusholmen. Sidan berättar om konsul Carl Nylunds badbrygga och badhus, där hans döttrar kunde bada, och om skutan Oma som slutade sina dagar i viken.",
+  "summary": "Vykort från 1960 över Andrasjöhamnen med Långörn och Markusholmen, där skutan Oma slutade sina dagar i viken mellan dem. Mats Blomqvist minns konsul Carl Nylunds badhus, där sommarpojken bar sötvatten så att döttrarna kunde skölja av sig saltet.",
   "topics": [
-    "andrasjöhamnen",
-    "carl nylund",
-    "badhus",
-    "oma",
-    "1960"
+    "vykort",
+    "karhumäki",
+    "bad",
+    "sjöfart"
   ],
   "people": [
     {
@@ -16,7 +15,19 @@
       "roles": [
         "konsul"
       ],
-      "description": "Lät bygga badbryggan och badhuset för sina döttrar."
+      "description": "Lät bygga en badbrygga med badhus så att hans döttrar kunde bada i havet."
+    },
+    {
+      "name": "Mats Blomqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om badhuset."
+    },
+    {
+      "name": "Karl Wenelius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gav kortet till samlingen."
     }
   ],
   "places": [
@@ -54,14 +65,22 @@
     {
       "name": "Markus-/Långörsviken",
       "kind": "waterbody",
-      "alternateNames": [],
-      "description": "Viken där skutan Oma slutade sina dagar."
+      "alternateNames": [
+        "Markusviken",
+        "Långörsviken"
+      ],
+      "description": "Viken mellan Långörn och Markusholmen där skutan Oma slutade sina dagar."
     },
     {
-      "name": "Carl Nylunds badbrygga",
+      "name": "Carl Nylunds badhus",
       "kind": "building",
       "alternateNames": [],
-      "description": "Badbrygga med badhus, med sötvatten från källan vid banvallen."
+      "description": "Badbrygga med badhus på udden nedanför båtarna; resterna syns på bilden.",
+      "uses": [
+        {
+          "use": "badhus"
+        }
+      ]
     },
     {
       "name": "Carl Nylunds villa",
@@ -70,12 +89,23 @@
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Konsul Nylund bygger ett badhus vid havet åt sina döttrar. Sommarpojken får släpa sötvatten från källan vid banvallen så att fröknarna kan skölja bort saltet efter badet.",
+    "reason": "En levande vardagsscen med tydliga roller och en lite komisk kontrast mellan fröknarna och den slitande sommarpojken.",
+    "characters": [
+      "Carl Nylund"
+    ],
+    "places": [
+      "Carl Nylunds badhus",
+      "Andrasjöhamnen"
+    ]
+  },
   "pageType": "postcard",
   "relations": [
     {
       "person": "Carl Nylund",
-      "place": "Carl Nylunds badbrygga",
+      "place": "Carl Nylunds badhus",
       "relation": "built"
     }
   ],
@@ -87,21 +117,13 @@
         "Långörn",
         "Markusholmen",
         "Markus-/Långörsviken",
-        "Carl Nylunds badbrygga"
+        "Carl Nylunds badhus"
       ],
       "year": 1960
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "80fa48b2be7bf3ef5776ffd06948cfaa0b2968baf87d73d01a9e771c5a86623c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

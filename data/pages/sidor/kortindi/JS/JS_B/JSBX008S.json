@@ -1,14 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JS/JS_B/JSBX008S.HTM",
   "title": "Älven från Topeliusparken",
-  "summary": "Älven från Topeliusparken mot norr. Sidan berättar om den lilla holmen Madagaskar, som förr hette Färgargrund och senare Gräsgrundet, och som nu nästan vuxit ihop med älvstranden.",
+  "summary": "Hemmagjort kort med älven sedd norrut från Topeliusparken, skrivet av Emil den 3 september 1902 med latinska citat. Holmen Madagaskar, tidigare Färgargrund, hade då ännu inte börjat bildas i viken.",
   "topics": [
-    "topeliusparken",
-    "madagaskar",
+    "vykort",
     "älven",
-    "1902"
+    "park",
+    "kärleksbrev"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Emil",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare som skrev kortet till sin fästmö."
+    },
+    {
+      "name": "Mandi Rauda",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mottagare i Helsingfors."
+    }
+  ],
   "places": [
     {
       "name": "Topeliusparken",
@@ -24,36 +37,48 @@
       }
     },
     {
+      "name": "Älven",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Lappo å"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Madagaskar",
       "kind": "island",
       "alternateNames": [
         "Färgargrund",
         "Gräsgrundet"
-      ]
+      ],
+      "description": "Liten holme i viken som bildats under 1900-talet och nästan vuxit ihop med älvstranden."
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Den lärde unge Emil åker tåg från Nykarleby till Kovjoki och skriver, medan han väntar på tåget söderut, ett blyertskort på halvlatin till sin fästmö i Helsingfors.",
+    "reason": "En rekonstruerad scen med en tydlig person, en resa och en kärlekshälsning.",
+    "characters": [
+      "Emil",
+      "Mandi Rauda"
+    ],
+    "places": [
+      "Topeliusparken"
+    ]
+  },
   "pageType": "postcard",
   "relations": [],
-  "images": [
-    {
-      "image": 1,
-      "places": [
-        "Topeliusparken"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-08T03:29:25.175Z"
-    }
-  ],
+  "images": [],
   "contentHash": "375f179e607d7863c47af9afdd194a5743e0c8fd5e31cab65e27e1389a6ddecb",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

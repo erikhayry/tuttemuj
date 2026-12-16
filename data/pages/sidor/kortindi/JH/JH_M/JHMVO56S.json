@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_M/JHMVO56S.HTM",
   "title": "Döbelnsgränd",
-  "summary": "Döbelnsgränd fotad från norr av Arne Jernström. Sidan påpekar att von Döbeln inte låg sjuk i gården före slaget vid Juthas, och att gården på en bildtext kallas det gamla tullhuset.",
+  "summary": "Vykort av Döbelnsgränd mot norr, efter ett foto av Arne Jernström. Woldemar Backman beskriver huset som v. Döbelns gård, det gamla tullhuset, där den nordligaste delen tillkom 1875.",
   "topics": [
-    "döbelnsgränd",
+    "gata",
+    "tullhus",
     "döbeln",
-    "branden 1858",
-    "tullhuset"
+    "vykort"
   ],
   "people": [
     {
@@ -14,29 +14,48 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
+      ]
+    },
+    {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": [
+        "författare"
       ],
-      "description": "Fotograf för bilden."
+      "description": "Skrev om Nykarleby forna stadsplan och gårdsägarna."
     },
     {
       "name": "von Döbeln",
-      "alternateNames": [],
+      "alternateNames": [
+        "v. Döbeln"
+      ],
       "roles": [],
-      "description": "Låg enligt sidan inte sjuk i gården före slaget vid Juthas."
+      "description": "Låg inte sjuk i gården före slaget vid Juthas."
     }
   ],
   "places": [
     {
       "name": "Döbelnsgränd",
       "kind": "street",
-      "alternateNames": []
+      "alternateNames": [
+        "Döbelns gränd"
+      ],
+      "geo": {
+        "lat": 63.5220775087621,
+        "lng": 22.525682630490916,
+        "match": "name",
+        "gazetteerName": "döbelns gränd",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
     },
     {
-      "name": "Döbelns gård",
+      "name": "Döbelns hus",
       "kind": "building",
       "alternateNames": [
+        "v. Döbelns gård",
         "Det gamla tullhuset"
       ],
-      "description": "Kallas även det gamla tullhuset.",
       "uses": [
         {
           "use": "tullhus"
@@ -50,9 +69,49 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Tillbyggnad av Döbelns gård",
+      "date": {
+        "year": 1875,
+        "circa": false,
+        "text": "1875"
+      },
+      "description": "Den nordligaste delen av v. Döbelns gård, närmast kyrkan, byggdes till 1875.",
+      "people": [],
+      "places": [
+        "Döbelns hus"
+      ]
+    },
+    {
+      "title": "Branden",
+      "date": {
+        "year": 1858,
+        "circa": false,
+        "text": "branden (1858)"
+      },
+      "description": "Nykarleby drabbades av en brand 1858.",
+      "people": [],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
   "pageType": "postcard",
   "relations": [],
@@ -61,20 +120,13 @@
       "image": 1,
       "places": [
         "Döbelnsgränd",
-        "Döbelns gård"
+        "Döbelns hus",
+        "Nykarleby kyrka"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "a3636d63ada1be6a20379173c38dafeeaf15a092cd280ff0ca594a44fbacd4d9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

@@ -1,29 +1,74 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_J/JHJQ036T.HTM",
-  "title": "Adresserat brevkort från 1934",
-  "summary": "Ett adresserat brevkort från Nykarleby 1934 till Uleåborg. Sidan funderar över en märklig uppgift i texten och över att stämpeln bara står Nykarleby på svenska.",
+  "title": "Fru Agnes Bergroth",
+  "summary": "Kort från Nykarleby i juli 1934 till bankdirektörskan Agnes Bergroth på Torggatan i Uleåborg. Avsändaren CJ har kommit fram med autobussen, mötts av fröken R och bor hos fröken Skog.",
   "topics": [
-    "brevkort",
-    "1934",
-    "stämpel"
+    "vykort",
+    "resa",
+    "buss"
   ],
-  "people": [],
-  "places": [],
-  "events": [],
-  "comicCandidate": null,
-  "pageType": "postcard",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "people": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
+      "name": "Agnes Bergroth",
+      "alternateNames": [],
+      "roles": [
+        "bankdirektörska"
+      ],
+      "description": "Mottagare av kortet i Uleåborg."
+    },
+    {
+      "name": "Carl J. Bergroth",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Förmodligen Agnes Bergroths make."
+    },
+    {
+      "name": "Fröken Skog",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändaren bodde hos henne i Nykarleby."
     }
   ],
+  "places": [
+    {
+      "name": "Torggatan 10",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Uleåborg Torggatan 10",
+      "description": "Adress i Uleåborg."
+    },
+    {
+      "name": "Uleåborg",
+      "kind": "other",
+      "alternateNames": []
+    }
+  ],
+  "events": [
+    {
+      "title": "Ankomst till Nykarleby med autobuss",
+      "date": {
+        "year": 1934,
+        "month": 7,
+        "circa": false,
+        "text": "Nykarleby 18.7.34 ... Anlände igår"
+      },
+      "description": "Avsändaren CJ kom till Nykarleby med autobuss och möttes av fröken R.",
+      "people": [],
+      "places": []
+    }
+  ],
+  "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Agnes Bergroth",
+      "place": "Torggatan 10",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "97d5efe742a5510593758a00ee4c8af668d7a70981b4ba7696f87319ea3d0dde",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

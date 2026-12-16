@@ -1,14 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAR023S.HTM",
   "title": "Nybroforsen",
-  "summary": "Nybroforsen från tiden när Topeliusgatan och Lybecksgatan bildade en esplanad. Sidan berättar om nejonögonfisket nedanför kraftverksdammen under författarens uppväxt.",
+  "summary": "Nybroforsen från den tid då Topeliusgatan och Lybecksgatan bildade en esplanad, med Lybeckska gården till höger. Författaren minns höstkvällarnas nejonögonfiske nedanför kraftverksdammen, där man tog de hala fiskarna med ullvante.",
   "topics": [
-    "nybroforsen",
-    "nejonögonfiske",
-    "lybecksgatan",
-    "barndom"
+    "vykort",
+    "fiske",
+    "nejonöga",
+    "kraftverk"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Petteri",
+      "alternateNames": [],
+      "roles": [],
+      "description": "En riktig storfiskare vid nejonögonfisket."
+    }
+  ],
   "places": [
     {
       "name": "Nybroforsen",
@@ -21,19 +28,6 @@
         "gazetteerName": "nybroforsen",
         "gazetteerKind": "waterbody",
         "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Lybeckska gården",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.524822180066515,
-        "lng": 22.529184560208723,
-        "match": "name",
-        "gazetteerName": "lybeckska gården",
-        "gazetteerKind": "building",
-        "source": "manual"
       }
     },
     {
@@ -63,9 +57,23 @@
       }
     },
     {
+      "name": "Lybeckska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524822180066515,
+        "lng": 22.529184560208723,
+        "match": "name",
+        "gazetteerName": "lybeckska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Kraftverksdammen",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Nedanför dammen fiskade man nejonögon på höstkvällarna.",
       "geo": {
         "lat": 63.5255386,
         "lng": 22.5281527,
@@ -77,7 +85,18 @@
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "På höstkvällarna samlas folk nedanför kraftverksdammen för att fånga hala nejonögon med ullvantar, och Petteri är den store mästaren. Sedan följer den långa proceduren med kalk, halster och inläggning.",
+    "reason": "En stämningsfull och lite komisk vardagsscen med en tydlig huvudperson.",
+    "characters": [
+      "Petteri"
+    ],
+    "places": [
+      "Kraftverksdammen",
+      "Nybroforsen"
+    ]
+  },
   "pageType": "postcard",
   "relations": [],
   "images": [
@@ -85,22 +104,14 @@
       "image": 1,
       "places": [
         "Nybroforsen",
-        "Lybeckska gården",
         "Topeliusgatan",
-        "Lybecksgatan"
+        "Lybecksgatan",
+        "Lybeckska gården"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "30da21715f3fd9869ae2638a448679f9b1f6b557ec26834fa18d9efbcf46f015",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

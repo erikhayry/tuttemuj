@@ -113,10 +113,17 @@
       "description": "Den smalspåriga järnvägens station vid Bangatan; revs 1986.",
       "uses": [
         {
-          "use": "tågstation"
+          "use": "järnvägsstation",
+          "endYear": 1916
+        },
+        {
+          "use": "leksaksfabrik"
         },
         {
           "use": "barnträdgård"
+        },
+        {
+          "use": "plåtslageri"
         }
       ],
       "geo": {
@@ -138,6 +145,9 @@
       "kind": "building",
       "alternateNames": [],
       "uses": [
+        {
+          "use": "lokstall"
+        },
         {
           "use": "brandstation",
           "startYear": 1959
@@ -313,22 +323,18 @@
       "Gamla stationshuset"
     ]
   },
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Emil Grön",
+      "place": "Gamla stationshuset",
+      "relation": "ran",
+      "startYear": 1967
+    },
+    {
+      "person": "Emil Grön",
       "place": "Munsalavägen 26",
-      "relation": "ran"
-    },
-    {
-      "person": "Runar Renvall",
-      "place": "Andrasjö strandväg 277 b",
-      "relation": "built"
-    },
-    {
-      "person": "Marianne Renvall",
-      "place": "Andrasjö strandväg 277 b",
-      "relation": "owned"
+      "relation": "worked"
     }
   ],
   "images": [
@@ -370,7 +376,7 @@
     {
       "image": 5,
       "places": [
-        "Andrasjö strandväg 277 b"
+        "Gamla stationshuset"
       ]
     }
   ],
@@ -378,8 +384,8 @@
     {
       "skill": "enrich-pages",
       "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-16T03:52:23.191Z"
     }
   ],
   "contentHash": "db66c14a0d4c813408ebd678fbc435aecc403e902008827b16a9b48db70dfcbd",

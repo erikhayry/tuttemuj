@@ -1,15 +1,36 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/KM/KMA/KM_02604.html",
   "title": "Karhumäki 2604",
-  "summary": "Kvarndammen och Brunnsholmarna i nedre högerkant, fotat från sydväst med Juthasvägen i förgrunden.",
+  "summary": "Flygbildskort nr 2604 från Veljekset Karhumäki, 1936, taget från sydväst med Juthasvägen i förgrunden och Kvarndammen och Brunnsholmarna nere till höger. Kortet skickades 1951 från Noormarkku med en finsk hälsning som nämner Fylgiahemmet, som finns kvar.",
   "topics": [
-    "karhumäki",
-    "kvarndammen",
-    "brunnsholmarna",
-    "1936"
+    "vykort",
+    "flygbild",
+    "karhumäki"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Aarne Tuomala",
+      "alternateNames": [],
+      "roles": [
+        "direktör"
+      ],
+      "description": "Mottagare i Raumo."
+    }
+  ],
   "places": [
+    {
+      "name": "Juthasvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5058416,
+        "lng": 22.5287879,
+        "match": "name",
+        "gazetteerName": "juthasvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Kvarndammen",
       "kind": "waterbody",
@@ -29,17 +50,11 @@
       }
     },
     {
-      "name": "Juthasvägen",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5058416,
-        "lng": 22.5287879,
-        "match": "name",
-        "gazetteerName": "juthasvägen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "name": "Fylgiahemmet",
+      "kind": "building",
+      "alternateNames": [
+        "Fylgia"
+      ]
     }
   ],
   "events": [],
@@ -50,23 +65,15 @@
     {
       "image": 1,
       "places": [
+        "Juthasvägen",
         "Kvarndammen",
-        "Brunnsholmarna",
-        "Juthasvägen"
+        "Brunnsholmarna"
       ],
       "year": 1936
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-08T03:29:25.175Z"
-    }
-  ],
   "contentHash": "8732f63d1c1aa1d9278967f9767a614ccac1ec6e0c5ce5d4ab9c13a824a4582f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

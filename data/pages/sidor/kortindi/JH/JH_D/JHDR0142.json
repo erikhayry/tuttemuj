@@ -1,23 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_D/JHDR0142.HTM",
   "title": "Stadsfjärden",
-  "summary": "En fors som blivit en sjö. Byggnaden till vänster hörde till Engs tellblocksfabrik, som etablerades i det gamla garveriet när garveriverksamheten lades ner.",
+  "summary": "Där forsen en gång brusade ligger nu \"Stadsfjärden\", juni 2002. Till vänster skymtar bröderna Engs tellblocksfabrik, startad i den gamla bryggerikällaren när garveriet lades ner på 1950-talet, och skribenten minns turerna med pappas grå Bedford för att leverera blocken.",
   "topics": [
-    "stadsfjärden",
-    "tellblock",
-    "garveriet",
-    "2002"
+    "då och nu",
+    "industri",
+    "garveri",
+    "betongblock",
+    "barndomsminnen",
+    "järnväg"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Bröderna Eng",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Drev tellblocksfabriken."
+    },
+    {
+      "name": "Pappa",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skribentens far, som körde ut blocken som extraknäck."
+    }
+  ],
   "places": [
     {
       "name": "Stadsfjärden",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "En fors som förvandlats till en sjö."
+      "description": "Den uppdämda delen av älven där forsen förr fanns."
     },
     {
-      "name": "Engs tellblocksfabrik",
+      "name": "Bröderna Engs Tellblocksfabrik",
       "kind": "building",
       "alternateNames": [],
       "description": "Tillverkade betonghålblock i den gamla bryggerikällaren.",
@@ -28,35 +43,101 @@
       ]
     },
     {
-      "name": "Garveriet",
+      "name": "Gamla garveriet",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Det gamla garveriet, där de färdiga blocken lagrades.",
+      "alternateNames": [
+        "Engs garveri"
+      ],
+      "description": "Det röda uthuset; garveriet lades ner på 1950-talet.",
       "uses": [
         {
           "use": "garveri"
         }
       ]
+    },
+    {
+      "name": "Bryggerikällaren",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ],
+      "geo": {
+        "lat": 63.52100957579514,
+        "lng": 22.525061657401842,
+        "match": "name",
+        "gazetteerName": "bryggeriet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Vasa station",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Gyllenbergs fabrik",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tillverkade maskiner för tellblock."
     }
   ],
   "events": [
     {
-      "title": "Tellblocksfabriken etableras",
+      "title": "Tellblocksfabriken startar",
       "date": {
         "year": 1950,
-        "circa": true,
-        "text": "när garveriverksamheten lades ner på femtiotalet"
+        "endYear": 1959,
+        "circa": false,
+        "text": "på femtiotalet"
       },
-      "description": "Engs tellblocksfabrik etableras när garveriverksamheten lades ner.",
+      "description": "Bröderna Eng startade en fabrik för betonghålblock i den gamla bryggerikällaren i Nykarleby när garveriet lades ner på 1950-talet.",
+      "people": [
+        "Bröderna Eng"
+      ],
+      "places": [
+        "Bröderna Engs Tellblocksfabrik",
+        "Gamla garveriet",
+        "Bryggerikällaren"
+      ]
+    },
+    {
+      "title": "Ett av de sista ångloken",
+      "date": {
+        "year": 1970,
+        "circa": true,
+        "text": "Omkring 1970"
+      },
+      "description": "Skribenten såg vid Vasa station ett ånglok med vagnar lastade med björkved, troligen ett av de sista i reguljär godstrafik.",
       "people": [],
       "places": [
-        "Engs tellblocksfabrik"
+        "Vasa station"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En liten pojke följer med pappa i den grå Bedforden för att köra ut betongblock från Kelviå till Vasa. Vid Vasa station får han se ett av de sista ångloken, och drömmen om att bli lokförare tar fart.",
+    "reason": "Ett varmt far-son-minne med resa, tungt arbete och en drömskapande scen.",
+    "characters": [
+      "Pappa"
+    ],
+    "places": [
+      "Bröderna Engs Tellblocksfabrik",
+      "Vasa station"
+    ]
+  },
   "pageType": "photo",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Bröderna Eng",
+      "place": "Bröderna Engs Tellblocksfabrik",
+      "relation": "ran"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -65,16 +146,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "0af112a533747e6684e02d352f869bed1c3adde1c486bbc0423d58cd707dd60d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

@@ -1,14 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/EG/EG_A/EGAE0082.HTM",
   "title": "Våningshus",
-  "summary": "Grundfeldtska huset revs i mars 1961. Efter rivningen uppfördes Aravahus 1961–62 av Löf & Nylund, och stadsbiblioteket fanns en tid i en hörnbyggnad.",
+  "summary": "Foto från juni 2002 av hyreshuset som ersatte Grundfeldtska huset, rivet i mars 1961. Det nya Aravahuset i fyra våningar byggdes 1961–62 av Löf & Nylund. I hörnlokalen fanns stadsbiblioteket 1962–74.",
   "topics": [
-    "grundfeldtska huset",
     "rivning",
-    "aravahus",
-    "stadsbiblioteket"
+    "hyreshus",
+    "stadsbiblioteket",
+    "grundfeldtska huset"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Kaj Englund",
+      "alternateNames": [],
+      "roles": [
+        "arkitekt"
+      ],
+      "description": "Hans arkitektkontor i Helsingfors ritade hyreshuset."
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Citeras ur Nykarleby stads historia (1988)."
+    }
+  ],
   "places": [
     {
       "name": "Grundfeldtska huset",
@@ -25,79 +40,66 @@
       }
     },
     {
-      "name": "Aravahus",
+      "name": "Grondfeltas",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Uppfört 1961–62 av Löf & Nylund.",
+      "alternateNames": [
+        "Grundfeldtska hyreshuset"
+      ],
+      "description": "Aravahus i fyra våningar med 19 bostäder och en affärslokal, byggt 1961–62.",
       "uses": [
         {
-          "use": "hyreshus"
-        }
-      ]
-    },
-    {
-      "name": "Stadsbiblioteket",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Låg i en hörnbyggnad 1962–74.",
-      "uses": [
+          "use": "bostäder",
+          "startYear": 1962
+        },
         {
           "use": "bibliotek",
           "startYear": 1962,
           "endYear": 1974
         }
-      ],
-      "geo": {
-        "lat": 63.523042627586705,
-        "lng": 22.53046318427079,
-        "match": "name",
-        "gazetteerName": "stadsbiblioteket",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Grundfeldtska huset revs",
+      "title": "Grundfeldtska huset rivs",
       "date": {
         "year": 1961,
         "month": 3,
         "circa": false,
-        "text": "mars 1961"
+        "text": "i mars 1961"
       },
-      "description": "Grundfeldtska huset revs.",
+      "description": "Grundfeldtska huset i Nykarleby revs i mars 1961.",
       "people": [],
       "places": [
         "Grundfeldtska huset"
       ]
     },
     {
-      "title": "Aravahus uppförs",
+      "title": "Nytt hyreshus byggs",
       "date": {
         "year": 1961,
         "endYear": 1962,
         "circa": false,
-        "text": "1961–62"
+        "text": "1961—62"
       },
-      "description": "Aravahus uppförs av byggnadsfirman Löf & Nylund.",
+      "description": "Byggnadsfirman Löf & Nylund uppförde 1961–62 ett Aravahus i fyra våningar på Grundfeldtska tomten.",
       "people": [],
       "places": [
-        "Aravahus"
+        "Grondfeltas"
       ]
     },
     {
-      "title": "Stadsbiblioteket i hörnbyggnaden",
+      "title": "Stadsbiblioteket i hörnlokalen",
       "date": {
         "year": 1962,
         "endYear": 1974,
         "circa": false,
-        "text": "1962–74"
+        "text": "1962—74"
       },
-      "description": "Stadsbiblioteket finns i hörnbyggnaden.",
+      "description": "Stadsbiblioteket låg 1962–74 i hörnlokalen i det nya hyreshuset på Grundfeldtska tomten.",
       "people": [],
       "places": [
-        "Stadsbiblioteket"
+        "Grondfeltas"
       ]
     }
   ],
@@ -108,21 +110,13 @@
     {
       "image": 1,
       "places": [
-        "Aravahus"
+        "Grondfeltas"
       ],
       "year": 2002
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "92449e0327d690351d9e9d63c0d3db2dc503581ca07905c3f40c9d48cef68614",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

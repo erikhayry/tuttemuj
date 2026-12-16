@@ -1,26 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAQO53S.HTM",
   "title": "Kuddnäs",
-  "summary": "Kuddnäs fotat på 1870-talet av seminarielektor Lindskog, med Zacharias Topelius i förgrunden. Samma foto används i stadens historia del II.",
+  "summary": "Topelius barndomshem Kuddnäs med Zacharias Topelius i förgrunden, fotograferat på 1870-talet av seminarielektor Lindskog. Vykortet gavs ut av L. Rosenbacks Pappershandel och skickades 1904 från Nykarleby till Jakobstad.",
   "topics": [
-    "kuddnäs",
+    "vykort",
     "topelius",
-    "foto",
-    "1870-talet"
+    "kuddnäs",
+    "rosenbach"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Topelius"
+      ],
       "roles": []
     },
     {
       "name": "Lindskog",
       "alternateNames": [],
       "roles": [
-        "seminarielektor"
+        "seminarielektor",
+        "fotograf"
       ],
-      "description": "Fotograf för bilden."
+      "description": "Tog fotografiet på 1870-talet."
+    },
+    {
+      "name": "L. Rosenback",
+      "alternateNames": [
+        "L. Rosenbach"
+      ],
+      "roles": [
+        "förläggare"
+      ]
     }
   ],
   "places": [
@@ -37,21 +49,31 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "L. Rosenbacks Pappershandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "pappershandel"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Kuddnäs fotograferas",
+      "title": "Lindskog fotograferar Kuddnäs",
       "date": {
         "year": 1870,
         "endYear": 1879,
-        "circa": true,
-        "text": "1870-talet"
+        "circa": false,
+        "text": "på 1870-talet"
       },
-      "description": "Seminarielektor Lindskog fotograferar Kuddnäs med Zacharias Topelius i förgrunden.",
+      "description": "Seminarielektor Lindskog fotograferade Kuddnäs med Zacharias Topelius i förgrunden.",
       "people": [
-        "Zacharias Topelius",
-        "Lindskog"
+        "Lindskog",
+        "Zacharias Topelius"
       ],
       "places": [
         "Kuddnäs"
@@ -62,9 +84,9 @@
   "pageType": "postcard",
   "relations": [
     {
-      "person": "Zacharias Topelius",
-      "place": "Kuddnäs",
-      "relation": "lived"
+      "person": "L. Rosenback",
+      "place": "L. Rosenbacks Pappershandel",
+      "relation": "ran"
     }
   ],
   "images": [
@@ -75,16 +97,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "c0cdcd6bc08c181e0c3e3dcd7379a8d99939df50bf13d3a9d258c6f3c27be223",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

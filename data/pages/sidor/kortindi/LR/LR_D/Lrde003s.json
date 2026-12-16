@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_D/Lrde003s.htm",
   "title": "Boulevarden",
-  "summary": "Esplanaden fotad från Bankgatan mot norr, med en tillbakablick på namnändringar och kiosken Rundkiosken. Sidan nämner också Erik Bergmans plats, uppkallad efter kompositören.",
+  "summary": "Boulevarden vid korsningen Topeliusesplanaden–Bankgatan, sedd mot norr med Wiks hotell närmast till höger. Av husen står bara bankhuset kvar; gatan har bytt namn flera gånger, och fram till omkring 1974 stod Rundkiosken vid Bankgatan.",
   "topics": [
-    "topeliusesplanaden",
-    "namnändring",
-    "rundkiosken",
-    "erik bergman"
+    "vykort",
+    "gatunamn",
+    "esplanaden",
+    "kiosk",
+    "ryska kavalleriet"
   ],
   "people": [
     {
@@ -15,25 +16,35 @@
       "roles": [
         "kompositör"
       ],
-      "description": "Har fått torghörnet uppkallat efter sig."
+      "description": "Hedrad med Erik Bergmans plats vid torghörnet."
+    },
+    {
+      "name": "Nils Widd",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade pälsfarm på Frillmossen, dit Rundkiosken flyttades."
     }
   ],
   "places": [
     {
-      "name": "Topeliusesplanaden",
+      "name": "Rådhusboulevarden",
       "kind": "street",
       "alternateNames": [
-        "Västra esplanaden",
-        "Östra esplanaden",
-        "Rådhusboulevarden"
+        "Boulevarden",
+        "Topeliusesplanaden",
+        "Vestra Esplanadgatan",
+        "Västra Esplanadgatan",
+        "Östra Esplanadgatan",
+        "Pigränna"
       ],
+      "nameOrigin": "Hette Rådhusboulevarden i första stadsplanen efter branden, blev Vestra och Östra Esplanadgatan 1911–1912 och Topeliusesplanaden i början av 1990-talet.",
       "geo": {
-        "lat": 63.523653,
-        "lng": 22.531456,
+        "lat": 63.52565330483864,
+        "lng": 22.532197318659374,
         "match": "name",
-        "gazetteerName": "topeliusesplanaden",
+        "gazetteerName": "rådhusboulevarden",
         "gazetteerKind": "street",
-        "source": "nkby-2018"
+        "source": "manual"
       }
     },
     {
@@ -50,27 +61,25 @@
       }
     },
     {
-      "name": "Rundkiosken",
+      "name": "Bankhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Oval kiosk vid Bankgatan, flyttad till Frillmossen.",
+      "description": "Det enda huset på kortet som finns kvar.",
       "uses": [
         {
-          "use": "kiosk"
+          "use": "bank"
         }
       ]
-    },
-    {
-      "name": "Erik Bergmans plats",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Torghörnet som döptes efter kompositören Erik Bergman.",
-      "nameOrigin": "Torghörnet fick sitt namn för att hedra kompositören Erik Bergman, en av stadens kända söner."
     },
     {
       "name": "Wiks hotell",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ],
       "geo": {
         "lat": 63.5227237,
         "lng": 22.5318378,
@@ -79,60 +88,116 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Erik Bergmans plats",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Torghörnet döpt efter kompositören Erik Bergman."
+    },
+    {
+      "name": "Rundkiosken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Oval kiosk vid Bankgatan fram till omkring 1974; flyttades sedan till Nils Widds pälsfarm på Frillmossen som servicehus.",
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
+    },
+    {
+      "name": "Frillmossen",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Stadsträdgården",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Esplanaden får nytt namn",
+      "title": "Rådhusboulevarden byter namn",
       "date": {
         "year": 1911,
+        "endYear": 1912,
         "circa": false,
-        "text": "1911"
+        "text": "namnet ändrades 1911 och fastställdes i och med den 1912 antagna stadsplanen"
       },
-      "description": "Rådhusboulevarden byter namn till Vestra- och Östra Esplanadgatan.",
+      "description": "Rådhusboulevarden i Nykarleby döptes om till Vestra och Östra Esplanadgatan 1911, och namnet fastställdes i stadsplanen 1912.",
       "people": [],
       "places": [
-        "Topeliusesplanaden"
+        "Rådhusboulevarden"
       ]
     },
     {
-      "title": "Rundkiosken rivs",
+      "title": "Gångarna blir gräsmatta",
+      "date": {
+        "year": 1970,
+        "endYear": 1979,
+        "circa": false,
+        "text": "under sjuttiotalet"
+      },
+      "description": "Gångarna på esplanaden i Nykarleby ersattes under protester med gräsmatta.",
+      "people": [],
+      "places": [
+        "Rådhusboulevarden"
+      ]
+    },
+    {
+      "title": "Rundkiosken flyttas",
       "date": {
         "year": 1974,
         "circa": true,
-        "text": "omkring 1974"
+        "text": "fram till omkring 1974"
       },
-      "description": "Den ovala kiosken Rundkiosken vid Bankgatan tas bort.",
+      "description": "Rundkiosken vid Bankgatan stod kvar till omkring 1974 och blev sedan servicehus vid Nils Widds pälsfarm på Frillmossen.",
+      "people": [
+        "Nils Widd"
+      ],
+      "places": [
+        "Rundkiosken",
+        "Frillmossen"
+      ]
+    },
+    {
+      "title": "Esplanaden blir Topeliusesplanaden",
+      "date": {
+        "year": 1990,
+        "circa": false,
+        "text": "i början på nittiotalet"
+      },
+      "description": "Esplanaden i Nykarleby fick namnet Topeliusesplanaden.",
       "people": [],
       "places": [
-        "Rundkiosken"
+        "Rådhusboulevarden"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Nils Widd",
+      "place": "Frillmossen",
+      "relation": "ran"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Topeliusesplanaden",
+        "Rådhusboulevarden",
         "Bankgatan",
-        "Wiks hotell",
-        "Erik Bergmans plats"
+        "Bankhuset",
+        "Wiks hotell"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "975ba99ebd7ae10efbda00970c493d898babffc3e923a01e4397250510a799a8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

@@ -1,19 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAK022S.HTM",
-  "title": "Kyrkan",
-  "summary": "Kyrkan en vårvinterdag. Gråstenskällaren finns kvar under vattnet. Sidan berättar om ett barndomsrykte om en hemlig gång från källaren till Normalskolan, som författaren undersökte utan att hitta något.",
+  "title": "Kyrkan en vårvinterdag",
+  "summary": "Nykarleby kyrka en vårvinterdag på ett vykort där utgivaren ritat i konturerna. Magasinet till vänster revs vid den senaste dammhöjningen, men gråstenskällaren ligger kvar under vattnet – och skolbarnen trodde att en hemlig gång ledde därifrån till Normalskolan.",
   "topics": [
-    "kyrkan",
-    "gråstenskällaren",
-    "hemlig gång",
-    "barndom"
+    "vykort",
+    "kyrka",
+    "rosenbach",
+    "skolminnen"
   ],
   "people": [],
   "places": [
     {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -24,22 +31,25 @@
       }
     },
     {
-      "name": "Gråstenskällaren",
+      "name": "Magasinet vid kyrkan",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.52279354021227,
-        "lng": 22.525871754292172,
-        "match": "name",
-        "gazetteerName": "gråstenskällaren",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Magasinet till vänster om kyrkan, rivet vid den senaste dammhöjningen; gråstenskällaren finns kvar under vattnet.",
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
     },
     {
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -50,15 +60,26 @@
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Magasinet rivs vid dammhöjningen",
+      "description": "Magasinet nära kyrkan i Nykarleby revs vid den senaste dammhöjningen, men dess gråstenskällare finns kvar under vattnet.",
+      "people": [],
+      "places": [
+        "Magasinet vid kyrkan"
+      ]
+    }
+  ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En pojke undersöker källaren under kyrkan för att hitta den hemliga gången till Normalskolan, men hittar inget och ritar kartor i stället.",
-    "reason": "Ett barns jakt på ett rykte om en hemlig gång ger en lätt, nostalgisk scen.",
-    "characters": [
-      "pojken"
-    ],
-    "places": []
+    "pitch": "Lågstadieeleverna viskar om en hemlig gång från en gammal källare under kyrkan till Normalskolan. En pojke undersöker källaren, hittar ingenting och ritar i stället karta efter karta där gången finns.",
+    "reason": "Ett barns skattjakt efter en skolmyt ger spänning, humor och ett tydligt slut.",
+    "characters": [],
+    "places": [
+      "Magasinet vid kyrkan",
+      "Kyrkan",
+      "Normalskolan"
+    ]
   },
   "pageType": "postcard",
   "relations": [],
@@ -66,20 +87,13 @@
     {
       "image": 1,
       "places": [
-        "Nykarleby kyrka"
+        "Kyrkan",
+        "Magasinet vid kyrkan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "27e6e9d9ac7bfe5e4b1295dbd0e5e7a33166d142d62355595255f2911e0aba9e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

@@ -1,29 +1,73 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/FG/FG_A/FGAX007T.HTM",
-  "title": "Topeliuskavalkad – adressidan",
-  "summary": "En adressida till ett Topeliuskort som skickades från Jeppo till Toby utanför Vasa. Sidan nämner att stenbron där byggdes av Thomas Rijf.",
+  "title": "Topeliuskavalkad, adressida",
+  "summary": "Adressidan av ett vykort till Maria och August Finne i Toby i Mustasaari, skickat från Jeppo. Sidan nämner att stenbron i Toby byggdes av Thomas Rijf.",
   "topics": [
-    "topelius",
-    "brevkort",
-    "toby"
+    "vykort",
+    "adressida",
+    "stenbro"
   ],
-  "people": [],
-  "places": [],
+  "people": [
+    {
+      "name": "Maria Finne",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mottagare av kortet i Toby."
+    },
+    {
+      "name": "August Finne",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mottagare av kortet i Toby."
+    },
+    {
+      "name": "Thomas Rijf",
+      "alternateNames": [],
+      "roles": [
+        "brobyggare"
+      ],
+      "description": "Byggde stenbron i Toby."
+    }
+  ],
+  "places": [
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Toby",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "By i Mustasaari utanför Vasa."
+    },
+    {
+      "name": "Stenbron i Toby",
+      "kind": "landmark",
+      "alternateNames": []
+    }
+  ],
   "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "relations": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
+      "person": "Thomas Rijf",
+      "place": "Stenbron i Toby",
+      "relation": "built"
     }
   ],
+  "images": [],
   "contentHash": "ef1be17829352811a84390e025c24a9e203d5fcd2bddef5f773b0622d1c79ce8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

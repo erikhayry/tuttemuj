@@ -1,31 +1,37 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/AE/AE_A/AEAQ013S.HTM",
   "title": "Kuddnäs",
-  "summary": "Ett av de första färgade korten av Kuddnäs, där Topelius föddes. Den lilla byggnaden till höger är lusthuset. Kortet är skickat från Helsingfors 1907.",
+  "summary": "Ett av de första kolorerade vykorten av Kuddnäs, Topelius födelsehem, sett från väster med lusthuset till höger. Kortet skickades från Helsingfors till Saarijärvi i mars 1907 med gratulationer till Linda.",
   "topics": [
+    "vykort",
     "kuddnäs",
-    "topelius",
-    "postkort",
-    "lusthuset"
+    "topelius"
   ],
   "people": [
     {
-      "name": "Zacharias Topelius",
+      "name": "Linda Nieminen",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ],
-      "description": "Föddes på Kuddnäs."
+      "roles": [],
+      "description": "Mottagare av kortet i Saarijärvi."
+    },
+    {
+      "name": "Erika",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev kortet som \"Tant Erika\"."
+    },
+    {
+      "name": "Rosa",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
       "kind": "farm",
-      "alternateNames": [
-        "Kuddnäs hemman"
-      ],
-      "description": "Topelius födelseplats.",
+      "alternateNames": [],
+      "description": "Topelius födelsehem.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -38,41 +44,42 @@
     {
       "name": "Lusthuset på Kuddnäs",
       "kind": "building",
-      "alternateNames": [
-        "lusthuset på kuddnäs"
-      ],
-      "description": "Den lilla byggnaden till höger på kortet."
+      "alternateNames": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Kort från Helsingfors till Saarijärvi",
+      "date": {
+        "year": 1907,
+        "month": 3,
+        "day": 14,
+        "circa": false,
+        "text": "14 mars 1907"
+      },
+      "description": "Ett vykort av Kuddnäs skickades från Helsingfors till Linda Nieminen i Saarijärvi den 14 mars 1907.",
+      "people": [
+        "Linda Nieminen",
+        "Erika"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [
-    {
-      "person": "Zacharias Topelius",
-      "place": "Kuddnäs",
-      "relation": "born"
-    }
-  ],
+  "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Kuddnäs",
-        "Lusthuset på Kuddnäs"
+        "Kuddnäs"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-01T03:24:57.702Z"
-    }
-  ],
   "contentHash": "2cafa41aaf4086eb5b2df2f61db356eb818a29959204b70262443ec8a777b678",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:15:41.091Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

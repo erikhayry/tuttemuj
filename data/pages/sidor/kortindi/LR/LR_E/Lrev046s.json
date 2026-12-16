@@ -1,39 +1,53 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_E/Lrev046s.htm",
   "title": "Kyrkogatan",
-  "summary": "Kyrkogatan från klockstapeln mot norr, med Sundströms gård och den stora handelsgården Bergers, numera Nylunds. Gården är den enda kompletta handelsgården som finns kvar i staden och har fått tillbaka sin forna glans.",
+  "summary": "Kyrkogatan sedd norrut från klockstapeln, med Sundströms gård till vänster och rådman Bergers gård från 1860-talet till höger. Bergers gård, i dag Nylunds, är stadens enda kompletta handelsgård, där köpmannen Karl Johan Pensar öppnade butik 1915 och Café Kyrktuppen senare höll öppet.",
   "topics": [
-    "kyrkogatan",
+    "vykort",
     "handelsgård",
-    "nylunds",
-    "bevarande"
+    "handel",
+    "restaurering",
+    "rosenbach"
   ],
   "people": [
+    {
+      "name": "Berger",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ]
+    },
     {
       "name": "Karl Johan Pensar",
       "alternateNames": [],
       "roles": [
         "köpman"
       ],
-      "description": "Övertog gården 1915 och öppnade butik för kolonialvaror, tyger och husgeråd."
+      "description": "Övertog gården hösten 1915 och öppnade butik; hade redan butiker i Monå och Hirvlax."
     },
     {
       "name": "Axel Pensar",
       "alternateNames": [],
       "roles": [],
-      "description": "Sonen som tog över och förvaltade gården."
+      "description": "Son till Karl Johan Pensar; tog över butiken."
+    },
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade bokhandel i huset till vänster."
     },
     {
       "name": "Brage Nylund",
       "alternateNames": [],
       "roles": [],
-      "description": "Familjen som restaurerar gården."
+      "description": "Restaurerar gården med sin familj."
     },
     {
       "name": "Peter Gullback",
       "alternateNames": [],
       "roles": [],
-      "description": "Kolorerade kortet 2020."
+      "description": "Kolorerade bilden 2020."
     }
   ],
   "places": [
@@ -51,18 +65,40 @@
       }
     },
     {
-      "name": "Berger-gården",
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sundströms gård",
+      "kind": "building",
+      "alternateNames": [
+        "Holstius gård"
+      ],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    },
+    {
+      "name": "Bergers gård",
       "kind": "building",
       "alternateNames": [
         "Nylunds",
-        "Pensars gård",
-        "Bergers gård"
+        "Pensars",
+        "Jaakkola"
       ],
-      "description": "Handelsgården som nu kallas Nylunds, tidigare Pensars.",
+      "description": "Från 1860-talet; stadens enda kompletta handelsgård med huvudbyggnad, uthus och gårdsbyggnader kallade finnstugor.",
       "uses": [
-        {
-          "use": "handelsgård"
-        },
         {
           "use": "bank"
         },
@@ -88,35 +124,89 @@
       }
     },
     {
-      "name": "Sundströms gård",
+      "name": "Café Kyrktuppen",
       "kind": "building",
       "alternateNames": [],
+      "description": "I Bergers gård från mitten av 1990-talet till sommaren 2002.",
       "uses": [
         {
-          "use": "bokhandel"
+          "use": "kafé",
+          "endYear": 2002
         }
       ]
     },
     {
-      "name": "Josef Herlers bokhandel",
-      "kind": "building",
+      "name": "Monå",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.38986419999999,
+        "lng": 22.3625299,
+        "match": "name",
+        "gazetteerName": "monå",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Hirvlax",
+      "kind": "village",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Pensar övertar gården",
+      "title": "Pensar tar över Bergers gård",
       "date": {
         "year": 1915,
         "circa": false,
         "text": "hösten 1915"
       },
-      "description": "Köpmannen Karl Johan Pensar övertar gården efter att Nykarleby Aktiebank gått i konkurs.",
+      "description": "Efter Nykarleby Aktiebanks konkurs övertog köpmannen Karl Johan Pensar Bergers gård vid Kyrkogatan och öppnade en butik för kolonialvaror, tyger och husgeråd.",
       "people": [
         "Karl Johan Pensar"
       ],
       "places": [
-        "Berger-gården"
+        "Bergers gård"
+      ]
+    },
+    {
+      "title": "Stenplintstaket vid kyrkan",
+      "date": {
+        "year": 1901,
+        "circa": false,
+        "text": "1901"
+      },
+      "description": "Stenplintstaketet vid kyrkan, som syns på kortet över Kyrkogatan, sattes upp 1901.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Nya grindstolpar",
+      "date": {
+        "year": 2002,
+        "circa": false,
+        "text": "sommaren 2002"
+      },
+      "description": "Brage Nylund och hans familj satte upp två nya grindstolpar vid Bergers gård på Kyrkogatan.",
+      "people": [
+        "Brage Nylund"
+      ],
+      "places": [
+        "Bergers gård"
+      ]
+    },
+    {
+      "title": "Nytt tak på gårdsbyggnaden",
+      "date": {
+        "year": 2003,
+        "circa": false,
+        "text": "sommaren 2003"
+      },
+      "description": "Gårdsbyggnaden mot Kyrkogatan i Bergers gård fick nytt tak.",
+      "people": [],
+      "places": [
+        "Bergers gård"
       ]
     }
   ],
@@ -124,26 +214,46 @@
   "pageType": "postcard",
   "relations": [
     {
+      "person": "Berger",
+      "place": "Bergers gård",
+      "relation": "owned"
+    },
+    {
       "person": "Karl Johan Pensar",
-      "place": "Berger-gården",
+      "place": "Bergers gård",
       "relation": "owned",
       "startYear": 1915
     },
     {
       "person": "Karl Johan Pensar",
-      "place": "Berger-gården",
+      "place": "Bergers gård",
       "relation": "ran",
       "startYear": 1915
     },
     {
       "person": "Axel Pensar",
-      "place": "Berger-gården",
+      "place": "Bergers gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Josef Herler",
+      "place": "Sundströms gård",
       "relation": "ran"
     },
     {
       "person": "Brage Nylund",
-      "place": "Berger-gården",
+      "place": "Bergers gård",
       "relation": "owned"
+    },
+    {
+      "person": "Karl Johan Pensar",
+      "place": "Monå",
+      "relation": "ran"
+    },
+    {
+      "person": "Karl Johan Pensar",
+      "place": "Hirvlax",
+      "relation": "ran"
     }
   ],
   "images": [
@@ -152,20 +262,12 @@
       "places": [
         "Kyrkogatan",
         "Sundströms gård",
-        "Berger-gården"
+        "Bergers gård"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "faebe36aa7ce451850a055fe187a05635f97ed2d107074e8919e792036a7e368",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

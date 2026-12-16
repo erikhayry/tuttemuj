@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_C/Jhcv003x.htm",
-  "title": "Nykarleby stad saknar smed",
-  "summary": "En annons i Jakobstads Tidning 1898 där smedjan i Nykarleby erbjuds till försäljning, eftersom J. Karlsson är sjuk och inte kan fortsätta.",
+  "title": "Nykarleby stad saknar Smed",
+  "summary": "En annons i Jakobstads Tidning 3 december 1898 där förra smeden J. Karlsson i Nykarleby, sjuk och ur stånd att fortsätta, säljer sin smedja. Annonsen lovar en duktig smed gott om arbete och nämner de i hela Finland kända Karlsonska trillorna.",
   "topics": [
-    "smed",
     "annons",
-    "jakobstads tidning",
-    "1898"
+    "smedja",
+    "hantverk",
+    "tidning"
   ],
   "people": [
     {
@@ -15,41 +15,67 @@
       "roles": [
         "smed"
       ],
-      "description": "Förra smeden i Nykarleby."
+      "description": "Tillverkade de Karlsonska trillorna."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Smedjan i Rummelbacken",
+      "kind": "building",
+      "alternateNames": [
+        "Karlssons smedja"
+      ],
+      "uses": [
+        {
+          "use": "smedja"
+        }
+      ]
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Annons om smedjan",
+      "title": "Smedjan utbjuds till salu",
       "date": {
         "year": 1898,
         "month": 12,
         "day": 3,
         "circa": false,
-        "text": "3 december 1898"
+        "text": "Lördagen den 3 december 1898"
       },
-      "description": "Annons i Jakobstads Tidning om att smedjan säljs.",
+      "description": "J. Karlsson annonserade i Jakobstads Tidning att hans smedja i Nykarleby med inventarier var till salu, eftersom han av sjuklighet inte kunde fortsätta.",
       "people": [
         "J. Karlsson"
       ],
-      "places": []
+      "places": [
+        "Smedjan i Rummelbacken"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "relations": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
+      "person": "J. Karlsson",
+      "place": "Smedjan i Rummelbacken",
+      "relation": "owned"
     }
   ],
+  "images": [],
   "contentHash": "6871801f88600bf5c2d2a0010416939443aae7c5f400a36242edd20da7f56119",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

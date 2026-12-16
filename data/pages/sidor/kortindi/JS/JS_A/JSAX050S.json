@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JS/JS_A/JSAX050S.htm",
   "title": "Nykarleby Jernväg",
-  "summary": "Kort från 1902 med motiv från Nykarleby station och två bilder från Kovjoki station. Sidan noterar att trycket är från 1902, vilket gör kortet ovanligt.",
+  "summary": "Sällsynt järnvägskort av J. Schalin med Nykarleby station och två bilder från Kovjoki station, märkt 1902. Kortet skickades från Kovjoki till Ruukki i juli 1903.",
   "topics": [
-    "nykarleby järnväg",
-    "kovjoki",
-    "järnvägsmotiv"
+    "järnväg",
+    "station",
+    "vykort",
+    "vinjettkort"
   ],
   "people": [
     {
@@ -13,16 +14,46 @@
       "alternateNames": [],
       "roles": [
         "fotograf",
-        "förlagsman"
+        "förläggare"
+      ]
+    },
+    {
+      "name": "Valter Hedengren",
+      "alternateNames": [],
+      "roles": [
+        "lyceist"
       ],
-      "description": "Fotograf för kortet."
+      "description": "Mottagare vid Ruukki järnvägsstation."
     }
   ],
   "places": [
     {
+      "name": "Nykarleby station",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5264,
+        "lng": 22.5446,
+        "match": "name",
+        "gazetteerName": "nykarleby järnvägsstation",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
@@ -33,15 +64,17 @@
       }
     },
     {
-      "name": "Nykarleby järnvägsstation",
-      "kind": "building",
-      "alternateNames": [],
+      "name": "Nykarleby Jernväg",
+      "kind": "other",
+      "alternateNames": [
+        "Nykarleby järnväg"
+      ],
       "geo": {
-        "lat": 63.5264,
-        "lng": 22.5446,
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
         "match": "name",
-        "gazetteerName": "nykarleby järnvägsstation",
-        "gazetteerKind": "building",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
         "source": "manual"
       }
     }
@@ -54,22 +87,14 @@
     {
       "image": 1,
       "places": [
-        "Nykarleby järnvägsstation",
+        "Nykarleby station",
         "Kovjoki station"
       ],
       "year": 1902
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-07T06:50:06.437Z"
-    }
-  ],
   "contentHash": "135415940883c9324478942a0f31f91b99e24089f94251a51ec173908e45b73c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

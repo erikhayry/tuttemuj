@@ -1,22 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAV045Z.HTM",
   "title": "Snöbollskrig",
-  "summary": "Ett minne från skoltiden om snöbollskrig mellan seminariets och Normalskolans elever. Den egna skolan hade sin borg i kapten Lundqvists gård vid Kyrkogatan.",
+  "summary": "Ett minne av snöbollskrigen mellan berättarens skola och den större Normalskolan. De underlägsna pojkarna tog skydd i kapten Lundqvists gård vid Kyrkogatan, en borg med tre portar för överraskande utfall.",
   "topics": [
+    "skolminnen",
     "snöbollskrig",
-    "skoltiden",
-    "kyrkogatan",
-    "normalskolan"
+    "barndom"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Lundqvist",
+      "alternateNames": [],
+      "roles": [
+        "kapten"
+      ],
+      "description": "Ägde gården vid Kyrkogatan som pojkarna använde som fäste."
+    },
+    {
+      "name": "Hansson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Senare ägare till kapten Lundqvists gård."
+    },
+    {
+      "name": "Henriksnäs",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägare till gården fram till slutet av 1990-talet."
+    }
+  ],
   "places": [
     {
       "name": "Kapten Lundqvists gård",
       "kind": "building",
       "alternateNames": [
-        "Henriksnäs"
+        "Hanssons gård",
+        "Henriksnäs gård"
       ],
-      "description": "Gården vid nuvarande Kyrkogatan, senare Henriksnäs."
+      "description": "Gård vid nuvarande Kyrkogatan med två byggnader och tre portar."
     },
     {
       "name": "Kyrkogatan",
@@ -35,6 +56,11 @@
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -47,27 +73,39 @@
   ],
   "events": [],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Skolelever i ett snöbollskrig mot Normalskolan drar sig tillbaka till en gård med tre portar, som är omöjlig att inta när portarna är stängda.",
-    "reason": "En humoristisk konflikt mellan två skolor med en tydlig fästning som sista utväg.",
+    "potential": "high",
+    "pitch": "Vinter i Nykarleby: pojkarna i den lilla skolan utkämpar snöbollskrig mot Normalskolans övermakt. När striden går dem emot flyr de in i kapten Lundqvists gård, stänger portarna och gör blixtsnabba utfall genom de tre portarna.",
+    "reason": "En actionfylld barndomsstrid med fästning, taktik och en tydlig underdog.",
     "characters": [
-      "skolpojkarna"
+      "Lundqvist"
     ],
-    "places": []
+    "places": [
+      "Kapten Lundqvists gård",
+      "Kyrkogatan",
+      "Normalskolan"
+    ]
   },
   "pageType": "story",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "relations": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
+      "person": "Lundqvist",
+      "place": "Kapten Lundqvists gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Hansson",
+      "place": "Kapten Lundqvists gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Henriksnäs",
+      "place": "Kapten Lundqvists gård",
+      "relation": "owned"
     }
   ],
+  "images": [],
   "contentHash": "27d39c7c96628e6f4eba35defa5b422be5cf8080b562560193c5c6b9bd1ca348",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

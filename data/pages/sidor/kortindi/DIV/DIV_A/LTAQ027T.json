@@ -1,69 +1,131 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/DIV/DIV_A/LTAQ027T.HTM",
-  "title": "Telegrafstationen i Nykarleby",
-  "summary": "Telegrafstationen fick fri lokal från den 1 juni 1923. Sidan citerar Erik Birck (1988) och rättar årtalet för stadens egen telegrafstation.",
+  "title": "Kuddnäs i månsken, baksida",
+  "summary": "Baksidan av månskenskortet, adresserat till herrskapet Sundström vid telegrafen i Tammerfors, med ett utdrag ur stadens historia om telegrafstationen. Staden fick egen telegrafstation 1869, och 1923 upplät stadsfullmäktige den före detta järnvägsstationen som telegrafkontor för att stationen inte skulle dras in.",
   "topics": [
-    "telegraf",
-    "stadens historia",
-    "1920-tal"
+    "vykort",
+    "telegrafen",
+    "järnvägsstationen",
+    "kommunalpolitik"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Författare till Nykarleby stads historia del III (1988)."
+    }
+  ],
   "places": [
     {
       "name": "Telegrafstationen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Fick fri lokal från den 1 juni 1923.",
       "uses": [
         {
           "use": "telegrafstation",
           "startYear": 1869
         }
       ]
+    },
+    {
+      "name": "Järnvägsstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Före detta järnvägsstationen blev telegrafkontor 1923.",
+      "uses": [
+        {
+          "use": "telegrafkontor",
+          "startYear": 1923
+        }
+      ],
+      "geo": {
+        "lat": 63.524753685542436,
+        "lng": 22.550952612276298,
+        "match": "name",
+        "gazetteerName": "järnvägsstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andrasjön"
+      ],
+      "description": "Ett telefonbolag upprätthöll en telefonlinje dit.",
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Telegrafkontoret får fri lokal",
+      "title": "Telegraflinjen dras genom Österbotten",
       "date": {
-        "year": 1923,
-        "month": 6,
-        "day": 1,
+        "year": 1867,
         "circa": false,
-        "text": "från den 1 juni 1923"
+        "text": "Det året"
       },
-      "description": "Telegrafkontoret får fri lokal från detta datum.",
+      "description": "Telegraflinjen drogs genom Österbotten 1867, men Nykarleby fick ännu ingen egen station.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Nykarleby får telegrafstation",
+      "date": {
+        "year": 1869,
+        "circa": false,
+        "text": "först 1869"
+      },
+      "description": "Nykarleby fick en egen telegrafstation 1869.",
       "people": [],
       "places": [
         "Telegrafstationen"
       ]
     },
     {
-      "title": "Nykarleby får egen telegrafstation",
+      "title": "Telegrafverket varnar för förluster",
       "date": {
-        "year": 1869,
+        "year": 1922,
+        "month": 12,
         "circa": false,
-        "text": "1869"
+        "text": "i dec. 1922"
       },
-      "description": "Första egna telegrafstationen. Årtalet 1867 i tidigare uppgifter beror enligt sidan på ett missförstånd.",
+      "description": "I december 1922 meddelade telegrafverket att stationen i Nykarleby gick med kännbar förlust och att staden borde bidra till kostnaderna.",
       "people": [],
-      "places": []
+      "places": [
+        "Telegrafstationen"
+      ]
+    },
+    {
+      "title": "Telegrafen flyttar till järnvägsstationen",
+      "date": {
+        "year": 1923,
+        "month": 5,
+        "circa": false,
+        "text": "I maj 1923"
+      },
+      "description": "I maj 1923 godtog telegrafstyrelsen att staden upplät den före detta järnvägsstationen i Nykarleby som telegrafkontor.",
+      "people": [],
+      "places": [
+        "Järnvägsstationen",
+        "Telegrafstationen"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "postcard",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "8fdb30174de32cb3393c38b00c93ca2f6d54c64a408dbfe180fe86a4e156487a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

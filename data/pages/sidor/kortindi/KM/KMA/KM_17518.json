@@ -1,20 +1,25 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/KM/KMA/KM_17518.html",
   "title": "Karhumäki 17518",
-  "summary": "Kyrkan i förgrunden med staden och delar av Borgaregatan och Bangatan, från väster. Kortet är från 1964, samma år som vattentornet byggdes.",
+  "summary": "Nykarleby kyrka i förgrunden på ett Karhumäki-vykort från 1964. Bakom kyrkan syns staden med delar av Borgaregatan och Bangatan, sedda från väster.",
   "topics": [
+    "vykort",
     "karhumäki",
-    "kyrkan",
-    "borgaregatan",
-    "bangatan",
-    "1964"
+    "kyrka"
   ],
   "people": [],
   "places": [
     {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -49,19 +54,6 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Vattentornet",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.524336,
-        "lng": 22.5377093,
-        "match": "name",
-        "gazetteerName": "vattentornet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [],
@@ -72,23 +64,15 @@
     {
       "image": 1,
       "places": [
-        "Nykarleby kyrka",
+        "Kyrkan",
         "Borgaregatan",
         "Bangatan"
       ],
       "year": 1964
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "60aa2175fe6ee0e2bfeea1a8808291df3392edb6100d4ae73919afece540ed76",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

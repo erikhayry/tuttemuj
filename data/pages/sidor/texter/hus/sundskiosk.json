@@ -82,7 +82,7 @@
       "alternateNames": [],
       "uses": [
         {
-          "use": "sommarkiosk"
+          "use": "kiosk"
         }
       ]
     },
@@ -101,6 +101,12 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "museum",
+          "startYear": 1952
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -176,7 +182,7 @@
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Alfred Sund",
@@ -188,14 +194,15 @@
     {
       "image": 1,
       "places": [
+        "Sunds kiosk",
         "Köttkontrollen"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Jakobstadsvägen",
-        "Sunds kiosk"
+        "Sunds kiosk",
+        "Jakobstadsvägen"
       ],
       "year": 1936
     },
@@ -209,8 +216,8 @@
     {
       "skill": "enrich-pages",
       "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-16T03:52:23.191Z"
     }
   ],
   "contentHash": "a3926a35431ed5423509a28438b5c687e6dda9f6c5185e232ab91bbec832028d",

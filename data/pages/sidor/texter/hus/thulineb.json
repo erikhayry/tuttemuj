@@ -186,7 +186,13 @@
     {
       "name": "Fors Järn och Glas",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "sportaffär",
+          "startYear": 1978
+        }
+      ]
     },
     {
       "name": "Församlingshemmet",
@@ -211,6 +217,11 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Bankgatan 12",
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ],
       "geo": {
         "lat": 63.52261249999999,
         "lng": 22.5324447,
@@ -439,13 +450,14 @@
     },
     {
       "person": "Klas Olli",
-      "place": "Thulinska gården",
+      "place": "Sportmagasinet Mattsson",
       "relation": "worked"
     },
     {
       "person": "Henry Blomqvist",
       "place": "Fors Järn och Glas",
-      "relation": "worked"
+      "relation": "ran",
+      "startYear": 1978
     },
     {
       "person": "Ragnvald Thors",
@@ -490,8 +502,8 @@
     {
       "skill": "enrich-pages",
       "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-29T15:35:51.994Z"
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-16T03:52:23.191Z"
     }
   ],
   "contentHash": "949da1e1fcfb213a1220c03c3cb2f284f51ce366556b46b887ab8595b80aa868",

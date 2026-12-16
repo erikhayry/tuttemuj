@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JS/JS_A/JSAX050E.HTM",
-  "title": "Stationshuset i Nykarleby",
-  "summary": "Stationshuset i Nykarleby, med brevlådan, klockan och lokstallet som sedan användes bland annat som brandstation. Sidan innehåller också en släktnotis om en man på bilden som var konduktör och senare chaufför.",
+  "title": "Nykarleby Jernväg: Stationshuset i Nykarleby",
+  "summary": "Förstoring av stationshuset i Nykarleby från sydväst, med brevlåda, klocka, ramp till godsexpeditionen och ingen perrong. Bakom tåget skymtar lokstallet, och mannen vid loket kan vara konduktören Joel Ahlström.",
   "topics": [
-    "nykarleby järnväg",
-    "stationshus",
-    "lokstallet",
+    "järnväg",
+    "station",
+    "vykort",
     "släktforskning"
   ],
   "people": [
@@ -14,19 +14,60 @@
       "alternateNames": [],
       "birthYear": 1870,
       "roles": [
+        "sjöman",
         "konduktör",
         "postförare",
         "chaufför"
       ],
-      "description": "Konduktör vid Nykarleby järnväg 1899–1916 och senare postförare på sträckan Nykarleby–Kovjoki."
+      "description": "Son till Carl Jakob Ahlström. Sjöman i Amerika 1886–1898, konduktör vid Nykarleby järnväg 1899–1916, sedan postförare mellan Nykarleby och Kovjoki."
+    },
+    {
+      "name": "Carl Jakob Ahlström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Far till Joel Ahlström."
+    },
+    {
+      "name": "Maria Amanda Backlund",
+      "alternateNames": [],
+      "birthYear": 1883,
+      "roles": [],
+      "description": "Född i Kovjoki, gift med Joel Ahlström 1902."
+    },
+    {
+      "name": "Thomas Thomasson Lukus",
+      "alternateNames": [],
+      "roles": [
+        "bonde"
+      ],
+      "description": "Far till Maria Amanda Backlund."
+    },
+    {
+      "name": "Greta Jakobsdotter",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mor till Maria Amanda Backlund."
+    },
+    {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev Några äldre, ännu i staden levande Nykarlebysläkter (1931)."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby järnvägsstation",
+      "name": "Nykarleby station",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby järnvägsstation"
+        "Stationshuset i Nykarleby"
+      ],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
       ],
       "geo": {
         "lat": 63.5264,
@@ -41,37 +82,188 @@
       "name": "Lokstallet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Användes senare som brandstation.",
+      "description": "Lokstall vid Nykarleby station, senare bland annat brandstation.",
       "uses": [
+        {
+          "use": "lokstall"
+        },
         {
           "use": "brandstation"
         }
       ]
+    },
+    {
+      "name": "Nykarleby Jernväg",
+      "kind": "other",
+      "alternateNames": [
+        "Nykarleby järnväg"
+      ],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gården 100",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Fadern Carl Jakob Ahlströms gård i sydvästra hörnet av korsningen Karleborgsgatan–Grev Tottgatan, år 2003 fortfarande i släktens ägo."
+    },
+    {
+      "name": "Gården 28",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Enligt stadsplanen södra delen av Normens tomt."
+    },
+    {
+      "name": "Karleborgsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Grev Tottgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5260036,
+        "lng": 22.5362541,
+        "match": "name",
+        "gazetteerName": "grev tottgatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Joel Ahlström föds",
+      "date": {
+        "year": 1870,
+        "month": 9,
+        "day": 8,
+        "circa": false,
+        "text": "8 sept. 1870"
+      },
+      "description": "Joel Ahlström föddes i Nykarleby den 8 september 1870.",
+      "people": [
+        "Joel Ahlström"
+      ],
+      "places": []
+    },
+    {
+      "title": "Sjöman i Amerika",
+      "date": {
+        "year": 1886,
+        "endYear": 1898,
+        "circa": false,
+        "text": "1886—1898"
+      },
+      "description": "Joel Ahlström från Nykarleby var sjöman i Amerika 1886–1898.",
+      "people": [
+        "Joel Ahlström"
+      ],
+      "places": []
+    },
+    {
+      "title": "Konduktör vid järnvägen",
+      "date": {
+        "year": 1899,
+        "endYear": 1916,
+        "circa": false,
+        "text": "1899—1916"
+      },
+      "description": "Joel Ahlström var konduktör vid Nykarleby järnväg 1899–1916.",
+      "people": [
+        "Joel Ahlström"
+      ],
+      "places": [
+        "Nykarleby Jernväg"
+      ]
+    },
+    {
+      "title": "Bröllop",
+      "date": {
+        "year": 1902,
+        "month": 8,
+        "day": 27,
+        "circa": false,
+        "text": "27 aug. 1902"
+      },
+      "description": "Joel Ahlström gifte sig i Nykarleby med Maria Amanda Backlund från Kovjoki den 27 augusti 1902.",
+      "people": [
+        "Joel Ahlström",
+        "Maria Amanda Backlund"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
-  "pageType": "postcard",
-  "relations": [],
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Joel Ahlström",
+      "place": "Nykarleby Jernväg",
+      "relation": "worked",
+      "startYear": 1899,
+      "endYear": 1916
+    },
+    {
+      "person": "Joel Ahlström",
+      "place": "Gården 28",
+      "relation": "owned"
+    },
+    {
+      "person": "Joel Ahlström",
+      "place": "Gården 100",
+      "relation": "owned"
+    },
+    {
+      "person": "Carl Jakob Ahlström",
+      "place": "Gården 100",
+      "relation": "owned"
+    },
+    {
+      "person": "Maria Amanda Backlund",
+      "place": "Kovjoki",
+      "relation": "born"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Nykarleby järnvägsstation",
+        "Nykarleby station",
         "Lokstallet"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-07T06:50:06.437Z"
-    }
-  ],
   "contentHash": "c4103d920ca1a0f74fdd868b8a2b16c67a6d84aed72598fb1726b7af2c0b89b0",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

@@ -1,14 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_E/LREV0462.HTM",
-  "title": "Kyrkogatan",
-  "summary": "Kyrkogatan fotad 2002, med Normalskolans vaktmästarbostad, kraftverket vid gatans slut och ett hus där posten en gång hade sina lokaler. Sidan berättar också att stadsbrunnen flyttades 1990.",
+  "title": "Kyrkogatan i juni 2002",
+  "summary": "Kyrkogatan fotograferad i juni 2002 och jämförd med det gamla vykortet. Sedan dess har Normalskolans vaktmästarbostad från 1911 och kraftverket tillkommit, stadsbrunnen flyttats 1990 och posten lämnat sitt gamla hus för Liljedahls hus på Bankgatan.",
   "topics": [
-    "kyrkogatan",
-    "normalskolan",
-    "kraftverket",
-    "2002"
+    "gatuvy",
+    "då och nu",
+    "post",
+    "kraftverk"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Hugo Liljeström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hans pappa tillverkade glaspartiet på ett av husen."
+    }
+  ],
   "places": [
     {
       "name": "Kyrkogatan",
@@ -21,6 +28,44 @@
         "gazetteerName": "kyrkogatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Normalskolans vaktmästarbostad",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Från 1911, med tillbyggnad mot Kyrkogatan från 1926."
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadsbrunnen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Flyttades från Normalskolans tomt i augusti 1990.",
+      "geo": {
+        "lat": 63.52286476510718,
+        "lng": 22.52744791504833,
+        "match": "name",
+        "gazetteerName": "stadsbrunnen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
       }
     },
     {
@@ -37,36 +82,44 @@
       }
     },
     {
-      "name": "Kraftverket",
+      "name": "Gamla posthuset vid Kyrkogatan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Andra huset till vänster, där posten hade sina lokaler.",
+      "uses": [
+        {
+          "use": "postkontor"
+        }
+      ]
+    },
+    {
+      "name": "Liljedahls hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På Bankgatan; dit flyttade posten.",
+      "uses": [
+        {
+          "use": "postkontor"
+        }
+      ]
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [],
       "geo": {
-        "lat": 63.5253938,
-        "lng": 22.528767,
+        "lat": 63.5222074,
+        "lng": 22.5351597,
         "match": "name",
-        "gazetteerName": "kraftverket",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
-      "name": "Stadsbrunnen",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52286476510718,
-        "lng": 22.52744791504833,
-        "match": "name",
-        "gazetteerName": "stadsbrunnen",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kyrktuppen",
+      "name": "Café Kyrktuppen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Café som återuppstått efter 2002.",
       "uses": [
         {
           "use": "kafé"
@@ -76,17 +129,44 @@
   ],
   "events": [
     {
+      "title": "Vaktmästarbostaden byggs",
+      "date": {
+        "year": 1911,
+        "circa": false,
+        "text": "1911"
+      },
+      "description": "Normalskolans vaktmästarbostad vid Kyrkogatan i Nykarleby byggdes 1911.",
+      "people": [],
+      "places": [
+        "Normalskolans vaktmästarbostad"
+      ]
+    },
+    {
+      "title": "Tillbyggnad mot Kyrkogatan",
+      "date": {
+        "year": 1926,
+        "circa": false,
+        "text": "1926"
+      },
+      "description": "Normalskolans vaktmästarbostad fick en tillbyggnad mot Kyrkogatan.",
+      "people": [],
+      "places": [
+        "Normalskolans vaktmästarbostad"
+      ]
+    },
+    {
       "title": "Stadsbrunnen flyttas",
       "date": {
         "year": 1990,
         "month": 8,
         "circa": false,
-        "text": "augusti 1990"
+        "text": "i augusti 1990"
       },
-      "description": "Stadsbrunnen flyttas från Normalskolans tomt till Kyrkogatan.",
+      "description": "Stadsbrunnen flyttades från Normalskolans tomt vid Kyrkogatan i Nykarleby.",
       "people": [],
       "places": [
-        "Stadsbrunnen"
+        "Stadsbrunnen",
+        "Normalskolan"
       ]
     }
   ],
@@ -98,22 +178,14 @@
       "image": 1,
       "places": [
         "Kyrkogatan",
-        "Normalskolan",
+        "Normalskolans vaktmästarbostad",
         "Kraftverket"
       ],
       "year": 2002
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "f7083f5f977c1297ead071ca391d0787edd3b8c1322c3131619d9c6ebc8d1fb1",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T19:03:49.406Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

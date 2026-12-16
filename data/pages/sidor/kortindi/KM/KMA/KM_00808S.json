@@ -1,25 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/KM/KMA/KM_00808S.html",
   "title": "Karhumäki 808",
-  "summary": "Banvallen till Andrasjön finns kvar, och Maria Castréns gård ligger ensam på östra sidan vägen. Kortet är fotat från sydväst med Juthasvägen i förgrunden.",
+  "summary": "Flygbildskort nr 808 från Veljekset Karhumäki, 1934, taget från sydväst med Juthasvägen i förgrunden. Banvallen till Andrasjön syns ännu, och Maria Castréns gård står ensam öster om vägen.",
   "topics": [
+    "vykort",
+    "flygbild",
     "karhumäki",
-    "banvallen",
-    "juthasvägen",
-    "1934"
+    "järnväg"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Maria Castrén",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
-    {
-      "name": "Gamla banvallen till Andrasjön",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Maria Castréns gård",
-      "kind": "building",
-      "alternateNames": []
-    },
     {
       "name": "Juthasvägen",
       "kind": "street",
@@ -32,6 +28,33 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Banvallen till Andrasjön",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Banvall efter järnvägen till Andrasjön."
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Andra sjön"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Maria Castréns gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gård på östra sidan av vägen."
     }
   ],
   "events": [],
@@ -42,23 +65,15 @@
     {
       "image": 1,
       "places": [
-        "Gamla banvallen till Andrasjön",
-        "Maria Castréns gård",
-        "Juthasvägen"
+        "Juthasvägen",
+        "Banvallen till Andrasjön",
+        "Maria Castréns gård"
       ],
       "year": 1934
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-08T03:29:25.175Z"
-    }
-  ],
   "contentHash": "9adf1000a64cef26e3ccbe36c2b5e44f40be0327a1bc782c0e42d0c8172efe9b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

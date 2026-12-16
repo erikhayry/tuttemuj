@@ -1,20 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/ILL/ILL_A/dragbok.htm",
   "title": "Souvenirdragspel",
-  "summary": "Ett souvenirdragspel som såldes i början av 1970-talet, med åtta vykort av Storbron, Brostugan, torget och flera vyer av staden.",
+  "summary": "En liten souvenirbok med metallpärmar från början av 1970-talet, med åtta vikta vykort av Nykarleby från T:mi Karhumäki och Kuultokuva. Motiven är bland annat Brostugan, Storbron och kyrkan, torget, Juthbacka herrgård och staden sedd från vattentornet.",
   "topics": [
-    "dragspel",
     "souvenir",
+    "dragspelskort",
     "vykort",
-    "1970-tal"
+    "1970-talet"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll materialet."
+    }
+  ],
   "places": [
     {
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Motiv på ett av korten.",
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -28,7 +34,6 @@
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Motiv på ett av korten, tillsammans med kyrkan och centrum från sydväst.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -39,10 +44,29 @@
       }
     },
     {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Motiv på ett av korten, med omkringliggande byggnader från nordväst.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -55,14 +79,22 @@
     {
       "name": "Juthbacka herrgård",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Motiv på ett av korten."
+      "alternateNames": [
+        "Juthbacka"
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     },
     {
       "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
-      "description": "Motiv på ett av korten, från vattentornet.",
       "geo": {
         "lat": 63.52508289999999,
         "lng": 22.5386329,
@@ -73,10 +105,22 @@
       }
     },
     {
+      "name": "Vattentornet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Prästgården",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns i förgrunden på två av korten.",
       "geo": {
         "lat": 63.51948831716835,
         "lng": 22.5306269771368,
@@ -92,16 +136,8 @@
   "pageType": "postcard",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "13f2e5711b80018a24bb9be7dccab7447fcb1c7d61511e660fd1470828460ca5",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

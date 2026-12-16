@@ -850,7 +850,14 @@
       "name": "Förra skoltomten",
       "kind": "other",
       "alternateNames": [],
-      "description": "Tomt nr 39, som 1750 användes som trädgård av Erik Rÿdman och Augustin Bång."
+      "description": "Tomt nr 39, som 1750 användes som trädgård av Erik Rÿdman och Augustin Bång.",
+      "uses": [
+        {
+          "use": "trädgård",
+          "startYear": 1750,
+          "endYear": 1750
+        }
+      ]
     }
   ],
   "events": [
@@ -900,21 +907,33 @@
     {
       "person": "Erik Rÿdman",
       "place": "Förra skoltomten",
-      "relation": "owned"
+      "relation": "owned",
+      "startYear": 1750,
+      "endYear": 1750
     },
     {
       "person": "Augustin Bång",
       "place": "Förra skoltomten",
-      "relation": "owned"
+      "relation": "owned",
+      "startYear": 1750,
+      "endYear": 1750
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby"
+      ],
+      "year": 1750
+    }
+  ],
   "enrichments": [
     {
       "skill": "enrich-pages",
       "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-25T07:07:54.610Z"
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-16T03:52:23.191Z"
     }
   ],
   "contentHash": "ca9e7a4b815f7032774889b13f001e318d1863302ed130a93c95c2b689166775",

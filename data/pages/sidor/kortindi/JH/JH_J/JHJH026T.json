@@ -1,18 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_J/JHJH026T.HTM",
-  "title": "Döbelns sjukläger",
-  "summary": "Baksidan av ett kort med texten Döbelns sjukläger före slaget vid Juthas. Sidan visar att myten att von Döbeln låg sjuk i huset är svår att utrota, och att gatstumpen mellan huset och älven kallas Döbelns gränd.",
+  "title": "H. Fröken Maj Lis Petrelius",
+  "summary": "Baksidan av ett kort från Munsala 1921 till fröken Maj Lis Petrelius i Alberga, där avsändaren berättar om sommardagar med mat, sömn och simning. Den tryckta texten upprepar myten om Döbelns sjukläger, och gatstumpen vid huset kallades Döbelns gränd.",
   "topics": [
+    "vykort",
+    "sommar",
     "döbeln",
-    "myt",
-    "brevkort"
+    "myt"
   ],
   "people": [
     {
-      "name": "von Döbeln",
-      "alternateNames": [],
+      "name": "Maj Lis Petrelius",
+      "alternateNames": [
+        "Maja"
+      ],
       "roles": [],
-      "description": "Myten om att han låg sjuk i huset."
+      "description": "Mottagare av kortet i Alberga."
+    },
+    {
+      "name": "von Döbeln",
+      "alternateNames": [
+        "Döbeln"
+      ],
+      "roles": [],
+      "description": "Myten säger att han låg sjuk i huset före slaget vid Juthas."
     }
   ],
   "places": [
@@ -30,10 +41,12 @@
       }
     },
     {
-      "name": "Döbelns gränd",
+      "name": "Döbelnsgränd",
       "kind": "street",
-      "alternateNames": [],
-      "description": "Gatstumpen mellan huset och älven.",
+      "alternateNames": [
+        "Döbelns gränd"
+      ],
+      "description": "Gatstumpen mellan Döbelns hus och älven.",
       "geo": {
         "lat": 63.5220775087621,
         "lng": 22.525682630490916,
@@ -42,23 +55,54 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Kortet skickades härifrån.",
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Alberga",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Ort nära Helsingfors dit kortet skickades."
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Kort skickas från Munsala",
+      "date": {
+        "year": 1921,
+        "month": 6,
+        "day": 25,
+        "circa": false,
+        "text": "25/6-21"
+      },
+      "description": "Ett vykort med Döbelns hus skickades från Munsala till Maj Lis Petrelius i Alberga.",
+      "people": [
+        "Maj Lis Petrelius"
+      ],
+      "places": [
+        "Munsala",
+        "Alberga"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "postcard",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "ae64247add3c940b53ad5baa975ae2cc874c465f8ff12a5a7299beae071e988c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

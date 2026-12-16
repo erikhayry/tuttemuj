@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_B/LRBE0092.HTM",
-  "title": "Topeliusesplanaden",
-  "summary": "Topeliusesplanaden fotad 2002, med butiker som Ritas stuvbitar och Cyk-Ra, Alko och Gleisners livsmedelsaffär. Sidan berättar om hur huset med Alko byggdes 1965 och hur butiken flyttade till Ostrocenter 2005.",
+  "title": "Topeliusesplanaden i juni 2002",
+  "summary": "Topeliusesplanaden fotograferad i juni 2002, där bara två av husen från det gamla vykortet finns kvar. Sidan minns butikerna längs gatan: Alko 1965–2005, Gleisners livsmedel, Cyk-Ra, Ritas stuvbitar och glassbaren vid Gulf-stationen.",
   "topics": [
-    "topeliusesplanaden",
+    "gatuvy",
+    "då och nu",
+    "handel",
     "alko",
-    "butiker",
-    "förändring"
+    "butiker"
   ],
   "people": [],
   "places": [
@@ -24,15 +25,57 @@
       }
     },
     {
-      "name": "Alko",
+      "name": "Brunna huset vid Topeliusesplanaden",
       "kind": "building",
       "alternateNames": [],
-      "description": "Huset byggdes 1965 och Alko flyttade ut 2005.",
+      "description": "Brann i början av 1970-talet; tomten blev parkering och en tid plats för R-Kioskbaracken.",
       "uses": [
         {
-          "use": "alkobutik",
+          "use": "tygaffär"
+        },
+        {
+          "use": "cykelaffär"
+        }
+      ]
+    },
+    {
+      "name": "Alko-huset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt 1965; Alko hade sin butik där till hösten 2005, sedan Gleisners livsmedelsaffär.",
+      "uses": [
+        {
+          "use": "alkoholbutik",
           "startYear": 1965,
           "endYear": 2005
+        },
+        {
+          "use": "livsmedelsaffär"
+        },
+        {
+          "use": "glassbar"
+        }
+      ]
+    },
+    {
+      "name": "Ritas stuvbitar",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "tygaffär"
+        }
+      ]
+    },
+    {
+      "name": "Cyk-Ra",
+      "kind": "building",
+      "alternateNames": [
+        "Cykra"
+      ],
+      "uses": [
+        {
+          "use": "cykelaffär"
         }
       ]
     },
@@ -47,40 +90,42 @@
       ]
     },
     {
-      "name": "Ritas stuvbitar",
+      "name": "Ostrocenter",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "affär"
-        }
-      ]
+      "description": "Dit Alko flyttade hösten 2005."
     },
     {
-      "name": "Cyk-Ra",
-      "kind": "building",
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "cykelaffär"
-        }
-      ]
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Glassbaren",
-      "kind": "building",
+      "name": "Borgaregatan",
+      "kind": "street",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "glassbar"
-        }
-      ]
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Samskolan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Revs och ersattes av ett hus från 1982–83.",
+      "description": "Före detta Samskolan revs; dagens hus byggdes 1982–83 av Byggnadsbyrå Backlund.",
       "uses": [
         {
           "use": "skola"
@@ -96,50 +141,80 @@
       }
     },
     {
-      "name": "Ostro-center",
+      "name": "Gulf-stationen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bensinstation"
+        }
+      ]
+    },
+    {
+      "name": "Glassbaren",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fanns i Alko-huset vid Gulf-stationen.",
+      "uses": [
+        {
+          "use": "glassbar"
+        }
+      ]
     }
   ],
   "events": [
+    {
+      "title": "Huset vid Topeliusesplanaden brinner",
+      "date": {
+        "year": 1970,
+        "circa": false,
+        "text": "i början på sjuttiotalet"
+      },
+      "description": "Huset där Ritas stuvbitar och Cyk-Ra hade sina butiker vid Topeliusesplanaden brann.",
+      "people": [],
+      "places": [
+        "Brunna huset vid Topeliusesplanaden"
+      ]
+    },
     {
       "title": "Alko-huset byggs",
       "date": {
         "year": 1965,
         "circa": false,
-        "text": "1965"
+        "text": "år 1965"
       },
-      "description": "Huset med Alko-butiken byggs 1965.",
+      "description": "Huset vid Topeliusesplanaden där Alko hade sin butik byggdes 1965.",
       "people": [],
       "places": [
-        "Alko"
+        "Alko-huset"
       ]
     },
     {
-      "title": "Alko flyttar till Ostro-center",
+      "title": "Alko flyttar till Ostrocenter",
       "date": {
         "year": 2005,
         "circa": false,
-        "text": "2005"
+        "text": "hösten 2005"
       },
-      "description": "Alko flyttar ut från huset till Ostro-center.",
+      "description": "Alko flyttade från huset vid Topeliusesplanaden till Ostrocenter.",
       "people": [],
       "places": [
-        "Alko",
-        "Ostro-center"
+        "Alko-huset",
+        "Ostrocenter"
       ]
     },
     {
-      "title": "Huset brinner",
+      "title": "Nytt hus där Samskolan stod",
       "date": {
-        "year": 1970,
-        "circa": true,
-        "text": "början av 1970-talet"
+        "year": 1982,
+        "endYear": 1983,
+        "circa": false,
+        "text": "1982—83"
       },
-      "description": "Ett hus på Topeliusesplanaden brinner i början av 1970-talet.",
+      "description": "Byggnadsbyrå Backlund byggde ett nytt hus där före detta Samskolan vid Topeliusesplanaden revs.",
       "people": [],
       "places": [
-        "Topeliusesplanaden"
+        "Samskolan"
       ]
     }
   ],
@@ -150,22 +225,13 @@
     {
       "image": 1,
       "places": [
-        "Topeliusesplanaden",
-        "Alko"
+        "Topeliusesplanaden"
       ],
       "year": 2002
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "19a68abf1b12187b8c9deb31f1a7e2dc15c9a2bdcc828fd3edfa3ab89743cc98",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

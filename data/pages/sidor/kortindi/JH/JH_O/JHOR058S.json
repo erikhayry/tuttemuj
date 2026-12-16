@@ -1,14 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_O/JHOR058S.html",
   "title": "Kraftverket och Nybroviken",
-  "summary": "Nybroviken med kyrkan, Lybeckska gården och kraftverket, fotad vid högt vattenstånd. Tvättinrättningen var ännu inte byggd.",
+  "summary": "Vykort med Nybroviken, kyrkan, Lybeckska gården och kraftverket vid högt vattenstånd. Nybrobacken syns med stigen ner mot klappbryggan, och tvätteriet är ännu inte byggt.",
   "topics": [
-    "nybroviken",
-    "kraftverket",
-    "tvättinrättningen"
+    "kraftverk",
+    "vik",
+    "vattenstånd",
+    "vykort"
   ],
   "people": [],
   "places": [
+    {
+      "name": "Nybroviken",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263362,
+        "lng": 22.5293878,
+        "match": "name",
+        "gazetteerName": "nybroviken",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
     {
       "name": "Kraftverket",
       "kind": "building",
@@ -23,16 +37,18 @@
       }
     },
     {
-      "name": "Nybroviken",
-      "kind": "waterbody",
-      "alternateNames": [],
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
       "geo": {
-        "lat": 63.5263362,
-        "lng": 22.5293878,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "nybroviken",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
       }
     },
     {
@@ -70,7 +86,7 @@
       "name": "Tvättinrättningen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Ännu inte byggd när fotot togs."
+      "description": "Ännu inte byggd när bilden togs."
     }
   ],
   "events": [],
@@ -82,22 +98,15 @@
       "image": 1,
       "places": [
         "Nybroviken",
-        "Lybeckska gården",
         "Kraftverket",
+        "Nykarleby kyrka",
+        "Lybeckska gården",
         "Nybrobacken"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-07T06:50:06.437Z"
-    }
-  ],
   "contentHash": "1818b6ef512a8f0b9355c3ee51d1daee4b7b0b2d9ceacdc53de70729fb8967b4",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

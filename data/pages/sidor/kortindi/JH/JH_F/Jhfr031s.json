@@ -1,27 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_F/Jhfr031s.htm",
   "title": "Korsåkers kvarn",
-  "summary": "Korsåkers kvarn på östra älvstranden, där mångsysslaren J. W. Nessler hade ett filhuggeri och en spikfabrik. Sidan förklarar också hur ordet inskränkt fick sin betydelse.",
+  "summary": "Vykort av Korsåkers kvarn på östra älvstranden nedanför Joupersgatan, där mångsysslaren J. W. Nessler drev filhuggeri och spikfabrik. Nessler gav också ut Österbottniska Posten och byggde ett kraftverk i stadskvarnen, och sidan berättar om en fil från kvarnen som aldrig nådde skribenten.",
   "topics": [
-    "korsåkers kvarn",
-    "nessler",
-    "hantverk",
-    "ord"
+    "vykort",
+    "kvarn",
+    "industri",
+    "spikfabrik",
+    "auktion"
   ],
   "people": [
     {
       "name": "J. W. Nessler",
       "alternateNames": [],
       "roles": [
-        "mångsysslare"
+        "företagare",
+        "tidningsutgivare",
+        "trävaruexportör"
       ],
-      "description": "Drev filhuggeri och spikfabrik i kvarnen, gav ut Österbottniska Posten och anlade ett kraftverk i stadskvarnen."
+      "description": "Drev filhuggeri och spikfabrik i Korsåkers kvarn och gav ut Österbottniska Posten."
     },
     {
       "name": "Hugo Liljeström",
+      "alternateNames": [
+        "Äppel-Hugo"
+      ],
+      "roles": [],
+      "description": "Ägde en fil tillverkad i kvarnen."
+    },
+    {
+      "name": "Pappa",
       "alternateNames": [],
       "roles": [],
-      "description": "Alias Äppel-Hugo. Hade en fil som tillverkats i kvarnen."
+      "description": "Skribentens far, som skulle ropa in filen på auktionen."
     }
   ],
   "places": [
@@ -29,7 +40,7 @@
       "name": "Korsåkers kvarn",
       "kind": "building",
       "alternateNames": [],
-      "description": "På östra älvstranden vid kröken nedanför Joupersgatan.",
+      "description": "Låg på östra älvstranden vid kröken nedanför Joupersgatan.",
       "uses": [
         {
           "use": "kvarn"
@@ -59,7 +70,6 @@
       "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Nessler anlade ett kraftverk här.",
       "uses": [
         {
           "use": "kraftverk"
@@ -76,13 +86,30 @@
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "När Äppel-Hugos bohag går under klubban ber skribenten pappa att ropa in den gamla filen från Nesslers fabrik i Korsåkers kvarn. Pappa kommer hem nöjd, men med en sågställning i stället för filen.",
+    "reason": "Ett komiskt missförstånd kopplat till en lokal industrihistoria.",
+    "characters": [
+      "Hugo Liljeström",
+      "Pappa",
+      "J. W. Nessler"
+    ],
+    "places": [
+      "Korsåkers kvarn"
+    ]
+  },
   "pageType": "postcard",
   "relations": [
     {
       "person": "J. W. Nessler",
       "place": "Korsåkers kvarn",
       "relation": "ran"
+    },
+    {
+      "person": "J. W. Nessler",
+      "place": "Stadskvarnen",
+      "relation": "built"
     }
   ],
   "images": [
@@ -93,16 +120,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
-    }
-  ],
   "contentHash": "9bf331b5bd35e59f3ed967404c37fa115e4c6c2bb05ea94e9bee049f73f3b65b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

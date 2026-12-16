@@ -1,16 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAV045X.HTM",
   "title": "Kyrkogatan och Heikelska gården från klockstapeln",
-  "summary": "Utsikt från klockstapeln mot söder. Vyn är lummigare i dag, och den kommunalgård som ligger högst upp till vänster tillkom i början av 1950-talet.",
+  "summary": "Utsikt söderut från klockstapeln över Kyrkogatan och Heikelska gården, fotograferad i juli 2002. Vyn har ändrats lite sedan början av 1900-talet: mer grönska, belysningsstolpar, högre vattennivå i älven och landskommunens kommunalgård från början av 1950-talet.",
   "topics": [
-    "kyrkogatan",
-    "heikelska gården",
     "klockstapeln",
-    "kommunalgården",
-    "2002"
+    "gatuvy",
+    "då och nu"
   ],
   "people": [],
   "places": [
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Kyrkogatan",
       "kind": "street",
@@ -38,44 +49,23 @@
       }
     },
     {
-      "name": "Klockstapeln",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5228438,
-        "lng": 22.527364,
-        "match": "name",
-        "gazetteerName": "klockstapeln",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kommunalgården",
+      "name": "Landskommunens kommunalgård",
       "kind": "building",
       "alternateNames": [],
+      "description": "Tillkom i början av 1950-talet; numera före detta kommunalgård.",
       "uses": [
         {
           "use": "kommunalgård"
         }
       ]
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Kommunalgården tillkommer",
-      "date": {
-        "year": 1950,
-        "circa": true,
-        "text": "början av 1950-talet"
-      },
-      "description": "Landskommunens kommunalgård tillkommer.",
-      "people": [],
-      "places": [
-        "Kommunalgården"
-      ]
+      "name": "Älven",
+      "kind": "waterbody",
+      "alternateNames": []
     }
   ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "photo",
   "relations": [],
@@ -85,21 +75,13 @@
       "places": [
         "Kyrkogatan",
         "Heikelska gården",
-        "Kommunalgården"
+        "Landskommunens kommunalgård"
       ],
       "year": 2002
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "73ad258ef467475bb8d17665cd7bedc1dd3ed93843cef6e05249e362faf10913",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

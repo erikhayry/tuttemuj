@@ -1,25 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/2225/2225_10F.html",
   "title": "2225-10 Från Nygård till Seminariet och Kraftverket",
-  "summary": "Flygbild från Nygård mot seminariet och kraftverket, med byggnader som senare har rivits eller brunnit. Sidan påminner också om J. L. Birck som skrev om sin barndom i Nygård.",
+  "summary": "Flygvykort från 1961 över området från Nygård till seminariet och kraftverket, med Sockenstugan, Sockenmagasinet och mejeriet i förgrunden. Sidan räknar upp vad som sedan rivits eller brunnit, bland annat apoteket 1995. Kortet skickades till en nunna i Veldhoven i Holland.",
   "topics": [
     "flygbilder",
+    "vykort",
     "nygård",
-    "seminariet",
     "kraftverket",
-    "brand",
-    "2225"
+    "bränder",
+    "rivning"
   ],
   "people": [
     {
+      "name": "Hannes",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kallas farbror Hannes; poserade 1951 vid mejeriet med stoet Mona."
+    },
+    {
       "name": "J. L. Birck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev berättelserna Min barndoms Nygård."
+    },
+    {
+      "name": "Maggie",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev kortet från Nykarleby."
+    },
+    {
+      "name": "Angela",
       "alternateNames": [
-        "J. L. Bircks"
+        "Zuster M. Angela"
       ],
-      "roles": [
-        "författare"
-      ],
-      "description": "Skrev berättelser om sin barndom i Nygård."
+      "roles": [],
+      "description": "Nunna i Veldhoven, mottagare av kortet."
     }
   ],
   "places": [
@@ -27,7 +43,6 @@
       "name": "Nygård",
       "kind": "district",
       "alternateNames": [],
-      "description": "Området som flygbilden börjar i.",
       "geo": {
         "lat": 63.5182477084895,
         "lng": 22.52465889479854,
@@ -38,44 +53,9 @@
       }
     },
     {
-      "name": "Sockenstugan",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Byggnad längst till vänster i nederkant.",
-      "geo": {
-        "lat": 63.52121940637777,
-        "lng": 22.52634999385902,
-        "match": "name",
-        "gazetteerName": "sockenstugan",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Mejeriet",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Mejeriet där en man poserade med ett sto 1951.",
-      "geo": {
-        "lat": 63.52116485527564,
-        "lng": 22.527155272004673,
-        "match": "name",
-        "gazetteerName": "mejeriet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Lillbron",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Bron som byggdes när dammen höjdes 1962."
-    },
-    {
       "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns i bildens övre del.",
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -89,7 +69,11 @@
       "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
-      "description": "Syns i bildens övre del.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -100,10 +84,99 @@
       }
     },
     {
+      "name": "Sockenstugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52121940637777,
+        "lng": 22.52634999385902,
+        "match": "name",
+        "gazetteerName": "sockenstugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Landskommunens kommunalgård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Sockenmagasinet",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Mejeriet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Mejeriets skorsten är riven.",
+      "uses": [
+        {
+          "use": "mejeri"
+        }
+      ],
+      "geo": {
+        "lat": 63.52116485527564,
+        "lng": 22.527155272004673,
+        "match": "name",
+        "gazetteerName": "mejeriet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Barnhemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Barnhemmets bastu och utedass syns vid Herkepeusas påttin.",
+      "uses": [
+        {
+          "use": "barnhem"
+        }
+      ]
+    },
+    {
+      "name": "Herkepeusas påttin",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Lillbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Byggdes 1962."
+    },
+    {
+      "name": "Föreningsbanken",
+      "kind": "building",
+      "alternateNames": [
+        "FAF"
+      ],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
+      "geo": {
+        "lat": 63.522965831833396,
+        "lng": 22.529430187205104,
+        "match": "name",
+        "gazetteerName": "föreningsbanken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
-      "description": "Apotekets uthus revs och apoteket brann 1995.",
+      "description": "Brann natten mellan 3 och 4 december 1995.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -114,38 +187,89 @@
       }
     },
     {
-      "name": "Holmströms uthus",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Uthus bakom klockstapeln som brann 1987."
-    },
-    {
-      "name": "Klockstapeln",
+      "name": "Floraparken",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Holmströms uthus låg bakom den.",
+      "description": "Parken är nedhuggen.",
       "geo": {
-        "lat": 63.5228438,
-        "lng": 22.527364,
+        "lat": 63.5242424,
+        "lng": 22.527701,
         "match": "name",
-        "gazetteerName": "klockstapeln",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Övergards gård",
+      "kind": "building",
+      "alternateNames": [
+        "Övergaards gård"
+      ],
+      "description": "I Nystan; uthuset brann 1982."
+    },
+    {
+      "name": "Holmströms gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uthuset bakom klockstapeln brann 8 december 1987.",
+      "geo": {
+        "lat": 63.52334137631144,
+        "lng": 22.526668366978203,
+        "match": "name",
+        "gazetteerName": "holmströms gård",
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Skomakarhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bakom Föreningsbanken."
     }
   ],
   "events": [
     {
-      "title": "Lillbron byggs när dammen höjs",
+      "title": "Farbror Hannes vid mejeriet",
+      "date": {
+        "year": 1951,
+        "circa": false,
+        "text": "1951"
+      },
+      "description": "Farbror Hannes poserade 1951 vid mejeriet i Nykarleby med stoet Mona.",
+      "people": [
+        "Hannes"
+      ],
+      "places": [
+        "Mejeriet"
+      ]
+    },
+    {
+      "title": "Dammen höjs och Lillbron byggs",
       "date": {
         "year": 1962,
         "circa": false,
         "text": "1962"
       },
-      "description": "Dammen höjs och Lillbron byggs.",
+      "description": "Dammen vid kraftverket höjdes och Lillbron byggdes 1962.",
       "people": [],
       "places": [
-        "Lillbron"
+        "Lillbron",
+        "Kraftverket"
+      ]
+    },
+    {
+      "title": "Övergaards uthus brinner",
+      "date": {
+        "year": 1982,
+        "circa": false,
+        "text": "brann 1982"
+      },
+      "description": "Uthuset på Övergards gård i Nystan brann 1982.",
+      "people": [],
+      "places": [
+        "Övergards gård"
       ]
     },
     {
@@ -155,13 +279,12 @@
         "month": 12,
         "day": 8,
         "circa": false,
-        "text": "8 december 1987"
+        "text": "den 8 december 1987"
       },
-      "description": "Holmströms uthus bakom klockstapeln brinner.",
+      "description": "Holmströms uthus bakom klockstapeln brann den 8 december 1987.",
       "people": [],
       "places": [
-        "Holmströms uthus",
-        "Klockstapeln"
+        "Holmströms gård"
       ]
     },
     {
@@ -169,15 +292,31 @@
       "date": {
         "year": 1995,
         "month": 12,
-        "day": 4,
+        "day": 3,
         "circa": false,
         "text": "natten mellan den 3 och 4 december 1995"
       },
-      "description": "Apoteket brinner.",
+      "description": "Apoteket i Nykarleby brann natten mellan den 3 och 4 december 1995.",
       "people": [],
       "places": [
         "Apoteket"
       ]
+    },
+    {
+      "title": "Kortet skickas till Holland",
+      "date": {
+        "year": 1961,
+        "month": 6,
+        "day": 16,
+        "circa": false,
+        "text": "16/6 61"
+      },
+      "description": "Maggie skickade flygvykortet från Nykarleby till syster Angela i klostret i Veldhoven den 16 juni 1961.",
+      "people": [
+        "Maggie",
+        "Angela"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -188,32 +327,22 @@
       "image": 1,
       "places": [
         "Nygård",
-        "Sockenstugan",
-        "Mejeriet",
         "Seminariet",
-        "Kraftverket"
+        "Kraftverket",
+        "Sockenstugan",
+        "Sockenmagasinet",
+        "Mejeriet"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Mejeriet",
-        "Apoteket",
-        "Holmströms uthus",
-        "Klockstapeln"
+        "Lillbron"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-30T03:33:37.482Z"
-    }
-  ],
   "contentHash": "a52c84c7f0815f74c51df321d409d85e04810e3b8d4b743bdab82a9a86cd5c50",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T17:54:55.660Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

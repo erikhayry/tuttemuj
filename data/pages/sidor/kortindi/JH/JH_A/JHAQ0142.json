@@ -1,20 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_A/JHAQ0142.HTM",
-  "title": "Kuddnäs brygga",
-  "summary": "Kuddnäs brygga och ett buskage från älven. Uthuset till vänster hörde ursprungligen till åldringshemmet Östervall, och området används i dag av Yrkesträningsskolan.",
+  "title": "Kuddnäs brygga och ett buskage från älven",
+  "summary": "Nutida bild från juli 2002 av Kuddnäs brygga från älven. Uthuset till vänster hörde till landskommunens åldringshem Östervall, byggt på 1930-talet när Kuddnäs blev museum och nedlagt när Hagalund byggdes; i dag finns Yrkesträningsskolan på området.",
   "topics": [
+    "då och nu",
     "kuddnäs",
-    "östervall",
-    "hagalund",
-    "yrkesträningsskolan"
+    "åldringshem",
+    "museum"
   ],
   "people": [],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Brygga och uthus på kortet.",
       "uses": [
         {
           "use": "museum"
@@ -30,10 +29,15 @@
       }
     },
     {
+      "name": "Kuddnäs brygga",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
       "name": "Östervall",
       "kind": "building",
       "alternateNames": [],
-      "description": "Åldringshem. Uthuset till vänster hörde ursprungligen till det.",
+      "description": "Landskommunens åldringshem, byggt på 1930-talet.",
       "uses": [
         {
           "use": "åldringshem"
@@ -44,7 +48,7 @@
       "name": "Hagalund",
       "kind": "building",
       "alternateNames": [],
-      "description": "Pensionärscentret som byggdes mitt emot prästgården.",
+      "description": "Pensionärscenter mitt emot prästgården.",
       "uses": [
         {
           "use": "pensionärscenter"
@@ -63,7 +67,6 @@
       "name": "Prästgården",
       "kind": "building",
       "alternateNames": [],
-      "description": "Hagalund byggdes mitt emot prästgården.",
       "geo": {
         "lat": 63.51948831716835,
         "lng": 22.5306269771368,
@@ -72,9 +75,35 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Yrkesträningsskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Kuddnäs blir museum och Östervall byggs",
+      "date": {
+        "year": 1930,
+        "endYear": 1939,
+        "circa": false,
+        "text": "på trettiotalet"
+      },
+      "description": "På 1930-talet byggdes åldringshemmet Östervall vid Kuddnäs, när Kuddnäs gjordes om till museum.",
+      "people": [],
+      "places": [
+        "Östervall",
+        "Kuddnäs"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "photo",
   "relations": [],
@@ -82,21 +111,13 @@
     {
       "image": 1,
       "places": [
-        "Kuddnäs"
+        "Kuddnäs brygga"
       ],
       "year": 2002
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "8e1f64621402bbd33a12c45b13287d5ed3643c0c9bdef9cc8f84da5fe162f90f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

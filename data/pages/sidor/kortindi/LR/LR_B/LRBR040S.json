@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_B/LRBR040S.HTM",
   "title": "Brevet från Lillan",
-  "summary": "Ett brev från 1904 där Astrid skriver till sin pappa efter att ha fått ett kort från England. Sidan beskriver också Tullförvaltare Oskar Lindbohms gård, som är ett av stadens större trähus.",
+  "summary": "Tullförvaltare Oskar Lindbohms gård, sista gården på Westra Långgatan före seminarieområdet, sedd från Fåfängan. Bilden är tagen senast på 1880-talet, och på kortet från 1904 tackar lilla Astrid sin pappa för ett kort från England.",
   "topics": [
-    "brevkort",
-    "lindbohms gård",
-    "seminariegatan",
-    "1904"
+    "vykort",
+    "trähus",
+    "tull",
+    "brev"
   ],
   "people": [
     {
@@ -14,24 +14,27 @@
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
-      ],
-      "description": "Ägde gården vid Seminariegatan."
+      ]
+    },
+    {
+      "name": "Astrid",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev kortet 1904 och tackade sin pappa för ett kort från England."
     }
   ],
   "places": [
     {
-      "name": "Lindbohms gård",
+      "name": "Oskar Lindbohms gård",
       "kind": "building",
-      "alternateNames": [
-        "Tullförvaltare Oskar Lindbohms gård"
-      ],
-      "description": "Tullförvaltare Oskar Lindbohms gård vid Seminariegatan."
+      "alternateNames": [],
+      "description": "Ett av de större och stiligare trähusen i staden; en strandpromenad skär numera av tomten från älven."
     },
     {
-      "name": "Seminariegatan",
+      "name": "Westra Långgatan",
       "kind": "street",
       "alternateNames": [
-        "Westra Långgatan"
+        "Seminariegatan"
       ],
       "geo": {
         "lat": 63.5261522,
@@ -41,15 +44,79 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Seminarieområdet",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52644342970428,
+        "lng": 22.52616251450928,
+        "match": "name",
+        "gazetteerName": "seminarieområdet",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Fåfängan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här finns en stadsmodell från 1910–17.",
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Astrid skriver till pappa",
+      "date": {
+        "year": 1904,
+        "month": 4,
+        "day": 26,
+        "circa": false,
+        "text": "26/4 1904"
+      },
+      "description": "Lilla Astrid skrev ett vykort med Oskar Lindbohms gård i Nykarleby och tackade sin pappa för kortet från England.",
+      "people": [
+        "Astrid"
+      ],
+      "places": []
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Lilla Astrid i Nykarleby får ett kort från sin pappa i England och skriver tillbaka att familjen saknar honom och önskar att han vore hemma.",
+    "reason": "Ett barns längtan efter en frånvarande far ger en rörande och enkel berättelse.",
+    "characters": [
+      "Astrid"
+    ],
+    "places": []
+  },
   "pageType": "postcard",
   "relations": [
     {
       "person": "Oskar Lindbohm",
-      "place": "Lindbohms gård",
+      "place": "Oskar Lindbohms gård",
       "relation": "owned"
     }
   ],
@@ -57,21 +124,13 @@
     {
       "image": 1,
       "places": [
-        "Lindbohms gård",
-        "Seminariegatan"
+        "Oskar Lindbohms gård",
+        "Westra Långgatan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "af7dcfa8add44db61dfd903bb9d398f30a254a2881b854128a358e0b00592d00",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

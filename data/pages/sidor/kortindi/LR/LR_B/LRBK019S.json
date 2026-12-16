@@ -1,17 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_B/LRBK019S.HTM",
   "title": "Kyrkan",
-  "summary": "Kyrkan mot sydost. Alla magasinen är numera rivna.",
+  "summary": "Nykarleby kyrka sedd mot sydost. Alla magasin som syns på kortet är numera rivna.",
   "topics": [
-    "kyrkan",
+    "vykort",
+    "kyrka",
     "magasin"
   ],
   "people": [],
   "places": [
     {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -20,6 +23,17 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Magasinen vid kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Alla är numera rivna.",
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
     }
   ],
   "events": [],
@@ -30,20 +44,13 @@
     {
       "image": 1,
       "places": [
-        "Nykarleby kyrka"
+        "Kyrkan",
+        "Magasinen vid kyrkan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "8ae13d7f662b336f9e1ead6f78d08a8f62331d9cc9f75f3cb804c331d1bd189d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

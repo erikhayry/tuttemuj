@@ -1,21 +1,33 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/2225/2225_14F.html",
   "title": "2225-14 Älvbranten",
-  "summary": "Flygbild över Älvbranten, ett bostadsprojekt från 1949 som misslyckades och senare togs över av seminariet. Forsen dränktes när dammen höjdes 1962.",
+  "summary": "Flygvykort över Älvbranten, ett misslyckat bostadsprojekt från 1949 som seminariet så småningom tog över. På tomtens södra del byggdes Bostads Ab Ebba Brahe 2004–05. Forsen nedanför dränktes vid dammhöjningen 1962.",
   "topics": [
     "flygbilder",
-    "älvbranten",
+    "vykort",
     "seminariet",
-    "dammbygget",
-    "2225"
+    "bostäder",
+    "älven"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Pehr Tonberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Samlaren fick kortet av honom 2007; dimitterades 1952."
+    }
+  ],
   "places": [
     {
       "name": "Älvbranten",
-      "kind": "district",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Området som flygbilden visar.",
+      "description": "Bostadsprojekt inlett 1949, senare övertaget av seminariet.",
+      "uses": [
+        {
+          "use": "bostäder"
+        }
+      ],
       "geo": {
         "lat": 63.52010876583659,
         "lng": 22.521809223128855,
@@ -26,26 +38,22 @@
       }
     },
     {
-      "name": "Seminariet",
+      "name": "Bostads Ab Ebba Brahe",
       "kind": "building",
       "alternateNames": [],
-      "description": "Övertog Älvbranten efter det misslyckade bostadsprojektet.",
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Uppfört 2004–05 på tomtens södra del.",
+      "uses": [
+        {
+          "use": "bostäder",
+          "startYear": 2004
+        }
+      ]
     },
     {
       "name": "Brunnsholmen",
       "kind": "island",
-      "alternateNames": [
-        "södra brunnsholmen"
-      ],
-      "description": "Den södra Brunnsholmen syns i övre vänstra hörnet.",
+      "alternateNames": [],
+      "description": "Den södra Brunnsholmen syns i bildens övre vänstra hörn.",
       "geo": {
         "lat": 63.51789660647075,
         "lng": 22.521220181493575,
@@ -54,32 +62,20 @@
         "gazetteerKind": "island",
         "source": "manual"
       }
-    },
-    {
-      "name": "Bostads Ab Ebba Brahe",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Uppfört på tomtens södra del 2004–05.",
-      "uses": [
-        {
-          "use": "bostadshus"
-        }
-      ]
     }
   ],
   "events": [
     {
-      "title": "Bostadsprojektet på Älvbranten inleds",
+      "title": "Bostadsprojektet Älvbranten inleds",
       "date": {
         "year": 1949,
         "circa": false,
-        "text": "1949"
+        "text": "1949 inlett"
       },
-      "description": "Ett bostadsprojekt inleds på Älvbranten. Det misslyckas och övertas senare av seminariet.",
+      "description": "Bostadsprojektet Älvbranten i Nykarleby inleddes 1949 men misslyckades och togs så småningom över av seminariet.",
       "people": [],
       "places": [
-        "Älvbranten",
-        "Seminariet"
+        "Älvbranten"
       ]
     },
     {
@@ -87,26 +83,25 @@
       "date": {
         "year": 1962,
         "circa": false,
-        "text": "1962, vid dammhöjningen"
+        "text": "dammhöjningen 1962"
       },
-      "description": "Forsen dränks när dammen höjs.",
+      "description": "Vid dammhöjningen 1962 dränktes forsen nedanför Älvbranten.",
       "people": [],
-      "places": [
-        "Älvbranten"
-      ]
+      "places": []
     },
     {
-      "title": "Bostads Ab Ebba Brahe uppförs",
+      "title": "Bostads Ab Ebba Brahe byggs",
       "date": {
         "year": 2004,
         "endYear": 2005,
         "circa": false,
-        "text": "2004–05"
+        "text": "Åren 2004–05"
       },
-      "description": "Bostads Ab Ebba Brahe uppförs på tomtens södra del.",
+      "description": "Bostads Ab Ebba Brahe uppfördes 2004–05 på Älvbrantens södra tomtdel.",
       "people": [],
       "places": [
-        "Bostads Ab Ebba Brahe"
+        "Bostads Ab Ebba Brahe",
+        "Älvbranten"
       ]
     }
   ],
@@ -119,25 +114,10 @@
       "places": [
         "Älvbranten"
       ]
-    },
-    {
-      "image": 2,
-      "places": [
-        "Älvbranten",
-        "Brunnsholmen"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-30T03:33:37.482Z"
     }
   ],
   "contentHash": "02851ae5458084e69748011c66957c4ab699b78d47d76e2b655dc5329dd49b34",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:15:41.091Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

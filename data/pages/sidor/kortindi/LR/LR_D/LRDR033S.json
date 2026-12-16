@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_D/LRDR033S.HTM",
   "title": "Nykarleby. Strandparti (Nybroviken)",
-  "summary": "Strandpartiet vid Nybroviken, fotat mot nordnordost. Sidan berättar om klappbryggan och om att stadens mattor tvättades där, och att dammbygget 1984 täckte över stenmuren.",
+  "summary": "Nybroviken mot nordnordost med Topeliusparken till höger, en vy som var sig lik tills muddermassor dumpades vid dammbygget 1984. Författaren minns stadens klappbrygga för mattvätt, vars sjösättning var ett vårtecken.",
   "topics": [
-    "nybroviken",
-    "klappbryggan",
+    "vykort",
+    "älven",
     "mattvätt",
-    "dammbygget"
+    "barndomsminnen"
   ],
   "people": [],
   "places": [
@@ -24,19 +24,6 @@
       }
     },
     {
-      "name": "Klappbryggan",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522813528087795,
-        "lng": 22.525786604835414,
-        "match": "name",
-        "gazetteerName": "klappbryggan",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Topeliusparken",
       "kind": "landmark",
       "alternateNames": [],
@@ -50,9 +37,29 @@
       }
     },
     {
+      "name": "Stadens klappbrygga",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Flytbrygga för mattvätt i Nybroviken; låg tidigare vid kortets nedre kant.",
+      "uses": [
+        {
+          "use": "mattvätt"
+        }
+      ],
+      "geo": {
+        "lat": 63.522813528087795,
+        "lng": 22.525786604835414,
+        "match": "name",
+        "gazetteerName": "klappbryggan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Badhusstigen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Nedanför fanns en mindre klappbrygga.",
       "geo": {
         "lat": 63.52254449999999,
         "lng": 22.5185687,
@@ -66,6 +73,7 @@
       "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Där tvättar stadsborna numera sina mattor.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -78,20 +86,42 @@
   ],
   "events": [
     {
-      "title": "Dammbygget täcker stenmuren",
+      "title": "Muddermassor dumpas vid dammbygget",
       "date": {
         "year": 1984,
         "circa": false,
         "text": "1984"
       },
-      "description": "Muddringsmassor dumpas över stenmuren och syrenerna vid dammbygget.",
+      "description": "Vid dammbygget 1984 dumpades muddermassor över stenmuren och syrenerna vid Nybroviken i Nykarleby.",
       "people": [],
       "places": [
         "Nybroviken"
       ]
+    },
+    {
+      "title": "Barnen hittar en kasse vid klappbryggan",
+      "date": {
+        "year": 1970,
+        "circa": false,
+        "text": "En sommar i början på sjuttiotalet"
+      },
+      "description": "Författaren, hans småsystrar och Uffe hittade en kasse med bröd, surmjölk och smör vid klappbryggan i Nybroviken och slängde den i älven.",
+      "people": [],
+      "places": [
+        "Stadens klappbrygga"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En sommardag i början av 1970-talet hittar några barn en kasse med rågbröd, surmjölk och smör vid klappbryggan, och utan att riktigt veta varför slänger de den i älven.",
+    "reason": "Ett gåtfullt och lite skamset barndomsminne med en tydlig scen.",
+    "characters": [],
+    "places": [
+      "Stadens klappbrygga",
+      "Nybroviken"
+    ]
+  },
   "pageType": "postcard",
   "relations": [],
   "images": [
@@ -103,16 +133,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "d161f71f6a73160daf8fa2ab56a37c0bab3cc4461d3486e7c0fc0899087310ba",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

@@ -1,27 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_K/JHKH037T.HTM",
-  "title": "Julkort från Uleåborg 1930",
-  "summary": "Ett julkort från Uleåborg 1930 till Helsingfors. Sidan misstänker att avsändarfamiljen är släkt med Zacharias Topelius, eftersom familjen tidigare hette Toppelius och kom från Uleåborg.",
+  "title": "M. Toppelius",
+  "summary": "Nyårskort inför 1930 från Edith Rosenbladh i Uleåborg till familjen M. Toppelius på Tempelgatan i Helsingfors. Familjen var troligen släkt med Zacharias Topelius, vars släkt tidigare hette Toppelius och kom från Uleåborg.",
   "topics": [
-    "brevkort",
-    "1930",
+    "vykort",
+    "nyår",
     "topelius",
-    "släktforskning"
+    "släkt"
   ],
   "people": [
     {
-      "name": "Zacharias Topelius",
+      "name": "M. Toppelius",
       "alternateNames": [],
       "roles": [],
-      "description": "Sidan misstänker att avsändarfamiljen är släkt med honom."
+      "description": "Mottagare med familj i Helsingfors, troligen släkt med Zacharias Topelius."
+    },
+    {
+      "name": "Edith Rosenbladh",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare; engagerad i De gamlas hem."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Tempelgatan 17",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Tempelgatan 17 Helsingfors"
+    },
+    {
+      "name": "Uleåborg",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
       "name": "De gamlas hem",
       "kind": "building",
       "alternateNames": [],
-      "description": "Avsändaren var engagerad här.",
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -35,18 +56,16 @@
   "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "relations": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
+      "person": "M. Toppelius",
+      "place": "Tempelgatan 17",
+      "relation": "lived"
     }
   ],
+  "images": [],
   "contentHash": "44fe66931603d385949728db422d40c0b6cb73de07c6ed15b9e8b685e17cf736",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

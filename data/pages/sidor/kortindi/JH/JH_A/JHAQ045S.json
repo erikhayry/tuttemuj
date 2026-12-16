@@ -1,20 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_A/JHAQ045S.HTM",
-  "title": "Kuddnäs från väster",
-  "summary": "Kuddnäs från väster, med fler ekonomibyggnader än på föregående kort. Staden anlade en brygga vid älvstranden, så det går att åka båt till Majniemi.",
+  "title": "Kuddnäs från älven",
+  "summary": "Vykort av Kuddnäs från väster över älven, med ekonomibyggnader, gärdsgård, människor och en roddbåt. Staden har på senare år anlagt en brygga vid stranden, så man kan åter ibland åka båt till Majniemi.",
   "topics": [
+    "vykort",
     "kuddnäs",
-    "majniemi",
     "älven",
-    "vykort"
+    "båtar"
   ],
   "people": [],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Motivet på kortet, från väster.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -25,16 +24,35 @@
       }
     },
     {
+      "name": "Kuddnäs brygga",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
       "name": "Majniemi",
       "kind": "building",
       "alternateNames": [],
-      "description": "Dit går båten från bryggan vid älvstranden.",
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
         "match": "name",
         "gazetteerName": "majniemi",
         "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
         "source": "manual"
       }
     }
@@ -51,16 +69,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "0b3b78e16c2fce28aeb88b8d91c7cd7ce861a8d4d197d32ab6043278c9174c6d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

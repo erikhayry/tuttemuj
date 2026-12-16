@@ -1,22 +1,36 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/FG/FG_A/FGAX007S.htm",
   "title": "Topeliuskavalkad 1",
-  "summary": "Ett kort med Majniemi, Topelii sommarvilla i Kuddnäs, och Topelius. Kortet är ett av de få vinjettkorten i samlingen.",
+  "summary": "Vinjettvykort med Topelius sommarvilla Majniemi, Kuddnäs sett från älven och ett porträtt av Z. Topelius. Hilma Liljekvist skickade kortet med jul- och nyårshälsningar från Jeppo till Toby.",
   "topics": [
+    "vykort",
     "topelius",
-    "majniemi",
     "kuddnäs",
-    "vinjett",
-    "vykort"
+    "vinjettkort",
+    "julhälsning"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Z. Topelius",
+        "Topelius",
+        "Topelii"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Hilma Liljekvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av kortet."
+    },
+    {
+      "name": "F. B. Göhler",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ],
-      "description": "Motiv på kortet, tillsammans med Majniemi och Kuddnäs."
+        "förläggare"
+      ]
     }
   ],
   "places": [
@@ -24,7 +38,7 @@
       "name": "Majniemi",
       "kind": "building",
       "alternateNames": [],
-      "description": "Topelii sommarvilla.",
+      "description": "Topelius sommarvilla.",
       "uses": [
         {
           "use": "sommarvilla"
@@ -41,9 +55,8 @@
     },
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Kuddnäs från älven.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -52,31 +65,42 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "owned"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Kuddnäs",
-        "Majniemi"
+        "Majniemi",
+        "Kuddnäs"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "32e9a36cf1869c27e4005a46f6c6dd63be21bc5a230adc7cc39924bfbbef2e8e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

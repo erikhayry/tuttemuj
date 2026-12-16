@@ -1,20 +1,67 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_B/JHBH054S.HTM",
   "title": "Kovjoki järnvägsstation",
-  "summary": "Kovjoki järnvägsstation, som i dag är nedlagd och bara används av museijärnvägen. Sidan citerar tidningsnotiser från 1920 om smuggling.",
+  "summary": "Vykort av Kovjoki järnvägsstation, cirka 10 km öster om Nykarleby, där både den smalspåriga och den normalspåriga banan anslöt till stambanan. Sidan berättar om en mardrömslik cykeltur längs gamla banvallen och citerar 1920-talsnotiser om smör- och kaffesmuggling.",
   "topics": [
-    "kovjoki",
+    "vykort",
+    "järnväg",
     "järnvägsstation",
     "smuggling",
-    "1920"
+    "museijärnväg"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Joel Rundt",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har skrivit om Kovjoki i Den österbottniska byn."
+    },
+    {
+      "name": "Karin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Cyklade med skribenten längs banvallen."
+    },
+    {
+      "name": "Åkerblom",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Recenserade Wichmanns historik."
+    },
+    {
+      "name": "Wichmann",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Författare till en historik."
+    }
+  ],
   "places": [
+    {
+      "name": "Kovjoki järnvägsstation",
+      "kind": "building",
+      "alternateNames": [
+        "Kovjoki station",
+        "Kovjoki"
+      ],
+      "description": "Nedlagd station ca 10 km öster om Nykarleby.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5240598,
+        "lng": 22.6970429,
+        "match": "name",
+        "gazetteerName": "kovjoki station",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
-      "description": "Ligger ca 10 km öster om Nykarleby.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -25,37 +72,79 @@
       }
     },
     {
-      "name": "Kovjoki järnvägsstation",
-      "kind": "building",
+      "name": "Nykarleby Jernväg",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Anslöt både den smal- och normalspåriga järnvägen till stambanan. Nedlagd.",
+      "description": "Järnvägen, numera museijärnväg.",
       "geo": {
-        "lat": 63.5240598,
-        "lng": 22.6970429,
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
         "match": "name",
-        "gazetteerName": "kovjoki station",
-        "gazetteerKind": "building",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
         "source": "manual"
       }
+    },
+    {
+      "name": "Banvallen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Den gamla banvallen mellan staden och Kovjoki."
+    },
+    {
+      "name": "Viadukten",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Nykarleby landskommun",
+      "kind": "district",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Smör beslagtas vid Kovjoki station",
+      "title": "Smörbeslag vid Kovjoki station",
       "date": {
         "year": 1920,
         "month": 10,
         "circa": false,
-        "text": "tisdagen före den 8 oktober 1920"
+        "text": "I tisdags (Österbottniska Posten 8 oktober 1920)"
       },
-      "description": "Polisen beslagtar smör vid stationen, misstänkt för smuggling.",
+      "description": "Polisen i Nykarleby landskommun beslagtog 12 drittlar smör vid Kovjoki station, misstänkt avsett för smuggling.",
       "people": [],
       "places": [
-        "Kovjoki järnvägsstation"
+        "Kovjoki järnvägsstation",
+        "Nykarleby landskommun"
+      ]
+    },
+    {
+      "title": "Böter för smugglat kaffe",
+      "date": {
+        "year": 1920,
+        "circa": false,
+        "text": "Österbottniska Posten 1920"
+      },
+      "description": "Rådstuvurätten i Nykarleby bötfällde två personer från landskommunen på 150 mark var för två säckar kaffe som inte kunde visas ha förts in lagligt.",
+      "people": [],
+      "places": [
+        "Nykarleby landskommun"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Två cyklister ger sig av längs den gamla banvallen mot Kovjoki en het sommardag. Hjulen sjunker i sanden, myggor och flugor anfaller och vid viadukten håller de på att trampa på en huggorm.",
+    "reason": "En komisk vardagsodyssé med stigande eländen och en tydlig klimax.",
+    "characters": [
+      "Karin"
+    ],
+    "places": [
+      "Banvallen",
+      "Viadukten",
+      "Kovjoki järnvägsstation"
+    ]
+  },
   "pageType": "postcard",
   "relations": [],
   "images": [
@@ -66,16 +155,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "ede6e9992d519409fcf795ae294eb18cd143e0eabd48cdf492ecccfdc5e0f6fd",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

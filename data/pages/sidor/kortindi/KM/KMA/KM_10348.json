@@ -1,15 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/KM/KMA/KM_10348.html",
   "title": "Karhumäki 10348",
-  "summary": "Torget och Bankgatan mellan esplanaden och Kyrkogatan, med Nystaden i bakgrunden. Fotat från öster.",
+  "summary": "Flygbildskort nr 10348 från Veljekset Karhumäki, 1953, med torget och Bankgatan mellan esplanaden och Kyrkogatan, och Nystan i bakgrunden, sett från öster. Kortet är en gåva från Lars Pensar.",
   "topics": [
+    "vykort",
+    "flygbild",
     "karhumäki",
-    "torget",
-    "bankgatan",
-    "nystaden",
-    "1953"
+    "torget"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gav kortet till samlingen."
+    }
+  ],
   "places": [
     {
       "name": "Torget",
@@ -40,7 +46,9 @@
     {
       "name": "Esplanaden",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Topeliusesplanaden"
+      ],
       "geo": {
         "lat": 63.5222646,
         "lng": 22.5305322,
@@ -64,16 +72,16 @@
       }
     },
     {
-      "name": "Nystaden",
+      "name": "Nystan",
       "kind": "district",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5223479,
-        "lng": 22.5198902,
+        "lat": 63.5221564,
+        "lng": 22.5200469,
         "match": "name",
-        "gazetteerName": "nystaden",
+        "gazetteerName": "nystan",
         "gazetteerKind": "district",
-        "source": "manual"
+        "source": "nkby-2018"
       }
     }
   ],
@@ -87,23 +95,14 @@
       "places": [
         "Torget",
         "Bankgatan",
-        "Esplanaden",
         "Kyrkogatan",
-        "Nystaden"
+        "Nystan"
       ],
       "year": 1953
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-08T03:29:25.175Z"
-    }
-  ],
   "contentHash": "4d95150cb4909dbc605824ebd51279c9bea1c0075a78daa7b16736c7a613b0e8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

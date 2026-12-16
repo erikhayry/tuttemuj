@@ -1,22 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/2225/2225_09F.html",
   "title": "2225-9 Från Storbron till Gustav Adolfsgatan",
-  "summary": "Flygbild över kvarteren mellan Storbron och Gustav Adolfsgatan, med gårdar, en lagerbyggnad under uppförande och stadsbrunnshuset. Kortet visar också hur bebyggelsen har förändrats sedan 1961.",
+  "summary": "Flygvykort från 1961 över stadsdelen mellan Storbron och Gustav Adolfsgatan, så tätbebyggd att samlaren bara pekar ut några gårdar. Bland dem Gleisners, Amanda Nygrens och Fougtstedts gårdar, Salem och Artur Liljedahls lager under bygge. Kortet skickades till Tammerfors.",
   "topics": [
     "flygbilder",
+    "vykort",
     "storbron",
-    "gustav adolfsgatan",
-    "borgaregatan",
-    "stadsbrunnen",
-    "2225"
+    "stadsbild"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Amanda Nygren",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Artur Liljedahl",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ella Lammi",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mottagare av kortet i Tammerfors."
+    },
+    {
+      "name": "Frank Salin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Samlaren bytte till sig kortet från honom 2011."
+    }
+  ],
   "places": [
     {
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bron vars balkar och lock byttes ut 2019.",
+      "description": "Balkar och lock byttes ut 2019.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -27,24 +48,9 @@
       }
     },
     {
-      "name": "Borgaregatan",
-      "kind": "street",
-      "alternateNames": [],
-      "description": "Gatan vid korsningen med Gustav Adolfsgatan, där Gleisners gård ligger.",
-      "geo": {
-        "lat": 63.5232479,
-        "lng": 22.5356973,
-        "match": "name",
-        "gazetteerName": "borgaregatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Gustav Adolfsgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Gatan som flygbilden sträcker sig mot.",
       "geo": {
         "lat": 63.5234563,
         "lng": 22.5335698,
@@ -55,28 +61,60 @@
       }
     },
     {
+      "name": "Borgaregatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Gleisners gård",
       "kind": "building",
       "alternateNames": [],
-      "description": "Gård vid korsningen Borgaregatan–Gustav Adolfsgatan."
+      "description": "Vid korsningen Borgaregatan–Gustav Adolfsgatan."
     },
     {
-      "name": "Fougstedts gård",
+      "name": "Amanda Nygrens gård",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Gård som till största delen döljs av träd."
+      "alternateNames": []
+    },
+    {
+      "name": "Fougtstedts gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Salem",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Manteres gård",
+      "kind": "building",
+      "alternateNames": []
     },
     {
       "name": "Bogdanoffs gård",
       "kind": "building",
       "alternateNames": [],
-      "description": "Gård bakom Manteres gård."
+      "description": "Före detta Bogdanoffs gård."
     },
     {
       "name": "Artur Liljedahls lager",
       "kind": "building",
       "alternateNames": [],
-      "description": "Lagerbyggnad under uppförande i bildens övre högra hörn."
+      "description": "Under uppförande när bilden togs.",
+      "uses": [
+        {
+          "use": "lager"
+        }
+      ]
     },
     {
       "name": "Stadsbrunnshuset",
@@ -85,12 +123,12 @@
       "description": "Flyttades 1990 till sin nuvarande plats."
     },
     {
-      "name": "CYK-RA",
+      "name": "Sport S. Markkula",
       "kind": "building",
       "alternateNames": [
-        "cyk-ra"
+        "CYK-RA"
       ],
-      "description": "Sport S. Markkulas verksamhet, som brann i mars 1971.",
+      "description": "Brann i mars 1971.",
       "uses": [
         {
           "use": "sportaffär"
@@ -100,17 +138,17 @@
   ],
   "events": [
     {
-      "title": "CYK-RA brinner",
+      "title": "Sport S. Markkula brinner",
       "date": {
         "year": 1971,
         "month": 3,
         "circa": false,
-        "text": "mars 1971"
+        "text": "brann i mars 1971"
       },
-      "description": "Sport S. Markkulas verksamhet, som oftast kallades CYK-RA, brinner.",
+      "description": "Affären Sport S. Markkula, i folkmun CYK-RA, i Nykarleby brann i mars 1971.",
       "people": [],
       "places": [
-        "CYK-RA"
+        "Sport S. Markkula"
       ]
     },
     {
@@ -118,26 +156,41 @@
       "date": {
         "year": 1990,
         "circa": false,
-        "text": "1990"
+        "text": "flyttades 1990"
       },
-      "description": "Stadsbrunnshuset flyttas till sin nuvarande plats.",
+      "description": "Stadsbrunnshuset i Nykarleby flyttades 1990 till sin nuvarande plats.",
       "people": [],
       "places": [
         "Stadsbrunnshuset"
       ]
     },
     {
-      "title": "Storbrons balkar och lock byts ut",
+      "title": "Storbron renoveras",
       "date": {
         "year": 2019,
         "circa": false,
-        "text": "2019"
+        "text": "byttes ut 2019"
       },
-      "description": "Storbrons balkar och lock byts ut.",
+      "description": "Storbrons balkar och lock byttes ut 2019.",
       "people": [],
       "places": [
         "Storbron"
       ]
+    },
+    {
+      "title": "Kortet skickas till Tammerfors",
+      "date": {
+        "year": 1961,
+        "month": 7,
+        "day": 10,
+        "circa": false,
+        "text": "10.7.61"
+      },
+      "description": "Flygvykortet skickades från Nykarleby till Ella Lammi i Tammerfors den 10 juli 1961.",
+      "people": [
+        "Ella Lammi"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -148,33 +201,15 @@
       "image": 1,
       "places": [
         "Storbron",
-        "Borgaregatan",
         "Gustav Adolfsgatan",
         "Gleisners gård",
-        "Fougstedts gård",
-        "Bogdanoffs gård",
+        "Salem",
         "Artur Liljedahls lager"
       ]
-    },
-    {
-      "image": 2,
-      "places": [
-        "Stadsbrunnshuset",
-        "Storbron",
-        "CYK-RA"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-30T03:33:37.482Z"
     }
   ],
   "contentHash": "3da1ceddee069e7254e6d466013452564c34744d8f0a436dd294892aced662ab",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T17:54:55.660Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

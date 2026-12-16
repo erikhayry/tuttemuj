@@ -1,33 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_L/JHLR052S.HTM",
   "title": "Uthusen norr om kyrkan",
-  "summary": "Uthusen norr om kyrkan har försvunnit och stenmuren ligger under vatten. Det sista uthuset, det mittersta, brann på åttio- eller nittiotalet.",
+  "summary": "Vykort med uthusen norr om kyrkan, sedda från nordnordväst. Alla uthus och bastun vid älven är borta och stenmuren ligger under vatten; det sista uthuset brann på 1980- eller 1990-talet.",
   "topics": [
     "uthus",
-    "kyrkan",
-    "vatten",
+    "bastu",
+    "kyrka",
     "brand"
   ],
   "people": [],
   "places": [
     {
-      "name": "Apoteksbacken",
-      "kind": "street",
+      "name": "Uthusen norr om kyrkan",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Apoteksbackens slut syns till vänster.",
-      "geo": {
-        "lat": 63.524462187408105,
-        "lng": 22.527734294694085,
-        "match": "name",
-        "gazetteerName": "apoteksbacken",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
+      "description": "Försvunna uthus, bland dem en bastu närmast älven."
     },
     {
       "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -36,21 +30,22 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Det sista uthuset brinner",
-      "date": {
-        "year": 1980,
-        "circa": true,
-        "text": "på åttio- eller nittiotalet"
-      },
-      "description": "Det mittersta uthuset brinner.",
-      "people": [],
-      "places": []
+      "name": "Apoteksbacken",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524462187408105,
+        "lng": 22.527734294694085,
+        "match": "name",
+        "gazetteerName": "apoteksbacken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
   "relations": [],
@@ -58,20 +53,13 @@
     {
       "image": 1,
       "places": [
+        "Uthusen norr om kyrkan",
         "Apoteksbacken"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "3c2056726db2ad9349fe7ac9c93a75020a923e6437ee955aae62eab1935586ae",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

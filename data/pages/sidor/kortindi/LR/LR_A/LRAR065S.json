@@ -1,34 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAR065S.HTM",
   "title": "Fåfängan, apoteket och älven",
-  "summary": "Apoteket och trädgården Fåfängan fotade från älven mot sydost. Kortet är en hälsning som önskar en blivande kyrkoherde en fridfull jul.",
+  "summary": "Apoteket och en del av trädgården Fåfängan vid älven, sedda mot sydost. Kortet är en julhälsning från vännerna till en blivande kyrkoherde.",
   "topics": [
-    "fåfängan",
-    "apoteket",
-    "älven",
-    "brevkort"
+    "vykort",
+    "apotek",
+    "trädgård",
+    "älven"
   ],
   "people": [],
   "places": [
-    {
-      "name": "Fåfängan",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Trädgården framför apoteket.",
-      "uses": [
-        {
-          "use": "trädgård"
-        }
-      ],
-      "geo": {
-        "lat": 63.5242424,
-        "lng": 22.527701,
-        "match": "name",
-        "gazetteerName": "fåfängan",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
     {
       "name": "Apoteket",
       "kind": "building",
@@ -46,6 +27,25 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Fåfängan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Trädgård framför apoteket.",
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Älven",
+      "kind": "waterbody",
+      "alternateNames": []
     }
   ],
   "events": [],
@@ -57,20 +57,13 @@
       "image": 1,
       "places": [
         "Apoteket",
-        "Fåfängan"
+        "Fåfängan",
+        "Älven"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "7493e97575d70f8a2b119c761770789247941e808cde5f2c84abb4c41d994a2f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

@@ -1,24 +1,45 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/DIV/DIV_A/NNAH025S.HTM",
   "title": "Wernamo",
-  "summary": "Wernamo var bostad för länsmän och kaplaner, och har också använts som skola och lager för Prevex. Huset revs 1978 och ersattes av radhus.",
+  "summary": "Julkort av gården Wernamo från sydost, som ägdes av länsman Elis Oskar Söderström. Huset har bebotts av länsmän och kapellaner, varit skola och till sist lager för plastindustrin Prevex innan det revs 1978. Samlarens farfar övervägde att köpa gården men återvände i stället till Amerika.",
   "topics": [
+    "vykort",
     "wernamo",
-    "länsman",
-    "prevex",
-    "rivning",
-    "vykort"
+    "julkort",
+    "rivning"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Elis Oskar Söderström",
+      "alternateNames": [
+        "E.O.S."
+      ],
+      "roles": [
+        "länsman"
+      ],
+      "description": "Ägde Wernamo och skickade troligen kortet."
+    },
+    {
+      "name": "Fredrik Liljeström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Samlarens farfar, spekulant på gården."
+    }
+  ],
   "places": [
     {
       "name": "Wernamo",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Huset som revs 1978.",
+      "alternateNames": [
+        "Wenamo"
+      ],
+      "description": "Revs 1978 och ersattes av ett radhus.",
       "uses": [
         {
-          "use": "bostad"
+          "use": "länsmansbostad"
+        },
+        {
+          "use": "kapellansbostad"
         },
         {
           "use": "skola"
@@ -31,13 +52,13 @@
   ],
   "events": [
     {
-      "title": "Wernamo revs",
+      "title": "Wernamo rivs",
       "date": {
         "year": 1978,
         "circa": false,
-        "text": "1978"
+        "text": "Huset revs 1978"
       },
-      "description": "Huset revs och ersattes av radhus.",
+      "description": "Gården Wernamo i Nykarleby revs 1978 och ett radhus byggdes i stället.",
       "people": [],
       "places": [
         "Wernamo"
@@ -46,7 +67,13 @@
   ],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Elis Oskar Söderström",
+      "place": "Wernamo",
+      "relation": "owned"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -55,16 +82,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "abdd6e6ce63f87ca0857a34b7475b707ea8318d2f8a6a7f6b698b67dd26f512f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

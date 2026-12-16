@@ -1,14 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_O/JHOR063S.html",
   "title": "Kyrkan från Kärleksstigen 2",
-  "summary": "Ännu mer björk längs Kärleksstigen. Sidan nämner att det finns en målning från 1948 som liknar motivet.",
+  "summary": "Vykort med kyrkan från Kärleksstigen bland ännu fler björkar, skickat från Jeppo till Göteborg i oktober 1948. Sidan visar också en målning från 1948 med samma motiv.",
   "topics": [
-    "kärleksstigen",
+    "kyrka",
     "björkar",
-    "kyrkan"
+    "målning",
+    "vykort"
   ],
   "people": [],
   "places": [
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Kärleksstigen",
       "kind": "street",
@@ -21,19 +37,6 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
-    },
-    {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [],
@@ -44,21 +47,13 @@
     {
       "image": 1,
       "places": [
-        "Kärleksstigen",
-        "Nykarleby kyrka"
+        "Nykarleby kyrka",
+        "Kärleksstigen"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-07T06:50:06.437Z"
-    }
-  ],
   "contentHash": "97bf459084de4ba4bf3be77c5b7e4f88937c5b2203a72e3def74c05cc1733b70",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

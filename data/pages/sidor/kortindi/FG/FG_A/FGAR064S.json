@@ -1,21 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/FG/FG_A/FGAR064S.HTM",
   "title": "Brunnsholmarna, stadskvarnen och Storbron",
-  "summary": "En sommaridyll med Brunnsholmarna, stadskvarnen och Storbron. Kvarnen har sällan varit huvudmotiv på ett vykort, men syns ofta i bakgrunden.",
+  "summary": "Sommarvykort med Brunnsholmarna, stadskvarnen och Storbron i Nykarleby, enligt sidan troligen taget samtidigt som ett tidigare Brunnsholmskort. På baksidan skriver en liten flicka, Greta, i juni 1902 sitt kanske första kort till sin vän Anna om värmen och ett utklädningsupptåg.",
   "topics": [
-    "brunnsholmarna",
-    "stadskvarnen",
-    "storbron",
     "vykort",
-    "sommar"
+    "kvarn",
+    "brunnsholmarna",
+    "sommar",
+    "barndom"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Greta",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Liten flicka som skrev kortet till sin vän Anna."
+    },
+    {
+      "name": "Anna Appelberg",
+      "alternateNames": [
+        "Anna"
+      ],
+      "roles": [],
+      "description": "Mottagare av kortet i Heinola."
+    },
+    {
+      "name": "Edith",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gretas kamrat i utklädningen."
+    },
+    {
+      "name": "F. B. Göhler",
+      "alternateNames": [],
+      "roles": [
+        "förläggare"
+      ]
+    }
+  ],
   "places": [
     {
       "name": "Brunnsholmarna",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Holmarna på kortet, med landgång från roddbåten.",
+      "alternateNames": [
+        "Brunnsholmarne"
+      ],
       "geo": {
         "lat": 63.5181215,
         "lng": 22.5215525,
@@ -28,8 +57,9 @@
     {
       "name": "Stadskvarnen",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Kvarnen vid kvarndammen.",
+      "alternateNames": [
+        "Kvarnen"
+      ],
       "uses": [
         {
           "use": "kvarn"
@@ -45,10 +75,14 @@
       }
     },
     {
+      "name": "Kvarndammen",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bron som syns på kortet.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -59,8 +93,35 @@
       }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Greta skriver till Anna",
+      "date": {
+        "year": 1902,
+        "month": 6,
+        "day": 24,
+        "circa": false,
+        "text": "24/6 02"
+      },
+      "description": "Flickan Greta skrev ett vykort med Brunnsholmarna i Nykarleby från Kyröfors till sin vän Anna i Heinola och tackade för födelsedagshälsningen.",
+      "people": [
+        "Greta",
+        "Anna Appelberg"
+      ],
+      "places": []
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En het sommardag 1902 klär flickorna Greta och Edith ut sig och går längs landsvägen medan alla stirrar. Sedan skriver Greta, kanske för första gången, ett vykort till sin vän Anna och berättar om äventyret.",
+    "reason": "En lekfull barndomsscen med tydlig bild och humor, sedd genom ett barns första brev.",
+    "characters": [
+      "Greta",
+      "Edith",
+      "Anna Appelberg"
+    ],
+    "places": []
+  },
   "pageType": "postcard",
   "relations": [],
   "images": [
@@ -73,16 +134,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "42cba224538989ad50be5aaeccd36bb1bcec299287c379e9943f363a01f0f978",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

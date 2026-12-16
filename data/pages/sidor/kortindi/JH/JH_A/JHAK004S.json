@@ -1,21 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_A/JHAK004S.HTM",
   "title": "Kyrkointeriör",
-  "summary": "En av de första kyrkointeriörerna. Psalmerna på tavlan togs bort när den nya psalmboken kom 1986.",
+  "summary": "Det första vykortet med en interiör från kyrkan i Nykarleby. På psalmtavlan står två psalmer, en missionspsalm och en för ofärdstid, som ströks när 1886 års psalmbok ersattes 1986, och altartavlan har senare bytts ut.",
   "topics": [
-    "kyrkan",
+    "vykort",
+    "kyrka",
     "psalmbok",
     "interiör"
   ],
   "people": [],
   "places": [
     {
-      "name": "Sankta Birgitta kyrka",
-      "kind": "landmark",
+      "name": "Nykarleby kyrka",
+      "kind": "building",
       "alternateNames": [
-        "Nykarleby kyrka"
+        "Kyrkan",
+        "Sankta Birgitta kyrka"
       ],
-      "description": "Kyrkans interiör på kortet.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -32,12 +38,12 @@
       "date": {
         "year": 1986,
         "circa": false,
-        "text": "1986"
+        "text": "när den nya kom 1986"
       },
-      "description": "Den nya psalmboken kommer. Psalmerna på tavlan utrangeras.",
+      "description": "En ny psalmbok togs i bruk 1986 och ersatte 1886 års psalmbok, vars psalmer syns på tavlan i Nykarleby kyrka.",
       "people": [],
       "places": [
-        "Sankta Birgitta kyrka"
+        "Nykarleby kyrka"
       ]
     }
   ],
@@ -48,20 +54,12 @@
     {
       "image": 1,
       "places": [
-        "Sankta Birgitta kyrka"
+        "Nykarleby kyrka"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "147a7901a1b1bd67c25efdde1921e79916a0fdcb232f1a1fe444198f7a9083af",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

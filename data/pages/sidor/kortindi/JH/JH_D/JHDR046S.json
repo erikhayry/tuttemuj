@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_D/JHDR046S.HTM",
-  "title": "Värdshuset på Brunnsholmarna",
-  "summary": "Värdshuset på Brunnsholmarna, som ibland kallades Holmen, och spången som togs upp till vintrarna. Under olika tider har man tagit sig ut till holmarna på olika sätt.",
+  "title": "Brunnsholmarna",
+  "summary": "Kolorerat vykort av Brunnsholmarna från nordost, med värdshuset som ibland kallades Holmen och spången ut, som togs upp om vintrarna.",
   "topics": [
+    "vykort",
     "brunnsholmarna",
-    "värdshuset",
-    "spången"
+    "värdshus"
   ],
   "people": [],
   "places": [
@@ -13,7 +13,6 @@
       "name": "Brunnsholmarna",
       "kind": "island",
       "alternateNames": [],
-      "description": "Holmarna på kortet.",
       "geo": {
         "lat": 63.5181215,
         "lng": 22.5215525,
@@ -26,8 +25,10 @@
     {
       "name": "Värdshuset på Brunnsholmarna",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Ibland kallat Holmen.",
+      "alternateNames": [
+        "Holmen",
+        "Värdshuset"
+      ],
       "uses": [
         {
           "use": "värdshus"
@@ -56,16 +57,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
-    }
-  ],
   "contentHash": "453c36d4af2499ab841fb8b5b7a13b17bca7a5f3de8104b49eeabc3fdff9c7e9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

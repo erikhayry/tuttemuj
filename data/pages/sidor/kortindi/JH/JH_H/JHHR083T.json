@@ -1,29 +1,87 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_H/JHHR083T.HTM",
-  "title": "Gratulationskort från 1924",
-  "summary": "Ett gratulationskort från 1924 på namnsdagen med en förebråelse över att hålla kontakten för dåligt. Sidan noterar att det är ett av få kort som skickats till Lovisa i Östra Nyland.",
+  "title": "Selma Gustafson",
+  "summary": "Namnsdagskort från Jeppo 1924 till fröken Selma Gustafson på Alexandersgatan i Lovisa. Mamman gratulerar men undrar också varför Selma och Bertha inte skrivit på länge.",
   "topics": [
-    "brevkort",
-    "1924",
-    "namnsdag"
+    "vykort",
+    "namnsdag",
+    "familj"
   ],
-  "people": [],
-  "places": [],
-  "events": [],
-  "comicCandidate": null,
-  "pageType": "postcard",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "people": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
+      "name": "Selma Gustafson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mottagare av namnsdagskortet i Lovisa."
+    },
+    {
+      "name": "Bertha",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Nämns i kortet tillsammans med Selma."
     }
   ],
+  "places": [
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Varifrån kortet skickades.",
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Alexandersgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "address": "Alexandersgatan Lovisa",
+      "description": "Gata i Lovisa dit kortet skickades."
+    },
+    {
+      "name": "Lovisa",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Stad i Östra Nyland."
+    }
+  ],
+  "events": [
+    {
+      "title": "Namnsdagskort till Selma Gustafson",
+      "date": {
+        "year": 1924,
+        "month": 12,
+        "day": 5,
+        "circa": false,
+        "text": "Jeppo d. 5/12 24"
+      },
+      "description": "Selma Gustafsons mamma skickade ett namnsdagskort från Jeppo till henne i Lovisa.",
+      "people": [
+        "Selma Gustafson"
+      ],
+      "places": [
+        "Jeppo",
+        "Lovisa"
+      ]
+    }
+  ],
+  "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Selma Gustafson",
+      "place": "Alexandersgatan",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "05e7eb4addf0dea83865b3eaa3ea3deebe3bf84eb60f6bb053c68c5ae92055b9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

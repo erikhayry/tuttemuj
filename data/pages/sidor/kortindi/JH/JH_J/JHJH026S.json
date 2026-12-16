@@ -1,19 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_J/JHJH026S.HTM",
-  "title": "Döbelns hus",
-  "summary": "Döbelns hus strax söder om kyrkan. Bildtexten säger att von Döbeln låg sjuk där före slaget vid Juthas, men sidan menar att han inte låg sjuk där, möjligen i samband med striden midsommaren 1808.",
+  "title": "\"Döbelns hus\"",
+  "summary": "Vykort av \"Döbelns hus\" strax söder om kyrkan, som enligt kortet var von Döbelns sjukläger före slaget vid Juthas. Huset var då mjölkbutik och har senare rymt kafé, elaffär, frisör, butiker och 2003 en tandläkare.",
   "topics": [
     "döbeln",
-    "juthas",
-    "myt",
-    "1808–09 års krig"
+    "1808–09 års krig",
+    "butik",
+    "hus"
   ],
   "people": [
     {
       "name": "von Döbeln",
-      "alternateNames": [],
+      "alternateNames": [
+        "Döbeln"
+      ],
       "roles": [],
-      "description": "Låg enligt sidan inte sjuk i huset före slaget vid Juthas."
+      "description": "Påstås felaktigt ha legat sjuk i huset före slaget vid Juthas."
     }
   ],
   "places": [
@@ -21,7 +23,7 @@
       "name": "Döbelns hus",
       "kind": "building",
       "alternateNames": [],
-      "description": "Strax söder om kyrkan.",
+      "description": "Huset ligger strax söder om kyrkan.",
       "uses": [
         {
           "use": "mjölkbutik"
@@ -36,7 +38,7 @@
           "use": "frisersalong"
         },
         {
-          "use": "klädbutik"
+          "use": "klädaffär"
         },
         {
           "use": "blomsteraffär"
@@ -47,7 +49,6 @@
           "endYear": 2003
         }
       ],
-      "nameOrigin": "Huset bär von Döbelns namn eftersom han sägs ha legat sjuk där under kriget 1808.",
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -58,34 +59,61 @@
       }
     },
     {
-      "name": "Juthas",
-      "kind": "village",
+      "name": "Nygårds kafé",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Kafé som funnits i Döbelns hus.",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
       "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Juthas slagfält",
+      "kind": "landmark",
+      "alternateNames": [
+        "Juthas"
+      ],
+      "geo": {
+        "lat": 63.4877989,
+        "lng": 22.5227033,
+        "match": "name",
+        "gazetteerName": "juthas slagfält",
+        "gazetteerKind": "landmark",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Striden vid Juthas",
+      "title": "Striden vid midsommar 1808",
       "date": {
         "year": 1808,
-        "month": 6,
         "circa": false,
         "text": "midsommaren 1808"
       },
-      "description": "Striden vid Juthas, enligt sidan i samband med midsommaren 1808.",
+      "description": "Vid striden kring midsommaren 1808 kan von Döbeln möjligen ha legat sjuk i huset söder om kyrkan i Nykarleby.",
       "people": [
         "von Döbeln"
       ],
       "places": [
-        "Juthas"
+        "Döbelns hus"
       ]
     }
   ],
@@ -100,16 +128,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "5c9fdde815b8388c4e9d26ac72fe9feceaadbf3c3770b1637421b68e348e8c51",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

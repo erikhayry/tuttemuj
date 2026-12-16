@@ -1,14 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/DIV/DIV_A/NNAV037S.HTM",
-  "title": "Seminariet, Nybroviken och kyrkan",
-  "summary": "Enligt en tidningsartikel är detta det första vykortet från Nykarleby. Det visar seminariet, Nybroviken och kyrkan i små vinjetter.",
+  "title": "Miniatyrbilder",
+  "summary": "Enligt Jakobstads Tidning det första vykortet från Nykarleby, med små bilder av seminariets huvudbyggnad, Nybroviken och kyrkan. Kortet bär en nyårshälsning från familjen Barck; häradshövding J. F. Barck ägde von Döbelnhuset och den gamla Samskolan.",
   "topics": [
     "vykort",
     "seminariet",
-    "nybroviken",
     "kyrkan",
-    "barck",
-    "första vykortet"
+    "nybroviken",
+    "nyårskort"
   ],
   "people": [
     {
@@ -17,29 +16,25 @@
       "roles": [
         "häradshövding"
       ],
-      "description": "Ingick i familjen Barck, som ägde Föreningsbanken/von Döbelns hus och Samskolan."
+      "description": "Ägde f.d. Föreningsbanken/von Döbelnhuset och f.d. Samskolan."
+    },
+    {
+      "name": "Anna Barck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Troligen J. F. Barcks dotter."
     }
   ],
   "places": [
     {
-      "name": "Seminariet",
+      "name": "Seminariets huvudbyggnad",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Huvudbyggnaden syns i en vinjett.",
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "alternateNames": []
     },
     {
       "name": "Nybroviken",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Viken som syns i en vinjett.",
       "geo": {
         "lat": 63.5263362,
         "lng": 22.5293878,
@@ -50,31 +45,57 @@
       }
     },
     {
-      "name": "Samskolan",
-      "kind": "building",
+      "name": "Tullstranden",
+      "kind": "district",
       "alternateNames": [],
-      "description": "Ägdes av familjen Barck.",
       "geo": {
-        "lat": 63.52368880279052,
-        "lng": 22.530872162678012,
+        "lat": 63.5278562,
+        "lng": 22.5319114,
         "match": "name",
-        "gazetteerName": "samskolan",
-        "gazetteerKind": "building",
+        "gazetteerName": "tullstranden",
+        "gazetteerKind": "landmark",
         "source": "manual"
       }
     },
     {
-      "name": "Föreningsbanken",
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "von Döbelnhuset",
       "kind": "building",
       "alternateNames": [
-        "von Döbelns hus"
+        "Föreningsbanken"
       ],
-      "description": "Huset ägdes av familjen Barck.",
+      "description": "Före detta Föreningsbanken.",
       "geo": {
         "lat": 63.522965831833396,
         "lng": 22.529430187205104,
         "match": "name",
         "gazetteerName": "föreningsbanken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Före detta Samskolan.",
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -86,7 +107,7 @@
   "relations": [
     {
       "person": "J. F. Barck",
-      "place": "Föreningsbanken",
+      "place": "von Döbelnhuset",
       "relation": "owned"
     },
     {
@@ -95,17 +116,18 @@
       "relation": "owned"
     }
   ],
-  "images": [],
-  "enrichments": [
+  "images": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
+      "image": 1,
+      "places": [
+        "Seminariets huvudbyggnad",
+        "Nybroviken",
+        "Nykarleby kyrka"
+      ]
     }
   ],
   "contentHash": "24f14574b870636ec6c17abdc67ebf02f37a64087a1cac4128853bc4b2c2dd75",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

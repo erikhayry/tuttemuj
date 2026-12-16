@@ -1,37 +1,84 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_F/JHF.HTM",
-  "title": "Den första bruna serien",
-  "summary": "Josef Herlers första bruna souvenirserie från 1920-talets början, där fotografen Arne Jernström står för de flesta bilderna. Sidan noterar att korten köptes som souvenirer, och att endast ett av de tio är postgånget.",
+  "title": "Den första bruna serien (1920-1)",
+  "summary": "Översikt över vykortsserien 1920-1 från Josef Herlers bokhandel, köpt mest som souvenirer under 1920-talet. De flesta bilderna togs av Arne Jernström, lektor i teckning och slöjd vid seminariet som hyrde på Bankgatan 4, och nya motiv är Topelius minnessten, Storbron från nordost och Korsåkers kvarn.",
   "topics": [
-    "josef herler",
-    "serie 1920",
-    "souvenirkort",
-    "arne jernström"
+    "vykort",
+    "vykortsserie",
+    "fotograf",
+    "seminariet",
+    "1920-talet"
   ],
   "people": [
     {
       "name": "Josef Herler",
       "alternateNames": [],
       "roles": [
-        "bokhandlare"
-      ],
-      "description": "Bokhandeln Josef Herlers Bokhandel i Nykarleby stod bakom serien."
+        "bokhandlare",
+        "förläggare"
+      ]
     },
     {
       "name": "Arne Jernström",
       "alternateNames": [],
       "roles": [
         "fotograf",
-        "lektor"
+        "lektor i teckning, slöjd och kalligrafi"
+      ]
+    },
+    {
+      "name": "J. J. Huldén",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Författare till Österbottnisk lustresa."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Topelius"
       ],
-      "description": "Lektor i teckning, slöjd och kalligrafi vid seminariet; hyresgäst på Bankgatan 4."
+      "roles": []
     }
   ],
   "places": [
     {
+      "name": "Bankgatan 4",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 4",
+      "geo": {
+        "lat": 63.5229781,
+        "lng": 22.5281705,
+        "match": "address",
+        "gazetteerName": "bankgatan 4",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Topelius minnessten",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [
+        "Minnesstenen över Zacharias Topelius"
+      ]
     },
     {
       "name": "Storbron",
@@ -49,45 +96,55 @@
     {
       "name": "Korsåkers kvarn",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
     },
     {
-      "name": "Bankgatan 4",
+      "name": "Topeliusparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5251781,
+        "lng": 22.5308346,
+        "match": "name",
+        "gazetteerName": "topeliusparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Folkhögskolans bastu",
       "kind": "building",
       "alternateNames": [],
-      "address": "Bankgatan 4",
-      "description": "Arne Jernström var hyresgäst här.",
-      "geo": {
-        "lat": 63.5229781,
-        "lng": 22.5281705,
-        "match": "address",
-        "gazetteerName": "bankgatan 4",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
+      "uses": [
+        {
+          "use": "bastu"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "postcard",
+  "pageType": "article",
   "relations": [
     {
       "person": "Arne Jernström",
       "place": "Bankgatan 4",
       "relation": "lived"
+    },
+    {
+      "person": "Arne Jernström",
+      "place": "Seminariet",
+      "relation": "worked"
     }
   ],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
-    }
-  ],
   "contentHash": "cd1f23c462ab0bae4b6fbb3bb51e8c515be92c4ad232c7326bbab7a77cf41b2f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

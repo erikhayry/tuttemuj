@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/AA/AA_B/AABG001S.HTM",
   "title": "Kraftverket och dammen",
-  "summary": "Foto av kraftverket och dammen med stockrännan som användes för att föra timmer. Stockrännan revs delvis i början av 1970-talet, och dammen höjdes 1962.",
+  "summary": "Albin Aaltonens foto av kraftverket och dammen mot ostsydost, taget mellan 1950 och 1962. Framför kraftverket syns stockrännan och bommarna som ledde stockarna dit; rännan revs delvis i början av 1970-talet.",
   "topics": [
     "kraftverket",
     "dammen",
-    "stockränna",
-    "älven",
-    "fotografi"
+    "flottning",
+    "vykort"
   ],
   "people": [
     {
@@ -15,8 +14,13 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ],
-      "description": "Tog fotot."
+      ]
+    },
+    {
+      "name": "Sven Bertlin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll bilden."
     }
   ],
   "places": [
@@ -24,7 +28,11 @@
       "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kraftverksbyggnaden med stockrännan framför.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -35,30 +43,56 @@
       }
     },
     {
+      "name": "Dammen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Höjdes 1962.",
+      "geo": {
+        "lat": 63.5255386,
+        "lng": 22.5281527,
+        "match": "name",
+        "gazetteerName": "kraftverksdammen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stockrännan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Framför kraftverksbyggnaden; revs delvis i början av 1970-talet."
+    },
+    {
       "name": "Tvättinrättningen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggdes bakom kraftverket efter 1950.",
+      "description": "Bakom kraftverket, färdigställd 1950.",
       "uses": [
         {
           "use": "tvätteri",
           "startYear": 1950
         }
       ]
+    },
+    {
+      "name": "Gångbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Byggdes 1962."
     }
   ],
   "events": [
     {
-      "title": "Stockrännan revs delvis",
+      "title": "Tvättinrättningen färdigställs",
       "date": {
-        "year": 1970,
-        "circa": true,
-        "text": "i början av sjuttiotalet"
+        "year": 1950,
+        "circa": false,
+        "text": "efter 1950 när tvättinrättningen bakom kraftverket färdigställdes"
       },
-      "description": "En del av stockrännan framför kraftverket revs.",
+      "description": "Tvättinrättningen bakom kraftverket i Nykarleby blev färdig 1950.",
       "people": [],
       "places": [
-        "Kraftverket"
+        "Tvättinrättningen"
       ]
     },
     {
@@ -66,49 +100,31 @@
       "date": {
         "year": 1962,
         "circa": false,
-        "text": "1962"
+        "text": "1962 när dammen höjdes och gångbron byggdes"
       },
-      "description": "Dammen höjs och gångbron byggs.",
+      "description": "Dammen vid kraftverket höjdes och gångbron byggdes 1962.",
       "people": [],
       "places": [
-        "Kraftverket"
-      ]
-    },
-    {
-      "title": "Tvättinrättningen färdigställs",
-      "date": {
-        "year": 1950,
-        "circa": true,
-        "text": "efter 1950"
-      },
-      "description": "Tvättinrättningen bakom kraftverket blir färdig.",
-      "people": [],
-      "places": [
-        "Tvättinrättningen"
+        "Dammen",
+        "Gångbron"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "postcard",
+  "pageType": "photo",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Kraftverket"
+        "Kraftverket",
+        "Dammen",
+        "Stockrännan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-01T03:24:57.702Z"
-    }
-  ],
   "contentHash": "95c5b9562697ba44138606f7f5569591def6d63938c44bd0338ea634722d37ce",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:15:41.091Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

@@ -1,34 +1,44 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_F/JHFQ052S.HTM",
   "title": "Minnesstenen över Zacharias Topelius",
-  "summary": "Minnesstenen på Kuddnäs där Zacharias Topelius föddes 1818. Stenen restes 1919 efter en insamling, och bronsreliefen är utförd av Teodor Schalin.",
+  "summary": "Vykort med minnesstenen vid Kuddnäs, som anger att Zacharias Topelius föddes där den 14 januari 1818. Bronsreliefen gjordes av Teodor Schalin och stenen restes 1919 efter en insamling; bakom syns bäcken som Topelius skrev om.",
   "topics": [
+    "vykort",
     "topelius",
-    "kuddnäs",
     "minnessten",
-    "vykort"
+    "kuddnäs"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Z.T.",
+        "Topelius"
+      ],
       "birthYear": 1818,
-      "roles": [],
-      "description": "Född på Kuddnäs den 14 januari 1818."
+      "roles": []
     },
     {
       "name": "Teodor Schalin",
       "alternateNames": [],
-      "roles": [],
+      "roles": [
+        "konstnär"
+      ],
       "description": "Utförde bronsreliefen på minnesstenen."
     }
   ],
   "places": [
     {
+      "name": "Topelius minnessten",
+      "kind": "landmark",
+      "alternateNames": [
+        "Minnesstenen över Zacharias Topelius"
+      ]
+    },
+    {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Topelius födelseplats.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -39,10 +49,11 @@
       }
     },
     {
-      "name": "Minnesstenen över Topelius",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Stenen med bronsrelief."
+      "name": "Kuddnäsbäcken",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Bäcken vid Kuddnäs"
+      ]
     }
   ],
   "events": [
@@ -53,9 +64,9 @@
         "month": 1,
         "day": 14,
         "circa": false,
-        "text": "14 januari 1818"
+        "text": "DEN 14 JANUARI 1818"
       },
-      "description": "Topelius föds på Kuddnäs.",
+      "description": "Zacharias Topelius föddes på Kuddnäs i Nykarleby.",
       "people": [
         "Zacharias Topelius"
       ],
@@ -70,12 +81,14 @@
         "circa": false,
         "text": "1919"
       },
-      "description": "Minnesstenen restes efter en insamling.",
+      "description": "Minnesstenen över Zacharias Topelius med bronsrelief av Teodor Schalin restes vid Kuddnäs efter en insamling.",
       "people": [
-        "Teodor Schalin"
+        "Teodor Schalin",
+        "Zacharias Topelius"
       ],
       "places": [
-        "Minnesstenen över Topelius"
+        "Topelius minnessten",
+        "Kuddnäs"
       ]
     }
   ],
@@ -94,21 +107,13 @@
     {
       "image": 1,
       "places": [
-        "Minnesstenen över Topelius",
-        "Kuddnäs"
+        "Topelius minnessten",
+        "Kuddnäsbäcken"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
-    }
-  ],
   "contentHash": "1d7a4a5d5d7e3e93bab5f9adb23459301a779cc6e5ea6aff40a8f15bfcc153c0",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

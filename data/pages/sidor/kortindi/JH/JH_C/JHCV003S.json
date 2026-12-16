@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_C/JHCV003S.HTM",
   "title": "Smedjan i Rummelbacken",
-  "summary": "Smedjan i Rummelbacken, som byggdes 1875 och lades ner 1912. Sidan visar också en räkning och en annons från 1898.",
+  "summary": "Vykort av smedjan mellan flyttblocken i Rummelbacken, vid korsningen Sollefteågatan–Karleborgsgatan. Den byggdes 1875 av klensmeden och kopparslagaren J. Karlsson, togs över av J. R. Wickberg 1901 och lades ner 1912 efter flera ägare.",
   "topics": [
-    "smedjan",
-    "rummelbacken",
-    "sollefteågatan",
-    "karleborgsgatan"
+    "vykort",
+    "smedja",
+    "hantverk",
+    "rummelbacken"
   ],
   "people": [
     {
@@ -14,17 +14,47 @@
       "alternateNames": [],
       "roles": [
         "klensmedsmästare",
-        "kopparslagare"
-      ],
-      "description": "Byggde smedjan 1875 och innehade den till 1901."
+        "kopparslagare",
+        "smed"
+      ]
     },
     {
       "name": "J. R. Wickberg",
+      "alternateNames": [
+        "J.R. Wickberg"
+      ],
+      "roles": [
+        "smed"
+      ]
+    },
+    {
+      "name": "J. Märsylä",
       "alternateNames": [],
       "roles": [
         "smed"
+      ]
+    },
+    {
+      "name": "K. Koppelomäki",
+      "alternateNames": [],
+      "roles": [
+        "smed"
+      ]
+    },
+    {
+      "name": "E. E. Sjöblom",
+      "alternateNames": [
+        "E.E. Sjöblom"
       ],
-      "description": "Övertog smedjan 1901."
+      "roles": [
+        "plåtslagare"
+      ]
+    },
+    {
+      "name": "Birck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Källa (1988)."
     }
   ],
   "places": [
@@ -32,7 +62,6 @@
       "name": "Smedjan i Rummelbacken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Mellan flyttblocken vid korsningen Sollefteågatan–Karleborgsgatan.",
       "uses": [
         {
           "use": "smedja",
@@ -45,7 +74,6 @@
       "name": "Rummelbacken",
       "kind": "district",
       "alternateNames": [],
-      "description": "Smedjan ligger här.",
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -59,7 +87,6 @@
       "name": "Sollefteågatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Korsningen med Karleborgsgatan.",
       "geo": {
         "lat": 63.52178359999999,
         "lng": 22.5301266,
@@ -73,7 +100,6 @@
       "name": "Karleborgsgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Korsningen med Sollefteågatan.",
       "geo": {
         "lat": 63.5232479,
         "lng": 22.5356973,
@@ -92,7 +118,7 @@
         "circa": false,
         "text": "1875"
       },
-      "description": "Smedjan byggs av J. Karlsson.",
+      "description": "Klensmedsmästaren J. Karlsson byggde smedjan mellan flyttblocken i Rummelbacken i Nykarleby.",
       "people": [
         "J. Karlsson"
       ],
@@ -101,15 +127,16 @@
       ]
     },
     {
-      "title": "J. R. Wickberg tar över smedjan",
+      "title": "Wickberg tar över smedjan",
       "date": {
         "year": 1901,
         "circa": false,
         "text": "1901"
       },
-      "description": "Smedjan övertas av J. R. Wickberg.",
+      "description": "J. R. Wickberg tog över smedjan i Rummelbacken efter J. Karlsson.",
       "people": [
-        "J. R. Wickberg"
+        "J. R. Wickberg",
+        "J. Karlsson"
       ],
       "places": [
         "Smedjan i Rummelbacken"
@@ -122,7 +149,7 @@
         "circa": false,
         "text": "1912"
       },
-      "description": "Verksamheten i smedjan läggs ner.",
+      "description": "Verksamheten i smedjan i Rummelbacken lades ner.",
       "people": [],
       "places": [
         "Smedjan i Rummelbacken"
@@ -143,6 +170,7 @@
       "person": "J. Karlsson",
       "place": "Smedjan i Rummelbacken",
       "relation": "ran",
+      "startYear": 1875,
       "endYear": 1901
     },
     {
@@ -150,6 +178,24 @@
       "place": "Smedjan i Rummelbacken",
       "relation": "ran",
       "startYear": 1901
+    },
+    {
+      "person": "J. Märsylä",
+      "place": "Smedjan i Rummelbacken",
+      "relation": "ran",
+      "endYear": 1912
+    },
+    {
+      "person": "K. Koppelomäki",
+      "place": "Smedjan i Rummelbacken",
+      "relation": "ran",
+      "endYear": 1912
+    },
+    {
+      "person": "E. E. Sjöblom",
+      "place": "Smedjan i Rummelbacken",
+      "relation": "ran",
+      "endYear": 1912
     }
   ],
   "images": [
@@ -162,16 +208,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "434396c6dfdc593e3558e13184f4aa89328a4785d280b72cf9f969f2f9268d13",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

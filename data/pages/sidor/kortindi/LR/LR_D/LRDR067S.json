@@ -1,32 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_D/LRDR067S.HTM",
   "title": "Kyrkan och älven",
-  "summary": "Kyrkan, älven och Storbron från nordväst. Bron förstärktes med ett fackverk i samband med järnvägsbygget till Andrasjön, och kortet måste alltså vara äldre än 1899.",
+  "summary": "Kyrkan, älven och Storbron från nordväst, fotograferade senast 1899. Bron saknar ännu det fackverk som förstärkte den vid järnvägsbygget till Andrasjön.",
   "topics": [
-    "storbron",
-    "kyrkan",
-    "järnvägen",
-    "andrasjön"
+    "vykort",
+    "kyrka",
+    "bro",
+    "järnväg"
   ],
   "people": [],
   "places": [
     {
-      "name": "Storbron",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
-        "match": "name",
-        "gazetteerName": "storbron",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -34,6 +23,25 @@
         "gazetteerName": "kyrkan",
         "gazetteerKind": "building",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Älven",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Förstärktes med ett fackverk vid järnvägsbygget till Andrasjön.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
       }
     },
     {
@@ -58,21 +66,14 @@
     {
       "image": 1,
       "places": [
-        "Storbron",
-        "Nykarleby kyrka"
+        "Kyrkan",
+        "Älven",
+        "Storbron"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "6b5d3e242beaf47e361b1a4aab273dbf4a4299856da346ff7db0b6c431bfffc9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

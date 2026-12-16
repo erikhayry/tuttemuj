@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_G/JHGV065S.HTM",
   "title": "Köpmansgatan",
-  "summary": "Köpmansgatan västerut från Rummelbacken. Axel Lindholm bodde i tredje huset till vänster.",
+  "summary": "Vykort av Köpmansgatan sett västerut från Rummelbacken, vid korsningen Karleborgsgatan och nuvarande Sollefteågatan. Axel Lindholm bodde i tredje huset till vänster.",
   "topics": [
-    "köpmansgatan",
-    "rummelbacken",
-    "axel lindholm"
+    "gata",
+    "vykort"
   ],
   "people": [
     {
@@ -30,22 +29,12 @@
       }
     },
     {
-      "name": "Rummelbacken",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
-        "match": "name",
-        "gazetteerName": "rummelbacken",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Karleborgsgatan",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Sollefteågatan"
+      ],
+      "description": "Heter numera Sollefteågatan.",
       "geo": {
         "lat": 63.5232479,
         "lng": 22.5356973,
@@ -56,16 +45,16 @@
       }
     },
     {
-      "name": "Sollefteågatan",
-      "kind": "street",
+      "name": "Rummelbacken",
+      "kind": "landmark",
       "alternateNames": [],
       "geo": {
-        "lat": 63.52178359999999,
-        "lng": 22.5301266,
+        "lat": 63.526907,
+        "lng": 22.52727,
         "match": "name",
-        "gazetteerName": "sollefteågatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
+        "source": "manual"
       }
     }
   ],
@@ -87,16 +76,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
-    }
-  ],
   "contentHash": "730feeb9d15d1e6a2b18310ddf580d8819419e94fb78ad9e8e4b61b870819e45",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

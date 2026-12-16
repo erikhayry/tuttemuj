@@ -1,29 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_C/JHC.HTM",
-  "title": "Delvis intressanta vyer",
-  "summary": "En serie från 1910 som för första gången visar smedjan i Rummelbacken och husen vid Esplanaden mitt emot Topeliusparken. Vyerna är retuscherade med moln och konturer.",
+  "title": "Delvis intressanta vyer (1910-6)",
+  "summary": "Översikt över vykortsserien 1910-6 från Josef Herlers bokhandel i Nykarleby. Här syns för första gången smedjan i Rummelbacken och husen vid Esplanaden mitt emot Topeliusparken, och korten är retuscherade med moln och konturer.",
   "topics": [
-    "rummelbacken",
-    "smedjan",
-    "esplanaden",
-    "serie 1910"
+    "vykort",
+    "vykortsserie",
+    "smedja",
+    "esplanaden"
   ],
   "people": [
     {
       "name": "Josef Herler",
       "alternateNames": [],
       "roles": [
-        "bokhandlare"
-      ],
-      "description": "Drev Josef Herlers bokhandel i Nykarleby och gav ut serien."
+        "bokhandlare",
+        "förläggare"
+      ]
     }
   ],
   "places": [
     {
+      "name": "Smedjan i Rummelbacken",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "smedja"
+        }
+      ]
+    },
+    {
       "name": "Rummelbacken",
       "kind": "district",
       "alternateNames": [],
-      "description": "Smedjan ligger här.",
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -36,8 +45,9 @@
     {
       "name": "Esplanaden",
       "kind": "street",
-      "alternateNames": [],
-      "description": "Husen mitt emot Topeliusparken.",
+      "alternateNames": [
+        "Topeliusesplanaden"
+      ],
       "geo": {
         "lat": 63.5222646,
         "lng": 22.5305322,
@@ -51,7 +61,6 @@
       "name": "Topeliusparken",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Mitt emot husen vid Esplanaden.",
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -64,19 +73,11 @@
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "menu",
+  "pageType": "article",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "ec9257f41a139dde4d3b7882c0ab589b94cdfb8c3952403e423d107782f3e4d2",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

@@ -1,20 +1,49 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/ILL/ILL_A/dragtala.htm",
-  "title": "Dragspel – Nykarleby",
-  "summary": "Ett dragspel från V. E. Björkboms Bokhandel i Nykarleby, med motiv som är spridda över fem olika serier. En av bilderna, från korsningen Esplanaden–Sollefteågatan mot torget, har aldrig getts ut som vykort.",
+  "title": "Dragspel — Nykarleby, V. E. Björkboms Bokhandel",
+  "summary": "Ett souvenirdragspel från V. E. Björkboms bokhandel i Nykarleby, med guldpräglad pärm, som Fanny fick eller köpte julen 1902. Vyerna kommer från fem olika vykortsserier, och bilden av torget från korsningen esplanaden–Sollefteågatan har aldrig dykt upp som vykort.",
   "topics": [
-    "dragspel",
-    "björkbom",
-    "torget",
-    "sollefteågatan"
+    "dragspelskort",
+    "souvenir",
+    "bokhandel",
+    "torget"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Fanny",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fick eller köpte dragspelet julen 1902."
+    },
+    {
+      "name": "V. E. Björkbom",
+      "alternateNames": [],
+      "roles": [
+        "bokhandlare"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Dragspelet ärvdes efter honom."
+    }
+  ],
   "places": [
+    {
+      "name": "V. E. Björkboms Bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    },
     {
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bilden är tagen mot torget från korsningen Esplanaden–Sollefteågatan.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -25,10 +54,22 @@
       }
     },
     {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Sollefteågatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Gatan vid korsningen med Esplanaden.",
       "geo": {
         "lat": 63.52178359999999,
         "lng": 22.5301266,
@@ -39,21 +80,36 @@
       }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
-  "pageType": "postcard",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "events": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
+      "title": "Fanny får dragspelet",
+      "date": {
+        "year": 1902,
+        "month": 12,
+        "circa": false,
+        "text": "julen 1902"
+      },
+      "description": "Fanny fick eller köpte ett souvenirdragspel från V. E. Björkboms bokhandel i Nykarleby julen 1902.",
+      "people": [
+        "Fanny"
+      ],
+      "places": [
+        "V. E. Björkboms Bokhandel"
+      ]
     }
   ],
+  "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "V. E. Björkbom",
+      "place": "V. E. Björkboms Bokhandel",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "6b3b4eafb5fa1730b1cec064c7bfdbeea9aa6ddec761df29f0ac72a8ddcd2b09",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

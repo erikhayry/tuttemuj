@@ -1,15 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_D/LRDR062S.HTM",
   "title": "Nykarleby. Brunnsholmen",
-  "summary": "Brunnsholmen fotad mot norr, med simhuset, värdshuset och stadskvarnen. Bilden är från 1880-talet och visar det gamla värdshuset.",
+  "summary": "Brunnsholmen mot norr med simhuset, det gamla värdshuset och Stadskvarnen, på ett fotografi från 1880-talet. Vindan till höger hörde till garvare Engs garveri.",
   "topics": [
+    "vykort",
     "brunnsholmen",
-    "simhuset",
-    "värdshuset",
-    "stadskvarnen",
-    "1880-talet"
+    "värdshus",
+    "kvarn",
+    "garveri"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Eng",
+      "alternateNames": [],
+      "roles": [
+        "garvare"
+      ]
+    }
+  ],
   "places": [
     {
       "name": "Brunnsholmen",
@@ -27,12 +35,23 @@
     {
       "name": "Simhuset",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "simhus"
+        }
+      ]
     },
     {
-      "name": "Värdshuset på Brunnsholmarna",
+      "name": "Värdshuset på Brunnsholmen",
       "kind": "building",
       "alternateNames": [],
+      "description": "Det gamla värdshuset.",
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
       "geo": {
         "lat": 63.51849194746259,
         "lng": 22.521803964142805,
@@ -46,6 +65,11 @@
       "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -59,50 +83,37 @@
       "name": "Engs garveri",
       "kind": "building",
       "alternateNames": [],
-      "description": "Vinden till höger hörde till garvare Engs garveri."
-    }
-  ],
-  "events": [
-    {
-      "title": "Brunnsholmen fotograferas",
-      "date": {
-        "year": 1880,
-        "endYear": 1889,
-        "circa": true,
-        "text": "1880-talet"
-      },
-      "description": "Brunnsholmen fotas med det gamla värdshuset.",
-      "people": [],
-      "places": [
-        "Brunnsholmen"
+      "uses": [
+        {
+          "use": "garveri"
+        }
       ]
     }
   ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Eng",
+      "place": "Engs garveri",
+      "relation": "ran"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
         "Brunnsholmen",
         "Simhuset",
-        "Värdshuset på Brunnsholmarna",
+        "Värdshuset på Brunnsholmen",
         "Stadskvarnen",
         "Engs garveri"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "f2df96e6f6d122630f22d7920de849a79815c0f6dcade2eb5e47420a02a9bb04",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

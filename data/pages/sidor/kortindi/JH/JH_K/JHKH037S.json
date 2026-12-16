@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_K/JHKH037S.HTM",
   "title": "De gamlas hem",
-  "summary": "Gården De gamlas hem vid Bangatan och Esplanaden, där den första bilen på ett vykort syns. Sidan berättar om stadens första bilregler och om gårdarnas handel på andra sidan Bangatan.",
+  "summary": "Vykort med De gamlas hem vid korsningen Bangatan–Esplanaden, med den första bil som syns på ett Nykarlebyvykort. Sidan berättar om stadens första bilar och hastighetsgränser och om gården mittemot, vars siste handlande Bror Ceder drev den sista gamla lanthandelsboden.",
   "topics": [
-    "de gamlas hem",
     "bilar",
-    "bangatan",
-    "karameller"
+    "trafik",
+    "handel",
+    "karamellfabrik",
+    "äldreomsorg"
   ],
   "people": [
     {
@@ -14,8 +15,7 @@
       "alternateNames": [],
       "roles": [
         "ölbryggare"
-      ],
-      "description": "Ägare till gården på andra sidan Bangatan."
+      ]
     },
     {
       "name": "Alfred Herler",
@@ -23,32 +23,28 @@
       "roles": [
         "ölbryggare",
         "karamelltillverkare"
-      ],
-      "description": "Tillverkade karameller från början av 1908 till början av 1909."
+      ]
     },
     {
       "name": "W. Fagerholm",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Ägare till gården på andra sidan Bangatan."
+      ]
     },
     {
       "name": "Hugo Caséns",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Ägare till gården på andra sidan Bangatan."
+      ]
     },
     {
       "name": "Bror Ceder",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ],
-      "description": "Drev en av de sista butikerna i gården."
+      ]
     },
     {
       "name": "Rolf Backman",
@@ -57,7 +53,7 @@
         "bagare",
         "brandchef"
       ],
-      "description": "Siste ägare innan gården revs."
+      "description": "Siste ägaren innan gården revs."
     }
   ],
   "places": [
@@ -68,6 +64,9 @@
       "address": "Topeliusesplanaden 1b",
       "description": "Nuvarande Topeliusesplanaden 1b.",
       "uses": [
+        {
+          "use": "ålderdomshem"
+        },
         {
           "use": "fotoateljé"
         }
@@ -97,7 +96,9 @@
     {
       "name": "Esplanaden",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Topeliusesplanaden"
+      ],
       "geo": {
         "lat": 63.5222646,
         "lng": 22.5305322,
@@ -121,81 +122,114 @@
       }
     },
     {
-      "name": "Sport & Maskin Johan",
+      "name": "Gården vid Bangatan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Finns i huset på andra sidan Bangatan i dag.",
+      "description": "Gården mittemot De gamlas hem på andra sidan Bangatan; i dag finns Sport & Maskin Johan i huset.",
       "uses": [
         {
-          "use": "handelsbod"
+          "use": "bryggeri"
+        },
+        {
+          "use": "karamellfabrik",
+          "startYear": 1908,
+          "endYear": 1909
+        },
+        {
+          "use": "lanthandel"
+        },
+        {
+          "use": "sportaffär"
         }
       ]
     }
   ],
   "events": [
     {
-      "title": "Första bilen på stadens gator",
+      "title": "Första bilen i staden",
       "date": {
         "year": 1907,
         "month": 4,
         "day": 23,
         "circa": false,
-        "text": "23 april 1907"
+        "text": "Den 23 april 1907"
       },
-      "description": "Den första bilen kan för första gången skådas på stadens gator.",
+      "description": "En automobil syntes för första gången på Nykarlebys gator den 23 april 1907.",
       "people": [],
-      "places": [
-        "De gamlas hem"
-      ]
+      "places": []
     },
     {
-      "title": "Stadens första bilburna invånare",
+      "title": "Första bilburna invånaren och trafikregler",
       "date": {
         "year": 1913,
         "circa": false,
         "text": "1913"
       },
-      "description": "Staden får sin första bilburna invånare, och de första ordningsreglerna för automobiltrafiken fastställs.",
+      "description": "Nykarleby fick sin första invånare med bil och de första ordningsreglerna för biltrafik, med särskilda regler för Andrasjövägen.",
       "people": [],
-      "places": []
+      "places": [
+        "Andrasjövägen"
+      ]
+    },
+    {
+      "title": "Alfred Herler tillverkar karameller",
+      "date": {
+        "year": 1908,
+        "endYear": 1909,
+        "circa": false,
+        "text": "från början av 1908 till början av 1909"
+      },
+      "description": "Alfred Herler tillverkade karameller i gården vid Bangatan mittemot De gamlas hem.",
+      "people": [
+        "Alfred Herler"
+      ],
+      "places": [
+        "Gården vid Bangatan"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Våren 1907 rullar den första automobilen in på Nykarlebys gator, och några år senare måste staden skriva regler för en fartgräns på en och en halv mil i timmen.",
+    "reason": "Mötet mellan småstaden och den nya bilen ger komik och tidsmiljö.",
+    "characters": [],
+    "places": []
+  },
   "pageType": "postcard",
   "relations": [
     {
       "person": "Josef Herler d.ä.",
-      "place": "Sport & Maskin Johan",
+      "place": "Gården vid Bangatan",
       "relation": "owned"
     },
     {
       "person": "Alfred Herler",
-      "place": "Sport & Maskin Johan",
+      "place": "Gården vid Bangatan",
       "relation": "owned"
     },
     {
       "person": "W. Fagerholm",
-      "place": "Sport & Maskin Johan",
+      "place": "Gården vid Bangatan",
       "relation": "owned"
     },
     {
       "person": "Hugo Caséns",
-      "place": "Sport & Maskin Johan",
+      "place": "Gården vid Bangatan",
       "relation": "owned"
     },
     {
       "person": "Bror Ceder",
-      "place": "Sport & Maskin Johan",
+      "place": "Gården vid Bangatan",
       "relation": "owned"
     },
     {
       "person": "Bror Ceder",
-      "place": "Sport & Maskin Johan",
+      "place": "Gården vid Bangatan",
       "relation": "ran"
     },
     {
       "person": "Rolf Backman",
-      "place": "Sport & Maskin Johan",
+      "place": "Gården vid Bangatan",
       "relation": "owned"
     }
   ],
@@ -209,16 +243,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "52612e57ece9c1f5b86eb1b78e20408007740a1d8eb08ee5460b2eb3dedecfd0",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

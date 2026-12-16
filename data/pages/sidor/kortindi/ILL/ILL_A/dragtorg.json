@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/ILL/ILL_A/dragtorg.htm",
   "title": "Torget",
-  "summary": "Torget från korsningen Esplanaden–Sollefteågatan. Normalskolan var ännu inte byggd när bilden togs.",
+  "summary": "Bild av torget i Nykarleby från korsningen esplanaden–Sollefteågatan, ur ett souvenirdragspel. Normalskolan, färdig 1907, är ännu inte byggd, och en gatulampa syns.",
   "topics": [
     "torget",
-    "normalskolan",
-    "gatulampa"
+    "dragspelskort",
+    "gatubelysning"
   ],
   "people": [],
   "places": [
@@ -13,7 +13,6 @@
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Motivet på kortet.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -24,10 +23,43 @@
       }
     },
     {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sollefteågatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52178359999999,
+        "lng": 22.5301266,
+        "match": "name",
+        "gazetteerName": "sollefteågatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Ännu inte byggd när bilden togs.",
+      "alternateNames": [
+        "Normen"
+      ],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1907
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -46,7 +78,7 @@
         "circa": false,
         "text": "färdigställd 1907"
       },
-      "description": "Normalskolan blir färdig.",
+      "description": "Normalskolan vid torget i Nykarleby blev färdig 1907.",
       "people": [],
       "places": [
         "Normalskolan"
@@ -54,26 +86,20 @@
     }
   ],
   "comicCandidate": null,
-  "pageType": "postcard",
+  "pageType": "photo",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Torget"
+        "Torget",
+        "Esplanaden",
+        "Sollefteågatan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "47c48763b03c85eee62d26e2646a696b75f27aefecc02b91a9bd215767e0cf11",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

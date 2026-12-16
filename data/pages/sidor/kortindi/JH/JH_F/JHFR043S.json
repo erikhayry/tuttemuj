@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_F/JHFR043S.HTM",
-  "title": "Husen söder om Brostugan",
-  "summary": "Husen söder om Brostugan, fotade från nordost. Sidan noterar att kyrkan står på lös sand och har börjat luta.",
+  "title": "Storbron och husen söder om Brostugan",
+  "summary": "Vykort av Storbron och husen söder om Brostugan, sett från nordost. Huset till vänster har en flera meter hög stenfot och det mittersta är rivet; brofästet står på hälleberg medan kyrkan på lös sand har börjat luta. Skribenten minns sommarkvällar på parkbänken här och plastskidåkning i backen i slutet av 1970-talet.",
   "topics": [
+    "vykort",
     "storbron",
-    "brostugan",
-    "kyrkan",
-    "gråstenskällaren"
+    "kyrka",
+    "barndomsminnen",
+    "rivning"
   ],
   "people": [],
   "places": [
@@ -37,23 +38,16 @@
       }
     },
     {
-      "name": "Gråstenskällaren",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52279354021227,
-        "lng": 22.525871754292172,
-        "match": "name",
-        "gazetteerName": "gråstenskällaren",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Nykarleby kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Står på lös sand och har börjat luta.",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -61,6 +55,21 @@
         "gazetteerName": "kyrkan",
         "gazetteerKind": "building",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
       }
     }
   ],
@@ -73,22 +82,12 @@
       "image": 1,
       "places": [
         "Storbron",
-        "Brostugan",
-        "Gråstenskällaren",
-        "Nykarleby kyrka"
+        "Brostugan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-05T03:32:28.753Z"
-    }
-  ],
   "contentHash": "cd5db07aa0bf703930a161e377c446e13e331b29136fb5f6b885eb37408b2d65",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

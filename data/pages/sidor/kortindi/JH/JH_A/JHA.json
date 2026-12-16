@@ -1,29 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_A/JHA.HTM",
-  "title": "En av Josef Herlers första serier",
-  "summary": "En kortserie från 1910 med Kuddnäs från flera vinklar och ett kyrkomotiv. Serien trycktes av Josef Herlers bokhandel.",
+  "title": "En av Josef Herlers första serier (1910-4)",
+  "summary": "Översikt över vykortsserien 1910-4 från Josef Herlers bokhandel i Nykarleby, en av hans första serier. Fotografen tog nu Kuddnäs från flera vinklar och gick för första gången in i kyrkan, och flera kort är väl slitna.",
   "topics": [
-    "josef herler",
-    "kuddnäs",
-    "kyrkan",
-    "serie 1910"
+    "vykort",
+    "vykortsserie",
+    "bokhandel",
+    "kuddnäs"
   ],
   "people": [
     {
       "name": "Josef Herler",
       "alternateNames": [],
       "roles": [
-        "bokhandlare"
-      ],
-      "description": "Drev Josef Herlers bokhandel i Nykarleby och gav ut serien."
+        "bokhandlare",
+        "förläggare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Kuddnäs",
-      "kind": "farm",
+      "name": "Josef Herlers Bokhandel",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Motivet från flera vinklar.",
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -32,23 +41,41 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "menu",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "pageType": "article",
+  "relations": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
+      "person": "Josef Herler",
+      "place": "Josef Herlers Bokhandel",
+      "relation": "ran"
     }
   ],
+  "images": [],
   "contentHash": "00d90798fa1e32d94a8b6656a447a717b356f2b96ef6bdb63bcc6435cdd2b1ad",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

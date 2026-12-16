@@ -1,18 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JS/JS_C/JSCV053S.HTM",
   "title": "Seminariegatan",
-  "summary": "Seminariegatan mot norr en bit från Brostugan. Husen finns kvar, men berget har sprängts bort i flera omgångar och gatan har rätats ut och asfalterats.",
+  "summary": "Kort från 1901 med Seminariegatan mot norr, en bit från Brostugan; husen står kvar men berget och dess jättegryta är nästan bortsprängda. Kortet väcker minnet av en tankspridd seminarielärare som kom till lektionen med ett dasslock under armen.",
   "topics": [
-    "seminariegatan",
-    "brostugan",
-    "brostuguberget"
+    "vykort",
+    "gata",
+    "jättegryta",
+    "seminariet",
+    "anekdot"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Michael Eriksson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har skrivit ner en längre berättelse om seminarielärarens upptåg."
+    },
+    {
+      "name": "Fru Pettersson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tidigare ägare till gården till höger på bilden."
+    }
+  ],
   "places": [
     {
       "name": "Seminariegatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Gatan har sedan dess rätats ut och asfalterats.",
       "geo": {
         "lat": 63.5261522,
         "lng": 22.5248821,
@@ -36,9 +52,12 @@
       }
     },
     {
-      "name": "Brostuguberget",
+      "name": "Jättegrytan i Brostuguberget",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Brostuguberget"
+      ],
+      "description": "Två meter djup jättegryta i berget som sprängts bort så när som på botten.",
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -47,31 +66,30 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
-    }
-  ],
-  "events": [],
-  "comicCandidate": null,
-  "pageType": "postcard",
-  "relations": [],
-  "images": [
+    },
     {
-      "image": 1,
-      "places": [
-        "Seminariegatan",
-        "Brostuguberget"
+      "name": "Bircks gård",
+      "kind": "building",
+      "alternateNames": [
+        "Fru Petterssons gård"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-08T03:29:25.175Z"
-    }
-  ],
+  "events": [],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En tankspridd seminarielärare kommer till lektionen med dasslocket under armen i stället för portföljen. En annan gång hoppar han av cykeln och springer, för att hinna i tid.",
+    "reason": "Komiska, visuella scener med en tydlig figur och en verklig gata.",
+    "characters": [],
+    "places": [
+      "Seminariegatan"
+    ]
+  },
+  "pageType": "postcard",
+  "relations": [],
+  "images": [],
   "contentHash": "c0aa7854f45566371e7ed535b28a319545fc10e13e909f5c2b01b5fda5fede90",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

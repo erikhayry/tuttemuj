@@ -1,23 +1,32 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_J/JHJ.HTM",
   "title": "Nymodigheter",
-  "summary": "En serie från 1920 med kort som har relieftryckt ram och en fransig kant. Lusthuset i Skogsparken invid seminariet syns här för första gången.",
+  "summary": "Innehållsförteckning över en vykortsserie från Josef Herlers Bokhandel med reliefpräglade ramar, där lusthuset i Skogsparken vid seminariet för första gången finns med.",
   "topics": [
-    "skogsparken",
-    "lusthus",
-    "serie 1920"
+    "vykort",
+    "vykortsserie",
+    "lusthus"
   ],
-  "people": [
-    {
-      "name": "Josef Herler",
-      "alternateNames": [],
-      "roles": [
-        "bokhandlare"
-      ],
-      "description": "Bokhandeln Josef Herlers Bokhandel i Nykarleby stod bakom serien."
-    }
-  ],
+  "people": [],
   "places": [
+    {
+      "name": "Josef Herlers Bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    },
+    {
+      "name": "Vindarnas tempel",
+      "kind": "building",
+      "alternateNames": [
+        "Lusthuset i Skogsparken"
+      ],
+      "description": "Lusthus i Skogsparken invid seminariet."
+    },
     {
       "name": "Skogsparken",
       "kind": "landmark",
@@ -32,27 +41,26 @@
       }
     },
     {
-      "name": "Lusthuset i Skogsparken",
+      "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
-      "description": "Invid seminariet."
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "postcard",
+  "pageType": "menu",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "a1c1b56333f032f7b509565c2e3df31876838812633c6af42696ef3117c461ce",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

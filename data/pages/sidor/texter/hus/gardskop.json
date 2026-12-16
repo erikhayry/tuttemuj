@@ -146,7 +146,7 @@
       "address": "Bankgatan 4",
       "uses": [
         {
-          "use": "bankkontor"
+          "use": "bank"
         }
       ],
       "geo": {
@@ -167,11 +167,10 @@
       "address": "Topeliusesplanaden 5",
       "uses": [
         {
-          "use": "hotell"
+          "use": "gästgiveri"
         },
         {
-          "use": "butik",
-          "startYear": 1917
+          "use": "hotell"
         }
       ],
       "geo": {
@@ -260,7 +259,7 @@
       "address": "Topeliusesplanaden 11",
       "uses": [
         {
-          "use": "bankkontor",
+          "use": "bank",
           "startYear": 1917
         }
       ],
@@ -438,6 +437,12 @@
         "Tomt 40"
       ],
       "address": "Bankgatan 8",
+      "uses": [
+        {
+          "use": "bank",
+          "startYear": 1898
+        }
+      ],
       "geo": {
         "lat": 63.5227979,
         "lng": 22.5301319,
@@ -547,7 +552,8 @@
           "use": "brandkårshus"
         },
         {
-          "use": "missionshus"
+          "use": "missionshus",
+          "startYear": 1906
         }
       ]
     },
@@ -3686,21 +3692,14 @@
       "person": "Axel Backlund",
       "place": "Topeliusesplanaden 13",
       "relation": "owned",
-      "startYear": 1922,
-      "endYear": 1925
-    },
-    {
-      "person": "Joel Nilsson",
-      "place": "Grev Tottgatan 14",
-      "relation": "owned",
-      "endYear": 1941
+      "startYear": 1922
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Topeliusesplanaden"
+        "Nystaden"
       ],
       "year": 2017
     }
@@ -3709,8 +3708,8 @@
     {
       "skill": "enrich-pages",
       "version": 1,
-      "model": "claude-sonnet-5-5",
-      "enrichedAt": "2026-11-28T14:48:55.597Z"
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-16T03:52:23.191Z"
     }
   ],
   "contentHash": "f3b4c2a3f24d70b6bea97b9af2b006e0957c92f7bfe730509e8ce11f8264d3c6",

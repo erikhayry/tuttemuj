@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_M/JHMRO49S.HTM",
   "title": "Brostugan och Storbron",
-  "summary": "En vacker vy över Brostugan och Storbron mot väster, fotad av A. Jernström. Ett läsarbidrag från 1936 är knutet till kortet, och vyn är densamma i dag utom vattennivån.",
+  "summary": "Vykort med Brostugan och Storbron mot väster, fotograferat av A. Jernström. Dan Kronqvist hittade ett exemplar på en loppis i Helsingfors med en lång text från 1936 där Carita berättar om hur hon först kände sig utanför men sedan trivdes i Nykarleby.",
   "topics": [
-    "brostugan",
-    "storbron",
-    "arne jernström",
-    "1936"
+    "bro",
+    "vykort",
+    "flytt",
+    "loppisfynd"
   ],
   "people": [
     {
@@ -14,8 +14,25 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ],
-      "description": "Fotograf för bilden."
+      ]
+    },
+    {
+      "name": "Dan Kronqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hittade kortet på en loppis i Gamlas i Helsingfors."
+    },
+    {
+      "name": "Carita",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev kortet 1936 om sin flytt till Nykarleby."
+    },
+    {
+      "name": "Kerstin Ahlström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bodde i Jakobstad; Carita skulle besöka henne."
     }
   ],
   "places": [
@@ -44,10 +61,42 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Jakobstad",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Caritas kort från Nykarleby",
+      "date": {
+        "year": 1936,
+        "month": 6,
+        "day": 20,
+        "circa": false,
+        "text": "20.6 1936"
+      },
+      "description": "Carita skrev ett vykort om att hon till slut börjat trivas i Nykarleby och att en flock kor mötte henne vid stadsporten.",
+      "people": [
+        "Carita"
+      ],
+      "places": []
+    }
+  ],
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Carita flyttar till Nykarleby och känner sig först helt utanför. Det första som möter henne vid stadsporten är en flock kor – men snart har hon fått vänner, och hon skriver ett kort och undrar om postfolket läser hennes ironiska rader.",
+    "reason": "En personlig berättelse med humor, ensamhet och vändpunkt, plus ramhandlingen med kortet som dyker upp på en loppis.",
+    "characters": [
+      "Carita",
+      "Dan Kronqvist"
+    ],
+    "places": [
+      "Storbron"
+    ]
+  },
   "pageType": "postcard",
   "relations": [],
   "images": [
@@ -59,16 +108,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "38244c3a79fc4133d1e44da71b47eb1cffe79bce13ff976692423d70b07a409f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

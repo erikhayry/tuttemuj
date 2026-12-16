@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_E/LRE----S.HTM",
-  "title": "Rådhuset och Döbelns hus",
-  "summary": "Rådhuset och Döbelns hus strax söder om kyrkan, som klarade sig från stadsbranden 1858. Sidan berättar att Håkan Kivinen restaurerat Döbelns hus och att Döbeln inte låg sjuk där.",
+  "title": "Rådhuset och \"Döbelns hus\"",
+  "summary": "Rådhuset med trivialskolan och Döbelns hus strax söder om kyrkan, hus som klarade stadsbranden 1858. Håkan Kivinen har restaurerat Döbelns hus och Heikelska gården, och huset har rymt allt från en elaffär och jeansbutiken Dalton till en tandläkare.",
   "topics": [
+    "vykort",
     "rådhuset",
-    "döbelns hus",
-    "stadsbranden",
+    "stadsbranden 1858",
+    "döbeln",
     "restaurering"
   ],
   "people": [
@@ -13,7 +14,19 @@
       "name": "Håkan Kivinen",
       "alternateNames": [],
       "roles": [],
-      "description": "Restaurerade Döbelns hus."
+      "description": "Restaurerade Döbelns hus och Heikelska gården."
+    },
+    {
+      "name": "Döbeln",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Låg enligt sidan inte sjuk i huset som bär hans namn."
+    },
+    {
+      "name": "Brylle Nylund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade filialen Dalton till jeansbutiken Six-Corner i Jakobstad."
     }
   ],
   "places": [
@@ -21,48 +34,16 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "rådhus"
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
         "match": "name",
         "gazetteerName": "rådhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Döbelns hus",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "elaffär"
-        },
-        {
-          "use": "klädbutik"
-        },
-        {
-          "use": "tandläkarpraktik"
-        }
-      ],
-      "geo": {
-        "lat": 63.5221167,
-        "lng": 22.5260132,
-        "match": "name",
-        "gazetteerName": "södra tullhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Heikelska gården",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52168176762176,
-        "lng": 22.525897480773796,
-        "match": "name",
-        "gazetteerName": "heikelska gården",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -84,12 +65,128 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Döbelns hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Klarade stadsbranden 1858; restaurerat av Håkan Kivinen.",
+      "uses": [
+        {
+          "use": "elaffär"
+        },
+        {
+          "use": "klädaffär"
+        },
+        {
+          "use": "tandläkarpraktik"
+        }
+      ],
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Heikelska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Restaurerad av Håkan Kivinen tillsammans med uthusen.",
+      "geo": {
+        "lat": 63.52168176762176,
+        "lng": 22.525897480773796,
+        "match": "name",
+        "gazetteerName": "heikelska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "L. Rosenbachs Pappershandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "pappershandel"
+        }
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Stadsbranden",
+      "date": {
+        "year": 1858,
+        "circa": false,
+        "text": "stadsbranden 1858"
+      },
+      "description": "Rådhuset och Döbelns hus söder om kyrkan klarade sig från stadsbranden i Nykarleby 1858.",
+      "people": [],
+      "places": [
+        "Rådhuset",
+        "Döbelns hus"
+      ]
+    },
+    {
+      "title": "Kortet skickas",
+      "date": {
+        "year": 1921,
+        "month": 10,
+        "day": 20,
+        "circa": false,
+        "text": "20 oktober 1921"
+      },
+      "description": "Vykortet med rådhuset och Döbelns hus skickades från Munsala via Rovaniemi till Helsingfors.",
+      "people": [],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Håkan Kivinen",
+      "place": "Döbelns hus",
+      "relation": "owned"
+    },
+    {
+      "person": "Brylle Nylund",
+      "place": "Döbelns hus",
+      "relation": "ran"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -100,16 +197,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "7014baef72177e9d87791c045e2dd24c24445a0171cb9a416f2ad034be9e4025",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

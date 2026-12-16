@@ -1,20 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/EG/EG_A/EGA.HTM",
   "title": "Ett massakrerat dragspel",
-  "summary": "Korten kommer från ett dragspel som klipptes sönder. Korten köptes 2002, och ett kort av Storbron från sydväst hittades 2005.",
+  "summary": "Albumblad med vykort från Edit Grönqvists bokhandel som en gång satt ihop i ett sönderklippt dragspelskort. Samlaren hittade ett helt dragspel i Helsingfors 2002 och fick tag i det sista saknade kortet, kyrkan och Storbron, i juli 2005.",
   "topics": [
     "vykort",
-    "dragspel",
-    "storbron",
-    "samlarhistoria"
+    "dragspelskort",
+    "samlande"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Edit Grönqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bokhandeln Edit Grönqvists bokh. gav ut korten."
+    },
+    {
+      "name": "Robert Åsbacka",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev Döbelns gränd, som dramatiserades på teater Viirus."
+    }
+  ],
   "places": [
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Ett kort av bron från sydväst hittades 2005.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -27,19 +53,11 @@
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "menu",
+  "pageType": "list",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "dd2b5244330b238e9172812958bba469e4b017f7ebbf34aef4ee4bf735e5073c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

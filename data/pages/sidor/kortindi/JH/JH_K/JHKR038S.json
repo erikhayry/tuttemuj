@@ -1,31 +1,55 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_K/JHKR038S.HTM",
   "title": "Östra älvstranden söder om Storbron",
-  "summary": "Bryggeriet och stadskvarnen från nordväst. Efter dammbyggandet står husen med ”stenfötterna” i vattnet. Ett familjeminne berättar att bryggeriet ägdes av Carl Hjalmar Laqvist omkring 1920–1935.",
+  "summary": "Vykort med bryggeriet och stadskvarnen på östra älvstranden, som efter dammbygget står med stenfoten i vattnet. En läsare berättar om sin farfar Anders Gustav Jakobsson/Högväg, som arbetade på bryggeriet ungefär 1920–1935 under ägaren Carl Hjalmar Laqvist.",
   "topics": [
-    "bryggeriet",
-    "stadskvarnen",
-    "dammen",
-    "carl hjalmar laqvist"
+    "bryggeri",
+    "kvarn",
+    "arbete",
+    "familjeminnen",
+    "älven"
   ],
   "people": [
     {
-      "name": "Carl Hjalmar Laqvist",
-      "alternateNames": [],
-      "roles": [
-        "bryggeriägare"
-      ],
-      "description": "Ägde bryggeriet omkring 1920–1935, enligt ett familjeminne."
-    },
-    {
       "name": "Anders Gustav Jakobsson",
-      "alternateNames": [],
+      "alternateNames": [
+        "Anders Gustav Högväg"
+      ],
       "birthYear": 1879,
       "deathYear": 1947,
-      "roles": [
-        "bryggeriarbetare"
-      ],
-      "description": "Arbetade många år på bryggeriet, enligt ett familjeminne."
+      "roles": [],
+      "description": "Arbetade på bryggeriet; bodde med familj i Ytterjeppo och veckopendlade till Nykarleby."
+    },
+    {
+      "name": "Ivar Högväg",
+      "alternateNames": [],
+      "birthYear": 1915,
+      "roles": [],
+      "description": "Son till Anders Gustav; berättade minnen från bryggeriet."
+    },
+    {
+      "name": "Carl Hjalmar Laqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde bryggeriet; hade stort förtroende för Anders Gustav."
+    },
+    {
+      "name": "Ström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ny ägare av bryggeriet i mitten av 1930-talet."
+    },
+    {
+      "name": "Peter Högväg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sonson som skickade in berättelsen."
+    },
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev baksidestexten; förlaget var Josef Herlers bokhandel."
     }
   ],
   "places": [
@@ -33,7 +57,6 @@
       "name": "Bryggeriet",
       "kind": "building",
       "alternateNames": [],
-      "description": "På östra älvstranden söder om Storbron.",
       "uses": [
         {
           "use": "bryggeri"
@@ -52,6 +75,11 @@
       "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -60,19 +88,54 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Ytterjeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.44318990000001,
+        "lng": 22.5643332,
+        "match": "name",
+        "gazetteerName": "ytterjeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sunds hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kanske nuvarande museibyggnaden."
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Bryggeriet ägs av Carl Hjalmar Laqvist",
+      "title": "Anders Gustav arbetar på bryggeriet",
       "date": {
         "year": 1920,
         "endYear": 1935,
         "circa": true,
         "text": "ungefär 1920–1935"
       },
-      "description": "Carl Hjalmar Laqvist äger bryggeriet.",
+      "description": "Anders Gustav Jakobsson/Högväg arbetade på bryggeriet i Nykarleby när det ägdes av Carl Hjalmar Laqvist.",
       "people": [
+        "Anders Gustav Jakobsson",
         "Carl Hjalmar Laqvist"
       ],
       "places": [
@@ -80,20 +143,37 @@
       ]
     },
     {
-      "title": "Bryggeriet får ny ägare",
+      "title": "Bryggeriet byter ägare",
       "date": {
         "year": 1935,
         "circa": true,
-        "text": "i mitten av 30-talet"
+        "text": "I mitten av 30-talet"
       },
-      "description": "Bryggeriet får en ny ägare.",
-      "people": [],
+      "description": "Bryggeriet fick en ny ägare, Ström, och Anders Gustav Högvägs tid där tog slut.",
+      "people": [
+        "Ström",
+        "Anders Gustav Jakobsson"
+      ],
       "places": [
         "Bryggeriet"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Lille Ivar åker på en flake mellan hjulaxlarna när mamma drar kärran med proviant tio kilometer från Ytterjeppo till pappa på bryggeriet i Nykarleby. \"Stig upp nu så får du se kyrkspiran och tuppen\", säger hon när staden närmar sig.",
+    "reason": "Ett starkt barndomsminne med en lång vandring, en hetlevrad far och en mild bryggeriägare.",
+    "characters": [
+      "Ivar Högväg",
+      "Anders Gustav Jakobsson",
+      "Carl Hjalmar Laqvist"
+    ],
+    "places": [
+      "Ytterjeppo",
+      "Bryggeriet",
+      "Nykarleby kyrka"
+    ]
+  },
   "pageType": "postcard",
   "relations": [
     {
@@ -104,7 +184,17 @@
       "endYear": 1935
     },
     {
+      "person": "Anders Gustav Jakobsson",
+      "place": "Ytterjeppo",
+      "relation": "lived"
+    },
+    {
       "person": "Carl Hjalmar Laqvist",
+      "place": "Bryggeriet",
+      "relation": "owned"
+    },
+    {
+      "person": "Ström",
       "place": "Bryggeriet",
       "relation": "owned"
     }
@@ -118,16 +208,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "4db3d1ae63fcc01d03447e4ba71e5f45a56a15c0689342bff5781829727a65c1",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

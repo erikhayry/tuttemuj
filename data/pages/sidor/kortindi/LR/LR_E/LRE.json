@@ -1,21 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_E/LRE.HTM",
-  "title": "Småstadsidyll",
-  "summary": "En serie med trähusarkitektur från 1860-talet. Efter stadsbranden 1858 byggde de inflytelserika borgarna gårdar runt torget, och sidan berättar om huset Jernströms, nuvarande Nylunds.",
+  "title": "Småstadsidyll: L. Rosenbachs serie 1905-4",
+  "summary": "Menysida för L. Rosenbachs serie Småstadsidyll med trähusen kring torget, byggda av stadens inflytelserika borgare efter branden 1858. Författarens mormor tjänade som piga hos familjen Jernström i nuvarande Nylunds, tidigare Pensars.",
   "topics": [
-    "småstadsidyll",
-    "trähus",
-    "stadsbranden",
-    "torget"
+    "vykort",
+    "rosenbach",
+    "trähusarkitektur",
+    "stadsbranden 1858"
   ],
-  "people": [],
-  "places": [
+  "people": [
     {
-      "name": "Jernströms hus",
-      "kind": "building",
+      "name": "L. Rosenbach",
       "alternateNames": [],
-      "description": "Huset där familjen Jernström bodde, nuvarande Nylunds, före detta Pensars."
+      "roles": [
+        "förläggare"
+      ]
     },
+    {
+      "name": "Jernström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Familj som bodde i huset som i dag kallas Nylunds."
+    }
+  ],
+  "places": [
     {
       "name": "Torget",
       "kind": "landmark",
@@ -28,37 +36,38 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Tomterna kring torget bebyggs",
-      "date": {
-        "year": 1858,
-        "circa": true,
-        "text": "efter branden 1858"
-      },
-      "description": "Efter stadsbranden köper de mest inflytelserika borgarna tomterna kring torget och bygger gårdar.",
-      "people": [],
-      "places": [
-        "Torget"
-      ]
+      "name": "Nylunds",
+      "kind": "building",
+      "alternateNames": [
+        "Pensars",
+        "Jernströms gård"
+      ],
+      "description": "Där familjen Jernström bodde.",
+      "geo": {
+        "lat": 63.52300251896424,
+        "lng": 22.528289334287365,
+        "match": "name",
+        "gazetteerName": "pensars gård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "menu",
-  "relations": [],
-  "images": [],
-  "enrichments": [
+  "relations": [
     {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
+      "person": "Jernström",
+      "place": "Nylunds",
+      "relation": "lived"
     }
   ],
+  "images": [],
   "contentHash": "78cd59769a82dabe8ac9223f4f54f5dfb5b4eda9f1aac1e739277ea21f206c08",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

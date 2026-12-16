@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/DIV/DIV_A/JWAV005S.HTM",
   "title": "Topeliusparken",
-  "summary": "Topeliusparken med björkskogen. Sidan berättar om en man som dräptes bland björkarna sommaren 1949, med Grundfeldtska huset i bakgrunden.",
+  "summary": "Vykort av Topeliusparken sedd söderut från norra änden, med Grundfeldtska huset i fonden. Björkskogen har sedan blivit en vanlig park med gångar och rabatter. Sommaren 1949 dräptes en man bland björkarna.",
   "topics": [
+    "vykort",
     "topeliusparken",
-    "björkskog",
-    "1949",
-    "vykort"
+    "parker",
+    "brott"
   ],
   "people": [],
   "places": [
@@ -14,7 +14,7 @@
       "name": "Topeliusparken",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Parken som syns på kortet. Björkskogen i norra änden.",
+      "description": "Förr en björkskog, i dag en park med gångar, rabatter och häckar.",
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -27,8 +27,9 @@
     {
       "name": "Grundfeldtska huset",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Fönstret i bakgrunden hör till huset.",
+      "alternateNames": [
+        "Grundfeldtska gården"
+      ],
       "geo": {
         "lat": 63.5245713,
         "lng": 22.5321666,
@@ -41,48 +42,33 @@
   ],
   "events": [
     {
-      "title": "En man dräps i björkskogen",
+      "title": "Dråp i Topeliusparken",
       "date": {
         "year": 1949,
         "circa": false,
         "text": "sommaren 1949"
       },
-      "description": "En man dräps bland björkarna i Topeliusparken.",
+      "description": "Sommaren 1949 dräptes en man bland björkarna i Topeliusparken i Nykarleby.",
       "people": [],
       "places": [
         "Topeliusparken"
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Sommaren 1949 dräps en man bland björkarna i det som i dag är Topeliusparken.",
-    "reason": "En dramatisk händelse på en känd plats, men sidan ger bara en mening av berättelsen.",
-    "characters": [],
-    "places": [
-      "Topeliusparken"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "postcard",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Topeliusparken"
+        "Topeliusparken",
+        "Grundfeldtska huset"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "e501fc84d0612e05cffa5f8d4e3f5fef1959a99ca0ac75630ea26b952ee4a992",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }

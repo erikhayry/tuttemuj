@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_A/LRAV001S.HTM",
   "title": "Södra Torggatan",
-  "summary": "Södra Torggatan mot väster från Rummelbacken, där tomten nr 24 såldes på auktion 1858 och smeden J. Karlsson hade sin smedja. Sidan berättar också att Sollefteå är stadens vänort i Sverige.",
+  "summary": "Södra Torggatan sedd västerut från Rummelbacken vid korsningen med Östra långgatan, i dag Sollefteågatan. Sidan berättar om tomterna 23 och 24, från handlanden Anders Gustaf Olsons köp 1858 till smeden J. Karlssons smedja och det gamla brandkårshuset.",
   "topics": [
-    "södra torggatan",
-    "rummelbacken",
-    "auktion",
-    "smedja"
+    "vykort",
+    "gatuvy",
+    "tomter",
+    "vänorter",
+    "brandkår"
   ],
   "people": [
     {
@@ -15,7 +16,7 @@
       "roles": [
         "handlande"
       ],
-      "description": "Köpte tomten nr 24 på auktion 1858."
+      "description": "Köpte tomt nr 24 på auktion 1858."
     },
     {
       "name": "J. Karlsson",
@@ -23,13 +24,19 @@
       "roles": [
         "smed"
       ],
-      "description": "Ägde gården och hade smedja i Rummelbacken."
+      "description": "Ägde gården på tomt 24 och hade smedja i Rummelbacken."
     },
     {
       "name": "Otto Valdemar Andersson",
       "alternateNames": [],
       "roles": [],
-      "description": "Byggde en ny gård efter 1916."
+      "description": "Byggde en ny gård på tomt 24 någon gång efter 1916."
+    },
+    {
+      "name": "Häggblom",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde förr huset på tomt nr 23."
     }
   ],
   "places": [
@@ -50,11 +57,6 @@
       "name": "Rummelbacken",
       "kind": "district",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "smedja"
-        }
-      ],
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -65,26 +67,13 @@
       }
     },
     {
-      "name": "Sollefteågatan",
-      "kind": "street",
-      "alternateNames": [
-        "Köpmansgatan",
-        "Karleborgsgatan"
-      ],
-      "nameOrigin": "Gatan fick namn efter vänorten Sollefteå i Sverige, som tack för stödet under andra världskriget.",
-      "geo": {
-        "lat": 63.52178359999999,
-        "lng": 22.5301266,
-        "match": "name",
-        "gazetteerName": "sollefteågatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Östra långgatan",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Sollefteågatan",
+        "Köpmansgatan"
+      ],
+      "nameOrigin": "Gatan fick namnet Sollefteågatan efter vänorten Sollefteå i Sverige, som tack för hjälpen under andra världskriget.",
       "geo": {
         "lat": 63.52146055959843,
         "lng": 22.53473479533369,
@@ -95,56 +84,106 @@
       }
     },
     {
-      "name": "Brandkårshuset",
+      "name": "Karleborgsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Tomt nr 24",
       "kind": "building",
       "alternateNames": [],
-      "description": "Gamla brandkårshuset, nu ägt av missionsförsamlingen.",
+      "address": "Tomt nr 24"
+    },
+    {
+      "name": "J. Karlssons smedja",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg i Rummelbacken.",
+      "uses": [
+        {
+          "use": "smedja"
+        }
+      ]
+    },
+    {
+      "name": "Tomt nr 23",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Tomt nr 23",
+      "description": "Häggbloms hus revs i början av 1900-talet och ersattes av en gård med resandehem.",
+      "uses": [
+        {
+          "use": "resandehem"
+        }
+      ]
+    },
+    {
+      "name": "Gamla brandkårshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tredje huset till höger; ägs numera av missionsförsamlingen.",
       "uses": [
         {
           "use": "brandstation"
+        },
+        {
+          "use": "missionshus"
         }
-      ],
-      "geo": {
-        "lat": 63.52168882172475,
-        "lng": 22.532311417528305,
-        "match": "name",
-        "gazetteerName": "brandkårshuset asgård",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Tomt nr 24 säljs på auktion",
+      "title": "Tomt 24 säljs på auktion",
       "date": {
         "year": 1858,
         "month": 7,
         "day": 28,
         "circa": false,
-        "text": "28 juli 1858"
+        "text": "den 28 juli 1858"
       },
-      "description": "Tomten nr 24 köps på auktion av handlanden Anders Gustaf Olson.",
+      "description": "Handlanden Anders Gustaf Olson köpte tomt nr 24 vid Södra Torggatan på auktion.",
       "people": [
         "Anders Gustaf Olson"
       ],
       "places": [
-        "Södra Torggatan"
+        "Tomt nr 24"
       ]
     },
     {
-      "title": "Utauktion hos smeden",
+      "title": "Smeden Karlssons auktion",
       "date": {
         "year": 1909,
         "circa": false,
         "text": "1909"
       },
-      "description": "Smeden J. Karlsson utauktionerar en del av sitt lösöre.",
+      "description": "Smeden J. Karlsson på tomt nr 24 vid Södra Torggatan sålde en hel del lösöre på auktion.",
       "people": [
         "J. Karlsson"
       ],
       "places": [
-        "Rummelbacken"
+        "Tomt nr 24"
+      ]
+    },
+    {
+      "title": "Häggbloms hus rivs",
+      "date": {
+        "year": 1900,
+        "circa": false,
+        "text": "i början på 1900-talet"
+      },
+      "description": "Häggbloms hus på tomt nr 23 vid Södra Torggatan revs och ersattes av en gård med resandehem.",
+      "people": [],
+      "places": [
+        "Tomt nr 23"
       ]
     }
   ],
@@ -153,8 +192,25 @@
   "relations": [
     {
       "person": "J. Karlsson",
-      "place": "Rummelbacken",
+      "place": "Tomt nr 24",
+      "relation": "owned"
+    },
+    {
+      "person": "J. Karlsson",
+      "place": "J. Karlssons smedja",
       "relation": "ran"
+    },
+    {
+      "person": "Anders Gustaf Olson",
+      "place": "Tomt nr 24",
+      "relation": "owned",
+      "startYear": 1858,
+      "endYear": 1858
+    },
+    {
+      "person": "Otto Valdemar Andersson",
+      "place": "Tomt nr 24",
+      "relation": "built"
     }
   ],
   "images": [
@@ -163,22 +219,14 @@
       "places": [
         "Södra Torggatan",
         "Rummelbacken",
-        "Sollefteågatan",
-        "Östra långgatan",
-        "Brandkårshuset"
+        "Tomt nr 24",
+        "Tomt nr 23",
+        "Gamla brandkårshuset"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-09T06:49:51.154Z"
-    }
-  ],
   "contentHash": "ac71f1f41ab1dc14956d09d3a69e8b4386dd7a6fb534c2d0c19101b9359108b7",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

@@ -1,31 +1,96 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/FG/FG_A/FGAA006S.HTM",
   "title": "Fiskeläge i skären",
-  "summary": "Ett kort från ett fiskeläge i skärgården, som enligt en anteckning på ett annat exemplar ligger vid Lamalot i Vexala. Det är tryckt i Tyskland 1902.",
+  "summary": "Vykort med ett fiskeläge i Nykarleby skärgård, som enligt en anteckning på Jakobstads museum är Lamalot/Laxö i Vexala. Kortet skickades 15 september 1902 av \"Ossi\" till hans käresta i Orivesi, med en hälsning om stormiga höstkvällar vid öppna havet.",
   "topics": [
+    "vykort",
     "fiskeläge",
-    "skärgården",
-    "vexala",
-    "vykort"
+    "skärgård",
+    "kärleksbrev"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Carl-Johan Eriksson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Upplyste om att kortet visar Lamalot/Laxö i Vexala."
+    },
+    {
+      "name": "Ossi",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare som skrev flera kort till sin käresta."
+    },
+    {
+      "name": "F. B. Göhler",
+      "alternateNames": [],
+      "roles": [
+        "förläggare"
+      ]
+    }
+  ],
   "places": [
     {
       "name": "Lamalot",
       "kind": "other",
       "alternateNames": [
-        "Laxö"
+        "Laxö",
+        "Lamalot/Laxö"
       ],
-      "description": "Fiskeläget i skärgården, enligt anteckning i Jakobstads museum. Ligger i Vexala.",
-      "uses": [
-        {
-          "use": "fiskeläge"
-        }
+      "description": "Fiskeläge i Vexala som vykortet visar."
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Orivesi",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Ort dit kortet skickades."
+    }
+  ],
+  "events": [
+    {
+      "title": "Ossi skickar kort till sin käresta",
+      "date": {
+        "year": 1902,
+        "month": 9,
+        "day": 15,
+        "circa": false,
+        "text": "15 september 1902"
+      },
+      "description": "Ossi skickade ett vykort med fiskeläget Lamalot i Vexala från Nykarleby till sin käresta i Orivesi.",
+      "people": [
+        "Ossi"
+      ],
+      "places": [
+        "Lamalot",
+        "Orivesi"
       ]
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En ung man, Ossi, skriver kort efter kort till sin käresta långt borta i Orivesi. Från ett fiskeläge i skären ber han henne föreställa sig en stormig höstkväll vid öppna havet.",
+    "reason": "En långväga kärlekshistoria berättad genom vykort med en dramatisk skärgårdsmiljö.",
+    "characters": [
+      "Ossi"
+    ],
+    "places": [
+      "Lamalot",
+      "Orivesi"
+    ]
+  },
   "pageType": "postcard",
   "relations": [],
   "images": [
@@ -36,16 +101,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "441421e4298f914180752ef48ade2feeec54f67539108fbf73d22f8c607f4c1e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

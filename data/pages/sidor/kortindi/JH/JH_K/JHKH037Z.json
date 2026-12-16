@@ -1,25 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_K/JHKH037Z.HTM",
-  "title": "Nykarleby karamellfabrik",
-  "summary": "En reklamaffisch eller ett lock från Axel Herlers karamellfabrik, som verkade från början av 1898 till början av 1899. Monumentet vid Juthas syns i nedre delen.",
+  "title": "Nykarleby Karamellfabrik",
+  "summary": "En reklamaffisch eller ett lock till en karamellåda från Axel Herlers karamellfabrik, som var i gång från början av 1898 till början av 1899. Monumentet vid Juthas finns avbildat nedtill.",
   "topics": [
     "karamellfabrik",
-    "axel herler",
-    "juthas"
+    "reklam",
+    "industri"
   ],
   "people": [
     {
       "name": "Axel Herler",
       "alternateNames": [],
-      "roles": [
-        "karamelltillverkare"
-      ],
-      "description": "Drev karamellfabriken 1898–1899."
+      "roles": [],
+      "description": "Ägde en karamellfabrik i Nykarleby."
+    },
+    {
+      "name": "Folke Holmström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll föremålet."
     }
   ],
   "places": [
     {
-      "name": "Axel Herlers karamellfabrik",
+      "name": "Nykarleby Karamellfabrik",
       "kind": "building",
       "alternateNames": [],
       "uses": [
@@ -31,34 +35,36 @@
       ]
     },
     {
-      "name": "Juthas",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "Monumentet vid Juthas syns på affischen.",
+      "name": "Monumentet vid Juthas",
+      "kind": "landmark",
+      "alternateNames": [
+        "Juthasmonumentet"
+      ],
       "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
+        "lat": 63.4877989,
+        "lng": 22.5227033,
         "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
+        "gazetteerName": "monumentet vid juthas",
+        "gazetteerKind": "landmark",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Karamellfabriken verkar",
+      "title": "Axel Herlers karamellfabrik i drift",
       "date": {
         "year": 1898,
+        "endYear": 1899,
         "circa": false,
-        "text": "början av 1898 till början av 1899"
+        "text": "från början av 1898 till början av 1899"
       },
-      "description": "Axel Herlers karamellfabrik är i drift.",
+      "description": "Axel Herlers karamellfabrik i Nykarleby tillverkade karameller under ungefär ett år.",
       "people": [
         "Axel Herler"
       ],
       "places": [
-        "Axel Herlers karamellfabrik"
+        "Nykarleby Karamellfabrik"
       ]
     }
   ],
@@ -67,8 +73,8 @@
   "relations": [
     {
       "person": "Axel Herler",
-      "place": "Axel Herlers karamellfabrik",
-      "relation": "ran",
+      "place": "Nykarleby Karamellfabrik",
+      "relation": "owned",
       "startYear": 1898,
       "endYear": 1899
     }
@@ -77,20 +83,12 @@
     {
       "image": 1,
       "places": [
-        "Juthas"
+        "Monumentet vid Juthas"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "0b34356e838a6caf68a9d6f006d10fc35dd49b86448c1d1f6559df6c38e4f97f",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

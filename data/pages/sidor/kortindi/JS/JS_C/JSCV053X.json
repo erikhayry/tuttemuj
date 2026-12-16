@@ -1,18 +1,42 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JS/JS_C/JSCV053X.HTM",
   "title": "De sorgliga resterna av jättegrytan",
-  "summary": "Resterna av en jättegryta i Brostuguberget, som förmodligen sprängdes bort av någon, men sidan vet inte när. Det är en uppdatering av ett kort från 1901.",
+  "summary": "Foto av det som är kvar av jättegrytan i Brostuguberget, där bara den fuktiga botten syns. Ingen vet ännu när den sprängdes bort.",
   "topics": [
-    "jättegrytan",
-    "brostuguberget",
-    "geologi"
+    "jättegryta",
+    "geologi",
+    "nutidsbild"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "R. R. Eklund",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Ingolf Friman",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Bengt Hagen",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "Brostuguberget",
+      "name": "Jättegrytan i Brostuguberget",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Brostuguberget"
+      ],
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -23,10 +47,17 @@
       }
     },
     {
-      "name": "Jättegrytan",
-      "kind": "landmark",
+      "name": "Brostugan",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Sprängdes bort i Brostuguberget."
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
@@ -37,21 +68,12 @@
     {
       "image": 1,
       "places": [
-        "Jättegrytan",
-        "Brostuguberget"
+        "Jättegrytan i Brostuguberget"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-08T03:29:25.175Z"
-    }
-  ],
   "contentHash": "2b7f7682930ed50f92b26b9c67a1bcafb673980dcbd122f5ffa6996b10d1dd5e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:51:44.221Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:36:31.651Z"
 }

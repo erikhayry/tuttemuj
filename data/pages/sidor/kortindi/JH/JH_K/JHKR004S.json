@@ -1,35 +1,45 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_K/JHKR004S.HTM",
-  "title": "Värnamo kvarn",
-  "summary": "Värnamo kvarn, uppförd 1878 och även kallad Juthbacka kvarn och Saarela kvarn. Stadsfullmäktige beslöt 1927 att köpa den, den överfördes till kraftverket 1931 och den brann hösten 1933.",
+  "title": "Saarela och Värnamo kvarn",
+  "summary": "Vykort med Saarela och Värnamo kvarn, uppförd 1878 nedanför Värnamo och även kallad Juthbacka kvarn. Staden köpte kvarnen 1927, den överfördes till kraftverket 1931 och byggnaden brann hösten 1933.",
   "topics": [
-    "värnamo kvarn",
-    "saarela kvarn",
-    "kraftverket",
+    "kvarn",
+    "pärthyvel",
+    "kraftverk",
     "brand"
   ],
   "people": [
     {
-      "name": "Victor Holmström",
+      "name": "Blomqvist",
       "alternateNames": [],
       "roles": [
-        "ägare"
-      ],
-      "description": "Sålde kvarnen till staden 1927 tillsammans med Joel Nilsson."
+        "mjölnare"
+      ]
     },
     {
-      "name": "Joel Nilsson",
+      "name": "Gustafsson",
       "alternateNames": [],
       "roles": [
-        "ägare"
-      ],
-      "description": "Sålde kvarnen till staden 1927 tillsammans med Victor Holmström."
+        "mjölnare"
+      ]
     },
     {
       "name": "Höglund",
       "alternateNames": [],
       "roles": [],
-      "description": "Etablerade en plåtverkstad i kvarnen på tjugotalet."
+      "description": "Startade en plåtverkstad i kvarnen."
+    },
+    {
+      "name": "Victor Holmström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Delägare som sålde kvarnen till staden 1927."
+    },
+    {
+      "name": "Joel Nilsson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Delägare som sålde kvarnen till staden 1927."
     }
   ],
   "places": [
@@ -40,11 +50,13 @@
         "Juthbacka kvarn",
         "Saarela kvarn"
       ],
-      "description": "Nedanför Värnamo.",
+      "description": "Låg nedanför Värnamo; kvarnstenar finns kvar.",
       "uses": [
         {
-          "use": "kvarn",
-          "startYear": 1878
+          "use": "kvarn"
+        },
+        {
+          "use": "pärthyvel"
         },
         {
           "use": "plåtverkstad"
@@ -53,13 +65,31 @@
     },
     {
       "name": "Värnamo",
-      "kind": "village",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.51745045615829,
         "lng": 22.514660378336742,
         "match": "name",
         "gazetteerName": "värnamogården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Saarela holme",
+      "kind": "island",
+      "alternateNames": []
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -73,22 +103,23 @@
         "circa": false,
         "text": "1878"
       },
-      "description": "Kvarnen uppförs.",
+      "description": "Värnamo kvarn byggdes nedanför Värnamo.",
       "people": [],
       "places": [
-        "Värnamo kvarn"
+        "Värnamo kvarn",
+        "Värnamo"
       ]
     },
     {
-      "title": "Stadsfullmäktige beslöt köpa kvarnen",
+      "title": "Staden köper kvarnen",
       "date": {
         "year": 1927,
         "month": 6,
         "day": 20,
         "circa": false,
-        "text": "20 juni 1927"
+        "text": "den 20 juni s.å. [1927]"
       },
-      "description": "Stadsfullmäktige beslutar att köpa kvarnen av ägarna.",
+      "description": "Stadsfullmäktige beslöt köpa Värnamo kvarn av Victor Holmström och Joel Nilsson för 70 000 mark.",
       "people": [
         "Victor Holmström",
         "Joel Nilsson"
@@ -98,26 +129,42 @@
       ]
     },
     {
+      "title": "Boningshuset på Saarela holme auktioneras",
+      "date": {
+        "year": 1928,
+        "month": 9,
+        "day": 21,
+        "circa": false,
+        "text": "fredagen den 21 september"
+      },
+      "description": "Drätselkammaren sålde på auktion boningshuset på Saarela holme med arrenderätten till holmen.",
+      "people": [],
+      "places": [
+        "Saarela holme"
+      ]
+    },
+    {
       "title": "Kvarnen överförs till kraftverket",
       "date": {
         "year": 1931,
         "circa": false,
         "text": "1931"
       },
-      "description": "Kvarnen överförs till kraftverket.",
+      "description": "Värnamo kvarn överfördes till kraftverket.",
       "people": [],
       "places": [
-        "Värnamo kvarn"
+        "Värnamo kvarn",
+        "Kraftverket"
       ]
     },
     {
-      "title": "Värnamo kvarn brinner",
+      "title": "Kvarnbyggnaden brinner",
       "date": {
         "year": 1933,
         "circa": false,
         "text": "hösten 1933"
       },
-      "description": "Byggnaden brinner.",
+      "description": "Byggnaden vid Värnamo kvarn brann ner.",
       "people": [],
       "places": [
         "Värnamo kvarn"
@@ -127,6 +174,21 @@
   "comicCandidate": null,
   "pageType": "postcard",
   "relations": [
+    {
+      "person": "Blomqvist",
+      "place": "Värnamo kvarn",
+      "relation": "worked"
+    },
+    {
+      "person": "Gustafsson",
+      "place": "Värnamo kvarn",
+      "relation": "worked"
+    },
+    {
+      "person": "Höglund",
+      "place": "Värnamo kvarn",
+      "relation": "ran"
+    },
     {
       "person": "Victor Holmström",
       "place": "Värnamo kvarn",
@@ -138,11 +200,6 @@
       "place": "Värnamo kvarn",
       "relation": "owned",
       "endYear": 1927
-    },
-    {
-      "person": "Höglund",
-      "place": "Värnamo kvarn",
-      "relation": "ran"
     }
   ],
   "images": [
@@ -153,16 +210,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "230ed2f0f95f8b15e7c56b416d18e6ab825e9e1a7143fb7c198ae41166d1c114",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_C/LRCS013S.HTM",
   "title": "Seminariet",
-  "summary": "Ett brev från en seminarist med bild av seminariet från Topeliusparken. Brevet beskriver byggnaderna och en vän som ställer frågor om frimärken och läroverk.",
+  "summary": "Seminariet sett västerut från Topeliusparken, med numrerade hus: seminariet, internatet, Normalskolan och kosthållet. En seminarist i andra klassen skriver till en brevvän i Åbo om sin skola och sitt hem vid en älv.",
   "topics": [
+    "vykort",
     "seminariet",
-    "brevkort",
-    "topeliusparken"
+    "skola",
+    "brevvän"
   ],
   "people": [],
   "places": [
@@ -13,6 +14,11 @@
       "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -23,9 +29,27 @@
       }
     },
     {
+      "name": "Internatet",
+      "kind": "building",
+      "alternateNames": [
+        "Seminariets internat"
+      ],
+      "description": "Seminariets internat.",
+      "uses": [
+        {
+          "use": "internat"
+        }
+      ]
+    },
+    {
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -33,6 +57,24 @@
         "gazetteerName": "normen",
         "gazetteerKind": "building",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kosthållet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kosthåll"
+        }
+      ],
+      "geo": {
+        "lat": 63.526229379193424,
+        "lng": 22.525960855692333,
+        "match": "name",
+        "gazetteerName": "seminariets kosthåll",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     },
     {
@@ -58,20 +100,14 @@
       "image": 1,
       "places": [
         "Seminariet",
-        "Normalskolan"
+        "Internatet",
+        "Normalskolan",
+        "Kosthållet"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-13T03:28:01.265Z"
-    }
-  ],
   "contentHash": "5cef14216f02f1477a9847e4f07da8e2add99d46d242f67cb36a64dcb7d12530",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:59:27.665Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:45:06.142Z"
 }

@@ -1,18 +1,25 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_B/JHBH028S.HTM",
   "title": "Normalskolan",
-  "summary": "Normalskolan på ett kort med en flicka i förklädet och en elstolpe som är tillspetsad så att vattnet rinner av.",
+  "summary": "Vykort av Normalskolan i Nykarleby, där en flicka i förkläde står framför. Elstolpen saknar stolphatt och är i stället tillspetsad så att vattnet rinner av.",
   "topics": [
-    "normalskolan",
-    "vykort"
+    "vykort",
+    "skola",
+    "elstolpe"
   ],
   "people": [],
   "places": [
     {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Motivet på kortet.",
+      "alternateNames": [
+        "Normen"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -35,16 +42,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "f7b5ef016217b0b0da30a5e99d1a5511d87b437fdd006dd2f4f9f913e32e35b9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

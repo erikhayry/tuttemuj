@@ -1,33 +1,66 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_I/JHIV039T.HTM",
-  "title": "Reskort från 1924",
-  "summary": "Ett reskort från 1924 om en båtutflykt till yttersta skären, bland annat till Majniemi och Topelius sommarställe. Sidan noterar att den ryska texten på frimärkesstämpeln är borthackad.",
+  "title": "Dagmar Harten",
+  "summary": "Vykort skrivet ombord på båten \"Pirat\" den 5 maj 1924 till fröken Dagmar Harten i Nickby. Avsändaren har varit ute i yttersta skären, ska se Topelius sommarställe på Alörn och nästa dag besöka Munsala och slagfältet vid Juthas.",
   "topics": [
-    "reskort",
-    "1924",
-    "majniemi",
-    "juthas slagfält"
+    "vykort",
+    "båtutfärd",
+    "skärgård",
+    "topelius",
+    "resa"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Dagmar Harten",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mottagare av vykortet i Nickby i södra Finland."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Topelius"
+      ],
+      "roles": [],
+      "description": "Hans sommarställe på Alörn nämns i kortet."
+    }
+  ],
   "places": [
     {
-      "name": "Majniemi",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Topelius sommarställe på Alörn.",
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [
+        "Majniemi"
+      ],
+      "description": "Topelius sommarställe.",
       "geo": {
-        "lat": 63.5733301,
-        "lng": 22.4538428,
+        "lat": 63.5748625,
+        "lng": 22.4329816,
         "match": "name",
-        "gazetteerName": "majniemi",
-        "gazetteerKind": "building",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
       }
     },
     {
       "name": "Juthas slagfält",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Jutas slagfält"
+      ],
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -36,39 +69,48 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nickby",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Ort i södra Finland dit kortet skickades."
     }
   ],
   "events": [
     {
-      "title": "Båtutflykt till yttersta skären",
+      "title": "Båtutfärd till skären",
       "date": {
         "year": 1924,
         "month": 5,
         "day": 5,
         "circa": false,
-        "text": "5 maj 1924"
+        "text": "den 5.V.24"
       },
-      "description": "En båtutflykt till yttersta skären, bland annat till Majniemi.",
-      "people": [],
+      "description": "En resenär ombord på båten Pirat skrev om en utfärd till yttersta skären och planer att besöka Topelius sommarställe på Alörn.",
+      "people": [
+        "Dagmar Harten"
+      ],
       "places": [
-        "Majniemi"
+        "Alörn"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En resenär sitter på den gungande båten Pirat i hög sjö på väg hem från yttersta skären och skriver ett kort, med planer på att besöka Topelius sommarställe på Alörn och slagfältet vid Juthas.",
+    "reason": "En båtresa i hög sjö med kända mål ger en stämningsfull reseskildring.",
+    "characters": [],
+    "places": [
+      "Alörn",
+      "Juthas slagfält"
+    ]
+  },
   "pageType": "postcard",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-06T03:24:30.809Z"
-    }
-  ],
   "contentHash": "b0002c595dcbbe8f1da2a41a392302cfe00fe372f307f7eb7b6b42e55cfefbec",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:39:08.182Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:28:29.365Z"
 }

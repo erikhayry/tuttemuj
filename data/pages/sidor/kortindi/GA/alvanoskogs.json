@@ -1,36 +1,62 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/GA/alvanoskogs.html",
-  "title": "Segeljollen Älvan av Nålörn och Skogslund i Lippjärv by",
-  "summary": "Två korrespondenskort från senare år: segeljollen Älvan av Nålörn, som användes för segling till Majniemi, och Skogslund i Lippjärv by. Korten trycktes med anledning av en lärodikt om Nykarleby-nejdens språk.",
+  "title": "Segeljollen Älvan av Nålörn, Nykarleby och Skogslund i Lippjärv by",
+  "summary": "Två korrespondenskort från Anna-Lisa Sahlström och Gösta Ågren: deras hem Skogslund i Lippjärv och segeljollen Älvan av Nålörn. Med jollen brukade paret segla till Majniemi. Sidan lades upp natten efter Gösta Ågrens bortgång 2020.",
   "topics": [
-    "segeljollen",
-    "nålörn",
-    "majniemi",
-    "lippjärv",
-    "korrespondenskort"
+    "korrespondenskort",
+    "författare",
+    "segling",
+    "lippjärv"
   ],
   "people": [
     {
       "name": "Gösta Ågren",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gösta"
+      ],
       "roles": [
         "författare"
-      ],
-      "description": "Skrev om österbottniska allmogebåtar. Bodde i Skogslund i Lippjärv by. Avled i juni 2020."
+      ]
     },
     {
       "name": "Anna-Lisa Sahlström",
       "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Einar Hedström",
+      "alternateNames": [],
       "roles": [],
-      "description": "Bodde i Skogslund i Lippjärv by tillsammans med Gösta Ågren. Seglade Älvan."
+      "description": "Har skrivit om Nålörn."
     }
   ],
   "places": [
     {
-      "name": "Nålörn",
-      "kind": "island",
+      "name": "Skogslund",
+      "kind": "farm",
+      "alternateNames": [
+        "Skogslund i Lippjärv"
+      ],
+      "description": "Anna-Lisa Sahlströms och Gösta Ågrens hem i Lippjärv."
+    },
+    {
+      "name": "Lippjärv",
+      "kind": "village",
       "alternateNames": [],
-      "description": "Segeljollen Älvan är av Nålörn.",
+      "geo": {
+        "lat": 63.5281064,
+        "lng": 22.6058524,
+        "match": "name",
+        "gazetteerName": "lippjärv",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nålörn",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Hemort för segeljollen Älvan.",
       "geo": {
         "lat": 63.542340705307474,
         "lng": 22.532501198257712,
@@ -44,7 +70,6 @@
       "name": "Majniemi",
       "kind": "building",
       "alternateNames": [],
-      "description": "Dit seglade Älvan och vistades där.",
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -55,43 +80,31 @@
       }
     }
   ],
-  "events": [
-    {
-      "title": "Gösta Ågren avlider",
-      "date": {
-        "year": 2020,
-        "month": 6,
-        "circa": false,
-        "text": "natten före den 25 juni 2020"
-      },
-      "description": "Gösta Ågren avlider natten före den 25 juni 2020.",
-      "people": [
-        "Gösta Ågren"
-      ],
-      "places": []
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
   "pageType": "postcard",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Gösta Ågren",
+      "place": "Skogslund",
+      "relation": "lived"
+    },
+    {
+      "person": "Anna-Lisa Sahlström",
+      "place": "Skogslund",
+      "relation": "lived"
+    }
+  ],
   "images": [
     {
-      "image": 2,
+      "image": 1,
       "places": [
-        "Nålörn"
+        "Skogslund"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "44bb57e425c939717f75421d3fab39bee2121240d0b0fa33152b0a0334aea3b6",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

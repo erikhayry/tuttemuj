@@ -1,20 +1,36 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_C/JHCE0072.HTM",
   "title": "Topeliusesplanaden",
-  "summary": "Parkhusen vid Topeliusesplanaden från slutet av 1960-talet. På 1970-talet fanns en livsmedelsaffär i huset vid Lybecksgatan, och i dag säljs tyger i huset.",
+  "summary": "Topeliusesplanaden i juni 2002, med parkhusen från slutet av 1960-talet. I början av 1970-talet drev Gunnar Villman en livsmedelsaffär närmast Lybecksgatan där barnen köpte slickepinnar för 5 penni; nu säljer Midinette tyger där. Under gräsmattan går sedan 1975 en dagvattenledning som vissa kröp igenom som mandomsprov.",
   "topics": [
-    "topeliusesplanaden",
-    "lybecksgatan",
-    "parkhusen",
-    "livsmedelsaffär"
+    "då och nu",
+    "affärer",
+    "barndomsminnen",
+    "dagvatten",
+    "esplanaden"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Gunnar Villman",
+      "alternateNames": [],
+      "roles": [
+        "handlare"
+      ]
+    },
+    {
+      "name": "Benita Villman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sålde godis i livsmedelsaffären."
+    }
+  ],
   "places": [
     {
       "name": "Topeliusesplanaden",
       "kind": "street",
-      "alternateNames": [],
-      "description": "Parkhusen ligger här.",
+      "alternateNames": [
+        "Esplanaden"
+      ],
       "geo": {
         "lat": 63.523653,
         "lng": 22.531456,
@@ -25,10 +41,29 @@
       }
     },
     {
+      "name": "Parkhusen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bostadshus från slutet av 1960-talet."
+    },
+    {
+      "name": "Villmans livsmedelsaffär",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I huset närmast Lybecksgatan; i dag tygaffären Midinette.",
+      "uses": [
+        {
+          "use": "livsmedelsaffär"
+        },
+        {
+          "use": "tygaffär"
+        }
+      ]
+    },
+    {
       "name": "Lybecksgatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Hörnet mot gatan hade en livsmedelsaffär.",
       "geo": {
         "lat": 63.5242987,
         "lng": 22.536147,
@@ -37,39 +72,89 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "café"
+        }
+      ],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Dagvattenledning läggs",
+      "date": {
+        "year": 1975,
+        "circa": false,
+        "text": "sedan 1975"
+      },
+      "description": "En dagvattenledning lades 1975 under gräsmattan vid Topeliusesplanaden i Nykarleby, med utlopp vid kraftverket.",
+      "people": [],
+      "places": [
+        "Topeliusesplanaden",
+        "Kraftverket"
+      ]
+    }
+  ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Ungdomar kryper genom dagvattenledningen under gräsmattan vid Topeliusesplanaden för att bevisa sitt mod.",
-    "reason": "Ett ungdomsminne med en tydlig utmaning, men sidan nämner den bara i förbigående.",
+    "pitch": "Några pojkar utmanar varandra att krypa genom den mörka dagvattenledningen under gräsmattan vid esplanaden. Berättaren vågar inte för sin cellskräck, medan de andra klarar mandomsprovet.",
+    "reason": "Ett tydligt barndomsprov med rädsla och mod på en verklig plats.",
     "characters": [],
     "places": [
       "Topeliusesplanaden"
     ]
   },
   "pageType": "photo",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Gunnar Villman",
+      "place": "Villmans livsmedelsaffär",
+      "relation": "ran"
+    },
+    {
+      "person": "Benita Villman",
+      "place": "Villmans livsmedelsaffär",
+      "relation": "worked"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Topeliusesplanaden"
+        "Topeliusesplanaden",
+        "Parkhusen"
       ],
       "year": 2002
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-03T03:29:05.766Z"
-    }
-  ],
   "contentHash": "1b8853202134bc8ca77be0b753433a2b3b31bcad1886dabe8fde0f9ce27eebcf",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:18:46.709Z"
 }

@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/DIV/DIV_A/JWAV0212.HTM",
   "title": "Kraftverket",
-  "summary": "Ett foto från juni 2002 av kraftverket, med kyrktornet synligt ovanför byggnaden.",
+  "summary": "Foto av kraftverket från juni 2002, med kyrktornet synligt ovanför.",
   "topics": [
     "kraftverket",
-    "kyrkan",
-    "fotografi"
+    "kyrkan"
   ],
   "people": [],
   "places": [
@@ -13,7 +12,11 @@
       "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kraftverksbyggnaden på kortet.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -21,6 +24,20 @@
         "gazetteerName": "kraftverket",
         "gazetteerKind": "building",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kyrktornet syns ovanför kraftverket.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
       }
     }
   ],
@@ -32,21 +49,14 @@
     {
       "image": 1,
       "places": [
-        "Kraftverket"
+        "Kraftverket",
+        "Nykarleby kyrka"
       ],
       "year": 2002
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-02T03:25:22.394Z"
-    }
-  ],
   "contentHash": "51b4a3e0d83ea96ecf3cc70047a336858bd67b3fc11f8893db0539d731177424",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-16T18:24:50.414Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-16T03:08:02.925Z"
 }
