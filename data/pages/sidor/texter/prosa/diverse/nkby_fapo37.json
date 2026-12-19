@@ -1,58 +1,71 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkby_fapo37.html",
-  "title": "Nykarleby, i Fältposten 1937",
-  "summary": "Fältposten beskriver 1937 idyllen Nykarleby med omkring 1 200 invånare: stadens historia, parkerna, kyrkan, Kuddnäs, krigsminnena från 1808 och Krimkriget och rollen som skolstad.",
+  "title": "Nykarleby i Fältposten 1937",
+  "summary": "Från södra vindskammaren på Kuddnäs spanade den unge Topelius med kikare på Mathilda Lithén i hennes föräldrars trädgård Fåfängan. Artikeln från 1937 visar runt i en stad med 1 200 invånare, björkallé och seminarium. Här finns också Döbelns stuga och vallar från Krimkriget.",
   "topics": [
     "stadsbeskrivning",
     "parker",
-    "1808–09 års krig",
-    "krimkriget",
-    "skolstad"
+    "Topelius",
+    "krig",
+    "skola"
   ],
   "people": [
-    {
-      "name": "Gustav II Adolf",
-      "alternateNames": [],
-      "roles": [
-        "kung"
-      ]
-    },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
         "Topelius"
       ],
       "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "Viktor Malmberg",
-      "alternateNames": [],
-      "roles": [
-        "skulptör"
-      ]
+        "författare"
+      ],
+      "description": "Växte upp på Kuddnäs och hade sommarvilla på Alörn."
     },
     {
       "name": "Mathilda Lithén",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Topelius ungdomsförälskelse, vars föräldrar hade Fåfängan som trädgård."
+    },
+    {
+      "name": "Gustav II Adolf",
+      "alternateNames": [],
+      "roles": [
+        "kung"
+      ],
+      "description": "Grundade staden."
     },
     {
       "name": "Georg Carl von Döbeln",
       "alternateNames": [
         "v. Döbeln"
       ],
-      "roles": []
+      "roles": [
+        "general"
+      ],
+      "description": "Rusade ut i älven efter ryssarna 1808."
+    },
+    {
+      "name": "Viktor Malmberg",
+      "alternateNames": [],
+      "roles": [
+        "skulptör"
+      ],
+      "description": "Gjorde statyn Flora."
     }
   ],
   "places": [
     {
       "name": "Topeliusparken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [
         "Topelieparken",
         "Topelie park"
+      ],
+      "description": "Park med höga popplar och en byst av Topelius.",
+      "uses": [
+        {
+          "use": "park"
+        }
       ],
       "geo": {
         "lat": 63.5251781,
@@ -64,22 +77,10 @@
       }
     },
     {
-      "name": "Nykarleby kyrka",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
+      "description": "Stadsdel på andra sidan älven, full av trädgårdar.",
       "geo": {
         "lat": 63.5223479,
         "lng": 22.5198902,
@@ -93,6 +94,7 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "description": "Seminarium för manliga folkskollärare, med frodig trädgård.",
       "uses": [
         {
           "use": "seminarium"
@@ -111,6 +113,7 @@
       "name": "Seminariegatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Väster om gatan ligger Skogsparken.",
       "geo": {
         "lat": 63.5261522,
         "lng": 22.5248821,
@@ -122,8 +125,14 @@
     },
     {
       "name": "Skogsparken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Park med furor och en liten konstgjord sjö.",
+      "uses": [
+        {
+          "use": "park"
+        }
+      ],
       "geo": {
         "lat": 63.5266819425088,
         "lng": 22.517727743444205,
@@ -135,15 +144,15 @@
     },
     {
       "name": "Fåfängan",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Liten park vid älvstranden strax ovanför kraftverket.",
+      "description": "Liten park vid älven där Flora skulle ställas upp.",
       "uses": [
         {
-          "use": "park"
+          "use": "trädgård"
         },
         {
-          "use": "trädgård"
+          "use": "park"
         }
       ],
       "geo": {
@@ -156,9 +165,29 @@
       }
     },
     {
+      "name": "Flora",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Staty av Viktor Malmberg, inte uppställd ännu när texten skrevs.",
+      "uses": [
+        {
+          "use": "staty"
+        }
+      ],
+      "geo": {
+        "lat": 63.52429398331142,
+        "lng": 22.527773957724808,
+        "match": "name",
+        "gazetteerName": "florastatyn",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius barndomshem, museum 1937.",
       "uses": [
         {
           "use": "museum"
@@ -174,22 +203,10 @@
       }
     },
     {
-      "name": "Alörn",
-      "kind": "island",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
-        "match": "name",
-        "gazetteerName": "alörn",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Majniemi",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius sommarvilla på Alörn.",
       "uses": [
         {
           "use": "sommarvilla"
@@ -205,54 +222,118 @@
       }
     },
     {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Ö utanför älvens mynning.",
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Döbelns stuga",
       "kind": "building",
       "alternateNames": [],
-      "address": "nära bron"
+      "description": "Här ska Döbeln ha legat sjuk före slaget vid Jutas."
     },
     {
       "name": "Leppogubben",
       "kind": "other",
       "alternateNames": [],
-      "description": "På västra sidan om älven, med bevarade skansvallar."
+      "description": "Vallar från Krimkriget finns kvar här, väster om älven.",
+      "uses": [
+        {
+          "use": "befästning"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ligger nedanför Fåfängan.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Omges av rönnar.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nykarleby får privilegier",
+      "title": "Staden får privilegier",
       "date": {
         "year": 1620,
         "month": 9,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "den 7 september 1620"
       },
-      "description": "Nykarleby fick sina stadsprivilegier den 7 september 1620, några timmar före grannstaden Gamlakarleby.",
+      "description": "Nykarleby fick sina stadsprivilegier några timmar före Gamlakarleby.",
+      "people": [
+        "Gustav II Adolf"
+      ],
+      "places": []
+    },
+    {
+      "title": "Lärdomsskolan grundas",
+      "date": {
+        "year": 1641,
+        "circa": false,
+        "text": "år 1641"
+      },
+      "description": "Österbottens första lärdomsskola grundades i Nykarleby.",
       "people": [],
       "places": []
     },
     {
-      "title": "Striden vid Nykarleby",
+      "title": "Striden vid bron",
       "date": {
         "year": 1808,
         "month": 6,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "Den 24 juni 1808"
       },
-      "description": "Den 24 juni 1808 stred en liten rysk avdelning mot finska brigader i Nykarleby, och ryssarna brände bron innan de drog sig undan.",
+      "description": "Ryska och finska trupper drabbade samman i Nykarleby. Ryssarna brände bron och Döbeln rusade ut i älven.",
       "people": [
         "Georg Carl von Döbeln"
       ],
       "places": []
     },
     {
-      "title": "Slaget vid Jutas",
+      "title": "Döbeln ligger sjuk",
       "date": {
         "year": 1808,
         "month": 9,
-        "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 september"
       },
-      "description": "Före slaget vid Jutas den 13 september 1808 låg von Döbeln enligt traditionen sjuk i stugan nära bron som kallas Döbelns stuga.",
+      "description": "Enligt traditionen låg Döbeln sjuk i en stuga nära bron i Nykarleby före slaget vid Jutas.",
       "people": [
         "Georg Carl von Döbeln"
       ],
@@ -263,10 +344,21 @@
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "owned"
+    }
+  ],
   "images": [],
   "contentHash": "2d6494a0d79c0d3c87d6b0452e4910442c237fc00c52fd40556e690f9034dbae",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

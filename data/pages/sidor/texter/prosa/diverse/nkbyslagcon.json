@@ -1,94 +1,114 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbyslagcon.html",
-  "title": "v. Döbeln räddar återtågsvägen – anfallet mot Nykarleby 1808",
-  "summary": "C. O. Nordensvans skildring från 1895 av midsommaranfallet på Nykarleby 1808. Fyra kolonner skulle överraska ryssarna, men Adlercreutz började för tidigt, bron brann ner och Döbeln höll på att drunkna i älven.",
+  "title": "Anfallet mot Ny Karleby",
+  "summary": "Hela den ryska styrkan i Nykarleby kunde ha fångats på midsommardagen 1808, men Adlercreutz orkade inte vänta. Fyra kolonner skulle mötas klockan fyra på morgonen. I stället flydde ryssarna över bron och brände den, och Döbeln fick dras upp ur älven i rockskörtet.",
   "topics": [
     "1808–09 års krig",
-    "slaget vid Nykarleby",
     "Döbeln",
-    "Juutas"
+    "Adlercreutz",
+    "bron"
   ],
   "people": [
     {
-      "name": "Carl Otto Nordensvan",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "von Döbeln",
+      "name": "Georg Carl von Döbeln",
       "alternateNames": [
         "Döbeln"
       ],
-      "roles": []
+      "roles": [
+        "brigadchef"
+      ],
+      "description": "Kastade sig i älven och räddades av någon som fick tag i rocken."
     },
     {
       "name": "Adlercreutz",
       "alternateNames": [],
       "roles": [
         "generalmajor"
-      ]
+      ],
+      "description": "Ledde anfallet norrifrån och väntade bara en halvtimme."
     },
     {
       "name": "Klingspor",
       "alternateNames": [],
       "roles": [
         "fältmarskalk"
-      ]
+      ],
+      "description": "Planerade anfallet men förföljde inte fienden."
     },
     {
       "name": "Jankovitsch",
       "alternateNames": [],
       "roles": [
-        "rysk befälhavare"
-      ]
+        "general"
+      ],
+      "description": "Ledde ryssarna i staden."
     },
     {
       "name": "von Otter",
-      "alternateNames": [],
+      "alternateNames": [
+        "v. Otter"
+      ],
       "roles": [
         "major"
-      ]
+      ],
+      "description": "Gick över älven vid Ytterjeppo."
     },
     {
-      "name": "Langensköld",
-      "alternateNames": [],
+      "name": "Langenskiöld",
+      "alternateNames": [
+        "Langensköld",
+        "Langenskölds"
+      ],
       "roles": [
         "kapten"
-      ]
+      ],
+      "description": "Skulle komma med båt till älvens mynning."
     },
     {
       "name": "Wetterhoff",
       "alternateNames": [],
       "roles": [
         "överstelöjtnant"
-      ]
+      ],
+      "description": "Ledde tavastlänningarna in i staden."
     },
     {
       "name": "Björnstjerna",
       "alternateNames": [],
       "roles": [
-        "adjutant",
-        "kapten"
-      ]
+        "kapten",
+        "adjutant"
+      ],
+      "description": "Simmade över älven bredvid sin häst."
     },
     {
       "name": "Bergenstråhle",
-      "alternateNames": [
-        "Bergenstråle"
-      ],
+      "alternateNames": [],
       "roles": [
         "överste"
-      ]
+      ],
+      "description": "Landsteg nära Vasa utan att få hjälp."
+    },
+    {
+      "name": "Carl Otto Nordensvan",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev boken 1895."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby bro",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Lång träbro som förenade staden på östra älvstranden med andra sidan.",
+      "description": "Lång träbro som brändes och föll i forsen.",
+      "uses": [
+        {
+          "use": "bro"
+        }
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -102,6 +122,7 @@
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Döbeln höll på att drunkna här.",
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -112,50 +133,64 @@
       }
     },
     {
-      "name": "Juutas",
+      "name": "Ryska batteriet norr om staden",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Sköt för högt och tystades snart.",
+      "uses": [
+        {
+          "use": "batteri"
+        }
+      ]
+    },
+    {
+      "name": "Älvens mynning",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här skulle Langenskiölds män gå i land."
+    },
+    {
+      "name": "Ytterjeppo",
       "kind": "village",
       "alternateNames": [
-        "Jutas",
-        "Juthas"
+        "Ytter Jäppo"
       ],
-      "description": "Vägskäl fyra kilometer söder om staden.",
+      "description": "Bönderna hade båtar klara åt von Otters män.",
       "geo": {
-        "lat": 63.4878418564258,
-        "lng": 22.522955286416725,
+        "lat": 63.44318990000001,
+        "lng": 22.5643332,
         "match": "name",
-        "gazetteerName": "juutas",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "ytterjeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Jutas",
+      "kind": "other",
+      "alternateNames": [
+        "Juutas"
+      ],
+      "description": "Vägskälet mot Lappo och Vasa söder om staden.",
+      "uses": [
+        {
+          "use": "vägskäl"
+        }
+      ],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
     {
-      "name": "Vägen till Lappo",
-      "kind": "street",
-      "alternateNames": [
-        "Lappovägen"
-      ]
-    },
-    {
-      "name": "Vasavägen",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Sundby",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Sorvisto",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
       "name": "Soklot",
       "kind": "village",
-      "alternateNames": [
-        "Socklot"
-      ],
+      "alternateNames": [],
+      "description": "Härifrån gick Döbeln in på skogsvägen.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -166,16 +201,33 @@
       }
     },
     {
-      "name": "Ytterjeppo",
+      "name": "Sorvist",
+      "kind": "other",
+      "alternateNames": [
+        "Sorvisto"
+      ],
+      "description": "Von Otters trupp samlades här.",
+      "geo": {
+        "lat": 63.49449620000001,
+        "lng": 22.6505617,
+        "match": "name",
+        "gazetteerName": "sorvist",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [
-        "Ytter Jäppo"
+        "Strömby"
       ],
+      "description": "Passerades på väg till Sorvist.",
       "geo": {
-        "lat": 63.44318990000001,
-        "lng": 22.5643332,
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
         "match": "name",
-        "gazetteerName": "ytterjeppo",
+        "gazetteerName": "kovjoki",
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
@@ -188,57 +240,54 @@
         "year": 1808,
         "month": 6,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "den 24, själfva midsommardagen"
       },
-      "description": "Midsommardagen 1808 anföll den svensk-finska armén ryssarna i Nykarleby, som retirerade över bron, brände den och undkom mot Vasa.",
+      "description": "Svenska trupper drev ut ryssarna från Nykarleby, men bron brändes och de flesta fienderna kom undan.",
       "people": [
         "Adlercreutz",
-        "von Döbeln",
+        "Georg Carl von Döbeln",
         "Jankovitsch",
-        "von Otter"
+        "Wetterhoff",
+        "Björnstjerna"
       ],
       "places": [
-        "Nykarleby bro",
-        "Juutas"
+        "Storbron",
+        "Nykarleby älv"
       ]
     },
     {
-      "title": "Överfarten vid Ytterjeppo",
+      "title": "Över älven vid Ytterjeppo",
       "date": {
         "year": 1808,
         "month": 6,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "half 3-tiden"
       },
-      "description": "Von Otters bataljoner kom vid halv tre-tiden till Ytterjeppo, där bönderna höll båtar och färjor redo för överfarten av älven.",
+      "description": "Bönderna i Ytterjeppo hjälpte von Otters soldater över älven med båtar och färjor.",
       "people": [
         "von Otter"
       ],
       "places": [
         "Ytterjeppo",
+        "Jutas"
+      ]
+    }
+  ],
+  "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
         "Nykarleby älv"
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "high",
-    "pitch": "Fyra kolonner smyger mot Nykarleby i midsommarnatten men den otålige Adlercreutz anfaller först. Döbeln ser bron störta i forsen, vadar ut i strömmen och räddas i rockskörten.",
-    "reason": "Samordning som spricker, brinnande bro och en räddning i sista stund.",
-    "characters": [
-      "von Döbeln",
-      "Adlercreutz",
-      "von Otter"
-    ],
-    "places": [
-      "Nykarleby bro",
-      "Nykarleby älv"
-    ]
-  },
-  "pageType": "article",
-  "relations": [],
-  "images": [],
   "contentHash": "8fac7d83e7c70a9aa4bf7f21fbdd8a4ce03101a17d44af0fd11421b4e1fa5d48",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

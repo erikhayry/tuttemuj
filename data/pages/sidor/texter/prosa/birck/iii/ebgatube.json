@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/ebgatube.htm",
-  "title": "Staden får sitt första elverk och gatubelysning",
-  "summary": "I början av 1880-talet lyste en enda lykta i Nykarleby, utanför handlanden Häggbloms butik. Petroleumlyktorna kom 1882, och efter sekelskiftet infördes elljus från kvarnen i älven – så svagt att man bara såg var lamporna hängde.",
+  "title": "Staden får sitt första elverk. Gatubelysningen",
+  "summary": "I början av 1880-talet brann en enda gatlykta i Nykarleby, utanför Häggbloms butik. Alla andra fick bära egna handlyktor. Efter sekelskiftet började Nessler göra el i stadskvarnen, men ljuset var så svagt att man bara såg var lamporna hängde.",
   "topics": [
     "gatubelysning",
-    "elverk",
     "elektricitet",
-    "petroleumlyktor"
+    "petroleumlyktor",
+    "kraftverk"
   ],
   "people": [
     {
@@ -14,72 +14,140 @@
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Hade stadens enda gatlykta utanför sin butik."
     },
     {
-      "name": "J.W. Nessler",
+      "name": "J. W. Nessler",
       "alternateNames": [],
       "roles": [
-        "verkmästare",
-        "arrendator"
-      ]
+        "verkmästare"
+      ],
+      "description": "Satte in en dynamo i stadskvarnen."
     },
     {
-      "name": "K.F. Spolander",
-      "alternateNames": [
-        "Spolander"
-      ],
-      "roles": []
+      "name": "K. F. Spolander",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Satt i kommittén och ville senare spara på gatljuset."
     },
     {
       "name": "G. Hedström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Satt i belysningskommittén."
     },
     {
-      "name": "A.F. Mennander",
+      "name": "Calamnius",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Satt i belysningskommittén."
+    },
+    {
+      "name": "A. F. Mennander",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Satt i belysningsutskottet."
     },
     {
       "name": "G. Roos",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Satt i belysningsutskottet."
     },
     {
-      "name": "Erik Birck",
+      "name": "Barck",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Skrev kontraktet med Nessler."
     }
   ],
   "places": [
     {
-      "name": "Häggbloms butik",
+      "name": "Häggbloms gård",
       "kind": "building",
-      "alternateNames": [],
-      "address": "V. Esplanadgatan 10, senare samskolans hus",
+      "alternateNames": [
+        "Samskolan"
+      ],
+      "address": "Rådhus Boulevarden, nuvarande V. Esplanadgatan 10, Topeliusesplanaden",
+      "description": "Butik med stadens enda gatlykta; senare samskola.",
       "uses": [
         {
-          "use": "handelsbod"
+          "use": "butik"
+        },
+        {
+          "use": "skola"
         }
-      ]
-    },
-    {
-      "name": "V. Esplanadgatan",
-      "kind": "street",
-      "alternateNames": [
-        "Rådhus Boulevarden",
-        "Stora Boulevardgatan",
-        "Topeliusesplanaden"
       ],
       "geo": {
-        "lat": 63.52218544975374,
-        "lng": 22.530324736737978,
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
         "match": "name",
-        "gazetteerName": "västra esplanadgatan",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadskvarnen",
+      "kind": "building",
+      "alternateNames": [
+        "Stadens vattenverk"
+      ],
+      "description": "Här gjordes stadens första elektricitet.",
+      "uses": [
+        {
+          "use": "kvarn"
+        },
+        {
+          "use": "kraftverk"
+        }
+      ],
+      "geo": {
+        "lat": 63.5209475,
+        "lng": 22.5250358,
+        "match": "name",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rådhus Boulevarden",
+      "kind": "street",
+      "alternateNames": [
+        "Stora Boulevarden",
+        "Topeliusesplanaden"
+      ],
+      "description": "Tre av de första petroleumlyktorna skulle stå här.",
+      "geo": {
+        "lat": 63.52565330483864,
+        "lng": 22.532197318659374,
+        "match": "name",
+        "gazetteerName": "rådhusboulevarden",
         "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Löfbergs gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "tomt nr 20",
+      "description": "En lykta skulle stå mellan denna och Nylunds gård."
+    },
+    {
+      "name": "Nylunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "tomt nr 19",
+      "description": "En lykta skulle stå vid gården.",
+      "geo": {
+        "lat": 63.52166921690244,
+        "lng": 22.529908755695946,
+        "match": "name",
+        "gazetteerName": "nylunds/nordlings gård",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
@@ -87,6 +155,7 @@
       "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här skulle en lykta stå.",
       "uses": [
         {
           "use": "apotek"
@@ -105,6 +174,7 @@
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
+      "description": "Fick två av de tio lyktorna 1882.",
       "geo": {
         "lat": 63.5223479,
         "lng": 22.5198902,
@@ -115,105 +185,81 @@
       }
     },
     {
-      "name": "Stadskvarnen",
+      "name": "Nykarleby kraftverk",
       "kind": "building",
       "alternateNames": [],
-      "description": "Stadens vattenverk i älven där elljuset producerades.",
+      "description": "Gav ordentligt ljus från 1927.",
       "uses": [
         {
-          "use": "kvarn"
-        },
-        {
-          "use": "elverk"
+          "use": "kraftverk",
+          "startYear": 1927
         }
-      ],
-      "geo": {
-        "lat": 63.5209475,
-        "lng": 22.5250358,
-        "match": "name",
-        "gazetteerName": "stadskvarnen",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Storbron",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
-        "match": "name",
-        "gazetteerName": "storbron",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Beslut om petroleumlyktor",
+      "title": "Staden beställer lyktor",
       "date": {
         "year": 1882,
         "month": 2,
-        "circa": false
+        "circa": false,
+        "text": "i febr. 1882"
       },
-      "description": "Rådhusstämman i Nykarleby beslöt skaffa petroleumlyktor till gatorna.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Gatlyktorna anländer",
-      "date": {
-        "year": 1882,
-        "month": 11,
-        "circa": false
-      },
-      "description": "De efterlängtade tio gatlamporna kom till Nykarleby.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Frågan om elljus väcks",
-      "date": {
-        "year": 1900,
-        "month": 5,
-        "circa": false
-      },
-      "description": "Stadsfullmäktige i Nykarleby tog upp frågan om elektrisk belysning, som sedan producerades vid kvarnen i älven.",
+      "description": "Rådhusstämman i Nykarleby beslöt att köpa petroleumlyktor till gatorna.",
       "people": [],
       "places": [
-        "Stadskvarnen"
+        "Rådhus Boulevarden"
       ]
     },
     {
-      "title": "Kraftverket startar",
+      "title": "Lyktorna kommer",
       "date": {
-        "year": 1927,
-        "circa": false
+        "year": 1882,
+        "month": 11,
+        "circa": false,
+        "text": "i nov. 1882"
       },
-      "description": "Först när Kraftverket kommit i gång fick Nykarleby småningom en tillfredsställande belysning.",
+      "description": "Tio petroleumlyktor kom till Nykarleby, varav två sattes upp i Nystaden.",
       "people": [],
-      "places": []
+      "places": [
+        "Nystaden"
+      ]
+    },
+    {
+      "title": "El i stadskvarnen",
+      "date": {
+        "year": 1900,
+        "month": 11,
+        "circa": false,
+        "text": "i nov. s.å."
+      },
+      "description": "J. W. Nessler föreslog att en dynamo i stadens kvarn skulle ge elektriskt ljus åt gatorna i Nykarleby.",
+      "people": [
+        "J. W. Nessler"
+      ],
+      "places": [
+        "Stadskvarnen"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [
     {
-      "person": "J.W. Nessler",
-      "place": "Stadskvarnen",
+      "person": "Alfred Häggblom",
+      "place": "Häggbloms gård",
       "relation": "ran"
     },
     {
-      "person": "Alfred Häggblom",
-      "place": "Häggbloms butik",
+      "person": "J. W. Nessler",
+      "place": "Stadskvarnen",
       "relation": "ran"
     }
   ],
   "images": [],
   "contentHash": "4f4b4ff00c1e35a933dac1eb83609668455c854594840eccd3eec5e200243a8a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:05:51.405Z"
 }

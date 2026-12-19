@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/avvapnin.htm",
-  "title": "Frihetskrigets utbrott i Nykarleby",
-  "summary": "Tidigt den 28 januari 1918 avväpnade Nykarlebys skyddskår de ryska soldaterna i Ringska gården, i Soklot och vid strandbatteriet vid Andra sjön. Allt var över på tre timmar utan blodsutgjutelse; det enda skottet var ett vådaskott.",
+  "title": "Frihetskrigets utbrott",
+  "summary": "Tidigt på morgonen den 28 januari 1918 avväpnade skyddskåren de ryska soldaterna i Nykarleby på ungefär tre timmar. De flesta ryssarna låg och sov, och några tackade sina befriare. Det enda skottet gick av misstag och tog med sig en bit av en skyddskårists näsa.",
   "topics": [
     "frihetskriget",
     "inbördeskriget",
     "skyddskåren",
-    "avväpningen",
+    "ryska soldater",
     "1918"
   ],
   "people": [
@@ -16,40 +16,50 @@
       "roles": [
         "kontorist",
         "skyddskårsledare"
-      ]
+      ],
+      "description": "Ledde avväpningen; kom från Jakobstad."
     },
     {
-      "name": "Lauri Tiainen",
+      "name": "Lars Johannes Andersson",
+      "alternateNames": [
+        "L. J. Andersson"
+      ],
+      "roles": [
+        "skyddskårist"
+      ],
+      "description": "Från Kovjoki; gav en soldat en örfil."
+    },
+    {
+      "name": "Werner Blomström",
       "alternateNames": [],
       "roles": [
-        "jägarlöjtnant"
-      ]
+        "skyddskårist"
+      ],
+      "description": "Miste en bit av näsan av ett vådaskott."
     },
     {
-      "name": "Gustaf Hedström",
+      "name": "Oskar Wilkman",
       "alternateNames": [],
       "roles": [
-        "direktor"
-      ]
+        "skyddskårsledare"
+      ],
+      "description": "Ledare för Nykarleby skyddskår."
     },
     {
-      "name": "August Johansson",
+      "name": "Aug. Jakobsson",
       "alternateNames": [],
       "roles": [
-        "poliskonstapel"
-      ]
-    },
-    {
-      "name": "Petter Blomqvist",
-      "alternateNames": [],
-      "roles": []
+        "skyddskårsledare"
+      ],
+      "description": "Ledare för Nykarleby skyddskår."
     },
     {
       "name": "Jakob Nikonen",
       "alternateNames": [],
       "roles": [
         "skyddskårsledare"
-      ]
+      ],
+      "description": "Ledare i Soklot."
     },
     {
       "name": "Emil Kjellberg",
@@ -57,78 +67,119 @@
       "roles": [
         "lärare",
         "skyddskårsledare"
-      ]
-    },
-    {
-      "name": "Lars Johannes Andersson",
-      "alternateNames": [
-        "L.J. Andersson"
       ],
-      "roles": [
-        "skyddskårist"
-      ]
-    },
-    {
-      "name": "Oskar Wilkman",
-      "alternateNames": [],
-      "roles": [
-        "skyddskårsledare"
-      ]
-    },
-    {
-      "name": "Aug. Jakobsson",
-      "alternateNames": [],
-      "roles": [
-        "skyddskårsledare"
-      ]
-    },
-    {
-      "name": "Werner Blomström",
-      "alternateNames": [],
-      "roles": [
-        "skyddskårist"
-      ]
+      "description": "Ledare i Kovjoki."
     },
     {
       "name": "Erik Wiklund",
       "alternateNames": [],
       "roles": [
         "student"
-      ]
+      ],
+      "description": "Ledde avväpningen i Munsala."
     },
     {
-      "name": "Erik Birck",
+      "name": "Gustaf Hedström",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
+        "direktör"
+      ],
+      "description": "Väcktes före klockan fem av en knackning på fönstret."
+    },
+    {
+      "name": "August Johansson",
+      "alternateNames": [],
+      "roles": [
+        "poliskonstapel"
+      ],
+      "description": "Gick runt och väckte folk."
+    },
+    {
+      "name": "Petter Blomqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde en berömd lodbössa."
+    },
+    {
+      "name": "Lauri Tiainen",
+      "alternateNames": [],
+      "roles": [
+        "jägarlöjtnant"
+      ],
+      "description": "Gav order om avväpningen från Jakobstad."
+    },
+    {
+      "name": "Gustaf Mannerheim",
+      "alternateNames": [],
+      "roles": [
+        "general"
+      ],
+      "description": "Överbefälhavare som fick rapporten i Ylihärmä."
     }
   ],
   "places": [
     {
-      "name": "Landtmannabankens direktionsrum",
+      "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
-      "description": "Här gjordes anfallsplanen upp."
-    },
-    {
-      "name": "Seminariet",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Skyddskårens samlingsplats.",
+      "description": "Här samlades skyddskåren klockan fem på morgonen.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "seminariet",
+        "gazetteerName": "nykarleby seminarium",
         "gazetteerKind": "building",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Ringska gården",
+      "kind": "building",
+      "alternateNames": [
+        "Rysskasärnen",
+        "Scala"
+      ],
+      "description": "Rysk kasern där 60 soldater och omkring 200 gevär togs.",
+      "uses": [
+        {
+          "use": "kasern"
+        },
+        {
+          "use": "biograf"
+        }
+      ]
+    },
+    {
+      "name": "Ylönenska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "tomt nr 22 vid Köpmansgatan",
+      "description": "Här bodde två ryska officerare."
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Strandbatteri med två kanoner och två haubitsar.",
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
       }
     },
     {
       "name": "Soklot",
       "kind": "village",
       "alternateNames": [],
+      "description": "Femton soldater överraskades i sömnen i ungdomslokalen.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -140,13 +191,52 @@
     },
     {
       "name": "Gråsö batteri",
-      "kind": "landmark",
-      "alternateNames": []
+      "kind": "other",
+      "alternateNames": [
+        "Gråsö"
+      ],
+      "description": "Batteri med två grova kanoner och två vakter.",
+      "uses": [
+        {
+          "use": "batteri"
+        }
+      ]
+    },
+    {
+      "name": "Åminnegård",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Söder om gården gick truppen över den frusna älven."
+    },
+    {
+      "name": "Wiks hotell",
+      "kind": "building",
+      "alternateNames": [
+        "Landtmannabanken"
+      ],
+      "description": "I bankens direktionsrum gjordes anfallsplanen.",
+      "uses": [
+        {
+          "use": "bank"
+        },
+        {
+          "use": "hotell"
+        }
+      ],
+      "geo": {
+        "lat": 63.5227237,
+        "lng": 22.5318378,
+        "match": "name",
+        "gazetteerName": "wiks hotell",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Byns skyddskår gick med till staden.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -157,66 +247,10 @@
       }
     },
     {
-      "name": "Åminnegård",
-      "kind": "farm",
-      "alternateNames": []
-    },
-    {
-      "name": "Ringska gården",
-      "kind": "building",
-      "alternateNames": [
-        "Ringska kasärnen"
-      ],
-      "uses": [
-        {
-          "use": "kasern"
-        },
-        {
-          "use": "fångläger"
-        }
-      ]
-    },
-    {
-      "name": "Ylönenska gården",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "tomt nr 22 vid Köpmansgatan"
-    },
-    {
-      "name": "Köpmansgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.521850546282025,
-        "lng": 22.53077032844419,
-        "match": "name",
-        "gazetteerName": "köpmansgatan",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Strandbatteriet vid Andra sjön",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Andra sjön",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5202693,
-        "lng": 22.4689706,
-        "match": "name",
-        "gazetteerName": "andra sjön",
-        "gazetteerKind": "district",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Munsala",
       "kind": "village",
       "alternateNames": [],
+      "description": "Ungefär 50 ryssar avväpnades här samma morgon.",
       "geo": {
         "lat": 63.45255479999999,
         "lng": 22.4371037,
@@ -229,77 +263,101 @@
   ],
   "events": [
     {
-      "title": "Order om avväpning",
-      "date": {
-        "year": 1918,
-        "month": 1,
-        "day": 27,
-        "circa": false
-      },
-      "description": "Werner Labbart kom sent på kvällen med order att ryssarna skulle avväpnas samma natt.",
-      "people": [
-        "Werner Labbart"
-      ],
-      "places": []
-    },
-    {
-      "title": "Avväpningen i Nykarleby",
+      "title": "”Slaget i Nykarleby”",
       "date": {
         "year": 1918,
         "month": 1,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "natten till den 28 jan."
       },
-      "description": "Skyddskåren avväpnade de ryska soldaterna i Ringska gården, i Soklot och vid strandbatteriet vid Andra sjön utan strid.",
+      "description": "Skyddskåren i Nykarleby överraskade de sovande ryska soldaterna i Ringska gården och tog deras vapen utan strid.",
       "people": [
         "Werner Labbart",
-        "Lars Johannes Andersson"
+        "Lars Johannes Andersson",
+        "Oskar Wilkman",
+        "Aug. Jakobsson"
       ],
       "places": [
         "Ringska gården",
-        "Strandbatteriet vid Andra sjön",
-        "Soklot"
+        "Nykarleby seminarium"
       ]
     },
     {
-      "title": "Vådaskottet",
+      "title": "Skottet i näsan",
       "date": {
         "year": 1918,
         "month": 1,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "den 28 jan."
       },
-      "description": "Utanför Ylönenska gården gick Werner Blomströms gevär av av misstag och sårade honom i näsan.",
+      "description": "Werner Blomström miste en bit av näsvingen av ett vådaskott utanför Ylönenska gården i Nykarleby.",
       "people": [
         "Werner Blomström"
       ],
       "places": [
         "Ylönenska gården"
       ]
+    },
+    {
+      "title": "Batteriet vid Andra sjön tas",
+      "date": {
+        "year": 1918,
+        "month": 1,
+        "day": 28,
+        "circa": false,
+        "text": "Vid 5-tiden på morgonen"
+      },
+      "description": "Fjorton ryska artillerister vid Andra sjön gav upp och hjälpte till att oskadliggöra kanonerna.",
+      "people": [],
+      "places": [
+        "Andra sjön"
+      ]
+    },
+    {
+      "title": "Soklot och Gråsö tas",
+      "date": {
+        "year": 1918,
+        "month": 1,
+        "day": 28,
+        "circa": false,
+        "text": "efter kl. 5"
+      },
+      "description": "Skyddskåren tog 32 gevär och två kanoner i Soklot och på Gråsö utan motstånd.",
+      "people": [
+        "Werner Labbart",
+        "Jakob Nikonen"
+      ],
+      "places": [
+        "Soklot",
+        "Gråsö batteri"
+      ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En konstapel knackar på fönstret före fem på morgonen: nu är det krig. Sextiofem man med tretton gevär och en berömd lodbössa tågar mot rysskasernen, där en örfil avgör ”slaget i Nykarleby” – och det enda skottet tar en bit av en egen mans näsa.",
-    "reason": "Nattlig dramatik, komiska missöden och fiender som mest verkar lättade.",
+    "pitch": "Med tretton gevär och en berömd lodbössa smyger skyddskåren genom vinternatten mot den ryska kasernen. Alla sover. En örfil avgör ”slaget”, och sedan går det enda skottet av misstag och tar en bit av en man i de egna ledens näsa.",
+    "reason": "Spänd nattmarsch som slutar i ren komik, med tydliga scener och platser.",
     "characters": [
       "Werner Labbart",
-      "Gustaf Hedström",
-      "August Johansson",
       "Lars Johannes Andersson",
-      "Werner Blomström"
+      "Werner Blomström",
+      "Gustaf Hedström",
+      "August Johansson"
     ],
     "places": [
-      "Seminariet",
+      "Nykarleby seminarium",
       "Ringska gården",
-      "Ylönenska gården"
+      "Ylönenska gården",
+      "Soklot"
     ]
   },
-  "pageType": "story",
+  "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "f660b39acde0de1ddf1d05ad33591cfb45a90480dda3e5dfb871a71b68a37c50",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

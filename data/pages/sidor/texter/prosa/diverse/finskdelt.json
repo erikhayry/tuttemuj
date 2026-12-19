@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/finskdelt.html",
-  "title": "Nykarleby älv i Bottenvikens finska deltan, 1895",
-  "summary": "Johan Evert Rosberg undersöker 1895 Nykarleby älvs delta: forsarna vid staden, sandbankarna vid Långbådan, Alörn och Djupsten och hur landhöjning och uppgrundning har tvingat hamnen att flytta utåt.",
+  "title": "Nykarleby älv i Bottenvikens finska deltan av Johan Evert Rosberg 1895",
+  "summary": "Långbådan var 1760 en sandholme nästan en kilometer från land, men på 1890-talet hade den vuxit ihop med stranden till en lång udde. J. E. Rosberg beskrev 1895 hur sanden från Nykarleby älv fyllde mynningen. Hamnen fick därför flyttas ut till Djupsten och Alören.",
   "topics": [
     "älven",
-    "geografi",
     "landhöjning",
-    "hamn",
-    "delta"
+    "geologi",
+    "hamnar"
   ],
   "people": [
     {
@@ -15,8 +14,16 @@
       "alternateNames": [],
       "roles": [
         "geograf",
-        "filosofie magister"
+        "författare"
       ]
+    },
+    {
+      "name": "Johan Forshaell",
+      "alternateNames": [
+        "Joh. Forshaell"
+      ],
+      "roles": [],
+      "description": "Beskrev Nykarleby stad i Åbo Tidningar 1784."
     },
     {
       "name": "K. J. Hagfors",
@@ -24,22 +31,15 @@
       "roles": [
         "lektor"
       ],
-      "description": "Skickade vattenprov till författaren."
-    },
-    {
-      "name": "Joh. Forshaell",
-      "alternateNames": [],
-      "roles": [
-        "skribent"
-      ],
-      "description": "Beskrev Nykarleby stad i Åbo Tidningar 1784."
+      "description": "Skickade vattenprov till Rosberg."
     },
     {
       "name": "K. von Willebrand",
       "alternateNames": [],
       "roles": [
         "ingenjör"
-      ]
+      ],
+      "description": "Lämnade en längdprofil av Ragnörnsforsen från 1859."
     }
   ],
   "places": [
@@ -47,9 +47,7 @@
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [
-        "Lapuanjoki",
-        "Lappo å",
-        "Nykarleby elf"
+        "Lapuanjoki"
       ],
       "geo": {
         "lat": 63.52143194693046,
@@ -66,7 +64,7 @@
       "alternateNames": [
         "Rangörn fors"
       ],
-      "description": "5,5 meter hög fors vid Nykarleby stad.",
+      "description": "5,5 m hög fors vid staden enligt Rosberg.",
       "geo": {
         "lat": 63.5263351,
         "lng": 22.5294738,
@@ -77,43 +75,24 @@
       }
     },
     {
-      "name": "Kuddnäs",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "En mindre fors ligger nedanför.",
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
+      "name": "Ragnörnsforsen",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Ragnörn fors"
+      ],
+      "description": "Mindre fors nedströms Kuddnäs."
     },
     {
-      "name": "Alörn",
-      "kind": "island",
+      "name": "Långbådan",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Bestod 1760 av holmarna Lill- och Stor Alören.",
-      "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
-        "match": "name",
-        "gazetteerName": "alörn",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Hästskär",
-      "kind": "island",
-      "alternateNames": []
+      "description": "Tidigare sandholme, 1895 en cirka 2,5 km lång udde."
     },
     {
       "name": "Djupsten",
-      "kind": "island",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Holme dit hamnen hade flyttats 1784.",
+      "description": "Hamnen låg här 1784.",
       "uses": [
         {
           "use": "hamn"
@@ -129,10 +108,29 @@
       }
     },
     {
-      "name": "Långbådan",
+      "name": "Alören",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Sandholme som vuxit till en cirka 2,5 km lång udde."
+      "alternateNames": [
+        "Alörn",
+        "Alörsholmen"
+      ],
+      "description": "Bestod 1760 av två holmar, Lill- och Stor-Alören.",
+      "geo": {
+        "lat": 63.58255571909249,
+        "lng": 22.428276413635153,
+        "match": "name",
+        "gazetteerName": "alören",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Leppogubben",
+      "kind": "landmark",
+      "alternateNames": [
+        "Leppisanden"
+      ],
+      "description": "Sandbank som växte ihop med fastlandet."
     },
     {
       "name": "Mellansanden",
@@ -143,12 +141,8 @@
     {
       "name": "Sandudd",
       "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Torsö",
-      "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Sydost om Djupsten."
     },
     {
       "name": "Sandön",
@@ -158,9 +152,24 @@
       ]
     },
     {
-      "name": "Vedö",
+      "name": "Hästskär",
       "kind": "island",
       "alternateNames": []
+    },
+    {
+      "name": "Torsön",
+      "kind": "island",
+      "alternateNames": [
+        "Torsö"
+      ],
+      "geo": {
+        "lat": 63.6093081,
+        "lng": 22.3860427,
+        "match": "name",
+        "gazetteerName": "torsön",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Långörn",
@@ -174,86 +183,50 @@
         "gazetteerKind": "island",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Leppogubben",
-      "kind": "landmark",
-      "alternateNames": [
-        "Leppisanden"
-      ],
-      "description": "Sandbank på utloppets vänstra strand som nästan förenats med fastlandet."
-    },
-    {
-      "name": "Alörsholmen",
-      "kind": "island",
-      "alternateNames": [],
-      "description": "Här lastades de större fartygen 1784."
-    },
-    {
-      "name": "Socklot",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5756575,
-        "lng": 22.5491757,
-        "match": "name",
-        "gazetteerName": "socklot",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Veksala",
-      "kind": "village",
-      "alternateNames": [
-        "Wexala"
-      ],
-      "geo": {
-        "lat": 63.4826,
-        "lng": 22.3829,
-        "match": "name",
-        "gazetteerName": "vexala",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Hamnen flyttad till Djupsten",
+      "title": "Hamnen ligger vid Djupsten",
       "date": {
         "year": 1784,
-        "circa": false
+        "circa": false,
+        "text": "År 1784"
       },
-      "description": "År 1784 hade Nykarlebys hamn flyttats från älvmynningen till holmen Djupsten.",
-      "people": [],
+      "description": "Nykarlebys hamn hade flyttats till Djupsten, medan större fartyg lastade vid Alören.",
+      "people": [
+        "Johan Forshaell"
+      ],
       "places": [
-        "Djupsten"
+        "Djupsten",
+        "Alören"
       ]
     },
     {
-      "title": "Vårflod ändrar deltat",
+      "title": "Vårflod skär ut en ny ränna",
       "date": {
         "year": 1850,
         "circa": true,
         "text": "Vidpass år 1850"
       },
-      "description": "Omkring 1850 berättas en häftig vårflod ha skurit en ränna norrut vid Djupsten så att nya sandbankar bildades.",
+      "description": "En häftig vårflod lär ha skurit en ny ränna norrut vid Djupsten, så att nya sandbankar bildades.",
       "people": [],
       "places": [
         "Djupsten",
-        "Sandudd"
+        "Sandudd",
+        "Nykarleby älv"
       ]
     },
     {
-      "title": "Rosbergs avhandling läggs fram",
+      "title": "Rosbergs avhandling granskas",
       "date": {
         "year": 1895,
         "month": 5,
         "day": 29,
-        "circa": false
+        "circa": false,
+        "text": "DEN 29 MAJ 1895"
       },
-      "description": "J. E. Rosbergs avhandling om Bottenvikens finska deltan, som behandlar Nykarleby älv, framlades för granskning den 29 maj 1895.",
+      "description": "Johan Evert Rosberg försvarade sin avhandling om Bottenvikens finska deltan, där Nykarleby älv behandlas.",
       "people": [
         "Johan Evert Rosberg"
       ],
@@ -267,14 +240,13 @@
   "relations": [],
   "images": [
     {
-      "image": 3,
-      "places": [
-        "Nykarleby älv"
-      ]
+      "image": 2,
+      "places": [],
+      "year": 1790
     }
   ],
   "contentHash": "8b67cdf71befc05214ac83509e326cd17f25e483c9cbe59952047b502b6b2d9d",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

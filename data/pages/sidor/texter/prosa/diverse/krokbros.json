@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/krokbros.htm",
   "title": "Nykarleby stads turistfolder från 1965 med illustrationer av Carl Krokfors",
-  "summary": "Turistfoldern från 1965 för runt till tolv sevärdheter i Nykarleby, med illustrationer av Carl Krokfors. Här finns bland annat vattentornets kafé, Juthbacka, Brostugan, träkyrkan, Jutas slagfält och Kuddnäs.",
+  "summary": "Kaffe med utsikt från vattentornet och kanske sju kyrktorn vid horisonten: så lockade Nykarleby turister 1965. Foldern visar tolv sevärdheter på svenska, finska och engelska, från Juthbacka och båthamnen till Brostugan och Kuddnäs, tecknade av Carl Krokfors.",
   "topics": [
     "turism",
-    "sevärdheter",
     "broschyr",
+    "sevärdheter",
     "1960-talet"
   ],
   "people": [
@@ -15,16 +15,9 @@
         "Carl-Gustav Krokfors"
       ],
       "roles": [
-        "konstnär",
-        "illustratör"
-      ]
-    },
-    {
-      "name": "Per Brahe",
-      "alternateNames": [],
-      "roles": [
-        "greve"
-      ]
+        "konstnär"
+      ],
+      "description": "Tecknade bilderna i foldern."
     },
     {
       "name": "Zacharias Topelius",
@@ -33,20 +26,46 @@
       "deathYear": 1898,
       "roles": [
         "skald"
-      ]
+      ],
+      "description": "Växte upp på Kuddnäs."
     },
     {
-      "name": "Lars Pensar",
+      "name": "Per Brahe",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "greve"
+      ],
+      "description": "Grundade Österbottens första trivialskola 1640."
+    },
+    {
+      "name": "von Döbeln",
+      "alternateNames": [],
+      "roles": [
+        "general"
+      ],
+      "description": "Har ett monument på Jutas slagfält."
+    },
+    {
+      "name": "Gustav II Adolf",
+      "alternateNames": [],
+      "roles": [
+        "kung"
+      ],
+      "description": "Grundade staden 1620."
     }
   ],
   "places": [
     {
       "name": "Vattentornet",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kafé Panorama"
+      ],
+      "description": "Hade kafé Panorama i toppen med utsikt över kusten.",
       "uses": [
+        {
+          "use": "vattentorn"
+        },
         {
           "use": "kafé"
         }
@@ -61,22 +80,12 @@
       }
     },
     {
-      "name": "Kafé Panorama",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "I vattentornet.",
-      "uses": [
-        {
-          "use": "kafé"
-        }
-      ]
-    },
-    {
-      "name": "Juthbacka semesterhem",
-      "kind": "building",
+      "name": "Juthbacka",
+      "kind": "other",
       "alternateNames": [
-        "Juthbacka"
+        "Juthbacka semesterhem"
       ],
+      "description": "Semesterhem med camping och bastu.",
       "uses": [
         {
           "use": "semesterhem"
@@ -97,10 +106,8 @@
     {
       "name": "Båthamnen",
       "kind": "other",
-      "alternateNames": [
-        "båthamnen väster om staden"
-      ],
-      "description": "Väster om staden.",
+      "alternateNames": [],
+      "description": "Den gamla hamnen väster om staden.",
       "uses": [
         {
           "use": "hamn"
@@ -111,7 +118,7 @@
       "name": "Busstationen",
       "kind": "building",
       "alternateNames": [],
-      "description": "Vid torget.",
+      "description": "Låg vid torget mitt i staden.",
       "uses": [
         {
           "use": "busstation"
@@ -127,11 +134,31 @@
       }
     },
     {
-      "name": "Eden Hotel",
+      "name": "Torget",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Stadens mittpunkt med busstationen.",
+      "uses": [
+        {
+          "use": "torg"
+        }
+      ],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Hotell Eden",
       "kind": "building",
       "alternateNames": [
-        "Hotellet"
+        "Eden Hotel"
       ],
+      "description": "Låg nära torget.",
       "uses": [
         {
           "use": "hotell"
@@ -152,6 +179,7 @@
       "alternateNames": [
         "Restaurant v. Döbeln"
       ],
+      "description": "Låg nära torget.",
       "uses": [
         {
           "use": "restaurang"
@@ -170,6 +198,7 @@
       "name": "Seminariets folkskola",
       "kind": "building",
       "alternateNames": [],
+      "description": "Låg mitt emot busstationen.",
       "uses": [
         {
           "use": "skola"
@@ -180,7 +209,7 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Har inrymt Österbottens första trivialskola.",
+      "description": "Här fanns Österbottens första trivialskola.",
       "uses": [
         {
           "use": "rådhus"
@@ -199,11 +228,12 @@
       }
     },
     {
-      "name": "Sankta Birgitta kyrka",
+      "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [
         "Sankta Birgitta"
       ],
+      "description": "Träkyrka från 1708.",
       "uses": [
         {
           "use": "kyrka"
@@ -221,9 +251,8 @@
     {
       "name": "Nykarleby kraftverk",
       "kind": "building",
-      "alternateNames": [
-        "dammen med kraftverket"
-      ],
+      "alternateNames": [],
+      "description": "Speglas i älven vid dammen.",
       "uses": [
         {
           "use": "kraftverk"
@@ -231,10 +260,43 @@
       ]
     },
     {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Speglas i älven.",
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Folkhögskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Speglas i älven.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.527452,
+        "lng": 22.5269353,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Här uppbars förr broavgiften.",
+      "description": "Här betalades förr broavgift, sedan blev det kafé.",
       "uses": [
         {
           "use": "kafé"
@@ -253,7 +315,7 @@
       "name": "Jutas slagfält",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Söder om staden.",
+      "description": "Slagfält från kriget 1808–1809.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -264,10 +326,14 @@
       }
     },
     {
-      "name": "von Döbelns monument",
+      "name": "Döbelns monument",
       "kind": "landmark",
-      "alternateNames": [
-        "v. Döbelns monument"
+      "alternateNames": [],
+      "description": "Står på slagfältet söder om staden.",
+      "uses": [
+        {
+          "use": "monument"
+        }
       ],
       "geo": {
         "lat": 63.4877989,
@@ -282,6 +348,7 @@
       "name": "Nykarleby museum",
       "kind": "building",
       "alternateNames": [],
+      "description": "Visar dräkter, möbler och annat från äldre tid.",
       "uses": [
         {
           "use": "museum"
@@ -298,8 +365,14 @@
     },
     {
       "name": "Topeliusparken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Park nära museet.",
+      "uses": [
+        {
+          "use": "park"
+        }
+      ],
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -311,7 +384,7 @@
     },
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
       "description": "Topelius barndomshem vid infarten från Jakobstad.",
       "uses": [
@@ -331,22 +404,26 @@
   ],
   "events": [
     {
-      "title": "Nykarleby grundas",
+      "title": "Staden grundas",
       "date": {
         "year": 1620,
-        "circa": false
+        "circa": false,
+        "text": "1620"
       },
-      "description": "Staden Nykarleby grundades 1620 av kung Gustav II Adolf.",
-      "people": [],
+      "description": "Gustav II Adolf grundade Nykarleby.",
+      "people": [
+        "Gustav II Adolf"
+      ],
       "places": []
     },
     {
       "title": "Trivialskolan grundas",
       "date": {
         "year": 1640,
-        "circa": false
+        "circa": false,
+        "text": "år 1640"
       },
-      "description": "Per Brahe grundade 1640 Österbottens första trivialskola, som senare var inrymd i det som blev Nykarlebys rådhus.",
+      "description": "Per Brahe grundade Österbottens första trivialskola i Nykarleby.",
       "people": [
         "Per Brahe"
       ],
@@ -355,83 +432,51 @@
       ]
     },
     {
-      "title": "Turistfolder trycks",
+      "title": "Kyrkan byggs",
       "date": {
-        "year": 1965,
-        "circa": false
+        "year": 1708,
+        "circa": false,
+        "text": "år 1708"
       },
-      "description": "År 1965 trycktes en turistfolder för Nykarleby stad med illustrationer av Carl Krokfors.",
-      "people": [
-        "Carl Krokfors"
-      ],
+      "description": "Nykarlebys träkyrka, Sankta Birgitta, är från 1708.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Stadsbranden",
+      "date": {
+        "year": 1858,
+        "circa": false,
+        "text": "1858"
+      },
+      "description": "En brand förstörde nästan hela Nykarleby, men några äldre byggnader klarade sig.",
+      "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
   "images": [
-    {
-      "image": 1,
-      "places": [
-        "Vattentornet"
-      ],
-      "year": 1965
-    },
-    {
-      "image": 2,
-      "places": [
-        "Juthbacka semesterhem"
-      ],
-      "year": 1965
-    },
-    {
-      "image": 4,
-      "places": [
-        "Seminariets folkskola"
-      ],
-      "year": 1965
-    },
-    {
-      "image": 5,
-      "places": [
-        "Rådhuset"
-      ],
-      "year": 1965
-    },
-    {
-      "image": 6,
-      "places": [
-        "Sankta Birgitta kyrka"
-      ],
-      "year": 1965
-    },
     {
       "image": 7,
       "places": [
-        "von Döbelns monument",
+        "Döbelns monument",
         "Jutas slagfält"
-      ],
-      "year": 1965
-    },
-    {
-      "image": 8,
-      "places": [
-        "Nykarleby museum",
-        "Topeliusparken"
-      ],
-      "year": 1965
-    },
-    {
-      "image": 9,
-      "places": [
-        "Kuddnäs"
       ],
       "year": 1965
     }
   ],
   "contentHash": "5d62f95e14404b1cfe80bab00a8aa745778710232ecf20aa561693c80b78114a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

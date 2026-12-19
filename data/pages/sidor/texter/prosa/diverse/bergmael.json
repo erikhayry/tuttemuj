@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/bergmael.htm",
   "title": "Ur ett liv – Erik Bergman",
-  "summary": "Tonsättaren Erik Bergman berättar om uppväxten i Nykarleby nära seminariet, där fadern var trädgårdsmästare. I intervjun följer han vägen från de första pianotimmarna via studier i Helsingfors, Berlin och Ascona till professuren i komposition.",
+  "summary": "Tonsättaren Erik Bergman växte upp i en röd byggnad nära seminariet i Nykarleby, där hans far var trädgårdsmästare. Som pojke smög han in i seminariets övningsrum för att spela piano och höll på att drunkna i forsen. Här berättar han om lektorn Maria Castrén, som avgjorde hans väg, och om studierna ute i Europa.",
   "topics": [
     "musik",
-    "komposition",
     "barndomsminnen",
-    "tolvtonsmusik",
-    "seminariet"
+    "seminariet",
+    "trädgård"
   ],
   "people": [
     {
@@ -17,35 +16,32 @@
         "tonsättare",
         "dirigent",
         "professor"
-      ]
-    },
-    {
-      "name": "Jeremy Parsons",
-      "alternateNames": [],
-      "roles": [
-        "intervjuare"
-      ]
+      ],
+      "description": "Växte upp i Nykarleby. Professor i komposition vid Sibelius-Akademin 1963–76."
     },
     {
       "name": "Maria Castrén",
       "alternateNames": [],
       "roles": [
-        "musiklektor",
+        "seminarielektor i musik",
         "organist"
-      ]
+      ],
+      "description": "Enligt Bergman Finlands första kvinnliga organist och hans viktigaste stöd."
     },
     {
       "name": "Solveig von Schoultz",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Erik Bergmans hustru."
     },
     {
       "name": "Heinz Tiessen",
       "alternateNames": [],
       "roles": [
-        "lärare"
+        "tonsättare",
+        "professor"
       ]
     },
     {
@@ -54,27 +50,22 @@
       "roles": [
         "tonsättare"
       ]
+    },
+    {
+      "name": "Jeremy Parsons",
+      "alternateNames": [],
+      "roles": [
+        "redaktör",
+        "intervjuare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "other",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Stadsträdgårdsmästarbostaden",
       "kind": "building",
       "alternateNames": [],
-      "description": "Röd byggning nära seminariet, familjen Bergmans hem.",
+      "description": "Röd byggnad nära seminariet där Erik Bergman växte upp.",
       "uses": [
         {
           "use": "bostad"
@@ -85,6 +76,7 @@
       "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här fanns övningsrummen som kallades spelhelvetet.",
       "uses": [
         {
           "use": "seminarium"
@@ -103,36 +95,39 @@
       "name": "Seminarieträdgården",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Mönsterträdgård med ett par tusen arter.",
+      "description": "Mönsterträdgård med ett par tusen arter, anlagd av Erik Bergmans far.",
       "uses": [
         {
           "use": "trädgård"
         }
       ]
-    },
-    {
-      "name": "Älven",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Jakobstad",
-      "kind": "other",
-      "alternateNames": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Bergman får diplom i komposition",
+      "date": {
+        "year": 1938,
+        "circa": false,
+        "text": "1938"
+      },
+      "description": "Erik Bergman från Nykarleby tog sitt diplom i komposition i Helsingfors.",
+      "people": [
+        "Erik Bergman"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Lille Erik i Nykarleby vågar allt när pojkarna säger att han inte gör det, men smyger sig också in i seminariets övningsrum så fort ett piano blir ledigt. Den stränga musiklektorn ser begåvningen och övertalar föräldrarna att han ska bli musiker, inte tecknare.",
-    "reason": "En livlig barndom med våghalsiga upptåg och en avgörande mentor ger en tydlig utvecklingsberättelse.",
+    "potential": "medium",
+    "pitch": "Erik smyger in så fort ett piano blir ledigt i seminariets spelhelvete. När sånglärarinnan varnar för en svår sång säger han att den är lätt, för han hör vad han ser. Föräldrarna vill skicka honom till konstskola, men lektor Castrén säger bestämt ifrån.",
+    "reason": "Ett begåvat och egensinnigt barn hittar sin väg tack vare en modig lärare.",
     "characters": [
       "Erik Bergman",
       "Maria Castrén"
     ],
     "places": [
-      "Seminariet",
-      "Älven"
+      "Seminariet"
     ]
   },
   "pageType": "story",
@@ -151,6 +146,6 @@
   "images": [],
   "contentHash": "d1cfb6b8ed3c502815856d1f4c9649443adaf977337c53199d47826173efd431",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

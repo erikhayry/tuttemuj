@@ -1,28 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/fiskeapril.html",
-  "title": "Dessa fantastiska aprilmorgnar",
-  "summary": "Karl Wenelius skildrar en tidig aprilmorgon när han sparkar över vårisen mot Torsöfjärden för att pimpla abborre vid Varpgrundet. Texten från 1970 är full av fågelläten, solljus och lömsk is.",
+  "title": "Dessa fantastiska aprilmorgnar av Karl Wenelius",
+  "summary": "Med plaströr på medarna flyter sparkstöttingen över den sörjiga aprilisen mot Torsöfjärden. Karl Wenelius skildrar en vårmorgon med orrspel, hundratals lärkor och hägringar kring Hällgrunds fyr. Vid Varpgrundet väntar storabborrarna, om isen håller.",
   "topics": [
     "fiske",
-    "pimpelfiske",
-    "skärgården",
+    "pimpling",
     "vår",
-    "natur"
+    "skärgården"
   ],
   "people": [
     {
       "name": "Karl Wenelius",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "författare",
+        "sportfiskare"
       ]
     },
     {
       "name": "Curt Lindhé",
       "alternateNames": [],
-      "roles": [
-        "bildskapare"
-      ]
+      "roles": [],
+      "description": "Stod för bilden till artikeln."
     }
   ],
   "places": [
@@ -30,7 +29,7 @@
       "name": "Torsöfjärden",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Den yttersta fjärden, stor och öppen mot havet.",
+      "description": "Den yttersta av fjärdarna, öppen mot havet.",
       "geo": {
         "lat": 63.5953832,
         "lng": 22.4123875,
@@ -42,9 +41,14 @@
     },
     {
       "name": "Varpgrundet",
-      "kind": "island",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Fiskeplats där storabborren nappade."
+      "description": "Fiskeplats för abborre."
+    },
+    {
+      "name": "Långörns sund",
+      "kind": "waterbody",
+      "alternateNames": []
     },
     {
       "name": "Kråkskär",
@@ -60,20 +64,20 @@
       }
     },
     {
-      "name": "Långörns sund",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
       "name": "Kakogrundet",
-      "kind": "island",
+      "kind": "other",
       "alternateNames": []
     },
     {
       "name": "Hällgrunds fyr",
-      "kind": "landmark",
+      "kind": "building",
       "alternateNames": [
         "Hällgrund"
+      ],
+      "uses": [
+        {
+          "use": "fyr"
+        }
       ],
       "geo": {
         "lat": 63.641935178752654,
@@ -88,15 +92,15 @@
   "events": [],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En ensam pimpelfiskare sparkar i gryningen ut över vårisen mot drömfjärden, kör ned i nattisen och inser hur tunt det är under fötterna.",
-    "reason": "Stämningsfull vårfärd med växande fara och vackra bilder.",
+    "pitch": "Ensam på sparken far en fiskare ut i gryningen, lockad av förrgårs storfångst. Två gånger brister isen under honom och ispipor flyter upp runt stövlarna. Men framför honom svävar fyren högt i luften och han kan inte vända.",
+    "reason": "Vacker natur möter verklig fara, med hägringar som är gjorda för bilder.",
     "characters": [
       "Karl Wenelius"
     ],
     "places": [
       "Torsöfjärden",
-      "Långörns sund",
-      "Varpgrundet"
+      "Varpgrundet",
+      "Hällgrunds fyr"
     ]
   },
   "pageType": "story",
@@ -104,6 +108,6 @@
   "images": [],
   "contentHash": "4d0c481a90e2de1f42de232e59abcf74100a5dfa921eb267c39680e47b4e72b4",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/tomtspek.htm",
-  "title": "Tomtspekulationer vid Andra sjön",
-  "summary": "När Nykarlebys nya hamn skulle anläggas på 1860-talet tävlade handlandena om tomter vid Andra sjön. Längs stranden växte en rad sommarvillor upp, som Rauhala, Kaunisniemi och Kesälä, och magasinen flyttade från Åminnet.",
+  "title": "Tomtspekulationer",
+  "summary": "På 1860-talet började stadens handelsmän tävla om tomterna vid den nya hamnen vid Andra sjön. Längs stranden växte en rad sommarvillor upp, nästan alla med finska namn. Den siste som flyttade sitt magasin från den gamla hamnen vid Åminnet var J. A. Lybeck, 1887.",
   "topics": [
-    "hamnen",
+    "hamn",
     "villor",
     "tomter",
-    "sommarliv"
+    "handelsmän"
   ],
   "people": [
     {
@@ -14,7 +14,8 @@
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Fick ett tunnland jord vid Andra sjön 1863."
     },
     {
       "name": "Elias Roos",
@@ -23,14 +24,16 @@
       ],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Köpte mark för villa 1865."
     },
     {
       "name": "G. M. Hedström",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Ville att den nya hamnen skulle bli stadshamn."
     },
     {
       "name": "C. W. Sundström",
@@ -68,7 +71,8 @@
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Siste man att flytta sitt magasin från Åminnet, vintern 1887."
     }
   ],
   "places": [
@@ -78,6 +82,12 @@
       "alternateNames": [
         "Bonäs fjärd",
         "Bonäsfjärden"
+      ],
+      "description": "Platsen för den nya hamnen, där sommarvillor byggdes på båda sidor om bryggan.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
       ],
       "geo": {
         "lat": 63.5202693,
@@ -89,9 +99,33 @@
       }
     },
     {
+      "name": "Andrasjöbryggan",
+      "kind": "landmark",
+      "alternateNames": [
+        "Ångbåtsbryggan"
+      ],
+      "address": "Andra sjön",
+      "description": "Stadens ångbåtsbrygga, dit packhuset flyttades från Åminnet.",
+      "uses": [
+        {
+          "use": "brygga"
+        }
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "address",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Rauhala",
       "kind": "building",
       "alternateNames": [],
+      "address": "Andra sjöns strand",
+      "description": "P. Aug. Lybecks sommarvilla.",
       "uses": [
         {
           "use": "sommarvilla"
@@ -102,6 +136,8 @@
       "name": "Kaunisniemi",
       "kind": "building",
       "alternateNames": [],
+      "address": "Andra sjöns strand",
+      "description": "N. Malmbergs sommarvilla.",
       "uses": [
         {
           "use": "sommarvilla"
@@ -112,6 +148,8 @@
       "name": "Kesälä",
       "kind": "building",
       "alternateNames": [],
+      "address": "Andra sjöns strand",
+      "description": "Elias Roos sommarvilla.",
       "uses": [
         {
           "use": "sommarvilla"
@@ -120,8 +158,9 @@
     },
     {
       "name": "Åminnet",
-      "kind": "district",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Stadens gamla hamn, där magasinen stod tills de flyttades till Andra sjön.",
       "uses": [
         {
           "use": "hamn"
@@ -135,28 +174,19 @@
         "gazetteerKind": "other",
         "source": "manual"
       }
-    },
-    {
-      "name": "Ångbåtsbryggan vid Andra sjön",
-      "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "ångbåtsbrygga"
-        }
-      ]
     }
   ],
   "events": [
     {
-      "title": "Häggblom får jord vid Andra sjön",
+      "title": "Första tomten vid Andra sjön",
       "date": {
         "year": 1863,
         "month": 7,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "den 7 juli 1863"
       },
-      "description": "Handlanden Alfred Häggblom fick ett tunnland jord vid Andra sjön, första gången namnet användes officiellt.",
+      "description": "Handlanden Alfred Häggblom fick ett tunnland jord vid Andra sjön i Nykarleby, första gången namnet användes officiellt.",
       "people": [
         "Alfr. Häggblom"
       ],
@@ -168,22 +198,24 @@
       "title": "Packhuset flyttas",
       "date": {
         "year": 1876,
-        "circa": false
+        "circa": false,
+        "text": "S.å."
       },
-      "description": "Stadens packhus flyttades från Åminnet till ångbåtsbryggan vid Andra sjön.",
+      "description": "Nykarlebys packhus flyttades från Åminnet till ångbåtsbryggan vid Andra sjön.",
       "people": [],
       "places": [
         "Åminnet",
-        "Ångbåtsbryggan vid Andra sjön"
+        "Andrasjöbryggan"
       ]
     },
     {
       "title": "Sista magasinet lämnar Åminnet",
       "date": {
         "year": 1887,
-        "circa": false
+        "circa": false,
+        "text": "vintern 1887"
       },
-      "description": "Rådman J. A. Lybeck flyttade som siste man bort sitt magasin från Åminnet.",
+      "description": "Rådman J. A. Lybeck flyttade som den siste sitt magasin från den gamla hamnen vid Åminnet.",
       "people": [
         "J. A. Lybeck"
       ],
@@ -195,6 +227,12 @@
   "comicCandidate": null,
   "pageType": "article",
   "relations": [
+    {
+      "person": "Alfr. Häggblom",
+      "place": "Andra sjön",
+      "relation": "owned",
+      "startYear": 1863
+    },
     {
       "person": "P. Aug. Lybeck",
       "place": "Rauhala",
@@ -214,6 +252,6 @@
   "images": [],
   "contentHash": "0581b63f00a513a3a4fe097c7bbb2e7c627778ed4ccb6262ae9f9f9c5eade919",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:36:22.723Z"
 }

@@ -1,42 +1,54 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbyfsok.htm",
   "title": "Nykarleby i Finlands städer och köpingar",
-  "summary": "Nykarleby presenteras på flera språk i Finlands städer och köpingar från 1974. Staden beskrivs som en idyll och skolstad, Topelius hemstad, som lever på småindustri och minkfarmning.",
+  "summary": "Som hämtad ur en sagobok, så beskrivs Nykarleby i en bok från 1974 på flera språk. Här fanns trähus och bersåer, men höghusen hade börjat komma. Många levde på småindustri och minkuppfödning, och hamnen låg långt borta för att landet hade höjt sig.",
   "topics": [
     "stadsbeskrivning",
-    "skolstad",
-    "minkfarmning",
-    "Topelius"
+    "Topelius",
+    "minkuppfödning",
+    "landhöjning"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
-        "Zachris Topelius"
+        "Zachris Topelius",
+        "Sakari Topelius"
       ],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Sagofarbrorn som föddes i Nykarleby."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Lämnade texten till webbplatsen."
     }
   ],
   "places": [
     {
-      "name": "Topelius födelsehem",
+      "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [
-        "Satusetä Topeliuksen syntymäkoti"
-      ]
+        "Topelius födelsehem"
+      ],
+      "description": "Topelius födelsehem, visas på den första bilden.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     },
     {
       "name": "Kyrkogatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Bilden visar gatan söderut från apoteket.",
+      "description": "Fotograferad från apoteket mot söder.",
       "geo": {
         "lat": 63.52292689999999,
         "lng": 22.5276398,
@@ -47,9 +59,12 @@
       }
     },
     {
-      "name": "Apoteket",
+      "name": "Nykarleby apotek",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Apoteket"
+      ],
+      "description": "Bilden av Kyrkogatan är tagen härifrån.",
       "uses": [
         {
           "use": "apotek"
@@ -63,18 +78,33 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby trivialskola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Den första trivialskolan i Österbotten.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1640
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Första trivialskolan",
+      "title": "Trivialskolan grundas",
       "date": {
         "year": 1640,
-        "circa": false
+        "circa": false,
+        "text": "år 1640"
       },
-      "description": "Österbottens första trivialskola grundades i Nykarleby 1640.",
+      "description": "Österbottens första trivialskola grundades i Nykarleby.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby trivialskola"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -82,7 +112,7 @@
   "relations": [
     {
       "person": "Zacharias Topelius",
-      "place": "Topelius födelsehem",
+      "place": "Kuddnäs",
       "relation": "born"
     }
   ],
@@ -90,19 +120,18 @@
     {
       "image": 1,
       "places": [
-        "Topelius födelsehem"
+        "Kuddnäs"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Kyrkogatan",
-        "Apoteket"
+        "Kyrkogatan"
       ]
     }
   ],
   "contentHash": "3ff3200676cccaff14606cf1641d0cf23d565cf8a73b685e8cee1d93d1e2452b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

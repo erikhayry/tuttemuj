@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/brandvaktsregl.html",
   "title": "Reglemente för brandvakterna i Nykarleby stad",
-  "summary": "År 1901 fick Nykarlebys fyra brandvakter regler för nattvakten, ronderna med kontrollur, brunnarna, sprutorna och vakarna på älven. Till texten hör förklaringar av hur kontrolluren fungerade och minnen av var vakarna fanns.",
+  "summary": "Varje timme på natten gick en brandvakt runt staden och drog upp ett kontrollur vid sex brandskåp. Enligt reglementet från 1901 turades fyra vakter om. De skulle också hålla brunnar i skick och tre vakar öppna i älven, sköta sprutorna och elda under kitteln i spruthuset.",
   "topics": [
     "brandvakt",
-    "brandväsende",
-    "kontrollur",
-    "spruthus",
-    "älven"
+    "brandskydd",
+    "reglemente",
+    "kontrollur"
   ],
   "people": [
     {
@@ -15,33 +14,24 @@
       "alternateNames": [],
       "roles": [
         "borgmästare"
-      ]
-    },
-    {
-      "name": "Karl Asplund",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Borgmästare 1895–1902 och 1907–1919, undertecknade reglementet."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Ernström",
-      "alternateNames": [],
-      "roles": [
-        "klockare"
-      ]
+      "roles": [],
+      "description": "Tillhandahöll reglementet och fotograferade kontrolluren."
     }
   ],
   "places": [
     {
       "name": "Spruthuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "gamla spruthuset"
+      ],
+      "description": "Här förvarades brandsprutorna, och vatten värmdes i en inmurad kittel.",
       "uses": [
         {
           "use": "spruthus"
@@ -58,8 +48,9 @@
     },
     {
       "name": "Apoteksbacken",
-      "kind": "other",
+      "kind": "street",
       "alternateNames": [],
+      "description": "Nedanför backen fanns en av vakarna, minns Lars Pensar.",
       "geo": {
         "lat": 63.524462187408105,
         "lng": 22.527734294694085,
@@ -68,6 +59,30 @@
         "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Badhusstigen",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Stig väster om älven.",
+      "geo": {
+        "lat": 63.52254449999999,
+        "lng": 22.5185687,
+        "match": "name",
+        "gazetteerName": "badhusstigen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gråstenskvarnen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
     },
     {
       "name": "Bryggeriet",
@@ -88,47 +103,20 @@
       }
     },
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [
-        "älfven"
-      ],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Badhusstigen",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52254449999999,
-        "lng": 22.5185687,
-        "match": "name",
-        "gazetteerName": "badhusstigen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Nykarleby museum",
+      "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här fanns motorpumpen.",
       "uses": [
         {
-          "use": "museum"
+          "use": "kraftverk"
         }
       ],
       "geo": {
-        "lat": 63.5272847,
-        "lng": 22.5333886,
+        "lat": 63.5253938,
+        "lng": 22.528767,
         "match": "name",
-        "gazetteerName": "tullhuset",
+        "gazetteerName": "kraftverket",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -136,14 +124,15 @@
   ],
   "events": [
     {
-      "title": "Reglemente för brandvakterna fastställs",
+      "title": "Brandvaktsreglementet fastställs",
       "date": {
         "year": 1901,
         "month": 2,
         "day": 18,
-        "circa": false
+        "circa": false,
+        "text": "den 18 Februari 1901"
       },
-      "description": "Den 18 februari 1901 fastställde brandkommissionen i Nykarleby ett reglemente för stadens brandvakter.",
+      "description": "Brandkommissionen i Nykarleby fastställde ett reglemente för stadens fyra brandvakter.",
       "people": [
         "Oscar Calamnius"
       ],
@@ -156,6 +145,6 @@
   "images": [],
   "contentHash": "182d43cf5ceb4222f77e4cd4114ef0c8f307934bb6da3e9f481d321ebf4e9804",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

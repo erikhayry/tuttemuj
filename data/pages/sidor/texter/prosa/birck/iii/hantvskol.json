@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/hantvskol.htm",
   "title": "Hantverksskolan",
-  "summary": "Hantverksskolan i Nykarleby startade hösten 1891 i folkskolans lokal för unga lärlingar. Få elever, krigsårens inkvartering och nya krav ledde till att skolan upphörde efter 1920.",
+  "summary": "Från hösten 1891 kunde Nykarlebys lärlingar lära sig räkna, rita, skriva och bokföra i Hantverksskolan, på söndags- och onsdagseftermiddagar. Skolan höll till i folkskolan tills rysk militär tog över lokalen 1917. När bara sju elever anmälde sig 1920 och lärarna sagt upp sig tog den slut.",
   "topics": [
-    "hantverksskolan",
-    "yrkesutbildning",
-    "lärlingar",
-    "skola"
+    "skola",
+    "hantverk",
+    "yrkesutbildning"
   ],
   "people": [
     {
@@ -23,7 +22,7 @@
       ],
       "roles": [
         "lärare",
-        "föreståndare"
+        "skolföreståndare"
       ]
     },
     {
@@ -35,35 +34,36 @@
       ]
     },
     {
-      "name": "Anders Liljekvist",
+      "name": "Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handlande"
+      ]
     },
     {
       "name": "Anna Lisa Blöth",
       "alternateNames": [],
-      "roles": [
-        "uppgiftslämnare"
-      ]
+      "roles": []
     },
     {
-      "name": "Erik Birck",
+      "name": "Anders Liljekvist",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Folkskolan",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby stadsfolkskola"
-      ],
+      "alternateNames": [],
+      "description": "Hantverksskolan höll till i folkskolans lokal, som 1917 togs för rysk militär.",
       "uses": [
         {
-          "use": "hantverksskola"
+          "use": "skola"
+        },
+        {
+          "use": "militärförläggning",
+          "startYear": 1917
         }
       ]
     },
@@ -71,9 +71,10 @@
       "name": "Pensars gård",
       "kind": "building",
       "alternateNames": [],
+      "description": "Inkvarteringsnämnden skulle anvisa skolan lokal här 1917.",
       "uses": [
         {
-          "use": "hantverksskola"
+          "use": "skola"
         }
       ],
       "geo": {
@@ -86,46 +87,42 @@
       }
     },
     {
-      "name": "Jöns Drakesväg 29",
+      "name": "Gröna katthuset",
       "kind": "building",
       "alternateNames": [],
-      "address": "Jöns Drakesväg 29"
+      "address": "Jöns Drakesväg 29",
+      "description": "I en skrubb hittades gamla rättegångsprotokoll och ett avgångsbetyg från Hantverksskolan."
     }
   ],
   "events": [
     {
-      "title": "Hantverksskolan startar",
+      "title": "Hantverksskolan börjar",
       "date": {
         "year": 1891,
-        "circa": false
+        "circa": false,
+        "text": "hösten 1891"
       },
-      "description": "Hantverksskolan i Nykarleby började sin verksamhet på hösten i folkskolans lokal.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Lokalen tas av rysk militär",
-      "date": {
-        "year": 1917,
-        "circa": false
-      },
-      "description": "Hantverksskolans lokal togs i anspråk för inkvartering av rysk militär, och skolan hänvisades till Pensars gård.",
+      "description": "Hantverksskolan i Nykarleby började undervisa lärlingar i folkskolans lokal.",
       "people": [],
       "places": [
-        "Pensars gård"
+        "Folkskolan"
       ]
     },
     {
-      "title": "Indragningen avvisas",
+      "title": "Rysk militär tar skolans lokal",
       "date": {
-        "year": 1920,
-        "month": 3,
-        "day": 8,
-        "circa": false
+        "year": 1917,
+        "circa": false,
+        "text": "1917"
       },
-      "description": "Stadsfullmäktige i Nykarleby beslöt att inte dra in hantverksskolan.",
-      "people": [],
-      "places": []
+      "description": "Hantverksskolans lokal i Nykarleby togs i bruk för rysk militär, och skolan skulle få rum i Pensars gård.",
+      "people": [
+        "Pensar"
+      ],
+      "places": [
+        "Folkskolan",
+        "Pensars gård"
+      ]
     },
     {
       "title": "Skolan stängs",
@@ -133,19 +130,29 @@
         "year": 1920,
         "month": 10,
         "day": 18,
-        "circa": false
+        "circa": false,
+        "text": "den 18 okt."
       },
-      "description": "Stadsfullmäktige beslöt att hantverksskolan inte skulle hållas i gång under året, och den återupptogs aldrig.",
-      "people": [],
+      "description": "Stadsfullmäktige i Nykarleby beslöt att Hantverksskolan inte skulle hållas i gång, sedan bara sju elever anmält sig, och den öppnade aldrig igen.",
+      "people": [
+        "Hj. Björkvall",
+        "Alex. Björklund"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Alex. Björklund",
+      "place": "Folkskolan",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "465e3d21dbb6693528b0ddc4486688b320b085e76157b7771d93613c506f7dd2",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

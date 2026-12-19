@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/franluften_95.html",
-  "title": "Nykarleby i boken Stads-Finland från luften 1995",
-  "summary": "En bok med flygfoton presenterar 1995 Nykarleby, grundat 1620, med uppgifter om befolkning, näringar, största arbetsgivare och sevärdheter som kyrkan, Kuddnäs och Jutasmonumenten.",
+  "title": "Nykarleby i Stads-Finland från luften, 1995",
+  "summary": "Så presenterades Nykarleby i en flygbildsbok om Finlands städer 1995: 7 727 invånare, pälsdjursfarmar och en rad sevärdheter. Flygbilden över staden är enligt sidans kommentar tagen senast sommaren 1983, innan bygget av det nya kraftverket började.",
   "topics": [
+    "stadsbeskrivning",
     "flygfoto",
-    "statistik",
-    "näringsliv",
     "sevärdheter",
-    "1990-talet"
+    "näringsliv"
   ],
   "people": [
     {
@@ -18,34 +17,36 @@
       ]
     },
     {
-      "name": "Zachris Topelius",
+      "name": "Zacharias Topelius",
       "alternateNames": [
         "Topelius"
       ],
-      "roles": []
-    },
-    {
-      "name": "G.C. von Döbeln",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Nils Ahlberg",
-      "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
     {
-      "name": "Topelius födelsehem",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Sankta Birgittas träkyrka",
+      "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [
-        "Sankta Birgitta"
+        "Topelius födelsehem"
+      ],
+      "description": "Topelius födelsehem, nämnt bland stadens sevärdheter.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Sankta Birgittas träkyrka",
+        "S:ta Birgitta kyrka"
       ],
       "uses": [
         {
@@ -62,41 +63,56 @@
       }
     },
     {
-      "name": "G.C. von Döbelns monument",
+      "name": "Topeliusstatyn",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Topelius staty"
+      ]
+    },
+    {
+      "name": "Jutasmonumentet",
+      "kind": "landmark",
+      "alternateNames": [
+        "Döbelns monument",
+        "G.C. von Döbelns monument"
+      ],
+      "description": "Minnesmärke över striden vid Jutas.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
         "match": "name",
-        "gazetteerName": "döbelnmonumentet vid juthas",
+        "gazetteerName": "monumentet vid juthas",
         "gazetteerKind": "landmark",
         "source": "manual"
       }
     },
     {
-      "name": "Juthbacka",
+      "name": "Munsala kyrka",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5157,
-        "lng": 22.5246,
-        "match": "name",
-        "gazetteerName": "juthbacka",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Panorama",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Utsiktstorn.",
       "uses": [
         {
-          "use": "utsiktstorn"
+          "use": "kyrka"
         }
       ]
+    },
+    {
+      "name": "Jeppo kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ]
+    },
+    {
+      "name": "Lokomotivstallet i Kovjoki",
+      "kind": "building",
+      "alternateNames": [
+        "Lokstallet i Kovjoki"
+      ],
+      "description": "Lokomotivstall med museitåg."
     },
     {
       "name": "Nykarleby museum",
@@ -117,32 +133,30 @@
       }
     },
     {
-      "name": "Kovjoki lokomotivstall",
-      "kind": "building",
-      "alternateNames": [
-        "lokomotivstallet i Kovjoki"
-      ],
-      "description": "Lokstall med museitåg i Kovjoki."
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Känt för Juthbackamarknaden.",
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     },
     {
-      "name": "Kovjoki",
-      "kind": "village",
+      "name": "Panorama",
+      "kind": "landmark",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.54094130000001,
-        "lng": 22.696428,
-        "match": "name",
-        "gazetteerName": "kovjoki",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
+      "description": "Utsiktstorn."
     },
     {
       "name": "Nykarleby kraftverk",
       "kind": "building",
-      "alternateNames": [
-        "det nya kraftverket"
-      ],
+      "alternateNames": [],
+      "description": "Arbetena med det nya kraftverket inleddes 1983.",
       "uses": [
         {
           "use": "kraftverk"
@@ -152,10 +166,11 @@
   ],
   "events": [
     {
-      "title": "Arbetet med nya kraftverket inleds",
+      "title": "Bygget av det nya kraftverket börjar",
       "date": {
         "year": 1983,
-        "circa": false
+        "circa": false,
+        "text": "sommaren 1983"
       },
       "description": "Sommaren 1983 inleddes arbetena med det nya kraftverket i Nykarleby.",
       "people": [],
@@ -170,6 +185,6 @@
   "images": [],
   "contentHash": "03ff975bb71d47d55498f3e14e9bdea5b14682346108bad574a5257169cfde25",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:29:22.137Z"
 }

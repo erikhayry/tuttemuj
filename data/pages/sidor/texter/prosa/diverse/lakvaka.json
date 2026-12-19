@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/lakvaka.html",
-  "title": "Lakvaka i nordannatt, av Karl Wenelius",
-  "summary": "Karl Wenelius skidar en bister februarinatt med vännen Berndt ut i Nykarlebyskärgården för att prova nattpimpling efter lake. Det vansinniga företaget slutar med 28 lakar, och några år senare är grundet en samlingsplats för pimplare.",
+  "title": "Lakvaka i nordannatt",
+  "summary": "Mitt i natten, i 25 graders kyla, skidade Karl Wenelius och vännen Berndt ut över isen för att pimpla lake. Ingen hade försökt det här förut. De höll på att gå rakt ner i ett hål i isen, men kom hem till stugan med 28 frusna lakar och en hemlighet som inte höll länge.",
   "topics": [
     "pimpelfiske",
+    "lake",
     "skärgården",
-    "vinter",
-    "fiskeberättelse"
+    "vinter"
   ],
   "people": [
     {
@@ -15,12 +15,16 @@
       "roles": [
         "författare",
         "sportfiskare"
-      ]
+      ],
+      "description": "Berättar om nattfisket."
     },
     {
       "name": "Berndt",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "sportfiskare"
+      ],
+      "description": "Vännen som fick nattens första lake."
     }
   ],
   "places": [
@@ -28,14 +32,13 @@
       "name": "Saltgrundet",
       "kind": "other",
       "alternateNames": [],
-      "description": "Gäddställe på Långörens västsida."
+      "description": "Grund väster om Långören, bra ställe för gädda."
     },
     {
       "name": "Långören",
       "kind": "island",
-      "alternateNames": [
-        "Långörn"
-      ],
+      "alternateNames": [],
+      "description": "Saltgrundet ligger på dess västsida.",
       "geo": {
         "lat": 63.5372586,
         "lng": 22.4354097,
@@ -48,22 +51,47 @@
     {
       "name": "Kråkskärssundet",
       "kind": "waterbody",
-      "alternateNames": [
-        "Kråkskärssund"
+      "alternateNames": [],
+      "description": "Sund med yttre mynning nära Saltgrundet."
+    },
+    {
+      "name": "Berndts sommarstuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stuga på en holme nära fiskeplatsen där vännerna sov.",
+      "uses": [
+        {
+          "use": "sommarstuga"
+        }
       ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Berättelsen publiceras",
+      "date": {
+        "year": 1967,
+        "circa": false,
+        "text": "1967"
+      },
+      "description": "Karl Wenelius berättelse om nattligt lakfiske på isen trycktes i tidningen Svenskt Fiske.",
+      "people": [
+        "Karl Wenelius"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "I 25 graders köld vadar två vänner på skidor ut på fjärden, undviker med nöd en dold vak och sitter huttrande i mörkret – tills Berndt knuffar till författaren med den första laken och en jättefisk strax tar spjärn under isen.",
-    "reason": "Köld, fara, humor och en stark dragkamp med fisken ger en komplett bildberättelse.",
+    "pitch": "Två vänner skidar ut på isen i becksvart mörker och 25 graders kyla för att prova något ingen gjort förut. Den ena är ett steg från att gå ner i ett hål. Sedan rycker det i spöet, och natten blir ett äventyr med 28 lakar och kask framför brasan.",
+    "reason": "Fara, humor och en ödslig vinternatt med en ironisk poäng: snart är platsen full av bilar.",
     "characters": [
       "Karl Wenelius",
       "Berndt"
     ],
     "places": [
-      "Saltgrundet"
+      "Saltgrundet",
+      "Berndts sommarstuga"
     ]
   },
   "pageType": "story",
@@ -71,6 +99,6 @@
   "images": [],
   "contentHash": "bac549d6e2ff4819642e5d7049d4e3599318ac6ce1344ba075f2648306cbb2f8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

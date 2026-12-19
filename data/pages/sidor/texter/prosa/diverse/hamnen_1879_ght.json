@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/hamnen_1879_ght.html",
-  "title": "Nykarleby stads hamn 1879",
-  "summary": "Anders Svedberg berättar 1879 hur Nykarlebys gamla hamn vid älvmynningen grundats upp och trafiken flyttat till Andra sjön, och att konsul Malms såg planerar en ny lastageplats vid Monäs.",
+  "title": "Nykarleby stads hamn 1879, brev till Göteborgs Handels- och Sjöfarts-Tidning",
+  "summary": "När den gamla hamnen vid älvmynningen grundades upp flyttade Nykarleby sin hamntrafik till Andra sjön väster om staden. Anders Svedberg berättar om bytet i en göteborgstidning i oktober 1879. Han varnar också svenska och norska skeppare: Keppo såg ska flytta sin utlastning från Sandön till Monässundet.",
   "topics": [
     "hamn",
     "sjöfart",
-    "sågar",
-    "skeppning",
-    "1870-talet"
+    "sågverk",
+    "landhöjning",
+    "tidningsklipp"
   ],
   "people": [
     {
@@ -16,79 +16,51 @@
         "A. S—g"
       ],
       "roles": [
-        "brevskrivare"
-      ]
+        "skribent"
+      ],
+      "description": "Skrev brevet från Österbotten till den svenska tidningen."
     },
     {
       "name": "Malm",
       "alternateNames": [
-        "konsul Malm"
+        "Konsul Malm"
       ],
       "roles": [
         "konsul",
         "sågägare"
-      ]
+      ],
+      "description": "Konsul i Jakobstad och ägare till Keppo såg."
     }
   ],
   "places": [
     {
-      "name": "Norra hamnen",
-      "kind": "district",
+      "name": "Gamla hamn",
+      "kind": "landmark",
       "alternateNames": [
-        "norra hamnen"
+        "Norra hamnen"
       ],
-      "description": "Stadens urgamla hamn vid älvmynningen, drygt en kvarts mil norr om staden, med magasin.",
+      "description": "Stadens gamla hamn vid älvens mynning, drygt en kvarts mil norr om staden, med magasin längs strandvägen.",
       "uses": [
         {
-          "use": "hamn",
-          "endYear": 1879
+          "use": "hamn"
         }
-      ]
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Lappo elf"
       ],
       "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
+        "lat": 63.528147961516225,
+        "lng": 22.532372737074724,
         "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
+        "gazetteerName": "gamla hamn",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
     {
-      "name": "Ahlörsfjärden",
+      "name": "Andra sjön",
       "kind": "waterbody",
       "alternateNames": [
-        "Ahlörs fjärden"
+        "Bonäsfjärden"
       ],
-      "geo": {
-        "lat": 63.58629777431156,
-        "lng": 22.447330826826224,
-        "match": "name",
-        "gazetteerName": "alörsfjärden",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Djupstensfjärden",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Djupstens fjärden"
-      ]
-    },
-    {
-      "name": "Bonäsfjärden",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Andra sjön"
-      ],
-      "description": "Fjärd väster om staden dit hamntrafiken flyttat och där stadsborna har sommarvillor.",
+      "description": "Fjärd väster om staden som tog över hamntrafiken och där stadsborna byggde sommarvillor.",
       "uses": [
         {
           "use": "hamn"
@@ -104,24 +76,56 @@
       }
     },
     {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [
+        "Ahlörs fjärd"
+      ],
+      "description": "Fartygen ankrade på fjärden här när gamla hamnen blev för grund.",
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Djupsten",
+      "kind": "landmark",
+      "alternateNames": [
+        "Djupstens fjärd"
+      ],
+      "description": "Ankarplats för fartyg som inte längre kom in till staden.",
+      "geo": {
+        "lat": 63.5677881,
+        "lng": 22.4825295,
+        "match": "name",
+        "gazetteerName": "djupsten",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Sandön",
       "kind": "island",
       "alternateNames": [],
-      "description": "Holme med Keppo sågs lastageplats.",
+      "description": "Holme på andra sidan Bonäsfjärden där Keppo såg hade sin lastplats.",
       "uses": [
         {
-          "use": "lastageplats"
+          "use": "lastplats"
         }
       ]
     },
     {
       "name": "Bonäs",
-      "kind": "district",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Vik med Harald sågs lastageplats.",
+      "description": "Vik längst in i fjärden där Haralds såg hade sitt upplag.",
       "uses": [
         {
-          "use": "lastageplats"
+          "use": "lastplats"
         }
       ],
       "geo": {
@@ -144,9 +148,11 @@
       ]
     },
     {
-      "name": "Harald såg",
+      "name": "Haralds såg",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Harald såg"
+      ],
       "uses": [
         {
           "use": "såg"
@@ -154,39 +160,46 @@
       ]
     },
     {
-      "name": "Monäs-sundet",
+      "name": "Monässundet",
       "kind": "waterbody",
       "alternateNames": [
-        "Wexala vestra fjärd"
+        "Vexala västra fjärd",
+        "Monäs-sundet"
       ],
-      "description": "Djup vik i Munsala skärgård, tänkt som ny lastageplats."
-    },
-    {
-      "name": "Stubbens lotsplats",
-      "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "lotsplats"
-        }
-      ]
+      "description": "Ny djuphamn för Keppo såg, där stora fartyg kunde lägga till vid brygga."
     }
   ],
   "events": [
     {
-      "title": "Sågens lastageplats flyttas",
+      "title": "Hamntrafiken flyttar till Andra sjön",
+      "date": {
+        "year": 1869,
+        "circa": true,
+        "text": "för ett tiotal år tillbaka"
+      },
+      "description": "Omkring 1869 började Nykarlebyborna söka en ny hamn vid Andra sjön, eftersom den gamla hamnen vid älvmynningen hade grundats upp.",
+      "people": [],
+      "places": [
+        "Andra sjön",
+        "Gamla hamn"
+      ]
+    },
+    {
+      "title": "Keppo såg byter lastplats",
       "date": {
         "year": 1879,
+        "month": 10,
         "circa": false
       },
-      "description": "År 1879 uppgavs konsul Malm ha beslutat flytta Keppo sågs utskeppning från Sandön vid Nykarleby till Monäs-sundet.",
+      "description": "I oktober 1879 berättade Anders Svedberg att Keppo såg skulle flytta sin utskeppning från Sandön till en djupare hamn vid Monässundet.",
       "people": [
+        "Anders Svedberg",
         "Malm"
       ],
       "places": [
+        "Keppo såg",
         "Sandön",
-        "Monäs-sundet",
-        "Keppo såg"
+        "Monässundet"
       ]
     }
   ],
@@ -202,6 +215,6 @@
   "images": [],
   "contentHash": "bb6e36491f621543146f66a910c3ef1a8bf33d0200ef9b8a7a2265b1d632a0c3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:33:45.764Z"
 }

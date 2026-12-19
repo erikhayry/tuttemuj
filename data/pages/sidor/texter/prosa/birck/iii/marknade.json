@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/marknade.htm",
   "title": "Marknaderna",
-  "summary": "Nykarleby fick 1880 tillbaka sina höst- och vintermarknader, som följdes av fylleri, slagsmål och hästplågeri. Trots försök att avskaffa dem på 1920-talet räddades marknaderna av stadsborna.",
+  "summary": "Efter 42 års uppehåll fick Nykarleby 1880 tillbaka sina marknader, där boskap, slöjd och kramvaror bytte ägare. Snart blev de mest kända för spåkvinnor, hästbyten, brännvin i limonadflaskor och knivslagsmål. Staden ville låta dem dö 1926, men borgarna protesterade och marknaden fick leva vidare.",
   "topics": [
-    "marknader",
-    "torghandel",
+    "marknad",
+    "handel",
+    "hästar",
     "fylleri",
-    "boskapsmarknad",
-    "ordningsproblem"
+    "torget"
   ],
   "people": [
     {
@@ -16,7 +16,8 @@
       "roles": [
         "kapellan",
         "vicepastor"
-      ]
+      ],
+      "description": "Lämnade in ansökan om boskapsmarknader 1879."
     },
     {
       "name": "J. A. Lybeck",
@@ -33,13 +34,6 @@
       ]
     },
     {
-      "name": "Henrik Harald",
-      "alternateNames": [],
-      "roles": [
-        "bonde"
-      ]
-    },
-    {
       "name": "J. Karlsson",
       "alternateNames": [],
       "roles": [
@@ -47,16 +41,23 @@
       ]
     },
     {
+      "name": "Henrik Harald",
+      "alternateNames": [],
+      "roles": [
+        "bonde"
+      ],
+      "description": "Från Forsby, knivskuren på marknaden 1882."
+    },
+    {
       "name": "Isotalon-Antti",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Greps på höstmarknaden 1887."
     },
     {
       "name": "N. A. Fougstedt",
       "alternateNames": [],
-      "roles": [
-        "stadsfullmäktigeordförande"
-      ]
+      "roles": []
     },
     {
       "name": "Paul Skog",
@@ -80,26 +81,22 @@
       ]
     },
     {
-      "name": "J. L. Birck",
+      "name": "Björkroth",
       "alternateNames": [],
       "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
     }
   ],
   "places": [
     {
       "name": "Torget",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby torg"
+      ],
+      "description": "Marknadsplats med stånd och nöjen.",
       "uses": [
         {
-          "use": "marknad"
+          "use": "marknadsplats"
         }
       ],
       "geo": {
@@ -115,9 +112,10 @@
       "name": "Tullstranden",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Älvisen nedanför magasinen här fick användas för marknadshandeln från 1880.",
       "uses": [
         {
-          "use": "marknad"
+          "use": "marknadsplats"
         }
       ],
       "geo": {
@@ -131,8 +129,9 @@
     },
     {
       "name": "Rummelbacken",
-      "kind": "district",
+      "kind": "street",
       "alternateNames": [],
+      "description": "Hästbytena skedde på gatan utanför smeden Karlssons gård tills han klagade.",
       "uses": [
         {
           "use": "hästmarknad",
@@ -149,39 +148,38 @@
       }
     },
     {
-      "name": "Första Kampen",
-      "kind": "district",
+      "name": "J. Karlssons gård",
+      "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "marknad",
-          "startYear": 1895
-        }
-      ]
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [],
+      "address": "Rummelbacken",
       "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
+        "lat": 63.526907,
+        "lng": 22.52727,
+        "match": "address",
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
     {
-      "name": "Forsby",
-      "kind": "village",
-      "alternateNames": [],
+      "name": "Kampen",
+      "kind": "district",
+      "alternateNames": [
+        "Första Kampen"
+      ],
+      "description": "Hit flyttades höstmarknaden 1895.",
+      "uses": [
+        {
+          "use": "marknadsplats",
+          "startYear": 1895
+        }
+      ],
       "geo": {
-        "lat": 63.49979843502178,
-        "lng": 22.54475819706958,
+        "lat": 63.5313258,
+        "lng": 22.5384526,
         "match": "name",
-        "gazetteerName": "forsby",
-        "gazetteerKind": "village",
+        "gazetteerName": "kampen",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
@@ -193,82 +191,106 @@
         "year": 1879,
         "month": 11,
         "day": 19,
-        "circa": false
+        "circa": false,
+        "text": "den 19 nov. 1879"
       },
-      "description": "En rådhusstämma i Nykarleby stödde kapellan Johannes Bäcks ansökan om boskapsmarknader i staden.",
+      "description": "Rådhusstämman i Nykarleby ställde sig enhälligt bakom Johannes Bäcks ansökan om boskapsmarknader i staden.",
       "people": [
-        "Johannes Bäck"
+        "Johannes Bäck",
+        "J. A. Lybeck",
+        "Elias Roos"
       ],
       "places": []
     },
     {
-      "title": "Knivhugg på marknaden",
+      "title": "Marknaderna återvänder",
+      "date": {
+        "year": 1880,
+        "circa": false,
+        "text": "1880"
+      },
+      "description": "Nykarleby fick tillbaka sina höst- och vintermarknader efter 42 år, med handel på isen vid Tullstranden.",
+      "people": [],
+      "places": [
+        "Tullstranden"
+      ]
+    },
+    {
+      "title": "Knivdåd på höstmarknaden",
       "date": {
         "year": 1882,
-        "circa": false
+        "circa": false,
+        "text": "På höstmarknaden 1882"
       },
-      "description": "På höstmarknaden fick bonden Henrik Harald från Forsby ett livsfarligt knivhugg i magen men överlevde.",
+      "description": "Bonden Henrik Harald från Forsby fick ett livsfarligt knivhugg på marknaden i Nykarleby men överlevde.",
       "people": [
         "Henrik Harald"
       ],
       "places": []
     },
     {
-      "title": "Isotalon-Antti grips",
+      "title": "Isotalon-Antti sätts i arresten",
       "date": {
         "year": 1887,
-        "circa": false
+        "circa": false,
+        "text": "höstmarknaden 1887"
       },
-      "description": "På höstmarknaden i Nykarleby burades Isotalon-Antti och hans följe in.",
+      "description": "Den beryktade Isotalon-Antti och hans följe greps under höstmarknaden i Nykarleby.",
       "people": [
         "Isotalon-Antti"
       ],
       "places": []
     },
     {
-      "title": "Trettio häktade",
+      "title": "Marknaden flyttar till Kampen",
+      "date": {
+        "year": 1895,
+        "circa": false,
+        "text": "1895"
+      },
+      "description": "Höstmarknaden i Nykarleby flyttades till Kampen efter att smeden Karlsson vid Rummelbacken klagat.",
+      "people": [
+        "J. Karlsson"
+      ],
+      "places": [
+        "Kampen",
+        "Rummelbacken"
+      ]
+    },
+    {
+      "title": "Trettio gripna på marknaden",
       "date": {
         "year": 1910,
-        "circa": false
+        "circa": false,
+        "text": "På höstmarknaden 1910"
       },
-      "description": "På höstmarknaden häktades 30 personer för bland annat fylleri, oljud och stölder.",
+      "description": "Polisen grep 30 personer för bland annat fylleri, oväsen och stöld på höstmarknaden i Nykarleby.",
       "people": [],
       "places": []
     },
     {
-      "title": "Marknaderna försvaras",
+      "title": "Stadsborna räddar marknaden",
       "date": {
         "year": 1926,
         "month": 10,
         "day": 18,
-        "circa": false
+        "circa": false,
+        "text": "Den 18 okt."
       },
-      "description": "Ett allmänt möte lett av Paul Skog ville behålla marknaderna, och stadsfullmäktige ändrade därefter sitt beslut.",
+      "description": "Ett möte lett av handlanden Paul Skog krävde att marknaderna i Nykarleby skulle få vara kvar, och stadsfullmäktige ändrade sig.",
       "people": [
         "Paul Skog",
         "K. V. Ekmark"
       ],
       "places": []
-    },
-    {
-      "title": "Marknadstillstånd",
-      "date": {
-        "year": 1927,
-        "month": 9,
-        "circa": false
-      },
-      "description": "Nykarleby fick tillstånd att årligen hålla marknad kring Mikaeli på hösten och i mars.",
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "På höstmarknaden flödar brännvin ur limonadflaskor, ”spitting” serveras öppet, spåkvinnor lockar och polisen kallar besökarna banditer och slödder, tills stadsborna ändå reser sig till marknadens försvar.",
-    "reason": "Ett myllrande marknadskaos med slagsmål, lönnkrögare och en häktad ökänd bråkmakare.",
+    "potential": "medium",
+    "pitch": "Höstmarknaden 1887: lönnkrögare häller brännvin ur limonadflaskor, spåkvinnor viskar om lyckans stjärna och hästar byter ägare i ett töcken av fylla. Mitt i vimlet dyker den fruktade Isotalon-Antti upp med sitt följe, och polisen måste få in honom bakom lås och bom.",
+    "reason": "Myllrande marknadsliv och en legendarisk bråkstake ger färg, fart och konflikt.",
     "characters": [
-      "Isotalon-Antti",
-      "Paul Skog"
+      "Isotalon-Antti"
     ],
     "places": [
       "Torget",
@@ -276,20 +298,14 @@
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "J. Karlsson",
+      "place": "J. Karlssons gård",
+      "relation": "owned"
+    }
+  ],
   "images": [
-    {
-      "image": 1,
-      "places": [
-        "Torget"
-      ]
-    },
-    {
-      "image": 2,
-      "places": [
-        "Torget"
-      ]
-    },
     {
       "image": 3,
       "places": [
@@ -306,6 +322,6 @@
   ],
   "contentHash": "7fa513923f280c02426da9e4811bdb426cc55e42038c30cd9560986c0fbbccb5",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

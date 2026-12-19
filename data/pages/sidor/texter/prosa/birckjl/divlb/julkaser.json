@@ -1,12 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/divlb/julkaser.htm",
   "title": "Jul- och hembygdskåseri",
-  "summary": "J. L. Birck berättade 1956 om rådhuset i Nykarleby, som tjänat som trivialskola, flickskola, bibliotek, domsal, teater och biograf. Han minns också julfester, nyårsbaler, julstjärnor och pojkarna vid seminariets pumporgel.",
+  "summary": "Nykarleby rådhus har varit skola, domstol, teater, bageri och danssal. J. L. Birck berättar om rasslande fångbojor, nyårsbaler och stadens första film 1908, som visades baklänges. Och om pojkarna som stod längs väggarna på flickornas julfest och sedan var olyckliga i flera dagar.",
   "topics": [
     "jul",
+    "skola",
     "rådhuset",
-    "skolhistoria",
-    "nöjesliv",
+    "dans",
+    "teater",
+    "film",
     "barndomsminnen"
   ],
   "people": [
@@ -15,76 +17,120 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Höll kåseriet vid Röda Korsets soaré i rådhuset 1956."
     },
     {
-      "name": "Zacharias Topelius",
+      "name": "Zachris Topelius",
       "alternateNames": [
-        "Z. Topelius",
-        "Zachris Topelius",
-        "ZT"
+        "Z. Topelius"
       ],
       "roles": [
-        "skald"
-      ]
+        "författare"
+      ],
+      "description": "Beskrev i sin dagbok nyårsdansen hos Turdins 1836."
+    },
+    {
+      "name": "Hindrik Backman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Topelius vän vid nyårsdansen 1836."
+    },
+    {
+      "name": "Thilda Lithén",
+      "alternateNames": [],
+      "roles": [],
+      "description": "En av de mest uppbjudna på nyårsdansen 1836."
+    },
+    {
+      "name": "Albert Dyhr",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gäst på nyårsdansen 1836."
+    },
+    {
+      "name": "Calamnius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Räddade musiken med sin stråke vid nyårsdansen 1836."
     },
     {
       "name": "Ragnar Eklund",
-      "alternateNames": [],
+      "alternateNames": [
+        "Edgar"
+      ],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Pumpade luft i seminariets orgel som pojke och skrev om det som Edgar."
+    },
+    {
+      "name": "Viktor Karl Emil Wichmann",
+      "alternateNames": [
+        "Gånge Rolf"
+      ],
+      "roles": [],
+      "description": "Ledde fransäsen på balerna i rådhuset."
     },
     {
       "name": "Gertrud Wichmann",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skrev om julstjärnan i sina barndomsjular i Nykarleby."
     },
     {
       "name": "Edvard Persson",
       "alternateNames": [],
       "roles": [
-        "artist"
-      ]
+        "skådespelare"
+      ],
+      "description": "Uppträdde på scenen i rådhuset."
     },
     {
       "name": "Karl Gerhard",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gustafsson"
+      ],
       "roles": [
-        "artist"
-      ]
-    },
-    {
-      "name": "Gånge Rolf",
-      "alternateNames": [],
-      "roles": []
+        "skådespelare"
+      ],
+      "description": "Uppträdde på scenen i rådhuset."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby rådhus",
+      "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [
-        "rådhuset"
+        "Nykarleby rådhus",
+        "Trivialskolan"
       ],
-      "description": "Gammalt skolhus som efter branden 1858 blev stadens rådhus.",
+      "description": "Den äldsta flygeln var skola från 1600-talet; den västra flygeln byggdes troligen 1852.",
       "uses": [
         {
-          "use": "trivialskola",
+          "use": "skola",
           "startYear": 1641
         },
         {
-          "use": "rådhus",
-          "startYear": 1858
+          "use": "rådhus"
+        },
+        {
+          "use": "domstol"
         },
         {
           "use": "bibliotek"
         },
         {
-          "use": "telefoncentral"
+          "use": "bank"
         },
         {
           "use": "teater"
+        },
+        {
+          "use": "danslokal"
+        },
+        {
+          "use": "biograf"
         }
       ],
       "geo": {
@@ -100,18 +146,41 @@
       "name": "Smaldöraboden",
       "kind": "building",
       "alternateNames": [],
-      "description": "Hembageri med smal butiksdörr i den gamla rektorsbostaden.",
+      "description": "Hembageri i rådhusets äldsta flygel, i samma rum som stadens första telefoncentral.",
       "uses": [
         {
           "use": "bageri"
+        },
+        {
+          "use": "telefoncentral"
         }
       ],
-      "nameOrigin": "Landsborna gav bageriet namnet efter den smala butiksdörren mot gatan."
+      "nameOrigin": "Landsborna kallade bageriet så för att dörren mot gatan var ovanligt smal."
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Pojkarnas julfester hölls i stora salen den 13 december.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Brandkårshuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Hit flyttades telefoncentralen.",
       "uses": [
         {
           "use": "telefoncentral"
@@ -127,33 +196,13 @@
       }
     },
     {
-      "name": "Seminariet",
-      "kind": "building",
-      "alternateNames": [
-        "seminariets stora sal"
-      ],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Pensars gård",
       "kind": "building",
       "alternateNames": [
         "Nylunds"
       ],
       "address": "Bankgatan 4",
-      "description": "Här hölls en nyårsbal i gästgiveriets stora sal.",
-      "uses": [
-        {
-          "use": "gästgiveri"
-        }
-      ],
+      "description": "Här hölls en gång nyårsbalen; en läsare betvivlar att det funnits gästgiveri här.",
       "geo": {
         "lat": 63.5229781,
         "lng": 22.5281705,
@@ -164,30 +213,22 @@
       }
     },
     {
-      "name": "Kuddnäs",
+      "name": "Turdins gård",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här dansade societeten från klockan sex på kvällen till sex på morgonen nyårsdagen 1836."
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Här hissade Topelius julstjärnor på två stänger vid grinden varje jul.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
         "match": "name",
         "gazetteerName": "kuddnäs",
         "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Södra torggatan",
-      "kind": "street",
-      "alternateNames": [
-        "Sollefteågatan"
-      ],
-      "geo": {
-        "lat": 63.521850546282025,
-        "lng": 22.53077032844419,
-        "match": "name",
-        "gazetteerName": "södra torggatan",
-        "gazetteerKind": "street",
         "source": "manual"
       }
     }
@@ -197,63 +238,27 @@
       "title": "Trivialskolan invigs",
       "date": {
         "year": 1641,
-        "circa": false
+        "circa": false,
+        "text": "1641"
       },
-      "description": "Trivialskolan, Österbottens främsta lärdomsskola, invigdes i huset som senare blev Nykarleby rådhus.",
+      "description": "Trivialskolan invigdes i Nykarleby, i huset som senare blev en del av rådhuset.",
       "people": [],
       "places": [
-        "Nykarleby rådhus"
+        "Rådhuset"
       ]
     },
     {
       "title": "Trivialskolan flyttar till Vasa",
       "date": {
         "year": 1684,
-        "circa": false
+        "circa": false,
+        "text": "år 1684"
       },
       "description": "Trivialskolan flyttades från Nykarleby till Vasa.",
       "people": [],
       "places": [
-        "Nykarleby rådhus"
+        "Rådhuset"
       ]
-    },
-    {
-      "title": "Stadsbranden",
-      "date": {
-        "year": 1858,
-        "circa": false,
-        "text": "Knutsdagen 1858"
-      },
-      "description": "Efter den ödeläggande branden i Nykarleby på Knutsdagen 1858 blev skolhusets flygel rådhus.",
-      "people": [],
-      "places": [
-        "Nykarleby rådhus"
-      ]
-    },
-    {
-      "title": "Första biografföreställningen",
-      "date": {
-        "year": 1908,
-        "circa": false
-      },
-      "description": "Två Nykarlebysöner hemkomna från Amerika visade stadens första film i rådhussalen.",
-      "people": [],
-      "places": [
-        "Nykarleby rådhus"
-      ]
-    },
-    {
-      "title": "Julgranen kommer",
-      "date": {
-        "year": 1838,
-        "circa": false,
-        "text": "julen 1838"
-      },
-      "description": "Julgran och julträ kom enligt Topelius dagböcker i bruk i Nykarleby första gången julen 1838.",
-      "people": [
-        "Zacharias Topelius"
-      ],
-      "places": []
     },
     {
       "title": "Nyårsdans hos Turdins",
@@ -261,41 +266,58 @@
         "year": 1836,
         "month": 1,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "nyårsdagen 1836"
       },
-      "description": "Den unge Zacharias Topelius dansade på en nyårsbjudning hos Turdins i Nykarleby till klockan sex på morgonen.",
+      "description": "Den 18-årige Zachris Topelius dansade hos Turdins i Nykarleby från klockan sex på kvällen till sex på morgonen.",
       "people": [
-        "Zacharias Topelius"
+        "Zachris Topelius",
+        "Hindrik Backman",
+        "Thilda Lithén",
+        "Albert Dyhr",
+        "Calamnius"
+      ],
+      "places": [
+        "Turdins gård"
+      ]
+    },
+    {
+      "title": "Första julgranen",
+      "date": {
+        "year": 1838,
+        "circa": false,
+        "text": "julen 1838"
+      },
+      "description": "Enligt Topelius dagböcker kom julgranen i bruk i Nykarleby först julen 1838.",
+      "people": [
+        "Zachris Topelius"
       ],
       "places": []
     },
     {
-      "title": "Julkåseri på Röda Korsets soaré",
+      "title": "Stadens första filmvisning",
       "date": {
-        "year": 1956,
-        "month": 1,
-        "day": 8,
-        "circa": false
+        "year": 1908,
+        "circa": false,
+        "text": "1908"
       },
-      "description": "J. L. Birck höll ett jul- och hembygdskåseri på Röda Korsets soaré i Nykarleby rådhus.",
-      "people": [
-        "J. L. Birck"
-      ],
+      "description": "Två nykarlebysöner visade stadens första film i rådhuset med en apparat från Amerika, och simmarna for baklänges.",
+      "people": [],
       "places": [
-        "Nykarleby rådhus"
+        "Rådhuset"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Pojken Edgar pumpar luft till seminariets orgel för tio penni i timmen och drömmer om Fanny, lakritsbiten och blicken under dansövningen. Runt honom lever det gamla skolhuset upp med julfester, baler och julstjärnor.",
-    "reason": "En ung förälskelse och ett hus fullt av scener ger både hjärta och miljöer att rita.",
+    "pitch": "Edgar pumpar luft i seminariets orgel och drömmer om Fanny, som en gång gav honom en solkig lakritsbit. På julfesten ska han läsa upp inför alla mammor och pappor, och han vet att han kommer att bli blodröd. Runt väggarna står stadens pojkar och ser flickorna dansa.",
+    "reason": "En öm och rolig första förälskelse, full av bilder som orgelpumpen, lakritsen och de svängande flätorna.",
     "characters": [
       "Ragnar Eklund",
       "J. L. Birck"
     ],
     "places": [
-      "Nykarleby rådhus",
+      "Rådhuset",
       "Seminariet"
     ]
   },
@@ -304,6 +326,6 @@
   "images": [],
   "contentHash": "a9052f46877fcee390cefc4581d43b64a66fbc1b58df4b74d85ace2730328986",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

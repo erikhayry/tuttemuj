@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kapeat_kiskot.html",
-  "title": "Nykarlebys järnväg, av Anders Fors i Kapeat kiskot (på finska)",
-  "summary": "Anders Fors berättar på finska om Nykarlebys smalspåriga järnväg mellan Kovjoki station, staden och hamnen vid Andra sjön. Texten följer planerna från 1880-talet, bygget 1898–99, trafiken, försäljningen 1916 och museijärnvägen.",
+  "title": "Uudenkaarlepyyn rautatie av Anders Fors",
+  "summary": "I uppförsbackarna fick passagerarna ibland kliva av och skjuta på Nykarlebys smalspåriga tåg. Banan från Kovjoki via staden till hamnen vid Andra sjön öppnades för tillfällig trafik 1899, gick med förlust varje år och såldes 1916 till affärsmannen Aleko Lilius. Anders Fors berättar på finska.",
   "topics": [
     "järnväg",
-    "trafik",
-    "Nykarleby Jernväg",
-    "museijärnväg"
+    "smalspår",
+    "tåg",
+    "trafik"
   ],
   "people": [
     {
@@ -17,59 +17,56 @@
       ]
     },
     {
-      "name": "F. W. Sundwall",
-      "alternateNames": [
-        "F.W. Sundwall"
-      ],
-      "roles": [
-        "riksdagsman"
-      ]
-    },
-    {
       "name": "Ernst Saxén",
       "alternateNames": [],
       "roles": [
-        "baningenjör",
-        "trafikchef"
-      ]
+        "järnvägsingenjör"
+      ],
+      "description": "Planerade banan och var trafikchef under den tillfälliga trafiken."
+    },
+    {
+      "name": "F.W. Sundwall",
+      "alternateNames": [],
+      "roles": [
+        "lantdagsman"
+      ],
+      "description": "Föreslog en bibana till Nykarleby vid lantdagen 1885."
     },
     {
       "name": "A. Frenckell",
       "alternateNames": [],
       "roles": [
         "redaktör",
-        "riksdagsman"
+        "lantdagsman"
       ]
     },
     {
-      "name": "G. Hedström",
-      "alternateNames": [
-        "Gustav Hedström"
-      ],
+      "name": "K.F. Spolander",
+      "alternateNames": [],
       "roles": [
-        "lektor",
-        "direktör"
-      ]
+        "trafikchef",
+        "överlärare"
+      ],
+      "description": "Trafikchef och verkställande direktör för järnvägen till januari 1916."
     },
     {
-      "name": "J. W. Nessler",
-      "alternateNames": [
-        "J.W. Nessler"
-      ],
+      "name": "J.W. Nessler",
+      "alternateNames": [],
       "roles": [
         "kantor",
         "trafikchef"
-      ]
+      ],
+      "description": "Satt i byggnadskommittén och blev trafikchef 1916."
     },
     {
-      "name": "K. F. Spolander",
+      "name": "Gustav Hedström",
       "alternateNames": [
-        "Spolander"
+        "G. Hedström"
       ],
       "roles": [
-        "överlärare",
-        "trafikchef"
-      ]
+        "lektor"
+      ],
+      "description": "Ordförande i järnvägens styrelse 1916."
     },
     {
       "name": "Axel Kisor",
@@ -79,7 +76,7 @@
       ]
     },
     {
-      "name": "J. E. Koskimies",
+      "name": "J.E. Koskimies",
       "alternateNames": [],
       "roles": [
         "lektor"
@@ -92,17 +89,25 @@
       ],
       "roles": [
         "affärsman"
+      ],
+      "description": "Köpte järnvägen 1916."
+    },
+    {
+      "name": "J. L. Birck",
+      "alternateNames": [],
+      "roles": [
+        "lokeldare"
       ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby Jernväg",
+      "name": "Nykarleby järnväg",
       "kind": "other",
       "alternateNames": [
-        "Uudenkaarlepyyn rautatie",
-        "UR"
+        "Uudenkaarlepyyn rautatie"
       ],
+      "description": "Smalspårig bana på drygt tolv kilometer mellan Kovjoki, Nykarleby och Andra sjön.",
       "uses": [
         {
           "use": "järnväg",
@@ -125,6 +130,16 @@
       "alternateNames": [
         "Kovjoen asema"
       ],
+      "description": "Station ungefär nio kilometer från staden, där resande och gods bytte tåg. Museijärnväg sedan 1989.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        },
+        {
+          "use": "museijärnväg",
+          "startYear": 1989
+        }
+      ],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
@@ -135,14 +150,15 @@
       }
     },
     {
-      "name": "Nykarleby station",
+      "name": "Nykarleby järnvägsstation",
       "kind": "building",
       "alternateNames": [
         "Uudenkaarlepyyn asema"
       ],
+      "description": "Smalspårsbanans station i staden, med lokstall, vattentorn, smedja och magasin.",
       "uses": [
         {
-          "use": "station"
+          "use": "järnvägsstation"
         }
       ],
       "geo": {
@@ -155,16 +171,26 @@
       }
     },
     {
-      "name": "Andra sjön",
-      "kind": "other",
+      "name": "Storbron",
+      "kind": "landmark",
       "alternateNames": [
-        "Andra Sjön"
+        "Uudenkaarlepyyn joen silta"
       ],
-      "uses": [
-        {
-          "use": "hamn"
-        }
-      ],
+      "description": "Bron över älven, där spåret låg i ena kanten.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Här slutade banan vid hamnen.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -178,9 +204,9 @@
       "name": "Bangatan",
       "kind": "street",
       "alternateNames": [
-        "Ratakatu",
-        "Stationsgatan"
+        "Ratakatu"
       ],
+      "description": "Gata där spåret gick längs ena sidan.",
       "geo": {
         "lat": 63.5196402,
         "lng": 22.5392551,
@@ -189,170 +215,141 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Nykarleby älvbro",
-      "kind": "landmark",
-      "alternateNames": [
-        "Uudenkaarlepyyn joen silta"
-      ],
-      "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
-        "match": "name",
-        "gazetteerName": "storbron",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Museijärnvägen",
-      "kind": "other",
-      "alternateNames": [
-        "Nykarleby Museijärnväg",
-        "Uudenkaarlepyyn museorautatie"
-      ],
-      "uses": [
-        {
-          "use": "museijärnväg",
-          "startYear": 1989
-        }
-      ]
     }
   ],
   "events": [
     {
-      "title": "Förslag om sidobana väcks i lantdagen",
+      "title": "Staden vill ha en bibana",
       "date": {
         "year": 1885,
         "circa": false
       },
-      "description": "Stadens representant F. W. Sundwall föreslog vid lantdagen 1885 en sidobana från Kovjoki till Nykarleby.",
+      "description": "År 1885 föreslog F.W. Sundwall vid lantdagen en bibana från Kovjoki till Nykarleby, men fick nej.",
       "people": [
-        "F. W. Sundwall"
+        "F.W. Sundwall"
       ],
-      "places": []
-    },
-    {
-      "title": "Järnvägsbygget inleds",
-      "date": {
-        "year": 1898,
-        "circa": false
-      },
-      "description": "Bygget av den smalspåriga järnvägen från Kovjoki till Nykarleby och hamnen vid Andra sjön inleddes 1898.",
-      "people": [],
       "places": [
-        "Nykarleby Jernväg",
-        "Kovjoki station",
-        "Andra sjön"
+        "Nykarleby järnväg"
       ]
     },
     {
-      "title": "Tillfällig trafik öppnar",
+      "title": "Järnvägen öppnas för tillfällig trafik",
       "date": {
         "year": 1899,
         "month": 12,
         "day": 4,
         "circa": false
       },
-      "description": "Nykarleby järnväg öppnades för tillfällig trafik den 4 december 1899.",
-      "people": [],
+      "description": "Den 4 december 1899 började tåg tillfälligt gå på den smalspåriga banan mellan Kovjoki och Nykarleby.",
+      "people": [
+        "Ernst Saxén"
+      ],
       "places": [
-        "Nykarleby Jernväg"
+        "Nykarleby järnväg"
       ]
     },
     {
-      "title": "Reguljär trafik börjar",
+      "title": "Regelbunden trafik börjar",
       "date": {
         "year": 1903,
         "month": 1,
         "day": 1,
         "circa": false
       },
-      "description": "Den reguljära trafiken på Nykarleby järnväg började den 1 januari 1903 med K. F. Spolander som trafikchef.",
+      "description": "Den 1 januari 1903 började den regelbundna trafiken på Nykarleby järnväg.",
       "people": [
-        "K. F. Spolander"
+        "K.F. Spolander"
       ],
       "places": [
-        "Nykarleby Jernväg"
+        "Nykarleby järnväg"
       ]
     },
     {
-      "title": "Järnvägen säljs och rivs",
+      "title": "Järnvägen säljs",
       "date": {
         "year": 1916,
+        "month": 7,
+        "day": 28,
         "circa": false
       },
-      "description": "Staden sålde 1916 järnvägen till Aleko Lilius för 350 000 mark, och banan revs på 18 dagar.",
+      "description": "Den 28 juli 1916 beslöts att Nykarleby järnväg skulle säljas till Aleko Lilius för 350 000 mark, och banan revs på 18 dagar.",
       "people": [
         "Aleko Lilius"
       ],
       "places": [
-        "Nykarleby Jernväg"
+        "Nykarleby järnväg"
       ]
     },
     {
-      "title": "Bredspårig järnväg öppnas",
+      "title": "Bredspårig bana öppnas",
       "date": {
         "year": 1949,
         "month": 4,
         "day": 20,
         "circa": false
       },
-      "description": "Statsjärnvägarnas bredspåriga bana från Kovjoki till Nykarleby öppnades den 20 april 1949.",
+      "description": "Den 20 april 1949 öppnades statens bredspåriga järnväg mellan Kovjoki och Nykarleby.",
       "people": [],
       "places": [
         "Kovjoki station"
       ]
     },
     {
-      "title": "Persontrafiken läggs ned",
+      "title": "Persontrafiken upphör",
       "date": {
         "year": 1956,
         "month": 6,
         "day": 2,
         "circa": false
       },
-      "description": "Den olönsamma persontrafiken på banan till Nykarleby upphörde den 2 juni 1956.",
+      "description": "Den 2 juni 1956 upphörde persontrafiken på den bredspåriga banan till Nykarleby.",
       "people": [],
       "places": []
     },
     {
-      "title": "Banan rivs",
+      "title": "Godstrafiken upphör",
       "date": {
-        "year": 1983,
+        "year": 1982,
+        "month": 5,
+        "day": 6,
         "circa": false
       },
-      "description": "Efter att godstrafiken upphört 1982 revs banan till Nykarleby hösten 1983.",
+      "description": "Den 6 maj 1982 upphörde godstrafiken på järnvägen till Nykarleby, och spåret revs hösten 1983.",
       "people": [],
       "places": []
     },
     {
-      "title": "Museijärnvägen inleder",
+      "title": "Museijärnvägen börjar",
       "date": {
         "year": 1989,
         "circa": false
       },
-      "description": "Nykarleby museijärnväg började 1989 verka vid Kovjoki station med smalspårig ångtrafik.",
+      "description": "År 1989 började museijärnvägen sin verksamhet vid Kovjoki station.",
       "people": [],
       "places": [
-        "Museijärnvägen",
         "Kovjoki station"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Det lilla ångtåget orkar inte uppför backen, så passagerarna får stiga av och skjuta på, och i snöstormen vandrar konduktören till Kovjoki med postsäcken.",
-    "reason": "Komiska och konkreta vardagsscener från en liten järnväg.",
+    "pitch": "Ett litet tåg kämpar sig mellan Kovjoki och Nykarleby. Passagerarna kliver av och skjuter på i backarna, och när snön stoppar tåget vandrar konduktören vidare till fots med postsäcken medan lokmannen skottar.",
+    "reason": "Det envisa lilla tåget ger både humor och vinterdramatik.",
     "characters": [],
     "places": [
-      "Nykarleby Jernväg",
+      "Nykarleby järnväg",
       "Kovjoki station"
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Aleko Lilius",
+      "place": "Nykarleby järnväg",
+      "relation": "owned",
+      "startYear": 1916
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -363,19 +360,31 @@
     {
       "image": 2,
       "places": [
-        "Nykarleby station"
+        "Nykarleby järnvägsstation"
       ]
     },
     {
       "image": 3,
       "places": [
-        "Nykarleby älvbro"
+        "Storbron"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Storbron"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Storbron"
       ]
     },
     {
       "image": 6,
       "places": [
-        "Nykarleby älvbro"
+        "Storbron"
       ],
       "year": 1901
     },
@@ -386,9 +395,16 @@
       ]
     },
     {
+      "image": 8,
+      "places": [
+        "Nykarleby järnväg"
+      ],
+      "year": 1909
+    },
+    {
       "image": 9,
       "places": [
-        "Nykarleby station"
+        "Nykarleby järnvägsstation"
       ]
     },
     {
@@ -406,12 +422,12 @@
     {
       "image": 14,
       "places": [
-        "Nykarleby station"
+        "Nykarleby järnvägsstation"
       ]
     }
   ],
   "contentHash": "6eda8fa4b9b6642c18ab37a32bf435535e2538f4632bcaa0073675f1e956285f",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:43:05.509Z"
 }

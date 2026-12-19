@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/overgang.htm",
   "title": "Övergången till lägre elementarskola. Pedagogiens eftermäle",
-  "summary": "Nykarleby pedagogi blev 1842 en lägre elementarskola med Carl August Cajan som lärare. Vid inspektionen 1843 och årsexamen 1844 fick undervisningen hård kritik, då många elever ansågs håglösa och skolan saknade materiel.",
+  "summary": "Vid examen i juni 1844 fick 36 av 59 elever i Nykarleby höra att de var håglösa, inför föräldrar och stadsbor. Förhören varade från klockan nio på morgonen till sju på kvällen. Skolan hade 1842 bytt namn från pedagogi till lägre elementarskola.",
   "topics": [
-    "skolor",
-    "Lägre elementarskolan",
-    "skolreform",
+    "skola",
+    "pedagogi",
+    "elementarskola",
     "examen",
     "1840-talet"
   ],
@@ -18,37 +18,42 @@
       "roles": [
         "pedagog",
         "elementarlärare"
-      ]
+      ],
+      "description": "Lärare vid skolan; blev elementarlärare 1842."
     },
     {
       "name": "J. A. Nordgren",
       "alternateNames": [],
       "roles": [
         "pastorsadjunkt",
-        "lärare"
-      ]
+        "tf. pedagog"
+      ],
+      "description": "Vikarierade som lärare 1840–1842."
     },
     {
       "name": "Eric Gabriel Melartin",
       "alternateNames": [],
       "roles": [
         "ärkebiskop"
-      ]
+      ],
+      "description": "Inspekterade skolan den 2 mars 1843."
     },
     {
       "name": "Eric Elfgren",
       "alternateNames": [],
       "roles": [
         "lektor"
-      ]
+      ],
+      "description": "Följde med ärkebiskopen från gymnasiet i Åbo."
     },
     {
       "name": "C. Fr. Stenbäck",
       "alternateNames": [],
       "roles": [
         "kyrkoherde",
-        "skolinspektor"
-      ]
+        "tf. skolinspektor"
+      ],
+      "description": "Riktade hård kritik mot skolan vid examen 1844."
     },
     {
       "name": "A. Hammarin",
@@ -67,10 +72,11 @@
       ]
     },
     {
-      "name": "Erik Birck",
+      "name": "Stromberg",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "baron",
+        "postmästare"
       ]
     }
   ],
@@ -81,38 +87,42 @@
       "alternateNames": [
         "Nykarleby pedagogi"
       ],
+      "description": "Skola som 1842 bytte namn från pedagogi till lägre elementarskola.",
       "uses": [
         {
-          "use": "skola",
-          "startYear": 1842
+          "use": "skola"
         }
       ]
     }
   ],
   "events": [
     {
-      "title": "Första examen i den nya skolan",
+      "title": "Första examen i lägre elementarskolan",
       "date": {
         "year": 1842,
         "month": 6,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 juni 1842"
       },
-      "description": "Den första årsexamen i Nykarleby lägre elementarskola hölls sommaren 1842.",
-      "people": [],
+      "description": "Nykarlebys pedagogi hade blivit lägre elementarskola och höll sin första årsexamen under det nya namnet.",
+      "people": [
+        "J. A. Nordgren"
+      ],
       "places": [
         "Lägre elementarskolan"
       ]
     },
     {
-      "title": "Ärkebiskopen inspekterar",
+      "title": "Ärkebiskopen inspekterar skolan",
       "date": {
         "year": 1843,
         "month": 3,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "Den 2 mars 1843"
       },
-      "description": "Ärkebiskop Eric Gabriel Melartin inspekterade skolan i Nykarleby och var inte nöjd med elevernas framsteg.",
+      "description": "Ärkebiskop Eric Gabriel Melartin förhörde 40 elever i Nykarleby och var inte helt nöjd med deras kunskaper.",
       "people": [
         "Eric Gabriel Melartin",
         "Eric Elfgren"
@@ -122,17 +132,21 @@
       ]
     },
     {
-      "title": "Sträng årsexamen",
+      "title": "Hård kritik vid årsexamen",
       "date": {
         "year": 1844,
         "month": 6,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 juni 1844"
       },
-      "description": "Kyrkoherde C. Fr. Stenbäck riktade hård kritik mot kunskaperna vid skolans årsexamen i Nykarleby.",
+      "description": "Kyrkoherde C. Fr. Stenbäck kritiserade eleverna i Nykarleby vid en examen som varade i tio timmar med paus.",
       "people": [
         "C. Fr. Stenbäck",
-        "Carl August Cajan"
+        "Carl August Cajan",
+        "A. Hammarin",
+        "C. J. Berger",
+        "Stromberg"
       ],
       "places": [
         "Lägre elementarskolan"
@@ -152,6 +166,6 @@
   "images": [],
   "contentHash": "5ea2edb21d0a88a83ba864d83f0bcfb347b990c4e63411e50aae71862a9adc97",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:36:22.723Z"
 }

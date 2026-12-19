@@ -1,15 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/bjorkstm/musinkby/04semi.htm",
-  "title": "Musiken vid Nykarleby seminarium",
-  "summary": "Lektor Fredrik Vilhelm Illberg ledde musikundervisningen vid Nykarleby seminarium 1873–1897. Mats Björkstrand beskriver undervisningen, körerna, soaréerna för Topelius sommarstuga Majniemi och elevkonventet.",
+  "title": "Musiken vid Nykarleby seminarium – Musiken i Nykarleby stad 1858–1897",
+  "summary": "Seminaristerna i Nykarleby sjöng och spelade ihop pengar på 1890-talet för att köpa tillbaka Topelius bortflyttade sommarstuga Majniemi. 1897 stod den åter på Alörn. Kapitlet skildrar musiklektorn Illbergs undervisning, där sånger lärdes med siffror i stället för noter.",
   "topics": [
-    "musik",
     "seminariet",
+    "musikundervisning",
     "körsång",
     "soaréer",
-    "Majniemi"
+    "Topelius"
   ],
   "people": [
+    {
+      "name": "Mats Björkstrand",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
     {
       "name": "Fredrik Vilhelm Illberg",
       "alternateNames": [],
@@ -17,71 +24,32 @@
       "deathYear": 1904,
       "roles": [
         "lektor i sång och musik",
-        "kompositör",
+        "tonsättare",
         "folkmusiksamlare"
-      ]
+      ],
+      "description": "Lektor vid seminariet 1873–1897, född i Fredrikshamn."
     },
     {
       "name": "Uno Cygnaeus",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Utformade planen för folkskolan och seminariernas musikundervisning."
     },
     {
-      "name": "Fredrik Pacius",
-      "alternateNames": [],
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Z. Topelius"
+      ],
       "roles": [
-        "professor"
-      ]
-    },
-    {
-      "name": "Rudolf Lagi",
-      "alternateNames": [],
-      "roles": [
-        "direktor"
-      ]
+        "skald"
+      ],
+      "description": "Fick tillbaka sin sommarstuga Majniemi 1897."
     },
     {
       "name": "Emile Chevé",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Jørgen Malling",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "J L Runeberg",
-      "alternateNames": [],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "Z Topelius",
-      "alternateNames": [
-        "Zacharias Topelius"
-      ],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "A P Berggreen",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "J P Cronhamn",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Mats Björkstrand",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Fransman bakom den siffermetod för sång som Illberg använde."
     }
   ],
   "places": [
@@ -89,10 +57,10 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "description": "Festsalen användes för soaréer och fester.",
       "uses": [
         {
-          "use": "seminarium",
-          "startYear": 1873
+          "use": "seminarium"
         }
       ],
       "geo": {
@@ -111,7 +79,12 @@
         "Majniemi-stugan",
         "Majniemi-udden"
       ],
-      "description": "Topelius gamla sommarstuga på Alörn.",
+      "description": "Topelius sommarstuga på Alörn, såld och bortflyttad 1877 och återuppförd 1897.",
+      "uses": [
+        {
+          "use": "sommarstuga"
+        }
+      ],
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -125,7 +98,7 @@
       "name": "Alörn",
       "kind": "island",
       "alternateNames": [],
-      "description": "Ö i Nykarleby skärgård.",
+      "description": "Ö i Nykarleby skärgård där Majniemi stod.",
       "geo": {
         "lat": 63.5748625,
         "lng": 22.4329816,
@@ -136,14 +109,10 @@
       }
     },
     {
-      "name": "Seminariets övningsskola",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Övningsskolans elever sjöng här vid vissa adventsgudstjänster.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -152,114 +121,36 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Jakobstad",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "other",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Illberg utnämns till lektor",
+      "title": "Majniemi säljs och flyttas",
       "date": {
-        "year": 1873,
-        "month": 1,
-        "day": 9,
-        "circa": false
+        "year": 1877,
+        "circa": false,
+        "text": "1877"
       },
-      "description": "Fredrik Vilhelm Illberg utnämndes den 9 januari 1873 till lektor i sång, musik och kalligrafi vid Nykarleby seminarium.",
+      "description": "Topelius gamla sommarstuga Majniemi på Alörn såldes och flyttades bort.",
       "people": [
-        "Fredrik Vilhelm Illberg"
+        "Zacharias Topelius"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Majniemi",
+        "Alörn"
       ]
     },
     {
       "title": "Elevkonventet bildas",
       "date": {
         "year": 1884,
-        "circa": false
+        "circa": false,
+        "text": "1884"
       },
-      "description": "Seminaristerna vid Nykarleby seminarium bildade på eget initiativ ett elevkonvent 1884.",
+      "description": "Seminaristerna i Nykarleby bildade ett eget elevkonvent med föredrag, sång och musik.",
       "people": [],
       "places": [
         "Nykarleby seminarium"
-      ]
-    },
-    {
-      "title": "Sommarstugan flyttas bort",
-      "date": {
-        "year": 1877,
-        "circa": false
-      },
-      "description": "Topelius gamla sommarstuga på Alörn i Nykarleby skärgård såldes och flyttades bort 1877.",
-      "people": [
-        "Z Topelius"
-      ],
-      "places": [
-        "Majniemi",
-        "Alörn"
-      ]
-    },
-    {
-      "title": "Första Majniemi-soarén",
-      "date": {
-        "year": 1895,
-        "month": 9,
-        "day": 6,
-        "circa": false
-      },
-      "description": "Seminaristerna i Nykarleby höll den 6 september 1895 den första soarén för att köpa och återuppföra Topelius sommarstuga Majniemi.",
-      "people": [],
-      "places": [
-        "Nykarleby seminarium",
-        "Majniemi"
-      ]
-    },
-    {
-      "title": "Soaré i Jakobstad",
-      "date": {
-        "year": 1896,
-        "month": 12,
-        "day": 17,
-        "circa": false
-      },
-      "description": "Nykarlebyseminaristerna gav en Majniemi-soaré i rådhuset i Jakobstad den 17 december 1896.",
-      "people": [],
-      "places": [
-        "Jakobstad"
-      ]
-    },
-    {
-      "title": "Majniemi-stugan överlämnas",
-      "date": {
-        "year": 1897,
-        "month": 7,
-        "day": 15,
-        "circa": false
-      },
-      "description": "Majniemi-stugan återuppfördes på sin gamla plats på Alörn och överlämnades till Zacharias Topelius den 15 juli 1897.",
-      "people": [
-        "Z Topelius"
-      ],
-      "places": [
-        "Majniemi",
-        "Alörn"
       ]
     },
     {
@@ -268,16 +159,63 @@
         "year": 1891,
         "month": 1,
         "day": 26,
-        "circa": false
+        "circa": false,
+        "text": "Den 26 januari 1891"
       },
-      "description": "Seminariet gav den 26 januari 1891 en soaré för dem som drabbats av tre eldsvådor i Nykarleby.",
+      "description": "Seminariet gav en välbesökt soaré till förmån för de drabbade efter tre bränder i Nykarleby.",
       "people": [],
       "places": [
         "Nykarleby seminarium"
       ]
+    },
+    {
+      "title": "Första Majniemi-soarén",
+      "date": {
+        "year": 1895,
+        "month": 9,
+        "day": 6,
+        "circa": false,
+        "text": "den 6 september 1895"
+      },
+      "description": "Seminaristerna i Nykarleby höll en utsåld soaré för att köpa tillbaka Topelius sommarstuga.",
+      "people": [],
+      "places": [
+        "Nykarleby seminarium",
+        "Majniemi"
+      ]
+    },
+    {
+      "title": "Majniemi överlämnas till Topelius",
+      "date": {
+        "year": 1897,
+        "month": 7,
+        "day": 15,
+        "circa": false,
+        "text": "den 15 juli 1897"
+      },
+      "description": "Den återuppförda stugan Majniemi på Alörn överlämnades till Zacharias Topelius.",
+      "people": [
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Majniemi",
+        "Alörn"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "På en utfärd till Alörn letar seminaristerna upp udden där Topelius stuga en gång stod. De bestämmer sig för att hämta hem den, och efter fem soaréer och ett lotteri får den gamle skalden sin sommarstuga tillbaka.",
+    "reason": "Ungdomar på jakt efter en försvunnen stuga, med ett lyckligt slut.",
+    "characters": [
+      "Zacharias Topelius"
+    ],
+    "places": [
+      "Majniemi",
+      "Alörn",
+      "Nykarleby seminarium"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
@@ -286,11 +224,16 @@
       "relation": "worked",
       "startYear": 1873,
       "endYear": 1897
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "8a5dbde86d5a618829185007c03ff5a72a1adfdc3fa1b50c9b5a392b619e3369",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

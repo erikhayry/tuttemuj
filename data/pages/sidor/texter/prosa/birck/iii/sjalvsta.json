@@ -1,32 +1,25 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/sjalvsta.htm",
   "title": "Finland självständigt",
-  "summary": "I januari 1918 nådde beskedet om erkänd självständighet Nykarleby, och den ryska texten försvann från gatskyltarna. Delar av gränsbevakningen lämnade rådhuset, och militärhästar såldes på torget.",
+  "summary": "I januari 1918 försvann den ryska texten från nästan alla gatuskyltar i Nykarleby, utan att någon sade sig veta hur. Samma månad lämnade en del av de ryska gränsvakterna rådhuset. Några av arméns hästar såldes på torget innan de gav sig av.",
   "topics": [
+    "1918",
     "självständighet",
-    "gatskyltar",
-    "ryska garnisonen",
-    "1918"
+    "ryska militären",
+    "gatuskyltar"
   ],
   "people": [
     {
       "name": "Carl Fredrik Öhrling",
       "alternateNames": [],
-      "roles": [
-        "skyltmålare"
-      ]
+      "roles": [],
+      "description": "Målade stadens gatuskyltar."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Äger två gamla gatuskyltar som suttit på hans barndomshem."
     }
   ],
   "places": [
@@ -34,9 +27,10 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Ryska gränsvakter var förlagda här till mitten av januari 1918.",
       "uses": [
         {
-          "use": "militärförläggning",
+          "use": "kasern",
           "endYear": 1918
         }
       ],
@@ -53,6 +47,7 @@
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Ryska militärhästar såldes här den 26 januari 1918.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -63,40 +58,26 @@
       }
     },
     {
-      "name": "Nykarleby hamn",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Norra Torggatan",
-      "kind": "street",
-      "alternateNames": [
-        "Bankgatan"
-      ],
-      "geo": {
-        "lat": 63.52270006915547,
-        "lng": 22.530149332227236,
-        "match": "name",
-        "gazetteerName": "norra torggatan",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Bankgatan 4",
       "kind": "building",
-      "alternateNames": [],
-      "address": "vid korsningen med Kyrkogatan"
+      "alternateNames": [
+        "Tomt nr 42"
+      ],
+      "address": "Norra Torggatan, korsningen med Kyrkogatan",
+      "description": "Lars Pensars barndomshem, där två gamla gatuskyltar suttit."
     },
     {
-      "name": "Kyrkogatan",
+      "name": "Bankgatan",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Norra Torggatan"
+      ],
+      "description": "Gata vars skylt fick den ryska texten övertjärad.",
       "geo": {
-        "lat": 63.52292689999999,
-        "lng": 22.5276398,
+        "lat": 63.5222074,
+        "lng": 22.5351597,
         "match": "name",
-        "gazetteerName": "kyrkogatan",
+        "gazetteerName": "bankgatan",
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
@@ -104,37 +85,55 @@
   ],
   "events": [
     {
-      "title": "Självständigheten erkänns",
+      "title": "Trespråkiga gatuskyltar sätts upp",
       "date": {
-        "year": 1918,
-        "month": 1,
-        "day": 11,
-        "circa": false
+        "year": 1912,
+        "circa": false,
+        "text": "nr 49/1912"
       },
-      "description": "Österbottniska Posten publicerade nyheten att Finlands självständighet erkänts från rysk sida.",
-      "people": [],
+      "description": "Gårdarna i gathörnen i Nykarleby fick nya gatuskyltar på tre språk.",
+      "people": [
+        "Carl Fredrik Öhrling"
+      ],
       "places": []
     },
     {
-      "title": "Gränsbevakare lämnar rådhuset",
+      "title": "Den ryska texten försvinner",
       "date": {
         "year": 1918,
         "month": 1,
-        "circa": false
+        "circa": false,
+        "text": "i början av jan."
       },
-      "description": "Den del av den ryska gränsbevakningen som varit förlagd i rådhuset lämnade Nykarleby i mitten av januari.",
+      "description": "Den ryska texten försvann från nästan alla gatuskyltar i Nykarleby efter självständigheten.",
+      "people": [],
+      "places": [
+        "Bankgatan"
+      ]
+    },
+    {
+      "title": "Gränsvakter lämnar staden",
+      "date": {
+        "year": 1918,
+        "month": 1,
+        "day": 13,
+        "circa": true,
+        "text": "Omkring den 13—14 jan."
+      },
+      "description": "De ryska gränsvakter som bott i rådhuset lämnade Nykarleby; ett femtiotal man blev kvar.",
       "people": [],
       "places": [
         "Rådhuset"
       ]
     },
     {
-      "title": "Militärhästar säljs",
+      "title": "Militärhästar säljs på torget",
       "date": {
         "year": 1918,
         "month": 1,
         "day": 26,
-        "circa": false
+        "circa": false,
+        "text": "den 26 jan."
       },
       "description": "En del av den ryska militärens hästar såldes på torget i Nykarleby.",
       "people": [],
@@ -143,7 +142,17 @@
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En januarimorgon 1918 är den ryska texten borta från gatuskyltarna, övertjärad i nästan varje hörn. Ingen gårdsägare vet något och ingen på rådhuset heller. Kort därpå leder soldaterna sina magra hästar ur staden.",
+    "reason": "En tyst protest med humor, där hela staden låtsas oskyldig.",
+    "characters": [],
+    "places": [
+      "Bankgatan",
+      "Torget",
+      "Rådhuset"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
@@ -156,18 +165,20 @@
     {
       "image": 1,
       "places": [
-        "Norra Torggatan"
+        "Bankgatan 4",
+        "Bankgatan"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Norra Torggatan"
+        "Bankgatan 4",
+        "Bankgatan"
       ]
     }
   ],
   "contentHash": "dd63c777bf0d407be101cc2781803e01085c989ee4b9a1ee69c3a377ee1d4f12",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:36:22.723Z"
 }

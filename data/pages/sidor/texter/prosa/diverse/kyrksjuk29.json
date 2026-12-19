@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kyrksjuk29.html",
-  "title": "Brev från Österbotten 1929: stora bron, Ragnörn, kyrkbranden och tuberkulossjukhuset",
-  "summary": "Ett tidningsbrev från Nykarleby 1929 om stadens aktuella frågor: den skraltiga stora bron, rensningen av Ragnörns fors, försäkringstvisten efter kyrkbranden och striden om var tuberkulossjukhuset skulle byggas.",
+  "title": "Brev från Österbotten 1929",
+  "summary": "Vem skulle betala för stora bron i Nykarleby, staten eller staden? Frågan var het sommaren 1929, när bussar och bilar slet på den gamla bron. I samma brev berättas om kyrkan som nyss skadats av eld, om försäkringsbråket efteråt och om drömmen om en båtled genom Ragnörns fors.",
   "topics": [
-    "lokalpolitik",
-    "broar",
-    "kyrkbrand",
-    "sjukvård",
-    "1920-talet"
+    "bro",
+    "trafik",
+    "kyrkbranden",
+    "tuberkulossjukhus",
+    "val"
   ],
   "people": [
     {
@@ -16,8 +16,9 @@
         "K. T. O."
       ],
       "roles": [
-        "skribent"
-      ]
+        "brevskribent"
+      ],
+      "description": "Skrev brevet från Nykarleby till Västra Nyland."
     }
   ],
   "places": [
@@ -25,6 +26,7 @@
       "name": "Stora bron",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Sliten landsvägsbro över älven mellan Vasa och Jakobstad.",
       "uses": [
         {
           "use": "bro"
@@ -45,6 +47,7 @@
       "alternateNames": [
         "Ragnörn"
       ],
+      "description": "Staden ville rensa forsen för att få båtled till havet.",
       "geo": {
         "lat": 63.51797704112232,
         "lng": 22.52131347383679,
@@ -60,6 +63,12 @@
       "alternateNames": [
         "Nålörn"
       ],
+      "description": "Hit måste man fara för att komma till sin båt.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ],
       "geo": {
         "lat": 63.55428336823829,
         "lng": 22.522567420169104,
@@ -71,9 +80,9 @@
     },
     {
       "name": "Andra sjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
-      "description": "Hamn.",
+      "description": "Här fanns stadens hamn.",
       "uses": [
         {
           "use": "hamn"
@@ -92,6 +101,12 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Skadades av eld vintern innan och var redan återställd.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -105,6 +120,7 @@
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Förlorade omröstningen om tuberkulossjukhuset.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -115,13 +131,47 @@
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Kyrkan skadas av eld",
+      "date": {
+        "year": 1929,
+        "circa": false,
+        "text": "senaste vinter"
+      },
+      "description": "En eldsvåda skadade Nykarleby kyrka kort efter en grundlig reparation. Ett försäkringsbolag vägrade sedan betala sin del.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Brevet från Nykarleby",
+      "date": {
+        "year": 1929,
+        "month": 6,
+        "day": 12,
+        "circa": false,
+        "text": "den 12 juni 1929"
+      },
+      "description": "K. T. Oljemark skrev om stadens stora frågor: bron, båtleden, kyrkan och tuberkulossjukhuset.",
+      "people": [
+        "K. T. Oljemark"
+      ],
+      "places": [
+        "Stora bron",
+        "Ragnörns fors",
+        "Nykarleby kyrka",
+        "Kovjoki"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "f4eafd7dc1e9c8d1cc9e6955aaf5ba3f3eb2e948de1ca32f8ff3eee0e7364a1b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

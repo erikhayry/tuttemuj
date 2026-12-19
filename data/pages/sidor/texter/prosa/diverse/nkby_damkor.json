@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkby_damkor.html",
-  "title": "Nykarleby Damkör, av Paula Bonäs",
-  "summary": "Paula Bonäs berättar om Nykarleby Damkör, som startade 1985 under Carita Björkstrand. Kören har gett julkonserter, rest på sångfester och sjungit in våren vid Florastatyn på Floradagen.",
+  "title": "Nykarleby Damkör",
+  "summary": "Nykarleby Damkör började i mars 1985 med 44 sångare och uppträdde redan en månad senare. Som mest var de över 80 och fick inte plats i en buss. Varje Floradag den 13 maj kransar de statyn i Floraparken, sjunger in våren och cyklar i väg på knytkalas.",
   "topics": [
     "körsång",
-    "föreningsliv",
     "musik",
-    "floradagen"
+    "föreningsliv",
+    "Floradagen"
   ],
   "people": [
     {
@@ -15,73 +15,91 @@
       "roles": [
         "sekreterare",
         "författare"
-      ]
+      ],
+      "description": "Skrev om kören 1998."
     },
     {
       "name": "Carita Björkstrand",
       "alternateNames": [],
       "roles": [
         "dirigent"
-      ]
+      ],
+      "description": "Startade kören och ledde den till 1992."
     },
     {
       "name": "Lise-Lott Söderman",
       "alternateNames": [],
       "roles": [
         "dirigent"
-      ]
+      ],
+      "description": "Ledde kören 1991–1992."
     },
     {
       "name": "Siv Ågren",
       "alternateNames": [],
       "roles": [
         "dirigent"
-      ]
+      ],
+      "description": "Tog över hösten 1992."
     },
     {
       "name": "Ann-Sofie Östman",
       "alternateNames": [],
       "roles": [
         "dirigent"
-      ]
+      ],
+      "description": "Dirigent från hösten 1995, senare vicedirigent."
     },
     {
       "name": "Anna-Leena Eklund",
       "alternateNames": [],
       "roles": [
         "dirigent"
-      ]
+      ],
+      "description": "Dirigent från 2007."
     },
     {
       "name": "Joel Rundt",
       "alternateNames": [],
       "roles": [
         "diktare"
-      ]
+      ],
+      "description": "Skrev dikterna i Nykarlebysviten."
     },
     {
       "name": "Kaj-Erik Gustafsson",
       "alternateNames": [],
       "roles": [
         "tonsättare"
-      ]
+      ],
+      "description": "Tonsatte Nykarlebysviten."
     },
     {
       "name": "Elise Udd",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "sångpedagog"
+      ],
+      "description": "Undervisade i tonbildning."
     },
     {
       "name": "Carl-Johan Eriksson",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Lämnade texten till webbplatsen."
     }
   ],
   "places": [
     {
       "name": "Floraparken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Här sjunger kören in våren den 13 maj.",
+      "uses": [
+        {
+          "use": "park"
+        }
+      ],
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -95,6 +113,12 @@
       "name": "Florastatyn",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Kläs med en blomsterkrans på Floradagen.",
+      "uses": [
+        {
+          "use": "staty"
+        }
+      ],
       "geo": {
         "lat": 63.52429398331142,
         "lng": 22.527773957724808,
@@ -108,6 +132,15 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här hölls den första julkonserten på hemmaplan.",
+      "uses": [
+        {
+          "use": "kyrka"
+        },
+        {
+          "use": "konsertlokal"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -120,10 +153,16 @@
     {
       "name": "Normens skola",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Normen"
+      ],
+      "description": "Här sjöng kören med gäster från Umeå 1991.",
       "uses": [
         {
           "use": "skola"
+        },
+        {
+          "use": "konsertlokal"
         }
       ],
       "geo": {
@@ -134,32 +173,63 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Munsala kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här hålls en årlig adventskonsert.",
+      "uses": [
+        {
+          "use": "kyrka"
+        },
+        {
+          "use": "konsertlokal"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Nykarleby Damkör startar",
+      "title": "Kören börjar",
       "date": {
         "year": 1985,
         "month": 3,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 mars 1985"
       },
-      "description": "Nykarleby Damkör inledde sin verksamhet den 14 mars 1985 inom Nykarleby arbetarinstitut, med Carita Björkstrand som dirigent.",
+      "description": "Nykarleby Damkör startade med 44 sångare under Carita Björkstrand.",
       "people": [
         "Carita Björkstrand"
       ],
       "places": []
     },
     {
-      "title": "Nykarlebysviten uruppförs",
+      "title": "Första julkonserten",
+      "date": {
+        "year": 1986,
+        "month": 12,
+        "day": 14,
+        "circa": false,
+        "text": "den 14 december 1986"
+      },
+      "description": "Nykarleby Damkör sjöng julkonsert med kammarkören i Nykarleby kyrka.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Nykarlebysviten",
       "date": {
         "year": 1987,
         "month": 6,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 juni"
       },
-      "description": "Den 3 juni 1987 uruppfördes Nykarlebysviten, Joel Rundts dikter tonsatta av Kaj-Erik Gustafsson, i Nykarleby och damkören invigde sin fana.",
+      "description": "Nykarleby Damkör framförde Nykarlebysviten för första gången och invigde sin fana.",
       "people": [
         "Joel Rundt",
         "Kaj-Erik Gustafsson"
@@ -167,14 +237,13 @@
       "places": []
     },
     {
-      "title": "Första vårsången i Floraparken",
+      "title": "Florafirandet börjar",
       "date": {
         "year": 1988,
-        "month": 5,
-        "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "Sedan 1988"
       },
-      "description": "Sedan Floradagen den 13 maj 1988 har Nykarleby Damkör samlats i Floraparken för att smycka Florastatyn och sjunga in våren.",
+      "description": "Damkören började samlas i Floraparken i Nykarleby den 13 maj för att sjunga in våren.",
       "people": [],
       "places": [
         "Floraparken",
@@ -182,37 +251,47 @@
       ]
     },
     {
-      "title": "Körbesök från Umeå",
+      "title": "Besök från Umeå",
       "date": {
         "year": 1991,
         "month": 11,
         "day": 10,
-        "circa": false
+        "circa": false,
+        "text": "Den 10 november 1991"
       },
-      "description": "Den 10 november 1991 sjöng Nykarleby Damkör tillsammans med Ceciliakören från Umeå i Normens skola.",
+      "description": "Ceciliakören från Umeå gästade Nykarleby Damkör och de sjöng ihop i Normens skola.",
       "people": [],
       "places": [
         "Normens skola"
       ]
     },
     {
-      "title": "Körens tioårsjubileum",
+      "title": "Tioårsjubileum",
       "date": {
         "year": 1995,
         "month": 4,
-        "circa": false
+        "circa": false,
+        "text": "I april 1995"
       },
-      "description": "I april 1995 firade Nykarleby Damkör sitt tioårsjubileum med nya kördräkter.",
-      "people": [],
+      "description": "Nykarleby Damkör firade tio år med konsert och nya kördräkter.",
+      "people": [
+        "Siv Ågren"
+      ],
       "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [],
-  "images": [],
+  "images": [
+    {
+      "image": 2,
+      "places": [],
+      "year": 1995
+    }
+  ],
   "contentHash": "aef0a01fdd683aaa97efb5fa610d55ae32e19625f4997483fe33d364c09d71d6",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

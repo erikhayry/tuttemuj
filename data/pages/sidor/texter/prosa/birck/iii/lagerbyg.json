@@ -1,49 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/lagerbyg.htm",
   "title": "Andrasjöbryggan",
-  "summary": "Fotografier av Andrasjöbryggan och lagerbyggnaden från 1881, dit järnvägen gick fram. Allt är numera rivet.",
+  "summary": "Lagerbyggnaden vid Andrasjöbryggan byggdes 1881, och järnvägen gick ända fram till den. Fotografierna visar bryggan vid sekelskiftet och på 1920-talet, med en pir av fältsten. Allt är i dag rivet.",
   "topics": [
-    "Andrasjön",
+    "hamn",
     "brygga",
-    "magasin",
-    "hamnen"
+    "järnväg"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "uppgiftslämnare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Andrasjöbryggan",
       "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Lagerbyggnaden vid Andra sjön",
-      "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Andra sjön"
+      ],
+      "description": "Brygga med lagerbyggnad från 1881, dit järnvägen gick. Allt är rivet.",
       "uses": [
         {
-          "use": "magasin"
+          "use": "brygga"
+        },
+        {
+          "use": "lager",
+          "startYear": 1881
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Långören",
       "kind": "island",
       "alternateNames": [],
+      "description": "Syns i bakgrunden.",
       "geo": {
         "lat": 63.5372586,
         "lng": 22.4354097,
@@ -59,12 +60,12 @@
       "title": "Lagerbyggnaden uppförs",
       "date": {
         "year": 1881,
-        "circa": false
+        "circa": false,
+        "text": "1881"
       },
-      "description": "Lagerbyggnaden vid Andrasjöbryggan uppfördes.",
+      "description": "En lagerbyggnad byggdes vid Andrasjöbryggan i Nykarleby.",
       "people": [],
       "places": [
-        "Lagerbyggnaden vid Andra sjön",
         "Andrasjöbryggan"
       ]
     }
@@ -77,20 +78,18 @@
       "image": 1,
       "places": [
         "Andrasjöbryggan",
-        "Lagerbyggnaden vid Andra sjön",
         "Långören"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Andrasjöbryggan",
-        "Lagerbyggnaden vid Andra sjön"
+        "Andrasjöbryggan"
       ]
     }
   ],
   "contentHash": "7f0755a5ddd172633586626eb7d65a5c8e8f2e8bbe4f27ed6b4e312dafc54203",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

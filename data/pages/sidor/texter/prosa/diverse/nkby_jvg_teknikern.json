@@ -1,22 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkby_jvg_teknikern.html",
-  "title": "Nykarlebyanknutet i tidskriften Teknikern 1894–1904",
-  "summary": "Utdrag ur Teknikern 1894–1904: planen på en smalspårig järnväg Kovjoki–Nykarleby och dess lok, en dödsruna över maskindirektör Carl Petter Engström och stadens elektriska gatubelysning 1903.",
+  "title": "Nykarlebyanknutet i Teknikern",
+  "summary": "Järnvägen från Kovjoki till Nykarleby planerades 1894 med bara 60 centimeter mellan rälerna och skulle delvis gå längs landsvägen. Tidskriften Teknikern följde bygget och beskrev loket från Philadelphia. Här finns också maskindirektören C. P. Engström, född i staden, och de första elektriska gatlamporna 1903.",
   "topics": [
     "järnväg",
+    "teknik",
     "elektricitet",
     "gatubelysning",
-    "teknik",
-    "dödsruna"
+    "lokomotiv"
   ],
   "people": [
-    {
-      "name": "Th. Tallqvist",
-      "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
-    },
     {
       "name": "Carl Petter Engström",
       "alternateNames": [],
@@ -25,35 +18,42 @@
       "roles": [
         "maskindirektör",
         "ingenjör"
-      ]
+      ],
+      "description": "Född i Nykarleby, ledde bland annat järnvägsverkstaden i Helsingfors."
+    },
+    {
+      "name": "Pehr Engström",
+      "alternateNames": [
+        "Pehr E."
+      ],
+      "roles": [],
+      "description": "Far till Carl Petter Engström."
+    },
+    {
+      "name": "Th. Tallqvist",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev om järnvägsplanen 1894."
     },
     {
       "name": "A. R. Frenckell",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "riksdagsman"
+      ],
+      "description": "Bad lantdagen om pengar till banan."
     }
   ],
   "places": [
     {
-      "name": "Kovjoki station",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5240598,
-        "lng": 22.6970429,
-        "match": "name",
-        "gazetteerName": "kovjoki station",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Nykarleby järnväg",
       "kind": "other",
       "alternateNames": [
-        "Kovjoki—Nykarleby banan",
-        "Nykarleby banan"
+        "Kovjoki—Nykarleby banan"
       ],
+      "description": "Smalspårig bana från Kovjoki till staden och hamnen.",
       "uses": [
         {
           "use": "järnväg"
@@ -67,6 +67,37 @@
         "gazetteerKind": "other",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kovjoki station",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Banan skulle börja här vid Uleåborgsbanan.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5240598,
+        "lng": 22.6970429,
+        "match": "name",
+        "gazetteerName": "kovjoki station",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby elverk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Drevs med vattenkraft och gav ljus till 40 gatlampor.",
+      "uses": [
+        {
+          "use": "elverk",
+          "startYear": 1903
+        }
+      ]
     }
   ],
   "events": [
@@ -76,48 +107,76 @@
         "year": 1821,
         "month": 12,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "den 7 december 1821"
       },
-      "description": "Carl Petter Engström, senare maskindirektör vid statsjärnvägarna, föddes i Nykarleby den 7 december 1821.",
+      "description": "Carl Petter Engström, senare maskindirektör vid statsjärnvägarna, föddes i Nykarleby.",
       "people": [
         "Carl Petter Engström"
       ],
       "places": []
     },
     {
-      "title": "Kostnadsförslag för banan",
+      "title": "Järnvägsplanen läggs fram",
       "date": {
         "year": 1894,
-        "circa": false
+        "month": 1,
+        "day": 15,
+        "circa": false,
+        "text": "15.01.1894"
       },
-      "description": "År 1894 presenterades ett förslag till en 13,4 km lång smalspårig järnväg från Kovjoki station till Nykarleby stad.",
+      "description": "Tidskriften Teknikern trycker ett kostnadsförslag för en smalspårig järnväg mellan Kovjoki och Nykarleby.",
       "people": [
         "Th. Tallqvist"
       ],
       "places": [
-        "Kovjoki station",
+        "Nykarleby järnväg",
+        "Kovjoki station"
+      ]
+    },
+    {
+      "title": "Slipers huggs",
+      "date": {
+        "year": 1898,
+        "month": 2,
+        "circa": false,
+        "text": "februari 1898"
+      },
+      "description": "Arbetet med att hugga slipers till Nykarleby järnväg började.",
+      "people": [],
+      "places": [
         "Nykarleby järnväg"
       ]
     },
     {
-      "title": "Nykarleby får elektrisk gatubelysning",
+      "title": "Elektriskt ljus på gatorna",
       "date": {
         "year": 1903,
         "month": 12,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "den 24 december"
       },
-      "description": "Från julafton 1903 var Nykarlebys nya vattenkraftsdrivna stadsbelysning med 40 Nernstlampor i full verksamhet.",
+      "description": "Nykarleby fick en ny stadsbelysning med 40 elektriska gatlampor som drevs med vattenkraft.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby elverk"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [],
-  "images": [],
+  "images": [
+    {
+      "image": 4,
+      "places": [
+        "Nykarleby järnväg"
+      ]
+    }
+  ],
   "contentHash": "8078dd51ffdbaa03b37be20ab3996d8832c1041914e17dd3f37012cdec4ff243",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

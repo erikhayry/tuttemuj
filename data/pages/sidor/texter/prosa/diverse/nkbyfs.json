@@ -1,34 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbyfs.htm",
   "title": "Nykarleby i Finlands städer",
-  "summary": "En stadsbeskrivning av Nykarleby ur verket Finlands städer från 1947. Den skildrar den lilla parklika staden, dess grundande på 1620-talet, krigen, stadsbranden 1858 och återuppbyggnaden.",
+  "summary": "Tre gånger fick nykarlebyborna bygga upp sin stad: efter stora nordiska kriget, efter 1808–09 års krig och efter branden 1858. Boken från 1947 berättar hur folk flydde till Sverige och hur någon ville flytta hela staden till Oravais. Bilden visar en buss på torbron.",
   "topics": [
     "stadsbeskrivning",
-    "historia",
-    "stadsbranden 1858",
-    "stora nordiska kriget",
-    "1808–09 års krig"
+    "krig",
+    "branden 1858",
+    "återuppbyggnad"
   ],
   "people": [
     {
       "name": "Gustav II Adolf",
       "alternateNames": [],
       "roles": [
-        "kung",
-        "stadens grundare"
-      ]
+        "kung"
+      ],
+      "description": "Grundade staden."
     },
     {
       "name": "R. Winter",
       "alternateNames": [],
       "roles": [
         "redaktör"
-      ]
+      ],
+      "description": "Redigerade boken 1947."
     },
     {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Digitaliserade texten."
     }
   ],
   "places": [
@@ -36,17 +37,24 @@
       "name": "Torbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bron där en buss syns på fotografiet."
+      "description": "En buss är fotograferad på bron.",
+      "uses": [
+        {
+          "use": "bro"
+        }
+      ]
     },
     {
-      "name": "Trivialskolan",
+      "name": "Nykarleby trivialskola",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Skola som grundades i Nykarleby och senare flyttades till Vasa.",
+      "alternateNames": [
+        "Trivialskolan"
+      ],
+      "description": "Invigdes 1641 och flyttades till Vasa 1684.",
       "uses": [
         {
           "use": "skola",
-          "startYear": 1640,
+          "startYear": 1641,
           "endYear": 1684
         }
       ],
@@ -62,12 +70,13 @@
   ],
   "events": [
     {
-      "title": "Stadsrättigheter",
+      "title": "Staden får rättigheter",
       "date": {
         "year": 1620,
-        "circa": false
+        "circa": false,
+        "text": "1620"
       },
-      "description": "Nykarleby fick sina stadsrättigheter 1620 av Gustav II Adolfs regering.",
+      "description": "Nykarleby fick stadsrättigheter av Gustav II Adolf.",
       "people": [
         "Gustav II Adolf"
       ],
@@ -77,22 +86,24 @@
       "title": "Grevskapet Carleborg",
       "date": {
         "year": 1653,
-        "circa": false
+        "circa": false,
+        "text": "1653"
       },
-      "description": "År 1653 gjordes området kring Nykarleby till grevskapet Carleborg för att stimulera näringarna.",
+      "description": "Området kring Nykarleby blev ett grevskap för att staden skulle växa.",
       "people": [],
       "places": []
     },
     {
-      "title": "Trivialskolan flyttas",
+      "title": "Trivialskolan flyttar",
       "date": {
         "year": 1684,
-        "circa": false
+        "circa": false,
+        "text": "1684"
       },
-      "description": "Trivialskolan, som grundades 1640, flyttades från Nykarleby till Vasa 1684.",
+      "description": "Trivialskolan i Nykarleby flyttades till Vasa.",
       "people": [],
       "places": [
-        "Trivialskolan"
+        "Nykarleby trivialskola"
       ]
     },
     {
@@ -100,31 +111,33 @@
       "date": {
         "year": 1710,
         "endYear": 1721,
-        "circa": false
+        "circa": false,
+        "text": "1710"
       },
-      "description": "Efter slaget vid Napue 1710 flydde många Nykarlebybor till Sverige och stannade till freden 1721.",
+      "description": "De flesta i Nykarleby flydde till Sverige undan ryssarna och stannade till 1721.",
       "people": [],
       "places": []
     },
     {
-      "title": "Rysk ockupation",
+      "title": "Kriget kommer tillbaka",
       "date": {
         "year": 1808,
         "endYear": 1809,
-        "circa": false
+        "circa": false,
+        "text": "1808—1809"
       },
-      "description": "Under finska kriget 1808–1809 tog ryssarna Nykarleby och befolkningen fick fly.",
+      "description": "Ryssarna tog Nykarleby och invånarna fick fly för andra gången.",
       "people": [],
       "places": []
     },
     {
-      "title": "Stadsbranden",
+      "title": "Staden brinner",
       "date": {
         "year": 1858,
-        "month": 2,
-        "circa": false
+        "circa": false,
+        "text": "1858"
       },
-      "description": "En februarinatt 1858 brann Nykarleby ner, men staden byggdes upp igen.",
+      "description": "Nykarleby brann ner och byggdes upp igen, trots förslag om att flytta staden till Oravais.",
       "people": [],
       "places": []
     }
@@ -142,6 +155,6 @@
   ],
   "contentHash": "0e1ca9017e2cddca7ec160566146d82afff45f11ad341145c0d591f5189e0536",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/nalorssa.htm",
   "title": "Nålörssågen",
-  "summary": "Gustaf Höglund byggde vintern 1919–1920 en ångsåg vid Nålörn i Nykarleby. Efter hans död 1925 gick bolaget i konkurs, och sågbyggnaden brann ned i en anlagd eld 1926.",
+  "summary": "Nålörssågen brann ner till grunden en novemberkväll 1926, anlagd av en arbetare som fått betalt för dådet. Affärsmannen Gustaf Höglund hade byggt ångsågen vid Nålörn 1919–1920, men efter hans död gick bolaget i konkurs. Två män dömdes till tukthus, men vem som låg bakom blev aldrig klarlagt.",
   "topics": [
-    "sågindustri",
-    "Nålörn",
-    "konkurs",
+    "sågverk",
     "mordbrand",
-    "1920-talet"
+    "konkurs",
+    "industri"
   ],
   "people": [
     {
@@ -16,15 +15,18 @@
       "deathYear": 1925,
       "roles": [
         "affärsman",
-        "företagare"
-      ]
+        "sågägare"
+      ],
+      "description": "Född i landskommunen; grundade Nålörssågen och dog vid 61 års ålder."
     },
     {
       "name": "Oskar Säntti",
       "alternateNames": [],
       "roles": [
-        "jordbrukare"
-      ]
+        "jordbrukare",
+        "sågägare"
+      ],
+      "description": "Aktionär från Östermark som tog över sågen efter konkursen."
     },
     {
       "name": "Victor Holmström",
@@ -39,18 +41,6 @@
       "roles": [
         "konstförvant"
       ]
-    },
-    {
-      "name": "Frej Kling",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
     }
   ],
   "places": [
@@ -59,19 +49,29 @@
       "kind": "building",
       "alternateNames": [
         "Nålörns såg",
-        "O.Y. Nykarleby trävaru A.B."
+        "Nålörs ångsåg"
       ],
+      "address": "Nålörn",
+      "description": "Enramig ångsåg med kontor, arbetarbostad och bogserbåt, nedbrunnen 1926.",
       "uses": [
         {
-          "use": "ångsåg",
-          "startYear": 1919,
+          "use": "sågverk",
+          "startYear": 1920,
           "endYear": 1926
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.542340705307474,
+        "lng": 22.532501198257712,
+        "match": "address",
+        "gazetteerName": "nålörn",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
     },
     {
       "name": "Nålörn",
-      "kind": "district",
+      "kind": "island",
       "alternateNames": [],
       "geo": {
         "lat": 63.542340705307474,
@@ -85,17 +85,14 @@
     {
       "name": "Nålörsviken",
       "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Formansskogen",
-      "kind": "district",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här fick sågen ha sin stockflotte."
     },
     {
       "name": "Värnamo kvarn",
       "kind": "building",
       "alternateNames": [],
+      "description": "Köptes av Gustaf Höglund och såldes efter hans död till Holmström och Nilsson.",
       "uses": [
         {
           "use": "kvarn"
@@ -106,6 +103,7 @@
       "name": "Värnamo",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Lägenhet som kyrkoförsamlingen köpte 1926.",
       "geo": {
         "lat": 63.51745045615829,
         "lng": 22.514660378336742,
@@ -114,66 +112,76 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Formansskogen",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Skog vid Nålörn med allmän båtplats söder om."
     }
   ],
   "events": [
     {
-      "title": "Arrende för en såg",
+      "title": "Höglund söker mark för en såg",
       "date": {
         "year": 1919,
         "month": 9,
         "day": 15,
-        "circa": false
+        "circa": false,
+        "text": "den 15 sept. 1919"
       },
-      "description": "Gustaf Höglund ansökte om att få arrendera mark vid Nålörn för en såg.",
+      "description": "Gustaf Höglund bad att få arrendera stadens mark vid Nålörn i Nykarleby, och sågen byggdes samma vinter.",
       "people": [
         "Gustaf Höglund"
       ],
       "places": [
+        "Nålörssågen",
         "Nålörn"
       ]
     },
     {
-      "title": "Värnamo säljs",
+      "title": "Bolaget går i konkurs",
       "date": {
-        "year": 1926,
-        "month": 2,
-        "day": 11,
-        "circa": false
+        "year": 1925,
+        "month": 10,
+        "circa": false,
+        "text": "i okt. sistnämnda år"
       },
-      "description": "Kyrkoförsamlingen köpte Värnamo parcell av Höglunds sterbhus, medan kvarnen gick till Victor Holmström och Joel Nilsson.",
+      "description": "Bolaget bakom Nålörssågen gick i konkurs två månader efter att Gustaf Höglund dött.",
       "people": [
-        "Victor Holmström",
-        "Joel Nilsson"
+        "Gustaf Höglund"
       ],
-      "places": [
-        "Värnamo",
-        "Värnamo kvarn"
-      ]
-    },
-    {
-      "title": "Sågen brinner",
-      "date": {
-        "year": 1926,
-        "month": 11,
-        "day": 25,
-        "circa": false
-      },
-      "description": "Nålörssågens sågbyggnad brann ned till grunden i en eld som visade sig vara anlagd.",
-      "people": [],
       "places": [
         "Nålörssågen"
       ]
     },
     {
-      "title": "Mordbrännarna döms",
+      "title": "Nålörssågen brinner",
+      "date": {
+        "year": 1926,
+        "month": 11,
+        "day": 25,
+        "circa": false,
+        "text": "den 25 nov. på kvällen"
+      },
+      "description": "Nålörssågen i Nykarleby brann ner i en anlagd brand medan den stod tom.",
+      "people": [
+        "Oskar Säntti"
+      ],
+      "places": [
+        "Nålörssågen"
+      ]
+    },
+    {
+      "title": "Två döms för mordbranden",
       "date": {
         "year": 1927,
         "month": 1,
         "day": 15,
-        "circa": false
+        "circa": false,
+        "text": "Den 15 jan. 1927"
       },
-      "description": "Två män, en tidigare sågarbetare och en arbetsförman, dömdes till tukthus för att ha bränt Nålörssågen.",
+      "description": "En tidigare sågarbetare och en arbetsförman dömdes till två års tukthus för branden på Nålörssågen i Nykarleby; hovrätten höjde straffet till tre år.",
       "people": [],
       "places": [
         "Nålörssågen"
@@ -181,12 +189,16 @@
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "En stilla novemberkväll går den övergivna sågen vid Nålörn upp i lågor; en arbetsförman har lejt en före detta sågarbetare att tända på, men vem som egentligen låg bakom får man aldrig veta.",
-    "reason": "En lejd mordbrand, höga försäkringar och en olöst gåta ger en deckarstory.",
-    "characters": [],
+    "potential": "high",
+    "pitch": "Gustaf Höglund kommer hem och bygger en modern såg vid Nålörn, men han blir sjuk och dör och bolaget faller. En mörk novemberkväll brinner den tomma, högt försäkrade sågen. Polisen finner en man som lejts för 5 000 mark, men vem som egentligen ville se den i aska får ingen veta.",
+    "reason": "Ett verkligt brottsfall med eld, pengar och ett olöst mysterium.",
+    "characters": [
+      "Gustaf Höglund",
+      "Oskar Säntti"
+    ],
     "places": [
-      "Nålörssågen"
+      "Nålörssågen",
+      "Nålörn"
     ]
   },
   "pageType": "article",
@@ -194,9 +206,7 @@
     {
       "person": "Gustaf Höglund",
       "place": "Nålörssågen",
-      "relation": "built",
-      "startYear": 1919,
-      "endYear": 1920
+      "relation": "built"
     },
     {
       "person": "Gustaf Höglund",
@@ -206,12 +216,28 @@
     },
     {
       "person": "Gustaf Höglund",
+      "place": "Värnamo kvarn",
+      "relation": "owned"
+    },
+    {
+      "person": "Gustaf Höglund",
       "place": "Värnamo",
       "relation": "owned"
     },
     {
       "person": "Oskar Säntti",
       "place": "Nålörssågen",
+      "relation": "owned",
+      "endYear": 1926
+    },
+    {
+      "person": "Victor Holmström",
+      "place": "Värnamo kvarn",
+      "relation": "owned"
+    },
+    {
+      "person": "Joel Nilsson",
+      "place": "Värnamo kvarn",
       "relation": "owned"
     }
   ],
@@ -219,13 +245,12 @@
     {
       "image": 1,
       "places": [
-        "Nålörssågen",
-        "Nålörn"
+        "Nålörssågen"
       ]
     }
   ],
   "contentHash": "f633a2b8d2831686a5c2f95e228950b230e08535b0f0ca062c3264b3e9434a4a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

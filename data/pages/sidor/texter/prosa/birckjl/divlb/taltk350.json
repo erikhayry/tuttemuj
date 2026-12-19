@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/divlb/taltk350.htm",
   "title": "Tal till kvinnan vid Nykarleby stads 350-årsjubileum",
-  "summary": "J. L. Birck hyllade vid stadens 350-årsmiddag 1970 Nykarlebys kvinnor genom tiderna. Han mindes moster Granlund, klockarfrun Matilda Nessler, sina första lärarinnor och bykgummorna vid älvens vakar.",
+  "summary": "När Nykarleby fyllde 350 år 1970 hyllade J. L. Birck stadens kvinnor. Han mindes bykgummorna som sköljde tvätt med bara händer i älvens isvak, skomakarhustrun Granlund som stekte nejonögon och berättade om stadens brand, och skolmoster Jakobsson som lärde pojkarna läsa på några veckor.",
   "topics": [
-    "kvinnohistoria",
-    "jubileum",
+    "kvinnor",
+    "stadsjubileum",
     "barndomsminnen",
-    "föreningar"
+    "skola",
+    "tvätt"
   ],
   "people": [
     {
@@ -15,32 +16,75 @@
         "Johan Ludvig Birck"
       ],
       "roles": [
-        "talare"
-      ]
+        "talare",
+        "författare"
+      ],
+      "description": "Höll talet på restaurang von Döbeln den 23 augusti 1970."
+    },
+    {
+      "name": "Moster Granlund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skomakarhustru vars hem brann ner; stekte nejonögon och berättade historier för barnen på Källbacken."
     },
     {
       "name": "Granlund",
-      "alternateNames": [
-        "moster Granlund"
-      ],
+      "alternateNames": [],
       "roles": [
-        "skomakarhustru"
-      ]
+        "skomakare",
+        "lykttändare"
+      ],
+      "description": "Stadens lykttändare, skötte gatlyktorna med hjälp av sina två pojkar."
     },
     {
       "name": "Matilda Nessler",
       "alternateNames": [],
       "roles": [
-        "klockarfru",
-        "sparbankskamrer"
-      ]
+        "sparbankskamrerare",
+        "bokförare",
+        "lärare"
+      ],
+      "description": "Klockarfru som skötte tryckeriets och filfabrikens bokföring."
+    },
+    {
+      "name": "Axel Nessler",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Matilda Nesslers son och Bircks lekkamrat."
+    },
+    {
+      "name": "Katarina Jakobsson",
+      "alternateNames": [
+        "Skolmoster"
+      ],
+      "roles": [
+        "lärarinna"
+      ],
+      "description": "Bircks första lärarinna, lärde småpojkar läsa på några sommarveckor."
+    },
+    {
+      "name": "Lydia Sundström",
+      "alternateNames": [],
+      "roles": [
+        "lärarinna"
+      ],
+      "description": "Lärarinna i barnkrubban."
+    },
+    {
+      "name": "Josefine Berg",
+      "alternateNames": [
+        "Josefine Bergh"
+      ],
+      "roles": [
+        "söndagsskollärarinna"
+      ],
+      "description": "Ledde fruntimmersföreningen och sjömansmissionens syförening."
     },
     {
       "name": "Hilda Häggblom",
       "alternateNames": [],
-      "roles": [
-        "formanshustru"
-      ]
+      "roles": [],
+      "description": "Formanshustru som kantor Nessler räknade till stadens främsta kvinnor."
     },
     {
       "name": "Majson Castrén",
@@ -48,38 +92,37 @@
       "roles": [
         "organist",
         "musiklektor"
-      ]
+      ],
+      "description": "Organist som kantor Nessler räknade till stadens främsta kvinnor."
     },
     {
-      "name": "Katarina Jakobsson",
+      "name": "Elisabet Backman",
       "alternateNames": [],
       "roles": [
-        "lärarinna"
+        "läkare"
       ]
-    },
-    {
-      "name": "Lydia Sundström",
-      "alternateNames": [],
-      "roles": [
-        "lärarinna"
-      ]
-    },
-    {
-      "name": "Josefine Berg",
-      "alternateNames": [],
-      "roles": []
     },
     {
       "name": "Ester Fougstedt",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade över femtio års ideellt arbete bakom sig, bland annat för De Gamlas Hem."
+    },
+    {
+      "name": "Anna",
+      "alternateNames": [],
+      "roles": [
+        "bykerska"
+      ],
+      "description": "Amerikaänka som blev utan morgonkaffe när hon kom för sent till bykstugan."
     }
   ],
   "places": [
     {
-      "name": "restaurang von Döbeln",
+      "name": "Restaurang von Döbeln",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här hölls stadens jubileumsmiddag 1970.",
       "uses": [
         {
           "use": "restaurang"
@@ -95,21 +138,23 @@
       }
     },
     {
-      "name": "församlingshemmet",
+      "name": "Granlunds hem på Källbacken",
       "kind": "building",
       "alternateNames": [],
+      "address": "Källbacken",
+      "description": "Den lilla gård dit familjen Granlund flyttade efter branden, med skomakeri i köket.",
       "uses": [
         {
-          "use": "församlingshem"
+          "use": "skomakeri"
         }
       ],
       "geo": {
-        "lat": 63.520578859366424,
-        "lng": 22.53289007604204,
-        "match": "name",
-        "gazetteerName": "församlingshemmet",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "address",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
       }
     },
     {
@@ -124,44 +169,103 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Församlingshemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt på platsen där familjen Granlunds första hem brann ner.",
+      "geo": {
+        "lat": 63.520578859366424,
+        "lng": 22.53289007604204,
+        "match": "name",
+        "gazetteerName": "församlingshemmet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Klockarhemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Familjen Nesslers hem, känt för sina smörgåsar."
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Älven"
+      ],
+      "description": "Här sköljde bykgummorna storgårdarnas tvätt i vakar på isen.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Jubileumsmiddagen",
+      "title": "Nykarleby firar 350 år",
       "date": {
         "year": 1970,
         "month": 8,
         "day": 23,
-        "circa": false
+        "circa": false,
+        "text": "den 23 augusti 1970"
       },
-      "description": "J. L. Birck höll ett tal till kvinnan vid Nykarleby stads 350-årsmiddag på restaurang von Döbeln.",
+      "description": "J. L. Birck talade till stadens kvinnor vid jubileumsmiddagen på restaurang von Döbeln i Nykarleby.",
       "people": [
         "J. L. Birck"
       ],
       "places": [
-        "restaurang von Döbeln"
+        "Restaurang von Döbeln"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Moster Granlund steker nejonögon och berättar om stadsbranden för ett kök fullt av ungar, medan farbror Granlund tyst binder kassar i sin vrå. Ute på isen sköljer bykgummorna tvätt med bara händer och tidningar under koftan.",
-    "reason": "Levande porträtt av vardagens kvinnor ger varma och dramatiska småscener.",
+    "pitch": "Från sin pappas fönster ser en femårig pojke grannfamiljens hem brinna ner tvärs över gatan. De nio får tränga ihop sig på Källbacken, men där doftar det snart av stekta nejonögon. Moster Granlund berättar historier för alla ungar, och i skymningen går pojkarna med farbror och tänder stadens lyktor.",
+    "reason": "En olycka som leder till värme, med starka bilder av eld, lyktor och ett fullt kök.",
     "characters": [
-      "Granlund",
-      "Matilda Nessler",
-      "J. L. Birck"
+      "J. L. Birck",
+      "Moster Granlund",
+      "Granlund"
     ],
     "places": [
+      "Granlunds hem på Källbacken",
       "Källbacken"
     ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Moster Granlund",
+      "place": "Granlunds hem på Källbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Granlund",
+      "place": "Granlunds hem på Källbacken",
+      "relation": "lived"
+    },
+    {
+      "person": "Matilda Nessler",
+      "place": "Klockarhemmet",
+      "relation": "lived"
+    },
+    {
+      "person": "Axel Nessler",
+      "place": "Klockarhemmet",
+      "relation": "lived"
+    }
+  ],
   "images": [],
   "contentHash": "b8e1c4761de1ad20095d8f458b714db050aa6ee79cd8e9c34f58ff92e3c1b851",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

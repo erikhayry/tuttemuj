@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbyslaghs.html",
-  "title": "Striden vid Nykarleby av Hugo Schulman",
-  "summary": "Hugo Schulman berättar om striden vid Nykarleby i juni 1808, i en bok från 1909. Adlercreutz ryckte fram för tidigt, ryssarna drog sig över den brinnande bron och Döbeln var nära att drunkna i älven.",
+  "title": "Striden vid Nykarleby",
+  "summary": "De sista ryska soldaterna fick springa genom lågorna på bron när de flydde från Nykarleby den 24 juni 1808. Hugo Schulman berättar om ett anfall där allt gick fel i tid. Döbeln kom för sent, Otter väntade på hjälp och Klingspor stannade kvar för att vila.",
   "topics": [
     "1808–09 års krig",
-    "slaget vid Nykarleby",
     "Döbeln",
-    "Adlercreutz"
+    "bron",
+    "Klingspor"
   ],
   "people": [
     {
@@ -14,52 +14,58 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev boken om kriget 1909."
     },
     {
-      "name": "von Döbeln",
+      "name": "Georg Carl von Döbeln",
       "alternateNames": [
-        "Döbeln"
+        "v. Döbeln"
       ],
-      "roles": []
+      "roles": [
+        "brigadchef"
+      ],
+      "description": "Kastade sig i älven och drogs upp av sina män."
     },
     {
       "name": "Adlercreutz",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "general"
+      ],
+      "description": "Anföll i förtid."
     },
     {
       "name": "Klingspor",
       "alternateNames": [],
       "roles": [
         "fältmarskalk"
-      ]
+      ],
+      "description": "Lämnade befälet och förföljde inte fienden."
     },
     {
       "name": "Jankovitsch",
       "alternateNames": [],
       "roles": [
         "generalmajor"
-      ]
-    },
-    {
-      "name": "Rajeffski",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Ledde 1 300 ryssar i staden."
     },
     {
       "name": "Carl von Otter",
       "alternateNames": [],
       "roles": [
         "major"
-      ]
+      ],
+      "description": "Stred hårdast men vågade inte anfalla på allvar."
     },
     {
       "name": "E. Furuhjelm",
       "alternateNames": [],
       "roles": [
         "major"
-      ]
+      ],
+      "description": "Gick över älven tillsammans med von Otter."
     },
     {
       "name": "Langenskjöld",
@@ -68,42 +74,60 @@
       ],
       "roles": [
         "kapten"
-      ]
+      ],
+      "description": "Kom för sent till västra stranden."
     },
     {
       "name": "Wetterhof",
       "alternateNames": [],
       "roles": [
         "överstelöjtnant"
-      ]
+      ],
+      "description": "Fick order att driva ut fienden ur staden."
     },
     {
       "name": "Charpentier",
       "alternateNames": [],
       "roles": [
         "major"
-      ]
+      ],
+      "description": "Sköt mot ryssarnas batterier."
     },
     {
       "name": "Björnstjerna",
       "alternateNames": [],
       "roles": [
-        "adjutant",
-        "kapten"
-      ]
+        "kapten",
+        "adjutant"
+      ],
+      "description": "Simmade över älven med sin häst och skickade båtar."
     },
     {
       "name": "Bergenstråle",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Fick strida ensam i Vasa."
+    },
+    {
+      "name": "Rajeffski",
+      "alternateNames": [],
+      "roles": [
+        "general"
+      ],
+      "description": "Lämnade styrkan kvar i Nykarleby."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby bro",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bron från staden över älven, som ryssarna antände.",
+      "description": "Ryssarna hade samlat bränsle på bron och tände på.",
+      "uses": [
+        {
+          "use": "bro"
+        }
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -117,6 +141,7 @@
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Döbeln och björneborgarna kastade sig i.",
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -128,11 +153,14 @@
     },
     {
       "name": "Jutas",
-      "kind": "village",
-      "alternateNames": [
-        "Juthas"
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Viktigt vägskäl söder om staden.",
+      "uses": [
+        {
+          "use": "vägskäl"
+        }
       ],
-      "description": "Viktig vägknut som erövrades i striden.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -143,9 +171,15 @@
       }
     },
     {
-      "name": "Vägen till Lappo",
-      "kind": "street",
-      "alternateNames": []
+      "name": "Älvens mynning",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här låg ett ryskt batteri.",
+      "uses": [
+        {
+          "use": "batteri"
+        }
+      ]
     }
   ],
   "events": [
@@ -155,29 +189,36 @@
         "year": 1808,
         "month": 6,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "24 juni"
       },
-      "description": "Klingspors armé bröt upp den 24 juni 1808 för att anfalla ryssarna i Nykarleby, som återtogs sedan ryssarna dragit sig över den brinnande bron mot Vasa.",
+      "description": "Klingspors trupper tog tillbaka Nykarleby, men ryssarna brände bron och kom undan mot Vasa.",
       "people": [
-        "Klingspor",
         "Adlercreutz",
-        "von Döbeln",
-        "Jankovitsch"
+        "Georg Carl von Döbeln",
+        "Jankovitsch",
+        "Carl von Otter",
+        "Wetterhof",
+        "Charpentier"
       ],
       "places": [
-        "Nykarleby bro",
-        "Nykarleby älv"
+        "Storbron",
+        "Jutas"
       ]
     },
     {
-      "title": "Döbeln i älven",
+      "title": "Döbeln räddas ur älven",
       "date": {
         "year": 1808,
-        "circa": false
+        "month": 6,
+        "day": 24,
+        "circa": false,
+        "text": "24 juni"
       },
-      "description": "Vid den brinnande bron i Nykarleby kastade sig Döbeln och björneborgarna i älven, och han räddades genom att någon drog honom upp i rockskörten.",
+      "description": "Döbeln kastade sig i Nykarleby älv för att nå fienden och drogs upp i rockskörtet.",
       "people": [
-        "von Döbeln"
+        "Georg Carl von Döbeln",
+        "Björnstjerna"
       ],
       "places": [
         "Nykarleby älv"
@@ -185,16 +226,15 @@
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Efter en natt genom snår och mossar når Döbeln den brinnande bron, kastar sig i den strida älven och dras upp i rockskörten i sista stund. Hans adjutant simmar över med hästen och skickar båtar.",
-    "reason": "En dramatisk actionscen mitt i staden.",
+    "potential": "medium",
+    "pitch": "Bron brinner och fienden är på andra sidan. Döbeln kastar sig rakt i älven och hans män hoppar efter. Strömmen drar ner dem, men någon får tag i chefens rock och släpar upp honom. Samtidigt simmar en officer över med sin häst och hämtar båtar.",
+    "reason": "Snabb action med eld, vatten och en räddning i sista stund.",
     "characters": [
-      "von Döbeln",
-      "Björnstjerna",
-      "Adlercreutz"
+      "Georg Carl von Döbeln",
+      "Björnstjerna"
     ],
     "places": [
-      "Nykarleby bro",
+      "Storbron",
       "Nykarleby älv"
     ]
   },
@@ -203,6 +243,6 @@
   "images": [],
   "contentHash": "29c358ab3cb8d8896d66afd37fed826fece62d3e2347980e5aed9a9adad3f46c",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

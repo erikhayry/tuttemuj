@@ -1,20 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/op/stfojajb.htm",
   "title": "Stadens första järnväg",
-  "summary": "Nykarleby fick i slutet av 1890-talet en smalspårig järnväg till Kovjoki och hamnen vid Andra sjön. J. L. Birck minns bygget, sin första ”resa” längs rälsen i en tjärtunna, snöstormen på Tattarmossen och banans slut 1917.",
+  "summary": "Sommaren 1899 började tåg med passagerare gå mellan Nykarleby och Kovjoki på en bana som var bara 60 cm bred. J. L. Birck och en kamrat hade redan provåkt sträckan bakom en rullande tjärtunna. Järnvägen gick med förlust och revs upp hösten 1917.",
   "topics": [
     "järnväg",
-    "Nykarlebybanan",
-    "Kovjoki",
-    "hamnbanan",
-    "barndomsminnen"
+    "barndomsminnen",
+    "Andra sjön",
+    "transport",
+    "ekonomi"
   ],
   "people": [
     {
       "name": "J. L. Birck",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "författare",
+        "järnvägsman"
       ]
     },
     {
@@ -22,15 +23,38 @@
       "alternateNames": [],
       "roles": [
         "järnvägsman"
-      ]
+      ],
+      "description": "Bircks barndomskamrat på färden med tjärtunnan."
     },
     {
       "name": "Lennart Hägglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Drog upp den sista skenspiken med fingrarna."
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby järnväg",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Smalspårig bana mellan Kovjoki, staden och hamnen vid Andra sjön.",
+      "uses": [
+        {
+          "use": "järnväg",
+          "startYear": 1899,
+          "endYear": 1917
+        }
+      ],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
     {
       "name": "Nykarleby station",
       "kind": "building",
@@ -53,6 +77,7 @@
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Banbygget började här, där det fanns gott om sand.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -64,8 +89,11 @@
     },
     {
       "name": "Andra sjön",
-      "kind": "waterbody",
-      "alternateNames": [],
+      "kind": "landmark",
+      "alternateNames": [
+        "hamnen vid Andra sjön"
+      ],
+      "description": "Hamnbanan hit kördes bara sommartid.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -79,7 +107,8 @@
       "name": "Bangatan",
       "kind": "street",
       "alternateNames": [],
-      "nameOrigin": "Gatan bytte namn när järnvägen till hamnen lades längs den.",
+      "description": "Banan lades längs gatan där Birck bodde.",
+      "nameOrigin": "Gatan döptes om sedan järnvägen dragits fram längs den.",
       "geo": {
         "lat": 63.5196402,
         "lng": 22.5392551,
@@ -90,32 +119,40 @@
       }
     },
     {
-      "name": "Herkepeus potten",
+      "name": "Herkepaeuspotten",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [
+        "Herkepeus potten"
+      ],
+      "description": "Järnvägen gick tvärs över kärret."
     },
     {
-      "name": "rådhusgården",
-      "kind": "other",
+      "name": "Rådhuset",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Spåret gick genom rådhusgården.",
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
         "match": "name",
-        "gazetteerName": "rådhusgården",
+        "gazetteerName": "rådhuset",
         "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
-      "name": "kyrkogården",
+      "name": "Nykarleby kyrkogård",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [
+        "kyrkogården"
+      ],
+      "description": "Banan skar av ett hörn av kyrkogården så att gamla ben kom i dagen."
     },
     {
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Fick järnkonstruktioner längs norra sidan för att bära skenorna.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -129,6 +166,12 @@
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Hållplats och träffpunkt där tåget gnisslade runt i en tvär kurva.",
+      "uses": [
+        {
+          "use": "hållplats"
+        }
+      ],
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -141,12 +184,14 @@
     {
       "name": "Smaldöraboden",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "En annan hållplats låg nära boden."
     },
     {
       "name": "Tattarmossen",
       "kind": "other",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här fastnade tåget i snödrivorna 1902."
     }
   ],
   "events": [
@@ -154,11 +199,15 @@
       "title": "Banlinjen huggs upp",
       "date": {
         "year": 1898,
-        "circa": false
+        "circa": false,
+        "text": "Vårvintern 1898"
       },
-      "description": "På vårvintern höggs banlinjen upp i skogen mellan Kovjoki och Nykarleby för den nya järnvägen.",
-      "people": [],
+      "description": "Skogen röjdes för järnvägen mellan Kovjoki och staden, och stadsborna drog hem tallgrenar till ved.",
+      "people": [
+        "J. L. Birck"
+      ],
       "places": [
+        "Nykarleby järnväg",
         "Kovjoki"
       ]
     },
@@ -168,12 +217,13 @@
         "year": 1899,
         "month": 7,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "Från den 3 juli 1899"
       },
-      "description": "En passagerarvagn började följa arbetstågen mellan Nykarleby och Kovjoki två gånger om dagen.",
+      "description": "En passagerarvagn började följa med arbetstågen två gånger om dagen mellan Nykarleby och Kovjoki.",
       "people": [],
       "places": [
-        "Nykarleby station",
+        "Nykarleby järnväg",
         "Kovjoki"
       ]
     },
@@ -183,47 +233,61 @@
         "year": 1902,
         "month": 3,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "långfredagen den 28 mars 1902"
       },
-      "description": "Långfredagens tåg från Nykarleby fastnade efter en snöstorm i drivorna på Tattarmossen.",
+      "description": "Tåget till Kovjoki körde fast i drivorna på Tattarmossen, och konduktören bar posten vidare till fots med den enda passageraren.",
       "people": [],
       "places": [
-        "Tattarmossen"
+        "Tattarmossen",
+        "Nykarleby järnväg"
       ]
     },
     {
-      "title": "Järnvägen läggs ner",
+      "title": "Järnvägen rivs",
       "date": {
         "year": 1917,
-        "circa": false
+        "circa": false,
+        "text": "Hösten 1917"
       },
-      "description": "Hösten 1917 såldes materielen och Nykarlebys smalspåriga järnväg revs upp.",
+      "description": "Den smalspåriga Nykarleby järnväg såldes och skenorna revs upp.",
       "people": [
         "Lennart Hägglund"
       ],
       "places": [
-        "Nykarleby station"
+        "Nykarleby järnväg"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Innan tågen börjat gå upptäcker Birck och Paul att en tom tjärtunna passar precis mellan skenorna. De springer efter den hela vägen till Kovjoki, men på hemvägen sjunker munterheten i takt med att skorna blir förstörda.",
-    "reason": "Ett fartfyllt pojkäventyr med tydlig början, höjdpunkt och efterräkning.",
+    "pitch": "Två pojkar orkar inte vänta på det första tåget. De sätter en tjärtunna på rälsen, knuffar i väg den och springer efter hela vägen till Kovjoki. Hemfärden går långsammare, med genomblöta skor och tankar på vad föräldrarna ska säga.",
+    "reason": "Fart, påhittighet och en tydlig resa fram och tillbaka.",
     "characters": [
       "J. L. Birck",
       "Paul Svanström"
     ],
     "places": [
-      "Kovjoki",
-      "Nykarleby station"
+      "Nykarleby järnväg",
+      "Kovjoki"
     ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "J. L. Birck",
+      "place": "Bangatan",
+      "relation": "lived"
+    },
+    {
+      "person": "J. L. Birck",
+      "place": "Nykarleby järnväg",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "a6713cf63e6042fc26b9a3c2735e2d28d1b4cad31e8b460704a058455d2397ea",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

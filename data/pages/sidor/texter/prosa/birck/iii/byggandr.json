@@ -1,34 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/byggandr.htm",
   "title": "Byggnadsordningen ändras",
-  "summary": "Nykarlebyborna ville mjuka upp stadens stränga byggregler: förbudet 1877 mot pärttak väckte motstånd och eldstäder på vinden efterfrågades. Ett ändringsförslag antogs av fullmäktige 1893.",
+  "summary": "Efter branden fick ingen i Nykarleby ha eldstad på vinden, men 1893 ville staden ändra på det. Bostäderna räckte inte när seminariet kom hit, och älven och de breda gatorna skyddade ändå mot eld. Också de billiga taken av pärtor blev en tvistefråga.",
   "topics": [
-    "byggnadsordning",
-    "pärttak",
-    "eldstäder",
+    "byggregler",
+    "brandskydd",
+    "tak",
     "bostadsbrist"
   ],
   "people": [
     {
-      "name": "J.A. Lybeck",
+      "name": "J. A. Lybeck",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Företrädde staden när reglerna sågs över 1877."
     },
     {
       "name": "Oskar Lindbohm",
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Hade gården på tomt nr 117 i Nystaden."
     }
   ],
   "places": [
@@ -40,27 +35,33 @@
         "Övergaards gård",
         "Sjöskogs gård"
       ],
-      "address": "tomt nr 117 vid Westra Långgatan, senare Seminariegatan"
+      "address": "tomt nr 117 vid Westra Långgatan, senare Seminariegatan, i Nystaden",
+      "description": "Tullförvaltare Lindbohms och arvingarnas gård 1867–1911."
     },
     {
-      "name": "Seminariegatan",
-      "kind": "street",
-      "alternateNames": [
-        "Westra Långgatan"
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Det enda huset i staden med mer än en våning.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
-        "lat": 63.5261522,
-        "lng": 22.5248821,
+        "lat": 63.5263663,
+        "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "seminariegatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     },
     {
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
+      "description": "Här låg Lindbohms gård.",
       "geo": {
         "lat": 63.5223479,
         "lng": 22.5198902,
@@ -69,43 +70,34 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Seminariet",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Pärttak inskränks",
+      "title": "Pärttak begränsas",
       "date": {
         "year": 1877,
         "month": 1,
         "day": 16,
-        "circa": false
+        "circa": false,
+        "text": "Den 16 jan. 1877"
       },
-      "description": "En kungörelse inskränkte rätten att täcka hus i Nykarleby med pärtor.",
-      "people": [],
+      "description": "Rätten att lägga pärttak i Nykarleby begränsades, vilket drabbade fattiga husägare.",
+      "people": [
+        "J. A. Lybeck"
+      ],
       "places": []
     },
     {
-      "title": "Ändrad byggnadsordning antas",
+      "title": "Eldstäder på vinden",
       "date": {
         "year": 1893,
         "month": 3,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 mars 1893"
       },
-      "description": "Nykarlebys stadsfullmäktige antog förslaget att ändra byggnadsordningen så att bland annat eldstäder kunde tillåtas i vindsrum.",
+      "description": "Stadsfullmäktige i Nykarleby antog ett förslag om att tillåta eldstäder i vindsrum.",
       "people": [],
       "places": []
     }
@@ -125,13 +117,12 @@
       "image": 1,
       "places": [
         "Lindbohms gård",
-        "Seminariegatan"
-      ],
-      "year": 1880
+        "Nykarleby seminarium"
+      ]
     }
   ],
   "contentHash": "5a7041b8c9576aa782edd2890d5bb2fbf0af1ddd70c59cb2bdda371bb3b11e2c",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

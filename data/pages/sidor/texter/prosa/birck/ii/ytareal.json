@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/ytareal.htm",
   "title": "Stadens ytareal",
-  "summary": "Enligt 1840-talets stadsplan delades Nykarleby i 36 kvarter med 130 tomter, varav en mindre del i Nystaden. Erik Birck berättar om förbudet mot runda takvedstak och om byggtillstånd före branden, bland annat för magasin och väderkvarn.",
+  "summary": "Minst 25 husägare i Nykarleby fick 1843 order att byta ut sina tak av rund takved, för de var för lätta att tända eld på. Samtidigt växte staden enligt den nya planen från 1844, med 130 tomter i 36 kvarter. Ett trettiotal hus hann byggas innan branden tog det mesta.",
   "topics": [
     "stadsplan",
-    "tomter",
     "byggnadsordning",
-    "kvarnar",
-    "före branden"
+    "tak",
+    "kvarnar"
   ],
   "people": [
     {
@@ -15,50 +14,90 @@
       "alternateNames": [],
       "roles": [
         "smedmästare"
-      ]
+      ],
+      "description": "Fick bygga ett nytt hus vid Östra gatan 1846."
     },
     {
       "name": "Matts Sandström",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Fick bygga ett stort magasin 1848."
     },
     {
       "name": "Johan Ölund",
-      "alternateNames": [
-        "Ölund"
-      ],
+      "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Ville bygga kvarn vid bron men fick nej; fick senare en väderkvarn."
     },
     {
       "name": "Catharina Helena Kempe",
       "alternateNames": [],
       "roles": [
         "vaktmästaränka"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Fick bygga ett litet hus 1848 för sin livstid."
     }
   ],
   "places": [
     {
-      "name": "Gamla staden",
-      "kind": "district",
+      "name": "Bergstens hus",
+      "kind": "building",
       "alternateNames": [],
-      "address": "öster om älven"
+      "address": "gammalt nr 76 vid östra gatan",
+      "description": "Smedmästare Bergstens nya bostadshus från 1846."
+    },
+    {
+      "name": "Sandströms magasin",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "på södra sidan om tomten nr 111, väster om postvägen söderut",
+      "description": "Magasin på drygt 400 kvadratmeter.",
+      "uses": [
+        {
+          "use": "magasin",
+          "startYear": 1848
+        }
+      ]
+    },
+    {
+      "name": "Ölunds gård",
+      "kind": "building",
+      "alternateNames": [
+        "Browns gård",
+        "Rosa Backmans gård",
+        "Benzelstjernas gård"
+      ],
+      "address": "gammalt nr 131, på västra älvstranden vid bron",
+      "description": "Johan Ölunds gård, där han ville bygga en kvarn."
+    },
+    {
+      "name": "Kempes stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "på västra sidan om landsvägen, söder om Ölunds tomt",
+      "description": "Vaktmästaränkan Kempes lilla hus med stuga och kammare."
+    },
+    {
+      "name": "Ölunds väderkvarn",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "på en stenbacke nära bron på västra sidan älven",
+      "description": "Privat väderkvarn som Ölund fick lov att bygga.",
+      "uses": [
+        {
+          "use": "väderkvarn"
+        }
+      ]
     },
     {
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
+      "description": "Sex av stadens kvarter och tjugo tomter låg här.",
       "geo": {
         "lat": 63.5223479,
         "lng": 22.5198902,
@@ -67,98 +106,102 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Östra gatan",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Norra gatan",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Tomt nr 111",
-      "kind": "other",
-      "alternateNames": [],
-      "address": "vid södra tullen"
-    },
-    {
-      "name": "Gården nr 131",
-      "kind": "building",
-      "alternateNames": [
-        "Benzelstjernas gård",
-        "Rosa Backmans gård",
-        "Browns gård"
-      ],
-      "address": "vid västra älvstranden ovanom bron"
     }
   ],
   "events": [
     {
-      "title": "Tomtboken fastställs",
-      "date": {
-        "year": 1845,
-        "month": 5,
-        "day": 5,
-        "circa": false
-      },
-      "description": "Magistraten i Nykarleby fastställde den nya tomtboken med karta för framtida byggen.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Runda takved förbjuds",
+      "title": "Takveden förbjuds",
       "date": {
         "year": 1843,
         "month": 10,
         "day": 9,
-        "circa": false
+        "circa": false,
+        "text": "från den 9 okt. 1843"
       },
-      "description": "Från detta datum förbjöds tak av rund takved och torv i Nykarleby på grund av eldfaran.",
+      "description": "Tak av rund takved och torv förbjöds i Nykarleby på grund av brandrisken, och minst 25 ägare fick byta.",
       "people": [],
       "places": []
     },
     {
-      "title": "Bergsten får bygga hus",
+      "title": "Ölund får nej till kvarn",
+      "date": {
+        "year": 1844,
+        "circa": false,
+        "text": "1844"
+      },
+      "description": "Handlanden Johan Ölund nekades att bygga en kvarn där gamla bron hade stått i Nykarleby.",
+      "people": [
+        "Johan Ölund"
+      ],
+      "places": [
+        "Ölunds gård"
+      ]
+    },
+    {
+      "title": "Bergsten får bygga nytt hus",
       "date": {
         "year": 1846,
-        "circa": false
+        "circa": false,
+        "text": "1846"
       },
-      "description": "Smedmästare Nils August Bergsten fick tillstånd att bygga ett nytt boningshus vid Östra gatan.",
+      "description": "Smedmästare Nils August Bergsten fick tillstånd att bygga ett nytt hus vid Östra gatan i Nykarleby.",
       "people": [
         "Nils August Bergsten"
       ],
       "places": [
-        "Östra gatan"
+        "Bergstens hus"
       ]
     },
     {
       "title": "Sandströms magasin",
       "date": {
         "year": 1848,
-        "circa": false
+        "circa": false,
+        "text": "1848"
       },
-      "description": "Handlande Matts Sandström fick rätt att bygga ett stort magasin på stadens mark nära södra tullen.",
+      "description": "Handlanden Matts Sandström fick bygga ett stort magasin på stadens mark söder om staden.",
       "people": [
         "Matts Sandström"
       ],
-      "places": []
+      "places": [
+        "Sandströms magasin"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [
     {
-      "person": "Johan Ölund",
-      "place": "Gården nr 131",
+      "person": "Nils August Bergsten",
+      "place": "Bergstens hus",
       "relation": "owned"
+    },
+    {
+      "person": "Matts Sandström",
+      "place": "Sandströms magasin",
+      "relation": "built",
+      "startYear": 1848
+    },
+    {
+      "person": "Johan Ölund",
+      "place": "Ölunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Catharina Helena Kempe",
+      "place": "Kempes stuga",
+      "relation": "built",
+      "startYear": 1848
+    },
+    {
+      "person": "Johan Ölund",
+      "place": "Ölunds väderkvarn",
+      "relation": "built"
     }
   ],
   "images": [],
   "contentHash": "c7cb608031a6cf4b4ec9337ab9ac67f25ffb74c365ba43b901be6aa7c6ee097a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbyfors.html",
   "title": "Nykarleby, Jeppo och Munsala i Suomen pappilat",
-  "summary": "Prästgårdarna i Nykarleby, Jeppo och Munsala beskrivs ur boken Suomen pappilat från 1935. Här finns uppgifter om församlingarna, kyrkorna och boställena, bland annat Jeansborg och Vernamo i Nykarleby.",
+  "summary": "I Nykarleby kyrka finns en orgel från 1768, byggd av Anders Telin och ensam kvar i sitt slag från 1700-talets Finland. Boken om Finlands prästgårdar från 1935 beskriver också prästernas hem. Kyrkoherden hade tolv rum på Jeansborg och kapellanen nio på Vernamo.",
   "topics": [
     "prästgårdar",
-    "församlingar",
     "kyrka",
-    "statistik"
+    "orgel",
+    "Jeppo",
+    "Munsala"
   ],
   "people": [
     {
@@ -14,12 +15,14 @@
       "alternateNames": [],
       "roles": [
         "orgelbyggare"
-      ]
+      ],
+      "description": "Byggde orgeln i Nykarleby kyrka 1768."
     },
     {
       "name": "Carl-Johan Eriksson",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Lämnade texten till webbplatsen."
     }
   ],
   "places": [
@@ -27,10 +30,11 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
-      "description": "Träkyrka byggd 1708, restaurerad 1929, med en gammal orgel av Anders Telin från 1768.",
+      "description": "Träkyrka från 1708, restaurerad 1929, med en gammal orgel kvar.",
       "uses": [
         {
-          "use": "kyrka"
+          "use": "kyrka",
+          "startYear": 1708
         }
       ],
       "geo": {
@@ -46,9 +50,10 @@
       "name": "Jeansborg",
       "kind": "building",
       "alternateNames": [
-        "Prostgården i Nykarleby"
+        "Prostgården i Nykarleby",
+        "Jaansborg"
       ],
-      "description": "Kyrkoherdens prästgård i Nykarleby med 12 rum.",
+      "description": "Kyrkoherdens prästgård, 0,3 km från kyrkan.",
       "uses": [
         {
           "use": "prästgård"
@@ -69,7 +74,7 @@
       "alternateNames": [
         "Kapellansgården"
       ],
-      "description": "Kapellanens prästgård i Nykarleby med 9 rum.",
+      "description": "Kapellanens prästgård, 0,5 km från kyrkan.",
       "uses": [
         {
           "use": "prästgård"
@@ -88,12 +93,20 @@
       "name": "Jeppo kyrka",
       "kind": "building",
       "alternateNames": [],
-      "description": "Träkyrka byggd 1861, restaurerad 1923."
+      "description": "Träkyrka från 1861, restaurerad 1923.",
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1861
+        }
+      ]
     },
     {
       "name": "Kaup",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Jeppo prästgård"
+      ],
       "description": "Prästgården i Jeppo.",
       "uses": [
         {
@@ -102,16 +115,33 @@
       ]
     },
     {
+      "name": "Jeppo station",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ligger 1,5 km från kyrkan.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ]
+    },
+    {
       "name": "Munsala kyrka",
       "kind": "building",
       "alternateNames": [],
-      "description": "Stenkyrka byggd 1784, restaurerad 1914."
+      "description": "Stenkyrka från 1784, restaurerad 1914.",
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1784
+        }
+      ]
     },
     {
       "name": "Hagas",
       "kind": "building",
       "alternateNames": [
-        "hagas i munsala"
+        "Munsala prästgård"
       ],
       "description": "Prästgården i Munsala.",
       "uses": [
@@ -124,6 +154,12 @@
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
+      "description": "Ligger 9 km från Nykarleby kyrka.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
@@ -137,6 +173,7 @@
       "name": "Jeppo",
       "kind": "village",
       "alternateNames": [],
+      "description": "Egen församling från 1906.",
       "geo": {
         "lat": 63.4079847,
         "lng": 22.6471336,
@@ -150,6 +187,7 @@
       "name": "Munsala",
       "kind": "village",
       "alternateNames": [],
+      "description": "Egen församling från 1857.",
       "geo": {
         "lat": 63.45255479999999,
         "lng": 22.4371037,
@@ -162,24 +200,26 @@
   ],
   "events": [
     {
-      "title": "Nykarleby kyrka byggs",
+      "title": "Kyrkan i Nykarleby byggs",
       "date": {
         "year": 1708,
-        "circa": false
+        "circa": false,
+        "text": "1708"
       },
-      "description": "Nykarleby träkyrka byggdes 1708 och restaurerades 1929.",
+      "description": "Nykarleby fick sin nuvarande träkyrka.",
       "people": [],
       "places": [
         "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Telins orgel byggs",
+      "title": "Telins orgel",
       "date": {
         "year": 1768,
-        "circa": false
+        "circa": false,
+        "text": "år 1768"
       },
-      "description": "Orgelbyggaren Anders Telin byggde 1768 en åttastämmig orgel för Nykarleby kyrka.",
+      "description": "Anders Telin byggde en orgel med åtta stämmor till Nykarleby kyrka.",
       "people": [
         "Anders Telin"
       ],
@@ -188,39 +228,55 @@
       ]
     },
     {
-      "title": "Jeppo blir moderförsamling",
+      "title": "Kyrkan i Munsala byggs",
       "date": {
-        "year": 1906,
-        "circa": false
+        "year": 1784,
+        "circa": false,
+        "text": "1784"
       },
-      "description": "Jeppo, som varit bönehusgäll under Nykarleby från 1859 och kapell från 1867, blev egen moderförsamling 1906.",
+      "description": "Munsala fick en stenkyrka.",
       "people": [],
       "places": [
-        "Jeppo"
+        "Munsala kyrka"
       ]
     },
     {
-      "title": "Munsala blir moderförsamling",
+      "title": "Munsala blir egen församling",
       "date": {
         "year": 1857,
-        "circa": false
+        "circa": false,
+        "text": "1857"
       },
-      "description": "Munsala, som varit kapell under Nykarleby sedan omkring 1734, blev moderförsamling 1857.",
+      "description": "Munsala skildes från Nykarleby och blev moderförsamling.",
       "people": [],
       "places": [
         "Munsala"
       ]
     },
     {
-      "title": "Munsala kyrka byggs",
+      "title": "Kyrkan i Jeppo byggs",
       "date": {
-        "year": 1784,
-        "circa": false
+        "year": 1861,
+        "circa": false,
+        "text": "1861"
       },
-      "description": "Munsala stenkyrka byggdes 1784.",
+      "description": "Jeppo fick en träkyrka.",
       "people": [],
       "places": [
-        "Munsala kyrka"
+        "Jeppo kyrka"
+      ]
+    },
+    {
+      "title": "Jeppo blir egen församling",
+      "date": {
+        "year": 1906,
+        "circa": false,
+        "text": "1906"
+      },
+      "description": "Jeppo blev moderförsamling.",
+      "people": [],
+      "places": [
+        "Jeppo"
       ]
     }
   ],
@@ -255,6 +311,6 @@
   ],
   "contentHash": "d454721eb058f100d4a13134410bf305d99558bfbf05e376b39704412e0e0d76",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

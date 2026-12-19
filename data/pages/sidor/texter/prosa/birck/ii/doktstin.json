@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/doktstin.htm",
   "title": "”Doktors Stina” och dr Topelius bränneri",
-  "summary": "”Doktors Stina”, Stina Mickelsdotter Sigfrids från Soklot, var dr Topelius trotjänarinna på Kuddnäs och en känd figur i staden. Hon smakade flitigt av brännvinet i gårdens bränneri, och Erik Birck berättar även om barnflickan Brita Kivirantas språkförbistring.",
+  "summary": "Pigan Stina från Soklot, kallad Doktors Stina, smakade gärna av dropparna i doktor Topelius bränneri på Kuddnäs. Bränneriet låg på bakgården tvärs över bäcken. Hon hörde manande röster i sitt inre, och här berättas också om den finska barnflickan Brita och hennes roliga svenska.",
   "topics": [
     "tjänstefolk",
     "brännvin",
-    "Topelius",
-    "vardagsliv",
-    "anekdoter"
+    "kuddnäs",
+    "original"
   ],
   "people": [
     {
@@ -19,23 +18,19 @@
       "birthYear": 1794,
       "deathYear": 1868,
       "roles": [
-        "piga",
-        "tjänarinna"
-      ]
+        "piga"
+      ],
+      "description": "Trotjänarinna på Kuddnäs, från Soklot."
     },
     {
-      "name": "Topelius d.ä.",
+      "name": "Zacharias Topelius d.ä.",
       "alternateNames": [
         "dr Topelius"
       ],
       "roles": [
         "läkare"
-      ]
-    },
-    {
-      "name": "Z. Schalin",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Drev ett litet husbehovsbränneri på Kuddnäs."
     },
     {
       "name": "Brita Kiviranta",
@@ -44,40 +39,42 @@
       "deathYear": 1847,
       "roles": [
         "barnflicka"
-      ]
+      ],
+      "description": "Finskspråkig barnflicka på Kuddnäs."
     },
     {
       "name": "Zachris Topelius",
-      "alternateNames": [
-        "Zachris"
-      ],
-      "roles": []
+      "alternateNames": [],
+      "roles": [],
+      "description": "Barn på Kuddnäs."
     },
     {
       "name": "Sofia Topelius",
-      "alternateNames": [
-        "Sofia"
-      ],
-      "roles": []
+      "alternateNames": [],
+      "roles": [],
+      "description": "Syster till Zachris."
     },
     {
       "name": "Hilda Olsson",
       "alternateNames": [],
       "roles": [
         "konstnär"
-      ]
+      ],
+      "description": "Målade Doktors Stina i akvarell 1847."
+    },
+    {
+      "name": "Z. Schalin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om Stina."
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "bränneri"
-        }
-      ],
+      "description": "Familjen Topelius gård.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -86,6 +83,17 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kuddnäs bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg på bakgården, tvärs över bäcken som rann ner till ån.",
+      "uses": [
+        {
+          "use": "bränneri"
+        }
+      ]
     },
     {
       "name": "Soklot",
@@ -101,26 +109,60 @@
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Doktors Stina porträtteras",
+      "date": {
+        "year": 1847,
+        "circa": false
+      },
+      "description": "Hilda Olsson målade pigan Doktors Stina i akvarell.",
+      "people": [
+        "Hilda Olsson",
+        "Stina Mickelsdotter Sigfrids"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "”Doktors Stina” vaktar brännvinspannan på Kuddnäs och smakar så flitigt av dropparna att hon blir oklar, medan barnflickan Brita förklarar på hemsnickrad svenska varför barnen gråter.",
-    "reason": "Två färgstarka tjänarinnor med dialektrepliker och komiska scener i Topelius barndomshem.",
+    "pitch": "Doktors Stina hör röster i sitt inre och springer efter prästens släde för att få tröst. Den får hon inte. På Kuddnäs dröjer hon i stället vid brännvinspannan och provsmakar, medan barnflickan Brita förmanar barnen på sin egen blandning av finska och svenska.",
+    "reason": "Två minnesvärda tjänstekvinnor där det komiska har ett sorgligt djup.",
     "characters": [
       "Stina Mickelsdotter Sigfrids",
-      "Brita Kiviranta",
-      "Zachris Topelius"
+      "Brita Kiviranta"
     ],
     "places": [
-      "Kuddnäs"
+      "Kuddnäs",
+      "Kuddnäs bränneri"
     ]
   },
-  "pageType": "story",
+  "pageType": "article",
   "relations": [
     {
       "person": "Stina Mickelsdotter Sigfrids",
       "place": "Kuddnäs",
       "relation": "worked"
+    },
+    {
+      "person": "Brita Kiviranta",
+      "place": "Kuddnäs",
+      "relation": "worked"
+    },
+    {
+      "person": "Zacharias Topelius d.ä.",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius d.ä.",
+      "place": "Kuddnäs bränneri",
+      "relation": "ran"
+    },
+    {
+      "person": "Zachris Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
     }
   ],
   "images": [
@@ -132,6 +174,6 @@
   ],
   "contentHash": "bca9ddde5536ee97a3c08b023c413ed7502ec516e77b81be2057832d47fac48f",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:06:55.919Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:14:13.372Z"
 }

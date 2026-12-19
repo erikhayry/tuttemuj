@@ -1,22 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/moblerin.htm",
-  "title": "Möbleringen i Nykarleby i början av 1800-talet",
-  "summary": "I början av 1800-talet stod vita möbler hos Turdins och olika stolar på Kuddnäs. Erik Birck beskriver unge Gustaf Turdins eleganta möbler från Köpenhamn, med en stor imperialsäng och en tavla med speldosa, som delvis hamnade på Kuddnäs.",
+  "title": "Möbleringen",
+  "summary": "I början av 1800-talet var vita möbler på modet i Nykarleby. Unge Gustaf Turdin hade desto mer lyx: en himmelssäng i mahogny med gröna sidenförhängen och en tavla av Berlin med en speldosa bakom. Efter hans konkurs hamnade en del av möblerna på Kuddnäs.",
   "topics": [
     "möbler",
     "inredning",
-    "borgerskapet",
-    "1800-talet"
+    "hem",
+    "Kuddnäs"
   ],
   "people": [
     {
       "name": "Gustaf Turdin",
-      "alternateNames": [
-        "unga Turdin"
-      ],
+      "alternateNames": [],
       "roles": [
         "handelsman"
-      ]
+      ],
+      "description": "Kommerserådets son, vars hem var ovanligt lyxigt inrett."
     },
     {
       "name": "Turdin",
@@ -24,45 +23,44 @@
       "deathYear": 1834,
       "roles": [
         "kommerseråd"
-      ]
+      ],
+      "description": "Hade vita möbler när Alexander I var gäst."
     },
     {
       "name": "Alexander I",
       "alternateNames": [],
       "roles": [
         "kejsare"
-      ]
+      ],
+      "description": "Gäst hos Turdins."
+    },
+    {
+      "name": "Alexandra Lybeck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Musikalisk flicka som kunde lyssna i timmar på speldosan."
     },
     {
       "name": "Rosenkampff",
       "alternateNames": [],
       "roles": [
         "baron"
-      ]
+      ],
+      "description": "Köpte en flygel åt familjen på Kuddnäs 1837."
     },
     {
       "name": "F. W. Argelander",
       "alternateNames": [],
       "roles": [
         "professor"
-      ]
-    },
-    {
-      "name": "Alexandra Lybeck",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Sålde flygeln som hamnade på Kuddnäs."
     },
     {
       "name": "Zachris Schalin",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Har berättat om möblerna."
     }
   ],
   "places": [
@@ -70,7 +68,12 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Hit kom en del av de Turdinska möblerna.",
+      "description": "I salen stod mörkbruna stolar, två skrivbord, taffelpiano och en tid stadens förmodligen enda flygel.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -79,16 +82,28 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Gustaf Turdins hem",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Modernt hus med möbler från Köpenhamn och förgyllda gardinstänger.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Kommerserådet Turdin dör",
+      "title": "Möbler från Turdins till Kuddnäs",
       "date": {
         "year": 1834,
-        "circa": false
+        "circa": false,
+        "text": "1834"
       },
-      "description": "Efter kommerserådet Turdins bortgång kom en del av hans moderna möbler till Kuddnäs.",
+      "description": "Efter kommerserådet Turdins död kom en del av familjens moderna möbler till Kuddnäs.",
       "people": [
         "Turdin"
       ],
@@ -97,12 +112,13 @@
       ]
     },
     {
-      "title": "Flygel köps till Kuddnäs",
+      "title": "Flygeln kommer till Kuddnäs",
       "date": {
         "year": 1837,
-        "circa": false
+        "circa": false,
+        "text": "1837"
       },
-      "description": "Baron Rosenkampff köpte en mahognyflygel av professor Argelander för Kuddnäsfamiljens räkning.",
+      "description": "Baron Rosenkampff köpte en mahognyflygel av professor Argelander för familjen på Kuddnäs.",
       "people": [
         "Rosenkampff",
         "F. W. Argelander"
@@ -114,10 +130,16 @@
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Gustaf Turdin",
+      "place": "Gustaf Turdins hem",
+      "relation": "lived"
+    }
+  ],
   "images": [],
   "contentHash": "a123363dcfd1d4e2f9db4a5be12c6a64da3461d037e9bad873f34dc8774fefae",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

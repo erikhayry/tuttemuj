@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbystrandv.html",
   "title": "Nykarleby på webbplatsen Strandvägen",
-  "summary": "Nykarleby stads egen presentation, hämtad 2014, lyfter fram skärgården, näringarna, museerna och årliga evenemang. Här nämns museijärnvägen i Kovjoki, Döbelns monument, vattentornet och Brostugan.",
+  "summary": "På toppen av vattentornet från 1964 finns ett sommarkafé med utsikt över hela Nykarleby. Stadens egen presentation från 2014 tipsar också om museer, till exempel skolmuseet i ett skolhus från 1862. Den nämner museijärnvägen i Kovjoki och Brostugans väggmålningar.",
   "topics": [
-    "stadspresentation",
+    "turism",
     "museer",
-    "evenemang",
-    "museijärnväg",
-    "turism"
+    "kaféer",
+    "stadsbeskrivning"
   ],
   "people": [
     {
@@ -16,71 +15,88 @@
       "roles": [
         "skådespelare",
         "bokhandlare"
-      ]
+      ],
+      "description": "Samlade föremål till stadens museum."
     },
     {
-      "name": "C.A. Setterberg",
-      "alternateNames": [],
+      "name": "C. A. Setterberg",
+      "alternateNames": [
+        "C.A. Setterberg"
+      ],
       "roles": [
         "länsarkitekt"
-      ]
+      ],
+      "description": "Ritade skolan från 1862."
     },
     {
       "name": "Georg Carl von Döbeln",
-      "alternateNames": [],
+      "alternateNames": [
+        "G.C. von Döbeln"
+      ],
       "roles": [
         "generalmajor"
-      ]
+      ],
+      "description": "Ledde slaget vid Jutas."
+    },
+    {
+      "name": "J. L. Runeberg",
+      "alternateNames": [],
+      "roles": [
+        "diktare"
+      ],
+      "description": "Skrev om Döbeln vid Jutas."
     },
     {
       "name": "Gunnar Clément",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Målade Brostugans väggmålningar 1941."
     },
     {
-      "name": "J.L. Runeberg",
+      "name": "Zacharias Topelius",
       "alternateNames": [],
       "roles": [
-        "diktare"
-      ]
+        "författare"
+      ],
+      "description": "Växte upp i staden."
     }
   ],
   "places": [
     {
-      "name": "Stjärnhallen",
+      "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "allaktivitetshall"
-        }
-      ]
-    },
-    {
-      "name": "Norra Tullhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Byggnad med delar från 1600-talet, inköpt för museet.",
+      "alternateNames": [
+        "Norra Tullhuset"
+      ],
+      "description": "Norra tullhuset, köptes av museiföreningen 1951.",
       "uses": [
         {
           "use": "tullhus"
         },
         {
-          "use": "museum",
-          "startYear": 1951
+          "use": "museum"
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
-      "name": "Skolmuseet",
+      "name": "Skolbarnens museum",
       "kind": "building",
-      "alternateNames": [
-        "Skolbarnens eget museum"
-      ],
-      "description": "Museum i en skola från 1862 ritad av C.A. Setterberg.",
+      "alternateNames": [],
+      "description": "Visar skolans förändring i ett skolhus från 1862.",
       "uses": [
         {
-          "use": "skola"
+          "use": "skola",
+          "startYear": 1862
         },
         {
           "use": "museum"
@@ -88,58 +104,17 @@
       ]
     },
     {
-      "name": "Nykarleby Jernväg",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Museijärnväg om cirka två kilometer från Kovjoki station.",
-      "uses": [
-        {
-          "use": "museijärnväg",
-          "startYear": 1986
-        }
-      ],
-      "geo": {
-        "lat": 63.52536667468017,
-        "lng": 22.54687224014678,
-        "match": "name",
-        "gazetteerName": "nykarleby järnväg",
-        "gazetteerKind": "other",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Café Emma",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Kafé i stationshuset i Kovjoki.",
-      "uses": [
-        {
-          "use": "kafé"
-        }
-      ]
-    },
-    {
-      "name": "Döbelns monument",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Monument vid slagfältet vid Ytterjeppovägen, omkring tre kilometer utanför staden.",
-      "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
-        "match": "name",
-        "gazetteerName": "döbelnmonumentet vid juthas",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Vattentornet",
-      "kind": "landmark",
+      "kind": "building",
       "alternateNames": [
         "Café Panorama"
       ],
-      "description": "Tornet byggdes 1964 och har ett sommarkafé med utsikt.",
+      "description": "Byggt 1964, 69 meter över havet, med kafé.",
       "uses": [
+        {
+          "use": "vattentorn",
+          "startYear": 1964
+        },
         {
           "use": "kafé"
         }
@@ -154,12 +129,12 @@
       }
     },
     {
-      "name": "Café Brostugan",
+      "name": "Brostugan",
       "kind": "building",
       "alternateNames": [
-        "Brostugan"
+        "Café Brostugan"
       ],
-      "description": "Brovaktarstuga från 1817 med väggmålningar av Gunnar Clément.",
+      "description": "Byggd när bron kom till 1817, med väggmålningar.",
       "uses": [
         {
           "use": "kafé"
@@ -178,6 +153,7 @@
       "name": "Café Tullmagasinet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Ett av stadens kaféer.",
       "uses": [
         {
           "use": "kafé"
@@ -193,9 +169,100 @@
       }
     },
     {
+      "name": "Museijärnvägen i Kovjoki",
+      "kind": "other",
+      "alternateNames": [
+        "Nykarleby Jernväg"
+      ],
+      "description": "Smalspårig bana från Kovjoki station till riksväg 8.",
+      "uses": [
+        {
+          "use": "museijärnväg"
+        }
+      ],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kovjoki station",
+      "kind": "building",
+      "alternateNames": [
+        "Café Emma"
+      ],
+      "description": "Kafé Emma håller öppet när tågen går.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        },
+        {
+          "use": "kafé"
+        }
+      ],
+      "geo": {
+        "lat": 63.5240598,
+        "lng": 22.6970429,
+        "match": "name",
+        "gazetteerName": "kovjoki station",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Döbelnmonumentet",
+      "kind": "landmark",
+      "alternateNames": [],
+      "address": "Ytterjeppovägen",
+      "description": "Vid slagfältet tre kilometer från staden.",
+      "uses": [
+        {
+          "use": "monument"
+        }
+      ],
+      "geo": {
+        "lat": 63.47623389999999,
+        "lng": 22.5288015,
+        "match": "address",
+        "gazetteerName": "ytterjeppovägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Ytterjeppovägen",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Monumentet ligger vid vägen.",
+      "geo": {
+        "lat": 63.47623389999999,
+        "lng": 22.5288015,
+        "match": "name",
+        "gazetteerName": "ytterjeppovägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Stjärnhallen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Modern hall för många aktiviteter.",
+      "uses": [
+        {
+          "use": "idrottshall"
+        }
+      ]
+    },
+    {
       "name": "Emigranthuset Elvira",
       "kind": "building",
       "alternateNames": [],
+      "description": "Museum i Vexala.",
       "uses": [
         {
           "use": "museum"
@@ -204,8 +271,42 @@
     },
     {
       "name": "Smeds gårdsmuseum",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Museum i Socklot.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ]
+    },
+    {
+      "name": "Dock- och tomtemuseum",
       "kind": "building",
       "alternateNames": [],
+      "description": "Museum i Pensala.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ]
+    },
+    {
+      "name": "Jeppo hembygdsmuseum",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hembygdsmuseum i Jeppo.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ]
+    },
+    {
+      "name": "Munsala hembygdsmuseum",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hembygdsmuseum i Munsala.",
       "uses": [
         {
           "use": "museum"
@@ -220,101 +321,122 @@
         "year": 1808,
         "month": 9,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 september 1808"
       },
-      "description": "Generalmajor von Döbeln ledde den 13 september 1808 slaget vid Jutas, där den ryska hären slogs tillbaka.",
+      "description": "Georg Carl von Döbeln slog tillbaka den ryska hären vid Jutas.",
       "people": [
         "Georg Carl von Döbeln"
       ],
       "places": [
-        "Döbelns monument"
+        "Döbelnmonumentet"
       ]
     },
     {
-      "title": "Brostugan byggs",
+      "title": "Bron och Brostugan byggs",
       "date": {
         "year": 1817,
-        "circa": false
+        "circa": false,
+        "text": "1817"
       },
-      "description": "Brostugan byggdes i samband med att en bro byggdes över älven 1817.",
+      "description": "Brostugan i Nykarleby byggdes samtidigt som en bro över älven.",
       "people": [],
       "places": [
-        "Café Brostugan"
+        "Brostugan"
       ]
     },
     {
-      "title": "Skolhuset byggs",
+      "title": "Skolan byggs",
       "date": {
         "year": 1862,
-        "circa": false
+        "circa": false,
+        "text": "år 1862"
       },
-      "description": "Det skolhus som blivit skolmuseum härstammar från 1862 och ritades av C.A. Setterberg.",
+      "description": "Skolan i Nykarleby byggdes efter ritningar av C. A. Setterberg.",
       "people": [
-        "C.A. Setterberg"
+        "C. A. Setterberg"
       ],
       "places": [
-        "Skolmuseet"
+        "Skolbarnens museum"
       ]
     },
     {
-      "title": "Brostugans målningar",
+      "title": "Väggmålningarna i Brostugan",
       "date": {
         "year": 1941,
-        "circa": false
+        "circa": false,
+        "text": "år 1941"
       },
-      "description": "Gunnar Clément målade 1941 Brostugans väggmålningar med motiv ur stadens historia.",
+      "description": "Gunnar Clément målade scener ur Nykarlebys historia på Brostugans väggar.",
       "people": [
         "Gunnar Clément"
       ],
       "places": [
-        "Café Brostugan"
+        "Brostugan"
       ]
     },
     {
-      "title": "Museiföreningen",
+      "title": "Museiföreningen köper tullhuset",
       "date": {
         "year": 1951,
-        "circa": false
+        "circa": false,
+        "text": "1951"
       },
-      "description": "År 1951 bildades en museiförening och Norra Tullhuset köptes till museum.",
+      "description": "En museiförening bildades i Nykarleby och köpte Norra tullhuset.",
       "people": [
         "Josef Herler"
       ],
       "places": [
-        "Norra Tullhuset"
+        "Nykarleby museum"
       ]
     },
     {
       "title": "Vattentornet byggs",
       "date": {
         "year": 1964,
-        "circa": false
+        "circa": false,
+        "text": "år 1964"
       },
-      "description": "Nykarleby vattentorn byggdes 1964.",
+      "description": "Nykarlebys vattentorn byggdes.",
       "people": [],
       "places": [
         "Vattentornet"
       ]
     },
     {
-      "title": "Museijärnvägen återupplivas",
+      "title": "Järnvägen återuppstår",
       "date": {
         "year": 1986,
-        "circa": false
+        "circa": false,
+        "text": "år 1986"
       },
-      "description": "Kovjoki hembygds- och museiförening beslöt 1986 att återuppliva en del av den smalspåriga järnvägen.",
+      "description": "Föreningen i Kovjoki beslutade att bygga upp två kilometer av den smalspåriga järnvägen igen.",
       "people": [],
       "places": [
-        "Nykarleby Jernväg"
+        "Museijärnvägen i Kovjoki",
+        "Kovjoki station"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "C. A. Setterberg",
+      "place": "Skolbarnens museum",
+      "relation": "built"
+    },
+    {
+      "person": "Gunnar Clément",
+      "place": "Brostugan",
+      "relation": "worked",
+      "startYear": 1941,
+      "endYear": 1941
+    }
+  ],
   "images": [],
   "contentHash": "4e86248586c0ebf08615cd1413a381d29b200afd2e77ecf8b97e79d770e7cb37",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

@@ -1,33 +1,54 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/minrres00.html",
-  "title": "Minnen från en resa i Finland hösten 1900, av teol.dr John Ternstedt",
-  "summary": "Teologie doktor John Ternstedt skildrar en resa i Finland hösten 1900 till Nykarleby, där han bodde hos seminariedirektorn, besökte slagfältet vid Jutas och Kuddnäs och träffade Topelius syster.",
+  "title": "Minnen från en resa i Finland hösten 1900",
+  "summary": "När kejsar Alexander I kom till Nykarleby 1819 körde kusken fel och hamnade på Kuddnäs, där kejsaren kysste den lille Topelius. Det fick svensken John Ternstedt höra när han besökte staden i september 1900. På slagfältet vid Jutas köpte han en rysk järnkula av en pojke.",
   "topics": [
-    "reseskildring",
+    "resa",
     "1808–09 års krig",
-    "topelius",
-    "döbeln",
-    "seminariet"
+    "Topelius",
+    "Jutas",
+    "Kuddnäs"
   ],
   "people": [
     {
       "name": "John Ternstedt",
-      "alternateNames": [
-        "John Ternsted"
-      ],
+      "alternateNames": [],
       "roles": [
         "teologie doktor",
         "författare"
-      ]
+      ],
+      "description": "Svensk präst som reste genom Finland 1900."
     },
     {
       "name": "Schalin",
-      "alternateNames": [
-        "direktör S"
-      ],
+      "alternateNames": [],
       "roles": [
         "seminariedirektor"
-      ]
+      ],
+      "description": "Ternstedts vän och värd, systerson till Topelius."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "birthYear": 1818,
+      "roles": [
+        "författare"
+      ],
+      "description": "Föddes på Kuddnäs och fiskade gärna vid Majniemi."
+    },
+    {
+      "name": "Fru Schalin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Topelius syster, 84 år vid besöket."
+    },
+    {
+      "name": "Alexander I",
+      "alternateNames": [],
+      "roles": [
+        "kejsare"
+      ],
+      "description": "Kom av misstag till Kuddnäs 1819."
     },
     {
       "name": "Georg Carl von Döbeln",
@@ -35,86 +56,51 @@
         "Döbeln"
       ],
       "roles": [
-        "fältherre"
-      ]
+        "general"
+      ],
+      "description": "Höll på att drunkna i älven och segrade sedan vid Jutas."
     },
     {
       "name": "Adlercreutz",
       "alternateNames": [],
       "roles": [
-        "befälhavare"
-      ]
+        "general"
+      ],
+      "description": "Ledde anfallet mot Nykarleby 1808."
     },
     {
       "name": "Klingspor",
       "alternateNames": [],
       "roles": [
-        "överbefälhavare"
-      ]
-    },
-    {
-      "name": "Zacharias Topelius",
-      "alternateNames": [
-        "Topelius"
+        "fältmarskalk"
       ],
-      "birthYear": 1818,
-      "roles": [
-        "författare"
-      ]
+      "description": "Försiktig överbefälhavare 1808."
     },
     {
-      "name": "Alexander I",
+      "name": "Jankowitsch",
       "alternateNames": [],
       "roles": [
-        "kejsare"
-      ]
+        "general"
+      ],
+      "description": "Ledde de ryska trupperna i Nykarleby."
+    },
+    {
+      "name": "Wilhelmi Malmivaara",
+      "alternateNames": [],
+      "roles": [
+        "prost"
+      ],
+      "description": "Kyrkoherde i Lappo."
     }
   ],
   "places": [
-    {
-      "name": "Kovjoki station",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5240598,
-        "lng": 22.6970429,
-        "match": "name",
-        "gazetteerName": "kovjoki station",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Seminariehuset",
-      "kind": "building",
-      "alternateNames": [
-        "rektorsbostaden"
-      ],
-      "uses": [
-        {
-          "use": "seminarium"
-        }
-      ]
-    },
-    {
-      "name": "Lappo älv",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
     {
       "name": "Jutas slagfält",
       "kind": "landmark",
       "alternateNames": [
         "Jutas"
       ],
+      "description": "Här segrade Döbeln i september 1808. Kulor hittades ännu 1900.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -128,6 +114,13 @@
       "name": "Döbelnmonumentet",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Rest 1885 vid vägen.",
+      "uses": [
+        {
+          "use": "monument",
+          "startYear": 1885
+        }
+      ],
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -138,19 +131,10 @@
       }
     },
     {
-      "name": "Jutas gästgivargård",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "gästgiveri"
-        }
-      ]
-    },
-    {
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius barndomshem, fattiggård år 1900.",
       "uses": [
         {
           "use": "fattiggård"
@@ -166,12 +150,119 @@
       }
     },
     {
+      "name": "Lusthuset på Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här ville Schalin ordna ett litet Topeliusmuseum.",
+      "uses": [
+        {
+          "use": "lusthus"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ternstedt bodde i direktorns bostad.",
+      "uses": [
+        {
+          "use": "seminarium"
+        },
+        {
+          "use": "bostad"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Ryssarna brände den långa träbron på midsommardagen 1808.",
+      "uses": [
+        {
+          "use": "bro"
+        }
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Lappo älf"
+      ],
+      "description": "Döbeln kastade sig i den för att vada över.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kovjoki station",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Härifrån gick en smal bana till staden.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5240598,
+        "lng": 22.6970429,
+        "match": "name",
+        "gazetteerName": "kovjoki station",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby järnväg",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Smal bana på sju kilometer från Kovjoki till staden.",
+      "uses": [
+        {
+          "use": "järnväg"
+        }
+      ],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Majniemi",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius sommarställe i skärgården.",
       "uses": [
         {
-          "use": "lantställe"
+          "use": "sommarställe"
         }
       ],
       "geo": {
@@ -186,20 +277,23 @@
   ],
   "events": [
     {
-      "title": "Striden vid Nykarleby bro",
+      "title": "Striden i Nykarleby",
       "date": {
         "year": 1808,
+        "month": 6,
         "circa": false,
-        "text": "midsommardagen 1808"
+        "text": "midsommardagen"
       },
-      "description": "Midsommardagen 1808 satte ryssarna eld på den långa träbron i Nykarleby, och Döbeln, som var nära att drunkna i älven, förföljde dem mot Jutas.",
+      "description": "Ryssarna brände bron i Nykarleby och drog sig undan. Döbeln kastade sig i älven och höll på att drunkna.",
       "people": [
         "Georg Carl von Döbeln",
-        "Adlercreutz"
+        "Adlercreutz",
+        "Klingspor",
+        "Jankowitsch"
       ],
       "places": [
-        "Lappo älv",
-        "Jutas slagfält"
+        "Storbron",
+        "Nykarleby älv"
       ]
     },
     {
@@ -208,9 +302,10 @@
         "year": 1808,
         "month": 9,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 september"
       },
-      "description": "Den 13 september 1808 höll den febersjuke Döbelns brigad vägskälet vid Jutas mot ryssarna så att den svensk-finska härens väg norrut hölls öppen.",
+      "description": "Den febersjuke Döbeln red till Jutas och slog tillbaka ryssarna, så att den svenska hären kunde dra sig undan.",
       "people": [
         "Georg Carl von Döbeln"
       ],
@@ -219,15 +314,32 @@
       ]
     },
     {
-      "title": "Topelius föds på Kuddnäs",
+      "title": "Zacharias Topelius föds",
       "date": {
         "year": 1818,
         "month": 1,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 jan. 1818"
       },
-      "description": "Zacharias Topelius föddes den 14 januari 1818 på Kuddnäs utanför Nykarleby.",
+      "description": "Zacharias Topelius föddes på Kuddnäs.",
       "people": [
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Kejsaren kör fel",
+      "date": {
+        "year": 1819,
+        "circa": false,
+        "text": "1819"
+      },
+      "description": "Kejsar Alexander I hamnade av misstag på Kuddnäs och kysste den lille Zacharias Topelius.",
+      "people": [
+        "Alexander I",
         "Zacharias Topelius"
       ],
       "places": [
@@ -238,24 +350,46 @@
       "title": "Döbelnmonumentet reses",
       "date": {
         "year": 1885,
-        "circa": false
+        "circa": false,
+        "text": "1885"
       },
-      "description": "År 1885 restes det egentliga Döbelnmonumentet vid vägen på Jutas slagfält.",
-      "people": [],
+      "description": "Ett monument över Döbeln restes på slagfältet vid Jutas.",
+      "people": [
+        "Georg Carl von Döbeln"
+      ],
       "places": [
         "Döbelnmonumentet"
+      ]
+    },
+    {
+      "title": "Ternstedt lämnar Nykarleby",
+      "date": {
+        "year": 1900,
+        "month": 9,
+        "day": 19,
+        "circa": false,
+        "text": "Den 19 september"
+      },
+      "description": "Den svenske prästen John Ternstedt reste vidare efter några dagar hos direktor Schalin.",
+      "people": [
+        "John Ternstedt",
+        "Schalin"
+      ],
+      "places": [
+        "Nykarleby seminarium"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Döbeln ligger febersjuk på en soffa när krigsrådet börjar tala om att ge upp. Han far upp, kräver en häst och rider genom natten för att hinna före ryssarna till vägskälet vid Jutas.",
-    "reason": "Ett dramatiskt vändpunktsögonblick med tydlig hjälte och tidspress.",
+    "potential": "high",
+    "pitch": "Kejsarens vagn ska in till staden, men kusken ser en allé full av facklor och svänger fel. På gårdsplanen står en barnsköterska med en liten pojke på armen. Kejsaren kliver ur, tar pojken och ger honom en kyss. Pojken blir landets sagofarbror.",
+    "reason": "Ett enkelt misstag får världens mäktigaste att möta en liten framtida sagoberättare.",
     "characters": [
-      "Georg Carl von Döbeln"
+      "Alexander I",
+      "Zacharias Topelius"
     ],
     "places": [
-      "Jutas slagfält"
+      "Kuddnäs"
     ]
   },
   "pageType": "story",
@@ -269,13 +403,18 @@
     },
     {
       "person": "Schalin",
-      "place": "Seminariehuset",
+      "place": "Nykarleby seminarium",
       "relation": "lived"
+    },
+    {
+      "person": "Schalin",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
     }
   ],
   "images": [],
   "contentHash": "25da119c50eab6642d16018ef03635d3eafa02339025fb55f2b475fdfb1b175e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

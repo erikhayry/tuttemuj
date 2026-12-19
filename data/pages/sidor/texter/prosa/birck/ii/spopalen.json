@@ -1,78 +1,88 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/spopalen.htm",
   "title": "Spöpålen",
-  "summary": "Spöpålen stod före branden utanför rådhuset i Nykarleby och flyttades ut när någon dömts till spöstraff. Fr. Edv. Henelius ögonvittnesskildring från 1860-talet visar en blodig exekution inför skolpojkar; här berättas också om avrättningar och brottslighet.",
+  "summary": "Före branden stod spöpålen utanför rådhuset i Nykarleby, och senare ställdes den upp vid sockenstugan eller sockenmagasinet. Skolpojken Frans Edvard Henelius såg på 1860-talet en man få 40 par spö medan lärare och elever tittade på. Fången hade själv fått skära spöna.",
   "topics": [
-    "straff",
-    "spöpålen",
-    "brott",
-    "rättsväsen"
+    "spöstraff",
+    "brott och straff",
+    "avrättningar"
   ],
   "people": [
     {
-      "name": "Fr. Edv. Henelius",
+      "name": "Frans Edvard Henelius",
       "alternateNames": [
-        "Frans Edvard Henelius"
+        "Fr. Edv. Henelius"
       ],
       "roles": [
-        "skolpojke",
-        "vittne"
-      ]
+        "skolpojke"
+      ],
+      "description": "Såg tre spöstraff under sin skoltid 1866–71 och beskrev ett av dem."
     },
     {
       "name": "Grönlund",
       "alternateNames": [],
       "roles": [
         "skomakare",
-        "profoss"
-      ]
-    },
-    {
-      "name": "Tonaback-Jutt",
-      "alternateNames": [
-        "Jutt"
+        "profoss",
+        "underofficer"
       ],
-      "roles": []
-    },
-    {
-      "name": "Matts Holma",
-      "alternateNames": [],
-      "roles": []
+      "description": "Skomakare från landsförsamlingen som delade ut spöstraffen."
     },
     {
       "name": "John Lybeck",
       "alternateNames": [],
       "roles": [
         "arkitekt"
-      ]
+      ],
+      "description": "Mindes 1913 spöstraffen från sin barndom."
+    },
+    {
+      "name": "Tonaback-Jutt",
+      "alternateNames": [
+        "Jutt"
+      ],
+      "roles": [],
+      "description": "Fick spö 1866 eller 1867 för en svårare stöld."
+    },
+    {
+      "name": "Matts Holma",
+      "alternateNames": [
+        "Hollma"
+      ],
+      "roles": [],
+      "description": "Medbrottsling som slapp undan med böter."
     },
     {
       "name": "Sundström",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Betalade Matts Holmas böter."
     },
     {
       "name": "Johan Blåman",
       "alternateNames": [],
       "roles": [
         "bonde"
-      ]
+      ],
+      "description": "Såg avrättningen på Munsala avrättningsplats 1805."
+    },
+    {
+      "name": "Maria",
+      "alternateNames": [],
+      "roles": [
+        "piga"
+      ],
+      "description": "Piga från Jalasjärvi som tjänade hos hattmakare Henelius och avrättades 1805."
     },
     {
       "name": "Henelius",
       "alternateNames": [],
       "roles": [
         "hattmakare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Marias husbonde i Nykarleby 1804."
     }
   ],
   "places": [
@@ -80,6 +90,7 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Utanför rådhuset stod spöpålen före branden.",
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -90,19 +101,13 @@
       }
     },
     {
-      "name": "Spöpålen",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Flyttbar straffpåle, före branden utanför rådhuset."
-    },
-    {
       "name": "Sockenstugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Pålen förvarades senare i farstun.",
+      "description": "Pålen förvarades i farstun och ställdes ut här när en stadsbo skulle straffas.",
       "uses": [
         {
-          "use": "straffplats"
+          "use": "spöplats"
         }
       ],
       "geo": {
@@ -118,80 +123,104 @@
       "name": "Sockenmagasinet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här ställdes pålen upp när en landsbo skulle straffas.",
       "uses": [
         {
-          "use": "straffplats"
+          "use": "spöplats"
         }
       ]
     },
     {
+      "name": "Herpes-potten",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Vattenpott nära spöplatsen, där man hämtade vatten till den straffade."
+    },
+    {
       "name": "Munsala sockens avrättningsplats",
-      "kind": "landmark",
-      "alternateNames": []
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här halshöggs pigan Maria 1805.",
+      "uses": [
+        {
+          "use": "avrättningsplats"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Avrättning av pigan Maria",
+      "title": "Pigan Maria avrättas",
       "date": {
         "year": 1805,
         "month": 3,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "den 30 mars 1805"
       },
-      "description": "Pigan Maria, som tjänat hos hattmakare Henelius i Nykarleby, avrättades för barnamord på Munsala sockens avrättningsplats.",
+      "description": "Pigan Maria, som hade tjänat hos hattmakare Henelius i Nykarleby, halshöggs på Munsala avrättningsplats efter fem hugg.",
       "people": [
-        "Henelius",
-        "Johan Blåman"
+        "Maria",
+        "Johan Blåman",
+        "Henelius"
       ],
       "places": [
         "Munsala sockens avrättningsplats"
       ]
     },
     {
-      "title": "Dödsstraffen ersätts av deportation",
+      "title": "Tonaback-Jutt får spö",
       "date": {
-        "year": 1829,
-        "circa": false
+        "year": 1866,
+        "circa": true,
+        "text": "1866 eller 1867"
       },
-      "description": "Från 1829 deporterades dödsdömda till Sibirien i stället för att avrättas i fredstid.",
-      "people": [],
+      "description": "Tonaback-Jutt kördes på kärra till spöplatsen i Nykarleby och straffades för stöld, medan hans kumpan Matts Holma slapp med böter.",
+      "people": [
+        "Tonaback-Jutt",
+        "Matts Holma",
+        "Sundström"
+      ],
       "places": []
     },
     {
-      "title": "Tonaback-Jutt slår spö",
+      "title": "Sju dödsdomar på ett halvår",
       "date": {
-        "year": 1866,
-        "endYear": 1867,
+        "year": 1848,
         "circa": false,
-        "text": "1866 eller 1867"
+        "text": "Under förra halvåret 1848"
       },
-      "description": "Tonaback-Jutt straffades med spöslitning i Nykarleby för en svår stöld.",
-      "people": [
-        "Tonaback-Jutt",
-        "Matts Holma"
-      ],
+      "description": "I Nykarleby stad och domsaga fälldes sju dödsdomar på ett halvår, efter ett rån och ett dråp på stadens gator.",
+      "people": [],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En kort, undersätsig fånge lovar kaxigt att inte klaga under spöslitningen. Skolpojkarna trängs för att se, och snart vrålar mannen om nåd medan länsman står med uret och räknar slagen.",
-    "reason": "En detaljrik ögonvittnesskildring med tydlig dramaturgi, men grym.",
+    "pitch": "En kaxig fånge lovar att inte klaga när han ska få 40 par spö vid sockenmagasinet. Skolpojkarna tränger sig för nära, länsmannen räknar slagen med klockan i handen, och snart ropar mannen på nåd på finska.",
+    "reason": "Scenen är sedd med en skolpojkes ögon, steg för steg från skryt till bön om nåd.",
     "characters": [
-      "Fr. Edv. Henelius",
+      "Frans Edvard Henelius",
       "Grönlund"
     ],
     "places": [
-      "Spöpålen",
-      "Sockenmagasinet"
+      "Sockenmagasinet",
+      "Herpes-potten"
     ]
   },
-  "pageType": "story",
-  "relations": [],
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Maria",
+      "place": "Munsala sockens avrättningsplats",
+      "relation": "died",
+      "startYear": 1805,
+      "endYear": 1805
+    }
+  ],
   "images": [],
   "contentHash": "caed940a74dd31d9a0eb0fd909528bc277e14fc73d9f40253008c57c57d29eef",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:48:28.910Z"
 }

@@ -1,23 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/ebnystad.htm",
   "title": "Den nya stadsplanen av år 1858",
-  "summary": "Efter branden fick Nykarleby 1858 en ny rutplan av länsarkitekten C. A. Edelfelt, med breda gator, brandgator och boulevarder planterade med lövträd. Planen indelade staden i 36 kvarter och ökade dess areal teoretiskt drygt tre gånger.",
+  "summary": "Dagens rutnät i Nykarleby ritades 1858 av arkitekten Carl Albert Edelfelt efter branden. Breda gator, torg och lövträd skulle hindra nya bränder, och staden gjordes på papperet tre gånger större än förr. Planen hade 36 kvarter och 149 tomter, men byggdes aldrig ut helt.",
   "topics": [
     "stadsplan",
-    "stadsbranden",
-    "brandsäkerhet",
-    "tomter",
+    "branden 1858",
+    "arkitektur",
     "gator"
   ],
   "people": [
     {
       "name": "Carl Albert Edelfelt",
-      "alternateNames": [
-        "Edelfelt"
-      ],
+      "alternateNames": [],
       "roles": [
         "länsarkitekt"
-      ]
+      ],
+      "description": "Ritade stadsplanen."
     },
     {
       "name": "C. A. Setterberg",
@@ -26,58 +24,46 @@
       "deathYear": 1871,
       "roles": [
         "arkitekt"
-      ]
+      ],
+      "description": "Gjorde Vasas stadsplan, som var förebild."
     },
     {
       "name": "Alexander II",
       "alternateNames": [],
       "roles": [
         "kejsare"
-      ]
+      ],
+      "description": "Godkände planen."
     },
     {
       "name": "L. P. Kjäldström",
-      "alternateNames": [
-        "Kjäldström"
-      ],
+      "alternateNames": [],
       "roles": [
         "skeppsbyggmästare"
-      ]
+      ],
+      "description": "Beskrev och avvägde planen."
     },
     {
       "name": "O. W. Kjellman",
       "alternateNames": [],
       "roles": [
         "kommissionslantmätare"
-      ]
+      ],
+      "description": "Ritade kartan 1860."
+    },
+    {
+      "name": "Lindhagen",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gjorde en stadsplan 1875."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Gamla staden",
-      "kind": "district",
-      "alternateNames": [
-        "Huvudstaden",
-        "gamla delen av staden"
-      ]
-    },
-    {
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
+      "description": "Hade 46 tomter enligt planen.",
       "geo": {
         "lat": 63.5223479,
         "lng": 22.5198902,
@@ -88,8 +74,14 @@
       }
     },
     {
+      "name": "Gamla staden",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Hade 103 tomter enligt planen."
+    },
+    {
       "name": "Torget",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
       "geo": {
         "lat": 63.522438,
@@ -99,53 +91,92 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Seminarieområdet",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Kvarter 34, där marken varken fylldes eller sänktes.",
+      "geo": {
+        "lat": 63.52644342970428,
+        "lng": 22.52616251450928,
+        "match": "name",
+        "gazetteerName": "seminarieområdet",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Stadsplanen godkänns",
+      "title": "Edelfelt ritar stadsplanen",
+      "date": {
+        "year": 1858,
+        "month": 5,
+        "circa": false,
+        "text": "i maj 1858"
+      },
+      "description": "Länsarkitekten Carl Albert Edelfelt gjorde en ny stadsplan för det nedbrunna Nykarleby.",
+      "people": [
+        "Carl Albert Edelfelt"
+      ],
+      "places": [
+        "Nystaden",
+        "Gamla staden"
+      ]
+    },
+    {
+      "title": "Kejsaren godkänner planen",
       "date": {
         "year": 1858,
         "month": 9,
         "day": 27,
-        "circa": false
+        "circa": false,
+        "text": "den 27 sept. 1858"
       },
-      "description": "Kejsar Alexander II godkände C. A. Edelfelts nya stadsplan för det brunna Nykarleby.",
+      "description": "Kejsar Alexander II godkände den nya stadsplanen för Nykarleby.",
       "people": [
-        "Alexander II",
-        "Carl Albert Edelfelt"
+        "Alexander II"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     },
     {
-      "title": "Stadsplanen avvägs",
+      "title": "Gatorna vägs av",
       "date": {
         "year": 1859,
         "circa": false
       },
-      "description": "L. P. Kjäldström avvägde Nykarlebys nya stadsplan, varefter gator och torg fylldes ut eller sänktes.",
+      "description": "L. P. Kjäldström bestämde hur gator och torg i Nykarleby skulle fyllas ut eller sänkas, ibland med två alnar.",
       "people": [
         "L. P. Kjäldström"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     },
     {
-      "title": "Gator och torg namnges",
+      "title": "Gator och torg får namn",
       "date": {
         "year": 1860,
         "month": 5,
         "day": 5,
-        "circa": false
+        "circa": false,
+        "text": "Den 5 maj 1860"
       },
-      "description": "Nykarleby indelades i stadsdelar och gator, torg och andra allmänna platser fick bestämda namn.",
+      "description": "Nykarleby delades in i stadsdelar och gator, torg och allmänna platser fick sina namn.",
       "people": [],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
+    },
+    {
+      "title": "Guvernören godkänner namnen",
+      "date": {
+        "year": 1860,
+        "month": 5,
+        "day": 16,
+        "circa": false,
+        "text": "Den 16 maj s.å."
+      },
+      "description": "Guvernören godkände förslaget till stadsdelar och gatunamn i Nykarleby.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -154,6 +185,6 @@
   "images": [],
   "contentHash": "26d9fbb6488004699c16037842421c409a1942a6aa48ae838c0899ded202d46e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:08:57.375Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:14:13.372Z"
 }

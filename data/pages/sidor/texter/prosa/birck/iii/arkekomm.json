@@ -1,56 +1,53 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/arkekomm.htm",
   "title": "Arkeologiska kommissionen yttrar sig",
-  "summary": "År 1964 inventerade arkeologiska kommissionen Nykarlebys gamla hus och pekade ut 44 gårdar värda att skydda, men många revs snart. Erik Birck berättar om rivningsvågen, kritiken mot stadsplanen 1966 och 1970-talets byggboom.",
+  "summary": "År 1964 pekade arkeologiska kommissionen ut 44 gårdar i Nykarleby som värda att skydda, men listan kom för sent. Flera revs strax efteråt, och även den gamla sockenstugan försvann. Nya höghus planerades för en stad fem gånger större än den verkliga.",
   "topics": [
-    "byggnadsvård",
     "rivningar",
+    "byggnadsvård",
     "stadsplan",
-    "bostadsbyggande",
-    "kulturarv"
+    "bostadsbyggande"
   ],
   "people": [
     {
       "name": "Marita Hagner",
       "alternateNames": [],
       "roles": [
-        "teknologie licentiat"
-      ]
+        "arkitekturforskare"
+      ],
+      "description": "Kritiserade stadsplanen 1972 och kartlade husen."
     },
     {
       "name": "Wikstedt",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "stadsplanerare"
+      ],
+      "description": "Gjorde den överdimensionerade stadsplanen."
     },
     {
-      "name": "Ernest Eklund",
-      "alternateNames": [
-        "Eklund"
-      ],
+      "name": "Eklund",
+      "alternateNames": [],
       "roles": [
         "stadsdirektör"
-      ]
+      ],
+      "description": "Räknade 1965 med 2 000 invånare i staden år 1990."
     },
     {
       "name": "Sigvald Blomqvist",
       "alternateNames": [],
       "roles": [
         "planeringssekreterare"
-      ]
+      ],
+      "description": "Gjorde upp bostadsprogrammet 1975."
     },
     {
       "name": "Krister Backlund",
       "alternateNames": [],
       "roles": [
         "kommunalbyggmästare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Gjorde upp bostadsprogrammet 1975."
     }
   ],
   "places": [
@@ -59,6 +56,13 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Döbelns gränd 3",
+      "description": "Byggdes om till affärshus 1964.",
+      "uses": [
+        {
+          "use": "affärshus",
+          "startYear": 1964
+        }
+      ],
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -69,27 +73,27 @@
       }
     },
     {
-      "name": "Döbelns gränd",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5220775087621,
-        "lng": 22.525682630490916,
-        "match": "name",
-        "gazetteerName": "döbelns gränd",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Herlers gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Herlers hus"
+      ],
+      "address": "Nygård",
+      "description": "Ett av husen som klarade branden 1858.",
+      "geo": {
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
+        "match": "address",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     },
     {
       "name": "Heikelska gården",
       "kind": "building",
       "alternateNames": [],
+      "description": "Ett av husen som klarade branden 1858.",
       "geo": {
         "lat": 63.52168176762176,
         "lng": 22.525897480773796,
@@ -100,15 +104,25 @@
       }
     },
     {
-      "name": "Trivialskolan",
+      "name": "Rådhuset",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Del av rådhuset.",
+      "alternateNames": [
+        "Trivialskolan"
+      ],
+      "description": "En del ansågs vara kvar av trivialskolan från 1641.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "rådhus"
+        }
+      ],
       "geo": {
-        "lat": 63.521920603003906,
-        "lng": 22.52700863939408,
+        "lat": 63.5220214,
+        "lng": 22.5268777,
         "match": "name",
-        "gazetteerName": "trivialskolan",
+        "gazetteerName": "rådhuset",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -116,8 +130,10 @@
     {
       "name": "Herlers museum",
       "kind": "building",
-      "alternateNames": [],
-      "description": "F.d. norra tullhuset.",
+      "alternateNames": [
+        "Norra tullhuset"
+      ],
+      "description": "Den äldsta delen anses vara från 1600-talet.",
       "uses": [
         {
           "use": "tullhus"
@@ -139,6 +155,8 @@
       "name": "Pensars gård",
       "kind": "building",
       "alternateNames": [],
+      "address": "kvarter 202",
+      "description": "Ett av de värdefulla husen i listan från 1978.",
       "geo": {
         "lat": 63.52300251896424,
         "lng": 22.528289334287365,
@@ -151,8 +169,13 @@
     {
       "name": "Lybeckska gården",
       "kind": "building",
-      "alternateNames": [
-        "De gamlas hem"
+      "alternateNames": [],
+      "address": "kvarter 203",
+      "description": "Användes som De gamlas hem.",
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
       ],
       "geo": {
         "lat": 63.524822180066515,
@@ -164,123 +187,28 @@
       }
     },
     {
-      "name": "Borgaregatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5232479,
-        "lng": 22.5356973,
-        "match": "name",
-        "gazetteerName": "borgaregatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "V. Esplanadgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52218544975374,
-        "lng": 22.530324736737978,
-        "match": "name",
-        "gazetteerName": "västra esplanadgatan",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Bankgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5222074,
-        "lng": 22.5351597,
-        "match": "name",
-        "gazetteerName": "bankgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Lybecksgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5242987,
-        "lng": 22.536147,
-        "match": "name",
-        "gazetteerName": "lybecksgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Kyrkogatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52292689999999,
-        "lng": 22.5276398,
-        "match": "name",
-        "gazetteerName": "kyrkogatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Holmströmska gården",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Kuddnäs",
-      "kind": "farm",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
+      "address": "kvarter 201",
+      "description": "Värdefullt hus i listan från 1978."
     },
     {
-      "name": "Brostugan",
+      "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
+      "address": "kvarter 203",
+      "description": "Värdefullt hus i listan från 1978.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
-        "lat": 63.522469,
-        "lng": 22.5233788,
+        "lat": 63.5241233,
+        "lng": 22.5285013,
         "match": "name",
-        "gazetteerName": "brostugan",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Stadskvarnen",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5209475,
-        "lng": 22.5250358,
-        "match": "name",
-        "gazetteerName": "stadskvarnen",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "S:ta Birgitta kyrka",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522607735052134,
-        "lng": 22.526510424138955,
-        "match": "name",
-        "gazetteerName": "sankta birgitta kyrkan",
+        "gazetteerName": "apoteket",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -289,6 +217,7 @@
       "name": "Sockenstugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Stod på samma plats sedan åtminstone 1649 och revs till slut.",
       "uses": [
         {
           "use": "sockenstuga"
@@ -304,22 +233,102 @@
       }
     },
     {
-      "name": "Nystaden",
-      "kind": "district",
+      "name": "S:ta Birgitta kyrka",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Byggd 1708–1710, med klockstapel från 1702.",
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1710
+        }
+      ],
       "geo": {
-        "lat": 63.5223479,
-        "lng": 22.5198902,
+        "lat": 63.522607735052134,
+        "lng": 22.526510424138955,
         "match": "name",
-        "gazetteerName": "nystaden",
-        "gazetteerKind": "district",
+        "gazetteerName": "sankta birgitta kyrkan",
+        "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Listades som historiskt värdefullt 1978.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Listades som värdefull 1978.",
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brostuguberget",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Sprängdes för att bredda Seminariegatan.",
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostuguberget",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadskvarnen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Listades som värdefull 1978.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
+      "geo": {
+        "lat": 63.5209475,
+        "lng": 22.5250358,
+        "match": "name",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gamla hamnen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Stenkaj från omkring 1700.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ]
     },
     {
       "name": "Seminariegatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Breddades och asfalterades, vilket ändrade stadsdelen.",
       "geo": {
         "lat": 63.5261522,
         "lng": 22.5248821,
@@ -330,41 +339,16 @@
       }
     },
     {
-      "name": "Andrasjövägen",
-      "kind": "street",
+      "name": "Nystaden",
+      "kind": "district",
       "alternateNames": [],
+      "description": "Fick en ny plan med våningshus 1974.",
       "geo": {
-        "lat": 63.5219692,
-        "lng": 22.4894431,
+        "lat": 63.5223479,
+        "lng": 22.5198902,
         "match": "name",
-        "gazetteerName": "andrasjövägen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Mellangatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5256472,
-        "lng": 22.5228374,
-        "match": "name",
-        "gazetteerName": "mellangatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Skogsparken",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5266819425088,
-        "lng": 22.517727743444205,
-        "match": "name",
-        "gazetteerName": "skogsparken",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "nystaden",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
@@ -372,20 +356,22 @@
       "name": "Jöns Drakes väg",
       "kind": "street",
       "alternateNames": [],
-      "address": "på Källbacken",
+      "address": "Källbacken",
+      "description": "Här byggdes centrums enda våningshus 1975.",
       "geo": {
-        "lat": 63.5287676,
-        "lng": 22.5356601,
-        "match": "name",
-        "gazetteerName": "jöns drakes väg",
-        "gazetteerKind": "street",
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "address",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
         "source": "nkby-2018"
       }
     },
     {
       "name": "Källbacken",
-      "kind": "other",
+      "kind": "district",
       "alternateNames": [],
+      "description": "Område där nya våningshus byggdes.",
       "geo": {
         "lat": 63.52508289999999,
         "lng": 22.5386329,
@@ -394,55 +380,44 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Hagalund",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "pensionärsbostadshus"
-        }
-      ],
-      "geo": {
-        "lat": 63.519185566198,
-        "lng": 22.531305293375013,
-        "match": "name",
-        "gazetteerName": "hagalund",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Inventering av gamla hus",
+      "title": "Gamla hus inventeras",
       "date": {
         "year": 1964,
         "circa": false,
-        "text": "våren 1964"
+        "text": "Våren 1964"
       },
-      "description": "Arkeologiska kommissionen inventerade den äldre bebyggelsen och ansåg 44 gårdsnummer i Nykarleby värdefulla.",
+      "description": "Arkeologiska kommissionen listade 44 gårdar i Nykarleby som borde skyddas mot rivning.",
       "people": [],
-      "places": []
+      "places": [
+        "Döbelns gård",
+        "Herlers gård",
+        "Heikelska gården",
+        "Rådhuset"
+      ]
     },
     {
-      "title": "Ny stadsplan",
-      "date": {
-        "year": 1966,
-        "circa": false
-      },
-      "description": "Stadsplanen från 1966 kritiserades häftigt av utomstående för rivningar och för stora nybyggen.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Livligt byggår",
+      "title": "Byggåret 1973",
       "date": {
         "year": 1973,
-        "circa": false
+        "circa": false,
+        "text": "År 1973"
       },
-      "description": "År 1973 byggdes radhus, flervåningshus, egnahemshus och flera industribyggnader i Nykarleby.",
+      "description": "Radhus, flervåningshus och ett tjugotal egnahemshus byggdes i Nykarleby.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Pengar till renovering",
+      "date": {
+        "year": 1980,
+        "circa": false,
+        "text": "1980"
+      },
+      "description": "110 nykarlebybor sökte statligt bidrag för att rusta upp gamla bostäder.",
       "people": [],
       "places": []
     }
@@ -453,6 +428,6 @@
   "images": [],
   "contentHash": "7d5528e95711835448c410732fefaa812d66854b1a244c9ea137391cc1838855",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

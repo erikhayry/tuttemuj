@@ -1,22 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/guvernan.htm",
   "title": "Guvernanterna Emma Nyberg och Kitty Åberg",
-  "summary": "På 1850-talet anställde några familjer i Nykarleby guvernanterna Emma Nyberg och Kitty Åberg för sina döttrar. ”Tant Kitty” undervisade i hemmen och blev mycket omtyckt.",
+  "summary": "Några av Nykarlebys köpmansfamiljer gick samman och anställde en guvernant åt sina flickor, först Emma Nyberg och sedan den omtyckta Kitty Åberg. I hyrda hörnrum läste flickorna franska, tyska och världshistoria, medan tant Kitty ropade takten till pianoövningarna. År 1860 reste hon utomlands, men då hade hon redan startat en ny skola.",
   "topics": [
-    "guvernanter",
-    "flickors undervisning",
-    "privatundervisning",
-    "1800-talet"
+    "guvernant",
+    "flickors utbildning",
+    "skola"
   ],
   "people": [
     {
       "name": "Emma Sofia Nyberg",
       "alternateNames": [
-        "Emma Nyberg"
+        "Emma Nyberg",
+        "Emma Krohn"
       ],
       "roles": [
         "guvernant"
-      ]
+      ],
+      "description": "Gift 1862 med Julius Krohn."
     },
     {
       "name": "Kitty Åberg",
@@ -31,6 +32,7 @@
       "name": "Julius Krohn",
       "alternateNames": [],
       "roles": [
+        "docent",
         "professor"
       ]
     },
@@ -58,14 +60,14 @@
       ]
     },
     {
-      "name": "Sandra Falck",
+      "name": "Mimmi Lybeck",
       "alternateNames": [],
       "roles": [
         "elev"
       ]
     },
     {
-      "name": "Mimmi Lybeck",
+      "name": "Sandra Falck",
       "alternateNames": [],
       "roles": [
         "elev"
@@ -88,13 +90,8 @@
     {
       "name": "Z. Schalin",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
       "roles": [
-        "författare"
+        "skribent"
       ]
     }
   ],
@@ -103,14 +100,11 @@
       "name": "Rechardtska byggningen",
       "kind": "building",
       "alternateNames": [
-        "Heikelska gården",
-        "Kivinen"
+        "Heikelska gården"
       ],
-      "address": "tomt nr 136",
+      "address": "tomten nr 136",
+      "description": "Familjen Berger bodde här i norra ändan efter branden, och i nordvästra hörnkammaren höll guvernanten skola.",
       "uses": [
-        {
-          "use": "bostad"
-        },
         {
           "use": "skola"
         }
@@ -127,25 +121,42 @@
   ],
   "events": [
     {
-      "title": "Kitty Åbergs undervisning upphör",
+      "title": "Kitty Åberg lämnar Nykarleby",
       "date": {
         "year": 1860,
-        "circa": false
+        "circa": false,
+        "text": "Därefter (1860)"
       },
-      "description": "Efter två års undervisning reste guvernanten Kitty Åberg utomlands och eleverna i Nykarleby skingrades.",
+      "description": "Guvernanten Kitty Åberg reste utomlands från Nykarleby efter två års undervisning, och hennes elever skingrades.",
       "people": [
         "Kitty Åberg"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "I ett hyrt hörnrum i 1850-talets Nykarleby samlas en handfull flickor kring tant Kitty, guvernanten med de milda ögonen. Hon förklarar i stället för att plugga in, öppnar världshistorien för dem och ropar \"takt, takt!\" från salen när de spelar.",
+    "reason": "Varma minnesbilder och en lärare som förändrar flickornas värld ger en liten, levande skolberättelse.",
+    "characters": [
+      "Kitty Åberg",
+      "Hanna Sundström",
+      "Rosa Dyhr",
+      "Mimmi Lybeck"
+    ],
+    "places": []
+  },
   "pageType": "article",
   "relations": [
     {
       "person": "Emma Sofia Nyberg",
       "place": "Rechardtska byggningen",
       "relation": "lived"
+    },
+    {
+      "person": "Emma Sofia Nyberg",
+      "place": "Rechardtska byggningen",
+      "relation": "worked"
     },
     {
       "person": "Kitty Åberg",
@@ -156,6 +167,6 @@
   "images": [],
   "contentHash": "8ca35bd32f7652fa21addd9b2b3e53508d8894931faff623eabec01051fca268",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

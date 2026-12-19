@@ -1,65 +1,60 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkby_urbfin.html",
-  "title": "Uusikaarlepyy i Urbes Finlandiae, historisk stadsatlas av Jussi Iltanen",
-  "summary": "Finskspråkig översikt med kartor över Nykarlebys utveckling: stadsrättigheterna 1620, branden 1858, hamnens flyttningar, seminariet 1873 och järnvägarna från 1899 till nedläggningen 1982.",
+  "title": "Uusikaarlepyy i Urbes Finlandiae",
+  "summary": "Efter branden 1858 ville man flytta hela Nykarleby till Karvat i Oravais, men Karl Albert Edelfelt ritade en ny stadsplan på den gamla platsen. Texten på finska följer staden från 1620 till 2004. Kartorna visar hur hamnen, järnvägarna och riksvägen har flyttats.",
   "topics": [
-    "stadsutveckling",
     "kartor",
+    "stadsplan",
     "hamn",
     "järnväg",
-    "stadsplan"
+    "vapen"
   ],
   "people": [
+    {
+      "name": "Gustav II Adolf",
+      "alternateNames": [
+        "Kustaa II Aadolf"
+      ],
+      "roles": [
+        "kung"
+      ],
+      "description": "Gav staden dess rättigheter 1620."
+    },
+    {
+      "name": "Olof Bure",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gjorde den första stadsplanen."
+    },
+    {
+      "name": "Karl Albert Edelfelt",
+      "alternateNames": [],
+      "roles": [
+        "arkitekt"
+      ],
+      "description": "Gjorde stadsplanen efter branden."
+    },
+    {
+      "name": "Gunnar Clément",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gjorde stadens vapen 1943."
+    },
     {
       "name": "Jussi Iltanen",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
-    },
-    {
-      "name": "Gunnar Clément",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Olof Bure",
-      "alternateNames": [
-        "Olof Buren"
       ],
-      "roles": []
-    },
-    {
-      "name": "Karl Albert Edelfelt",
-      "alternateNames": [],
-      "roles": []
+      "description": "Skrev den historiska atlasen 2004."
     }
   ],
   "places": [
     {
-      "name": "Lepo by",
-      "kind": "village",
-      "alternateNames": [
-        "Lepon kylä"
-      ]
-    },
-    {
-      "name": "Bonäs",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.42140101603979,
-        "lng": 22.262697788821946,
-        "match": "name",
-        "gazetteerName": "bonäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Andra sjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
+      "description": "Hamn från 1865 vid Bonäs, tre kilometer väster om staden.",
       "uses": [
         {
           "use": "hamn",
@@ -76,11 +71,26 @@
       }
     },
     {
+      "name": "Bonäs",
+      "kind": "village",
+      "alternateNames": [
+        "Bonäsi"
+      ],
+      "description": "Hit flyttades hamnen.",
+      "geo": {
+        "lat": 63.42140101603979,
+        "lng": 22.262697788821946,
+        "match": "name",
+        "gazetteerName": "bonäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Nålören",
       "kind": "island",
-      "alternateNames": [
-        "Nålöreni"
-      ],
+      "alternateNames": [],
+      "description": "En av de tidigare hamnplatserna.",
       "uses": [
         {
           "use": "hamn"
@@ -99,6 +109,7 @@
       "name": "Åminne",
       "kind": "other",
       "alternateNames": [],
+      "description": "En av de tidigare hamnplatserna.",
       "uses": [
         {
           "use": "hamn"
@@ -117,8 +128,9 @@
       "name": "Alörn",
       "kind": "island",
       "alternateNames": [
-        "Alörenin saari"
+        "Alören"
       ],
+      "description": "En av de tidigare hamnplatserna.",
       "uses": [
         {
           "use": "hamn"
@@ -137,7 +149,7 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
-      "address": "på älvens västra strand",
+      "description": "Grundat väster om älven, en förstad växte upp runt det.",
       "uses": [
         {
           "use": "seminarium",
@@ -157,9 +169,11 @@
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
+      "description": "Närmaste station när stambanan öppnade 1886.",
       "uses": [
         {
-          "use": "järnvägsstation"
+          "use": "järnvägsstation",
+          "startYear": 1886
         }
       ],
       "geo": {
@@ -172,15 +186,34 @@
       }
     },
     {
+      "name": "Nykarleby järnväg",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Smalspårig bana från Kovjoki till hamnen.",
+      "uses": [
+        {
+          "use": "järnväg",
+          "startYear": 1899,
+          "endYear": 1916
+        }
+      ],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Nykarleby järnvägsstation",
       "kind": "building",
       "alternateNames": [],
-      "address": "vid stadens södra kant",
+      "description": "Låg först i stadens södra kant, från 1949 öster om staden.",
       "uses": [
         {
-          "use": "järnvägsstation",
-          "startYear": 1899,
-          "endYear": 1916
+          "use": "järnvägsstation"
         }
       ],
       "geo": {
@@ -191,42 +224,66 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Utmärkt som utsiktstorn på kartan från 1970.",
+      "uses": [
+        {
+          "use": "vattentorn"
+        },
+        {
+          "use": "utsiktstorn"
+        }
+      ],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Stadsrättigheterna beviljas",
+      "title": "Staden får rättigheter",
       "date": {
         "year": 1620,
-        "circa": false
+        "circa": false,
+        "text": "1620"
       },
-      "description": "År 1620 beviljade kung Gustav II Adolf stadsrättigheter för Nykarleby, som byggdes i Lepo by efter Olof Bures stadsplan.",
+      "description": "Gustav II Adolf gav stadsrättigheter till Nykarleby, som byggdes i Leppo by.",
       "people": [
+        "Gustav II Adolf",
         "Olof Bure"
       ],
-      "places": [
-        "Lepo by"
-      ]
+      "places": []
     },
     {
-      "title": "Branden och den nya stadsplanen",
+      "title": "Branden och den nya planen",
       "date": {
         "year": 1858,
-        "circa": false
+        "circa": false,
+        "text": "1858"
       },
-      "description": "År 1858 förstördes en stor del av Nykarleby i en brand, och i stället för en flytt till Karvat gjorde Karl Albert Edelfelt en ny stadsplan.",
+      "description": "Efter branden ville man flytta Nykarleby till Karvat, men Karl Albert Edelfelt gjorde en ny plan på samma plats.",
       "people": [
         "Karl Albert Edelfelt"
       ],
       "places": []
     },
     {
-      "title": "Hamnen vid Andra sjön",
+      "title": "Hamnen flyttar",
       "date": {
         "year": 1865,
-        "circa": false
+        "circa": false,
+        "text": "1865"
       },
-      "description": "År 1865 förlades Nykarlebys hamn till Bonäs vid Andra sjön, tre kilometer väster om staden.",
+      "description": "Nykarlebys hamn flyttades till Andra sjön vid Bonäs.",
       "people": [],
       "places": [
         "Andra sjön",
@@ -234,41 +291,57 @@
       ]
     },
     {
-      "title": "Smalspårsbanan öppnar",
+      "title": "Den smalspåriga järnvägen öppnar",
       "date": {
         "year": 1899,
-        "circa": false
+        "circa": false,
+        "text": "1899"
       },
-      "description": "År 1899 öppnades den privata smalspåriga järnvägen från Kovjoki genom Nykarleby till hamnen, och den lades ner 1916.",
+      "description": "Den privata banan från Kovjoki genom Nykarleby till hamnen öppnades.",
       "people": [],
       "places": [
-        "Kovjoki station",
+        "Nykarleby järnväg",
+        "Kovjoki station"
+      ]
+    },
+    {
+      "title": "Statens järnväg byggs",
+      "date": {
+        "year": 1949,
+        "circa": false,
+        "text": "1949"
+      },
+      "description": "En järnväg med vanlig spårvidd byggdes till Nykarleby, där den gamla banan hade gått.",
+      "people": [],
+      "places": [
         "Nykarleby järnvägsstation"
       ]
     },
     {
-      "title": "Den normalspåriga banan byggs",
+      "title": "Riksvägen flyttar",
       "date": {
-        "year": 1949,
-        "circa": false
+        "year": 1968,
+        "circa": false,
+        "text": "1968"
       },
-      "description": "År 1949 byggdes en normalspårig statsjärnväg till Nykarleby, mestadels på den rivna privatbanans plats; persontrafiken upphörde 1956.",
+      "description": "Trafiken mellan Vasa och Uleåborg leddes till en ny väg öster om Nykarleby.",
       "people": [],
       "places": []
     },
     {
-      "title": "Banan stängs",
+      "title": "Kommunerna går ihop",
       "date": {
-        "year": 1982,
-        "circa": false
+        "year": 1975,
+        "circa": false,
+        "text": "1975"
       },
-      "description": "År 1982 stängdes den statliga järnvägen till Nykarleby.",
+      "description": "Nykarleby slogs ihop med landskommunen, Munsala och Jeppo.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "map",
   "relations": [],
   "images": [
     {
@@ -283,7 +356,9 @@
     },
     {
       "image": 3,
-      "places": [],
+      "places": [
+        "Vattentornet"
+      ],
       "year": 1970
     },
     {
@@ -294,6 +369,6 @@
   ],
   "contentHash": "29d34f756f949375adebe799dda7649265bc859b11478cfd588b9d1cd64de3c3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

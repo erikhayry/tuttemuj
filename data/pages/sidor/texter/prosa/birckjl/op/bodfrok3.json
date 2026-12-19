@@ -1,21 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/op/bodfrok3.htm",
-  "title": "Bodfrökens brev från 1880-talets Nykarleby III",
-  "summary": "I två brev från mitten av 1880-talet berättar bodfröken Mia i Nykarleby om kvällssysslor, hemlig kärlek till Victor och vårkänslor. En marsdag går hon med Hilda över skaren till tallarna och stenen nära Ebba Brahes ruddamm.",
+  "title": "Bodfrökens brev från 1880-talets Nykarleby, del 3",
+  "summary": "I månsken på Klockarbacken bröt bodfröken Mia ett brev som hon gömt i muffen hela vägen från Jakobstad. I breven från 1885–86 skriver hon om sin fattige fästman Victor, om lek och lotto hemma och om en sångstund på skaren vid Ebba Brahes ruddamm.",
   "topics": [
     "brev",
     "1880-talet",
     "kärlek",
-    "småstadsliv",
-    "vår"
+    "vardagsliv",
+    "promenader"
   ],
   "people": [
     {
       "name": "Mia",
       "alternateNames": [],
       "roles": [
-        "bodbiträde"
-      ]
+        "bodfröken"
+      ],
+      "description": "Biträde i en handelsbod, skriver till väninnan Viva."
+    },
+    {
+      "name": "Viva",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ],
+      "description": "Mias väninna, som gav ut Strödda tankar av Hero 1886."
     },
     {
       "name": "Hilda",
@@ -27,52 +36,43 @@
     {
       "name": "Loa",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Viva",
-      "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handlande"
+      ]
     },
     {
       "name": "Victor",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Mias käraste, som levde sparsamt i Helsingfors."
     },
     {
       "name": "Svedlin",
       "alternateNames": [],
       "roles": [
         "handelsman"
-      ]
-    },
-    {
-      "name": "Axel",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Alfred",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Bjöd Mia på skjuts från Jakobstad."
     },
     {
       "name": "Franz Örnberg",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Roade sällskapet med sina skämt."
     },
     {
       "name": "Matts Bäck",
       "alternateNames": [
         "Bäck-Matt"
       ],
-      "roles": []
+      "roles": [
+        "massör"
+      ],
+      "description": "Masserade Mia och Hilda."
     },
     {
       "name": "J. L. Birck",
-      "alternateNames": [
-        "Johan Ludvig Birck"
-      ],
+      "alternateNames": [],
       "roles": [
         "författare"
       ]
@@ -81,36 +81,49 @@
   "places": [
     {
       "name": "Klockarbacken",
-      "kind": "other",
-      "alternateNames": []
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Här öppnade Mia sitt brev i månskenet på hemvägen."
     },
     {
       "name": "Kroken",
       "kind": "landmark",
-      "alternateNames": [
-        "juthbackakroken"
-      ]
-    },
-    {
-      "name": "bron",
-      "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Ett av Mias och Hildas promenadmål."
     },
     {
       "name": "Ebba Brahes ruddamm",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Nära dammen fanns tallar och en stor sten där väninnorna satt och sjöng."
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Söndagspromenad på skaren",
+      "date": {
+        "year": 1886,
+        "circa": false,
+        "text": "Mariebebådelsedagen [1886]"
+      },
+      "description": "Mia, Hilda och Loa gick på skaren till tallarna vid Ebba Brahes ruddamm och satte sig att sjunga.",
+      "people": [
+        "Mia",
+        "Hilda",
+        "Loa"
+      ],
+      "places": [
+        "Ebba Brahes ruddamm"
+      ]
+    }
+  ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "I månskenet på Klockarbacken kan Mia inte låta bli att bryta brevet, och första raden avslöjar vem det är från. Hemma vaktar hon sin hemlighet om den fattige Victor medan barnen stormar kontorsdörren.",
-    "reason": "Kärlekshemligheten och det stökiga hushållet ger charmiga vardagsscener.",
+    "pitch": "Mia får ett brev i Jakobstad och gömmer det i muffen. På Klockarbacken lyser månen så starkt att hon måste bryta det. En rad räcker för att hon ska veta vem som skrivit.",
+    "reason": "En liten romantisk nattscen med nyfikenhet och månsken.",
     "characters": [
       "Mia",
-      "Victor",
-      "Hilda"
+      "Svedlin"
     ],
     "places": [
       "Klockarbacken"
@@ -121,6 +134,6 @@
   "images": [],
   "contentHash": "55de8bb49152fcd5eab25a08fb2fd5627e71ab67a89ac00fa037b1556c2f8399",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

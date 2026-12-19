@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/op/somistjb.htm",
   "title": "Sommar i barndomsstaden I",
-  "summary": "J. L. Birck skildrar barndomens somrar i Nykarleby med blommande syrener, bygget av brandkårshuset och lördagshandeln på torget. Tyska hornmusikanter, positivspelare och direktör Bieglas karusell satte färg på den stilla staden.",
+  "summary": "Sommaren i 1890-talets Nykarleby lät av positiv, tyska hornmusikanter och Bieglas karusell på torget. J. L. Birck minns lördagens torghandel med strömming och smör och hur han föll ned i källargrunden när brandkårshuset byggdes och slog hål i huvudet.",
   "topics": [
     "sommar",
     "torghandel",
@@ -22,61 +22,92 @@
       "alternateNames": [],
       "roles": [
         "positivspelare"
-      ]
+      ],
+      "description": "Italiensk positivspelare som på gamla dagar bodde i Jakobstad."
     },
     {
       "name": "Sörensen",
       "alternateNames": [],
       "roles": [
         "kapellmästare"
-      ]
+      ],
+      "description": "Dansk ledare för stadens hornseptett, senare i Torneå."
     },
     {
       "name": "Bieglas",
       "alternateNames": [],
       "roles": [
         "karuselldirektör"
-      ]
+      ],
+      "description": "Lång tysk herre som kom med sin karusell år efter år."
     },
     {
       "name": "Heinz",
       "alternateNames": [],
       "roles": [
-        "dräng"
+        "karuselldräng"
       ]
     },
     {
       "name": "Bertha",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Bieglas dotter som tog upp avgifterna."
+    },
+    {
+      "name": "Markén",
+      "alternateNames": [],
+      "roles": [
+        "bagare"
+      ],
+      "description": "Känd för sina örfilar."
+    },
+    {
+      "name": "Ekroth",
+      "alternateNames": [],
+      "roles": [
+        "bagare"
+      ],
+      "description": "Känd för sina tippor."
     }
   ],
   "places": [
     {
-      "name": "Stadsparken",
+      "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Här hölls lördagshandel och här stod karusell, nöjestält och menageri.",
       "uses": [
         {
-          "use": "konsertplats"
+          "use": "torghandel"
+        },
+        {
+          "use": "tivoli"
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     },
     {
-      "name": "Herkepaeuspotten",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "prostgården",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "brandkårshuset",
+      "name": "Brandkårshuset",
       "kind": "building",
       "alternateNames": [
         "Missionshuset"
+      ],
+      "description": "Ett av få nybyggen i staden på 1890-talet; blev senare missionshus.",
+      "uses": [
+        {
+          "use": "brandkårshus"
+        },
+        {
+          "use": "missionshus"
+        }
       ],
       "geo": {
         "lat": 63.52168882172475,
@@ -92,11 +123,7 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Gustav Adolfsgatan 5",
-      "uses": [
-        {
-          "use": "bostadshus"
-        }
-      ],
+      "description": "Ett av de få bostadshus som byggdes i staden på 1890-talet.",
       "geo": {
         "lat": 63.5206438,
         "lng": 22.5323761,
@@ -107,27 +134,26 @@
       }
     },
     {
-      "name": "torget",
+      "name": "Stadsparken",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Hornseptetten höll promenadkonserter här om somrarna.",
       "uses": [
         {
-          "use": "torghandel"
+          "use": "konsertplats"
         }
-      ],
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      ]
     },
     {
-      "name": "sockenstugan",
+      "name": "Herkepaeuspotten",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Sockenstugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Fiskarna kom här överens om ett lägsta pris på strömming.",
       "geo": {
         "lat": 63.52121940637777,
         "lng": 22.52634999385902,
@@ -138,21 +164,10 @@
       }
     },
     {
-      "name": "Haralds såg",
-      "kind": "building",
+      "name": "Andra sjön",
+      "kind": "landmark",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "såg"
-        }
-      ]
-    },
-    {
-      "name": "Andrasjön",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Andra sjön"
-      ],
+      "description": "De tyska musikanterna spelade vid villorna här.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -165,15 +180,18 @@
   ],
   "events": [
     {
-      "title": "Staden får en hornseptett",
+      "title": "Pojke skadas vid brandkårshusbygget",
       "date": {
-        "year": 1886,
-        "circa": false
+        "year": 1893,
+        "circa": true,
+        "text": "Jag var sju år"
       },
-      "description": "Nykarleby fick en egen hornseptett, som först stöddes av stadskassan och senare drevs av frivilliga brandkåren.",
-      "people": [],
+      "description": "J. L. Birck gick balansgång på en bjälke i det halvbyggda brandkårshuset, föll ned i grunden och skadade huvudet.",
+      "people": [
+        "J. L. Birck"
+      ],
       "places": [
-        "Stadsparken"
+        "Brandkårshuset"
       ]
     },
     {
@@ -183,41 +201,42 @@
         "circa": true,
         "text": "Omkring år 1910"
       },
-      "description": "Ett menageri var uppställt i sydöstra hörnet av torget i Nykarleby.",
+      "description": "Ett menageri var uppställt i torgets sydöstra hörn.",
       "people": [],
       "places": [
-        "torget"
+        "Torget"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Sjuårige Birck balanserar på en hal golvbjälke vid brandkårshusbygget, faller ner i källargrunden och slår upp huvudet. När skolan börjar skrattar kamraterna åt hans gyllengult lysande hjässa.",
-    "reason": "Olyckan, positivmusiken och karusellsällskapet ger korta men målande scener.",
+    "pitch": "En pojke balanserar på en hal bjälke i brandkårshuset som håller på att byggas, slinter och störtar ned i grunden. När skolan börjar på hösten lyser hans ärr gult av sårpulver, och klasskamraterna har fått sig ett nytt skämt.",
+    "reason": "Liten dramatisk olycka med komiskt efterspel.",
     "characters": [
-      "J. L. Birck",
-      "Bieglas",
-      "Heinz",
-      "Bertha"
+      "J. L. Birck"
     ],
     "places": [
-      "brandkårshuset",
-      "torget"
+      "Brandkårshuset"
     ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Bieglas",
+      "place": "Torget",
+      "relation": "ran"
+    }
+  ],
   "images": [
     {
       "image": 2,
       "places": [
-        "torget"
-      ],
-      "year": 1910
+        "Torget"
+      ]
     }
   ],
   "contentHash": "24a16e027fcd4d1f0598fc3aa3deb35323e33c094481537db52124d53f33498e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

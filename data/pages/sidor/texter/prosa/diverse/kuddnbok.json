@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kuddnbok.htm",
   "title": "Boken om Kuddnäs",
-  "summary": "En anmälan från 1936 av Zachris Schalins bok om Kuddnäs, Topelius barndomshem vid Nykarleby älv. Den tar upp gårdsnamnets ursprung, familjen, trädgården med asparna och lusthuset samt vindskammaren där skalden bodde som pojke.",
+  "summary": "Namnet Kuddnäs kommer troligen från en Kudd-Nils som ägde gården, inte från något näs. Det berättar en recension från 1936 av Zachris Schalins bok om Topelius barndomshem. Här möter du trädgården, vindskammaren och trädgårdsmästaren som trodde på stjärnorna.",
   "topics": [
+    "Kuddnäs",
     "Topelius",
-    "bokanmälan",
-    "gårdsnamn",
+    "bokrecension",
     "trädgård"
   ],
   "people": [
@@ -15,61 +15,69 @@
         "Zachris Topelius"
       ],
       "roles": [
-        "skald",
-        "författare"
-      ]
+        "skald"
+      ],
+      "description": "Växte upp på Kuddnäs och gjorde gården berömd i sina dikter."
     },
     {
       "name": "Zachris Schalin",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skaldens systerson, skrev boken om gården och bodde där en del av sin barndom."
     },
     {
       "name": "Catharina Sofia Topelius",
       "alternateNames": [
         "Catharina Sofia Calamnius"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Född Calamnius, skaldens mor."
     },
     {
       "name": "Johanna Sophia Schalin",
       "alternateNames": [
         "Johanna Sophia Topelius"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Född Topelius, skaldens syster."
     },
     {
       "name": "Fanny Toppelius",
       "alternateNames": [],
       "roles": [],
-      "description": "Skötte blommorna på Kuddnäs."
+      "description": "Doktorinnans fosterdotter, skötte blommorna."
     },
     {
       "name": "Zetterberg",
       "alternateNames": [],
       "roles": [
         "trädgårdsmästare"
-      ]
+      ],
+      "description": "Intresserad av astrologi, gav idéer till Fältskärns berättelser."
     },
     {
-      "name": "Leif Sjöholm",
-      "alternateNames": [],
+      "name": "Kudd-Nils",
+      "alternateNames": [
+        "Kudd-Niss"
+      ],
       "roles": [
-        "fotograf"
-      ]
+        "bonde"
+      ],
+      "description": "Tidig ägare som gav gården dess namn."
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [
         "Kudnissas",
         "Kuddniss"
       ],
-      "nameOrigin": "Gården hette tidigare Kudnissas, troligen efter en ägare kallad Kudd-Niss, och det var Topelius som började kalla den Kuddnäs.",
+      "description": "Topelius barndomshem, på 1600-talet ett bondehemman.",
+      "nameOrigin": "Gården fick troligen namn efter en ägare som kallades Kudd-Niss. Skalden ändrade det till Kuddnäs för att det lät vackrare.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -80,48 +88,76 @@
       }
     },
     {
-      "name": "Gula byggningen",
+      "name": "Vindskammaren på Kuddnäs",
       "kind": "building",
-      "alternateNames": [
-        "gula byggningen vid kuddnäs"
-      ]
-    },
-    {
-      "name": "Bagarstugan vid Kuddnäs",
-      "kind": "building",
-      "alternateNames": [
-        "bagarstugan"
-      ]
-    },
-    {
-      "name": "Kuddnäs trädgård",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Lusthuset vid Kuddnäs",
-      "kind": "building",
-      "alternateNames": [
-        "Lusthuset"
-      ]
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Nykarleby-älven"
-      ],
+      "alternateNames": [],
+      "description": "Här bodde den unge Topelius med sina informatorer.",
       "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
+        "lat": 63.5303,
+        "lng": 22.5337,
         "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Trädgården på Kuddnäs",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Känd för sina aspar, rosor och ärtbuskar.",
+      "uses": [
+        {
+          "use": "trädgård"
+        }
+      ]
+    },
+    {
+      "name": "Lusthuset på Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hade brickbord och en gipspapegoja i taket.",
+      "uses": [
+        {
+          "use": "lusthus"
+        }
+      ]
+    },
+    {
+      "name": "Gula byggningen på Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Syns till vänster på bilden."
+    },
+    {
+      "name": "Bagarstugan på Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Syns till höger på bilden.",
+      "uses": [
+        {
+          "use": "bagarstuga"
+        }
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Boken om Kuddnäs recenseras",
+      "date": {
+        "year": 1936,
+        "circa": false,
+        "text": "1936"
+      },
+      "description": "En recension presenterade Zachris Schalins bok om Kuddnäs och gårdens historia.",
+      "people": [
+        "Zachris Schalin"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [
@@ -134,6 +170,21 @@
       "person": "Zachris Schalin",
       "place": "Kuddnäs",
       "relation": "lived"
+    },
+    {
+      "person": "Catharina Sofia Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Zetterberg",
+      "place": "Trädgården på Kuddnäs",
+      "relation": "worked"
+    },
+    {
+      "person": "Fanny Toppelius",
+      "place": "Trädgården på Kuddnäs",
+      "relation": "worked"
     }
   ],
   "images": [
@@ -141,14 +192,14 @@
       "image": 1,
       "places": [
         "Kuddnäs",
-        "Gula byggningen",
-        "Bagarstugan vid Kuddnäs"
+        "Gula byggningen på Kuddnäs",
+        "Bagarstugan på Kuddnäs"
       ],
       "year": 2006
     }
   ],
   "contentHash": "7dd3477b8ccd3567f5dfb5705502d7fdea68c95e113ad212f6ddc50e78337fa3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

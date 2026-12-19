@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/musik.htm",
   "title": "Musik i gamla Nykarleby",
-  "summary": "Före branden spelade vaktmästaren Israel Forstén och halvbröderna Wahlberg i en orkester i Nykarleby, bland annat vid bröllop och fartygsutskjutningar. Texten berättar också om Magnus Wahlbergs harpa och en fiolkonsert i Elementarskolan på 1860-talet.",
+  "summary": "En vaktmästare, en färgare och en hattmakare bildade Nykarlebys orkester före branden. De spelade på bröllop och när fartyg sjösattes. På ett bröllop hittades musikanten Pelle Wahlberg sovande med armarna om sin basfiol. Här minns också Zachris Schalin sin första riktiga fiolkonsert.",
   "topics": [
     "musik",
+    "bröllop",
     "orkester",
-    "kulturliv",
-    "bröllop"
+    "sjösättning"
   ],
   "people": [
     {
@@ -15,7 +15,8 @@
       "roles": [
         "vaktmästare",
         "violinist"
-      ]
+      ],
+      "description": "Spelade violin i orkestern."
     },
     {
       "name": "Magnus Wahlberg",
@@ -23,29 +24,31 @@
       "roles": [
         "färgare",
         "musikant"
-      ]
+      ],
+      "description": "Spelade violin och ägde en harpa."
     },
     {
       "name": "Petter Olof Wahlberg",
-      "alternateNames": [
-        "Pelle Wahlberg"
-      ],
+      "alternateNames": [],
       "roles": [
         "hattmakare",
         "musikant"
-      ]
+      ],
+      "description": "Spelade basflöjt i orkestern."
+    },
+    {
+      "name": "Pelle Wahlberg",
+      "alternateNames": [],
+      "roles": [
+        "musikant"
+      ],
+      "description": "Somnade med armarna om sin basfiol på ett bröllop."
     },
     {
       "name": "Thilda Lundbohm",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Sundell",
-      "alternateNames": [],
-      "roles": [
-        "målare"
-      ]
+      "roles": [],
+      "description": "Firade ett av de större och festligare bröllopen."
     },
     {
       "name": "Silfvast",
@@ -53,42 +56,75 @@
       "roles": [
         "kaptenska"
       ],
-      "description": "Född Wahlberg, färgare Wahlbergs dotter."
+      "description": "Färgaren Wahlbergs dotter, som sålde harpan."
+    },
+    {
+      "name": "Sundell",
+      "alternateNames": [],
+      "roles": [
+        "målare"
+      ],
+      "description": "Köpte harpan."
     },
     {
       "name": "Emil Sundell",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade harpan kvar 1920."
     },
     {
       "name": "Karl Johan Lindberg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Stråka-Job"
+      ],
       "roles": [
         "konsertmästare",
         "violinist"
-      ]
+      ],
+      "description": "Gav konsert i Nykarleby och senare lärare i Stockholm."
     },
     {
       "name": "Zachris Schalin",
-      "alternateNames": [],
+      "alternateNames": [
+        "Z. Schalin"
+      ],
       "roles": [
-        "elev"
-      ]
+        "skolelev"
+      ],
+      "description": "Hörde sitt första konstnärliga fiolspel i skolan och försökte härma det med gnällande dörrar."
     },
     {
-      "name": "Erik Birck",
+      "name": "Gästrin",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
+        "kantor"
+      ],
+      "description": "Kallades också ”Stråka-Job” av pojkarna."
     }
   ],
   "places": [
     {
-      "name": "Alörn",
-      "kind": "other",
+      "name": "Lybecks paviljong",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Här fanns Lybecks paviljong.",
+      "address": "på Alörn",
+      "description": "Här spelade orkestern när ett fartyg sjösattes 1873.",
+      "uses": [
+        {
+          "use": "festlokal"
+        }
+      ]
+    },
+    {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Ö där skonaren Zachris Topelius sjösattes 1873.",
+      "uses": [
+        {
+          "use": "skeppsbygge"
+        }
+      ],
       "geo": {
         "lat": 63.5748625,
         "lng": 22.4329816,
@@ -99,37 +135,43 @@
       }
     },
     {
-      "name": "Lybecks paviljong",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Seminariets trädgårdsmästarbostad",
       "kind": "building",
       "alternateNames": [],
-      "description": "Här firades Thilda Lundbohms bröllop."
+      "description": "Här firades Thilda Lundbohms bröllop med stråkmusik.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "festlokal"
+        }
+      ]
     },
     {
       "name": "Elementarskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Fiolkonserten hölls i ett klassrum i skolan.",
       "uses": [
         {
           "use": "skola"
+        },
+        {
+          "use": "konsertlokal"
         }
       ]
     }
   ],
   "events": [
     {
-      "title": "Fiolkonsert i Elementarskolan",
+      "title": "Fiolkonsert i skolan",
       "date": {
         "year": 1863,
-        "endYear": 1864,
-        "circa": false,
+        "circa": true,
         "text": "1863 eller 1864 på hösten"
       },
-      "description": "Konsertmästaren Karl Johan Lindberg gav en fiolkonsert i ett klassrum i Elementarskolan i Nykarleby.",
+      "description": "Violinisten Karl Johan Lindberg gav konsert i ett klassrum i Nykarleby, och skolans elever fick komma in gratis.",
       "people": [
         "Karl Johan Lindberg",
         "Zachris Schalin"
@@ -139,25 +181,30 @@
       ]
     },
     {
-      "title": "Utskjutningen av skonaren Zachris Topelius",
+      "title": "Musik när ”Träprofessorn” sjösätts",
       "date": {
         "year": 1873,
-        "circa": false
+        "circa": false,
+        "text": "1873"
       },
-      "description": "Orkestern spelade på Alörn i Lybecks paviljong när skonaren Zachris Topelius sjösattes.",
-      "people": [],
+      "description": "Stadens orkester spelade i Lybecks paviljong på Alörn när fartyget Zachris Topelius, kallat ”Träprofessorn”, sjösattes.",
+      "people": [
+        "Israel Forstén",
+        "Magnus Wahlberg",
+        "Petter Olof Wahlberg"
+      ],
       "places": [
-        "Alörn",
-        "Lybecks paviljong"
+        "Lybecks paviljong",
+        "Alörn"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "När gästerna går hem efter ett stort bröllop ligger musikanten Pelle Wahlberg redlös och sover med armarna om sin basfiol.",
-    "reason": "En tydlig och rolig bild från gamla tiders fester.",
+    "pitch": "Det spelas och skålas hela natten på Thilda Lundbohms bröllop, för musikanterna ska aldrig vara törstiga. När gästerna går hem ligger Pelle Wahlberg och sover med armarna om sin basfiol.",
+    "reason": "En varm och rolig slutbild som nästan ritar sig själv.",
     "characters": [
-      "Petter Olof Wahlberg",
+      "Pelle Wahlberg",
       "Thilda Lundbohm"
     ],
     "places": [
@@ -169,6 +216,6 @@
   "images": [],
   "contentHash": "4b73d6892376e13d84f8712ec83af41b5d85f185a385c337eae5a9b0f3302cd0",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

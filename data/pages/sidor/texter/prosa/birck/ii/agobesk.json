@@ -1,29 +1,99 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/agobesk.htm",
-  "title": "Ägornas beskaffenhet och storlek i Nykarleby stads historia del II av Erik Birck",
-  "summary": "Erik Birck beskriver Nykarleby stads ägor före branden: 5 11/24 mantal som donerades till staden genom kungligt brev 1685, deras fördelning och hur marken var fördelad mellan åker, äng och skog 1850.",
+  "title": "Ägornas beskaffenhet och storlek",
+  "summary": "Nykarleby stad ägde stora marker, donerade 1685 för tomter, bete och löner åt borgmästare och råd. Omkring 1850 brukade 106 personer stadens åkrar och ängar, från rådmän till sjömän och änkor. Skogen delades med kyrkobyn 1776.",
   "topics": [
-    "stadens ekonomi",
-    "ägor",
-    "donationsjord",
-    "mantal"
+    "jordbruk",
+    "markägande",
+    "skog",
+    "stadens ekonomi"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Haeggström",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Fillmer",
+      "alternateNames": [],
+      "roles": [
+        "kommissionslantmätare"
+      ]
+    },
+    {
+      "name": "Palmroth",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
+    {
+      "name": "Kyrkoby",
+      "kind": "village",
+      "alternateNames": [
+        "Kyrkobyn"
+      ],
+      "geo": {
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "name",
+        "gazetteerName": "kyrkoby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [
+        "Kuddnäs hemman"
+      ],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Frill",
+      "kind": "farm",
+      "alternateNames": [
+        "Frill hemman"
+      ],
+      "geo": {
+        "lat": 63.52744458331194,
+        "lng": 22.535213407320192,
+        "match": "name",
+        "gazetteerName": "frillan",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
     {
       "name": "Järfbacka",
       "kind": "farm",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
+      "alternateNames": [
+        "Jervbacka"
+      ],
+      "address": "Kyrkoby",
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "address",
+        "gazetteerName": "kyrkoby",
         "gazetteerKind": "village",
         "source": "manual"
       }
@@ -31,29 +101,28 @@
   ],
   "events": [
     {
-      "title": "Donation av mantal till staden",
+      "title": "Staden får donationsjord",
       "date": {
         "year": 1685,
         "month": 10,
         "day": 23,
-        "circa": false
+        "circa": false,
+        "text": "Kgl brevet av den 23 okt. 1685"
       },
-      "description": "Genom kungligt brev donerades 5 11/24 mantal under Nykarleby stad till tomter, mulbete och avlöning av borgmästare och råd.",
+      "description": "Genom ett kungligt brev den 23 oktober 1685 fick Nykarleby stad jord till tomter, bete och avlöning av borgmästare och råd.",
       "people": [],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     },
     {
-      "title": "Skogsmark delas mellan staden och kyrkobyn",
+      "title": "Skog och betesmark delas",
       "date": {
         "year": 1776,
         "circa": false
       },
-      "description": "Skogs-, ut- och betesmark delades mellan staden och kyrkobyn.",
+      "description": "År 1776 delades skogs-, ut- och betesmarken lika mellan Nykarleby stad och kyrkobyn.",
       "people": [],
       "places": [
-        "Nykarleby"
+        "Kyrkoby"
       ]
     }
   ],
@@ -63,6 +132,6 @@
   "images": [],
   "contentHash": "045aeeaf42fedb2a06e7cc57cf3b86f91f34d7b17009f62ea373a1a26c20858e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:42:03.835Z"
 }

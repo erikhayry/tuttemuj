@@ -1,83 +1,111 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/ebkraftv.htm",
-  "title": "Nykarleby kraftverk – några märkesår",
-  "summary": "Årtalsöversikt över Nykarleby kraftverk från dynamon i stadskvarnen år 1900 till det nya kraftverkets första turbinvarv 2020. Här finns dammraset 1926, domstolstvisterna och senare utbyggnader.",
+  "title": "Nykarleby kraftverk, några märkesår",
+  "summary": "Från en dynamo i stadskvarnen år 1900 till en ny turbin 2020: så växte Nykarlebys eget kraftverk fram. Dammen rasade 1926 innan verket ens var klart, och bygget kostade nästan 4,5 miljoner. En ny och högre damm väckte starka protester 1984.",
   "topics": [
     "kraftverk",
     "elektricitet",
-    "Nybroforsen",
-    "dammras",
+    "damm",
     "tidslinje"
   ],
   "people": [
     {
-      "name": "J.W. Nessler",
+      "name": "J. W. Nessler",
       "alternateNames": [],
       "roles": [
         "verkmästare"
-      ]
+      ],
+      "description": "Tog initiativ till den första dynamon 1900."
     },
     {
-      "name": "K.F. Spolander",
+      "name": "K. F. Spolander",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Ledde ansökan om ett nytt kraftverk från 1919."
     },
     {
       "name": "Walter Eng",
       "alternateNames": [],
       "roles": [
         "fabrikör"
-      ]
+      ],
+      "description": "Överklagade kraftverket flera gånger."
     },
     {
       "name": "Anders Nordström",
       "alternateNames": [],
       "roles": [
         "kraftverkschef"
-      ]
+      ],
+      "description": "Ledde kraftverket 1953–1974 och filmade det."
     },
     {
       "name": "Max Nilsson",
       "alternateNames": [],
       "roles": [
         "kraftverkschef"
-      ]
+      ],
+      "description": "Ledde kraftverket 1974–2004."
     },
     {
       "name": "Tony Eklund",
       "alternateNames": [],
       "roles": [
         "kraftverkschef"
-      ]
+      ],
+      "description": "Tog över ledningen 2004."
+    },
+    {
+      "name": "Jan-Erik Frostdahl",
+      "alternateNames": [],
+      "roles": [
+        "kommunalpolitiker"
+      ],
+      "description": "Lämnade sina uppdrag i protest 2015."
     },
     {
       "name": "Leif Sjöholm",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
-    },
-    {
-      "name": "Jan-Erik Frostdahl",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Skrev kraftverkets historik 2006."
     }
   ],
   "places": [
     {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Nybroforsen",
+      "description": "Stadens kraftverk från 1926, ombyggt flera gånger.",
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1926
+        }
+      ],
+      "geo": {
+        "lat": 63.5263351,
+        "lng": 22.5294738,
+        "match": "address",
+        "gazetteerName": "nybroforsen",
+        "gazetteerKind": "waterbody",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här fanns stadens första elverk.",
       "uses": [
         {
           "use": "kvarn"
+        },
+        {
+          "use": "kraftverk",
+          "startYear": 1900
         }
       ],
       "geo": {
@@ -90,30 +118,10 @@
       }
     },
     {
-      "name": "Nykarleby kraftverk",
-      "kind": "building",
-      "alternateNames": [
-        "Kraftverket"
-      ],
-      "uses": [
-        {
-          "use": "kraftverk",
-          "startYear": 1926
-        }
-      ],
-      "geo": {
-        "lat": 63.5253938,
-        "lng": 22.528767,
-        "match": "name",
-        "gazetteerName": "kraftverket",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Nybroforsen",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Forsen där kraftverket byggdes.",
       "geo": {
         "lat": 63.5263351,
         "lng": 22.5294738,
@@ -128,12 +136,35 @@
       "kind": "landmark",
       "alternateNames": [
         "Lillbrooen"
-      ]
+      ],
+      "description": "Gångbro byggd 1962; en del finns nu i Vexala."
+    },
+    {
+      "name": "Vexala fiskehamn",
+      "kind": "landmark",
+      "alternateNames": [],
+      "address": "Vexala",
+      "description": "Här finns en del av den gamla gångbron.",
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "address",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     },
     {
       "name": "Kampen",
-      "kind": "district",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Transformatorstation från 1973.",
+      "uses": [
+        {
+          "use": "transformatorstation",
+          "startYear": 1973
+        }
+      ],
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
@@ -142,156 +173,61 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Vexala fiskehamn",
-      "kind": "landmark",
-      "alternateNames": [
-        "fiskehamnen i Vexala"
-      ]
-    },
-    {
-      "name": "Katternö",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Kimo",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Öja",
-      "kind": "village",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Dynamo i stadskvarnen",
+      "title": "Första dynamon",
       "date": {
         "year": 1900,
-        "circa": false
+        "circa": false,
+        "text": "1900"
       },
-      "description": "En dynamomaskin togs i bruk i stadskvarnen på verkmästare J.W. Nesslers initiativ och gav ström till några gatulampor.",
+      "description": "En dynamo i stadskvarnen gav ström till några gatlampor i Nykarleby.",
       "people": [
-        "J.W. Nessler"
+        "J. W. Nessler"
       ],
       "places": [
         "Stadskvarnen"
       ]
     },
     {
-      "title": "Större turbin",
-      "date": {
-        "year": 1908,
-        "circa": false
-      },
-      "description": "En större turbin installerades vid elanläggningen i Nykarleby.",
-      "people": [],
-      "places": [
-        "Stadskvarnen"
-      ]
-    },
-    {
-      "title": "Staden löser in anläggningen",
-      "date": {
-        "year": 1918,
-        "month": 7,
-        "circa": false
-      },
-      "description": "Nykarleby stad löste in elanläggningen.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Tillstånd för kraftverk",
-      "date": {
-        "year": 1923,
-        "month": 11,
-        "circa": false
-      },
-      "description": "Walter Engs besvär förkastades och staden fick tillstånd att anlägga ett kraftverk.",
-      "people": [
-        "Walter Eng"
-      ],
-      "places": [
-        "Nykarleby kraftverk"
-      ]
-    },
-    {
-      "title": "Kraftverksbygget börjar",
-      "date": {
-        "year": 1925,
-        "circa": false
-      },
-      "description": "Arbetet med det nya kraftverket i Nybroforsen påbörjades under sommaren.",
-      "people": [],
-      "places": [
-        "Nykarleby kraftverk",
-        "Nybroforsen"
-      ]
-    },
-    {
-      "title": "Dammraset",
+      "title": "Dammen rasar",
       "date": {
         "year": 1926,
         "month": 5,
         "day": 5,
-        "circa": false
+        "circa": false,
+        "text": "Den 5 maj"
       },
-      "description": "Under en ovanligt kraftig vårflod stjälpte två dammpelare vid kraftverksbygget, och den 10 maj en tredje.",
-      "people": [],
-      "places": [
-        "Nybroforsen"
-      ]
-    },
-    {
-      "title": "Kraftverket färdigt",
-      "date": {
-        "year": 1927,
-        "month": 2,
-        "circa": false
-      },
-      "description": "Arbetena på Nykarleby kraftverk slutfördes och bygget visade sig ha kostat nästan 4,5 miljoner, mångdubbelt mer än budgeterat.",
+      "description": "Två pelare i den nya dammen i Nykarleby föll när vårfloden grävde bort marken.",
       "people": [],
       "places": [
         "Nykarleby kraftverk"
       ]
     },
     {
-      "title": "Kvarnmålet avgörs",
+      "title": "Kraftverket lyser",
       "date": {
-        "year": 1929,
-        "month": 4,
-        "circa": false
+        "year": 1926,
+        "month": 9,
+        "circa": false,
+        "text": "Någon vecka in i sept."
       },
-      "description": "Högsta domstolen slog fast att stadskvarnen inte stod på Nygårds hemmans mark.",
-      "people": [],
-      "places": [
-        "Stadskvarnen"
-      ]
-    },
-    {
-      "title": "Modernisering",
-      "date": {
-        "year": 1956,
-        "endYear": 1957,
-        "circa": false
-      },
-      "description": "Nykarleby kraftverk moderniserades och byggdes ut till dubbla effekten.",
+      "description": "Det nya kraftverket i Nykarleby gav ljus åt staden för första gången.",
       "people": [],
       "places": [
         "Nykarleby kraftverk"
       ]
     },
     {
-      "title": "Dammen höjs och Lillbron anläggs",
+      "title": "Dammen höjs och Lillbron byggs",
       "date": {
         "year": 1962,
-        "circa": false
+        "circa": false,
+        "text": "1962"
       },
-      "description": "Dammen höjdes med 105 cm, en ny stockränna byggdes och gångbron Lillbron anlades.",
+      "description": "Dammen i Nykarleby höjdes med drygt en meter, och en gångbro byggdes.",
       "people": [],
       "places": [
         "Nykarleby kraftverk",
@@ -299,47 +235,25 @@
       ]
     },
     {
-      "title": "Transformatorstation på Kampen",
-      "date": {
-        "year": 1973,
-        "circa": false
-      },
-      "description": "Transformatorstationen på Kampen byggdes.",
-      "people": [],
-      "places": [
-        "Kampen"
-      ]
-    },
-    {
-      "title": "Nytt kraftverk",
+      "title": "Nytt kraftverk trots protester",
       "date": {
         "year": 1984,
-        "circa": false
+        "circa": false,
+        "text": "1984"
       },
-      "description": "Dammen höjdes och ett nytt kraftverk byggdes i Nykarleby trots omfattande protester.",
+      "description": "Nykarleby höjde dammen och byggde ett nytt kraftverk trots motstånd från många håll.",
       "people": [],
       "places": [
         "Nykarleby kraftverk"
       ]
     },
     {
-      "title": "Affärsverk bildas",
-      "date": {
-        "year": 1993,
-        "circa": false
-      },
-      "description": "Affärsverket Nykarleby kraftverk bildades och el-, vatten- och avloppsverken samordnades.",
-      "people": [],
-      "places": [
-        "Nykarleby kraftverk"
-      ]
-    },
-    {
-      "title": "Ny turbin startar",
+      "title": "Ny turbin",
       "date": {
         "year": 2020,
         "month": 1,
-        "circa": false
+        "circa": false,
+        "text": "2020 i januari"
       },
       "description": "Turbinen i det nya kraftverket i Nykarleby snurrade för första gången.",
       "people": [],
@@ -355,13 +269,15 @@
       "person": "Anders Nordström",
       "place": "Nykarleby kraftverk",
       "relation": "worked",
-      "startYear": 1953
+      "startYear": 1953,
+      "endYear": 1974
     },
     {
       "person": "Max Nilsson",
       "place": "Nykarleby kraftverk",
       "relation": "worked",
-      "startYear": 1974
+      "startYear": 1974,
+      "endYear": 2004
     },
     {
       "person": "Tony Eklund",
@@ -373,6 +289,6 @@
   "images": [],
   "contentHash": "2b758ddab16ab6609fee8b49c36b0a1133eec66f5e5eb231fe6aec6e5e528a65",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:05:51.405Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/bibliote.htm",
   "title": "Stadsbiblioteket",
-  "summary": "Nykarlebys bibliotek byggde länge på borgarnas frivilliga insatser och togs över av staden 1922, då det rymdes i ett bokskåp i rådhuset. Erik Birck följer flyttarna mellan magasin, gårdar och nya hus samt bibliotekarierna genom åren.",
+  "summary": "Charlotte Lindqvist skötte biblioteket i Nykarleby i 45 år utan lön, och hennes efterträdare Judit Sundell satt i 49. Länge rymdes alla böcker i ett skåp i rådhuset. Under 1918 fick de flytta till ett magasin i Döbelns gård när ryska matroser hölls fångna i rådhuset.",
   "topics": [
     "bibliotek",
-    "folkbildning",
-    "bokbuss",
-    "stadsförvaltning"
+    "böcker",
+    "bibliotekarier",
+    "folkbildning"
   ],
   "people": [
     {
@@ -16,84 +16,80 @@
       ],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Bibliotekarie utan lön 1866–1911."
     },
     {
       "name": "Judit Sundell",
       "alternateNames": [],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Bibliotekarie 1913–1962."
     },
     {
       "name": "Pehr Tonberg",
       "alternateNames": [],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Bibliotekarie 1962–1975."
     },
     {
       "name": "Margit Westerlund",
       "alternateNames": [],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Bibliotekarie 1975–2016."
     },
     {
       "name": "Eva Grahn",
       "alternateNames": [],
       "roles": [
-        "deltidsbibliotekarie"
-      ]
-    },
-    {
-      "name": "Ture Granqvist",
-      "alternateNames": [],
-      "roles": [
-        "chefsbibliotekarie"
-      ]
-    },
-    {
-      "name": "Barbro Boldt",
-      "alternateNames": [],
-      "roles": [
-        "biblioteksinspektör"
-      ]
+        "bibliotekarie"
+      ],
+      "description": "Deltidsbibliotekarie från 1973."
     },
     {
       "name": "Liselotte Harjulin",
       "alternateNames": [],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Tillförordnad 2016–2019."
     },
     {
       "name": "Anne-Lie Haglund",
       "alternateNames": [],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Bibliotekarie 2019–2023, från Vasa."
     },
     {
       "name": "Nina Granberg",
       "alternateNames": [],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Bibliotekarie från 2023."
     },
     {
-      "name": "Johannes Schalin",
+      "name": "Ture Granqvist",
       "alternateNames": [],
       "roles": [
-        "fotograf"
-      ]
+        "chefsbibliotekarie"
+      ],
+      "description": "Ledde landskommunens bibliotek från 1936."
     },
     {
-      "name": "Erik Birck",
+      "name": "Barbro Boldt",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
+        "biblioteksinspektör"
+      ],
+      "description": "Kritiserade böckernas dåliga skick."
     }
   ],
   "places": [
@@ -101,7 +97,11 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Biblioteket rymdes i ett bokskåp i folkskolrummet.",
       "uses": [
+        {
+          "use": "rådhus"
+        },
         {
           "use": "bibliotek"
         }
@@ -119,9 +119,11 @@
       "name": "Döbelns gård",
       "kind": "building",
       "alternateNames": [],
+      "description": "Böckerna stod i ett magasin här från 1918.",
       "uses": [
         {
-          "use": "bibliotek"
+          "use": "bibliotek",
+          "startYear": 1918
         }
       ],
       "geo": {
@@ -137,6 +139,7 @@
       "name": "Pensars gård",
       "kind": "building",
       "alternateNames": [],
+      "description": "Biblioteket fanns här en tid.",
       "uses": [
         {
           "use": "bibliotek"
@@ -152,26 +155,29 @@
       }
     },
     {
-      "name": "Västra Esplanadgatan",
-      "kind": "street",
-      "alternateNames": [
-        "V. Esplanadgatan"
-      ],
-      "geo": {
-        "lat": 63.52218544975374,
-        "lng": 22.530324736737978,
-        "match": "name",
-        "gazetteerName": "västra esplanadgatan",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
+      "name": "Biblioteket vid Västra Esplanadgatan",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "V. Esplanadgatan, tomt 65",
+      "description": "Bibliotekets lokal 1962–1974.",
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 1962,
+          "endYear": 1974
+        }
+      ]
     },
     {
       "name": "Sparbankshuset",
       "kind": "building",
       "alternateNames": [],
       "address": "Ö. Esplanadgatan",
+      "description": "Bibliotekets lokal 1974–1981.",
       "uses": [
+        {
+          "use": "bank"
+        },
         {
           "use": "bibliotek",
           "startYear": 1974,
@@ -183,6 +189,7 @@
       "name": "Ämbetshuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Biblioteket flyttade hit 1981.",
       "uses": [
         {
           "use": "bibliotek",
@@ -199,53 +206,36 @@
       }
     },
     {
-      "name": "Topeliusesplanaden",
-      "kind": "street",
+      "name": "Nykarleby stadsbibliotek",
+      "kind": "building",
       "alternateNames": [],
+      "address": "Topeliusesplanaden",
+      "description": "Dagens bibliotek dit man flyttade 2016.",
+      "uses": [
+        {
+          "use": "bibliotek",
+          "startYear": 2016
+        }
+      ],
       "geo": {
         "lat": 63.523653,
         "lng": 22.531456,
-        "match": "name",
+        "match": "address",
         "gazetteerName": "topeliusesplanaden",
         "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Jeppo",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4079847,
-        "lng": 22.6471336,
-        "match": "name",
-        "gazetteerName": "jeppo",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
         "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Folkbiblioteket instiftas",
+      "title": "Folkbiblioteket grundas",
       "date": {
         "year": 1864,
-        "circa": false
+        "circa": false,
+        "text": "1864"
       },
-      "description": "Ett folkbibliotek grundades i Nykarleby och verkade till 1911.",
+      "description": "Ett folkbibliotek startade i Nykarleby på frivillig väg.",
       "people": [],
       "places": []
     },
@@ -253,50 +243,67 @@
       "title": "Staden tar över biblioteket",
       "date": {
         "year": 1922,
-        "circa": false
+        "circa": false,
+        "text": "1922"
       },
-      "description": "Nykarleby stad övertog biblioteket, som då var inrymt i ett bokskåp i rådhuset.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Biblioteket får större utrymmen",
-      "date": {
-        "year": 1962,
-        "circa": false
-      },
-      "description": "Stadsbiblioteket flyttade till större utrymmen i ett nybyggt hus vid Västra Esplanadgatan.",
-      "people": [],
+      "description": "Nykarleby stad tog över biblioteket från Svenska folkbildningens vänner.",
+      "people": [
+        "Judit Sundell"
+      ],
       "places": [
-        "Västra Esplanadgatan"
+        "Rådhuset"
       ]
     },
     {
-      "title": "Bokbussen skaffas",
+      "title": "Böckerna får ge plats åt fångar",
       "date": {
-        "year": 1976,
-        "circa": false
+        "year": 1918,
+        "circa": false,
+        "text": "1918"
       },
-      "description": "Nykarleby skaffade en bokbuss till biblioteket.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Flytten till ämbetshuset",
-      "date": {
-        "year": 1981,
-        "circa": false
-      },
-      "description": "Stadsbiblioteket flyttade till det nybyggda ämbetshuset.",
+      "description": "Biblioteket i Nykarleby fick flytta från rådhuset när ryska matroser inkvarterades där.",
       "people": [],
       "places": [
-        "Ämbetshuset"
+        "Rådhuset",
+        "Döbelns gård"
+      ]
+    },
+    {
+      "title": "Biblioteket stängs av coronan",
+      "date": {
+        "year": 2020,
+        "month": 3,
+        "day": 18,
+        "circa": false,
+        "text": "18.3-13.5.2020"
+      },
+      "description": "Biblioteken i Nykarleby höll stängt i nästan två månader på grund av coronaviruset.",
+      "people": [],
+      "places": [
+        "Nykarleby stadsbibliotek"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Judit Sundell",
+      "place": "Rådhuset",
+      "relation": "worked"
+    },
+    {
+      "person": "Pehr Tonberg",
+      "place": "Biblioteket vid Västra Esplanadgatan",
+      "relation": "worked",
+      "startYear": 1962
+    },
+    {
+      "person": "Margit Westerlund",
+      "place": "Ämbetshuset",
+      "relation": "worked"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -307,6 +314,6 @@
   ],
   "contentHash": "ed0b692d1ba678d046cbaa62362f4dc4c4ffded72bac6ce2daaac2c404fb2999",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

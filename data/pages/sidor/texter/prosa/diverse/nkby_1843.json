@@ -1,30 +1,33 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkby_1843.html",
-  "title": "Om städerna i Österbotten, ur tidskriften Suomi 1843",
-  "summary": "Kort utdrag ur tidskriften Suomi 1843 om Gamlakarleby och Nykarleby, som fick stadsprivilegier 1620. Nykarleby grundades vid Lappojoki en mil från havet, och landsvägen gick genom staden över älvbron.",
+  "title": "Nykarleby i en tidskrift från 1843",
+  "summary": "Fem och en kvarts mil till Vörå och två till Jakobstad: så räknades vägen från Nykarleby 1843. Landsvägen gick rakt genom staden och över bron. Texten nämner också att staden fick sina privilegier samma dag som Gamlakarleby, den 7 september 1620.",
   "topics": [
-    "stadsprivilegier",
-    "landsväg",
-    "städer",
-    "1840-talet"
+    "stadsbeskrivning",
+    "vägar",
+    "privilegier"
   ],
   "people": [
     {
-      "name": "Gustaf Adolf den store",
-      "alternateNames": [],
+      "name": "Gustav II Adolf",
+      "alternateNames": [
+        "Gustaf Adolf den Store"
+      ],
       "roles": [
         "kung"
-      ]
+      ],
+      "description": "Gav staden dess privilegier 1620."
     }
   ],
   "places": [
     {
-      "name": "Lappo älv",
+      "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [
-        "Lappojoki",
-        "NyCarleby elf"
+        "Lappo elf",
+        "Lappojoki"
       ],
+      "description": "Staden ligger vid älven, en mil från havet.",
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -35,9 +38,15 @@
       }
     },
     {
-      "name": "Bron över Lappo älv",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Vägen söderut gick över bron.",
+      "uses": [
+        {
+          "use": "bro"
+        }
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -50,15 +59,18 @@
   ],
   "events": [
     {
-      "title": "Nykarleby får privilegier",
+      "title": "Staden får privilegier",
       "date": {
         "year": 1620,
         "month": 9,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "den 7 Sept. 1620"
       },
-      "description": "Den 7 september 1620 fick Gamlakarleby och Nykarleby sina stadsprivilegier av kung Gustaf Adolf.",
-      "people": [],
+      "description": "Nykarleby och Gamlakarleby fick sina stadsprivilegier av Gustav II Adolf.",
+      "people": [
+        "Gustav II Adolf"
+      ],
       "places": []
     }
   ],
@@ -68,6 +80,6 @@
   "images": [],
   "contentHash": "dcf13b1da9e13f56d99654556ce2ab3106aaa43ce85b87e4e3afbbd476cec6d0",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

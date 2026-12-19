@@ -1,43 +1,122 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/bergmane/carle/06carle.htm",
-  "title": "Kap. 6. Residensbygget invid Carleborgs stad i Några blad ur Carleborgs grefskaps historia 1652-59 av E. W. Bergman",
-  "summary": "Kapitlet om bygget av en kungsgårdsbyggnad (residens) vid Carleborgs stad, väster om älven mitt emot staden nära bron. Bygget började 1654 men var ännu 1658 inte färdigt inrett, eftersom det mest utfördes med bondedagsverken.",
+  "title": "Residensbygget invid Carleborgs stad",
+  "summary": "Mitt emot staden, väster om älven nära bron, började grevens hauptman 1654 bygga en kungsgård. Kalkskutan frös in, bönderna vägrade köra timmer, teglet dög inte och borgmästaren i Jakobstad stoppade brädköpet. Fyra år senare var huset fortfarande inte inrett.",
   "topics": [
-    "residens",
-    "byggnadshistoria",
-    "Carleborgs grevskap"
+    "grevskapet karleborg",
+    "byggnader",
+    "1600-talet",
+    "dagsverken"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Hauptmannen",
+      "alternateNames": [],
+      "roles": [
+        "hauptman"
+      ],
+      "description": "Grevens förvaltare i Karleborgs grevskap, ledde bygget."
+    },
+    {
+      "name": "Carl Nilsson",
+      "alternateNames": [],
+      "roles": [
+        "uppbördsman"
+      ]
+    },
+    {
+      "name": "E. W. Bergman",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "Residensbygget i Carleborg",
+      "name": "Kungsgården",
       "kind": "building",
       "alternateNames": [
-        "kungsgårdsbyggnaden"
+        "Residenset",
+        "Kungsgårdsbyggnaden"
       ],
-      "description": "Kungsgårdsbyggnad väster om älven, mitt emot staden nära bron."
+      "address": "väster om älven mitt emot staden, litet norr om torget, nära bron",
+      "uses": [
+        {
+          "use": "residens"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Residensbygget påbörjas",
+      "title": "Residensbygget börjar",
       "date": {
         "year": 1654,
         "circa": false
       },
-      "description": "Bygget av kungsgårdsbyggnaden väster om älven mitt emot Carleborgs stad började.",
-      "people": [],
+      "description": "År 1654 började grevens hauptman bygga en kungsgård på älvens västra sida mitt emot Nykarleby.",
+      "people": [
+        "Hauptmannen"
+      ],
       "places": [
-        "Residensbygget i Carleborg"
+        "Kungsgården"
+      ]
+    },
+    {
+      "title": "Huset kommer under tak",
+      "date": {
+        "year": 1656,
+        "circa": false,
+        "text": "Längre fram på våren 1656"
+      },
+      "description": "Våren 1656 fick kungsgården mitt emot Nykarleby tak, men det saknades kunniga hantverkare för inredningen.",
+      "people": [
+        "Hauptmannen"
+      ],
+      "places": [
+        "Kungsgården"
+      ]
+    },
+    {
+      "title": "Strid om glasmästarna",
+      "date": {
+        "year": 1657,
+        "month": 3,
+        "circa": false
+      },
+      "description": "I mars 1657 hämtade hauptmannen två glasmästare från Vasa till kungsgården, men Nykarlebys egna glasmästare fick arbetet förbjudet.",
+      "people": [
+        "Hauptmannen"
+      ],
+      "places": [
+        "Kungsgården"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Hauptmannen ska bygga ett ståtligt residens åt sin greve, men allt går emot honom. Kalken fryser fast i isen, bönderna kommer inte med timret, borgmästaren i grannstaden stoppar bräderna och stadens glasmästare hotar honom. Han skriver allt mer förtvivlade brev hem.",
+    "reason": "En tragikomisk kamp mot kyla, motsträviga bönder och avundsjuka hantverkare.",
+    "characters": [
+      "Hauptmannen"
+    ],
+    "places": [
+      "Kungsgården"
+    ]
+  },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Hauptmannen",
+      "place": "Kungsgården",
+      "relation": "built",
+      "startYear": 1654
+    }
+  ],
   "images": [],
   "contentHash": "80ca4ce63267a46713d7e54202cf07bc9d77800282b4938246e2a904c0207efa",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:47:40.995Z"
 }

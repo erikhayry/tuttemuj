@@ -1,13 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/lagreele.htm",
-  "title": "Lägre elementarskolans läro- och kursplaner",
-  "summary": "På 1840-talet undervisade lärare Cajan i Nykarlebys lägre elementarskola med hjälp av äldre elever som monitörer. Skolhuset från 1730-talet dömdes ut vid en visitation 1845, och fattigdom höll många borta.",
+  "title": "Lägre elementarskolan. Läro- och kursplaner",
+  "summary": "I Nykarlebys trånga skolhus från 1730-talet lärde lärare Cajan på 1840-talet barnen katekes, räkning och lite latin. Äldre elever hjälpte de yngre, som övade bokstäver på griffeltavla eller i sand. Fattigdomen tömde bänkarna: våren 1848 fanns bara fyra elever kvar, och pojkar på tolv år hade gått till sjöss.",
   "topics": [
-    "lägre elementarskolan",
+    "skola",
     "undervisning",
-    "läroplan",
-    "1840-talet",
-    "skola"
+    "fattigdom"
   ],
   "people": [
     {
@@ -15,30 +13,6 @@
       "alternateNames": [],
       "roles": [
         "lärare"
-      ]
-    },
-    {
-      "name": "Melartin",
-      "alternateNames": [],
-      "roles": [
-        "ärkebiskop"
-      ]
-    },
-    {
-      "name": "Johan Adam Edman",
-      "alternateNames": [
-        "J. A. Edman"
-      ],
-      "roles": [
-        "domprost",
-        "visitator"
-      ]
-    },
-    {
-      "name": "J. Haeggström",
-      "alternateNames": [],
-      "roles": [
-        "borgmästare"
       ]
     },
     {
@@ -77,10 +51,27 @@
       ]
     },
     {
-      "name": "Erik Birck",
+      "name": "Johan Adam Edman",
+      "alternateNames": [
+        "J. A. Edman"
+      ],
+      "roles": [
+        "domprost",
+        "visitator"
+      ]
+    },
+    {
+      "name": "J. Haeggström",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Melartin",
+      "alternateNames": [],
+      "roles": [
+        "ärkebiskop"
       ]
     }
   ],
@@ -88,7 +79,10 @@
     {
       "name": "Lägre elementarskolan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Pedagogin"
+      ],
+      "description": "Trångt och förfallet skolhus från 1730-talet, med lärarens rum i samma länga.",
       "uses": [
         {
           "use": "skola"
@@ -98,40 +92,79 @@
   ],
   "events": [
     {
-      "title": "Visitation dömer ut skolhuset",
+      "title": "Domprosten inspekterar skolan",
       "date": {
         "year": 1845,
         "month": 6,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 juni 1845"
       },
-      "description": "Domprost Johan Adam Edman visiterade lägre elementarskolan i Nykarleby, berömde lärare Cajan men fann skolhuset trångt och förfallet.",
+      "description": "Domprosten Johan Adam Edman berömde undervisningen i Nykarlebys lägre elementarskola men krävde att staden skulle skaffa ett nytt skolhus.",
       "people": [
         "Johan Adam Edman",
-        "Cajan"
+        "Cajan",
+        "J. Haeggström"
       ],
       "places": [
         "Lägre elementarskolan"
       ]
     },
     {
-      "title": "Bara fyra elever",
+      "title": "Fyra elever kvar",
       "date": {
         "year": 1848,
-        "circa": false
+        "circa": false,
+        "text": "vårterminen 1848"
       },
-      "description": "Avgången från skolan var så stor att endast fyra elever återstod under vårterminen.",
+      "description": "Bara fyra elever gick kvar i lägre elementarskolan i Nykarleby, sedan många slutat på grund av fattigdom.",
       "people": [],
       "places": [
         "Lägre elementarskolan"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "I ett lågt, fallfärdigt skolhus ritar de minsta bokstäver i sand medan de äldre förhör katekesen. Termin för termin tunnas klassen ut när fattiga föräldrar behöver arbetshjälp och tolvåringar går till sjöss, tills läraren står inför bara fyra elever.",
+    "reason": "Den krympande klassen är en enkel och stark bild av fattigdomen i staden.",
+    "characters": [
+      "Cajan"
+    ],
+    "places": [
+      "Lägre elementarskolan"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
       "person": "Cajan",
+      "place": "Lägre elementarskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "F. A. Appelberg",
+      "place": "Lägre elementarskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "W. Grönqvist",
+      "place": "Lägre elementarskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "K. E. Karsten",
+      "place": "Lägre elementarskolan",
+      "relation": "worked",
+      "endYear": 1867
+    },
+    {
+      "person": "Magnus Kjellman",
+      "place": "Lägre elementarskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "Johan Kaldén",
       "place": "Lägre elementarskolan",
       "relation": "worked"
     }
@@ -139,6 +172,6 @@
   "images": [],
   "contentHash": "a030847b0f1734c9d4447e66c9cb334bc8e7058238f6c69f4226038dbfe203ac",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

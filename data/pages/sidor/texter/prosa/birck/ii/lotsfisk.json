@@ -1,64 +1,81 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/lotsfisk.htm",
   "title": "Lotsarnas fiske vid Soklothällan",
-  "summary": "Lotsarnas rätt att fiska strömming vid Soklothällan ledde ständigt till tvister mellan staden och Soklotbönderna. År 1837 arrenderade staden rätten av byamännen för fyra år, efter att förhandlingarna först kört fast.",
+  "summary": "Lotsarna på Soklothällan fick fiska strömming där som en del av lönen, men Soklotborna bråkade om rätten. År 1837 hotade två lotsar att sluta, och rådman Kerrman trasslade till förhandlingarna. Till slut arrenderade staden fisket i fyra år för 50 riksdaler om året.",
   "topics": [
-    "lotsväsen",
+    "lotsar",
     "fiske",
-    "arrende",
     "tvist",
-    "strömming"
+    "skärgård"
   ],
   "people": [
     {
       "name": "Johan Brunberg",
       "alternateNames": [],
       "roles": [
-        "styrman",
-        "lots"
-      ]
+        "lots",
+        "styrman"
+      ],
+      "description": "Lämnade lotstjänsten 1837 för mer lönande arbete."
     },
     {
       "name": "Anders Schytén",
-      "alternateNames": [
-        "Schytén"
-      ],
+      "alternateNames": [],
       "roles": [
         "lots"
-      ]
+      ],
+      "description": "Krävde att få fiska ostört för att stanna kvar."
     },
     {
       "name": "Johan Solvin",
-      "alternateNames": [
-        "Solvin"
-      ],
+      "alternateNames": [],
       "roles": [
         "sjöman",
         "lots"
-      ]
+      ],
+      "description": "Tog över lotstjänsten efter Brunberg 1837."
     },
     {
       "name": "Gustaf Turdin",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Förhandlade med Soklots byamän."
     },
     {
       "name": "Kerrman",
       "alternateNames": [
-        "Durren Kerrman"
+        "Durren"
       ],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Kallad ”Durren”; skrev egna villkor i avtalet så att förhandlingarna stannade av."
     },
     {
       "name": "Berger",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Fick till stånd en uppgörelse med Soklotborna."
+    },
+    {
+      "name": "Johan Nybonde",
+      "alternateNames": [],
+      "roles": [
+        "byaman"
+      ],
+      "description": "En av Soklotborna som godkände uppgörelsen."
+    },
+    {
+      "name": "Matts Frost",
+      "alternateNames": [],
+      "roles": [
+        "byaman"
+      ],
+      "description": "En av Soklotborna som godkände uppgörelsen."
     },
     {
       "name": "J. A. Lybeck",
@@ -66,32 +83,22 @@
       "roles": [
         "handlande",
         "rådman"
-      ]
-    },
-    {
-      "name": "Johan Nybonde",
-      "alternateNames": [],
-      "roles": [
-        "byaman"
-      ]
-    },
-    {
-      "name": "Matts Frost",
-      "alternateNames": [],
-      "roles": [
-        "byaman"
-      ]
+      ],
+      "description": "Valdes till ny rådman 1837."
     }
   ],
   "places": [
     {
-      "name": "Hällgrund",
+      "name": "Soklothällan",
       "kind": "island",
       "alternateNames": [
-        "Soklothällan",
         "Soklothällarna"
       ],
+      "description": "Lotsplats där lotsarna fick fiska strömming.",
       "uses": [
+        {
+          "use": "lotsplats"
+        },
         {
           "use": "fiskeplats"
         }
@@ -107,8 +114,9 @@
     },
     {
       "name": "Trutörsgrundet",
-      "kind": "waterbody",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Grund där Soklotborna hade kvar rätten att fiska.",
       "uses": [
         {
           "use": "fiskeplats"
@@ -119,6 +127,7 @@
       "name": "Soklot",
       "kind": "village",
       "alternateNames": [],
+      "description": "By vars män ägde fiskerätten vid Soklothällan.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -131,45 +140,69 @@
   ],
   "events": [
     {
-      "title": "Arrendet avtalas",
+      "title": "Lotsarna vill sluta",
+      "date": {
+        "year": 1837,
+        "month": 5,
+        "circa": false,
+        "text": "I maj 1837"
+      },
+      "description": "Lotsarna Brunberg och Schytén ville lämna sina tjänster i Nykarleby, den ene för bättre betalt arbete och den andre på grund av bråket om fisket.",
+      "people": [
+        "Johan Brunberg",
+        "Anders Schytén"
+      ],
+      "places": [
+        "Soklothällan"
+      ]
+    },
+    {
+      "title": "Uppgörelse om fisket",
       "date": {
         "year": 1837,
         "month": 5,
         "day": 22,
-        "circa": false
+        "circa": false,
+        "text": "Den 22 maj"
       },
-      "description": "Rådman Berger meddelade att Soklot byamän på fyra år arrenderat ut till staden rätten att låta lotsarna fiska strömming kring Soklothällan.",
+      "description": "Soklotborna gick med på att lotsarna fick fiska strömming med två båtar kring Soklothällan i fyra år mot arrende.",
       "people": [
         "Berger",
         "Johan Nybonde",
-        "Matts Frost"
+        "Matts Frost",
+        "Johan Solvin"
       ],
       "places": [
-        "Hällgrund",
-        "Soklot"
+        "Soklothällan",
+        "Trutörsgrundet"
       ]
     },
     {
-      "title": "Solvin blir lots",
+      "title": "Lybeck blir rådman",
       "date": {
         "year": 1837,
-        "circa": false
+        "month": 6,
+        "day": 17,
+        "circa": false,
+        "text": "den 17 juni"
       },
-      "description": "Sjömannen Johan Solvin åtog sig lotsbefattningen på fyra år och avlade lotseden.",
+      "description": "Handlanden J. A. Lybeck valdes till rådman i Nykarleby, troligen i Kerrmans ställe.",
       "people": [
-        "Johan Solvin"
+        "J. A. Lybeck",
+        "Kerrman"
       ],
       "places": []
     },
     {
-      "title": "Kerrmans konkurs",
+      "title": "Kerrman går i konkurs",
       "date": {
         "year": 1837,
         "month": 9,
         "day": 12,
-        "circa": false
+        "circa": false,
+        "text": "Den 12 sept."
       },
-      "description": "Före detta rådman Kerrman, som hade fått förhandlingarna om fisket att köra fast, förklarades i konkurs.",
+      "description": "Den förre rådmannen Kerrman förklarades i konkurs.",
       "people": [
         "Kerrman"
       ],
@@ -178,10 +211,28 @@
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Johan Brunberg",
+      "place": "Soklothällan",
+      "relation": "worked",
+      "endYear": 1837
+    },
+    {
+      "person": "Anders Schytén",
+      "place": "Soklothällan",
+      "relation": "worked"
+    },
+    {
+      "person": "Johan Solvin",
+      "place": "Soklothällan",
+      "relation": "worked",
+      "startYear": 1837
+    }
+  ],
   "images": [],
   "contentHash": "7d14d3ed5c6c9d3460bad90c0087e4b326624082f30a9e0b0fb5e59ccc60b577",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:23:17.127Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

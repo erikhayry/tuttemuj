@@ -1,49 +1,70 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbylkm_var_hembygd95.html",
   "title": "Nykarleby landskommun i Vår hembygd",
-  "summary": "En tänkt måsfärd över Nykarleby landskommun presenterar byarna runt staden, från Tuvan i Socklot skärgård till Kovjoki, Markby, Ytterjeppo, Juthas och Forsby. Texten av Leif Sjöholm är från 1995.",
+  "summary": "Följ med en fiskmås på en rundtur över byarna kring Nykarleby, från holmen Tuvan längst ut i havet till Ytterjeppo vid älven. Leif Sjöholm visar Socklots långa bygata, ångloken i Kovjoki och tusenåriga gravrösen. Landskommunen försvann när kommunerna slogs ihop 1975.",
   "topics": [
     "byar",
-    "landskommun",
+    "landskommunen",
     "skärgård",
-    "pälsdjursuppfödning",
-    "jordbruk"
+    "jordbruk",
+    "natur"
   ],
   "people": [
     {
       "name": "Leif Sjöholm",
       "alternateNames": [],
       "roles": [
-        "skribent"
-      ]
+        "författare"
+      ],
+      "description": "Skrev texten 1995."
     },
     {
-      "name": "von Döbeln",
-      "alternateNames": [],
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "von Döbeln"
+      ],
       "roles": [
         "general"
-      ]
+      ],
+      "description": "Stred på Juthas slagfält."
     },
     {
       "name": "Joel Rundt",
       "alternateNames": [],
       "roles": [
         "diktare"
-      ]
+      ],
+      "description": "En av hans dikter avslutar texten."
     }
   ],
   "places": [
     {
+      "name": "Kyrkoby",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Närmast centrum, kommungränsen gick nästan genom staden.",
+      "geo": {
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
+        "match": "name",
+        "gazetteerName": "kyrkoby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Tuvan",
       "kind": "island",
       "alternateNames": [],
-      "description": "Holme i Socklot skärgård, intill Hällgrunds fyrplats."
+      "description": "Holme i Socklot skärgård, kommunens yttersta utpost."
     },
     {
       "name": "Hällgrund",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Gammal fyrplats med en båk från 1800-talets förra hälft.",
+      "alternateNames": [
+        "Hällgrunds gamla fyrplats"
+      ],
+      "description": "Gammal fyrplats med en båk från 1800-talets första hälft.",
       "uses": [
         {
           "use": "fyrplats"
@@ -62,7 +83,12 @@
       "name": "Grisselören",
       "kind": "island",
       "alternateNames": [],
-      "description": "Fiskehamn med gamla båthus och sommarstugor.",
+      "description": "Här ligger båthus bredvid nya sommarstugor, och fisk säljs.",
+      "uses": [
+        {
+          "use": "fiskehamn"
+        }
+      ],
       "geo": {
         "lat": 63.61204689999999,
         "lng": 22.4921221,
@@ -76,6 +102,7 @@
       "name": "Torsön",
       "kind": "island",
       "alternateNames": [],
+      "description": "Syns på vägen mot Grisselören.",
       "geo": {
         "lat": 63.6093081,
         "lng": 22.3860427,
@@ -88,16 +115,18 @@
     {
       "name": "Sandön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Syns på vägen mot Grisselören."
     },
     {
       "name": "Socklot",
       "kind": "village",
       "alternateNames": [
+        "Soklot",
         "Storsocklot",
         "Lillsocklot"
       ],
-      "description": "By känd för sin långa bygata, delad i Storsocklot och Lillsocklot.",
+      "description": "Känd för sin långa bygata med ladugårdar.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -108,10 +137,16 @@
       }
     },
     {
+      "name": "Heidi",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Sandig tallskog vid genvägen mellan Socklot och Kovjoki."
+    },
+    {
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
-      "description": "By med många gårdsgrupper, ansluten till de övriga byarna 1875.",
+      "description": "Många gårdsgrupper, anslöt sig till landskommunen 1875.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -122,10 +157,12 @@
       }
     },
     {
-      "name": "Nykarleby Jernväg",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Smalspårig museijärnväg i Kovjoki.",
+      "name": "Museijärnvägen i Kovjoki",
+      "kind": "other",
+      "alternateNames": [
+        "Nykarleby Jernväg"
+      ],
+      "description": "Smalspårig bana med två ånglok.",
       "uses": [
         {
           "use": "museijärnväg"
@@ -141,9 +178,16 @@
       }
     },
     {
+      "name": "Finne",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Kovjokis sjunde hemman, en mil bort, blev början till Markby."
+    },
+    {
       "name": "Markby",
       "kind": "village",
       "alternateNames": [],
+      "description": "Avskildes från Kovjoki i mitten av 1800-talet.",
       "geo": {
         "lat": 63.4605731,
         "lng": 22.8216389,
@@ -155,8 +199,9 @@
     },
     {
       "name": "Sorvist",
-      "kind": "village",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Gårdsgrupp nära Ytterjeppo.",
       "geo": {
         "lat": 63.49449620000001,
         "lng": 22.6505617,
@@ -168,8 +213,9 @@
     },
     {
       "name": "Lippjärv",
-      "kind": "village",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Gårdsgrupp nära Ytterjeppo.",
       "geo": {
         "lat": 63.5281064,
         "lng": 22.6058524,
@@ -183,12 +229,18 @@
       "name": "Pääskjärv",
       "kind": "other",
       "alternateNames": [],
-      "description": "Område med gravrösen och fångstgropar längs en vandringsled."
+      "description": "Vandringsled med gravrösen och fångstgropar.",
+      "uses": [
+        {
+          "use": "vandringsled"
+        }
+      ]
     },
     {
       "name": "Ytterjeppo",
       "kind": "village",
       "alternateNames": [],
+      "description": "By på båda sidor om älven.",
       "geo": {
         "lat": 63.44318990000001,
         "lng": 22.5643332,
@@ -199,10 +251,29 @@
       }
     },
     {
-      "name": "Bonäs",
-      "kind": "other",
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
       "alternateNames": [],
-      "description": "Gårdsgrupp vid älven.",
+      "description": "Användes förr för att flotta stockar.",
+      "uses": [
+        {
+          "use": "flottningsled"
+        }
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bonäs",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Gårdsgrupp vid älvens västra strand.",
       "geo": {
         "lat": 63.42140101603979,
         "lng": 22.262697788821946,
@@ -214,10 +285,11 @@
     },
     {
       "name": "Juthas",
-      "kind": "village",
+      "kind": "other",
       "alternateNames": [
         "Jutas"
       ],
+      "description": "Slagfält från 1808–09 års krig med monument.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -228,23 +300,10 @@
       }
     },
     {
-      "name": "Juthas slagfält",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Slagfält från 1808–09 års krig med ett minnesmonument.",
-      "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
-        "match": "name",
-        "gazetteerName": "juthas slagfält",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Forsby",
       "kind": "village",
       "alternateNames": [],
+      "description": "By på älvens östra sida.",
       "geo": {
         "lat": 63.49979843502178,
         "lng": 22.54475819706958,
@@ -258,12 +317,13 @@
       "name": "Brännan",
       "kind": "other",
       "alternateNames": [],
-      "description": "Gårdsgrupp."
+      "description": "Vacker gårdsgrupp i Forsby."
     },
     {
       "name": "Åminne",
       "kind": "other",
       "alternateNames": [],
+      "description": "Gårdar på vägen ut mot havet.",
       "geo": {
         "lat": 63.55428336823829,
         "lng": 22.522567420169104,
@@ -276,7 +336,8 @@
     {
       "name": "Gråsön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Gårdar på vägen ut mot havet."
     }
   ],
   "events": [
@@ -284,35 +345,40 @@
       "title": "Landskommunen bryts ut",
       "date": {
         "year": 1607,
-        "circa": false
+        "circa": false,
+        "text": "1607"
       },
-      "description": "Nykarleby landskommun bröts 1607 ut från Pedersöre, till en början utan Kovjoki.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Kovjoki ansluter sig",
-      "date": {
-        "year": 1875,
-        "circa": false
-      },
-      "description": "Byn Kovjoki anslöt sig 1875 till de övriga byarna i Nykarleby landskommun.",
+      "description": "Nykarleby skildes från Pedersöre, men Kovjoki hörde inte till landskommunen från början.",
       "people": [],
       "places": [
         "Kovjoki"
       ]
     },
     {
-      "title": "Markby bildas",
+      "title": "Striden vid Juthas",
       "date": {
-        "year": 1850,
-        "circa": true,
-        "text": "i medlet av 1800-talet"
+        "year": 1808,
+        "circa": false,
+        "text": "1808–09 års krig"
       },
-      "description": "Vid mitten av 1800-talet avskildes hemmanet Finne och tre nya hemman från Kovjoki till byn Markby.",
+      "description": "General von Döbeln stred vid Juthas på älvens västra sida.",
+      "people": [
+        "Georg Carl von Döbeln"
+      ],
+      "places": [
+        "Juthas"
+      ]
+    },
+    {
+      "title": "Kovjoki ansluter sig",
+      "date": {
+        "year": 1875,
+        "circa": false,
+        "text": "1875"
+      },
+      "description": "Kovjoki blev en del av Nykarleby landskommun.",
       "people": [],
       "places": [
-        "Markby",
         "Kovjoki"
       ]
     },
@@ -320,9 +386,10 @@
       "title": "Landskommunen upphör",
       "date": {
         "year": 1975,
-        "circa": false
+        "circa": false,
+        "text": "1975"
       },
-      "description": "Nykarleby landskommun upphörde som egen kommun vid sammanslagningen 1975.",
+      "description": "Nykarleby landskommun gick upp i Nykarleby stad när kommunerna slogs ihop.",
       "people": [],
       "places": []
     }
@@ -333,6 +400,6 @@
   "images": [],
   "contentHash": "a8c2b60a2ffe2b0f82d1655baaa13aa328a2067b81310ae4ced606800865cb47",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

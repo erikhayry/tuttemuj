@@ -1,15 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/fattigga1900.html",
-  "title": "Fattiggården i Topelius barndomshem i Stockholmstidningen 1900",
-  "summary": "År 1900 blev Kuddnäs, Topelius barndomshem, fattiggård för Nykarleby landskommun. Notisen berättar att många understödstagare hellre försörjde sig själva och att trädgården och skaldens vindsrum bevaras.",
+  "title": "Fattiggården i Topelius' barndomshem i Stockholmstidningen 1900",
+  "summary": "Topelius barndomshem Kuddnäs blev fattiggård för Nykarleby landskommun år 1900. När de fattiga bjöds in den 1 augusti valde ungefär hälften att försörja sig själva i stället. Trädgården, lusthuset och skaldens vindsrum skulle bevaras som förr.",
   "topics": [
     "fattigvård",
-    "Topelius",
-    "tidningsnotiser"
+    "kuddnäs",
+    "topelius"
   ],
   "people": [
     {
-      "name": "Zachris Topelius",
+      "name": "Zacharias Topelius",
       "alternateNames": [
         "Topelius"
       ],
@@ -21,9 +21,9 @@
       "name": "Kjäldman",
       "alternateNames": [],
       "roles": [
-        "föreståndare"
+        "föreståndarinna"
       ],
-      "description": "Fröken Kjäldman förestod fattiggården."
+      "description": "Föreståndarinna för fattiggården på Kuddnäs."
     }
   ],
   "places": [
@@ -31,8 +31,11 @@
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
-      "description": "Topelius barndomshem som inreddes till fattiggård för Nykarleby landskommun.",
+      "description": "Topelius barndomshem, senare fattiggård för Nykarleby landskommun.",
       "uses": [
+        {
+          "use": "bostad"
+        },
         {
           "use": "fattiggård",
           "startYear": 1900
@@ -50,15 +53,15 @@
   ],
   "events": [
     {
-      "title": "Kuddnäs öppnas som fattiggård",
+      "title": "Fattiggården på Kuddnäs öppnar",
       "date": {
         "year": 1900,
         "month": 8,
         "day": 1,
         "circa": false,
-        "text": "redan den 1 augusti"
+        "text": "den 1 augusti"
       },
-      "description": "Från den 1 augusti 1900 bjöds Nykarleby landskommuns fattighjon in till den nya fattiggården på Kuddnäs, Topelius barndomshem.",
+      "description": "Nykarleby landskommuns fattiga bjöds in att flytta till fattiggården på Kuddnäs, men ungefär hälften avstod.",
       "people": [
         "Kjäldman"
       ],
@@ -71,15 +74,14 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "lived"
     },
     {
       "person": "Kjäldman",
       "place": "Kuddnäs",
-      "relation": "ran",
-      "startYear": 1900
+      "relation": "worked"
     }
   ],
   "images": [
@@ -92,6 +94,6 @@
   ],
   "contentHash": "c45dd0cae1b17c851299eb393f18efe094347e7070264003bdf31e931eab0fe2",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

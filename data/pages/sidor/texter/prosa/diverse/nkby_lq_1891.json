@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkby_lq_1891.html",
-  "title": "Nykarleby, i Lördagsqvällen 1891",
-  "summary": "En tidningsartikel från 1891 om Nykarleby: privilegierna 1620, trivialskolan, grevskapet Karleborg, branden 1858, Brunnsholmarna, seminariet, Kuddnäs, Jutas slagfält och stadens industrier.",
+  "title": "Nykarleby i Lördagsqvällen 1891",
+  "summary": "Österbottens första trivialskola, en landshövding och ett grevskap: Nykarleby var viktigt på 1600-talet och kallades ibland Karleborg. Tidningen från 1891 går igenom stadens öden från ryska plundringar till branden 1858. Då låg seminariet redan på platsen för grevens residens.",
   "topics": [
     "stadsbeskrivning",
-    "stadshistoria",
-    "stadsbranden",
-    "handel",
-    "industri"
+    "grevskapet",
+    "branden 1858",
+    "industri",
+    "krig"
   ],
   "people": [
     {
@@ -15,162 +15,67 @@
       "alternateNames": [],
       "roles": [
         "greve"
-      ]
+      ],
+      "description": "Hans grevskap Karleborg hade staden som huvudort 1652–74."
     },
     {
       "name": "Adlercreutz",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "general"
+      ],
+      "description": "Drev ut ryssarna midsommardagen 1808."
     },
     {
       "name": "Jankowitz",
       "alternateNames": [],
       "roles": [
         "general"
-      ]
+      ],
+      "description": "Ledde ryssarna vid Nykarleby 1808."
     },
     {
-      "name": "Zachris Topelius",
-      "alternateNames": [],
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
       "birthYear": 1818,
       "roles": [
         "skald"
-      ]
+      ],
+      "description": "Föddes på Kuddnäs och kom tillbaka varje sommar."
+    },
+    {
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "v. Döbeln"
+      ],
+      "roles": [
+        "general"
+      ],
+      "description": "Har ett monument på Jutas slagfält."
     },
     {
       "name": "D. Nyblin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Ritade monumentet vid Jutas."
     },
     {
       "name": "Nordgren",
       "alternateNames": [],
       "roles": [
         "tecknare"
-      ]
+      ],
+      "description": "Tecknade stadsvyn efter ett foto."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby trivialskola",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "skola",
-          "startYear": 1641,
-          "endYear": 1684
-        }
-      ]
-    },
-    {
-      "name": "Haraldsholmen",
-      "kind": "island",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "kronobränneri"
-        }
-      ]
-    },
-    {
-      "name": "Brunnsholmarna",
-      "kind": "island",
-      "alternateNames": [
-        "Bruunsholmarna"
-      ],
-      "uses": [
-        {
-          "use": "sommarvärdshus"
-        }
-      ],
-      "geo": {
-        "lat": 63.5181215,
-        "lng": 22.5215525,
-        "match": "name",
-        "gazetteerName": "brunnsholmarna",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Nykarleby kyrka",
-      "kind": "building",
-      "alternateNames": [
-        "Sancta Brigitta"
-      ],
-      "uses": [
-        {
-          "use": "kyrka",
-          "startYear": 1708
-        }
-      ],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Parken",
-      "kind": "landmark",
-      "alternateNames": [
-        "Promenaden"
-      ],
-      "address": "vid norra tullen",
-      "geo": {
-        "lat": 63.5251781,
-        "lng": 22.5308346,
-        "match": "name",
-        "gazetteerName": "topeliusparken",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kuddnäs",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Majniemi",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "sommarställe"
-        }
-      ],
-      "geo": {
-        "lat": 63.5733301,
-        "lng": 22.4538428,
-        "match": "name",
-        "gazetteerName": "majniemi",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Alö holme",
-      "kind": "island",
-      "alternateNames": []
-    },
-    {
       "name": "Karleborg",
       "kind": "building",
       "alternateNames": [],
-      "address": "på vestra sidan af elfven",
+      "description": "Greve Totts residens väster om älven, senare seminariets plats.",
       "uses": [
         {
           "use": "residens"
@@ -189,6 +94,7 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "description": "Grundat 1873 där Karleborg låg.",
       "uses": [
         {
           "use": "seminarium",
@@ -205,11 +111,213 @@
       }
     },
     {
+      "name": "Normalskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Skola i samband med seminariet.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby trivialskola",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Grundades 1641 och flyttades till Vasa 1684.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1641,
+          "endYear": 1684
+        }
+      ]
+    },
+    {
+      "name": "Haraldsholmen",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Här fanns ett kronobränneri 1794.",
+      "uses": [
+        {
+          "use": "bränneri"
+        }
+      ]
+    },
+    {
+      "name": "Beckbruket",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Låg utanför norra tullen 1794.",
+      "uses": [
+        {
+          "use": "beckbruk"
+        }
+      ]
+    },
+    {
+      "name": "Norra tullen",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Vid stadens norra infart.",
+      "uses": [
+        {
+          "use": "tull"
+        }
+      ]
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Brändes av ryssarna 1808, bron gick mellan två forsar.",
+      "uses": [
+        {
+          "use": "bro"
+        }
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [
+        "Bruunsholmarna"
+      ],
+      "description": "Holmar med sommarvärdshus och en förfallen surbrunn.",
+      "uses": [
+        {
+          "use": "värdshus"
+        },
+        {
+          "use": "hälsobrunn"
+        }
+      ],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Sancta Brigitta"
+      ],
+      "description": "Träkyrka från 1708 som kallas Sancta Brigitta.",
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1708
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusparken",
+      "kind": "other",
+      "alternateNames": [
+        "Parken",
+        "Promenaden"
+      ],
+      "description": "Liten park vid norra tullen.",
+      "uses": [
+        {
+          "use": "park"
+        }
+      ],
+      "geo": {
+        "lat": 63.5251781,
+        "lng": 22.5308346,
+        "match": "name",
+        "gazetteerName": "topeliusparken",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Topelius föddes här 1818.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Majniemi",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Topelius sommarställe på Alö holme.",
+      "uses": [
+        {
+          "use": "sommarställe"
+        }
+      ],
+      "geo": {
+        "lat": 63.5733301,
+        "lng": 22.4538428,
+        "match": "name",
+        "gazetteerName": "majniemi",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [
+        "Alö holme"
+      ],
+      "description": "Ö utanför älvens mynning vid gamla hamnen och varvet.",
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Jutas slagfält",
       "kind": "landmark",
       "alternateNames": [
         "Juutas slagfält"
       ],
+      "description": "Vägen till Lappo går genom slagfältet.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -220,9 +328,30 @@
       }
     },
     {
+      "name": "Döbelnmonumentet",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Hög sten med Döbelns porträtt i brons.",
+      "uses": [
+        {
+          "use": "monument",
+          "startYear": 1885
+        }
+      ],
+      "geo": {
+        "lat": 63.4877989,
+        "lng": 22.5227033,
+        "match": "name",
+        "gazetteerName": "döbelnmonumentet vid juthas",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Åminne",
       "kind": "other",
       "alternateNames": [],
+      "description": "Hamnen här hade blivit för grund för större fartyg.",
       "uses": [
         {
           "use": "hamn"
@@ -238,9 +367,12 @@
       }
     },
     {
-      "name": "Nygårds ölbryggeri",
+      "name": "Nygårds bryggeri",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nygårds ölbryggeri"
+      ],
+      "description": "Ölbryggeri i staden.",
       "uses": [
         {
           "use": "bryggeri"
@@ -248,10 +380,12 @@
       ]
     },
     {
-      "name": "Stadsqvarnen",
+      "name": "Stadskvarnen",
       "kind": "building",
-      "alternateNames": [],
-      "address": "vid öfre forsen",
+      "alternateNames": [
+        "Stadsqvarnen"
+      ],
+      "description": "Låg vid övre forsen.",
       "uses": [
         {
           "use": "kvarn"
@@ -269,70 +403,103 @@
   ],
   "events": [
     {
-      "title": "Trivialskolan inrättas",
+      "title": "Landshövdingen flyttar in",
       "date": {
-        "year": 1641,
-        "circa": false
+        "year": 1648,
+        "circa": false,
+        "text": "år 1648"
       },
-      "description": "År 1641 inrättades södra Österbottens första trivialskola i Nykarleby, och den flyttades till Vasa 1684.",
+      "description": "Nykarleby blev för en tid säte för Österbottens landshövding.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Skolan flyttar till Vasa",
+      "date": {
+        "year": 1684,
+        "circa": false,
+        "text": "1684"
+      },
+      "description": "Trivialskolan i Nykarleby flyttades till Vasa.",
       "people": [],
       "places": [
         "Nykarleby trivialskola"
       ]
     },
     {
-      "title": "Striden vid bron",
+      "title": "Strid på midsommardagen",
       "date": {
         "year": 1808,
+        "month": 6,
         "circa": false,
-        "text": "midsommardagen 1808"
+        "text": "Midsommardagen 1808"
       },
-      "description": "Midsommardagen 1808 fördrev Adlercreutz efter en häftig strid general Jankowitz från hans ställning vid Nykarleby, där ryssarna brände bron.",
+      "description": "Adlercreutz drev i en lång strid bort ryssarna från Nykarleby, och bron brändes ner.",
       "people": [
         "Adlercreutz",
         "Jankowitz"
       ],
-      "places": []
-    },
-    {
-      "title": "Topelius föds",
-      "date": {
-        "year": 1818,
-        "month": 1,
-        "day": 14,
-        "circa": false
-      },
-      "description": "Skalden Zachris Topelius föddes den 14 januari 1818 på Kuddnäs strax norr om Nykarleby.",
-      "people": [
-        "Zachris Topelius"
-      ],
       "places": [
-        "Kuddnäs"
+        "Storbron"
       ]
     },
     {
-      "title": "Stadsbranden",
+      "title": "Elementarskolan i Nykarleby",
       "date": {
-        "year": 1858,
-        "month": 1,
-        "day": 12,
-        "circa": false
+        "year": 1852,
+        "endYear": 1856,
+        "circa": false,
+        "text": "1852—56"
       },
-      "description": "Den 12 januari 1858 utbröt en brand som förstörde nästan hela Nykarleby utom kyrkan och några mindre stugor.",
+      "description": "Efter branden i Vasa hölls högre elementarskolan i Nykarleby.",
       "people": [],
       "places": []
     },
     {
-      "title": "Döbelnmonumentet reses",
+      "title": "Staden brinner",
       "date": {
-        "year": 1885,
-        "circa": false
+        "year": 1858,
+        "month": 1,
+        "day": 12,
+        "circa": false,
+        "text": "Den 12 Jan. 1858"
       },
-      "description": "År 1885 restes monumentet med von Döbelns porträttmedaljong på Jutas slagfält efter D. Nyblins ritning.",
+      "description": "En brand förstörde nästan hela Nykarleby under natten. Kyrkan och några små hus klarade sig.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Seminariet grundas",
+      "date": {
+        "year": 1873,
+        "circa": false,
+        "text": "år 1873"
+      },
+      "description": "Folkskollärarseminariet grundades där greve Totts residens hade legat.",
       "people": [
-        "D. Nyblin"
+        "Klas Tott"
       ],
       "places": [
+        "Nykarleby seminarium",
+        "Karleborg"
+      ]
+    },
+    {
+      "title": "Monumentet vid Jutas",
+      "date": {
+        "year": 1885,
+        "circa": false,
+        "text": "år 1885"
+      },
+      "description": "En hög sten med Döbelns porträtt restes på slagfältet vid Jutas.",
+      "people": [
+        "D. Nyblin",
+        "Georg Carl von Döbeln"
+      ],
+      "places": [
+        "Döbelnmonumentet",
         "Jutas slagfält"
       ]
     }
@@ -341,16 +508,21 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "born",
       "startYear": 1818,
       "endYear": 1818
+    },
+    {
+      "person": "Klas Tott",
+      "place": "Karleborg",
+      "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "99ce8bfba062628316d5a82fb1400d83d6643987a7d076903e05962fd361fc66",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/ebsp1912.htm",
   "title": "Stadsplanen av år 1912",
-  "summary": "Nykarlebys nya stadsplan, som tsaren stadfäste 1912, utvidgade den trångbodda staden mot norr och öster. Th. Heikel ritade förslaget, gatorna fick nya namn och skyltarna målades på tre språk.",
+  "summary": "År 1912 godkände tsaren en ny stadsplan som lät Nykarleby växa åt norr och öster. Nästan alla gator fick nya namn från stadens historia och näringar. Skyltarna skulle vara på tre språk, med ryskan överst och svenskan nederst.",
   "topics": [
     "stadsplan",
     "gatunamn",
-    "utbyggnad",
     "gatuskyltar",
-    "1912"
+    "ryska tiden"
   ],
   "people": [
     {
@@ -15,22 +14,28 @@
       "alternateNames": [],
       "roles": [
         "kommissionslantmätare"
-      ]
+      ],
+      "description": "Ritade planen för stadens utvidgning 1907."
     },
     {
-      "name": "Spolander",
-      "alternateNames": [],
-      "roles": []
+      "name": "K. F. Spolander",
+      "alternateNames": [
+        "Spolander"
+      ],
+      "roles": [],
+      "description": "Var med och valde de nya gatunamnen."
     },
     {
       "name": "Hedström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Var med och valde de nya gatunamnen."
     },
     {
       "name": "Hagfors",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Var med och valde de nya gatunamnen."
     },
     {
       "name": "Öhrling",
@@ -38,26 +43,22 @@
       "roles": [
         "målarmästare",
         "rådman"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Målade och satte upp gatskyltarna 1912."
     }
   ],
   "places": [
     {
       "name": "Gamla staden",
       "kind": "district",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Den gamla planen behölls här."
     },
     {
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
+      "description": "Den gamla planen behölls här.",
       "geo": {
         "lat": 63.5223479,
         "lng": 22.5198902,
@@ -71,6 +72,7 @@
       "name": "Seminarieområdet",
       "kind": "district",
       "alternateNames": [],
+      "description": "Togs med i planen, med plats reserverad för en kyrka.",
       "geo": {
         "lat": 63.52644342970428,
         "lng": 22.52616251450928,
@@ -81,9 +83,29 @@
       }
     },
     {
+      "name": "Rummelbacken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Reserverades för promenader.",
+      "uses": [
+        {
+          "use": "promenad"
+        }
+      ],
+      "geo": {
+        "lat": 63.526907,
+        "lng": 22.52727,
+        "match": "name",
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Togs med i den nya planen.",
       "uses": [
         {
           "use": "skola"
@@ -97,90 +119,65 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Sjukhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52275674593732,
-        "lng": 22.53856439306395,
-        "match": "name",
-        "gazetteerName": "sjukhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Stationsplanen",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Rummelbacken",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Reserverad som plats för allmänna promenader.",
-      "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
-        "match": "name",
-        "gazetteerName": "rummelbacken",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Förslag till utvidgning",
+      "title": "Planen ritas",
       "date": {
         "year": 1907,
-        "circa": false
+        "circa": false,
+        "text": "år 1907"
       },
-      "description": "Kommissionslantmätare Th. Heikel gjorde upp en plankarta över Nykarleby med utvidgning åt öster och nordost.",
+      "description": "Lantmätaren Heikel ritade en karta över hur Nykarleby skulle växa åt öster och nordost.",
       "people": [
         "Th. Heikel"
       ],
       "places": []
     },
     {
-      "title": "Nya gatunamn godkänns",
+      "title": "Nya gatunamn",
       "date": {
         "year": 1911,
         "month": 1,
         "day": 9,
-        "circa": false
+        "circa": false,
+        "text": "Den 9 jan. 1911"
       },
-      "description": "Stadsfullmäktige godkände Hedströms, Spolanders och Hagfors förslag till nya gatunamn med anknytning till stadens historia och näringar.",
+      "description": "Stadsfullmäktige godkände nya namn på nästan alla gator i Nykarleby.",
       "people": [
+        "K. F. Spolander",
         "Hedström",
-        "Spolander",
         "Hagfors"
       ],
       "places": []
     },
     {
-      "title": "Stadsplanen stadfästs",
+      "title": "Tsaren godkänner stadsplanen",
       "date": {
         "year": 1912,
         "month": 6,
         "day": 20,
         "circa": false,
-        "text": "7/20 juni 1912"
+        "text": "den 7/20 juni 1912"
       },
-      "description": "Tsaren stadfäste Nykarlebys nya stadsplan med nya tomter norr och öster om staden.",
+      "description": "Tsaren godkände Nykarlebys nya stadsplan med 52 kvarter och 228 tomter.",
       "people": [],
-      "places": []
+      "places": [
+        "Gamla staden",
+        "Nystaden",
+        "Seminarieområdet"
+      ]
     },
     {
-      "title": "Trespråkiga gatuskyltar",
+      "title": "Gatskyltar på tre språk",
       "date": {
         "year": 1912,
         "month": 12,
-        "circa": false
+        "circa": false,
+        "text": "i början av december 1912"
       },
-      "description": "Målarmästare Öhrling målade och satte upp nya gatuskyltar med ryska, finska och svenska namn i Nykarleby.",
+      "description": "Målaren Öhrling satte upp gatskyltar på ryska, finska och svenska i Nykarleby.",
       "people": [
         "Öhrling"
       ],
@@ -193,6 +190,6 @@
   "images": [],
   "contentHash": "4e110214c6c7c22c8d307569c368920610b9ad17ec8b40e6e2aaa1e6f41ba0b8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:05:51.405Z"
 }

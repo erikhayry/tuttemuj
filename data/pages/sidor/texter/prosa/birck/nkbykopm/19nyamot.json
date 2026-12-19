@@ -1,44 +1,42 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/nkbykopm/19nyamot.htm",
-  "title": "En nykarlebyköpman: nya motgångar på den tyska marknaden",
-  "summary": "Åren 1852–53 fick Collander förluster i Kiel och nya klagomål på tjäran och becket från Nykarleby. Efter klagomålen undersöktes beckkokningen, och det visade sig att eldningen varit för svag.",
+  "title": "En nykarlebyköpmans affärsförbindelser med utlandet: Nya motgångar på den tyska marknaden",
+  "summary": "Becket från Nykarleby fick dåligt rykte i tyska hamnar 1853: köparna tyckte att det var mjukt och illa kokt. Collander försvarade sig länge, men en undersökning visade att elden vid beckbruket varit för svag. Själv längtade han bort från handeln till ett lugnt liv på landet.",
   "topics": [
     "handel",
-    "tjära",
     "beck",
-    "kvalitet",
-    "1850-talet"
+    "tjära",
+    "beckbruk",
+    "sjöfart"
   ],
   "people": [
     {
       "name": "Carl Josef Collander",
-      "alternateNames": [
-        "Collander"
-      ],
+      "alternateNames": [],
       "roles": [
-        "köpman"
-      ]
+        "handlande"
+      ],
+      "description": "Sålde tjära och beck till Kiel, Lybeck och Pillau."
     },
     {
       "name": "Carl Fr. Degener",
       "alternateNames": [
         "Degener"
       ],
-      "roles": []
+      "roles": [
+        "mäklare"
+      ],
+      "description": "Övertalade Collander under ett besök i Nykarleby att skicka en last till Kiel."
     },
     {
-      "name": "Dahlstedt",
+      "name": "P. A. Lybeck",
       "alternateNames": [
-        "A. Dahlstedt"
+        "P.A. Lybeck"
       ],
       "roles": [
-        "kapten"
-      ]
-    },
-    {
-      "name": "Behncke",
-      "alternateNames": [],
-      "roles": []
+        "handlande"
+      ],
+      "description": "Fick använda en del av Collanders pengar under ett besök i Lybeck."
     },
     {
       "name": "Joh. Axelqvist",
@@ -47,66 +45,88 @@
       ],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Från Gamlakarleby, hyrde ut skonerten Maria."
     },
     {
-      "name": "P.A. Lybeck",
+      "name": "A. Dahlstedt",
       "alternateNames": [],
       "roles": [
-        "handlande"
-      ]
+        "sjökapten"
+      ],
+      "description": "Förde skonerten Maria från Nykarleby i juli 1853."
     },
     {
       "name": "Ch. Nybom",
       "alternateNames": [],
       "roles": [
-        "kapten"
-      ]
-    },
-    {
-      "name": "Benj. Schmidt",
-      "alternateNames": [
-        "Schmidt"
+        "sjökapten"
       ],
-      "roles": []
+      "description": "Från Reval, förde skonerten Spion."
     },
     {
       "name": "Anders Söderlund",
       "alternateNames": [],
       "roles": [
-        "kapten",
-        "fartygsägare"
+        "sjökapten"
+      ],
+      "description": "Ägde och förde karavellen Dufvan."
+    },
+    {
+      "name": "Schmidt",
+      "alternateNames": [
+        "Benj Schmidt"
+      ],
+      "roles": [
+        "köpman"
+      ],
+      "description": "Kund i Pillau som klagade på becket."
+    }
+  ],
+  "places": [
+    {
+      "name": "Stadens beckbruk",
+      "kind": "building",
+      "alternateNames": [
+        "Beckbruket"
+      ],
+      "description": "Elden under pannorna var för svag, vilket gav mjukt beck.",
+      "uses": [
+        {
+          "use": "beckbruk"
+        }
       ]
     }
   ],
-  "places": [],
   "events": [
     {
-      "title": "Hoppet till Kiel",
+      "title": "Hoppet når Kiel",
       "date": {
         "year": 1852,
         "month": 10,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 okt."
       },
-      "description": "Skonerten Hoppet nådde Kiel efter en svår resa från Nykarleby, men försäljningen av lasten gav Collander förlust.",
+      "description": "Skonerten Hoppet kom fram till Kiel med Collanders tjära efter en lång och svår resa från Nykarleby.",
       "people": [
         "Carl Josef Collander"
       ],
       "places": []
     },
     {
-      "title": "Dufvan seglar till Pillau",
+      "title": "Dufvan seglar med beck",
       "date": {
         "year": 1853,
         "month": 6,
         "day": 15,
-        "circa": false
+        "circa": false,
+        "text": "den 15 juni"
       },
-      "description": "Den lilla karavellen Dufvan avseglade från Nykarleby med beck till Benj. Schmidt i Pillau.",
+      "description": "Den lilla karavellen Dufvan lämnade Nykarleby med beck till Pillau.",
       "people": [
         "Anders Söderlund",
-        "Benj. Schmidt"
+        "Carl Josef Collander"
       ],
       "places": []
     }
@@ -117,6 +137,6 @@
   "images": [],
   "contentHash": "61c9909b477cff0d95f32852d89e9434ad15d01b7328190e589ec0e7a5e57122",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

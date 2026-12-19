@@ -1,19 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/op/markn1jb.htm",
   "title": "Min barndoms marknader I",
-  "summary": "Två gånger om året fylldes 1890-talets lilla Nykarleby av marknadsfolk, hästar och positiv. J. L. Birck skildrar trängseln vid apoteket, ”guttagummorna” med brödkorgar på torget, ryska frukthandlare, guldsmeder och flickor med ankarstockar i famnen.",
+  "summary": "Två gånger om året på 1890-talet fylldes Nykarleby torg av hästar, positivmusik och folk från när och fjärran. Ryska handlare sålde apelsiner och leksaker, romer provkörde hästar på gatorna och ogifta flickor samlade gåvobröd från sina beundrare på armen.",
   "topics": [
     "marknad",
-    "torghandel",
+    "handel",
     "1890-talet",
-    "barndomsminnen"
+    "barndomsminnen",
+    "romer"
   ],
   "people": [
     {
       "name": "J. L. Birck",
-      "alternateNames": [
-        "Johan Ludvig Birck"
-      ],
+      "alternateNames": [],
       "roles": [
         "författare"
       ]
@@ -22,48 +21,52 @@
       "name": "Hällströms Anna",
       "alternateNames": [],
       "roles": [
-        "torgförsäljare"
-      ]
+        "försäljare"
+      ],
+      "description": "Sålde egna pannkaksbitar och varm risgrynsvälling på torget."
     },
     {
       "name": "Lill-Fina",
       "alternateNames": [],
       "roles": [
-        "torgförsäljare"
+        "brödförsäljare"
       ]
     },
     {
       "name": "Brödfia",
       "alternateNames": [],
       "roles": [
-        "torgförsäljare"
+        "brödförsäljare"
       ]
     },
     {
       "name": "Markéns Mommo",
       "alternateNames": [],
       "roles": [
-        "torgförsäljare"
+        "brödförsäljare"
       ]
+    },
+    {
+      "name": "Herpeus' Anna",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kokade och sålde den varma sockerdrickan spitting."
     },
     {
       "name": "Wickström",
       "alternateNames": [],
       "roles": [
         "kopparslagare"
-      ]
-    },
-    {
-      "name": "Herpeus' Anna",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Från Kvevlax, sålde kaffepannor och kärl."
     }
   ],
   "places": [
     {
-      "name": "torget",
+      "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Marknadsplats med rader av stånd tvärs över torget.",
       "uses": [
         {
           "use": "marknad"
@@ -79,9 +82,10 @@
       }
     },
     {
-      "name": "apoteket",
+      "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
+      "description": "Marknadsfolket trängdes här för att köpa sprithaltiga droppar.",
       "uses": [
         {
           "use": "apotek"
@@ -97,24 +101,45 @@
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Marknaderna på 1890-talet",
+      "date": {
+        "year": 1890,
+        "endYear": 1899,
+        "circa": false,
+        "text": "På 1890-talet"
+      },
+      "description": "Två gånger om året hölls stor marknad på torget i Nykarleby med försäljare från Österbotten och ända från Petersburg.",
+      "people": [
+        "Hällströms Anna",
+        "Wickström"
+      ],
+      "places": [
+        "Torget"
+      ]
+    }
+  ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En marsmarknad svämmar torget över av hästar, positiv och doften av apoteksdroppar. Härmäflickor i regnbågsfärgade kjolar marscherar stolt fram och tillbaka med famnen full av bröd från sina kavaljerer, tills fållarna rasslar av is.",
-    "reason": "Färgstark folkvimmelmiljö med tydliga bilder, även om handlingen är tunn.",
-    "characters": [
-      "J. L. Birck"
-    ],
+    "pitch": "En grupp flickor från Härmä tågar varv efter varv över torget i kjolar av var sin färg, med armarna fulla av ankarstockar från sina beundrare. Fållarna fryser till is, men ingen av dem tänker sluta visa upp sig.",
+    "reason": "En färgstark marknadsscen full av ljud, dofter och stolthet.",
+    "characters": [],
     "places": [
-      "torget",
-      "apoteket"
+      "Torget"
     ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Hällströms Anna",
+      "place": "Torget",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "933c6562b6a17c382de80ac1624b9beb7ee9d05915a068fbb696c195007854e5",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

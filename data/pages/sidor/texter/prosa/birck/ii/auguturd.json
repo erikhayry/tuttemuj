@@ -1,25 +1,90 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/auguturd.htm",
-  "title": "Augusta Turdin och Carl Rosenkampff i Nykarleby stads historia del II av Erik Birck",
-  "summary": "Erik Birck berättar om mamsell Augusta Turdin i Nykarleby och hennes giftermål med baron Carl Rosenkampff, som var 16 år äldre. Småstadsskvallret trodde att baronen gifte sig med henne för att hon skulle vara rik.",
+  "title": "Augusta Turdin och Carl Rosenkampff",
+  "summary": "Baron Carl Rosenkampff kom till Nykarleby 1815 för att bygga storbron och kysste då lilla Augusta Turdin på handen. Nära tjugo år senare gifte de sig. Bron invigdes 1817 med procession, kanonsalut och illuminerad stad, men brodern Gustaf Turdin levde för stort och gick i konkurs.",
   "topics": [
-    "Nykarlebyfamiljer",
-    "Turdin",
-    "Rosenkampff",
-    "skvaller"
+    "brobygge",
+    "kärlek",
+    "konkurs",
+    "societet"
   ],
   "people": [
     {
       "name": "Augusta Turdin",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "Augusta Rosenkampff"
+      ],
+      "deathYear": 1871,
+      "roles": [],
+      "description": "Känd för sin skönhet, gift med Carl Rosenkampff 1834."
     },
     {
       "name": "Carl Rosenkampff",
       "alternateNames": [],
+      "birthYear": 1793,
+      "deathYear": 1846,
       "roles": [
-        "baron"
+        "friherre",
+        "generalmajor",
+        "brobyggare",
+        "chef för strömrensningskåren"
       ]
+    },
+    {
+      "name": "Aurora Hartman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Rosenkampffs första hustru."
+    },
+    {
+      "name": "Johan Turdin d.y.",
+      "alternateNames": [],
+      "deathYear": 1834,
+      "roles": [
+        "kommerseråd",
+        "handlande"
+      ]
+    },
+    {
+      "name": "Gustaf Turdin",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ],
+      "description": "Tog över föräldrahemmet 1834 och gick i konkurs."
+    },
+    {
+      "name": "Emilia Augusta Turdin",
+      "alternateNames": [
+        "Emilia Augusta Backman"
+      ],
+      "birthYear": 1812,
+      "roles": []
+    },
+    {
+      "name": "Karolina Augusta Backman",
+      "alternateNames": [
+        "Karolina Augusta Löfving"
+      ],
+      "roles": [],
+      "description": "Gustaf Turdins svärmor."
+    },
+    {
+      "name": "Henrik Backman",
+      "alternateNames": [],
+      "deathYear": 1842,
+      "roles": [
+        "handlande"
+      ]
+    },
+    {
+      "name": "Brita Alexandra Lybeck",
+      "alternateNames": [
+        "Brita Gyllenberg",
+        "Brita Lybeck"
+      ],
+      "roles": [],
+      "description": "Kallades som barn Augustas flicka."
     },
     {
       "name": "Brita Stina Lybeck",
@@ -27,43 +92,225 @@
       "roles": []
     },
     {
-      "name": "Brita Alexandra Gyllenberg",
+      "name": "Carl Constantin De Carnall",
+      "alternateNames": [],
+      "roles": [
+        "landshövding"
+      ]
+    },
+    {
+      "name": "Nils Mathesius",
+      "alternateNames": [],
+      "roles": [
+        "vicepastor"
+      ]
+    },
+    {
+      "name": "Gustaf Toppelius",
+      "alternateNames": [
+        "G. Toppelius"
+      ],
+      "roles": [
+        "professor"
+      ]
+    },
+    {
+      "name": "Matts Lithén",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Kajsa Greta Nyberg",
+      "alternateNames": [
+        "Nybergs Kajsa"
+      ],
+      "roles": [
+        "hushållerska"
+      ]
+    },
+    {
+      "name": "Borg",
+      "alternateNames": [],
+      "roles": [
+        "doktor"
+      ]
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "district",
+      "name": "Storbron",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Bron över Nykarleby älv, invigd den 11 september 1817.",
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.522451,
+        "lng": 22.524766,
         "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Turdinska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Familjen Turdins hem."
+    },
+    {
+      "name": "Skolhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Rysk regementskyrka var tillfälligt inrymd här 1817.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "kyrka"
+        }
+      ]
+    },
+    {
+      "name": "Sonnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "nära Björneborg"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Storbron invigs",
+      "date": {
+        "year": 1817,
+        "month": 9,
+        "day": 11,
+        "circa": false
+      },
+      "description": "Nykarlebys nya storbro invigdes på kejsarens namnsdag den 11 september 1817 med procession, tal, kanonsalut och illuminerad stad.",
+      "people": [
+        "Carl Rosenkampff",
+        "Carl Constantin De Carnall",
+        "Nils Mathesius"
+      ],
+      "places": [
+        "Storbron",
+        "Skolhuset"
+      ]
+    },
+    {
+      "title": "Johan Turdin dör",
+      "date": {
+        "year": 1834,
+        "month": 10,
+        "day": 26,
+        "circa": false
+      },
+      "description": "Köpmannen Johan Turdin d.y. dog i Nykarleby den 26 oktober 1834, och sonen Gustaf tog över hemmet.",
+      "people": [
+        "Johan Turdin d.y.",
+        "Gustaf Turdin"
+      ],
+      "places": [
+        "Turdinska gården"
+      ]
+    },
+    {
+      "title": "Augusta gifter sig med baronen",
+      "date": {
+        "year": 1834,
+        "circa": false
+      },
+      "description": "Augusta Turdin från Nykarleby gifte sig 1834 med baron Carl Rosenkampff, som hade byggt stadens bro.",
+      "people": [
+        "Augusta Turdin",
+        "Carl Rosenkampff"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Mamsell Augusta Turdin ska gifta sig med en baron 16 år äldre. Skvallret går i staden om att han bara vill ha hennes förmögenhet, medan en liten flicka får kika på bruden i brudkammaren.",
-    "reason": "Förväntningar, rykten och en liten flickas perspektiv ger ett charmigt kammarspel.",
+    "potential": "high",
+    "pitch": "När de första plankorna lagts över brovalven vågar sig baronen och en liten flicka över först av alla. Vid invigningen dånar kanonerna och staden lyser. Den nätta Augusta, som baronen kysste på handen som barn, blir många år senare hans brud, medan hennes bror festar bort hela arvet.",
+    "reason": "Brobygge, fest, kärlek och fall i en och samma familj, med flera tydliga scener.",
     "characters": [
-      "Augusta Turdin",
       "Carl Rosenkampff",
-      "Brita Alexandra Gyllenberg"
+      "Augusta Turdin",
+      "Brita Alexandra Lybeck",
+      "Gustaf Turdin"
     ],
-    "places": []
+    "places": [
+      "Storbron",
+      "Kuddnäs"
+    ]
   },
-  "pageType": "story",
-  "relations": [],
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Carl Rosenkampff",
+      "place": "Storbron",
+      "relation": "built",
+      "startYear": 1815,
+      "endYear": 1817
+    },
+    {
+      "person": "Johan Turdin d.y.",
+      "place": "Turdinska gården",
+      "relation": "lived",
+      "endYear": 1834
+    },
+    {
+      "person": "Gustaf Turdin",
+      "place": "Turdinska gården",
+      "relation": "owned",
+      "startYear": 1834
+    },
+    {
+      "person": "Gustaf Turdin",
+      "place": "Turdinska gården",
+      "relation": "lived",
+      "startYear": 1834
+    },
+    {
+      "person": "Emilia Augusta Turdin",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Karolina Augusta Backman",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Carl Rosenkampff",
+      "place": "Sonnäs",
+      "relation": "owned",
+      "startYear": 1835
+    }
+  ],
   "images": [],
   "contentHash": "967eb129b0a5a2fc09cf5869fc85caf6d2219b643b9769f97f6e1a089e9a11ac",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:42:03.835Z"
 }

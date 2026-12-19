@@ -1,22 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/emigrami.htm",
   "title": "Emigrantminnen av Aili Mårtens",
-  "summary": "Aili Mårtens minns hur fadern, snickarutbildad i Nykarleby, for till Amerika och hur hon själv 1923 reste efter med sin mor till Seattle. Berättelsen följer båtresan, kontrollen på Ellis Island och det sparsamma livet i väster.",
+  "summary": "Aili Mårtens far for till Amerika och gifte om sig där, trots att han redan hade fru och barn i Nykarleby. 1923 reste Aili och modern Ida själva över Atlanten. Hon berättar om sjösjukan, de skrämmande salarna på Ellis Island, tågresan till Seattle och en hemlängtan som kändes som lungsot.",
   "topics": [
     "emigration",
-    "Amerika",
-    "Ellis Island",
+    "amerika",
     "barndomsminnen",
-    "1920-talet"
+    "kvinnor"
   ],
   "people": [
     {
       "name": "Aili Mårtens",
-      "alternateNames": [
-        "Aili"
-      ],
+      "alternateNames": [],
       "birthYear": 1910,
-      "roles": []
+      "roles": [
+        "författare",
+        "kassaflicka"
+      ]
     },
     {
       "name": "Iivari Männistö",
@@ -25,14 +25,16 @@
       ],
       "roles": [
         "finsnickare"
-      ]
+      ],
+      "description": "Ailis far, från Kankaanpää, utvandrade till Amerika."
     },
     {
       "name": "Ida Lillas",
       "alternateNames": [],
       "roles": [
         "piga"
-      ]
+      ],
+      "description": "Ailis mor, tjänade hos familjen Koskimies."
     },
     {
       "name": "Koskimies",
@@ -41,31 +43,29 @@
       ],
       "roles": [
         "musiklektor"
-      ]
+      ],
+      "description": "Musiklektor vid seminariet."
     },
     {
       "name": "Maria Holstius",
       "alternateNames": [],
       "roles": [
-        "reseombud"
-      ]
+        "ombud"
+      ],
+      "description": "Ombud för Norska Amerikalinjen i Nykarleby."
     },
     {
       "name": "Otto Blåfield",
       "alternateNames": [],
       "roles": [
-        "doktor"
+        "läkare"
       ]
-    },
-    {
-      "name": "Agnes Holger",
-      "alternateNames": [],
-      "roles": []
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Tillhandahöll texten."
     }
   ],
   "places": [
@@ -80,9 +80,11 @@
       ]
     },
     {
-      "name": "Folkskollärarseminariet",
+      "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Folkskollärarseminariet"
+      ],
       "uses": [
         {
           "use": "seminarium"
@@ -92,20 +94,34 @@
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "seminariet",
+        "gazetteerName": "nykarleby seminarium",
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Fäboda kuranstalt",
+      "kind": "building",
+      "alternateNames": [
+        "Fäboda kur"
+      ],
+      "description": "Kuranstalt i Jakobstad.",
+      "uses": [
+        {
+          "use": "kuranstalt"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Aili och hennes mor reser till Amerika",
+      "title": "Aili och Ida reser till Amerika",
       "date": {
         "year": 1923,
-        "circa": false
+        "circa": false,
+        "text": "1923"
       },
-      "description": "År 1923 reste Aili Mårtens med sin mor Ida Lillas från Finland via Norge och Ellis Island till Seattle.",
+      "description": "Aili Mårtens och modern Ida Lillas från Nykarleby utvandrade via Kristiania och Ellis Island till Seattle.",
       "people": [
         "Aili Mårtens",
         "Ida Lillas"
@@ -115,8 +131,8 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Efter tio års väntan får mamma brevet där pappa i Amerika meddelar att han redan gift om sig. Hon säljer allt och reser ändå över havet med dottern, rädd att flickans öga ska stoppa dem hos läkarna i Kristiania och på Ellis Island.",
-    "reason": "Ett självupplevt öde med svek, spänning vid hälsokontrollerna och livfulla resescener.",
+    "pitch": "I tio år skickar pappa pengar från Amerika, sedan kommer brevet: han har gift sig med en annan. Aili och mamma säljer allt och reser ändå. Med Ailis sjuka öga som ständigt hot måste de förbi läkare efter läkare, ända in i de smutsiga salarna på Ellis Island.",
+    "reason": "Ett barns äventyr med svek, spänning vid varje kontroll och en ny värld på andra sidan.",
     "characters": [
       "Aili Mårtens",
       "Ida Lillas",
@@ -126,9 +142,15 @@
   },
   "pageType": "story",
   "relations": [],
-  "images": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1910
+    }
+  ],
   "contentHash": "3e4d6896a36935b5cd8f5f771079f3e6ba68aeffcfd2dc15d39ff94decf029df",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

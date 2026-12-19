@@ -1,51 +1,53 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbymart.htm",
   "title": "Kulturen lever i Nykarleby",
-  "summary": "Lina Antman skildrar kulturlivet i Nykarleby i tidningen Martha 2007. Hon besöker Juthbacka herrgård, Topelius barndomshem Kuddnäs, Café Brostugan och Sankta Birgitta-kyrkan och berättar om inspelningen av filmen Colorado Avenue.",
+  "summary": "Sommaren 2006 blev Nykarleby filmstad när Colorado Avenue spelades in, och en hel lanthandel byggdes upp utanför staden. Lina Antman skriver också om Kuddnäs, vars möbler fick spåras upp över hela landet. Vid Brostugan krävde brovaktaren förr avgift av främlingar.",
   "topics": [
     "kultur",
-    "Topelius",
-    "Juthbacka",
     "film",
-    "kyrka"
+    "Kuddnäs",
+    "Juthbacka",
+    "kyrka",
+    "turism"
   ],
   "people": [
     {
       "name": "Lina Antman",
       "alternateNames": [],
       "roles": [
-        "skribent",
-        "fotograf"
-      ]
+        "journalist"
+      ],
+      "description": "Skrev och fotograferade reportaget 2007."
     },
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [
-        "Zachris Topelius"
-      ],
+      "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Föddes på Kuddnäs, sålde gården på äldre dagar."
     },
     {
       "name": "Sofie Topelius",
       "alternateNames": [],
       "roles": [],
-      "description": "Zacharias Topelius syster."
+      "description": "Zacharias syster, spelade på familjens flygel."
     },
     {
       "name": "Claes Olsson",
       "alternateNames": [],
       "roles": [
         "regissör"
-      ]
+      ],
+      "description": "Filmade Colorado Avenue i staden."
     },
     {
       "name": "Lars Sund",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev romanerna som filmen bygger på."
     },
     {
       "name": "Gunnar Clément",
@@ -54,29 +56,66 @@
         "heraldiker",
         "kulissmålare",
         "journalist"
-      ]
+      ],
+      "description": "Målade väggmålningarna i Brostugan."
     },
     {
       "name": "Elias Brenner",
       "alternateNames": [],
       "roles": [
         "assessor"
-      ]
+      ],
+      "description": "Ritade kyrkan."
+    },
+    {
+      "name": "Albert Edelfelt",
+      "alternateNames": [
+        "Edelfeldt"
+      ],
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Målade porträttet av Topelius 1889."
     },
     {
       "name": "Ellen Fogel",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "marthaledare"
+      ],
+      "description": "En minnessten över Fogel avtäcktes 2007."
     }
   ],
   "places": [
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Topelius hem från 1813, sedan museum, kafé och festlokal.",
+      "uses": [
+        {
+          "use": "museum"
+        },
+        {
+          "use": "kafé"
+        }
+      ],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
     {
       "name": "Juthbacka herrgård",
       "kind": "building",
       "alternateNames": [
         "Juthbacka"
       ],
-      "description": "Herrgård från 1821 på en kulle vid infarten till staden.",
+      "description": "Herrgård från 1821 på kullen vid infarten.",
       "uses": [
         {
           "use": "uppfostringsanstalt"
@@ -104,8 +143,10 @@
       "name": "Topelica Café",
       "kind": "building",
       "alternateNames": [
-        "Café Topelica"
+        "Café Topelica",
+        "Mommos Café"
       ],
+      "description": "Kafé vid Topeliusesplanaden.",
       "uses": [
         {
           "use": "kafé",
@@ -117,6 +158,8 @@
       "name": "Topeliusesplanaden",
       "kind": "street",
       "alternateNames": [],
+      "description": "Stadens huvudgata.",
+      "nameOrigin": "Gatan har fått namn efter författaren Zacharias Topelius.",
       "geo": {
         "lat": 63.523653,
         "lng": 22.531456,
@@ -127,33 +170,25 @@
       }
     },
     {
-      "name": "Kuddnäs",
+      "name": "Siklax lanthandel",
       "kind": "building",
       "alternateNames": [],
-      "description": "Topelius barndomshem vid älven, i dag museum och kafé.",
+      "description": "Filmkuliss byggd för Colorado Avenue.",
       "uses": [
         {
-          "use": "museum"
-        },
-        {
-          "use": "kafé"
+          "use": "filmkuliss"
         }
-      ],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
+      ]
     },
     {
       "name": "Vattentornet",
-      "kind": "landmark",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Har ett kafé högst upp och en väggmålning i hisstrumman.",
+      "description": "Kafé högst upp och en hög väggmålning i hisschaktet.",
       "uses": [
+        {
+          "use": "vattentorn"
+        },
         {
           "use": "kafé"
         }
@@ -168,18 +203,18 @@
       }
     },
     {
-      "name": "Café Brostugan",
+      "name": "Brostugan",
       "kind": "building",
       "alternateNames": [
-        "Brostugan"
+        "Café Brostugan"
       ],
-      "description": "Kafé i den gamla brovaktarstugan, med väggmålningar av Gunnar Clément.",
+      "description": "Kafé med väggmålningar, förr bostad för brovaktaren.",
       "uses": [
         {
-          "use": "brovaktarstuga"
+          "use": "kafé"
         },
         {
-          "use": "kafé"
+          "use": "bostad"
         }
       ],
       "geo": {
@@ -192,10 +227,12 @@
       }
     },
     {
-      "name": "Sankta Birgitta-kyrkan",
+      "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Kyrka från tidigt 1700-tal med kända takmålningar.",
+      "alternateNames": [
+        "Sankta Birgitta-kyrkan"
+      ],
+      "description": "Kyrka från tidigt 1700-tal med räddade takmålningar.",
       "uses": [
         {
           "use": "kyrka"
@@ -211,15 +248,10 @@
       }
     },
     {
-      "name": "Siklax lanthandel",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Filmkuliss som byggdes för Colorado Avenue."
-    },
-    {
       "name": "Kvarnvägen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Här stod lanthandeln från filmen en tid.",
       "geo": {
         "lat": 63.5226926,
         "lng": 22.5472926,
@@ -228,58 +260,93 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Tre broar går över älven i staden.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kuddnäs köps av Topelius far",
+      "title": "Familjen Topelius köper Kuddnäs",
       "date": {
         "year": 1813,
-        "circa": false
+        "circa": false,
+        "text": "år 1813"
       },
-      "description": "Zacharias Topelius far köpte Kuddnäs 1813, fem år före sonens födelse.",
-      "people": [],
+      "description": "Zacharias Topelius far köpte Kuddnäs fem år innan sonen föddes.",
+      "people": [
+        "Zacharias Topelius"
+      ],
       "places": [
         "Kuddnäs"
       ]
     },
     {
-      "title": "Juthbacka herrgård byggs",
+      "title": "Juthbacka byggs",
       "date": {
         "year": 1821,
-        "circa": false
+        "circa": false,
+        "text": "år 1821"
       },
-      "description": "Den pampiga Juthbacka herrgård uppfördes 1821.",
+      "description": "Herrgården på Juthbacka i Nykarleby byggdes.",
       "people": [],
       "places": [
         "Juthbacka herrgård"
       ]
     },
     {
-      "title": "Takmålningarnas överlevnad",
+      "title": "Väggmålningarna försvinner",
       "date": {
         "year": 1880,
         "endYear": 1889,
         "circa": false,
         "text": "under 1880-talet"
       },
-      "description": "På 1880-talet målades väggmålningarna i Sankta Birgitta-kyrkan över, men några Nykarlebybor räddade takmålningarna.",
+      "description": "Kyrkans väggmålningar i Nykarleby målades över, men några stadsbor räddade målningarna i taket.",
       "people": [],
       "places": [
-        "Sankta Birgitta-kyrkan"
+        "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Inspelningen av Colorado Avenue",
+      "title": "Colorado Avenue spelas in",
       "date": {
         "year": 2006,
-        "endYear": 2007,
-        "circa": false
+        "circa": false,
+        "text": "sommaren 2006"
       },
-      "description": "Filmen Colorado Avenue efter Lars Sunds romaner spelades in i Nykarleby från sommaren 2006 till februari 2007.",
+      "description": "Claes Olsson började filma Colorado Avenue i Nykarleby, där en lanthandel byggdes som kuliss.",
       "people": [
         "Claes Olsson",
         "Lars Sund"
+      ],
+      "places": [
+        "Siklax lanthandel"
+      ]
+    },
+    {
+      "title": "Marthornas vårmöte",
+      "date": {
+        "year": 2007,
+        "month": 5,
+        "day": 5,
+        "circa": false,
+        "text": "den 5–6 maj"
+      },
+      "description": "Marthaförbundet höll vårmöte i Nykarleby och avtäckte en sten över Ellen Fogel.",
+      "people": [
+        "Ellen Fogel"
       ],
       "places": []
     }
@@ -295,18 +362,17 @@
     {
       "person": "Zacharias Topelius",
       "place": "Kuddnäs",
+      "relation": "owned"
+    },
+    {
+      "person": "Sofie Topelius",
+      "place": "Kuddnäs",
       "relation": "lived"
     }
   ],
   "images": [
     {
-      "image": 1,
-      "places": [
-        "Juthbacka herrgård"
-      ]
-    },
-    {
-      "image": 3,
+      "image": 4,
       "places": [
         "Kuddnäs"
       ]
@@ -326,6 +392,6 @@
   ],
   "contentHash": "e1176611780bfa2fd2d3677deb743108c7b189f5a777b5e35fd8ef950377e594",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

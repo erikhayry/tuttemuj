@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/byochbonde.html",
-  "title": "Utdrag ur By och bonde i svenska Österbotten",
-  "summary": "Gabriel Nikander berättar hur Nykarlebys skeppsvarv flyttades allt längre ut i takt med landhöjningen, till slut till Djupsten och Alörn. Utdragen handlar också om skeppsbyggmästare och om 1740-talets system för att fördela tjärhandeln.",
+  "title": "Några utdrag ur By och bonde i svenska Österbotten av Gabriel Nikander",
+  "summary": "Nykarlebys skeppsvarv fick gång på gång flytta efter havet när landet höjde sig, och till slut låg det över en mil från staden. Gabriel Nikander berättar också om skeppsbyggmästaren Robert Fithie och om striden på 1740-talet, när köpmännen delade upp tjärhandeln i 52 lotter och bönderna protesterade.",
   "topics": [
     "skeppsbyggeri",
+    "tjära",
+    "handel",
     "landhöjning",
-    "tjärhandel",
-    "köpmän",
     "1700-talet"
   ],
   "people": [
@@ -23,7 +23,8 @@
       "birthYear": 1701,
       "roles": [
         "skeppsbyggmästare"
-      ]
+      ],
+      "description": "Verkade i Nykarleby innan han flyttade till Åbo 1737."
     },
     {
       "name": "Israel Kiempe",
@@ -31,30 +32,32 @@
       "deathYear": 1820,
       "roles": [
         "sjökapten"
-      ]
+      ],
+      "description": "Gjorde fartygsritningar i Nykarleby."
     },
     {
       "name": "Johan Riif",
-      "alternateNames": [
-        "Joh. Riif"
-      ],
+      "alternateNames": [],
       "roles": [
         "skeppsbyggmästare"
-      ]
+      ],
+      "description": "Från Nykarleby, byggde skeppet Finland 1827 åt Anders Donner."
     },
     {
       "name": "Anders Donner",
       "alternateNames": [],
       "roles": [
         "redare"
-      ]
+      ],
+      "description": "I Gamlakarleby."
     },
     {
       "name": "Rydman",
       "alternateNames": [],
       "roles": [
         "handelsman"
-      ]
+      ],
+      "description": "Fick sju lotter i tjärhandeln."
     },
     {
       "name": "Webster",
@@ -68,24 +71,30 @@
       "alternateNames": [],
       "roles": [
         "handelsman"
+      ],
+      "description": "Klagade på lottsystemet."
+    },
+    {
+      "name": "Hellberg",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
       ]
     },
     {
-      "name": "Carl-Johan Eriksson",
+      "name": "Piper",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": []
+      "roles": [
+        "landshövding"
+      ]
     }
   ],
   "places": [
     {
       "name": "Djupsten",
-      "kind": "other",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "En av de sista platserna dit stadens varv flyttades.",
       "uses": [
         {
           "use": "skeppsvarv"
@@ -102,8 +111,9 @@
     },
     {
       "name": "Alörn",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": [],
+      "description": "En av de sista platserna dit stadens varv flyttades.",
       "uses": [
         {
           "use": "skeppsvarv"
@@ -121,39 +131,30 @@
   ],
   "events": [
     {
-      "title": "Fithie bosätter sig i Nykarleby",
+      "title": "Tjärhandeln delas i lotter",
       "date": {
-        "year": 1733,
-        "circa": false
+        "year": 1746,
+        "circa": true,
+        "text": "före stadsmötet 1746"
       },
-      "description": "År 1733 bosatte sig den engelske skeppsbyggmästaren Robert Fithie i Nykarleby och ledde där flera skeppsbyggen.",
+      "description": "Arton köpmän i Nykarleby kom överens om att dela all tjära som kom till staden i 52 lotter.",
       "people": [
-        "Robert Fithie"
+        "Rydman",
+        "Webster",
+        "Collin"
       ],
       "places": []
     },
     {
-      "title": "Fithie flyttar till Åbo",
+      "title": "Robert Fithie flyttar till Åbo",
       "date": {
         "year": 1737,
-        "circa": false
+        "circa": false,
+        "text": "1737"
       },
-      "description": "År 1737 lämnade skeppsbyggmästaren Robert Fithie Nykarleby för att leda skeppsbygget i Åbo.",
+      "description": "Skeppsbyggmästaren Robert Fithie lämnade Nykarleby för att leda ett nytt varv i Åbo.",
       "people": [
         "Robert Fithie"
-      ],
-      "places": []
-    },
-    {
-      "title": "Fregattskeppet Finland byggs",
-      "date": {
-        "year": 1827,
-        "circa": false
-      },
-      "description": "År 1827 byggde Johan Riif från Nykarleby fregattskeppet Finland åt redaren Anders Donner på hans varv utanför Gamlakarleby.",
-      "people": [
-        "Johan Riif",
-        "Anders Donner"
       ],
       "places": []
     }
@@ -164,6 +165,6 @@
   "images": [],
   "contentHash": "7cae0363ae6a603b6d5e648310f949d2d6c513890379cbcc6c401c4f67ee86df",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

@@ -1,22 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/sockenst.htm",
   "title": "Sockenstuguberget",
-  "summary": "Berget sydost om södra tullstugan fick namnet Sockenstuguberget redan före 1740, efter landsförsamlingens sockenstuga. Den nyare sockenstugan revs på 1970-talet, och ännu på 1860-talet stod gamla kyrkstugor nedanför berget.",
+  "summary": "Sockenstuguberget vid södra tullstugan fick sitt namn före 1740, när landsförsamlingen byggde sin sockenstuga där. På 1860-talet stod gamla kyrkstugor kvar vid bergets fot, och löst folk flyttade in i dem tills de revs. Den yngre sockenstugan revs på 1970-talet.",
   "topics": [
     "sockenstugan",
     "kyrkstugor",
-    "landsförsamlingen"
+    "ortnamn"
   ],
   "people": [
     {
       "name": "Per-Erik Willman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Rev sockenstugan på 1970-talet."
     },
     {
       "name": "J. L. Birck",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Syns i förgrunden på fotot av sockenstugan 1970."
     },
     {
       "name": "Erik Birck",
@@ -24,12 +26,8 @@
       "roles": [
         "författare",
         "fotograf"
-      ]
-    },
-    {
-      "name": "Jorma Metso",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Skrev texten och fotograferade sockenstugan 1970."
     }
   ],
   "places": [
@@ -39,8 +37,9 @@
       "alternateNames": [
         "Berget"
       ],
-      "address": "sydost om södra tullstugan",
-      "nameOrigin": "Berget fick sitt namn av sockenstugan som landsförsamlingen uppförde där.",
+      "address": "SO om södra tullstugan",
+      "description": "Berg där sockenstugan stod och där gamla kyrkstugor låg kvar på 1860-talet.",
+      "nameOrigin": "Berget heter så efter sockenstugan som landsförsamlingen byggde där före 1740.",
       "geo": {
         "lat": 63.521384222901204,
         "lng": 22.52662328781764,
@@ -54,7 +53,7 @@
       "name": "Sockenstugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggd efter 1828, riven på 1970-talet.",
+      "description": "Landsförsamlingens stuga; den yngre byggdes efter 1828 och revs på 1970-talet.",
       "uses": [
         {
           "use": "sockenstuga"
@@ -73,6 +72,12 @@
       "name": "Södra tullstugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Tullstuga nordväst om Sockenstuguberget.",
+      "uses": [
+        {
+          "use": "tullstuga"
+        }
+      ],
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -81,19 +86,27 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
+    }
+  ],
+  "events": [
     {
-      "name": "Engs gjuteri",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "gjuteri"
-        }
+      "title": "Sockenstugan rivs",
+      "date": {
+        "year": 1970,
+        "endYear": 1979,
+        "circa": false,
+        "text": "på 1970-talet"
+      },
+      "description": "Den gamla sockenstugan på Sockenstuguberget i Nykarleby revs av Per-Erik Willman.",
+      "people": [
+        "Per-Erik Willman"
+      ],
+      "places": [
+        "Sockenstugan",
+        "Sockenstuguberget"
       ]
     }
   ],
-  "events": [],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [],
@@ -108,13 +121,12 @@
     {
       "image": 2,
       "places": [
-        "Sockenstugan",
-        "Engs gjuteri"
+        "Sockenstugan"
       ]
     }
   ],
   "contentHash": "5dbcfd650d3b833d20e33b94e4f38586ccb9a405436fef4fd3fef8edbf8df176",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:48:28.910Z"
 }

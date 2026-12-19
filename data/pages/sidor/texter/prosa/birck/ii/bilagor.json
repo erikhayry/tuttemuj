@@ -1,30 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/bilagor.htm",
   "title": "Bilagor: kartor över Nykarleby",
-  "summary": "Förteckning över kartbilagorna i Nykarleby stads historia: planer och kartor över staden och dess omgivning från 1740 till 1866. Bland dem finns Gullic Wislanders karta, Gyldéns plan från 1841 och en plan gjord efter branden 1858.",
+  "summary": "Sju gamla kartor visar hur Nykarleby såg ut från 1740 till tiden efter branden 1858. Listan hör till Erik Bircks stadshistoria och berättar vem som ritade kartorna och när, från Gullic Wislanders mätning 1740 till kartan över Brunnsholmarna 1866.",
   "topics": [
     "kartor",
     "stadsplan",
-    "arkiv"
+    "lantmäteri"
   ],
   "people": [
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
     {
       "name": "Gullic Wislander",
       "alternateNames": [],
       "roles": [
-        "lantmätare"
+        "kommissionslantmätare"
       ]
     },
     {
-      "name": "Abrah. H. Holm",
-      "alternateNames": [],
+      "name": "Abraham H. Holm",
+      "alternateNames": [
+        "Abrah. H. Holm"
+      ],
       "roles": []
     },
     {
       "name": "Carl von Rosenkampff",
       "alternateNames": [],
       "roles": [
-        "ingenjörlöjtnant"
+        "ingenjörslöjtnant"
       ]
     },
     {
@@ -40,6 +49,13 @@
       ]
     },
     {
+      "name": "O. B. Lagermarck",
+      "alternateNames": [],
+      "roles": [
+        "kommissionslantmätare"
+      ]
+    },
+    {
       "name": "C. W. Gyldén",
       "alternateNames": [],
       "roles": []
@@ -47,13 +63,15 @@
     {
       "name": "A. W. Welin",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "tecknare"
+      ]
     },
     {
       "name": "K. J. Krank",
       "alternateNames": [],
       "roles": [
-        "vicelantmätare"
+        "vice lantmätare"
       ]
     },
     {
@@ -66,24 +84,12 @@
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Brunns Holmarne",
+      "name": "Brunnsholmarna",
       "kind": "island",
       "alternateNames": [
-        "Brunnsholmarna"
+        "Brunns Holmarne"
       ],
+      "description": "Kartlades 1866 av K. J. Krank.",
       "geo": {
         "lat": 63.5181215,
         "lng": 22.5215525,
@@ -96,32 +102,54 @@
   ],
   "events": [
     {
-      "title": "Stadskarta upprättas",
+      "title": "Wislander kartlägger Nykarleby",
       "date": {
         "year": 1740,
         "circa": false
       },
-      "description": "Kommissionslantmätaren Gullic Wislander upprättade en karta över Nykarleby stad.",
+      "description": "Kommissionslantmätaren Gullic Wislander ritade en karta över Nykarleby stad 1740.",
       "people": [
         "Gullic Wislander"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     },
     {
-      "title": "Karta över Brunnsholmarna",
+      "title": "Rosenkampff kopierar stadskartan",
+      "date": {
+        "year": 1816,
+        "circa": false
+      },
+      "description": "Ingenjörslöjtnanten Carl von Rosenkampff gjorde 1816 en planritning över Nykarleby efter originalkartan.",
+      "people": [
+        "Carl von Rosenkampff"
+      ],
+      "places": []
+    },
+    {
+      "title": "Gyldéns plankarta ges ut",
+      "date": {
+        "year": 1841,
+        "circa": false
+      },
+      "description": "C. W. Gyldén gav 1841 ut en stentryckt plankarta över Nykarleby, ritad av A. W. Welin.",
+      "people": [
+        "C. W. Gyldén",
+        "A. W. Welin"
+      ],
+      "places": []
+    },
+    {
+      "title": "Brunnsholmarna kartläggs",
       "date": {
         "year": 1866,
         "circa": false
       },
-      "description": "Vicelantmätare K. J. Krank mätte upp Brunnsholmarna och en del av Nykarleby stad.",
+      "description": "Vice lantmätaren K. J. Krank mätte 1866 upp Brunnsholmarna och en del av Nykarleby stad.",
       "people": [
         "K. J. Krank"
       ],
       "places": [
-        "Brunns Holmarne",
-        "Nykarleby"
+        "Brunnsholmarna"
       ]
     }
   ],
@@ -131,6 +159,6 @@
   "images": [],
   "contentHash": "e6d4ee6aa02f54f2f1e080c74f33399311372400d7d36497f59695d753e4d67a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:04:05.999Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:37:16.141Z"
 }

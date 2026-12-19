@@ -1,45 +1,52 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/hallgrun.htm",
-  "title": "Hällgrund eller \"Hellån\"",
-  "summary": "På Hällgrund lät Nykarlebys borgare 1824 bygga båken \"Hällan\", landmärket vid norra inloppet till stadens hamn. Sidan beskriver båken, lotsstugorna och fyren på Pentzins grund.",
+  "title": "Hällgrund eller ”Hellån”",
+  "summary": "Den rödvitsvarta båken på Hällgrund byggdes av Nykarlebys borgare 1824 och visade vägen in till staden. Den kallades Käringen, sägs det, efter Werfvings ståtliga dotter Kristina: svart hår, vitt ansikte och röd kjol. Två lotsar hade sin stuga intill.",
   "topics": [
+    "sjöfart",
     "båk",
-    "lotsning",
-    "farled",
-    "skärgård",
-    "fyr"
+    "lotsar",
+    "skärgården"
   ],
   "people": [
     {
-      "name": "Nils Pentzin d.ä.",
+      "name": "Nils Pentzin den äldre",
       "alternateNames": [],
       "roles": [
         "fiskarborgare"
       ]
     },
     {
-      "name": "Nils Pentzin d.y.",
+      "name": "Nils Pentzin den yngre",
       "alternateNames": [],
       "roles": [
         "fiskarborgare"
       ]
-    },
-    {
-      "name": "Kristina Werfving",
-      "alternateNames": [
-        "Werfvings Kristina"
-      ],
-      "roles": []
     },
     {
       "name": "Bjarne Wikström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Daterade en gammal bild av lotsstugorna; hans farfar blev lots 1905."
+    },
+    {
+      "name": "Kristina Werfving",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Byggmästarens dotter, som båken ska ha fått sitt smeknamn efter."
+    },
+    {
+      "name": "Rosenkampff",
+      "alternateNames": [],
+      "roles": [
+        "baron"
+      ]
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Berättade historien om båkens namn."
     }
   ],
   "places": [
@@ -47,10 +54,16 @@
       "name": "Hällgrund",
       "kind": "island",
       "alternateNames": [
-        "Hellån",
         "Soklothällan",
         "Socklothällan",
-        "Hällon"
+        "Hellån",
+        "Hällan"
+      ],
+      "description": "Holme med båk och lotsstugor.",
+      "uses": [
+        {
+          "use": "lotsplats"
+        }
       ],
       "geo": {
         "lat": 63.641935178752654,
@@ -62,25 +75,28 @@
       }
     },
     {
-      "name": "Soklothällans båk",
+      "name": "Hällgrunds båk",
       "kind": "landmark",
       "alternateNames": [
-        "Hällan",
-        "Käringen",
-        "Socklothällans känningsbåk"
+        "Soklothällans känningsbåk",
+        "Käringen"
       ],
+      "description": "Sexkantig båk från 1824, röd, vit och svart.",
       "uses": [
         {
           "use": "båk",
           "startYear": 1824
         }
       ],
-      "nameOrigin": "Namnet Käringen sägs komma av att Werfvings Kristina liknade båkens svarta tak, vita och röda delar vid hennes hår, ansikte och kjol."
+      "nameOrigin": "Smeknamnet Käringen sägs komma av Werfvings Kristina, med svart hår, vitt ansikte och röd kjol."
     },
     {
       "name": "Lotsstugan på Hällgrund",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Uppassningsstugan"
+      ],
+      "description": "Den första löstes in av kronan 1849, en ny byggdes 1876.",
       "uses": [
         {
           "use": "lotsstuga"
@@ -91,18 +107,13 @@
       "name": "Pentzins grund",
       "kind": "island",
       "alternateNames": [],
-      "address": "strax norr om Hällgrund",
+      "description": "Fick gasfyr och på 1890-talet blänkfyr.",
       "uses": [
         {
-          "use": "fyr"
+          "use": "fyrplats"
         }
       ],
-      "nameOrigin": "Grundet har namn efter fiskarborgarna Nils Pentzin den äldre och den yngre."
-    },
-    {
-      "name": "Storgrundet",
-      "kind": "waterbody",
-      "alternateNames": []
+      "nameOrigin": "Grundet är uppkallat efter fiskarborgarna Nils Pentzin den äldre och den yngre."
     },
     {
       "name": "Torsön",
@@ -138,24 +149,27 @@
       "alternateNames": []
     },
     {
-      "name": "Mässkär",
+      "name": "Messkär",
       "kind": "island",
-      "alternateNames": [
-        "Messkär"
-      ]
+      "alternateNames": []
+    },
+    {
+      "name": "Storgrundet",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Båken byggs",
+      "title": "Båken på Hällgrund byggs",
       "date": {
         "year": 1824,
         "circa": false
       },
-      "description": "Nykarlebys borgerskap lät anlägga en känningsbåk på Hällgrund.",
+      "description": "Nykarlebys borgerskap lät bygga en båk på Hällgrund.",
       "people": [],
       "places": [
-        "Soklothällans båk",
+        "Hällgrunds båk",
         "Hällgrund"
       ]
     },
@@ -165,20 +179,33 @@
         "year": 1849,
         "circa": false
       },
-      "description": "Kronan löste in båken och lotsstugan på Hällgrund av staden.",
+      "description": "Båken och lotsstugan på Hällgrund togs över av kronan.",
       "people": [],
       "places": [
-        "Soklothällans båk",
+        "Hällgrunds båk",
         "Lotsstugan på Hällgrund"
+      ]
+    },
+    {
+      "title": "Signalstång på Hällgrund",
+      "date": {
+        "year": 1859,
+        "circa": false
+      },
+      "description": "En signalstång restes på Hällgrund.",
+      "people": [],
+      "places": [
+        "Hällgrund"
       ]
     },
     {
       "title": "Ny lotsstuga",
       "date": {
         "year": 1876,
-        "circa": false
+        "circa": false,
+        "text": "År 1876"
       },
-      "description": "En ny rödmålad lotsstuga byggdes på Hällgrund.",
+      "description": "En ny rödmålad lotsstuga i stock byggdes på Hällgrund.",
       "people": [],
       "places": [
         "Lotsstugan på Hällgrund"
@@ -188,41 +215,32 @@
       "title": "Båken får ny panel",
       "date": {
         "year": 2000,
-        "circa": false
+        "circa": false,
+        "text": "år 2000"
       },
-      "description": "Båken på Hällgrund fick ny panel vid en renovering.",
+      "description": "Den gamla båken på Hällgrund renoverades med ny panel.",
       "people": [],
       "places": [
-        "Soklothällans båk"
+        "Hällgrunds båk"
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "En solbränd flicka som följer sin far på fiske ser den nybyggda båken och döper den till Käringen, eftersom den har hennes svarta hår, vita ansikte och röda kjol.",
-    "reason": "Namnsägnen gör ett landmärke till en figur som är lätt att teckna.",
-    "characters": [
-      "Kristina Werfving"
-    ],
-    "places": [
-      "Soklothällans båk",
-      "Hällgrund"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "article",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Soklothällans båk"
+        "Hällgrunds båk"
       ],
       "year": 1999
     },
     {
       "image": 2,
       "places": [
-        "Hällgrund"
+        "Hällgrund",
+        "Lotsstugan på Hällgrund"
       ]
     },
     {
@@ -234,6 +252,6 @@
   ],
   "contentHash": "befb54fabc4aa995e13d78b190aab9c1160aa068aa211ed22e9ab787f901708a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:15:25.368Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:23:56.004Z"
 }

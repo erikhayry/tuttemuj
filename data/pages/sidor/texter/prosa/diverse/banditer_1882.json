@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/banditer_1882.html",
-  "title": "Banditer förekomma i närheten av Nykarleby 1882",
-  "summary": "En kväll i december knivhöggs två män av okända på vägen vid Jutas gästgiveri utanför Nykarleby. En tidningsnotis från januari 1882 berättar om överfallen på Henrik Johansson Kengo och Anders Pesonen och om polisundersökningen.",
+  "title": "Banditer förekomma i närheten af Nykarleby 1882",
+  "summary": "En decemberkväll blev bondsonen Henrik Kengo från Munsala knivhuggen i huvudet av två okända män vid Juthas gästgiveri. Strax därefter skadade de också skjutskarlen Anders Pesonen i armen. Stockholms Dagblad berättade om överfallen i januari 1882, då gärningsmännen ännu var på fri fot.",
   "topics": [
     "brott",
-    "överfall",
-    "gästgiveri",
-    "1880-talet"
+    "våld",
+    "tidningsartikel"
   ],
   "people": [
     {
@@ -16,23 +15,26 @@
       ],
       "roles": [
         "bondson"
-      ]
+      ],
+      "description": "Från Munsala, knivhuggen i huvudet."
     },
     {
       "name": "Anders Pesonen",
       "alternateNames": [],
       "roles": [
         "bonde"
-      ]
+      ],
+      "description": "Knivhuggen i armen när han skjutsade en rysk herreman från Storsved."
     }
   ],
   "places": [
     {
-      "name": "Jutas gästgiveri",
+      "name": "Juthas gästgiveri",
       "kind": "building",
       "alternateNames": [
         "Jutas gästgifveri"
       ],
+      "description": "Vid vägen här överfölls Henrik Kengo.",
       "uses": [
         {
           "use": "gästgiveri"
@@ -40,37 +42,9 @@
       ]
     },
     {
-      "name": "Jutas",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Storsved gästgiveri",
       "kind": "building",
-      "alternateNames": [
-        "Storsved gästgifveri"
-      ],
+      "alternateNames": [],
       "uses": [
         {
           "use": "gästgiveri"
@@ -78,17 +52,36 @@
       ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Knivöverfall vid Juthas",
+      "date": {
+        "year": 1881,
+        "month": 12,
+        "day": 8,
+        "circa": false,
+        "text": "den 8 december"
+      },
+      "description": "Två okända män knivhögg Henrik Kengo vid Juthas gästgiveri och strax därefter bonden Anders Pesonen.",
+      "people": [
+        "Henrik Johansson Kengo",
+        "Anders Pesonen"
+      ],
+      "places": [
+        "Juthas gästgiveri"
+      ]
+    }
+  ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En decemberkväll hinner två okända män upp bondsonen Henrik på landsvägen vid Jutas, och den ene hugger honom med kniv utan orsak. Strax därpå möter de en bonde som skjutsar en rysk herreman och slår till igen.",
-    "reason": "Ett mörkt och olöst överfall med två snabba scener på vinterlandsvägen.",
+    "pitch": "Henrik är på väg hem från staden i vintermörkret när två främlingar hinner ifatt honom och utan orsak hugger honom i huvudet. Han räddar sig in på gästgiveriet, medan männen fortsätter och möter en skjuts med en rysk herreman.",
+    "reason": "En kort och kuslig händelse på en mörk landsväg med okända gärningsmän.",
     "characters": [
       "Henrik Johansson Kengo",
       "Anders Pesonen"
     ],
     "places": [
-      "Jutas gästgiveri"
+      "Juthas gästgiveri"
     ]
   },
   "pageType": "article",
@@ -96,6 +89,6 @@
   "images": [],
   "contentHash": "0f753f5e54ead1bb6afc440acc64c3a548637251437f178198053d676a76bda6",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

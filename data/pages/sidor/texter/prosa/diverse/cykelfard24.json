@@ -1,24 +1,54 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/cykelfard24.htm",
-  "title": "En cykelfärd från Solv till Purmo 1924",
-  "summary": "En ung cyklist beskriver i Wasa-Posten 1924 sin färd från Solv till Purmo, med ett dygn i Nykarleby. Han lovordar esplanaderna, älven och Topeliusparken och besöker på kvällen monumentet vid Jutas.",
+  "title": "En cykelfärd från Solv till Purmo. Reseskildring av E. S.",
+  "summary": "Dammig och svettig trampade en ung student in över Storbron i Nykarleby sommaren 1924. Han föll för esplanaderna, älven och framför allt Topeliusparken. Vid monumentet i Juthas fick han höra att folk i trakten ibland sade sig höra Finska rytteriets marsch över nejden.",
   "topics": [
-    "cykelresa",
-    "reseskildring",
+    "cykling",
+    "resa",
     "1920-talet",
-    "Jutas"
+    "sägner"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "E. S.",
+      "alternateNames": [],
+      "roles": [
+        "skribent",
+        "student"
+      ],
+      "description": "Ung man från Solv."
+    },
+    {
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "Döbeln"
+      ],
+      "roles": [
+        "general"
+      ]
+    }
+  ],
   "places": [
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "stora bron"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
     {
       "name": "Topeliusparken",
       "kind": "landmark",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "park"
-        }
-      ],
+      "description": "Park vid älvstranden bakom en grön häck.",
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -29,48 +59,50 @@
       }
     },
     {
-      "name": "Jutas monument",
+      "name": "Juthasmonumentet",
       "kind": "landmark",
       "alternateNames": [
         "monumentet vid Jutas"
-      ]
-    },
-    {
-      "name": "Stora bron",
-      "kind": "landmark",
-      "alternateNames": [],
+      ],
+      "description": "Enligt folktron kan rytteriets marsch ibland höras här.",
       "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
+        "lat": 63.4877989,
+        "lng": 22.5227033,
         "match": "name",
-        "gazetteerName": "stora bron",
+        "gazetteerName": "monumentet vid juthas",
         "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
         "source": "manual"
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Cykelturist i Nykarleby",
+      "date": {
+        "year": 1924,
+        "circa": false,
+        "text": "Wasa-Posten 5.8.1924"
+      },
+      "description": "En ung man på cykelresa från Solv till Purmo stannade ett dygn i Nykarleby och besökte Juthasmonumentet.",
+      "people": [
+        "E. S."
+      ],
+      "places": [
+        "Storbron",
+        "Topeliusparken",
+        "Juthasmonumentet"
+      ]
+    }
+  ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En svettig student rullar på cykel in i den sommardrömmande staden och står om kvällen vid det halvutplånade minnesmärket vid Jutas. Hans ciceron berättar att folket i trakten ibland säger sig höra det finska rytteriets marsch över nejden.",
-    "reason": "Cykelresan och den spöklika marschen vid slagfältet ger en stämningsfull bildberättelse.",
-    "characters": [],
+    "pitch": "En ung student cyklar ensam norrut genom byar och skogar och sjunger högt för sig själv. En kväll står han vid monumentet i Juthas och får höra att man ibland kan höra rytteriets marsch. I fantasin ser han Döbelns trasiga här marschera fram.",
+    "reason": "Resan ger ljusa sommarbilder och en spöklik höjdpunkt på slagfältet.",
+    "characters": [
+      "E. S."
+    ],
     "places": [
-      "Jutas monument",
-      "Topeliusparken"
+      "Juthasmonumentet"
     ]
   },
   "pageType": "story",
@@ -78,6 +110,6 @@
   "images": [],
   "contentHash": "998d869e6b8c56157134c63fd6f6b8b447f6afc9b37dff58f29a4da33310949d",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

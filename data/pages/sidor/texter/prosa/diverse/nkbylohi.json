@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbylohi.htm",
   "title": "Nykarleby i Lokalhistorisk bibliografi över svenska Österbotten",
-  "summary": "Kort översikt över Nykarleby, grundat den 7 september 1620 av Gustav II Adolf. Texten från 1994 berättar om kommunsammanslagningen 1975, näringarna, skolorna och minnesplatser som Kuddnäs och Döbelnmonumentet.",
+  "summary": "Skaldernas stad har Nykarleby kallats, för Topelius, Mikael Lybeck, R. R. Eklund och Joel Rundt har alla fått minnesmärken här. Texten från 1990-talet sammanfattar hur den lilla staden växte kraftigt 1975, när landskommunen, Munsala och Jeppo anslöts.",
   "topics": [
-    "stadsöversikt",
-    "statistik",
+    "stadsbeskrivning",
+    "författare",
     "kommunsammanslagning",
-    "minnesplatser"
+    "näringsliv"
   ],
   "people": [
     {
@@ -14,41 +14,60 @@
       "alternateNames": [],
       "roles": [
         "kung"
-      ]
+      ],
+      "description": "Grundade staden 1620."
     },
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Topelius"
+      ],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Växte upp på Kuddnäs."
     },
     {
-      "name": "G. C. von Döbeln",
-      "alternateNames": [],
-      "roles": []
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "G. C. von Döbeln"
+      ],
+      "roles": [
+        "general"
+      ],
+      "description": "Har ett monument vid Jutas."
     },
     {
       "name": "Mikael Lybeck",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "författare"
+      ],
+      "description": "Har hyllats med ett minnesmärke."
     },
     {
       "name": "R. R. Eklund",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "författare"
+      ],
+      "description": "Har hyllats med ett minnesmärke."
     },
     {
       "name": "Joel Rundt",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "författare"
+      ],
+      "description": "Har hyllats med ett minnesmärke."
     },
     {
       "name": "Gunnar Nybond",
       "alternateNames": [],
       "roles": [
         "redaktör"
-      ]
+      ],
+      "description": "Redigerade bibliografin 1994."
     }
   ],
   "places": [
@@ -67,10 +86,15 @@
       }
     },
     {
-      "name": "Döbelns monument",
+      "name": "Döbelnmonumentet",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Monument över slaget vid Jutas.",
+      "description": "Minner om slaget vid Jutas.",
+      "uses": [
+        {
+          "use": "monument"
+        }
+      ],
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -81,11 +105,26 @@
       }
     },
     {
-      "name": "Juthbacka",
+      "name": "Jutas",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Platsen för slaget som monumentet minner om.",
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka semestercentrum",
       "kind": "building",
       "alternateNames": [
-        "Juthbacka semestercentrum"
+        "Juthbacka"
       ],
+      "description": "Viktigt för kultur och fritid i staden.",
       "uses": [
         {
           "use": "semestercentrum"
@@ -104,6 +143,7 @@
       "name": "Svenska Konstskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Konstskola i staden.",
       "uses": [
         {
           "use": "konstskola"
@@ -111,9 +151,10 @@
       ]
     },
     {
-      "name": "Kristliga Folkhögskolan",
+      "name": "Kristliga folkhögskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Folkhögskola i staden.",
       "uses": [
         {
           "use": "folkhögskola"
@@ -134,9 +175,10 @@
       "title": "Församlingen bildas",
       "date": {
         "year": 1607,
-        "circa": false
+        "circa": false,
+        "text": "år 1607"
       },
-      "description": "Nykarleby församling bildades 1607 av delar av Pedersöre och Vörå.",
+      "description": "Nykarleby församling bildades av delar av Pedersöre och Vörå.",
       "people": [],
       "places": []
     },
@@ -146,33 +188,41 @@
         "year": 1620,
         "month": 9,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "den 7 september 1620"
       },
-      "description": "Gustav II Adolf grundade Nykarleby stad den 7 september 1620.",
+      "description": "Gustav II Adolf grundade Nykarleby stad.",
       "people": [
         "Gustav II Adolf"
       ],
       "places": []
     },
     {
-      "title": "Kommunsammanslagningen",
+      "title": "Kommunerna slås ihop",
       "date": {
         "year": 1975,
         "month": 1,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "Den 1 januari 1975"
       },
-      "description": "Den 1 januari 1975 slogs Nykarleby landskommun, Munsala och Jeppo samman med Nykarleby stad.",
+      "description": "Nykarleby stad gick ihop med landskommunen, Munsala och Jeppo.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
   "images": [],
   "contentHash": "265082d760da7a32791c3f1c9da7db3ae46fee5e634302d74f7d86f9b2d82386",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/pershist/sundstkg.htm",
-  "title": "Kristian Vilhelm Sundström 1817-1869",
-  "summary": "Kort levnadsteckning av rådmannen och handlanden Kristian Vilhelm Sundström (1817–1869) i Nykarleby, som ägde gården 1–3, skeppsandelar, en del av garveritomten och 17/32 av beckbruket. Han dog i en olycka när han körde omkull i ett dike.",
+  "title": "Kristian Vilhelm Sundström 1817–1869",
+  "summary": "Handlanden och rådmannen Kristian Vilhelm Sundström ägde skepp, del i beckbruket och gården 1–3 i Nykarleby. Han köpte gården 1847 och byggde nytt där efter branden. År 1869 omkom han när han körde omkull i ett djupt dike.",
   "topics": [
-    "handlande",
-    "rådman",
-    "skeppsandelar",
-    "släktforskning"
+    "handel",
+    "sjöfart",
+    "borgare",
+    "släkt"
   ],
   "people": [
     {
@@ -26,18 +26,50 @@
       "roles": [
         "handlande"
       ]
+    },
+    {
+      "name": "Kajsa Greta Lasander",
+      "alternateNames": [],
+      "birthYear": 1816,
+      "roles": [],
+      "description": "Sundströms första hustru, dog i barnsbörd."
+    },
+    {
+      "name": "Stina Johanna Rönnqvist",
+      "alternateNames": [],
+      "birthYear": 1816,
+      "deathYear": 1898,
+      "roles": [],
+      "description": "Sundströms andra hustru, kusin till den första."
+    },
+    {
+      "name": "Isak Vilhelm Lasander",
+      "alternateNames": [],
+      "roles": [
+        "sjöman"
+      ]
+    },
+    {
+      "name": "Mikael Rönnqvist",
+      "alternateNames": [
+        "Mikael R. Rönnqvist"
+      ],
+      "roles": [
+        "stadskassör",
+        "organist"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Gård 1–3",
+      "name": "Gården 1–3",
       "kind": "building",
-      "alternateNames": [
-        "gården 1-3"
-      ]
+      "alternateNames": [],
+      "address": "gården 1—3",
+      "description": "Handelsgård som Sundström köpte 1847; nytt hus byggdes ungefär på samma tomt efter branden."
     },
     {
-      "name": "Nykarleby beckbruk",
+      "name": "Beckbruket",
       "kind": "building",
       "alternateNames": [],
       "uses": [
@@ -47,17 +79,19 @@
       ]
     },
     {
-      "name": "Nykarleby",
-      "kind": "district",
+      "name": "Garveritomten",
+      "kind": "other",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ]
+    },
+    {
+      "name": "Sjömanshuset",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
   "events": [
@@ -67,14 +101,28 @@
         "year": 1847,
         "circa": false
       },
-      "description": "Kristian Vilhelm Sundström köpte gården 1–3 i Nykarleby av handlanden Gustaf Adolf Lindqvist.",
+      "description": "Kristian Vilhelm Sundström köpte 1847 gården 1–3 i Nykarleby av handlanden Gustaf Adolf Lindqvist.",
       "people": [
         "Kristian Vilhelm Sundström",
         "Gustaf Adolf Lindqvist"
       ],
       "places": [
-        "Gård 1–3"
+        "Gården 1–3"
       ]
+    },
+    {
+      "title": "Sundström omkommer i en olycka",
+      "date": {
+        "year": 1869,
+        "month": 10,
+        "day": 4,
+        "circa": false
+      },
+      "description": "Rådmannen Kristian Vilhelm Sundström dog i Nykarleby den 4 oktober 1869 sedan han kört omkull i ett djupt dike.",
+      "people": [
+        "Kristian Vilhelm Sundström"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -82,19 +130,41 @@
   "relations": [
     {
       "person": "Kristian Vilhelm Sundström",
-      "place": "Gård 1–3",
+      "place": "Gården 1–3",
       "relation": "owned",
       "startYear": 1847
     },
     {
       "person": "Kristian Vilhelm Sundström",
-      "place": "Nykarleby beckbruk",
+      "place": "Gården 1–3",
+      "relation": "built"
+    },
+    {
+      "person": "Gustaf Adolf Lindqvist",
+      "place": "Gården 1–3",
+      "relation": "owned",
+      "endYear": 1847
+    },
+    {
+      "person": "Kristian Vilhelm Sundström",
+      "place": "Beckbruket",
       "relation": "owned"
+    },
+    {
+      "person": "Kristian Vilhelm Sundström",
+      "place": "Garveritomten",
+      "relation": "owned"
+    },
+    {
+      "person": "Kristian Vilhelm Sundström",
+      "place": "Sjömanshuset",
+      "relation": "worked",
+      "startYear": 1863
     }
   ],
   "images": [],
   "contentHash": "ce385b9d5eb907a6d2ad82f11eb3356c14cab66234b88e928300bc6c8b6b4056",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:37:16.141Z"
 }

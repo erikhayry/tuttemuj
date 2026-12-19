@@ -1,25 +1,47 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/bastman.htm",
-  "title": "Apotekare Bastman i Nykarleby stads historia del II av Erik Birck",
-  "summary": "Apotekare Adrian Reinhold Bastman, född 1797, var den originellaste av stadens apotekare. Han fick apotekets privilegium 1829 och gifte sig 1826 med en 71 år gammal förmögen kvinna, som han hemförde i täckt vagn och höll gömd för nyfikna stadsbor.",
+  "title": "Apotekare Bastman",
+  "summary": "Apotekare Adrian Reinhold Bastman gifte sig 1826, 29 år gammal, med en förmögen fröken på 71. När nyfikna herrar väntade på att få se bruden smällde han igen porten mitt framför dem. Hustruns pengar räckte inte länge: han fick sälja apoteket 1831 och dog utfattig.",
   "topics": [
-    "apotekare",
-    "Bastman",
-    "Nykarlebyfamiljer"
+    "apotek",
+    "bröllop",
+    "skvaller",
+    "alkohol"
   ],
   "people": [
     {
       "name": "Adrian Reinhold Bastman",
       "alternateNames": [],
       "birthYear": 1797,
+      "deathYear": 1850,
       "roles": [
         "apotekare"
       ]
     },
     {
       "name": "Brita Beata Hedersvärd",
+      "alternateNames": [
+        "Brita Beata Bastman"
+      ],
+      "deathYear": 1827,
+      "roles": [],
+      "description": "Bastmans första hustru, 71 år vid giftermålet."
+    },
+    {
+      "name": "Magnus Hedersvärd",
       "alternateNames": [],
-      "roles": []
+      "deathYear": 1781,
+      "roles": [
+        "kapten",
+        "godsägare"
+      ]
+    },
+    {
+      "name": "Hedvig Lindroos",
+      "alternateNames": [],
+      "deathYear": 1842,
+      "roles": [],
+      "description": "Bastmans andra hustru."
     },
     {
       "name": "J. A. Lybeck",
@@ -27,18 +49,46 @@
       "roles": [
         "rådman"
       ]
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby apotek",
+      "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
       "uses": [
         {
           "use": "apotek"
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gravgården",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222949,
+        "lng": 22.5316629,
+        "match": "name",
+        "gazetteerName": "gamla begravningsplatsen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -50,7 +100,7 @@
         "day": 10,
         "circa": false
       },
-      "description": "Apotekare Bastman gifte sig med den 71-åriga Brita Beata Hedersvärd, som hade en viss förmögenhet.",
+      "description": "Apotekare Bastman i Nykarleby gifte sig den 10 december 1826 med Brita Beata Hedersvärd, som var över fyrtio år äldre.",
       "people": [
         "Adrian Reinhold Bastman",
         "Brita Beata Hedersvärd"
@@ -65,39 +115,64 @@
         "day": 24,
         "circa": false
       },
-      "description": "Adrian Reinhold Bastman fick privilegium på apoteket i Nykarleby.",
+      "description": "Adrian Reinhold Bastman fick privilegium på apoteket i Nykarleby den 24 november 1829.",
       "people": [
         "Adrian Reinhold Bastman"
       ],
       "places": [
-        "Nykarleby apotek"
+        "Apoteket"
+      ]
+    },
+    {
+      "title": "Bastman säljer apoteket",
+      "date": {
+        "year": 1831,
+        "month": 10,
+        "day": 5,
+        "circa": false
+      },
+      "description": "Den 5 oktober 1831 måste Bastman sälja apoteket i Nykarleby sedan hustruns förmögenhet tagit slut.",
+      "people": [
+        "Adrian Reinhold Bastman"
+      ],
+      "places": [
+        "Apoteket"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Apotekaren Bastman gifter sig med en 71-årig förmögen kvinna och kör hem henne i täckt vagn. Stadens herrar samlas utanför för att få se bruden, men porten slås igen framför deras näsor.",
-    "reason": "Scenen med nyfikna män och den stängda porten är komisk och visuell.",
+    "pitch": "Den supige apotekaren har rest bort för att gifta sig rikt. Stadens herrar samlas vid porten för att få se bruden, men vagnen är täckt och porten smälls igen. Pengarna dricks upp, och efter begravningen sägs en syster stå på gravgården och ropa att hon vill bli insläppt.",
+    "reason": "Svart humor med flera färdiga scener: den täckta vagnen, porten och ropet vid graven.",
     "characters": [
       "Adrian Reinhold Bastman",
-      "Brita Beata Hedersvärd"
+      "Brita Beata Hedersvärd",
+      "J. A. Lybeck"
     ],
     "places": [
-      "Nykarleby apotek"
+      "Apoteket",
+      "Gravgården"
     ]
   },
   "pageType": "story",
   "relations": [
     {
       "person": "Adrian Reinhold Bastman",
-      "place": "Nykarleby apotek",
+      "place": "Apoteket",
       "relation": "ran",
-      "startYear": 1829
+      "startYear": 1829,
+      "endYear": 1831
+    },
+    {
+      "person": "Adrian Reinhold Bastman",
+      "place": "Apoteket",
+      "relation": "owned",
+      "endYear": 1831
     }
   ],
   "images": [],
   "contentHash": "d8b5f4d5c6a1e917d30f37b862949a7d2366ce3e5e868aaa06c0a068cba1b658",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:42:03.835Z"
 }

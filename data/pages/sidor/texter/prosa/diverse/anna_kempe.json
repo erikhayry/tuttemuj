@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/anna_kempe.html",
-  "title": "En Herrens tjänarinna – om missionären Anna Kempe",
-  "summary": "Nelly Fågelbärj berättar om Anna Kempe (1874–1967) från Långbacka, som 1908 lämnade läraryrket och verkade som missionär i Indien i fyrtio år. I ett brev minns hon hur hon hämtade källvatten i Nykarleby när hon bodde hos handlanden Isak Svedlin.",
+  "title": "En Herrens tjänarinna av Nelly Fågelbärj",
+  "summary": "Torpardottern Anna Kempe från Långbacka mellan Pensala och Jussila var missionär i Indien i fyrtio år. Hon lämnade lärartjänsten i Kronoby 1908 och tog hand om utstötta vid Himalaya. Som gammal rymde hon barfota från ålderdomshemmet i Munsala för att predika. Ett brev minns en källa i Nykarleby kallad Betlehemsstjärnan.",
   "topics": [
     "mission",
-    "Indien",
-    "lärare",
+    "emigration",
+    "religion",
     "källor"
   ],
   "people": [
@@ -15,9 +15,10 @@
       "birthYear": 1874,
       "deathYear": 1967,
       "roles": [
-        "lärare",
-        "missionär"
-      ]
+        "missionär",
+        "lärarinna"
+      ],
+      "description": "Född på Långbacka, missionär i Indien från 1908."
     },
     {
       "name": "Nelly Fågelbärj",
@@ -31,57 +32,55 @@
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Handlande i Nykarleby, hos vilken Anna Kempe bodde eller tjänade som ung."
     },
     {
       "name": "Thure Svedlin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Son till Isak Svedlin."
+    },
+    {
+      "name": "Johannes",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Annas bror, som skickade hennes spinnrock till Indien."
     },
     {
       "name": "Anders Svedberg",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Bror till Anna Kempes farmor."
+    },
+    {
+      "name": "Carl-Johan Eriksson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Digitaliserade och tillhandahöll texten."
     }
   ],
   "places": [
     {
       "name": "Långbacka",
-      "kind": "farm",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Gårdsgrupp mellan Pensala och Jussila byar."
+      "description": "Gårdsgrupp mellan Pensala och Jussila där Anna Kempe föddes."
     },
     {
-      "name": "Pensala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.3444708,
-        "lng": 22.5553281,
-        "match": "name",
-        "gazetteerName": "pensala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Jussila",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.3954227,
-        "lng": 22.5015161,
-        "match": "name",
-        "gazetteerName": "jussila",
-        "gazetteerKind": "district",
-        "source": "nkby-2018"
-      }
+      "name": "Betlehemsstjärnan",
+      "kind": "landmark",
+      "alternateNames": [
+        "Betlehems-stjärnan"
+      ],
+      "description": "Källa på andra sidan ån, där Anna hämtade dricksvatten över stora bron."
     },
     {
       "name": "Bankgatan 2",
       "kind": "building",
       "alternateNames": [],
       "address": "Bankgatan 2",
+      "description": "Isak Svedlins gård.",
       "geo": {
         "lat": 63.52305989999999,
         "lng": 22.5271176,
@@ -92,26 +91,16 @@
       }
     },
     {
-      "name": "Betlehemsstjärnan",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [
-        "Betlehems-stjärnan"
+        "stora bron"
       ],
-      "uses": [
-        {
-          "use": "vattenkälla"
-        }
-      ]
-    },
-    {
-      "name": "Stora bron",
-      "kind": "landmark",
-      "alternateNames": [],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
         "match": "name",
-        "gazetteerName": "stora bron",
+        "gazetteerName": "storbron",
         "gazetteerKind": "landmark",
         "source": "manual"
       }
@@ -119,33 +108,13 @@
     {
       "name": "Udden",
       "kind": "building",
-      "alternateNames": [
-        "udden i munsala"
-      ],
-      "description": "De gamlas hem i Munsala.",
+      "alternateNames": [],
+      "description": "Ålderdomshem i Munsala där Anna Kempe bodde sina sista år.",
       "uses": [
         {
-          "use": "åldringshem"
+          "use": "ålderdomshem"
         }
       ]
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Storsved",
-      "kind": "village",
-      "alternateNames": []
     }
   ],
   "events": [
@@ -155,9 +124,10 @@
         "year": 1874,
         "month": 8,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 augusti 1874"
       },
-      "description": "Anna Kempe föddes den 2 augusti 1874 i ett torparhem på Långbacka.",
+      "description": "Missionären Anna Kempe föddes i ett torparhem på Långbacka.",
       "people": [
         "Anna Kempe"
       ],
@@ -169,9 +139,23 @@
       "title": "Anna Kempe reser till Indien",
       "date": {
         "year": 1908,
-        "circa": false
+        "circa": false,
+        "text": "Året 1908"
       },
-      "description": "År 1908 lämnade Anna Kempe sin lärartjänst i Kronoby och reste som missionär till Indien.",
+      "description": "Anna Kempe lämnade sin lärartjänst i Kronoby och reste till Indien som missionär.",
+      "people": [
+        "Anna Kempe"
+      ],
+      "places": []
+    },
+    {
+      "title": "Anna Kempe dör",
+      "date": {
+        "year": 1967,
+        "circa": false,
+        "text": "1967"
+      },
+      "description": "Anna Kempe dog efter sina sista år på hemmet Udden i Munsala.",
       "people": [
         "Anna Kempe"
       ],
@@ -180,14 +164,13 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Den gamla missionären Anna Kempe rymmer barfota från ålderdomshemmet Udden med kängorna hängande på armen för att leta upp sin släkt och predika i byarna, medan personalen försöker hålla vakt.",
-    "reason": "En levande och varm bild av en envis gammal kvinna, dock bara på några rader.",
+    "pitch": "Den gamla missionären Anna Kempe hör fortfarande kallelsen. Hon smiter från ålderdomshemmet i Munsala och vandrar barfota med kängorna över armen för att söka upp släkten och predika i byarna.",
+    "reason": "En envis och varm huvudperson vars rymning speglar ett helt liv i Himalaya.",
     "characters": [
       "Anna Kempe"
     ],
     "places": [
-      "Udden",
-      "Storsved"
+      "Udden"
     ]
   },
   "pageType": "article",
@@ -213,6 +196,6 @@
   "images": [],
   "contentHash": "77ec3044714759231f028341f06f4b672dd6f9ff5bdcf2bbf2758c3f1dcf202e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

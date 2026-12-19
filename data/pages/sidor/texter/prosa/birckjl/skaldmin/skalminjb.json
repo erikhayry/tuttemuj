@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/skaldmin/skalminjb.htm",
   "title": "Nykarleby i sina skalders minnen",
-  "summary": "J. L. Birck visar hur Topelius, bröderna Lybeck, Gånge Rolf, Knape, Rundt, Eklund och Sund har diktat om Nykarleby. I föredraget från 1966 återkommer älven, forsarna, Storbron, esplanaden och den stilla småstadsidyllen.",
+  "summary": "Topelius, Mikael Lybeck, Knape och många andra har diktat om Nykarleby, och nästan alltid rinner älven genom raderna. I ett föredrag 1966 går J. L. Birck igenom stadens skalder och lägger till egna minnen av nejonögonfiske, skidbackar och badstränder.",
   "topics": [
-    "poesi",
-    "författare",
-    "älven",
-    "Nykarleby i litteraturen",
+    "litteratur",
+    "dikter",
+    "Nykarleby älv",
+    "barndomsminnen",
     "nejonögon"
   ],
   "people": [
@@ -15,21 +15,24 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Höll föredraget i Jakobstad 1966."
     },
     {
       "name": "Zachris Topelius",
       "alternateNames": [],
       "roles": [
-        "skald"
-      ]
+        "författare"
+      ],
+      "description": "Skildrade älven i flera smådikter."
     },
     {
       "name": "Mikael Lybeck",
       "alternateNames": [],
       "roles": [
-        "skald"
-      ]
+        "författare"
+      ],
+      "description": "Diktade om en sommardag och en midsommarnatt i staden."
     },
     {
       "name": "Paul Werner Lybeck",
@@ -39,7 +42,8 @@
       "roles": [
         "vicehäradshövding",
         "författare"
-      ]
+      ],
+      "description": "Skrev noveller från bygden och samlade torsdagssällskapet i sitt hem."
     },
     {
       "name": "Viktor Karl Emil Wichmann",
@@ -49,76 +53,156 @@
       ],
       "roles": [
         "lektor",
+        "direktor",
         "skald"
-      ]
+      ],
+      "description": "Skrev Skärgårdsgossens visa."
     },
     {
       "name": "Illberg",
       "alternateNames": [],
       "roles": [
         "musiklektor"
-      ]
+      ],
+      "description": "Tonsatte Skärgårdsgossens visa."
     },
     {
       "name": "Ernst Viktor Knape",
       "alternateNames": [],
       "roles": [
         "läkare",
-        "diktare"
-      ]
+        "skald"
+      ],
+      "description": "Bodde ett tiotal år i Nykarleby i början av 1900-talet."
     },
     {
       "name": "Joel Rundt",
       "alternateNames": [],
       "roles": [
         "skald"
-      ]
+      ],
+      "description": "Skrev kantaten till seminariets 60-årsfest."
     },
     {
       "name": "Ragnar Eklund",
-      "alternateNames": [],
+      "alternateNames": [
+        "R. R. Eklund"
+      ],
       "roles": [
-        "diktare"
-      ]
+        "författare"
+      ],
+      "description": "Skildrade sin barndomsstad genom pojken Edgar."
     },
     {
       "name": "Viktor Sund",
       "alternateNames": [],
       "roles": [
         "skald"
-      ]
+      ],
+      "description": "Hyllade staden i ett kåseri på vers 1946."
     },
     {
       "name": "Gerda Wrede",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Läste upp Viktor Sunds dikt 1946."
     },
     {
       "name": "Sebastian Lybeck",
       "alternateNames": [],
       "roles": [
         "skald"
-      ]
+      ],
+      "description": "Skrev en strof om älven till Juthbackajubileet 1961."
     },
     {
       "name": "Matts Boman",
       "alternateNames": [],
       "roles": [
         "fiskare"
-      ]
+      ],
+      "description": "Fiskade nejonögon i Stadsforsen som 80-åring."
+    },
+    {
+      "name": "Gustaf Boman",
+      "alternateNames": [],
+      "roles": [
+        "sjöman"
+      ],
+      "description": "Matts Bomans son."
     }
   ],
   "places": [
     {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "description": "Huvudmotiv hos stadens diktare.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Topelius barndomshem.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
         "match": "name",
         "gazetteerName": "kuddnäs",
         "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "De Gamlas Hem",
+      "kind": "building",
+      "alternateNames": [
+        "Lybeckska gården"
+      ],
+      "description": "Lybecks föräldragård vid älven, där torsdagssällskapet möttes innan det blev ålderdomshem.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "ålderdomshem"
+        }
+      ],
+      "geo": {
+        "lat": 63.5250366,
+        "lng": 22.5294727,
+        "match": "name",
+        "gazetteerName": "de gamlas hem",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Krogen låg här, ovanför kvarnen.",
+      "uses": [
+        {
+          "use": "krog"
+        }
+      ],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
         "source": "manual"
       }
     },
@@ -136,62 +220,13 @@
       }
     },
     {
-      "name": "Brunnsholmarna",
-      "kind": "island",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "krog"
-        }
-      ],
-      "geo": {
-        "lat": 63.5181215,
-        "lng": 22.5215525,
-        "match": "name",
-        "gazetteerName": "brunnsholmarna",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "De Gamlas Hem",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Werner Lybecks föräldragård vid älven, samlingsplats för torsdagssällskapet.",
-      "geo": {
-        "lat": 63.5250366,
-        "lng": 22.5294727,
-        "match": "name",
-        "gazetteerName": "de gamlas hem",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Storbrobacken",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Rummelbacken",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
-        "match": "name",
-        "gazetteerName": "rummelbacken",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Stadsforsen",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Fylldes förr av fångstbockar för nejonögon.",
       "uses": [
         {
-          "use": "nejonögonfiske"
+          "use": "fiskeplats"
         }
       ],
       "geo": {
@@ -204,12 +239,43 @@
       }
     },
     {
+      "name": "Rummelbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Backe med stora spräckta stenblock.",
+      "geo": {
+        "lat": 63.526907,
+        "lng": 22.52727,
+        "match": "name",
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kisors butik",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Butik intill huset där Ragnar Eklunds Edgar bodde.",
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
+    },
+    {
+      "name": "Storbrobacken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Nedanför backen finns en jättegryta."
+    },
+    {
       "name": "Flickhällan",
       "kind": "landmark",
       "alternateNames": [],
       "uses": [
         {
-          "use": "simställe"
+          "use": "badplats"
         }
       ]
     },
@@ -219,7 +285,7 @@
       "alternateNames": [],
       "uses": [
         {
-          "use": "simställe"
+          "use": "badplats"
         }
       ]
     },
@@ -229,7 +295,7 @@
       "alternateNames": [],
       "uses": [
         {
-          "use": "simställe"
+          "use": "badplats"
         }
       ],
       "geo": {
@@ -247,14 +313,15 @@
       "alternateNames": [],
       "uses": [
         {
-          "use": "simställe"
+          "use": "badplats"
         }
       ]
     },
     {
       "name": "Åminne gård",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Backsvalor häckade i strandbrinken här."
     },
     {
       "name": "Juthbacka",
@@ -272,12 +339,13 @@
   ],
   "events": [
     {
-      "title": "Skärgårdsgossens visa har premiär",
+      "title": "Skärgårdsgossens visa får premiär",
       "date": {
         "year": 1897,
-        "circa": false
+        "circa": false,
+        "text": "examensdagen 1897"
       },
-      "description": "Wichmanns Skärgårdsgossens visa, tonsatt av musiklektor Illberg, sjöngs första gången på en examensdag i Nykarleby.",
+      "description": "Skolpojkarna i Nykarleby sjöng Skärgårdsgossens visa av Wichmann och Illberg för första gången på examensdagen.",
       "people": [
         "Viktor Karl Emil Wichmann",
         "Illberg",
@@ -286,14 +354,15 @@
       "places": []
     },
     {
-      "title": "Viktor Sunds hyllning",
+      "title": "Viktor Sunds hyllning till staden",
       "date": {
         "year": 1946,
         "month": 8,
         "day": 10,
-        "circa": false
+        "circa": false,
+        "text": "den 10 aug. 1946"
       },
-      "description": "Viktor Sunds verskåseri om Nykarleby lästes av Gerda Wrede när en modersmålslärarkurs avslutades i staden.",
+      "description": "Gerda Wrede läste Viktor Sunds versifierade kåseri om Nykarleby när en kurs för modersmålslärare avslutades i staden.",
       "people": [
         "Viktor Sund",
         "Gerda Wrede"
@@ -305,6 +374,11 @@
   "pageType": "article",
   "relations": [
     {
+      "person": "Zachris Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
       "person": "Paul Werner Lybeck",
       "place": "De Gamlas Hem",
       "relation": "lived"
@@ -313,6 +387,6 @@
   "images": [],
   "contentHash": "9e4638357483cbee4ca5c71c6803bcf6c62bc1765fce92e6be03c07ab10f63dd",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

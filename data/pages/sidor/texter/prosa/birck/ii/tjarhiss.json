@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/tjarhiss.htm",
-  "title": "Rådman Lindqvists tjärhiss och repslagarbanan",
-  "summary": "Vid Gamla hamnen lät rådman Isak Lindqvist bygga ett hisstorn som sänkte tjärtunnor ner till lastbåtarna. Norr om Kyrkotorget spann repslagare Matts Schjoman sina trossar längs Östra gatan, där träarmar i husknutarna höll repet uppe.",
+  "title": "Rådman Lindqvists tjärhiss och Repslagarbanan",
+  "summary": "Repslagaren Matts Schjoman tjänade sitt bröd genom att gå baklänges längs Östra gatan och spinna skeppens rep. På husknutarna satt träarmar med krokar som höll repet uppe. Vid Gamla hamnen hade rådman Lindqvist en hiss för tjärtunnor, men det gick fortare att rulla dem.",
   "topics": [
-    "tjärhandel",
-    "hamn",
-    "repslagare",
-    "hantverk"
+    "repslageri",
+    "hantverk",
+    "tjära",
+    "uppfinningar"
   ],
   "people": [
     {
@@ -14,7 +14,8 @@
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Uppfinningsglad köpman som byggde tjärhissen."
     },
     {
       "name": "Matts Schjoman",
@@ -23,25 +24,20 @@
       "deathYear": 1837,
       "roles": [
         "repslagare"
-      ]
+      ],
+      "description": "Spann rep längs Östra gatan och ägde gården nr 69."
     },
     {
-      "name": "Hans Schjoman",
-      "alternateNames": [],
-      "roles": [
-        "repslagare"
-      ]
-    },
-    {
-      "name": "Maria Hägglin",
+      "name": "Maria Schjoman",
       "alternateNames": [
-        "Maria Schjoman"
+        "Maria Hägglin"
       ],
       "birthYear": 1780,
       "deathYear": 1858,
       "roles": [
-        "repslagaränka"
-      ]
+        "repslagare"
+      ],
+      "description": "Drev repslageriet vidare som änka till 1846."
     },
     {
       "name": "Johan Schjoman",
@@ -49,57 +45,41 @@
       "birthYear": 1779,
       "deathYear": 1850,
       "roles": [
-        "skeppare"
-      ]
+        "skeppare",
+        "verkgesäll"
+      ],
+      "description": "Matts bror, som ledde arbetet åt änkan."
     },
     {
-      "name": "Kristina Hägglin",
+      "name": "Hans Schjoman",
       "alternateNames": [],
-      "deathYear": 1861,
-      "roles": []
+      "roles": [
+        "repslagare"
+      ],
+      "description": "Matts far."
     },
     {
       "name": "Hilda Olson",
       "alternateNames": [],
-      "roles": [
-        "berättare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Har beskrivit repslagarbanan."
     }
   ],
   "places": [
     {
-      "name": "Hisstornet",
-      "kind": "building",
-      "alternateNames": [
-        "Tjärhissen"
-      ],
-      "address": "vid Gamla hamnen",
-      "uses": [
-        {
-          "use": "tjärhiss"
-        }
-      ]
-    },
-    {
       "name": "Gamla hamnen",
       "kind": "other",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här stod Lindqvists hisstorn för tjärtunnor, som revs efter 1820-talet."
     },
     {
-      "name": "Repslagarbanan",
-      "kind": "other",
+      "name": "Östra gatan",
+      "kind": "street",
       "alternateNames": [],
-      "address": "norr om Kyrkotorget bakom stadens spruthus",
+      "description": "Längs gatan spanns rep som hölls uppe av träarmar på husknutarna.",
       "uses": [
         {
-          "use": "repslageri"
+          "use": "repslagarbana"
         }
       ]
     },
@@ -107,6 +87,7 @@
       "name": "Kyrkotorget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Vid norra sidan stod repslagarens stora hjul.",
       "geo": {
         "lat": 63.52235437065672,
         "lng": 22.526422516825875,
@@ -117,91 +98,89 @@
       }
     },
     {
-      "name": "Östra gatan",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Gården nr 69",
+      "name": "Schjomans gård",
       "kind": "building",
       "alternateNames": [],
-      "address": "vid Östra gatan"
-    },
-    {
-      "name": "Djupstensfjärden",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Alörsfjärden",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.58629777431156,
-        "lng": 22.447330826826224,
-        "match": "name",
-        "gazetteerName": "alörsfjärden",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
+      "address": "gården nr 69 vid östra gatan",
+      "description": "Repslagare Matts Schjomans gård."
     }
   ],
   "events": [
     {
-      "title": "Matts Schjoman blir borgare",
+      "title": "Schjoman blir repslagare i staden",
       "date": {
         "year": 1808,
         "month": 10,
         "day": 10,
-        "circa": false
+        "circa": false,
+        "text": "10 okt. 1808"
       },
-      "description": "Repslagargesällen Matts Schjoman vann burskap i Nykarleby och drev sedan repslageri där.",
+      "description": "Matts Schjoman fick rätt att arbeta som repslagare i Nykarleby.",
       "people": [
         "Matts Schjoman"
       ],
       "places": []
     },
     {
-      "title": "Repslageriet upphör",
+      "title": "Änkan tar över repslageriet",
+      "date": {
+        "year": 1837,
+        "circa": true
+      },
+      "description": "Maria Schjoman fortsatte repslageriet i Nykarleby efter sin mans död, med svågern som arbetsledare.",
+      "people": [
+        "Maria Schjoman",
+        "Johan Schjoman"
+      ],
+      "places": []
+    },
+    {
+      "title": "Maria Schjoman slutar som repslagare",
       "date": {
         "year": 1846,
-        "circa": false
+        "circa": false,
+        "text": "till 1846"
       },
-      "description": "Maria Schjoman, som fortsatt makens repslagarhantverk, sade upp det 1846.",
+      "description": "Maria Schjoman lade ned sitt repslageri i Nykarleby.",
       "people": [
-        "Maria Hägglin"
+        "Maria Schjoman"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En man går baklänges genom staden dag efter dag med ett växande rep i händerna. Vid varje husknut svänger han upp det på en krok, medan en svettig karl vevar hjulet vid kyrkan allt tyngre.",
+    "reason": "Ett märkligt yrke som är en färdig bildsekvens längs en gata.",
+    "characters": [
+      "Matts Schjoman"
+    ],
+    "places": [
+      "Östra gatan",
+      "Kyrkotorget"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
       "person": "Matts Schjoman",
-      "place": "Gården nr 69",
+      "place": "Schjomans gård",
       "relation": "owned"
     },
     {
       "person": "Matts Schjoman",
-      "place": "Repslagarbanan",
-      "relation": "ran"
-    },
-    {
-      "person": "Maria Hägglin",
-      "place": "Repslagarbanan",
-      "relation": "ran",
-      "endYear": 1846
+      "place": "Östra gatan",
+      "relation": "worked"
     },
     {
       "person": "Isak Lindqvist",
-      "place": "Hisstornet",
+      "place": "Gamla hamnen",
       "relation": "built"
     }
   ],
   "images": [],
   "contentHash": "59764ac6035d2a25db9b64ddd1236d368acf737cb2cda5e4d56653eb996353db",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:48:28.910Z"
 }

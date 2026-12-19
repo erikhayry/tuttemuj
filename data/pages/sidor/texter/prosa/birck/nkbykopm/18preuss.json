@@ -1,45 +1,57 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/nkbykopm/18preuss.htm",
-  "title": "En nykarlebyköpman: de preussiska affärerna",
-  "summary": "År 1852 misstänkte Nykarlebyköpmannen Collander att hans vän Benj. Schmidt i Pillau medvetet drog ut på försäljningen av hans tjära. När växlarna kom fram fick Collander be om ursäkt för sina anklagelser.",
+  "title": "En nykarlebyköpmans affärsförbindelser med utlandet: De preussiska affärerna",
+  "summary": "Sommaren 1852 anklagade Collander i Nykarleby sin gamle affärsvän Schmidt i Pillau för att förhala försäljningen av hans tjära. Pengarna var redan på väg, och han fick be om ursäkt. Samtidigt stod stadens beckbruk stilla i flera veckor för reparation.",
   "topics": [
     "handel",
     "tjära",
     "beck",
-    "Preussen",
-    "1850-talet"
+    "beckbruk",
+    "brev"
   ],
   "people": [
     {
       "name": "Carl Josef Collander",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ],
+      "description": "Misstänkte sin kund i onödan och bad om ursäkt."
+    },
+    {
+      "name": "Schmidt",
       "alternateNames": [
-        "Collander"
+        "Benj. Schmidt"
       ],
       "roles": [
         "köpman"
-      ]
-    },
-    {
-      "name": "Benj. Schmidt",
-      "alternateNames": [
-        "Schmidt"
       ],
-      "roles": []
+      "description": "Collanders mångåriga kund i Pillau."
     },
     {
       "name": "Dahlstedt",
       "alternateNames": [],
       "roles": [
-        "kapten"
-      ]
-    },
-    {
-      "name": "W.L. Behncke",
-      "alternateNames": [],
-      "roles": []
+        "sjökapten"
+      ],
+      "description": "Förde skonerten Hoppet till Lybeck i juni 1852."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Stadens beckbruk",
+      "kind": "building",
+      "alternateNames": [
+        "Beckbruket"
+      ],
+      "description": "Stod stilla för reparation under några veckor sommaren 1852.",
+      "uses": [
+        {
+          "use": "beckbruk"
+        }
+      ]
+    }
+  ],
   "events": [
     {
       "title": "Hoppet seglar till Lybeck",
@@ -47,14 +59,31 @@
         "year": 1852,
         "month": 6,
         "day": 12,
-        "circa": false
+        "circa": false,
+        "text": "den 12 juni"
       },
-      "description": "Skonerten Hoppet avseglade med Collanders tjära och beck från Nykarleby till W.L. Behncke i Lybeck.",
+      "description": "Skonerten Hoppet lämnade Nykarleby med noga utvald tjära och beck till Lybeck.",
       "people": [
-        "Carl Josef Collander",
-        "W.L. Behncke"
+        "Dahlstedt",
+        "Carl Josef Collander"
       ],
       "places": []
+    },
+    {
+      "title": "Beckbruket repareras",
+      "date": {
+        "year": 1852,
+        "month": 8,
+        "circa": false,
+        "text": "aug. 1852"
+      },
+      "description": "Beckbruket i Nykarleby stod stilla för reparation, och Collander kunde inte leverera beck.",
+      "people": [
+        "Carl Josef Collander"
+      ],
+      "places": [
+        "Stadens beckbruk"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -63,6 +92,6 @@
   "images": [],
   "contentHash": "c7c02c90603eb82ae2de3403a2b3e822532b48c05dfd670b16484f3b45b797ec",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

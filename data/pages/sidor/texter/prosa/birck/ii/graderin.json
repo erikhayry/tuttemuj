@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/graderin.html",
   "title": "Graderingen av stadens jord",
-  "summary": "År 1850 graderades stadens åkrar, ängar och utmarker i tre klasser inför en ny taxering. Sidan räknar upp många gamla ägo- och platsnamn runt Nykarleby, från Frill i norr till Juthbacka i söder.",
+  "summary": "Sommaren 1850 delade Nykarleby in sin jord i klasser som grund för en ny skatt. Bäst ansågs åkrarna närmast stan, från norra tullen till Frillmossabacken och ner till Raijåkerns grind. Protokollet är fullt av namn på åkrar och backar: Svenkan, Jämmerdal, Rikilämossen och Hällåkern.",
   "topics": [
     "jordbruk",
-    "taxering",
-    "ägogradering",
+    "skatt",
+    "åkrar",
     "ortnamn"
   ],
   "people": [
@@ -14,14 +14,15 @@
       "alternateNames": [],
       "roles": [
         "borgmästare"
-      ]
+      ],
+      "description": "Tillförordnad borgmästare."
     },
     {
       "name": "C. J. Berger",
       "alternateNames": [],
       "roles": [
         "rådman",
-        "handlande"
+        "handelsman"
       ]
     },
     {
@@ -29,7 +30,7 @@
       "alternateNames": [],
       "roles": [
         "rådman",
-        "handlande"
+        "handelsman"
       ]
     },
     {
@@ -37,17 +38,18 @@
       "alternateNames": [],
       "roles": [
         "rådman",
-        "handlande"
+        "handelsman"
       ]
     },
     {
-      "name": "Hans Holmström",
+      "name": "H. Holmström",
       "alternateNames": [
-        "H. Holmström"
+        "Hans Holmström"
       ],
       "roles": [
-        "koffertkapten"
-      ]
+        "kapten"
+      ],
+      "description": "Lämnade in de äldstes förslag."
     },
     {
       "name": "J. H. Forssén",
@@ -57,40 +59,71 @@
       ]
     },
     {
-      "name": "Jacob Biggs",
+      "name": "Lingonblad",
       "alternateNames": [],
       "roles": [
-        "godeman"
+        "rådhusvaktmästare"
       ]
+    },
+    {
+      "name": "Jacob Biggs",
+      "alternateNames": [],
+      "roles": [],
+      "description": "God man från Kofjoki."
     },
     {
       "name": "Matts Backman",
       "alternateNames": [],
+      "roles": [],
+      "description": "God man från Manfors."
+    },
+    {
+      "name": "M. Sandström",
+      "alternateNames": [],
       "roles": [
-        "godeman"
+        "handlande"
+      ]
+    },
+    {
+      "name": "C. E. Ekholm",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ]
+    },
+    {
+      "name": "E. J. Ekberg",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ]
+    },
+    {
+      "name": "Lindqvist",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ],
+      "description": "Ägde åkern Jämmerdal."
+    },
+    {
+      "name": "Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
       ]
     }
   ],
   "places": [
     {
-      "name": "Frill",
-      "kind": "farm",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52744458331194,
-        "lng": 22.535213407320192,
-        "match": "name",
-        "gazetteerName": "frillan",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "name": "Norra tullen",
+      "kind": "landmark",
+      "alternateNames": []
     },
     {
-      "name": "Åminne",
-      "kind": "district",
-      "alternateNames": [
-        "Åminnet"
-      ],
+      "name": "Åminnet",
+      "kind": "other",
+      "alternateNames": [],
       "geo": {
         "lat": 63.55428336823829,
         "lng": 22.522567420169104,
@@ -101,15 +134,10 @@
       }
     },
     {
-      "name": "Frillmossabacken",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Kovjokivägen",
+      "name": "Kofjoki vägen",
       "kind": "street",
       "alternateNames": [
-        "Kofjoki vägen"
+        "Kovjokivägen"
       ],
       "geo": {
         "lat": 63.52817249999999,
@@ -121,14 +149,32 @@
       }
     },
     {
+      "name": "Frillmossabacken",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Werfvingska tåget",
+      "kind": "street",
+      "alternateNames": [
+        "Werfvings tåget"
+      ]
+    },
+    {
+      "name": "Rikilämossen",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
       "name": "Rikilämossbacken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": []
     },
     {
       "name": "Raijåkern",
       "kind": "other",
       "alternateNames": [],
+      "description": "Åker söder om staden med grind.",
       "geo": {
         "lat": 63.51610819236524,
         "lng": 22.535090149581507,
@@ -141,10 +187,49 @@
     {
       "name": "Söderåkern",
       "kind": "other",
+      "alternateNames": [],
+      "description": "På västra sidan om älven."
+    },
+    {
+      "name": "Hällåkern",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "På västra sidan om älven norr om staden."
+    },
+    {
+      "name": "Svenkan",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Räknades till andra klassen."
+    },
+    {
+      "name": "Jämmerdal",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Rådman Lindqvists åker."
+    },
+    {
+      "name": "Formanshagen",
+      "kind": "other",
       "alternateNames": []
     },
     {
-      "name": "Juthbacka",
+      "name": "Klockaråkern",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Notarieängen",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Lillberget",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Juthbacka hemman",
       "kind": "farm",
       "alternateNames": [],
       "geo": {
@@ -157,71 +242,72 @@
       }
     },
     {
-      "name": "Ohls",
+      "name": "Frill hemman",
       "kind": "farm",
-      "alternateNames": [
-        "Ohls hemman"
-      ]
-    },
-    {
-      "name": "Svenkan",
-      "kind": "other",
       "alternateNames": []
     },
     {
-      "name": "Lillberget",
-      "kind": "landmark",
+      "name": "Ohls hemman",
+      "kind": "farm",
       "alternateNames": []
     },
     {
-      "name": "Notarieängen",
-      "kind": "other",
+      "name": "Bäck hemman",
+      "kind": "farm",
       "alternateNames": []
     },
     {
-      "name": "Jämmerdal",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Klockaråkern",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Hällåkern",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Formanshagen",
+      "name": "Lippjärvi",
       "kind": "other",
       "alternateNames": []
     }
   ],
   "events": [
     {
+      "title": "Magistraten beslutar om klasser",
+      "date": {
+        "year": 1849,
+        "month": 7,
+        "day": 18,
+        "circa": false,
+        "text": "den 18 juli 1849"
+      },
+      "description": "Magistraten i Nykarleby beslöt att stadens ägor skulle delas i tre klasser.",
+      "people": [],
+      "places": []
+    },
+    {
       "title": "Stadens jord graderas",
       "date": {
         "year": 1850,
         "month": 7,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "den 1 juli 1850"
       },
-      "description": "Stadens ägor graderades i klasser efter markens beskaffenhet och avstånd från staden, som grund för en ny taxering.",
+      "description": "Stadens rådmän, handlande och hantverkare enades om vilka åkrar och ängar i Nykarleby som var bäst.",
       "people": [
         "Hildén",
-        "Hans Holmström"
+        "H. Holmström",
+        "C. J. Berger",
+        "Jacob Biggs",
+        "Matts Backman"
       ],
       "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Lindqvist",
+      "place": "Jämmerdal",
+      "relation": "owned"
+    }
+  ],
   "images": [],
   "contentHash": "2b7f37d41d6de9b8f92fc6d9dcfa69999c5fd3f7cefc2c9a20b9b4a389dbb47a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:15:25.368Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:23:56.004Z"
 }

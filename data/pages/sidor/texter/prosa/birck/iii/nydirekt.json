@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/nydirekt.htm",
   "title": "Ny direktor. Seminariet under kriget. Avvecklingen",
-  "summary": "Hans v. Schantz ledde Nykarleby seminarium från 1938 till 1968, genom krigsavbrott och en hård strid om en flytt till Vasa. Efter reformer och uteblivna nya elever dimitterades de sista folkskollärarna 1970–1971.",
+  "summary": "Den 30 maj 1970 fick de sista tretton folkskollärarna sina betyg från Nykarleby seminarium. Striden om skolan hade pågått i nästan tjugo år, sedan direktorn Hans v. Schantz 1951 själv föreslagit att den skulle flyttas till Vasa. Sedan 1873 hade 1 480 lärare utbildats här.",
   "topics": [
-    "seminarium",
+    "seminariet",
     "lärarutbildning",
+    "skola",
     "nedläggning",
-    "skolpolitik",
-    "1900-talet"
+    "kriget"
   ],
   "people": [
     {
@@ -19,28 +19,24 @@
       "roles": [
         "seminariedirektor",
         "undervisningsråd"
-      ]
+      ],
+      "description": "Ledde seminariet i 30 år, till den 31 augusti 1968, och föreslog 1951 att det skulle flyttas till Vasa."
     },
     {
       "name": "Fougstedt",
       "alternateNames": [],
       "roles": [
         "seminariedirektor"
-      ]
+      ],
+      "description": "Gick i pension den 1 augusti 1938."
     },
     {
       "name": "Albin Wickman",
       "alternateNames": [],
       "roles": [
         "riksdagsman"
-      ]
-    },
-    {
-      "name": "Axel Pensar",
-      "alternateNames": [],
-      "roles": [
-        "handlande"
-      ]
+      ],
+      "description": "Slog larm i tidningen Österbottningen 1951 om flyttplanerna."
     },
     {
       "name": "Gösta Cavonius",
@@ -48,52 +44,65 @@
       "roles": [
         "skolråd",
         "professor"
-      ]
+      ],
+      "description": "Tidigare elev vid seminariet; meddelade 1968 att det skulle läggas ner."
     },
     {
       "name": "Kurt Lobbas",
       "alternateNames": [],
       "roles": [
         "lektor",
-        "seminariedirektor"
-      ]
+        "tf. direktor"
+      ],
+      "description": "Tog över 1968 och fick avveckla seminariet."
     },
     {
       "name": "Ragnar Kruskopf",
       "alternateNames": [],
       "roles": [
         "arkitekt"
-      ]
+      ],
+      "description": "Ritade seminariets nybyggnader."
     },
     {
-      "name": "Paul Sandelin",
+      "name": "Axel Pensar",
       "alternateNames": [],
       "roles": [
-        "tecknare"
-      ]
+        "handlande"
+      ],
+      "description": "Fick stadsfullmäktige att ta upp flyttfrågan 1951."
     },
     {
       "name": "Ernest Eklund",
       "alternateNames": [],
       "roles": [
         "stadsdirektör"
+      ],
+      "description": "Arbetade 1969 för en lärarhögskola i Nykarleby och Jakobstad."
+    },
+    {
+      "name": "Veli Nurmi",
+      "alternateNames": [],
+      "roles": [
+        "undervisningsråd"
       ]
     },
     {
-      "name": "Erik Birck",
+      "name": "Paul Sandelin",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Tecknade seminariets huvudbyggnad."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby seminarium",
+      "name": "Seminariet",
       "kind": "building",
       "alternateNames": [
-        "Seminariet"
+        "Nykarleby seminarium"
       ],
+      "address": "Seminariegatan",
+      "description": "Folkskollärarseminarium med byggnader på båda sidor om Seminariegatan; togs i bruk av samlyceet när seminariet lades ner.",
       "uses": [
         {
           "use": "seminarium",
@@ -102,10 +111,43 @@
         }
       ],
       "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "address",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariegatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Gata genom seminarieområdet, med gymnasiet på östra sidan och skolbyggen på den västra.",
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
         "match": "name",
-        "gazetteerName": "nykarleby seminarium",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Älvbranten",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här fick seminariet internat, matsal och lärarbostäder 1954 och 1963.",
+      "uses": [
+        {
+          "use": "internat"
+        }
+      ],
+      "geo": {
+        "lat": 63.52010876583659,
+        "lng": 22.521809223128855,
+        "match": "name",
+        "gazetteerName": "älvbranten",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -114,8 +156,10 @@
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [
-        "centralskolan"
+        "Centralskolan"
       ],
+      "address": "vid torget",
+      "description": "Den gamla Normalskolan vid torget användes som centralskola tills undervisningen samlades på seminarieområdet.",
       "uses": [
         {
           "use": "skola"
@@ -131,35 +175,10 @@
       }
     },
     {
-      "name": "Torget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Seminariegatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5261522,
-        "lng": 22.5248821,
-        "match": "name",
-        "gazetteerName": "seminariegatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Västra Esplanadgatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Här låg den gamla samskolans byggnader.",
       "geo": {
         "lat": 63.52218544975374,
         "lng": 22.530324736737978,
@@ -168,126 +187,155 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
-    },
-    {
-      "name": "Älvbranten",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52010876583659,
-        "lng": 22.521809223128855,
-        "match": "name",
-        "gazetteerName": "älvbranten",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Ny seminariedirektor",
+      "title": "Hans v. Schantz blir direktor",
       "date": {
         "year": 1938,
-        "circa": false
+        "month": 8,
+        "day": 1,
+        "circa": false,
+        "text": "Den 1 aug. 1938"
       },
-      "description": "Hans v. Schantz utsågs till ny direktor för Nykarleby seminarium efter att Fougstedt gått i pension 1938.",
+      "description": "Direktor Fougstedt gick i pension, och Hans v. Schantz utsågs till ny ledare för seminariet i Nykarleby.",
       "people": [
-        "Hans v. Schantz",
-        "Fougstedt"
+        "Fougstedt",
+        "Hans v. Schantz"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
       ]
     },
     {
-      "title": "Kriget stoppar undervisningen",
+      "title": "Seminariet stänger när kriget kommer",
       "date": {
         "year": 1939,
         "month": 11,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "Den 30 nov. 1939"
       },
-      "description": "Verksamheten vid Nykarleby seminarium upphörde tillfälligt när kriget kom.",
+      "description": "Undervisningen vid seminariet i Nykarleby avbröts när kriget bröt ut.",
       "people": [],
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
       ]
     },
     {
-      "title": "75-årsjubileum",
+      "title": "Seminariet fyller 75 år",
       "date": {
         "year": 1948,
-        "circa": false
+        "month": 10,
+        "day": 6,
+        "circa": false,
+        "text": "6.10.1948"
       },
-      "description": "Nykarleby seminarium firade sitt 75-årsjubileum under högtidliga former.",
+      "description": "Nykarleby seminarium firade 75-årsjubileum med fest och tal.",
       "people": [
         "Hans v. Schantz"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
       ]
     },
     {
-      "title": "Striden om flytten till Vasa",
+      "title": "Larm om flytt till Vasa",
       "date": {
         "year": 1951,
         "month": 4,
-        "circa": false
+        "circa": false,
+        "text": "april 1951"
       },
-      "description": "Riksdagsman Albin Wickman avslöjade att direktor v. Schantz föreslagit att seminariet skulle flyttas från Nykarleby till Vasa.",
+      "description": "Riksdagsman Albin Wickman avslöjade i pressen att direktor Hans v. Schantz föreslagit att seminariet skulle flyttas från Nykarleby till Vasa.",
       "people": [
         "Albin Wickman",
         "Hans v. Schantz"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
       ]
     },
     {
-      "title": "Besked om nedläggning",
+      "title": "Nedläggningen meddelas",
       "date": {
         "year": 1968,
         "month": 10,
         "day": 22,
-        "circa": false
+        "circa": false,
+        "text": "den 22 okt. 1968"
       },
-      "description": "Professor Gösta Cavonius meddelade vid ett möte i Nykarleby att seminariet skulle läggas ned.",
+      "description": "Vid ett möte i Nykarleby berättade professor Gösta Cavonius att seminariet skulle läggas ner.",
       "people": [
         "Gösta Cavonius"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
       ]
     },
     {
-      "title": "De sista folkskollärarna",
+      "title": "Sista lärarna utexamineras",
       "date": {
         "year": 1970,
         "month": 5,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "Den 30 maj 1970"
       },
-      "description": "De tretton sista folkskollärarna dimitterades från Nykarleby seminarium.",
+      "description": "De tretton sista folkskollärarna lämnade Nykarleby seminarium, som sedan 1873 utbildat 1 480 lärare.",
       "people": [],
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
+      ]
+    },
+    {
+      "title": "Seminariehusen döms ut",
+      "date": {
+        "year": 1975,
+        "month": 4,
+        "circa": false,
+        "text": "april 1975"
+      },
+      "description": "Brandsynen dömde ut seminariets slitna byggnader i Nykarleby som brandfarliga.",
+      "people": [],
+      "places": [
+        "Seminariet"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Våren 1951 avslöjar en riksdagsman att seminariets egen direktor i tysthet försöker flytta skolan från Nykarleby till Vasa. Staden rasar, men arton år senare är det ändå slut, och tretton lärare går ut som de sista.",
+    "reason": "Ett avslöjande och en lång kamp om stadens viktigaste skola, med en direktor som byter åsikt flera gånger.",
+    "characters": [
+      "Hans v. Schantz",
+      "Albin Wickman",
+      "Kurt Lobbas"
+    ],
+    "places": [
+      "Seminariet"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
       "person": "Hans v. Schantz",
-      "place": "Nykarleby seminarium",
-      "relation": "ran",
+      "place": "Seminariet",
+      "relation": "worked",
       "startYear": 1938,
       "endYear": 1968
     },
     {
+      "person": "Fougstedt",
+      "place": "Seminariet",
+      "relation": "worked",
+      "endYear": 1938
+    },
+    {
       "person": "Kurt Lobbas",
-      "place": "Nykarleby seminarium",
-      "relation": "ran",
+      "place": "Seminariet",
+      "relation": "worked",
       "startYear": 1968
     }
   ],
@@ -295,19 +343,19 @@
     {
       "image": 1,
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
       ],
       "year": 1948
     },
     {
       "image": 2,
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
       ]
     }
   ],
   "contentHash": "45b75d45a12a78953104fb48d871cbcd280668ed5cdfdd99789d34341b4eb3f9",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:36:22.723Z"
 }

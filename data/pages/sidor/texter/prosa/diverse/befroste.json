@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/befroste.htm",
   "title": "Frigörelseverket i Nykarleby i Befrielsekriget i Österbotten",
-  "summary": "Skyddskåren avväpnade de ryska soldaterna i Nykarleby och Soklot den 28 januari 1918 utan blodspillan. En skyddskårist berättar sedan om färden till Gamlakarleby och striden om Uleåborgs station, där Kristoffer Söderman från Nykarleby stupade.",
+  "summary": "På ett par timmar i gryningen den 28 januari 1918 avväpnades de ryska soldaterna i Nykarleby utan att någon dödades. Samtida skildringar berättar om Ringska gården, kanonerna vid Andra sjön och de sovande soldaterna i Socklots ungdomslokal. En skyddskårist beskriver sedan striden i Uleåborg, där Kristoffer Söderman stupade.",
   "topics": [
     "frihetskriget",
     "1918",
     "skyddskåren",
-    "avväpning",
-    "Uleåborg"
+    "ryska soldater"
   ],
   "people": [
     {
@@ -17,44 +16,50 @@
       "deathYear": 1918,
       "roles": [
         "skyddskårist"
-      ]
+      ],
+      "description": "Stupade i Uleåborg och begravdes i Nykarleby kyrka."
     },
     {
       "name": "Ernst V. Knape",
       "alternateNames": [],
       "roles": [
-        "diktare"
-      ]
+        "författare"
+      ],
+      "description": "Skrev dikten Skyddskårernas marsch."
     },
     {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Digitaliserade delar av texten."
     }
   ],
   "places": [
     {
       "name": "Ringska gården",
       "kind": "building",
-      "alternateNames": [
-        "Ringska byggnaden"
-      ],
+      "alternateNames": [],
+      "description": "Den ryska militärens huvudkvarter i staden.",
       "uses": [
         {
-          "use": "kasern"
+          "use": "kasern",
+          "endYear": 1918
         }
       ]
     },
     {
       "name": "Ylönenska gården",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Ylönens gård"
+      ],
+      "description": "Här bodde två ryska officerare."
     },
     {
       "name": "Andra sjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
-      "description": "Hamn som bevakades med kanoner.",
+      "description": "Fjorton artillerister bevakade hamnen med kanoner.",
       "uses": [
         {
           "use": "hamn"
@@ -70,40 +75,42 @@
       }
     },
     {
-      "name": "Soklot",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5756575,
-        "lng": 22.5491757,
-        "match": "name",
-        "gazetteerName": "soklot",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Soklot ungdomslokal",
+      "name": "Socklots ungdomslokal",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Ryska soldaters förläggning.",
+      "alternateNames": [
+        "Soklots ungdomslokal"
+      ],
+      "description": "Ryska soldater var inkvarterade här.",
       "uses": [
         {
           "use": "ungdomslokal"
         },
         {
-          "use": "förläggning",
-          "startYear": 1918,
+          "use": "kasern",
           "endYear": 1918
         }
       ]
     },
     {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [
+        "Soklot"
+      ],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [
-        "normalskolan"
-      ],
+      "alternateNames": [],
+      "description": "Här anmälde sig 34 frivilliga till Gamlakarleby.",
       "uses": [
         {
           "use": "skola"
@@ -119,15 +126,16 @@
       }
     },
     {
-      "name": "Kovjoki",
-      "kind": "village",
+      "name": "Nykarleby kyrka",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Här hölls Kristoffer Södermans begravning.",
       "geo": {
-        "lat": 63.54094130000001,
-        "lng": 22.696428,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "kovjoki",
-        "gazetteerKind": "village",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
         "source": "nkby-2018"
       }
     },
@@ -143,41 +151,19 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Nykarleby kyrka",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "kyrka"
-        }
-      ],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Uleåborg",
-      "kind": "other",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Ryska militären i Nykarleby avväpnas",
+      "title": "Ryska militären i staden avväpnas",
       "date": {
         "year": 1918,
         "month": 1,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "Måndagen den 28 januari"
       },
-      "description": "Den 28 januari 1918 avväpnade skyddskåren de ryska soldaterna vid Ringska gården, hos officerarna och vid hamnen Andra sjön i Nykarleby utan blodsutgjutelse.",
+      "description": "Skyddskåren avväpnade de ryska soldaterna i Ringska gården och vid Andra sjön på ett par timmar utan blodsutgjutelse.",
       "people": [],
       "places": [
         "Ringska gården",
@@ -186,18 +172,19 @@
       ]
     },
     {
-      "title": "Soklotborna avväpnar ryssarna",
+      "title": "Avväpningen i Socklot",
       "date": {
         "year": 1918,
         "month": 1,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "vid 5-tiden"
       },
-      "description": "Natten till den 28 januari 1918 överraskade soklotborna de sovande ryska soldaterna i byns ungdomslokal och tog deras vapen.",
+      "description": "Socklotborna gick in i ungdomslokalen, bar ut vapnen och väckte därefter de sovande ryska soldaterna.",
       "people": [],
       "places": [
-        "Soklot",
-        "Soklot ungdomslokal"
+        "Socklots ungdomslokal",
+        "Socklot"
       ]
     },
     {
@@ -206,34 +193,30 @@
         "year": 1918,
         "month": 2,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 februari 1918"
       },
-      "description": "Skyddskåristen Kristoffer Söderman från Nykarleby stupade den 3 februari 1918 i striden om järnvägsstationen i Uleåborg.",
+      "description": "Nykarlebyskyddskåristen Kristoffer Söderman stupade vid stormningen av järnvägsstationen i Uleåborg.",
       "people": [
         "Kristoffer Söderman"
       ],
-      "places": [
-        "Uleåborg"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Före gryningen väcks skyddskåristerna i Nykarleby och överrumplar ryssarna i kasernen. Några dagar senare ligger de i kulregnet vid Uleåborgs station, driva framåt av en svärande skolmästare, och förlorar sin kamrat Kristoffer.",
-    "reason": "Berättelsen går från nattlig kupp till hård strid och förlust ur en deltagares ögon.",
-    "characters": [
-      "Kristoffer Söderman"
-    ],
+    "pitch": "Socklotborna smyger in i sin egen ungdomslokal före gryningen. Dörrarna är olåsta och soldaterna sover. Byborna bär först ut vapnen och väcker sedan ryssarna, som tror att de ska skjutas men i stället trycker hand och hoppas få åka hem.",
+    "reason": "Spänningen löses i mänsklighet och värme, tvärtemot vad man väntar sig av ett krig.",
+    "characters": [],
     "places": [
-      "Ringska gården",
-      "Uleåborg"
+      "Socklots ungdomslokal"
     ]
   },
-  "pageType": "story",
+  "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "c2e3c5b90b75fdcdb890c39d99b8b5d893fb5a03084429ea0f711e97714a9c0a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

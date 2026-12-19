@@ -1,64 +1,91 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/kejsbeso.htm",
   "title": "Kejsarbesöket och kommerserådstiteln",
-  "summary": "Kejsar Alexander I övernattade i Nykarleby den 3 september 1819 hos rådman Turdin vid torget, på orökt halm från Topelius åker. Förridarna körde först fel till Kuddnäs, och en vacker arbetarhustru sägs ha fått en kejserlig kyss.",
+  "summary": "Kejsar Alexander I övernattade hos rådman Turdin vid torget i Nykarleby den 3 september 1819. I höstmörkret svängde följet först fel, in mot det upplysta Kuddnäs. Kejsaren ville sova på halm, gav fru Turdin ett smycke och ska ha kysst en vacker arbetarhustru vid Juthas.",
   "topics": [
     "kejsarbesök",
     "Alexander I",
-    "torget",
-    "tradition"
+    "sägner",
+    "borgare"
   ],
   "people": [
     {
       "name": "Alexander I",
-      "alternateNames": [
-        "kejsar Alexander"
-      ],
+      "alternateNames": [],
       "deathYear": 1825,
       "roles": [
         "kejsare"
-      ]
+      ],
+      "description": "Övernattade i Nykarleby på sin resa genom Finland 1819."
     },
     {
       "name": "Turdin",
-      "alternateNames": [],
+      "alternateNames": [
+        "rådman Turdin"
+      ],
       "roles": [
         "rådman",
         "kommerseråd"
-      ]
+      ],
+      "description": "Värd för kejsaren, senare belönad med kommerserådstiteln."
     },
     {
-      "name": "Zacharias Topelius d.ä.",
-      "alternateNames": [
-        "dr. Topelius",
-        "Z. Topelius senior"
-      ],
-      "roles": [
-        "doktor"
-      ]
+      "name": "Fru Turdin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fick ett guldsmycke med ädelstenar av kejsaren."
     },
     {
-      "name": "Sann-Brit Sundqvist",
+      "name": "Zachris Topelius d.ä.",
       "alternateNames": [
-        "Den förlorade Skönheten"
+        "Z. Topelius senior",
+        "dr. Topelius"
       ],
       "roles": [
-        "kopperska"
-      ]
+        "läkare"
+      ],
+      "description": "Turdins måg, vars ria på en åker vid Kuddnäs gav halm till kejsarens madrass."
+    },
+    {
+      "name": "Gustaf Topelius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Doktorns bror, som fick brev om Turdins nya titel."
+    },
+    {
+      "name": "Friherrinnan Rosenkampff",
+      "alternateNames": [],
+      "roles": [
+        "friherrinna"
+      ],
+      "description": "Hennes döttrar lät göra om kejsarens smycke."
     },
     {
       "name": "Aline Rosenkampff",
-      "alternateNames": [
-        "Aline"
-      ],
-      "roles": []
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fick smycket sedan det gjorts mindre."
     },
     {
       "name": "Augusta Rosenkampff",
-      "alternateNames": [
-        "Augusta"
+      "alternateNames": [],
+      "roles": [],
+      "description": "Köpte en flygel för briljanterna."
+    },
+    {
+      "name": "Sann-Brit Sundqvist",
+      "alternateNames": [],
+      "roles": [
+        "kopperska",
+        "arbetarhustru"
       ],
-      "roles": []
+      "description": "Kallades ”Den förlorade Skönheten” och ska ha blivit kysst av kejsaren."
+    },
+    {
+      "name": "Z. Schalin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har berättat traditionen om kyssen vid Juthas."
     }
   ],
   "places": [
@@ -66,25 +93,25 @@
       "name": "Turdinska gården",
       "kind": "building",
       "alternateNames": [],
-      "address": "vid torget"
+      "address": "vid torget",
+      "description": "Rådman Turdins gård, där kejsaren fick salen och två rum mot gatan."
     },
     {
-      "name": "Torget",
+      "name": "Norra tullporten",
       "kind": "landmark",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "description": "Gulmålad tullport som lystes upp med en brinnande tjärtunna för kejsaren.",
+      "uses": [
+        {
+          "use": "tullport"
+        }
+      ]
     },
     {
       "name": "Kuddnäs",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Hit svängde förridarna av misstag, eftersom allén var upplyst med tjärtunnor.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -95,14 +122,15 @@
       }
     },
     {
-      "name": "Norra tullporten",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Juthas",
-      "kind": "village",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Här bytte kejsaren hästar och ska ha kysst Sann-Brit Sundqvist.",
+      "uses": [
+        {
+          "use": "hästbyte"
+        }
+      ],
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -115,55 +143,84 @@
   ],
   "events": [
     {
-      "title": "Kejsaren övernattar",
+      "title": "Kejsar Alexander I i Nykarleby",
       "date": {
         "year": 1819,
         "month": 9,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 sept. 1819"
       },
-      "description": "Kejsar Alexander I kom på kvällen till Nykarleby, möttes av brinnande tjärtunnor och tog in hos rådman Turdin vid torget.",
+      "description": "Kejsar Alexander I kom till Nykarleby på kvällen och övernattade hos rådman Turdin vid torget.",
       "people": [
         "Alexander I",
-        "Turdin"
+        "Turdin",
+        "Fru Turdin"
       ],
       "places": [
         "Turdinska gården",
-        "Torget",
         "Norra tullporten",
         "Kuddnäs"
       ]
+    },
+    {
+      "title": "Kejsarens kyss vid Juthas",
+      "date": {
+        "year": 1819,
+        "circa": false,
+        "text": "1819"
+      },
+      "description": "Enligt traditionen lyfte kejsar Alexander upp Sann-Brit Sundqvist i vagnen vid Juthas, kysste henne och gav henne guldmynt.",
+      "people": [
+        "Alexander I",
+        "Sann-Brit Sundqvist"
+      ],
+      "places": [
+        "Juthas"
+      ]
+    },
+    {
+      "title": "Turdin blir kommerseråd",
+      "date": {
+        "year": 1826,
+        "circa": true,
+        "text": "troligen i början av året 1826"
+      },
+      "description": "Rådman Turdin i Nykarleby belönades med titeln kommerseråd efter att ha varit kejsarens värd.",
+      "people": [
+        "Turdin"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En mörk höstkväll svänger kejsarens förridare fel in i allén till Kuddnäs, och sedan måste staden i all hast hitta orökt halm eftersom härskaren inte vill sova på dun.",
-    "reason": "Det storslagna besöket krockar med småstadens bestyr på ett roligt sätt.",
+    "pitch": "Tjärtunnor brinner i höstmörkret när kejsarens följe svänger fel, mot Kuddnäs. Hos Turdins vill den höge gästen sova på halm, och någon måste genast ut och hitta halm som inte luktar rök.",
+    "reason": "Pampigt kejsarbesök som går snett på komiska sätt, med en sägenkyss som avslutning.",
     "characters": [
       "Alexander I",
       "Turdin",
-      "Zacharias Topelius d.ä.",
+      "Zachris Topelius d.ä.",
       "Sann-Brit Sundqvist"
     ],
     "places": [
       "Turdinska gården",
       "Kuddnäs",
+      "Norra tullporten",
       "Juthas"
     ]
   },
-  "pageType": "story",
+  "pageType": "article",
   "relations": [
     {
       "person": "Turdin",
       "place": "Turdinska gården",
-      "relation": "lived",
-      "startYear": 1819,
-      "endYear": 1819
+      "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "141011c851f323c6c855a9e7e33a2246fe558cb220a9ddf2e0c5b7e1c64475be",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:18:42.340Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

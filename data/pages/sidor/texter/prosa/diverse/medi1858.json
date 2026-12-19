@@ -1,49 +1,89 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/medi1858.htm",
-  "title": "Nykarleby distrikt i Medicinalverkets årsberättelser 1858–1869",
-  "summary": "Provinsialläkarnas årsberättelser om Nykarleby distrikt 1858–1869: väder, skördar, epidemier, våld, apoteket och hälsobrunnen. De skildrar staden efter branden 1858 och hungeråren med fattigkök och tyfus.",
+  "title": "Nykarleby distrikt i Finska läkaresällskapets handlingar 1858–1869",
+  "summary": "Varje dag våren 1868 gick omkring 300 tiggare runt i Nykarleby, och stadsborna öppnade ett fattigkök åt dem. Provinsialläkarnas årsberättelser 1858–1869 följer staden från branden till nödåren. De berättar om tyfus, koppor och halssjukdomar, om knivslagsmål och om apotekets nya hus.",
   "topics": [
-    "hälsovård",
+    "läkare",
     "epidemier",
-    "stadsbranden 1858",
-    "hungeråren",
+    "nödår",
     "apotek",
-    "1860-talet"
+    "fiske",
+    "fattigvård"
   ],
   "people": [
     {
       "name": "Jakob Fredrik Blank",
-      "alternateNames": [
-        "Blank",
-        "Doktor Blank"
-      ],
+      "alternateNames": [],
+      "deathYear": 1860,
       "roles": [
         "provinsialläkare"
-      ]
+      ],
+      "description": "Skrev berättelserna för 1858 och 1859, dog den 16 maj 1860."
     },
     {
       "name": "C. A. Strengell",
       "alternateNames": [],
       "roles": [
-        "tjänsteförrättande provinsialläkare"
-      ]
+        "tjänstförrättande provinsialläkare"
+      ],
+      "description": "Skötte distriktet från augusti 1860."
     },
     {
       "name": "Forsius",
       "alternateNames": [],
       "roles": [
         "provinsialläkare"
-      ]
+      ],
+      "description": "Läkare i distriktet från juni 1861."
     },
     {
       "name": "N. Malmberg",
-      "alternateNames": [
-        "Malmberg",
-        "apothekaren Malmberg"
-      ],
+      "alternateNames": [],
       "roles": [
         "apotekare"
-      ]
+      ],
+      "description": "Ägde apoteket i Nykarleby under hela perioden."
+    },
+    {
+      "name": "Bodén",
+      "alternateNames": [],
+      "roles": [
+        "provinsialläkare"
+      ],
+      "description": "Från Vasa, skötte distriktet efter Blanks död."
+    },
+    {
+      "name": "Borg",
+      "alternateNames": [],
+      "roles": [
+        "stadsläkare"
+      ],
+      "description": "Vikarierade för Forsius sommaren 1869."
+    },
+    {
+      "name": "Svedberg",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ],
+      "description": "Ledde byskolan i Munsala och skrev i tidningar."
+    },
+    {
+      "name": "Backlund",
+      "alternateNames": [],
+      "roles": [
+        "veterinär"
+      ],
+      "description": "Utbildad i Stockholm, bodde en tid i Munsala."
+    },
+    {
+      "name": "P. J. Ehnqvist",
+      "alternateNames": [],
+      "deathYear": 1865,
+      "roles": [
+        "vaccinatör"
+      ],
+      "description": "Dog i augusti 1865."
     },
     {
       "name": "Karolina Sundberg",
@@ -51,46 +91,99 @@
       "roles": [
         "barnmorska",
         "vaccinatris"
-      ]
-    },
-    {
-      "name": "P. J. Ehnqvist",
-      "alternateNames": [],
-      "roles": [
-        "vaccinatör"
-      ]
-    },
-    {
-      "name": "Backlund",
-      "alternateNames": [],
-      "roles": [
-        "veterinär"
-      ]
-    },
-    {
-      "name": "Borg",
-      "alternateNames": [
-        "doktor Borg"
       ],
-      "roles": [
-        "stadsläkare"
-      ]
+      "description": "Utsågs till vaccinatris den 13 november 1865."
     },
     {
-      "name": "Svedberg",
+      "name": "Rosendal",
       "alternateNames": [],
       "roles": [
-        "lärare"
-      ]
+        "barnmorska",
+        "vaccinatris"
+      ],
+      "description": "Tog över efter Sundberg."
+    },
+    {
+      "name": "Brunberg",
+      "alternateNames": [],
+      "roles": [
+        "provisor"
+      ],
+      "description": "Öppnade ett apotek i Lappo."
     }
   ],
   "places": [
     {
+      "name": "Nykarleby apotek",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg i en tillfällig lokal efter branden och flyttade till ett nytt hus i november 1860.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby hälsobrunn",
+      "kind": "other",
+      "alternateNames": [
+        "Helsobrunnen"
+      ],
+      "description": "Låg på Nygårds hemmans mark och stängdes när arrendet gick ut.",
+      "uses": [
+        {
+          "use": "hälsobrunn"
+        }
+      ]
+    },
+    {
+      "name": "Nygårds",
+      "kind": "farm",
+      "alternateNames": [
+        "Nygårds hemman"
+      ],
+      "description": "Hälsobrunnen låg på hemmanets mark.",
+      "geo": {
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
+        "match": "name",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bryggeriet vid staden",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Nytt ölbryggeri som anlades 1860.",
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ]
+    },
+    {
+      "name": "Beckbruket",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Låg strax intill staden.",
+      "uses": [
+        {
+          "use": "beckbruk"
+        }
+      ]
+    },
+    {
       "name": "Nykarleby älv",
       "kind": "waterbody",
-      "alternateNames": [
-        "Nykarleby elf",
-        "Lappo å"
+      "alternateNames": [],
+      "description": "Isen gick omkring 1 maj. Här fångades lax och nejonögon.",
+      "uses": [
+        {
+          "use": "fiskeplats"
+        }
       ],
       "geo": {
         "lat": 63.52143194693046,
@@ -102,34 +195,10 @@
       }
     },
     {
-      "name": "Nykarleby apotek",
-      "kind": "building",
-      "alternateNames": [
-        "Apotheket"
-      ],
-      "uses": [
-        {
-          "use": "apotek"
-        }
-      ]
-    },
-    {
-      "name": "Nykarleby hälsobrunn",
-      "kind": "landmark",
-      "alternateNames": [
-        "helsobrunnen"
-      ],
-      "address": "på Nygårds hemmans mark",
-      "uses": [
-        {
-          "use": "hälsobrunn"
-        }
-      ]
-    },
-    {
-      "name": "Kvarnen ovanför Nykarleby bro",
+      "name": "Kvarnen ovanför bron",
       "kind": "building",
       "alternateNames": [],
+      "description": "Gav staden inkomster varje år.",
       "uses": [
         {
           "use": "kvarn"
@@ -137,12 +206,32 @@
       ]
     },
     {
-      "name": "Keppo sågverk",
-      "kind": "building",
+      "name": "Keppo",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Stort sågverk två mil ovanför staden.",
       "uses": [
         {
           "use": "sågverk"
+        }
+      ],
+      "geo": {
+        "lat": 63.3736529,
+        "lng": 22.6816164,
+        "match": "name",
+        "gazetteerName": "keppo",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Lägre elementarskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Mässlingen gick bland eleverna 1865.",
+      "uses": [
+        {
+          "use": "skola"
         }
       ]
     },
@@ -150,6 +239,7 @@
       "name": "Högbacka",
       "kind": "village",
       "alternateNames": [],
+      "description": "By intill staden där ungefär 25 personer fick tyfus 1865.",
       "geo": {
         "lat": 63.5329078,
         "lng": 22.5301899,
@@ -162,7 +252,10 @@
     {
       "name": "Socklot",
       "kind": "village",
-      "alternateNames": [],
+      "alternateNames": [
+        "Soklot"
+      ],
+      "description": "Känd som en fredlig by där kvinnorna drack mer än männen, enligt läkaren.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -173,24 +266,15 @@
       }
     },
     {
-      "name": "Vexala",
-      "kind": "village",
-      "alternateNames": [
-        "Wexala"
-      ],
-      "geo": {
-        "lat": 63.4826,
-        "lng": 22.3829,
-        "match": "name",
-        "gazetteerName": "vexala",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Munsala",
       "kind": "village",
       "alternateNames": [],
+      "description": "Kapell med en större byskola.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.45255479999999,
         "lng": 22.4371037,
@@ -201,17 +285,48 @@
       }
     },
     {
-      "name": "Jeppo",
+      "name": "Monå",
       "kind": "village",
       "alternateNames": [],
+      "description": "By med 48 hemman där 16 dog i tyfus 1865.",
       "geo": {
-        "lat": 63.4079847,
-        "lng": 22.6471336,
+        "lat": 63.38986419999999,
+        "lng": 22.3625299,
         "match": "name",
-        "gazetteerName": "jeppo",
+        "gazetteerName": "monå",
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Hirvlax",
+      "kind": "village",
+      "alternateNames": [
+        "Hirflax"
+      ],
+      "description": "Tyfus var mycket vanlig här 1865."
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [
+        "Wexala"
+      ],
+      "description": "Här började strypsjukan bland barnen 1859.",
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Monäs",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Tyfus kom hit i juli 1865."
     },
     {
       "name": "Kovjoki",
@@ -219,6 +334,7 @@
       "alternateNames": [
         "Kofjoki"
       ],
+      "description": "Ringorm gick bland hästarna 1859.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -227,28 +343,58 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Tyfus kom hit i september 1864 med en hemvändare.",
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Stadsbranden",
+      "title": "Staden brinner",
       "date": {
         "year": 1858,
         "month": 1,
-        "circa": false
+        "circa": false,
+        "text": "Januari månad 1858"
       },
-      "description": "I januari 1858 förstördes största delen av Nykarleby stad i en brand, där bland annat ett ölbryggeri och en tobaksfabrik gick förlorade.",
+      "description": "Största delen av Nykarleby förstördes i en brand, och omkring 60 invånare flyttade bort.",
       "people": [],
       "places": []
     },
     {
-      "title": "Apoteket får ny lokal",
+      "title": "Strypsjukan tar åttio barn",
+      "date": {
+        "year": 1859,
+        "month": 3,
+        "circa": false,
+        "text": "i början af Mars"
+      },
+      "description": "En halssjukdom bröt ut bland barnen i Vexala och spred sig i Nykarleby socken. Åttio barn dog under året.",
+      "people": [],
+      "places": [
+        "Vexala"
+      ]
+    },
+    {
+      "title": "Apoteket får nytt hus",
       "date": {
         "year": 1860,
         "month": 11,
-        "circa": false
+        "circa": false,
+        "text": "under November månad"
       },
-      "description": "I november 1860 flyttade apotekare Malmbergs apotek i Nykarleby, som sedan branden legat provisoriskt, till en ny rymlig lokal.",
+      "description": "Apoteket i Nykarleby flyttade från en tillfällig lokal till ett nytt och rymligare hus.",
       "people": [
         "N. Malmberg"
       ],
@@ -257,45 +403,85 @@
       ]
     },
     {
-      "title": "Mässling i staden",
+      "title": "Missväxt",
       "date": {
         "year": 1862,
-        "month": 3,
-        "circa": false
+        "circa": false,
+        "text": "1862"
       },
-      "description": "I början av mars 1862 bröt mässlingen ut i Nykarleby stad och angrep nästan alla barn och många vuxna.",
-      "people": [],
+      "description": "Frostnätter i juli och augusti förstörde nästan hela skörden kring Nykarleby.",
+      "people": [
+        "Forsius"
+      ],
       "places": []
     },
     {
-      "title": "Hälsobrunnen stängs",
+      "title": "Tyfus i Monå",
       "date": {
         "year": 1865,
-        "circa": false
+        "circa": false,
+        "text": "1865"
       },
-      "description": "Stadens hälsobrunn, som varit utarrenderad på 50 år, var 1865 tillsluten sedan arrendetiden gått ut.",
-      "people": [],
+      "description": "Omkring 116 personer i Monå blev sjuka i tyfus och 16 av dem dog.",
+      "people": [
+        "Forsius"
+      ],
       "places": [
-        "Nykarleby hälsobrunn"
+        "Monå"
       ]
     },
     {
-      "title": "Fattigkök under hungeråret",
+      "title": "Tyfus i Högbacka",
+      "date": {
+        "year": 1865,
+        "month": 10,
+        "circa": false,
+        "text": "I början af Oktober"
+      },
+      "description": "Omkring 25 personer blev sjuka i tyfus i Högbacka intill Nykarleby, och tre dog.",
+      "people": [
+        "Forsius"
+      ],
+      "places": [
+        "Högbacka"
+      ]
+    },
+    {
+      "title": "Hungersnöden",
+      "date": {
+        "year": 1867,
+        "circa": false,
+        "text": "1867"
+      },
+      "description": "Skörden slog fel i Nykarleby och byarna längs kusten, och i distriktet dog 424 personer i tyfus.",
+      "people": [
+        "Forsius"
+      ],
+      "places": []
+    },
+    {
+      "title": "Fattigkök för tiggarna",
       "date": {
         "year": 1868,
-        "circa": false
+        "circa": false,
+        "text": "år 1868"
       },
-      "description": "Under hungeråret 1868 inrättade stadsborna i Nykarleby ett fattigkök som dagligen delade ut mat åt 300 tiggare från landsbygden.",
+      "description": "Omkring 300 tiggare om dagen fick mat i ett fattigkök som stadsborna i Nykarleby hade ordnat.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Hungervintern 1868 vandrar dagligen hundratals utsvultna tiggare in i den lilla staden, medan stadsborna kokar mat i ett fattigkök och tyfusen sprider sig.",
-    "reason": "En stark katastrofskildring med tydlig miljö och gemensam kamp.",
-    "characters": [],
-    "places": []
+    "pitch": "Skörden har slagit fel och trehundra utsvultna människor vandrar in i den lilla staden varje dag. Borgarna kokar soppa. Doktorn far från by till by med medicin, medan febern följer tiggarna åt. När hösten kommer är de plötsligt borta, som genom ett trollslag.",
+    "reason": "En läkares blick på nödåret ger en stark och allvarlig ram med tydlig vändning.",
+    "characters": [
+      "Forsius"
+    ],
+    "places": [
+      "Nykarleby apotek",
+      "Högbacka"
+    ]
   },
   "pageType": "article",
   "relations": [
@@ -303,11 +489,16 @@
       "person": "N. Malmberg",
       "place": "Nykarleby apotek",
       "relation": "owned"
+    },
+    {
+      "person": "Svedberg",
+      "place": "Munsala",
+      "relation": "worked"
     }
   ],
   "images": [],
   "contentHash": "a38e3b58f56bbf855e70de5eb79d1e20d4c56f00849b3b420d23b36b4e2e94b3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

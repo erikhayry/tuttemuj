@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkby_kto34.html",
-  "title": "Nykarleby, av K. T. Oljemark 1934",
-  "summary": "K. T. Oljemark presenterar 1934 Nykarleby: sjöfartsstaden vid Åminne som blivit skolstad. Han lyfter fram Kuddnäs, kyrkan från 1708, Rummelbacken, seminarieträdgården och Döbelns stuga.",
+  "title": "Nykarleby av K. T. Oljemark",
+  "summary": "Nykarleby kallades Österbottens pärla när brunnsgäster kom till surbrunnen och dansade på brunnsbaler i början av 1800-talet. År 1934 var det i stället en skolstad. K. T. Oljemark tipsar om Kuddnäs, kyrkans takmålningar, Ebba Brahes ruddamm och de stora flyttblocken på Rummelbacken.",
   "topics": [
     "stadsbeskrivning",
     "sevärdheter",
-    "sjöfart",
-    "topelius",
-    "kyrka"
+    "surbrunn",
+    "skolstad"
   ],
   "people": [
     {
@@ -15,59 +14,86 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev texten 1934."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
+      "roles": [
+        "författare"
+      ],
+      "description": "Född på Kuddnäs."
     },
     {
       "name": "Gustav II Adolf",
       "alternateNames": [],
       "roles": [
         "kung"
-      ]
+      ],
+      "description": "Uppmanade bönder att bosätta sig vid Åminne."
     },
     {
-      "name": "Aleko Lillius",
+      "name": "Karl IX",
       "alternateNames": [],
+      "roles": [
+        "kung"
+      ],
+      "description": "Socknen fick namn efter kungen."
+    },
+    {
+      "name": "Aleko Lilius",
+      "alternateNames": [
+        "Aleko Lillius"
+      ],
       "roles": [
         "affärsman"
-      ]
-    },
-    {
-      "name": "Zachris Topelius",
-      "alternateNames": [],
-      "roles": [
-        "skald"
-      ]
+      ],
+      "description": "Köpte järnvägen 1916 och sålde den vidare."
     },
     {
       "name": "Ebba Brahe",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "grevinna"
+      ],
+      "description": "Sägs ha fött upp rudor åt sin man i en damm."
     },
     {
       "name": "Jacob de la Gardie",
       "alternateNames": [],
       "roles": [
         "greve"
-      ]
+      ],
+      "description": "Ebba Brahes man."
     },
     {
       "name": "Elias Brenner",
       "alternateNames": [],
       "roles": [
         "assessor"
-      ]
+      ],
+      "description": "Ritade kyrkan."
     },
     {
       "name": "Falander",
       "alternateNames": [],
       "roles": [
         "borgmästare"
-      ]
+      ],
+      "description": "Skaffade ritningen till kyrkan."
     },
     {
-      "name": "Döbeln",
-      "alternateNames": [],
-      "roles": []
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "Döbeln"
+      ],
+      "roles": [
+        "general"
+      ],
+      "description": "Ska ha legat sjuk i Döbelns stuga."
     }
   ],
   "places": [
@@ -75,12 +101,13 @@
       "name": "Åminne",
       "kind": "other",
       "alternateNames": [],
+      "description": "Här låg vinterhamnen, skeppsvarvet och beckbruket.",
       "uses": [
         {
-          "use": "vinterhamn"
+          "use": "hamn"
         },
         {
-          "use": "skeppsbyggeri"
+          "use": "skeppsvarv"
         },
         {
           "use": "beckbruk"
@@ -98,9 +125,8 @@
     {
       "name": "Kuddnäs",
       "kind": "building",
-      "alternateNames": [
-        "Kuddnäs gård"
-      ],
+      "alternateNames": [],
+      "description": "Topelius barndomshem, återställt i gammalt skick.",
       "uses": [
         {
           "use": "museum"
@@ -119,6 +145,7 @@
       "name": "Majniemi",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius sommarstuga på Alörn.",
       "uses": [
         {
           "use": "sommarstuga"
@@ -137,6 +164,7 @@
       "name": "Alörn",
       "kind": "island",
       "alternateNames": [],
+      "description": "Ön där Majniemi ligger.",
       "geo": {
         "lat": 63.5748625,
         "lng": 22.4329816,
@@ -150,6 +178,7 @@
       "name": "Jutas slagfält",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Utflyktsmål söder om staden.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -162,12 +191,19 @@
     {
       "name": "Ebba Brahes ruddamm",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Damm där Ebba Brahe sägs ha låtit föda upp rudor och karpar.",
+      "uses": [
+        {
+          "use": "fiskdamm"
+        }
+      ]
     },
     {
       "name": "Brunnsholmarna",
       "kind": "island",
       "alternateNames": [],
+      "description": "Ligger nära den gamla surbrunnen.",
       "geo": {
         "lat": 63.5181215,
         "lng": 22.5215525,
@@ -179,11 +215,12 @@
     },
     {
       "name": "Surbrunnen",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Hälsobrunn i början av 1800-talet, känd för sina baler.",
       "uses": [
         {
-          "use": "brunn"
+          "use": "hälsobrunn"
         }
       ]
     },
@@ -191,6 +228,7 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Träkyrka från 1708 med takmålningar.",
       "uses": [
         {
           "use": "kyrka",
@@ -208,9 +246,9 @@
     },
     {
       "name": "Rummelbacken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Naturparti i östra delen av staden med stora flyttblock.",
+      "description": "Backe med väldiga flyttblock från istiden.",
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -222,35 +260,97 @@
     },
     {
       "name": "Seminariets trädgård",
-      "kind": "landmark",
-      "alternateNames": []
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Frukt odlas här trots det nordliga läget.",
+      "uses": [
+        {
+          "use": "trädgård"
+        }
+      ]
     },
     {
       "name": "Döbelns stuga",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Det är osäkert om Döbeln låg sjuk här."
+    },
+    {
+      "name": "Nykarleby järnväg",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Smalspårig bana till Kovjoki, såld 1916.",
+      "uses": [
+        {
+          "use": "järnväg",
+          "endYear": 1916
+        }
+      ],
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "En av skolorna som präglade staden.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nykarleby får privilegier",
+      "title": "Socknen bildas",
+      "date": {
+        "year": 1607,
+        "circa": false,
+        "text": "år 1607"
+      },
+      "description": "Nykarleby socken bildades av delar av Pedersöre och Vörå.",
+      "people": [
+        "Karl IX"
+      ],
+      "places": []
+    },
+    {
+      "title": "Staden får privilegier",
       "date": {
         "year": 1620,
         "month": 9,
-        "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "den 1 september 1620"
       },
-      "description": "Enligt Oljemark fick Nykarleby sina stadsprivilegier den 1 september 1620, ett par timmar före Gamlakarleby.",
-      "people": [],
+      "description": "Nykarleby fick sina stadsprivilegier ett par timmar före Gamlakarleby.",
+      "people": [
+        "Gustav II Adolf"
+      ],
       "places": []
     },
     {
       "title": "Kyrkan byggs",
       "date": {
         "year": 1708,
-        "circa": false
+        "circa": false,
+        "text": "år 1708"
       },
-      "description": "Nykarleby träkyrka byggdes år 1708 efter en ritning av assessor Elias Brenner.",
+      "description": "Träkyrkan i Nykarleby byggdes efter en ritning av Elias Brenner.",
       "people": [
         "Elias Brenner",
         "Falander"
@@ -263,27 +363,40 @@
       "title": "Järnvägen säljs",
       "date": {
         "year": 1916,
-        "circa": false
+        "circa": false,
+        "text": "år 1916"
       },
-      "description": "År 1916 sålde Nykarleby sin smalspåriga järnväg till affärsmannen Aleko Lillius.",
+      "description": "Staden sålde sin smalspåriga järnväg till affärsmannen Aleko Lilius.",
       "people": [
-        "Aleko Lillius"
+        "Aleko Lilius"
       ],
-      "places": []
+      "places": [
+        "Nykarleby järnväg"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "born"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "c5d39e1358b80857f108578bc522583e2231af9ea6da7186231052d36de0c840",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

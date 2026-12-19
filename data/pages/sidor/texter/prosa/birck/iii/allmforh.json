@@ -1,33 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/allmforh.htm",
-  "title": "Utrikeshandeln 1856–1884: allmänna förhållanden och exporten",
-  "summary": "Efter Krimkriget var Nykarleby en ganska blomstrande sjöfarts- och handelsstad, men nödår, kriser och nya handelsvägar försämrade läget. Erik Birck går igenom exporten av tjära, beck, trävaror, smör och många andra varor.",
+  "title": "Allmänna förhållanden, exporten",
+  "summary": "Tjäran gjorde Nykarleby till en blomstrande handelsstad, och rekordåret 1863 gick 16 417 tunnor ut i världen. Sedan vände det: branden, hungeråren och järnvägen som drogs förbi staden tog handeln. År 1922 stängdes till slut stadens tullkammare.",
   "topics": [
-    "utrikeshandel",
     "export",
     "tjära",
     "sjöfart",
+    "handel",
     "nödåren"
   ],
-  "people": [
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    }
-  ],
+  "people": [],
   "places": [
     {
-      "name": "Bonäs",
-      "kind": "other",
+      "name": "Nykarleby tullkammare",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Fanns från 1763 till 1922.",
       "uses": [
         {
-          "use": "hamn"
+          "use": "tullkammare",
+          "startYear": 1763,
+          "endYear": 1922
         }
-      ],
+      ]
+    },
+    {
+      "name": "Bonäs",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Utskeppningsplats för tjära och bräder.",
       "geo": {
         "lat": 63.42140101603979,
         "lng": 22.262697788821946,
@@ -39,13 +40,9 @@
     },
     {
       "name": "Munkgrundet",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "hamn"
-        }
-      ],
+      "description": "Utskeppningsplats för tjära.",
       "geo": {
         "lat": 63.4945965,
         "lng": 22.4341026,
@@ -57,46 +54,23 @@
     },
     {
       "name": "Sandö",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "hamn"
-        }
-      ]
+      "description": "Utskeppningsplats för tjära."
     },
     {
       "name": "Roparnäs udde",
       "kind": "other",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "hamn"
-        }
-      ]
-    },
-    {
-      "name": "Oravais",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
+      "alternateNames": [
+        "Roparsand"
+      ],
+      "description": "Utskeppningsplats som lades ner omkring 1888."
     },
     {
       "name": "Haraldsfors såg",
-      "kind": "other",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Plankor härifrån exporterades över hamnarna vid kusten.",
       "uses": [
         {
           "use": "såg"
@@ -105,8 +79,9 @@
     },
     {
       "name": "Keppo såg",
-      "kind": "other",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Plankor härifrån exporterades över hamnarna vid kusten.",
       "uses": [
         {
           "use": "såg"
@@ -116,12 +91,36 @@
   ],
   "events": [
     {
-      "title": "Tjärexporten når sin topp",
+      "title": "Rekordår för tjäran",
       "date": {
         "year": 1863,
-        "circa": false
+        "circa": false,
+        "text": "1863"
       },
-      "description": "Exporten av tjära från Nykarleby nådde sin toppunkt 1863 med över 16 000 tunnor.",
+      "description": "Nykarleby exporterade 16 417 tunnor tjära, mer än något annat år.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Hungeråren",
+      "date": {
+        "year": 1867,
+        "endYear": 1868,
+        "circa": false,
+        "text": "1867—1868"
+      },
+      "description": "Missväxt och hunger drabbade landet, och flera handelsmän i Nykarleby gick i konkurs.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Lasterna till Europa",
+      "date": {
+        "year": 1865,
+        "circa": false,
+        "text": "År 1865"
+      },
+      "description": "Fartyg med tjära från Nykarleby gick till bland annat Dunkerque, Hull, Köpenhamn, Lübeck, Plymouth och Riga.",
       "people": [],
       "places": []
     },
@@ -129,11 +128,14 @@
       "title": "Tullkammaren dras in",
       "date": {
         "year": 1922,
-        "circa": false
+        "circa": false,
+        "text": "År 1922"
       },
-      "description": "Nykarlebys tullkammare, som funnits sedan 1763, drogs in 1922.",
+      "description": "Tullkammaren i Nykarleby stängdes efter nästan 160 år.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby tullkammare"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -142,6 +144,6 @@
   "images": [],
   "contentHash": "f62a17425c154cbd605ce7935ffbd7fac046196255a6735ee90707e9ae1fba62",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

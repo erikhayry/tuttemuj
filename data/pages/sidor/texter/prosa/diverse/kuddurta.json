@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kuddurta.htm",
-  "title": "Kuddnäs och den försvunna urtavlan, av Ture Granqvist",
-  "summary": "Ture Granqvist upptäckte 1970 på ett gammalt foto en urtavla på Kuddnäs och spårade den till rådhuset som brann 1858. Artikeln berättar också hur Topelius barndomshem räddades från rivning och blev museum 1934.",
+  "title": "Kuddnäs och den försvunna urtavlan",
+  "summary": "Vart tog urtavlan från Nykarlebys rådhus vägen efter branden 1858? Ture Granqvist granskade ett gammalt foto av Kuddnäs med förstoringsglas och upptäckte en urtavla på fasaden. Han ringde museet, och mycket riktigt: på vinden hängde en illa medfaren rund plåt.",
   "topics": [
+    "Kuddnäs",
+    "rådhusuret",
+    "stadsbranden",
     "Topelius",
-    "museum",
-    "stadsbranden 1858",
-    "rådhusuret"
+    "restaurering"
   ],
   "people": [
     {
@@ -14,41 +15,57 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Löste gåtan med urtavlan 1970."
     },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
-        "Z. Topelius"
+        "Zackris Topelius"
       ],
       "birthYear": 1818,
       "roles": [
         "skald"
-      ]
+      ],
+      "description": "Född på Kuddnäs."
     },
     {
       "name": "Fritz Olson",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "landsfiskal"
+      ],
+      "description": "Byggde om Kuddnäs och satte troligen upp urtavlan på fasaden."
     },
     {
       "name": "Sigmund Schalin",
       "alternateNames": [],
       "roles": [
         "ingenjör"
-      ]
-    },
-    {
-      "name": "Catharina Sofie Calamnius",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Systerson till skalden, ledde restaureringen av Kuddnäs."
     },
     {
       "name": "Svea Nilsson",
       "alternateNames": [],
       "roles": [
         "vaktmästare"
-      ]
+      ],
+      "description": "Svarade i telefon på Kuddnäs 1970."
+    },
+    {
+      "name": "Z. Topelius den äldre",
+      "alternateNames": [],
+      "roles": [
+        "provinsialläkare"
+      ],
+      "description": "Skaldens far."
+    },
+    {
+      "name": "Catharina Sofie Calamnius",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skaldens mor."
     },
     {
       "name": "V. K. Wichmann",
@@ -57,17 +74,18 @@
       ],
       "roles": [
         "direktor"
-      ]
+      ],
+      "description": "Kallade Nykarleby idyllernas drottning."
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [
-        "Topeliusmuseet",
-        "Kuddnäs museum"
+        "Topeliusmuseet"
       ],
+      "description": "Topelius barndomshem, kommunalhem från 1899 och museum från 1934.",
       "uses": [
         {
           "use": "kommunalhem",
@@ -88,9 +106,16 @@
       }
     },
     {
-      "name": "Rådhuset",
+      "name": "Nykarleby rådhus",
       "kind": "building",
       "alternateNames": [],
+      "description": "Brann 1858, men urtavlan av järnplåt klarade sig.",
+      "uses": [
+        {
+          "use": "rådhus",
+          "endYear": 1858
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -102,26 +127,15 @@
     },
     {
       "name": "Källarbacken",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Majniemi",
-      "kind": "building",
+      "kind": "other",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5733301,
-        "lng": 22.4538428,
-        "match": "name",
-        "gazetteerName": "majniemi",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Julstjärnan över husen här ger stämning vid jul."
     },
     {
       "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här sades resterna av det brända urverket finnas.",
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -130,29 +144,17 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Nykarleby får stadsrättigheter",
+      "title": "Staden får stadsrättigheter",
       "date": {
         "year": 1620,
-        "circa": false
+        "circa": false,
+        "text": "1620"
       },
-      "description": "Nykarleby fick sina stadsrättigheter av kung Gustav II Adolf år 1620.",
+      "description": "Gustav II Adolf gav Nykarleby stadsrättigheter.",
       "people": [],
       "places": []
     },
@@ -162,9 +164,10 @@
         "year": 1818,
         "month": 1,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 januari 1818"
       },
-      "description": "Zacharias Topelius föddes på Kuddnäs den 14 januari 1818.",
+      "description": "Zacharias Topelius föddes på Kuddnäs klockan tre på eftermiddagen.",
       "people": [
         "Zacharias Topelius"
       ],
@@ -173,42 +176,58 @@
       ]
     },
     {
-      "title": "Stadsbranden förstör rådhuset",
+      "title": "Rådhuset brinner",
       "date": {
         "year": 1858,
         "month": 6,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 juni 1858"
       },
-      "description": "Den 13 juni 1858 brann Nykarleby rådhus och stadsuret i en förödande brand.",
+      "description": "Nykarlebys rådhus och stadsuret brann, men urtavlan av järnplåt blev kvar.",
       "people": [],
       "places": [
-        "Rådhuset"
+        "Nykarleby rådhus"
       ]
     },
     {
-      "title": "Stiftelsen för barndomshemmet grundas",
+      "title": "Kuddnäs blir kommunalhem",
       "date": {
-        "year": 1931,
-        "month": 1,
-        "day": 14,
-        "circa": false
+        "year": 1899,
+        "circa": false,
+        "text": "1899"
       },
-      "description": "Den 14 januari 1931 grundades i Helsingfors Stiftelsen Z. Topelius barndomshem för att rädda Kuddnäs.",
+      "description": "Landskommunen tog över Kuddnäs och använde huset som hem för socknens fattiga.",
       "people": [],
       "places": [
         "Kuddnäs"
       ]
     },
     {
-      "title": "Kuddnäs museum invigs",
+      "title": "Stiftelse räddar Kuddnäs",
+      "date": {
+        "year": 1931,
+        "month": 1,
+        "day": 14,
+        "circa": false,
+        "text": "den 14 jan. 1931"
+      },
+      "description": "En stiftelse bildades i Helsingfors för att köpa och bevara Topelius barndomshem.",
+      "people": [],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Museet invigs",
       "date": {
         "year": 1934,
         "month": 6,
         "day": 25,
-        "circa": false
+        "circa": false,
+        "text": "den 25 juni 1934"
       },
-      "description": "Det restaurerade Kuddnäs invigdes som Topeliusmuseum den 25 juni 1934.",
+      "description": "Kuddnäs invigdes som Topeliusmuseum efter en grundlig renovering.",
       "people": [
         "Sigmund Schalin"
       ],
@@ -217,14 +236,15 @@
       ]
     },
     {
-      "title": "Skaldens sista vårdträd faller",
+      "title": "Vårdträdet faller",
       "date": {
         "year": 1970,
         "month": 8,
         "day": 23,
-        "circa": false
+        "circa": false,
+        "text": "den 23 aug 1970"
       },
-      "description": "En torr lönn som Topelius planterat på Kuddnäs låg fälld den 23 augusti 1970, då staden firade 350 år.",
+      "description": "Den sista lönnen som Topelius planterat på Kuddnäs låg fälld samma dag som staden firade 350 år.",
       "people": [
         "Zacharias Topelius"
       ],
@@ -235,8 +255,8 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Med förstoringsglas hittar skribenten en okänd urtavla på ett gammalt foto av Kuddnäs, ringer museets vaktmästare och spårar den till en illa medfaren plåt på vinden – stadsuret som överlevde branden 1858.",
-    "reason": "En liten detektivhistoria med ledtråd, telefonsamtal och upplösning.",
+    "pitch": "Med förstoringsglas upptäcker Ture en urtavla på ett gammalt foto av Kuddnäs. Kan den vara från rådhuset som brann 1858? Han ringer vaktmästaren, som först inget vet men sedan minns en rund plåt på vinden.",
+    "reason": "En liten deckargåta med ledtrådar, telefonsamtal och en tydlig upplösning.",
     "characters": [
       "Ture Granqvist",
       "Svea Nilsson",
@@ -244,10 +264,10 @@
     ],
     "places": [
       "Kuddnäs",
-      "Rådhuset"
+      "Nykarleby rådhus"
     ]
   },
-  "pageType": "story",
+  "pageType": "article",
   "relations": [
     {
       "person": "Zacharias Topelius",
@@ -260,6 +280,11 @@
       "person": "Fritz Olson",
       "place": "Kuddnäs",
       "relation": "owned"
+    },
+    {
+      "person": "Z. Topelius den äldre",
+      "place": "Kuddnäs",
+      "relation": "lived"
     },
     {
       "person": "Catharina Sofie Calamnius",
@@ -282,6 +307,6 @@
   ],
   "contentHash": "f05f29868bd754086dd1d161ec07c2a334c5014b4b13eae267b324af7ec354d4",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

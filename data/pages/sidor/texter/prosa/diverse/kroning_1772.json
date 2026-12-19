@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kroning_1772.html",
   "title": "Kröningsfesten i Nykarleby 1772",
-  "summary": "Kungakröningen 1772 firades i Nykarleby med borgarnas kavalleri och infanteri på torget, kanonsalvor, tal på rådstugan, skålar och dans. En dam bjöd samma dag stadens fattiga på förplägnad.",
+  "summary": "Kanoner, parad på torget och dans i rådstugan: så firade Nykarleby att Gustav III hade krönts 1772. Stadens kavalleri och infanteri marscherade upp klockan 12 med flygande fanor. En kvinna i staden bjöd samma dag de fattiga på mat.",
   "topics": [
-    "kunglig kröning",
+    "kungligt",
     "fest",
-    "1700-talet",
-    "borgerskap"
+    "borgargarde",
+    "1700-talet"
   ],
   "people": [
     {
@@ -15,22 +15,27 @@
       "roles": [
         "rådman",
         "ryttmästare"
-      ]
+      ],
+      "description": "Ledde stadens kavalleri."
     },
     {
       "name": "Joseph Calamnius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Joseph Calamnii"
+      ],
       "roles": [
         "rådman",
         "kapten"
-      ]
+      ],
+      "description": "Ledde stadens infanteri."
     },
     {
       "name": "Rydbom",
       "alternateNames": [],
       "roles": [
-        "koffardikapten"
-      ]
+        "kofferdikapten"
+      ],
+      "description": "Hans kanoner sköt salut på torget."
     },
     {
       "name": "Forshäll",
@@ -38,21 +43,29 @@
       "roles": [
         "kyrkoherde",
         "magister"
-      ]
+      ],
+      "description": "Höll tal i rådstugan."
     },
     {
       "name": "Gustav III",
       "alternateNames": [],
       "roles": [
         "kung"
-      ]
+      ],
+      "description": "Kröntes i Stockholm den 29 maj 1772."
     }
   ],
   "places": [
     {
       "name": "Torget",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Här stod kanonerna och de paraderande trupperna.",
+      "uses": [
+        {
+          "use": "torg"
+        }
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -67,6 +80,12 @@
       "kind": "building",
       "alternateNames": [
         "Rådstufvan"
+      ],
+      "description": "Här hölls tal, skålar och dans.",
+      "uses": [
+        {
+          "use": "rådstuga"
+        }
       ],
       "geo": {
         "lat": 63.5220214,
@@ -85,21 +104,23 @@
         "year": 1772,
         "month": 5,
         "day": 29,
-        "circa": false
+        "circa": false,
+        "text": "29 maj 1772"
       },
-      "description": "Gustav III och hans gemål kröntes i Stockholm den 29 maj 1772.",
+      "description": "Gustav III och drottningen kröntes i Stockholm, vilket firades ute i landet.",
       "people": [
         "Gustav III"
       ],
       "places": []
     },
     {
-      "title": "Kröningsfest i Nykarleby",
+      "title": "Nykarleby firar kröningen",
       "date": {
         "year": 1772,
-        "circa": false
+        "circa": false,
+        "text": "1772"
       },
-      "description": "Nykarleby firade 1772 kungakröningen med parad och salvor på torget, tal av kyrkoherde Forshäll på rådstugan, skålar och dans.",
+      "description": "Stadens kavalleri och infanteri paraderade på torget i Nykarleby, kanoner sköt salut och sällskapet dansade i rådstugan.",
       "people": [
         "Julin",
         "Joseph Calamnius",
@@ -112,25 +133,12 @@
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Klockan tolv marscherar Nykarlebys borgare till torget med flygande fanor, levererar leverop och kanonsalvor och avslutar dagen med skålar och dans på rådstugan.",
-    "reason": "Ett färgstarkt 1700-talsfirande med parad, dån och dans.",
-    "characters": [
-      "Julin",
-      "Joseph Calamnius",
-      "Forshäll"
-    ],
-    "places": [
-      "Torget",
-      "Rådstugan"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "d3de1f6fe333ceb2a2d96235bcc3c4f09eeec9ae6000f9188a264daa3e7ca0ed",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

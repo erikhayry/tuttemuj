@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/divlb/kyrkan.htm",
   "title": "Min barndomskyrka, min ungdoms tempelgård",
-  "summary": "J. L. Birck mindes 1958, vid Nykarleby kyrkas 250-årsfest, julottorna i barndomens kyrka, skriftskolan i sockenstugan och nattvarden midsommaren 1902. Kyrkan vid älven blev för honom en bild av hela barndomen.",
+  "summary": "J. L. Birck minns julottan i Nykarleby kyrka, då andedräkten blev dimma kring ljusen i den kalla kyrkan. Han berättar om pojkarna som kommenterade takets änglar högt under gudstjänsten, och om konfirmationen vid midsommar 1902, då kyrkan doftade av björklöv.",
   "topics": [
-    "kyrkan",
-    "julotta",
+    "kyrka",
+    "jul",
     "konfirmation",
-    "barndomsminnen"
+    "barndomsminnen",
+    "musik"
   ],
   "people": [
     {
@@ -14,37 +15,48 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Höll hälsningen vid kyrkans 250-årsfest 1958."
     },
     {
       "name": "Gästrin",
       "alternateNames": [],
       "roles": [
         "organist"
-      ]
+      ],
+      "description": "Vithårig organist i Bircks barndom."
     },
     {
       "name": "Nessler",
       "alternateNames": [],
       "roles": [
         "kantor"
-      ]
+      ],
+      "description": "Ledde psalmsången med sin starka röst."
     },
     {
       "name": "Karl Viktor Petrell",
       "alternateNames": [],
       "roles": [
-        "herde",
-        "skriftskollärare"
-      ]
+        "präst"
+      ],
+      "description": "Lärare i skriftskolan."
     },
     {
       "name": "Werner Bengs",
       "alternateNames": [],
       "roles": [
-        "präst",
-        "skriftskollärare"
-      ]
+        "präst"
+      ],
+      "description": "Lärare i skriftskolan, predikade midsommardagen 1902."
+    },
+    {
+      "name": "Helge Henriksnäs",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Målade sockenstugan; tavlan finns vid Nykarleby museum."
     }
   ],
   "places": [
@@ -52,6 +64,7 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Kyrkan vid älven med målningar i taket och en tupp på tornet.",
       "uses": [
         {
           "use": "kyrka"
@@ -67,9 +80,10 @@
       }
     },
     {
-      "name": "sockenstugan",
+      "name": "Sockenstugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här hölls skriftskolan på enkla bänkar mellan nakna stockväggar.",
       "uses": [
         {
           "use": "skriftskola"
@@ -88,6 +102,7 @@
       "name": "Ragnörsforsen",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Forsen hörs från gravgården på älvstranden.",
       "geo": {
         "lat": 63.5358546,
         "lng": 22.5325748,
@@ -95,6 +110,33 @@
         "gazetteerName": "ragnörsforsen",
         "gazetteerKind": "waterbody",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby gravgård",
+      "kind": "landmark",
+      "alternateNames": [
+        "gravgården på älvstranden"
+      ],
+      "uses": [
+        {
+          "use": "begravningsplats"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
       }
     },
     {
@@ -113,30 +155,31 @@
   ],
   "events": [
     {
-      "title": "Midsommardagens nattvard",
+      "title": "Konfirmation vid midsommar",
       "date": {
         "year": 1902,
         "circa": false,
         "text": "Midsommardagen 1902"
       },
-      "description": "Den unge J. L. Birck fick en stark andlig upplevelse vid altarrunden i Nykarleby kyrka på midsommardagen.",
+      "description": "Werner Bengs predikade i Nykarleby kyrka när J. L. Birck gick till sin första nattvard.",
       "people": [
-        "J. L. Birck",
-        "Werner Bengs"
+        "Werner Bengs",
+        "J. L. Birck"
       ],
       "places": [
         "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Kyrkans 250-årsminne",
+      "title": "Kyrkan fyller 250 år",
       "date": {
         "year": 1958,
         "month": 11,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "den 30 nov. 1958"
       },
-      "description": "Nykarleby församling firade kyrkans 250-årsminne med en församlingsfest där J. L. Birck framförde en hälsning.",
+      "description": "Nykarleby kyrkas 250-årsminne firades med en församlingsfest.",
       "people": [
         "J. L. Birck"
       ],
@@ -146,9 +189,9 @@
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Tre femåringar smyger in i Nykarleby kyrka en sommarsöndag och kommenterar högljutt allt de ser, tills kyrkvärdens blick får dem att stelna. Julottans klockor, lanternor och dimmande ljus väntar några månader bort.",
-    "reason": "En rolig barndomsscen och stämningsfulla julbilder går utmärkt att teckna.",
+    "potential": "medium",
+    "pitch": "Fem år gamla smyger några pojkar in i kyrkan på egen hand och kommenterar änglarna i taket så att hela församlingen hör. Plötsligt märker de att alla ser på dem. På julottan senare kisar en av dem mot ljusen tills glorian lyser i regnbågens alla färger.",
+    "reason": "Barnets blick på ett stort rum, med både humor och ljusmagi.",
     "characters": [
       "J. L. Birck"
     ],
@@ -157,23 +200,35 @@
     ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Gästrin",
+      "place": "Nykarleby kyrka",
+      "relation": "worked"
+    },
+    {
+      "person": "Nessler",
+      "place": "Nykarleby kyrka",
+      "relation": "worked"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Nykarleby kyrka"
+        "Nykarleby kyrka",
+        "Juthasvägen"
       ]
     },
     {
       "image": 2,
       "places": [
-        "sockenstugan"
+        "Sockenstugan"
       ]
     }
   ],
   "contentHash": "973a2b680be6507a157479e01ad668414ce7d2dba6d9707c53b54122c3d87cda",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

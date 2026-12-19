@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/teatern.htm",
   "title": "Teatern",
-  "summary": "Rådman Matts Lithéns stora ria på Remahlsbacken, utanför södra stadstullen, gjordes en tid om till teater. Resande sällskap spelade där, och på 1830- och 1840-talen uppträdde också stadens tjänstejungfrur med egen teaterförening.",
+  "summary": "I en ria på Remahlsbacken utanför södra tullen spelade resande sällskap teater i ljuset av oljelampor. Även stadens tjänsteflickor hade en egen teaterförening på 1830- och 40-talen. Backen har namn efter prosten Remahl, som enligt sägnen antingen jagade ett spöke eller själv var spöket.",
   "topics": [
     "teater",
     "nöjen",
-    "Remahlsbacken",
-    "spöken"
+    "spökhistorier",
+    "ortnamn"
   ],
   "people": [
     {
@@ -14,28 +14,30 @@
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Ägde rian som blev teater."
     },
     {
       "name": "Westerlund",
       "alternateNames": [],
       "roles": [
         "teaterdirektör"
-      ]
+      ],
+      "description": "Hans trupp spelade i staden på 1840-talet."
+    },
+    {
+      "name": "Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "änkefru"
+      ],
+      "description": "Hyste Westerlunds trupp."
     },
     {
       "name": "Sofie Topelius",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Zachris Topelius",
-      "alternateNames": [
-        "Z. Topelius"
-      ],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Har berättat om tjänsteflickornas teater."
     },
     {
       "name": "Johan Remahl",
@@ -43,78 +45,75 @@
       "deathYear": 1768,
       "roles": [
         "prost",
+        "pastor",
         "pedagog"
-      ]
+      ],
+      "description": "Pastor i Nykarleby från 1762, som backen är uppkallad efter."
     },
     {
       "name": "Michael Jesenhaus",
       "alternateNames": [],
       "roles": [
         "prost"
-      ]
+      ],
+      "description": "Remahls företrädare, som ska ha gått igen."
     },
     {
-      "name": "Zacharias Schalin",
+      "name": "Zacharias Topelius",
       "alternateNames": [
-        "Z. Schalin"
+        "Z. Topelius"
       ],
       "roles": [
-        "skribent"
-      ]
+        "författare"
+      ],
+      "description": "Berättade spökhistorien och talade till barnen 1887."
     },
     {
-      "name": "Erik Birck",
+      "name": "Paavo Hauta-aho",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
+        "folkdansare"
+      ],
+      "description": "Står i mitten av bilden med sin syster Elvi."
+    },
+    {
+      "name": "Elvi Hauta-aho",
+      "alternateNames": [],
+      "roles": [
+        "folkdansare"
+      ],
+      "description": "Står i mitten av bilden med sin bror Paavo."
     }
   ],
   "places": [
     {
       "name": "Remahlsbacken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
-      "address": "utanför södra stadstullen"
+      "address": "utanför södra stadstullen",
+      "description": "Backe där teatern låg och där en förskansning ska ha funnits 1808–09.",
+      "nameOrigin": "Backen är uppkallad efter prosten Johan Remahl, som dog 1768."
     },
     {
-      "name": "Teaterrian",
+      "name": "Teatern på Remahlsbacken",
       "kind": "building",
       "alternateNames": [],
-      "address": "på Remahlsbacken",
+      "address": "Remahlsbacken",
+      "description": "Rådman Lithéns ria med scen, ridå och bänkar i trappsteg.",
       "uses": [
-        {
-          "use": "ria"
-        },
         {
           "use": "teater"
+        },
+        {
+          "use": "ria"
         }
       ]
-    },
-    {
-      "name": "Karleborg",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Arbetarföreningens föreningshus med teaterscen.",
-      "uses": [
-        {
-          "use": "föreningshus"
-        }
-      ],
-      "geo": {
-        "lat": 63.52419927115089,
-        "lng": 22.536381564668112,
-        "match": "name",
-        "gazetteerName": "karleborg",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     },
     {
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
-      "description": "I gula salen övades sällskapsspektakel.",
+      "description": "Här övade de bildade familjerna sina pjäser i gula salen.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -128,31 +127,69 @@
       "name": "Bro-Petters stuga",
       "kind": "building",
       "alternateNames": [],
-      "address": "på berget vid skogsbrynet"
+      "address": "på berget vid skogsbrynet",
+      "description": "Liten, låg och gammal stuga nära teatern."
+    },
+    {
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Arbetarföreningens hus, där man senare inredde en teaterscen.",
+      "uses": [
+        {
+          "use": "föreningshus"
+        },
+        {
+          "use": "teater"
+        }
+      ],
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Barnfesten med Topelius",
+      "title": "Barnfest med Topelius",
       "date": {
         "year": 1887,
         "month": 8,
         "day": 8,
-        "circa": false
+        "circa": false,
+        "text": "den 8 augusti 1887"
       },
-      "description": "Z. Topelius talade till barnen vid en barnfest på en äng som hörde till prästgårdens mark nära Remahlsbacken.",
+      "description": "Zacharias Topelius talade till barnen på en fest på ängen vid Remahlsbacken i Nykarleby.",
       "people": [
-        "Zachris Topelius"
+        "Zacharias Topelius"
       ],
       "places": [
         "Remahlsbacken"
+      ]
+    },
+    {
+      "title": "Tjänsteflickorna spelar teater",
+      "date": {
+        "year": 1830,
+        "endYear": 1849,
+        "circa": false,
+        "text": "på 1830—40-talet"
+      },
+      "description": "Nykarlebys tjänsteflickor hade en egen teaterförening som spelade mot inträde på Remahlsbacken.",
+      "people": [],
+      "places": [
+        "Teatern på Remahlsbacken"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En präst i full skrud går med sin bok mot en gengångare, som sägs vara hans egen företrädare, och driver honom ända till grinden med ropet ”Vik hädan!”. Eller var det prästen själv som gick igen?",
-    "reason": "En kort spökhistoria med stark bild och en tvetydig slutpoäng.",
+    "pitch": "Prosten går genom natten i kappa och krage med boken i handen och ropar ”vik hädan” till en gengångare. Det är hans egen företrädare som inte vill lämna backen, om det nu inte är prosten själv som spökar.",
+    "reason": "Ett spöke, en präst och en tvist om vem som egentligen är död.",
     "characters": [
       "Johan Remahl",
       "Michael Jesenhaus"
@@ -165,13 +202,13 @@
   "relations": [
     {
       "person": "Matts Lithén",
-      "place": "Teaterrian",
+      "place": "Teatern på Remahlsbacken",
       "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "04b4b776934fe5bd3619b2f758342c4b4a5ff8f1fdfbdfe2745253f34e93ac7e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:48:28.910Z"
 }

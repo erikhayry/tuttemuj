@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/nsp/00nspfo.htm",
-  "title": "Förord till Ett bidrag till Nykarleby stads personhistoria. Borgare och borgarsläkter 1721-1857 av Woldemar Backman",
-  "summary": "I förordet förklarar Woldemar Backman att boken samlar uppgifter om många gamla Nykarlebysläkter, särskilt hantverkare, så att en bred allmänhet kan läsa om stadens personhistoria.",
+  "title": "Förord och inledning: Borgare och borgarsläkter i Nykarleby 1721–1857",
+  "summary": "Natten mellan den 12 och 13 januari 1858 brann den tätt byggda staden ner; öster om älven klarade sig bara kyrkan och några få gårdar. Woldemar Backman berättar i inledningen till sin bok från 1938 vilka hus som stod kvar, och varför stadens invånare till stor del var nya efter stora ofreden.",
   "topics": [
-    "förord",
     "borgare",
-    "släktforskning"
+    "personhistoria",
+    "branden 1858",
+    "stora ofreden",
+    "stadsplan"
   ],
   "people": [
     {
@@ -14,30 +16,335 @@
       "roles": [
         "författare"
       ]
+    },
+    {
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "v. Döbeln"
+      ],
+      "roles": [],
+      "description": "Ska enligt en tradition ha legat sjuk i en gård söder om kyrkan före slaget vid Jutas; uppgiften ifrågasätts på sidan."
+    },
+    {
+      "name": "Johan Christian Gadd",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Matts Lillhonga",
+      "alternateNames": [],
+      "roles": [
+        "byggmästare"
+      ],
+      "description": "Från Gamlakarleby; byggde stadens stenkvarn 1759."
+    },
+    {
+      "name": "Wislander",
+      "alternateNames": [
+        "Wistlander"
+      ],
+      "roles": [
+        "lantmätare"
+      ]
+    },
+    {
+      "name": "J. Knutson",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [],
+      "name": "Stadens kvarn",
+      "kind": "building",
+      "alternateNames": [
+        "Stenkvarnen"
+      ],
+      "description": "Stadens kvarn av sten, uppförd 1759.",
+      "uses": [
+        {
+          "use": "kvarn",
+          "startYear": 1759
+        }
+      ],
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.5209475,
+        "lng": 22.5250358,
         "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Här låg ett litet värdshus som revs 1918.",
+      "uses": [
+        {
+          "use": "värdshus",
+          "endYear": 1918
+        }
+      ],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nystaden",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Stadsdelen väster om älven, som klarade sig i branden 1858.",
+      "geo": {
+        "lat": 63.5223479,
+        "lng": 22.5198902,
+        "match": "name",
+        "gazetteerName": "nystaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "description": "Räddades i branden 1858.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "von Döbelns gård",
+      "kind": "building",
+      "alternateNames": [
+        "v. Döbelns gård"
+      ],
+      "description": "Gård strax söder om kyrkan som stod kvar efter branden 1858. Bostad för den lilla tullen för varor söderifrån.",
+      "uses": [
+        {
+          "use": "tull"
+        }
+      ],
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gamla pedagogibyggnaden",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uppförd 1729; senare lägre elementarskola och rektorsbostad. När boken skrevs fanns sparbanken och telefoncentralen här.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1729
+        },
+        {
+          "use": "rektorsbostad"
+        },
+        {
+          "use": "sparbank"
+        },
+        {
+          "use": "telefoncentral"
+        }
+      ]
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uppfört för den utvidgade elementarskolan 1856, enligt Birck 1852; senare rådhus.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "rådhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Heikellska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Längst i söder; tomten hörde till staden först från 1828 och var bebyggd åtminstone 1782.",
+      "geo": {
+        "lat": 63.52168176762176,
+        "lng": 22.525897480773796,
+        "match": "name",
+        "gazetteerName": "heikelska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra tullhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hus från 1780-talet för den lilla tullen för varor norrifrån, en tid också bostad för tullförvaltaren.",
+      "uses": [
+        {
+          "use": "tull"
+        }
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Stadskvarnen byggs",
+      "date": {
+        "year": 1759,
+        "circa": false
+      },
+      "description": "Byggmästaren Matts Lillhonga från Gamlakarleby uppförde Nykarleby stads kvarn av sten 1759.",
+      "people": [
+        "Matts Lillhonga"
+      ],
+      "places": [
+        "Stadens kvarn"
+      ]
+    },
+    {
+      "title": "Invånarna flyr efter slaget vid Napue",
+      "date": {
+        "year": 1714,
+        "circa": false
+      },
+      "description": "Efter nederlaget vid Napue 1714 flydde större delen av Nykarlebys befolkning.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Freden i Nystad",
+      "date": {
+        "year": 1721,
+        "circa": false
+      },
+      "description": "Freden i Nystad 1721 avslutade stora ofreden, och folk började återvända till det härjade Nykarleby samtidigt som många nya flyttade in.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Pedagogibyggnaden uppförs",
+      "date": {
+        "year": 1729,
+        "circa": false
+      },
+      "description": "Pedagogins byggnad i Nykarleby uppfördes 1729.",
+      "people": [],
+      "places": [
+        "Gamla pedagogibyggnaden"
+      ]
+    },
+    {
+      "title": "Nykarleby brand",
+      "date": {
+        "year": 1858,
+        "month": 1,
+        "day": 13,
+        "circa": false,
+        "text": "natten mellan 12 och 13 januari 1858"
+      },
+      "description": "Natten mellan den 12 och 13 januari 1858 ödelade en eldsvåda på några timmar nästan hela Nykarleby öster om älven; kyrkan och några få gårdar räddades.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka",
+        "Nystaden"
+      ]
+    },
+    {
+      "title": "Värdshuset på Brunnsholmarna rivs",
+      "date": {
+        "year": 1918,
+        "circa": false,
+        "text": "år 1918 slopade"
+      },
+      "description": "Det lilla värdshuset på Brunnsholmarna i Nykarleby togs bort 1918.",
+      "people": [],
+      "places": [
+        "Brunnsholmarna"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
-  "images": [],
+  "relations": [
+    {
+      "person": "Matts Lillhonga",
+      "place": "Stadens kvarn",
+      "relation": "built",
+      "startYear": 1759,
+      "endYear": 1759
+    },
+    {
+      "person": "Johan Christian Gadd",
+      "place": "Heikellska gården",
+      "relation": "owned",
+      "startYear": 1782,
+      "endYear": 1782
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Stadens kvarn",
+        "Brunnsholmarna",
+        "Storbron"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1841
+    }
+  ],
   "contentHash": "202f78edf8c0c7c93b030a95229acbbfe48ecb9dd1a371c6fd82e71cac8898b8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:37:16.141Z"
 }

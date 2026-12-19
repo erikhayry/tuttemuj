@@ -1,40 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kuddnas_du_gamla.html",
-  "title": "”Kuddnäs du gamla på minnen rik” i Kotka Nyheter 1933",
-  "summary": "År 1933 tjänade Topelius hem Kuddnäs som tillflykt för gamla och fattiga och ville räddas av regeringen. Artikeln beskriver skaldens vindsrum och de ofta lustiga hälsningar som besökare skrivit i gästböckerna.",
+  "title": "Kuddnäs du gamla på minnen rik",
+  "summary": "Våren 1933 var Kuddnäs ännu fattighem och hotades av förfall. En skribent från Kotka bläddrade i gästböckerna i Topelius gamla vindsrum och roades av besökarnas högstämda hälsningar. Slutsatsen blev ändå allvarlig: huset måste räddas.",
   "topics": [
+    "Kuddnäs",
     "Topelius",
-    "kulturminne",
     "gästböcker",
-    "1930-talet"
+    "fattiggård"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
-        "farbror Zachris"
+        "Zachris Topelius"
       ],
       "roles": [
         "skald"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Växte upp på Kuddnäs."
     },
     {
       "name": "Fritz Olson",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Ägde tidigare Kuddnäs."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Digitaliserade texten och undrar var gästböckerna finns."
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Topelius barndomshem vid Nykarleby älv.",
+      "description": "Var landskommunens fattiggård när artikeln skrevs.",
       "uses": [
         {
           "use": "fattiggård"
@@ -51,34 +54,38 @@
     },
     {
       "name": "Himmelsbacken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Hög åbrant på älvens södra sida."
+      "description": "Hög åbrant på älvens södra sida nära Kuddnäs."
     },
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
+      "name": "Vindskammaren på Kuddnäs",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Topelius sovrum som barn, visades för besökare.",
       "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
+        "lat": 63.5303,
+        "lng": 22.5337,
         "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Kuddnäs hotas av förfall",
+      "title": "Artikel om hotade Kuddnäs",
       "date": {
         "year": 1933,
         "month": 5,
-        "circa": false
+        "circa": false,
+        "text": "maj 1933"
       },
-      "description": "I maj 1933 skrev Kotka Nyheter att Topelius barndomshem Kuddnäs, då hem för gamla och fattiga, hotades av undergång och borde restaureras.",
-      "people": [],
+      "description": "Kotka Nyheter beskrev Kuddnäs i Nykarleby som ett fattighem som regeringen ville rädda från förstörelse.",
+      "people": [
+        "Zacharias Topelius"
+      ],
       "places": [
         "Kuddnäs"
       ]
@@ -91,11 +98,16 @@
       "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "lived"
+    },
+    {
+      "person": "Fritz Olson",
+      "place": "Kuddnäs",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "d860ec5d186ecb6292c5064446c513f812a888b1b24702527d5b483c1ea38a2f",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

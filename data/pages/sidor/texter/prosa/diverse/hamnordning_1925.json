@@ -1,35 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/hamnordning_1925.html",
-  "title": "Hamnordning för Nykarleby stad 1925",
-  "summary": "Nykarleby stads hamnordning, fastställd i oktober 1925, anger hamnområdets fjärdar och regler för fartygens ankomst, lossning, brandskydd och böter under hamnmästarens tillsyn.",
+  "title": "Hamnordning för Nykarleby stad, 1925",
+  "summary": "Simma i hamnen fick man bara på särskilda platser, och fartyg med sprängämnen skulle visa röd flagga. Reglerna för Nykarleby hamn fastställdes den 2 oktober 1925 och styr allt från lotsning och karantän till eldning ombord. Enligt Lars Pensar har de aldrig upphävts.",
   "topics": [
     "hamn",
     "sjöfart",
-    "förordningar",
-    "brandskydd",
+    "regler",
     "1920-talet"
   ],
-  "people": [],
-  "places": [
+  "people": [
     {
-      "name": "Torsöredd",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Torsöredden"
-      ],
-      "description": "Redd där spräng- och eldfarliga laster skulle lossas."
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll hamnordningen."
     },
     {
-      "name": "Kräkskärssund",
+      "name": "Åke Björklund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hamnordningen kommer ur Björklunds samlingar."
+    }
+  ],
+  "places": [
+    {
+      "name": "Torsöredden",
       "kind": "waterbody",
       "alternateNames": [
-        "Kråkskärssund"
+        "Torsöredd"
+      ],
+      "description": "Redd där fartyg med sprängämnen skulle ankra och lossa."
+    },
+    {
+      "name": "Kråkskärssund",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Kräkskärssund"
       ]
     },
     {
       "name": "Alöfjärden",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Ankarplats för fartyg med farlig last."
     },
     {
       "name": "Långöfjärden",
@@ -37,13 +50,23 @@
       "alternateNames": []
     },
     {
-      "name": "Bonäsfjärden",
+      "name": "Andra sjön",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [
+        "Bonäsfjärden"
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Bonäshamnen",
-      "kind": "district",
+      "name": "Bonäs hamn",
+      "kind": "other",
       "alternateNames": [],
       "uses": [
         {
@@ -52,9 +75,11 @@
       ]
     },
     {
-      "name": "Munkgrundhamnen",
-      "kind": "district",
-      "alternateNames": [],
+      "name": "Munkgrundshamnen",
+      "kind": "other",
+      "alternateNames": [
+        "Munkgrund"
+      ],
       "uses": [
         {
           "use": "hamn"
@@ -62,35 +87,30 @@
       ]
     },
     {
-      "name": "Sandöhamnen",
-      "kind": "district",
-      "alternateNames": [],
+      "name": "Sandö hamn",
+      "kind": "other",
+      "alternateNames": [
+        "Sandön"
+      ],
       "uses": [
         {
           "use": "hamn"
         }
       ]
-    },
-    {
-      "name": "Nykarleby älvmynning",
-      "kind": "waterbody",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Ny hamnordning fastställs",
+      "title": "Ny hamnordning för Nykarleby",
       "date": {
         "year": 1925,
         "month": 10,
         "day": 2,
         "circa": false
       },
-      "description": "Den 2 oktober 1925 fastställde inrikesministeriet en ny hamnordning för Nykarleby stads hamn.",
+      "description": "Den 2 oktober 1925 fastställde inrikesministeriet en ny hamnordning för Nykarleby stad.",
       "people": [],
-      "places": [
-        "Nykarleby älvmynning"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -99,6 +119,6 @@
   "images": [],
   "contentHash": "24404ee692499bf3fc4a7567872fa9da5aa407442019749d229b086d688d54da",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:33:45.764Z"
 }

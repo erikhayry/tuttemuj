@@ -1,18 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/dobeler1.htm",
-  "title": "Ära, skyldighet, vilja – om Georg Carl von Döbeln",
-  "summary": "Erland Ros tecknar general Georg Carl von Döbelns liv från uppväxten i Västergötland till graven på Johannes kyrkogård i Stockholm. Texten tar upp pannskadan, segern vid Jutas, försvaret av Åland och familjelivet.",
+  "title": "Strövtåg på Johannes kyrkogård. 1: ”Ära, skyldighet, vilja” om Georg Carl von Döbeln av Erland Ros",
+  "summary": "Hjälten från Juthas bar svart band om pannan efter en operation där han själv följde kirurgens arbete i en fickspegel. Erland Ros berättar om Georg Carl von Döbelns liv som soldat i Indien och Finland, dödsdomen efter Hamburg och sorgen över sonen Vicke. Han ligger begravd i Stockholm.",
   "topics": [
-    "biografi",
     "1808–09 års krig",
-    "militär",
-    "gravar",
-    "Stockholm"
+    "militärer",
+    "biografi",
+    "runeberg"
   ],
   "people": [
     {
       "name": "Georg Carl von Döbeln",
       "alternateNames": [
+        "Göran",
         "Döbeln"
       ],
       "birthYear": 1758,
@@ -20,22 +20,23 @@
       "roles": [
         "general",
         "friherre"
-      ]
+      ],
+      "description": "Segrade vid Juthas 1808."
     },
     {
       "name": "Kristina Karolina Ullström",
-      "alternateNames": [
-        "Mamsell Ullström"
-      ],
+      "alternateNames": [],
       "roles": [
         "hushållerska"
-      ]
+      ],
+      "description": "Var en tid gift med Döbeln."
     },
     {
       "name": "Napoleon von Döbeln",
       "alternateNames": [],
       "deathYear": 1847,
-      "roles": []
+      "roles": [],
+      "description": "Son till Döbeln och Kristina Karolina Ullström."
     },
     {
       "name": "Leon Victor",
@@ -44,23 +45,8 @@
       ],
       "birthYear": 1816,
       "deathYear": 1819,
-      "roles": []
-    },
-    {
-      "name": "Johan Ludvig Runeberg",
-      "alternateNames": [
-        "Runeberg"
-      ],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "Folke Eklund",
-      "alternateNames": [],
-      "roles": [
-        "parkförman"
-      ]
+      "roles": [],
+      "description": "Döbelns yngste son."
     },
     {
       "name": "Erland Ros",
@@ -68,59 +54,65 @@
       "roles": [
         "författare"
       ]
-    }
-  ],
-  "places": [
-    {
-      "name": "Jutas",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    }
-  ],
-  "events": [
-    {
-      "title": "Monumentet på Döbelns grav avtäcks",
-      "date": {
-        "year": 1861,
-        "month": 9,
-        "day": 13,
-        "circa": false
-      },
-      "description": "Den 13 september 1861, på Jutasdagen, avtäcktes monumentet på general von Döbelns grav på Johannes kyrkogård i Stockholm.",
-      "people": [
-        "Georg Carl von Döbeln"
-      ],
-      "places": []
     },
+    {
+      "name": "Albert Edelfelt",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
+    }
+  ],
+  "places": [],
+  "events": [
     {
       "title": "Döbeln dör",
       "date": {
         "year": 1820,
         "month": 2,
         "day": 16,
-        "circa": false
+        "circa": false,
+        "text": "Den 16 februari 1820"
       },
-      "description": "Den 16 februari 1820 dog general Georg Carl von Döbeln, som sedan begravdes på Johannes kyrkogård i Stockholm.",
+      "description": "General von Döbeln dog och begravdes intill sin lille son på Johannes kyrkogård i Stockholm.",
+      "people": [
+        "Georg Carl von Döbeln",
+        "Leon Victor"
+      ],
+      "places": []
+    },
+    {
+      "title": "Monumentet på Döbelns grav avtäcks",
+      "date": {
+        "year": 1861,
+        "month": 9,
+        "day": 13,
+        "circa": false,
+        "text": "1861, den 13 september, på Jutas-dagen"
+      },
+      "description": "Ett monument avtäcktes på Georg Carl von Döbelns grav på årsdagen av slaget vid Juthas.",
       "people": [
         "Georg Carl von Döbeln"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Den häftige generalen som skrämmer alla har skallen söndersprängd av en kula och följer sin egen operation i en fickspegel. Det är bara lille Vicke som får honom mjuk. När pojken dör lägger han en dikt och en liten klocka i kistan och följer efter inom ett år.",
+    "reason": "Kontrasten mellan det eldsprutande berget och den sörjande fadern bär en hel berättelse.",
+    "characters": [
+      "Georg Carl von Döbeln",
+      "Leon Victor",
+      "Kristina Karolina Ullström"
+    ],
+    "places": []
+  },
   "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "5754e7e6836eb56ff78fa1bfd79f7ae3f80b27a2efac397ea03bd959d54b5e40",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

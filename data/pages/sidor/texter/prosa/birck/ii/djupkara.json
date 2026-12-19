@@ -1,29 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/djupkara.htm",
-  "title": "Djupsten som karantänsplats",
-  "summary": "När koleran hotade 1848 blev holmen Djupsten karantänsplats och Sofie Lybecks hus vid väderkvarnen sjukhus. Erik Birck berättar om karantänen på Alörns redd, den åtta dagar långa väntetiden och de regler som stadens lotsar måste följa.",
+  "title": "Djupsten som karantänsplats 1848",
+  "summary": "När koleran hotade 1848 blev Djupstens norra udde karantänsplats för fartyg på väg till Nykarleby. Misstänkta båtar fick ligga åtta dagar på Alörns inre redd och lotsarna fick inte gå ombord. I ett hus väster om älven, vid Sofie Lybecks väderkvarn, inrättades ett sjukhus.",
   "topics": [
     "kolera",
     "karantän",
-    "sjöfart",
     "lotsar",
-    "sjukvård"
+    "sjukvård",
+    "hamn"
   ],
   "people": [
     {
       "name": "Sofie Lybeck",
       "alternateNames": [],
-      "roles": [
-        "rådmansänka"
-      ]
+      "roles": [],
+      "description": "Rådmansänka, ägde huset där sjukhuset inrättades."
     },
     {
       "name": "J. Lingonblad",
       "alternateNames": [],
       "roles": [
-        "stadsbetjänt",
-        "uppsyningsman"
-      ]
+        "stadsbetjänt"
+      ],
+      "description": "Uppsyningsman för karantänen."
     }
   ],
   "places": [
@@ -31,6 +30,7 @@
       "name": "Djupsten",
       "kind": "island",
       "alternateNames": [],
+      "description": "Norra udden var karantänsplats och vädringsplats för varor.",
       "uses": [
         {
           "use": "karantänsplats",
@@ -38,7 +38,9 @@
           "endYear": 1848
         },
         {
-          "use": "lasarett"
+          "use": "lasarett",
+          "startYear": 1848,
+          "endYear": 1848
         }
       ],
       "geo": {
@@ -54,7 +56,7 @@
       "name": "Sofie Lybecks hus",
       "kind": "building",
       "alternateNames": [],
-      "address": "på västra sidan om älven invid hennes väderkvarn",
+      "description": "På västra sidan om älven intill hennes väderkvarn.",
       "uses": [
         {
           "use": "sjukhus",
@@ -63,9 +65,21 @@
       ]
     },
     {
+      "name": "Sofie Lybecks väderkvarn",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "På västra sidan om älven.",
+      "uses": [
+        {
+          "use": "väderkvarn"
+        }
+      ]
+    },
+    {
       "name": "Alörn",
       "kind": "island",
       "alternateNames": [],
+      "description": "Fartygen låg i karantän på öns inre redd.",
       "geo": {
         "lat": 63.5748625,
         "lng": 22.4329816,
@@ -90,19 +104,34 @@
   ],
   "events": [
     {
-      "title": "Karantän mot koleran",
+      "title": "Karantän mot kolera",
       "date": {
         "year": 1848,
         "circa": false
       },
-      "description": "Magistraten inrättade ett kolerasjukhus i Sofie Lybecks hus och gjorde Djupstens norra udde till karantänsplats; karantänen varade tre månader och tio dagar.",
+      "description": "Nykarleby inrättade karantän på Djupsten och ett kolerasjukhus i Sofie Lybecks hus väster om älven.",
       "people": [
         "Sofie Lybeck",
         "J. Lingonblad"
       ],
       "places": [
         "Djupsten",
-        "Sofie Lybecks hus"
+        "Sofie Lybecks hus",
+        "Alörn"
+      ]
+    },
+    {
+      "title": "Karantänen dras in",
+      "date": {
+        "year": 1848,
+        "month": 10,
+        "circa": false,
+        "text": "i okt. 1848"
+      },
+      "description": "Karantänen vid Djupsten upphörde efter drygt tre månader.",
+      "people": [],
+      "places": [
+        "Djupsten"
       ]
     }
   ],
@@ -112,9 +141,12 @@
     {
       "person": "Sofie Lybeck",
       "place": "Sofie Lybecks hus",
-      "relation": "owned",
-      "startYear": 1848,
-      "endYear": 1848
+      "relation": "owned"
+    },
+    {
+      "person": "Sofie Lybeck",
+      "place": "Sofie Lybecks väderkvarn",
+      "relation": "owned"
     },
     {
       "person": "J. Lingonblad",
@@ -127,6 +159,6 @@
   "images": [],
   "contentHash": "e1ef57e745b7f2a812703ab26d521d6fe649540840a70ead3831ee212fab73fb",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:06:55.919Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:14:13.372Z"
 }

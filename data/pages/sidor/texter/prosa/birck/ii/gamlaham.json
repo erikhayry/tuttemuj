@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/gamlaham.htm",
   "title": "Djupstensvarvet förfaller. Stadens packhus i Gamla hamn",
-  "summary": "På 1840-talet förföll både Gamla hamn vid Åminne och Djupstens hamn, när skeppsbyggeriet flyttade till Alörn. Ett nytt pack- och våghus byggdes 1850, och en plankarta från 1862 visar magasinen.",
+  "summary": "Gamla hamnen vid Åminne var full av köpmännens magasin, men bryggan ruttnade och packhuset var för litet. Två tullförvaltare fick tjata i fem år innan staden byggde nytt 1850. Samtidigt dog varvet på Djupsten. Kring sekelskiftet stod bara ett enda magasin kvar.",
   "topics": [
     "hamn",
-    "packhus",
-    "tull",
     "magasin",
-    "sjöfart"
+    "tull",
+    "djupsten",
+    "åminne"
   ],
   "people": [
     {
@@ -15,21 +15,24 @@
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Skötte hamnkassan och ägde en tjärbod vid Åminne."
     },
     {
       "name": "Johan Fredrik Lannér",
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
-      ]
+      ],
+      "description": "Krävde nytt packhus 1845."
     },
     {
       "name": "Jakob Falck",
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
-      ]
+      ],
+      "description": "Lannérs efterträdare."
     },
     {
       "name": "Albert Dyhr",
@@ -39,78 +42,120 @@
       "roles": [
         "handlande",
         "rådman"
-      ]
+      ],
+      "description": "Köpte virket från Djupstens brygga 1857."
     },
     {
       "name": "Matts Henriksson",
       "alternateNames": [],
       "roles": [
         "byggmästare"
-      ]
+      ],
+      "description": "Besiktade packhuset 1848."
     },
     {
       "name": "Anders Gästrin",
       "alternateNames": [],
       "roles": [
         "orgelnist"
-      ]
+      ],
+      "description": "Besiktade packhuset 1848."
+    },
+    {
+      "name": "Johan Sundqvist",
+      "alternateNames": [],
+      "roles": [
+        "snickare"
+      ],
+      "description": "Besiktade packhuset 1848."
+    },
+    {
+      "name": "Lingonblad",
+      "alternateNames": [],
+      "roles": [
+        "stadsbetjänt"
+      ],
+      "description": "Skickades till Purmo för att hitta en byggare."
+    },
+    {
+      "name": "Brunström",
+      "alternateNames": [],
+      "roles": [
+        "skeppare"
+      ],
+      "description": "Ägde en tjärbod vid Åminne."
     },
     {
       "name": "Gustaf Turdin",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Hade åtta magasin vid Åminne före konkursen 1838."
     },
     {
       "name": "Henrik Backman",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handlande"
+      ],
+      "description": "Köpte Turdins magasin."
+    },
+    {
+      "name": "C. J. Berger",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ],
+      "description": "Hade sju magasin."
+    },
+    {
+      "name": "C. Grundfeldt",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ],
+      "description": "Hade sex magasin."
+    },
+    {
+      "name": "Ekholm",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ]
     },
     {
       "name": "E. Davidsson",
       "alternateNames": [],
-      "roles": [
-        "kartritare"
-      ]
+      "roles": [],
+      "description": "Ritade en karta över lastageplatsen 1862."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Flyttade en gammal saltbod till Andrasjön 1974."
     }
   ],
   "places": [
     {
-      "name": "Gamla hamn",
-      "kind": "district",
+      "name": "Åminne",
+      "kind": "other",
       "alternateNames": [
-        "Gamla hamnen"
+        "Gamla hamnen",
+        "Åminnet",
+        "Gamla hamn"
       ],
+      "description": "Stadens gamla hamn med brygga och rader av magasin.",
       "uses": [
         {
           "use": "hamn"
-        }
-      ],
-      "geo": {
-        "lat": 63.528147961516225,
-        "lng": 22.532372737074724,
-        "match": "name",
-        "gazetteerName": "gamla hamn",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Åminne",
-      "kind": "district",
-      "alternateNames": [
-        "Åminnet",
-        "Åminne lastageplats"
-      ],
-      "uses": [
+        },
         {
           "use": "lastageplats"
+        },
+        {
+          "use": "magasin"
         }
       ],
       "geo": {
@@ -123,18 +168,49 @@
       }
     },
     {
+      "name": "Gamla packhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Pack- och våghus öster om postvägen vid Åminne, för litet och förfallet.",
+      "uses": [
+        {
+          "use": "packhus",
+          "endYear": 1850
+        },
+        {
+          "use": "våghus",
+          "endYear": 1850
+        }
+      ]
+    },
+    {
+      "name": "Nya packhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fyra rum med stämpelkammare, våghus, packhus och konfiskationsmagasin.",
+      "uses": [
+        {
+          "use": "packhus",
+          "startYear": 1850
+        },
+        {
+          "use": "våghus",
+          "startYear": 1850
+        }
+      ]
+    },
+    {
       "name": "Djupsten",
       "kind": "island",
-      "alternateNames": [
-        "Djupstens holme",
-        "Djupstenshamnen"
-      ],
+      "alternateNames": [],
+      "description": "Varvet och bryggan förföll.",
       "uses": [
         {
           "use": "skeppsvarv"
         },
         {
-          "use": "hamn"
+          "use": "uthamn",
+          "endYear": 1857
         }
       ],
       "geo": {
@@ -150,6 +226,15 @@
       "name": "Alörn",
       "kind": "island",
       "alternateNames": [],
+      "description": "Hit flyttade uthamnen och skeppsbygget på 1840-talet.",
+      "uses": [
+        {
+          "use": "uthamn"
+        },
+        {
+          "use": "skeppsvarv"
+        }
+      ],
       "geo": {
         "lat": 63.5748625,
         "lng": 22.4329816,
@@ -160,30 +245,28 @@
       }
     },
     {
-      "name": "Stadens packhus",
+      "name": "Beckbruket",
       "kind": "building",
       "alternateNames": [],
-      "address": "invid och på östra sidan om allmänna postvägen vid Åminnet",
+      "description": "Resterna låg mitt emot Åminne på andra sidan älven.",
       "uses": [
         {
-          "use": "packhus"
+          "use": "beckbruk"
         }
       ]
     },
     {
-      "name": "Bonäsfjärden",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Beckbruket",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Andrasjön",
-      "kind": "waterbody",
-      "alternateNames": [],
+      "kind": "other",
+      "alternateNames": [
+        "Andra sjön"
+      ],
+      "description": "Nya hamnen från 1860-talet.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -192,64 +275,114 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Bonäsfjärden",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Saltbod från 1642",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Flyttad från Gamla hamn via Beckbruket till Andrasjön 1974.",
+      "uses": [
+        {
+          "use": "saltbod"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Hamnen ska rustas upp",
+      "title": "Saltboden byggs",
       "date": {
-        "year": 1845,
-        "month": 11,
-        "day": 17,
-        "circa": false
+        "year": 1642,
+        "circa": false,
+        "text": "årtalet 1642 inskrivet på bägge gavlarnas insida"
       },
-      "description": "Staden beslöt att bygga om bryggan vid Åminne i gråsten och att reparera möljan vid Djupsten.",
-      "people": [
-        "J. A. Lybeck"
-      ],
+      "description": "En saltbod vid Gamla hamn märktes med årtalet 1642.",
+      "people": [],
       "places": [
-        "Åminne",
-        "Djupsten"
+        "Saltbod från 1642",
+        "Åminne"
       ]
     },
     {
-      "title": "Krav på nytt packhus",
+      "title": "Turdins magasin säljs",
+      "date": {
+        "year": 1838,
+        "circa": false
+      },
+      "description": "Gustaf Turdin gick i konkurs och Henrik Backman köpte hans magasin vid Åminne.",
+      "people": [
+        "Gustaf Turdin",
+        "Henrik Backman"
+      ],
+      "places": [
+        "Åminne"
+      ]
+    },
+    {
+      "title": "Packhuset döms ut",
       "date": {
         "year": 1845,
         "month": 5,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "Den 1 maj 1845"
       },
-      "description": "Tullförvaltare Lannér krävde ett nytt pack- och våghus vid Åminne, eftersom det gamla var förfallet och trångt.",
+      "description": "Tullförvaltare Lannér klagade på att packhuset vid Åminne var för gammalt och trångt.",
       "people": [
         "Johan Fredrik Lannér"
       ],
       "places": [
-        "Stadens packhus",
+        "Gamla packhuset",
         "Åminne"
       ]
     },
     {
-      "title": "Nytt packhus byggs",
+      "title": "Bryggan ska byggas av sten",
       "date": {
-        "year": 1850,
-        "circa": false
+        "year": 1845,
+        "month": 11,
+        "day": 17,
+        "circa": false,
+        "text": "Den 17 nov. 1845"
       },
-      "description": "Det nya pack- och våghuset vid Åminne byggdes.",
-      "people": [],
+      "description": "Nykarleby beslöt att bygga bryggan vid Åminne av gråsten.",
+      "people": [
+        "J. A. Lybeck"
+      ],
       "places": [
         "Åminne"
       ]
     },
     {
-      "title": "Djupstensmöljan auktioneras ut",
+      "title": "Nytt packhus vid Åminne",
+      "date": {
+        "year": 1850,
+        "circa": false
+      },
+      "description": "Ett nytt pack- och våghus med fyra rum byggdes vid Åminne.",
+      "people": [
+        "Jakob Falck"
+      ],
+      "places": [
+        "Nya packhuset",
+        "Åminne"
+      ]
+    },
+    {
+      "title": "Djupstens brygga säljs",
       "date": {
         "year": 1857,
         "month": 11,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 nov. 1857"
       },
-      "description": "Virket i den förfallna möljan vid Djupsten skulle säljas på auktion och ropades in av rådman Dyhr.",
+      "description": "Virket i den gamla lastbryggan på Djupsten såldes på auktion till Albert Dyhr.",
       "people": [
         "Albert Dyhr"
       ],
@@ -258,36 +391,59 @@
       ]
     },
     {
+      "title": "Karta över hamnen",
+      "date": {
+        "year": 1862,
+        "month": 9,
+        "day": 1,
+        "circa": false,
+        "text": "1/9 1862"
+      },
+      "description": "E. Davidsson ritade en karta över 29 magasinsplatser vid Åminne.",
+      "people": [
+        "E. Davidsson"
+      ],
+      "places": [
+        "Åminne"
+      ]
+    },
+    {
       "title": "Sista magasinet säljs",
       "date": {
         "year": 1910,
         "circa": false
       },
-      "description": "Det sista magasinet vid Åminne lastageplats såldes till Wilh. Schaumans bolag och blev barack för skogsarbetare.",
+      "description": "Det enda kvarvarande magasinet vid Åminne såldes till Wilh. Schauman och blev barack för skogsarbetare.",
       "people": [],
       "places": [
         "Åminne"
       ]
     },
     {
-      "title": "Saltbod flyttas",
+      "title": "Saltboden flyttas",
       "date": {
         "year": 1974,
         "circa": false
       },
-      "description": "Lars Pensar flyttade en saltbod med årtalet 1642, ursprungligen från Gamla hamn, till sin villatomt vid Andrasjön.",
+      "description": "Lars Pensar satte upp en gammal saltbod från Gamla hamn på sin tomt vid Andrasjön.",
       "people": [
         "Lars Pensar"
       ],
       "places": [
-        "Gamla hamn",
+        "Saltbod från 1642",
         "Andrasjön"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Lars Pensar",
+      "place": "Saltbod från 1642",
+      "relation": "owned"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -305,6 +461,6 @@
   ],
   "contentHash": "5dbfb3c4de95e90ecabf2893c843c77b24ef354a65c5b83d3eb579f0894bbed8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:15:25.368Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:23:56.004Z"
 }

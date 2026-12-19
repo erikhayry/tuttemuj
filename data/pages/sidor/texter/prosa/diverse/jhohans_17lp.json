@@ -1,14 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/jhohans_17lp.html",
-  "title": "Farbrorn i dörren vid Bokhandeln – om Josef Herler",
-  "summary": "Lars Pensar minns bokhandlaren Josef Herler vid torget: butiken, kunderna, promenaderna till museet vid Norrtull, teateruppsättningarna, auktionerna och det sista mötet på Kyrkogatan.",
+  "title": "Farbrorn i dörren vid bokhandeln: om Josef Herler av Lars Pensar",
+  "summary": "En tyst farbror i bokhandelns dörr och en pojke som lär sig cykla: så börjar Lars Pensars minnen av Josef Herler. Vid torget sålde Herler böcker, svärd och egenhändigt målade skålar. Om kvällarna gick han till museet vid Norrtull, och på auktionerna viskade han ”till museet”.",
   "topics": [
     "bokhandel",
-    "barndomsminnen",
     "museum",
     "teater",
-    "stadsbor",
-    "1950-talet"
+    "barndomsminnen",
+    "original"
   ],
   "people": [
     {
@@ -16,77 +15,56 @@
       "alternateNames": [],
       "roles": [
         "bokhandlare",
-        "teaterarrangör"
-      ]
+        "museiman",
+        "regissör"
+      ],
+      "description": "Drev bokhandeln vid torget och byggde upp museet."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Pojken i berättelsen."
     },
     {
-      "name": "Gerda",
-      "alternateNames": [],
-      "roles": [
-        "expedit"
-      ]
-    },
-    {
-      "name": "Tyne",
-      "alternateNames": [],
-      "roles": [
-        "expedit"
-      ]
-    },
-    {
-      "name": "Maria",
+      "name": "Maria Björklund",
       "alternateNames": [
         "Maria-tanten"
       ],
       "roles": [],
-      "description": "Josef Herlers syster."
+      "description": "Josef Herlers syster, som bodde på samma gård som Lars Pensar."
     },
     {
       "name": "Stella Ahlskog",
       "alternateNames": [],
       "roles": [
         "småskollärare",
-        "skådespelare"
-      ]
+        "amatörskådespelare"
+      ],
+      "description": "Spelade i Herlers historiska uppsättningar i årtionden."
     },
     {
       "name": "Lennart Blomström",
       "alternateNames": [],
       "roles": [
-        "auktionsmäklare"
+        "mäklare"
+      ],
+      "description": "Ledde dödsboauktionerna."
+    },
+    {
+      "name": "Gerda",
+      "alternateNames": [],
+      "roles": [
+        "butiksbiträde"
       ]
     },
     {
-      "name": "Oskar Holmqvist",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Otto G. Holmberg",
+      "name": "Tyne",
       "alternateNames": [],
       "roles": [
-        "överlärare"
-      ]
-    },
-    {
-      "name": "Ellen Backman",
-      "alternateNames": [],
-      "roles": [
-        "lärare"
-      ]
-    },
-    {
-      "name": "Åhman",
-      "alternateNames": [],
-      "roles": [
-        "rektor"
+        "butiksbiträde"
       ]
     }
   ],
@@ -95,14 +73,22 @@
       "name": "Josef Herlers bokhandel",
       "kind": "building",
       "alternateNames": [
-        "bokhandeln"
+        "Herlers bokhandel"
       ],
-      "description": "Bokhandel med dörr mot torget.",
+      "address": "vid torget, Kyrkogatan",
       "uses": [
         {
           "use": "bokhandel"
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5234,
+        "lng": 22.5306,
+        "match": "name",
+        "gazetteerName": "herlers bokhandel",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Torget",
@@ -118,40 +104,23 @@
       }
     },
     {
-      "name": "Kyrkogatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52292689999999,
-        "lng": 22.5276398,
-        "match": "name",
-        "gazetteerName": "kyrkogatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Klockstapeln",
+      "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Museet vid Norrtull"
+      ],
+      "address": "Norrtull",
+      "description": "Josef Herlers livsverk.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
-        "lat": 63.5228438,
-        "lng": 22.527364,
+        "lat": 63.5272847,
+        "lng": 22.5333886,
         "match": "name",
-        "gazetteerName": "klockstapeln",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Rådhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
-        "match": "name",
-        "gazetteerName": "rådhuset",
+        "gazetteerName": "tullhuset",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -160,6 +129,11 @@
       "name": "Floraparken",
       "kind": "landmark",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "park"
+        }
+      ],
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -188,43 +162,15 @@
       }
     },
     {
-      "name": "Borgaregatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5232479,
-        "lng": 22.5356973,
-        "match": "name",
-        "gazetteerName": "borgaregatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Museet vid Norrtull",
-      "kind": "building",
-      "alternateNames": [
-        "museet"
-      ],
-      "uses": [
-        {
-          "use": "museum"
-        }
-      ],
-      "geo": {
-        "lat": 63.5272847,
-        "lng": 22.5333886,
-        "match": "name",
-        "gazetteerName": "tullhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Rummelbacken",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Spelplats för teater mellan två stora stenar.",
+      "description": "Spelplats för Herlers historiska skådespel, mellan två stora stenar.",
+      "uses": [
+        {
+          "use": "friluftsteater"
+        }
+      ],
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -235,46 +181,52 @@
       }
     },
     {
-      "name": "Häggbloms hörn",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Normens vaktmästarbostad",
       "kind": "building",
-      "alternateNames": []
-    }
-  ],
-  "events": [
-    {
-      "title": "Herler på sterbhusauktionerna",
-      "date": {
-        "year": 1950,
-        "endYear": 1969,
-        "circa": false,
-        "text": "På 50- och 60-talet"
-      },
-      "description": "På 1950- och 1960-talen räddade Josef Herler föremål till museet från sterbhusauktioner i Nykarlebys gamla hus.",
-      "people": [
-        "Josef Herler",
-        "Lennart Blomström"
+      "alternateNames": [],
+      "address": "Kyrkogatan",
+      "uses": [
+        {
+          "use": "bostad"
+        }
       ],
-      "places": [
-        "Museet vid Norrtull"
-      ]
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "address",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Bokhandlarens teatervän cyklar till repetitionen, kastas omkull av ett rep spänt över gatan, marscherar rakt till spelplatsen och läser lusen av arrangören Josef innan hen spelar sin roll med bravur.",
-    "reason": "En tydlig händelsekedja med en färgstark figur och en komisk poäng.",
+    "potential": "medium",
+    "pitch": "En pojke växer upp med bokhandlaren i dörren: först som en sträng främling, sedan som mannen som säljer honom ett svärd och ett skepp. Till sist möts de på en isig gata, och Josef är gammal och frusen.",
+    "reason": "En stillsam och rörande skildring av ett stadsoriginal genom ett barns ögon.",
     "characters": [
-      "Stella Ahlskog",
-      "Josef Herler"
+      "Josef Herler",
+      "Lars Pensar",
+      "Stella Ahlskog"
     ],
     "places": [
-      "Häggbloms hörn",
-      "Rummelbacken"
+      "Josef Herlers bokhandel",
+      "Torget",
+      "Nykarleby museum"
     ]
   },
   "pageType": "story",
@@ -286,7 +238,17 @@
     },
     {
       "person": "Josef Herler",
-      "place": "Museet vid Norrtull",
+      "place": "Nykarleby museum",
+      "relation": "ran"
+    },
+    {
+      "person": "Gerda",
+      "place": "Josef Herlers bokhandel",
+      "relation": "worked"
+    },
+    {
+      "person": "Tyne",
+      "place": "Josef Herlers bokhandel",
       "relation": "worked"
     }
   ],
@@ -294,13 +256,12 @@
     {
       "image": 1,
       "places": [
-        "Josef Herlers bokhandel",
-        "Torget"
+        "Josef Herlers bokhandel"
       ]
     }
   ],
   "contentHash": "96f8aafcf63a0730bb51b78a94dee4584148e9be207d2bc9552778c4713b210b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:37:45.785Z"
 }

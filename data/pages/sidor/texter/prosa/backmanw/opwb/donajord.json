@@ -1,13 +1,78 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/opwb/donajord.html",
-  "title": "Vår donationsjordsfråga av Woldemar Backman",
-  "summary": "Woldemar Backman tar upp Nykarlebys donationsjordsfråga: de 50-åriga arrendekontrakten håller på att gå ut, och han belyser frågans förhistoria så att den kan diskuteras sakligt.",
+  "title": "Vår donationsjordsfråga",
+  "summary": "År 1838 sade borgmästare Haeggström nej när skepparen Synnerberg ville ha papper på en linda han köpt: jorden hade getts till hela staden och fick inte bli privat. Ett möte under guvernör Cronstedt den 13 februari 1839 bestämde att den som ville sälja först måste erbjuda staden marken.",
   "topics": [
     "donationsjord",
-    "arrende",
-    "stadens jord"
+    "markägande",
+    "stadsprivilegier"
   ],
   "people": [
+    {
+      "name": "Johan Haeggström",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Carl Adrian Synnerberg",
+      "alternateNames": [],
+      "roles": [
+        "skeppare",
+        "kapten"
+      ]
+    },
+    {
+      "name": "Carl Johan Berger",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ]
+    },
+    {
+      "name": "Anna Christine Juthe",
+      "alternateNames": [
+        "Anna Christine Palmlöf"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Nils Holm",
+      "alternateNames": [],
+      "deathYear": 1767,
+      "roles": [
+        "borgare"
+      ]
+    },
+    {
+      "name": "Carl Cronstedt",
+      "alternateNames": [],
+      "roles": [
+        "guvernör"
+      ]
+    },
+    {
+      "name": "M. Lithén",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ]
+    },
+    {
+      "name": "I. Lindqvist",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ]
+    },
+    {
+      "name": "J. A. Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ]
+    },
     {
       "name": "Woldemar Backman",
       "alternateNames": [],
@@ -18,26 +83,104 @@
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "district",
+      "name": "Nilsholms åkerlinda",
+      "kind": "other",
+      "alternateNames": [
+        "Nilsholm"
+      ],
+      "nameOrigin": "Lindan har namn efter borgaren Nils Holm, som var den första kända innehavaren."
+    },
+    {
+      "name": "Hans Sigfrids",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Hemman som hörde till stadens donationsjord."
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "rådhus"
+        }
+      ],
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.5220214,
+        "lng": 22.5268777,
         "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Synnerberg nekas lagfart",
+      "date": {
+        "year": 1838,
+        "month": 10,
+        "day": 22,
+        "circa": false
+      },
+      "description": "Den 22 oktober 1838 nekades skepparen Carl Adrian Synnerberg lagfart på Nilsholms åkerlinda, eftersom Nykarlebys donerade jord inte fick bli privat.",
+      "people": [
+        "Carl Adrian Synnerberg",
+        "Johan Haeggström"
+      ],
+      "places": [
+        "Nilsholms åkerlinda"
+      ]
+    },
+    {
+      "title": "Regler för donationsjorden",
+      "date": {
+        "year": 1839,
+        "month": 2,
+        "day": 13,
+        "circa": false
+      },
+      "description": "Den 13 februari 1839 beslöt magistraten i Nykarleby, med guvernör Cronstedt som ordförande, att donationsjord först måste erbjudas staden innan den såldes.",
+      "people": [
+        "Carl Cronstedt",
+        "Johan Haeggström"
+      ],
+      "places": [
+        "Rådhuset"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Nils Holm",
+      "place": "Nilsholms åkerlinda",
+      "relation": "owned"
+    },
+    {
+      "person": "Anna Christine Juthe",
+      "place": "Nilsholms åkerlinda",
+      "relation": "owned",
+      "endYear": 1838
+    },
+    {
+      "person": "Carl Adrian Synnerberg",
+      "place": "Nilsholms åkerlinda",
+      "relation": "owned",
+      "startYear": 1838
+    },
+    {
+      "person": "Carl Johan Berger",
+      "place": "Hans Sigfrids",
+      "relation": "owned",
+      "startYear": 1838
+    }
+  ],
   "images": [],
   "contentHash": "39c30abe7dd23ac47101946950a7667e8510c11b40dd1c8cc9d2b12fb8fc8d41",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:47:40.995Z"
 }

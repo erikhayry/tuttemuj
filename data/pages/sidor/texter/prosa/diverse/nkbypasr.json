@@ -1,29 +1,31 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbypasr.htm",
-  "title": "Nykarleby pastorat med Jeppo kapell, redigerad variant",
-  "summary": "Redigerad version, med utskrivna förkortningar, av 1873 års matrikeluppgifter om Nykarleby pastorat och Jeppo kapell. Kyrkan, boställena Jeansburg och Lillollas, jordbruket där och prästerskapets avlöning beskrivs.",
+  "title": "Nykarleby pastorat med Jeppo kapell. Redigerad",
+  "summary": "Spannmål, smör, ostar och brudstrumpor ingick i prästlönen i Nykarleby 1873. Det här är den lättlästa varianten av en gammal matrikel, med förkortningarna utskrivna. Den berättar om kyrkan, kyrkoherdens gård Jeansburg och kaplanens Lillollas i Forsby.",
   "topics": [
-    "församling",
     "kyrka",
     "prästgårdar",
-    "avlöning",
-    "statistik"
+    "löner",
+    "Jeppo",
+    "1800-talet"
   ],
   "people": [
     {
       "name": "Isak Otto Appelberg",
       "alternateNames": [],
       "roles": [
-        "vicepastor",
-        "kapellan"
-      ]
+        "kapellan",
+        "vicepastor"
+      ],
+      "description": "Kapellan och tillförordnad pastor i Nykarleby 1873."
     },
     {
       "name": "Haniel Östring",
       "alternateNames": [],
       "roles": [
         "kapellan"
-      ]
+      ],
+      "description": "Kapellan i Jeppo 1873."
     },
     {
       "name": "Johan Wilhelm Nessler",
@@ -32,32 +34,34 @@
       "roles": [
         "klockare",
         "organist"
-      ]
+      ],
+      "description": "Började i Nykarleby 1873."
     },
     {
-      "name": "John Hornborg",
+      "name": "And. John Hornborg",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Sammanställde matrikeln 1873."
     },
     {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Digitaliserade texten."
     }
   ],
   "places": [
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [
-        "Moderkyrkan"
-      ],
-      "description": "Träkyrka från 1708 med orgel, inne i staden.",
+      "alternateNames": [],
+      "description": "Träkyrka från 1708, gemensam för staden och landsförsamlingen.",
       "uses": [
         {
-          "use": "kyrka"
+          "use": "kyrka",
+          "startYear": 1708
         }
       ],
       "geo": {
@@ -70,15 +74,15 @@
       }
     },
     {
-      "name": "Jeansburg",
+      "name": "Jeansborg",
       "kind": "building",
       "alternateNames": [
-        "Jeansborg"
+        "Jeansburg"
       ],
-      "description": "Kyrkoherdebostället nära kyrkan.",
+      "description": "Kyrkoherdens boställe nära kyrkan, med 18 kor och 30 får.",
       "uses": [
         {
-          "use": "prästboställe"
+          "use": "prästgård"
         }
       ],
       "geo": {
@@ -93,13 +97,11 @@
     {
       "name": "Lillollas",
       "kind": "farm",
-      "alternateNames": [
-        "lillollas i forsby"
-      ],
-      "description": "Kaplansbostället i Forsby, omkring tre verst från kyrkan.",
+      "alternateNames": [],
+      "description": "Kaplanens boställe i Forsby, med två torp.",
       "uses": [
         {
-          "use": "prästboställe"
+          "use": "prästgård"
         }
       ]
     },
@@ -107,6 +109,7 @@
       "name": "Forsby",
       "kind": "village",
       "alternateNames": [],
+      "description": "By där kaplanens boställe låg.",
       "geo": {
         "lat": 63.49979843502178,
         "lng": 22.54475819706958,
@@ -117,33 +120,32 @@
       }
     },
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Jeppo kyrka",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Träkyrka som var ganska ny 1873.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ]
     },
     {
       "name": "Kaup",
       "kind": "farm",
       "alternateNames": [],
-      "description": "På hemmanets mark låg kaplansbostället i Jeppo."
+      "description": "Kaplanens boställe i Jeppo låg på hemmanets mark.",
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ]
     },
     {
       "name": "Jeppo",
       "kind": "village",
       "alternateNames": [],
+      "description": "Kapellförsamling under Nykarleby från 1867.",
       "geo": {
         "lat": 63.4079847,
         "lng": 22.6471336,
@@ -152,42 +154,63 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Egen församling från 1857.",
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kyrkan uppförs",
-      "date": {
-        "year": 1708,
-        "circa": false
-      },
-      "description": "Moderkyrkan i Nykarleby uppfördes av trä 1708.",
-      "people": [],
-      "places": [
-        "Nykarleby kyrka"
-      ]
-    },
-    {
-      "title": "Munsala blir eget pastorat",
+      "title": "Munsala skiljs från Nykarleby",
       "date": {
         "year": 1857,
         "month": 11,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "2/11 1857"
       },
-      "description": "Genom ett kungligt reskript den 2 november 1857 blev Munsala ett eget pastorat, skilt från Nykarleby.",
+      "description": "Munsala blev ett eget pastorat.",
       "people": [],
-      "places": []
+      "places": [
+        "Munsala"
+      ]
     },
     {
-      "title": "Jeppo får bönehus",
+      "title": "Jeppo får bygga bönehus",
       "date": {
         "year": 1859,
         "month": 11,
         "day": 10,
-        "circa": false
+        "circa": false,
+        "text": "10/11 1859"
       },
-      "description": "Jeppoborna fick den 10 november 1859 rätt att bygga ett bönehus.",
+      "description": "Folket i Jeppo fick rätt att bygga ett bönehus.",
+      "people": [],
+      "places": [
+        "Jeppo"
+      ]
+    },
+    {
+      "title": "Jeppo får egen predikant",
+      "date": {
+        "year": 1863,
+        "month": 1,
+        "day": 17,
+        "circa": false,
+        "text": "17/1 1863"
+      },
+      "description": "Församlingen i Jeppo fick en egen predikant.",
       "people": [],
       "places": [
         "Jeppo"
@@ -199,9 +222,10 @@
         "year": 1867,
         "month": 1,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "14/1 1867"
       },
-      "description": "Jeppo blev kapell under Nykarleby den 14 januari 1867.",
+      "description": "Jeppo blev en kapellförsamling under Nykarleby.",
       "people": [],
       "places": [
         "Jeppo"
@@ -210,10 +234,27 @@
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Isak Otto Appelberg",
+      "place": "Nykarleby kyrka",
+      "relation": "worked"
+    },
+    {
+      "person": "Haniel Östring",
+      "place": "Jeppo kyrka",
+      "relation": "worked"
+    },
+    {
+      "person": "Johan Wilhelm Nessler",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1873
+    }
+  ],
   "images": [],
   "contentHash": "40db8c4d1ad8986a1ac1e0d31719fd06e3aaf954540e0999c75c819b14631ad9",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

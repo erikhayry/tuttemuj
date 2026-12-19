@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/geogr1734sv.html",
-  "title": "Om Nykarleby socken i Mathesius avhandling om Österbotten 1734",
-  "summary": "Petrus Nicolaus Mathesius beskriver 1734 Nykarleby socken: namnets ursprung, gränserna, den första kyrkan, Munsala kapell, greve Totts gods i Vexala och invånarnas åkerbruk och tjärbränning.",
+  "title": "Om Nykarleby socken i Dissertatio geographica de Ostrobotnia, 1734",
+  "summary": "Nykarleby fick sitt namn efter Karl IX, och Ny lades till för att skilja socknen från det äldre Karleby, skriver Petrus Nicolaus Mathesius 1734. Han beskriver kyrkan, Munsala kapell och Claes Totts indragna gård i Vexala. I en böneskrift från 1637 klagar bönderna över tunga skjutsar och inkvarteringar.",
   "topics": [
-    "socken",
+    "sockenbeskrivning",
     "1700-talet",
-    "geografi",
-    "kyrka",
-    "ortnamn"
+    "ortnamn",
+    "kyrkohistoria"
   ],
   "people": [
     {
@@ -36,61 +35,64 @@
       ]
     },
     {
-      "name": "Melchior von Wernstedt",
-      "alternateNames": [],
-      "roles": [
-        "landshövding",
-        "major"
-      ]
-    },
-    {
       "name": "Jacobus Sigfridi",
       "alternateNames": [],
       "roles": [
-        "prost",
         "kyrkoherde",
-        "kaplan"
-      ]
+        "prost"
+      ],
+      "description": "Socknens första kyrkoherde, tidigare kapellan i Pedersöre."
     },
     {
-      "name": "Jacobi Jacobi",
+      "name": "Jacobus Jacobi",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Lät utvidga kyrkan och förse den med torn."
     },
     {
-      "name": "Claudius Tott",
-      "alternateNames": [],
+      "name": "Claes Tott",
+      "alternateNames": [
+        "Claudius Tott",
+        "Clas Tott"
+      ],
       "roles": [
         "riksråd"
       ]
     },
     {
-      "name": "Wallin",
+      "name": "Melchior von Wernstedt",
       "alternateNames": [],
       "roles": [
-        "doktor"
-      ]
+        "landshövding"
+      ],
+      "description": "Landshövding 1635–1642, mottagare av socknens böneskrift."
     },
     {
       "name": "Erik Hare",
-      "alternateNames": [],
+      "alternateNames": [
+        "Erich Hare"
+      ],
       "roles": [
         "ståthållare"
       ]
-    },
-    {
-      "name": "Timo Sironen",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby socken",
+      "kind": "district",
+      "alternateNames": [
+        "NyCarleby Socken"
+      ],
+      "description": "Socknen omfattade 114 1/3 mantal; folk levde av åkerbruk och tjärbränning.",
+      "nameOrigin": "Karleby kommer av Karl IX, och Ny lades till för att skilja socknen från det Karleby som redan fanns."
+    },
     {
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [
         "Ny Carleby elf",
-        "Lappo elf"
+        "Lappo älv"
       ],
       "geo": {
         "lat": 63.52143194693046,
@@ -102,91 +104,88 @@
       }
     },
     {
-      "name": "Prästgården",
-      "kind": "building",
-      "alternateNames": [
-        "Pastors boställe"
-      ],
-      "description": "Kyrkoherdens boställe nära staden.",
-      "geo": {
-        "lat": 63.51948831716835,
-        "lng": 22.5306269771368,
-        "match": "name",
-        "gazetteerName": "prästgården",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Munsala kapell",
+      "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Kyrkan byggdes i staden 1708–1710.",
       "uses": [
         {
-          "use": "kapell"
+          "use": "kyrka",
+          "startYear": 1708
         }
-      ]
-    },
-    {
-      "name": "Vexala",
-      "kind": "village",
-      "alternateNames": [
-        "Wexala by"
       ],
       "geo": {
-        "lat": 63.4826,
-        "lng": 22.3829,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "vexala",
-        "gazetteerKind": "village",
-        "source": "manual"
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
       }
     },
     {
-      "name": "Ladugård",
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Kapell med egen kyrka långt före sockendelningen, men utan egen präst 1734.",
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Vexala ladugård",
       "kind": "farm",
       "alternateNames": [
-        "ladugård i vexala"
+        "Ladugård",
+        "Domarbacka"
       ],
-      "description": "Claudius Totts egendom i Vexala som drogs in till kronan 1674."
+      "description": "Claes Totts egendom i Vexala by."
     }
   ],
   "events": [
     {
-      "title": "Socknen skiljs från Pedersöre",
+      "title": "Nykarleby socken skiljs från Pedersöre",
       "date": {
         "year": 1611,
-        "circa": false
+        "circa": true
       },
-      "description": "Mathesius antar att Nykarleby socken skildes från Pedersöre 1611, vilket sockensigillet anger.",
+      "description": "Enligt Mathesius blev Nykarleby en egen socken omkring 1611, ett årtal han läste i sockensigillet.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby socken"
+      ]
     },
     {
-      "title": "Bönskrift till landshövdingen",
+      "title": "Böneskrift till landshövdingen",
       "date": {
         "year": 1637,
         "circa": false
       },
-      "description": "År 1637 klagade Nykarleby socken hos landshövding Melchior von Wernstedt över tunga gästningar och skjutsningar.",
+      "description": "År 1637 klagade bönderna i Nykarleby socken hos landshövding Wernstedt över skjutsar och inkvarteringar som grannsocknarna lade på dem.",
       "people": [
         "Melchior von Wernstedt"
       ],
-      "places": []
+      "places": [
+        "Nykarleby socken"
+      ]
     },
     {
-      "title": "Egendomen dras in",
+      "title": "Totts gård i Vexala dras in",
       "date": {
         "year": 1674,
         "circa": false
       },
-      "description": "Vid reduktionen 1674 drogs Claudius Totts egendom Ladugård i Vexala in till kronan.",
+      "description": "Claes Totts gård i Vexala drogs in till kronan vid reduktionen 1674.",
       "people": [
-        "Claudius Tott"
+        "Claes Tott"
       ],
       "places": [
-        "Ladugård",
-        "Vexala"
+        "Vexala ladugård"
       ]
     },
     {
@@ -194,19 +193,29 @@
       "date": {
         "year": 1708,
         "endYear": 1710,
-        "circa": false
+        "circa": false,
+        "text": "åren 1708, 1709 och 1710"
       },
-      "description": "Åren 1708–1710 byggdes kyrkan upp i Nykarleby stad.",
+      "description": "Åren 1708–1710 byggdes kyrkan i Nykarleby stad.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby kyrka"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Claes Tott",
+      "place": "Vexala ladugård",
+      "relation": "owned",
+      "endYear": 1674
+    }
+  ],
   "images": [],
   "contentHash": "a770018192be846d66df9fd51962a3e2a7a06bd0eca2cee17f2ca02fa115fc55",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:29:22.137Z"
 }

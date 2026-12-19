@@ -1,19 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/bros1974jb.html",
   "title": "Juthbacka – broschyr från 1974",
-  "summary": "En broschyr från 1974 gör reklam för Juthbacka semestercentrum vid Nykarleby älv med pensionat, ny restaurang, camping, pool och vandrarhem. Senare tillagda noter berättar vad som blev av stugorna och simbassängen.",
+  "summary": "På Juthbacka kunde man 1974 bo på pensionat, campa vid älven och bada i en uppvärmd utomhusbassäng. Den nya restaurangen från 1973 hade plats för 150 gäster och erbjöd dans. Bassängen, som stått tom i många år, fylldes igen sommaren 2012.",
   "topics": [
     "turism",
-    "semestercentrum",
     "camping",
     "restaurang",
+    "broschyr",
     "1970-talet"
   ],
   "people": [
     {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Tillhandahöll broschyren."
     }
   ],
   "places": [
@@ -24,19 +25,23 @@
         "Juthbacka semestercentrum",
         "Juthbacka gård"
       ],
+      "description": "Semestercentrum vid älvens nedre lopp.",
       "uses": [
         {
           "use": "pensionat"
+        },
+        {
+          "use": "semesterhem"
         },
         {
           "use": "restaurang",
           "startYear": 1973
         },
         {
-          "use": "camping"
+          "use": "vandrarhem"
         },
         {
-          "use": "vandrarhem"
+          "use": "friluftsteater"
         }
       ],
       "geo": {
@@ -49,37 +54,30 @@
       }
     },
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
+      "name": "Juthbacka camping",
+      "kind": "other",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Boktryckeri Fram",
-      "kind": "building",
-      "alternateNames": [],
+      "description": "Trestjärnig campingplats mellan gamla landsvägen och älven, med stugor och simbassäng.",
       "uses": [
         {
-          "use": "tryckeri"
+          "use": "camping"
+        },
+        {
+          "use": "simbassäng",
+          "endYear": 2012
         }
       ]
     }
   ],
   "events": [
     {
-      "title": "Juthbackas restaurang blir färdig",
+      "title": "Restaurangen på Juthbacka blir klar",
       "date": {
         "year": 1973,
-        "circa": false
+        "circa": false,
+        "text": "1973"
       },
-      "description": "År 1973 blev den nya restaurangen intill pensionatet på Juthbacka färdig.",
+      "description": "En ny restaurang med plats för 150 personer stod färdig intill pensionatet på Juthbacka.",
       "people": [],
       "places": [
         "Juthbacka"
@@ -92,19 +90,19 @@
         "circa": false,
         "text": "sommaren 2012"
       },
-      "description": "Sommaren 2012 fylldes simbassängen vid Juthbacka igen efter att länge ha stått utan vatten.",
+      "description": "Utomhusbassängen vid Juthbacka camping fylldes igen efter att ha varit tom i många år.",
       "people": [],
       "places": [
-        "Juthbacka"
+        "Juthbacka camping"
       ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [],
   "images": [],
   "contentHash": "2d1104d181d26380b1e7b66c24215f26a853247ef0410e81a8b683683aaedb05",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

@@ -1,23 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/landnbr_57.html",
-  "title": "Alön: en ny landningsbrygga uppförd och en restauration på stället inrättad",
-  "summary": "På Alön byggdes 1857 en ny landningsbrygga för ångfartyget Österbotten och en restauration öppnade. En tidningskorrespondent i Nykarleby berättar också om skeppsvarven, exporten från Keppo såg och många tiggare.",
+  "title": "Ny landningsbrygga på Alön 1857",
+  "summary": "Sommaren 1857 fick Alön en ny brygga för ångfartyget Österbotten och en restaurang för resenärerna. I närheten byggdes ett skepp och en brigg på två varv. Lönerna var goda, men tiggarna var många och skörden såg dålig ut, enligt ett tidningsbrev från Nykarleby.",
   "topics": [
     "sjöfart",
-    "skeppsbyggnad",
-    "handel",
-    "1800-talet"
+    "ångbåt",
+    "skeppsbygge",
+    "Alön"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Törnvik",
+      "alternateNames": [],
+      "roles": [
+        "sjökapten"
+      ],
+      "description": "Drunknade i Jakobstads hamn den 25 juli."
+    },
+    {
+      "name": "Palmén",
+      "alternateNames": [],
+      "roles": [
+        "sjökapten"
+      ],
+      "description": "Drunknade i Jakobstads hamn den 25 juli."
+    }
+  ],
   "places": [
     {
       "name": "Alön",
       "kind": "island",
       "alternateNames": [],
+      "description": "Fick ny landningsbrygga och restaurang 1857.",
       "uses": [
         {
-          "use": "restaurang",
-          "startYear": 1857
+          "use": "brygga"
+        },
+        {
+          "use": "restaurang"
         }
       ],
       "geo": {
@@ -32,7 +52,10 @@
     {
       "name": "Keppo såg",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Keppos såg"
+      ],
+      "description": "Exporterade stora mängder virke.",
       "uses": [
         {
           "use": "såg"
@@ -42,16 +65,34 @@
   ],
   "events": [
     {
-      "title": "Ny landningsbrygga och restauration på Alön",
+      "title": "Brygga och restaurang på Alön",
       "date": {
         "year": 1857,
-        "circa": false
+        "month": 7,
+        "circa": false,
+        "text": "31 Juli"
       },
-      "description": "År 1857 hade en ny landningsbrygga byggts på Alön för ångfartyget Österbotten och en restauration öppnats där.",
+      "description": "Ångfartyget Österbotten fick en ny landningsbrygga på Alön vid Nykarleby, och en restaurang öppnade intill.",
       "people": [],
       "places": [
         "Alön"
       ]
+    },
+    {
+      "title": "Två kaptener drunknar",
+      "date": {
+        "year": 1857,
+        "month": 7,
+        "day": 25,
+        "circa": false,
+        "text": "den 25 Juli"
+      },
+      "description": "De unga sjökaptenerna Törnvik och Palmén seglade omkull och drunknade i Jakobstads hamn.",
+      "people": [
+        "Törnvik",
+        "Palmén"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -60,6 +101,6 @@
   "images": [],
   "contentHash": "2c0efc94d9a592b375947992ddc5299d96fad7704051bd0bbf5e5c0d37acaff8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

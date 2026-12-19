@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/bros1971.htm",
-  "title": "Turistbroschyr från Nykarleby 1971",
-  "summary": "En turistbroschyr från 1971 presenterar Nykarleby som en levande idyll med omkring 1450 invånare. Den lyfter fram Kuddnäs, Jutas slagfält, Juthbacka, kyrkan och museet och listar inkvartering, läkare och annan service.",
+  "title": "Turistbroschyr från Nykarleby år 1971",
+  "summary": "En levande idyll med stolta traditioner, så presenterade sig Nykarleby för turister 1971. Staden hade då omkring 1 450 invånare. Broschyren på svenska och finska visar Kuddnäs, Juthas slagfält, kyrkan och Herlers museum, men lyfter också fram vattentornet, plastindustrin och minknäringen.",
   "topics": [
     "turism",
     "broschyr",
@@ -18,13 +18,27 @@
       ]
     },
     {
-      "name": "Per Brahe",
-      "alternateNames": [
-        "Pehr Brahe"
+      "name": "Mikael Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Gustav II Adolf",
+      "alternateNames": [],
+      "roles": [
+        "kung"
       ],
+      "description": "Grundade staden 1620."
+    },
+    {
+      "name": "Pehr Brahe",
+      "alternateNames": [],
       "roles": [
         "greve"
-      ]
+      ],
+      "description": "Grundade trivialskolan 1640."
     },
     {
       "name": "Georg Carl von Döbeln",
@@ -36,31 +50,52 @@
       ]
     },
     {
-      "name": "Mikael Lybeck",
+      "name": "V. Seidel",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "läkare"
       ]
     },
     {
-      "name": "R. R. Eklund",
+      "name": "T. Sourander",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "läkare"
       ]
     },
     {
-      "name": "Joel Rundt",
+      "name": "H. J. Haapamäki",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "läkare"
       ]
     },
     {
-      "name": "Ernst V. Knape",
+      "name": "L. Sandström",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "tandläkare"
+      ]
+    },
+    {
+      "name": "M. B. Bäck",
+      "alternateNames": [],
+      "roles": [
+        "tandläkare"
+      ]
+    },
+    {
+      "name": "I. Karppinen",
+      "alternateNames": [],
+      "roles": [
+        "veterinär"
+      ]
+    },
+    {
+      "name": "B. Renvall",
+      "alternateNames": [],
+      "roles": [
+        "hälsosyster"
       ]
     }
   ],
@@ -68,12 +103,10 @@
     {
       "name": "Kuddnäs",
       "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "museum"
-        }
+      "alternateNames": [
+        "Kuddnäs Gård"
       ],
+      "description": "Topelius födelsehem.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -84,11 +117,12 @@
       }
     },
     {
-      "name": "Jutas slagfält",
+      "name": "Juthas slagfält",
       "kind": "landmark",
       "alternateNames": [
         "Jutas"
       ],
+      "description": "Slagfält från 1808–09 års krig med von Döbelns medaljong.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -99,10 +133,11 @@
       }
     },
     {
-      "name": "Juthbacka gård",
+      "name": "Juthbacka",
       "kind": "building",
-      "alternateNames": [],
-      "address": "Juthbacka",
+      "alternateNames": [
+        "Juthbacka gård"
+      ],
       "uses": [
         {
           "use": "semesterhem"
@@ -117,9 +152,33 @@
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
-        "match": "address",
+        "match": "name",
         "gazetteerName": "juthbacka",
         "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Mikael Lybecks minnessten",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hade centralantenn för stadsbornas tv-apparater.",
+      "uses": [
+        {
+          "use": "vattentorn"
+        }
+      ],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
@@ -144,11 +203,15 @@
       }
     },
     {
+      "name": "Esplanadgatan",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
       "name": "Herlers museum",
       "kind": "building",
-      "alternateNames": [
-        "Stadsmuseum"
-      ],
+      "alternateNames": [],
+      "description": "Stadsmuseum.",
       "uses": [
         {
           "use": "museum"
@@ -183,7 +246,7 @@
       }
     },
     {
-      "name": "Nykarleby sjukhus",
+      "name": "Sjukhuset",
       "kind": "building",
       "alternateNames": [],
       "address": "Mathesiusgatan 9—11",
@@ -221,43 +284,29 @@
       }
     },
     {
-      "name": "Mikael Lybecks minnessten",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Vattentornet",
+      "name": "Polisstationen",
       "kind": "building",
       "alternateNames": [],
+      "address": "Vid torget",
       "uses": [
         {
-          "use": "vattentorn"
-        }
-      ],
-      "geo": {
-        "lat": 63.524336,
-        "lng": 22.5377093,
-        "match": "name",
-        "gazetteerName": "vattentornet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Esplanadgatan",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby Trivialskola",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "skola",
-          "startYear": 1640
+          "use": "polisstation"
         }
       ]
+    },
+    {
+      "name": "Brunnsholmen",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Syns i älven på broschyrens karta.",
+      "geo": {
+        "lat": 63.51789660647075,
+        "lng": 22.521220181493575,
+        "match": "name",
+        "gazetteerName": "brunnsholmen",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -265,43 +314,31 @@
       "title": "Nykarleby grundas",
       "date": {
         "year": 1620,
-        "circa": false
+        "circa": false,
+        "text": "1620"
       },
-      "description": "År 1620 grundade kung Gustav II Adolf staden Nykarleby.",
-      "people": [],
+      "description": "Kung Gustav II Adolf grundade staden Nykarleby.",
+      "people": [
+        "Gustav II Adolf"
+      ],
       "places": []
     },
     {
       "title": "Trivialskolan grundas",
       "date": {
         "year": 1640,
-        "circa": false
+        "circa": false,
+        "text": "1640"
       },
-      "description": "År 1640 grundade greve Pehr Brahe Nykarleby Trivialskola, Österbottens första lärdomsskola.",
+      "description": "Greve Pehr Brahe grundade Österbottens första lärdomsskola, trivialskolan i Nykarleby.",
       "people": [
-        "Per Brahe"
+        "Pehr Brahe"
       ],
-      "places": [
-        "Nykarleby Trivialskola"
-      ]
-    },
-    {
-      "title": "Zacharias Topelius föds",
-      "date": {
-        "year": 1818,
-        "circa": false
-      },
-      "description": "År 1818 föddes Zacharias Topelius på Kuddnäs i Nykarleby.",
-      "people": [
-        "Zacharias Topelius"
-      ],
-      "places": [
-        "Kuddnäs"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [
     {
       "person": "Zacharias Topelius",
@@ -321,13 +358,13 @@
     {
       "image": 3,
       "places": [
-        "Jutas slagfält"
+        "Juthas slagfält"
       ]
     },
     {
       "image": 4,
       "places": [
-        "Juthbacka gård"
+        "Juthbacka"
       ]
     },
     {
@@ -358,6 +395,6 @@
   ],
   "contentHash": "a2f1cff1c060f9f8c32f6e0835ef870bcb91d3e9dbfd38ec984c8d4ad79a7905",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

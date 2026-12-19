@@ -1,41 +1,42 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/op/markn2jb.htm",
   "title": "Min barndoms marknader II",
-  "summary": "På en marknad i 1890-talets Nykarleby försökte den ryktbare slagskämpen Isotalon-Antti från Härma befria sin son och brorson ur stadens arrest. J. L. Bircks far, polisen J. G. B., kröp in i cellen och hjälpte till att övermanna dem.",
+  "summary": "Under en marknad på 1890-talet försökte den ökände slagskämpen Isotalon-Antti från Härmä frita sin son ur Nykarleby häkte. Polisen J. G. Birck kröp in i cellen och talade de unga männen till rätta, men för att betvinga gubben själv krävdes flera man.",
   "topics": [
     "marknad",
-    "arrest",
     "polis",
-    "slagskämpar",
+    "slagsmål",
+    "häkte",
     "1890-talet"
   ],
   "people": [
     {
-      "name": "J. L. Birck",
-      "alternateNames": [
-        "Johan Ludvig Birck"
-      ],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "J. G. B.",
-      "alternateNames": [],
-      "roles": [
-        "polis"
-      ]
-    },
-    {
       "name": "Isotalon-Antti",
       "alternateNames": [
-        "Storgård-Ant",
-        "I-A"
+        "Storgård-Ant"
       ],
       "birthYear": 1831,
       "deathYear": 1911,
       "roles": [
         "slagskämpe"
+      ],
+      "description": "Beryktad slagskämpe från Härmä som besjungs i folkvisor."
+    },
+    {
+      "name": "J. G. Birck",
+      "alternateNames": [
+        "J. G. B."
+      ],
+      "roles": [
+        "polis"
+      ],
+      "description": "Polis i Nykarleby och författarens far."
+    },
+    {
+      "name": "J. L. Birck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
       ]
     },
     {
@@ -43,23 +44,36 @@
       "alternateNames": [],
       "roles": [
         "fiskal"
-      ]
+      ],
+      "description": "Fick ett slag med en ölflaska på skuldran."
     },
     {
       "name": "Strömmer",
       "alternateNames": [],
       "roles": [
         "borgmästare"
+      ],
+      "description": "Lät Isotalon-Antti gå mot böter till fattigkassan."
+    },
+    {
+      "name": "Rannanjärven-Jukka",
+      "alternateNames": [
+        "Rannanjärvi"
+      ],
+      "roles": [
+        "slagskämpe"
       ]
     }
   ],
   "places": [
     {
-      "name": "stadens arrest",
+      "name": "Nykarleby häkte",
       "kind": "building",
       "alternateNames": [
-        "häktet"
+        "arresten",
+        "stadens arrest"
       ],
+      "description": "Tre arrestrum, ett vaktrum och ett kansli; överfullt under marknadsnätterna.",
       "uses": [
         {
           "use": "häkte"
@@ -69,43 +83,54 @@
   ],
   "events": [
     {
-      "title": "Isotalon-Antti i arresten",
+      "title": "Isotalon-Antti i Nykarleby häkte",
       "date": {
         "year": 1890,
         "endYear": 1899,
         "circa": false,
         "text": "på en marknad på 1890-talet"
       },
-      "description": "Slagskämpen Isotalon-Antti öppnade arrestrummen i Nykarleby för att befria sina släktingar men blev själv inlåst och belagd med järn.",
+      "description": "Isotalon-Antti släppte ut arrestanterna i Nykarleby häkte och blev själv övermannad och kedjad vid cellväggen.",
       "people": [
         "Isotalon-Antti",
-        "J. G. B.",
+        "J. G. Birck",
         "Aminoff"
       ],
       "places": [
-        "stadens arrest"
+        "Nykarleby häkte"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "I gryningen kliver den väldige Isotalon-Antti in i vaktrummet, slår upp alla cellerna och ropar ut fångarna inför tio skräckslagna vakter. Snart sitter han själv i cellen och håller emot ett brandkäx, tills polisen J. G. B. kryper in under vakternas armar.",
-    "reason": "Dramatisk kraftmätning med komik, en lugn hjälte och en oväntat mild dom.",
+    "pitch": "Klockan fyra på morgonen står Isotalon-Antti i häktet för att hämta sin son. Han öppnar alla celldörrar och kallar ut fångarna. När han själv till slut sitter inspärrad med handklovar som tillhygge vågar ingen gå in, utom polisen Birck, som kryper in under kamraternas armar.",
+    "reason": "Action, en legendarisk slagskämpe och ett oväntat ödmjukt slut i rätten.",
     "characters": [
       "Isotalon-Antti",
-      "J. G. B.",
+      "J. G. Birck",
       "Aminoff",
       "Strömmer"
     ],
     "places": [
-      "stadens arrest"
+      "Nykarleby häkte"
     ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "J. G. Birck",
+      "place": "Nykarleby häkte",
+      "relation": "worked"
+    },
+    {
+      "person": "Aminoff",
+      "place": "Nykarleby häkte",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "33f5d4008d38522132c226fe4289fdc55c3554c6ec66a4e73e0470c8f300d0e2",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

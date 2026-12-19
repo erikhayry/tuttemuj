@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/hallratt.htm",
-  "title": "Hallrätten upphävs",
-  "summary": "Hallrätten, där magistraten dömde i mål om hantverkare och fabriker, upphörde 1861 men åberopades i Nykarleby ännu 1876. Texten listar också stadens verkstäder 1856 och J. W. Nesslers filhuggeri.",
+  "title": "Hallrätten upphäves",
+  "summary": "Garvargesällen Johan Monsin stämde 1876 sin arbetsgivare Jakob Eng på Nygård för att få sluta sin tjänst. Målet blev troligen det sista inför hallrätten i Nykarleby, där magistraten dömde i hantverkares tvister. Sidan räknar också upp stadens verkstäder 1856, från bagare och hattmakare till tobaksspinneri och urmakare.",
   "topics": [
-    "hallrätten",
     "hantverk",
-    "industri",
-    "magistraten",
-    "filhuggeri"
+    "hallrätten",
+    "rättstvist",
+    "industri"
   ],
   "people": [
     {
@@ -15,7 +14,8 @@
       "alternateNames": [],
       "roles": [
         "garvargesäll"
-      ]
+      ],
+      "description": "Från Kyrkoby i Nykarleby socken."
     },
     {
       "name": "Jakob Eng",
@@ -24,20 +24,21 @@
       ],
       "roles": [
         "garvarfabrikant"
-      ]
-    },
-    {
-      "name": "Richtman",
-      "alternateNames": [],
-      "roles": [
-        "gesäll"
-      ]
+      ],
+      "description": "Ägde läderfabrik och tobaksspinneri på Nygård."
     },
     {
       "name": "Stefanus Salonen",
       "alternateNames": [],
       "roles": [
         "garveriarbetare"
+      ]
+    },
+    {
+      "name": "Richtman",
+      "alternateNames": [],
+      "roles": [
+        "garvargesäll"
       ]
     },
     {
@@ -55,10 +56,13 @@
       ]
     },
     {
+      "name": "G. A. Eklund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
       "name": "J. W. Forsberg",
-      "alternateNames": [
-        "J. W.Forsberg"
-      ],
+      "alternateNames": [],
       "roles": [
         "färgare"
       ]
@@ -92,6 +96,11 @@
       ]
     },
     {
+      "name": "J. W. Sjöström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
       "name": "J. W. Gummerus",
       "alternateNames": [],
       "roles": [
@@ -120,10 +129,24 @@
       ]
     },
     {
-      "name": "J. Fellman",
+      "name": "J. Lingonblad",
       "alternateNames": [],
       "roles": [
-        "urmakare"
+        "skomakare"
+      ]
+    },
+    {
+      "name": "A. J. Kronström",
+      "alternateNames": [],
+      "roles": [
+        "skomakare"
+      ]
+    },
+    {
+      "name": "S. Rosblom",
+      "alternateNames": [],
+      "roles": [
+        "snickare"
       ]
     },
     {
@@ -134,33 +157,35 @@
       ]
     },
     {
+      "name": "J. Fellman",
+      "alternateNames": [],
+      "roles": [
+        "urmakare"
+      ]
+    },
+    {
       "name": "E. Rechardt",
       "alternateNames": [],
       "roles": [
-        "fabrikör"
+        "glasbruksägare"
       ]
     },
     {
       "name": "O. v. Essen",
       "alternateNames": [],
       "roles": [
-        "fabrikör"
+        "oljeslageriägare"
       ]
     },
     {
       "name": "J. W. Nessler",
       "alternateNames": [],
+      "deathYear": 1910,
       "roles": [
         "klockare",
-        "företagare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+        "filhuggare"
+      ],
+      "description": "Drev filhuggeri från 1875 och spikfabrik från 1908."
     }
   ],
   "places": [
@@ -168,9 +193,24 @@
       "name": "Nygårds läderfabrik",
       "kind": "building",
       "alternateNames": [],
+      "address": "Nygård, Nykarleby socken",
+      "description": "Jakob Engs garveri.",
       "uses": [
         {
-          "use": "läderfabrik"
+          "use": "garveri",
+          "startYear": 1856
+        }
+      ]
+    },
+    {
+      "name": "Nygårds tobaksspinneri",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Nygård, Nykarleby socken",
+      "uses": [
+        {
+          "use": "tobaksspinneri",
+          "startYear": 1852
         }
       ]
     },
@@ -178,11 +218,6 @@
       "name": "Nygård",
       "kind": "farm",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "tobaksspinneri"
-        }
-      ],
       "geo": {
         "lat": 63.5182477084895,
         "lng": 22.52465889479854,
@@ -193,37 +228,28 @@
       }
     },
     {
-      "name": "Kyrkoby",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52242678353371,
-        "lng": 22.529290896854878,
-        "match": "name",
-        "gazetteerName": "kyrkoby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Sandnäs glas- och fajansfabrik",
+      "name": "Sandnäs glasbruk",
       "kind": "building",
       "alternateNames": [
-        "Sandnäs"
+        "Glas- och fajansfabrik i Sandnäs"
       ],
+      "address": "Sandnäs, Munsala",
       "uses": [
         {
-          "use": "glasfabrik"
+          "use": "glasbruk",
+          "startYear": 1847
         }
       ]
     },
     {
       "name": "Keppo",
-      "kind": "village",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Oljeslageri med privilegium från 1851.",
       "uses": [
         {
-          "use": "oljeslageri"
+          "use": "oljeslageri",
+          "startYear": 1851
         }
       ],
       "geo": {
@@ -241,33 +267,38 @@
       "title": "Hallrätten upphör",
       "date": {
         "year": 1861,
-        "circa": false
+        "circa": false,
+        "text": "till 1861"
       },
-      "description": "Hallrättsinstitutionen, som hantverkare och fabriker i Nykarleby lytt under, upphörde officiellt.",
+      "description": "Hallrätten, som styrt hantverk och fabriker, avskaffades officiellt men fortsatte att åberopas i Nykarleby.",
       "people": [],
       "places": []
     },
     {
-      "title": "Privilegium på filhuggeri",
+      "title": "Nessler får starta filhuggeri",
       "date": {
         "year": 1875,
         "month": 12,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "Den 13 dec. 1875"
       },
-      "description": "Klockaren J. W. Nessler i Nykarleby fick privilegium på ett filhuggeri som han drev till 1910.",
+      "description": "Klockaren J. W. Nessler fick privilegium på ett filhuggeri i Nykarleby, som han drev till 1910.",
       "people": [
         "J. W. Nessler"
       ],
       "places": []
     },
     {
-      "title": "Sista hallrättsmålet",
+      "title": "Gesällen och garvaren förliks",
       "date": {
         "year": 1876,
-        "circa": false
+        "month": 5,
+        "day": 8,
+        "circa": false,
+        "text": "Den 8 maj 1876"
       },
-      "description": "Garvargesällen Johan Monsin stämde fabrikanten Jakob Eng inför magistraten som hallrätt, och saken slutade i förlikning.",
+      "description": "Garvargesällen Johan Monsin och Jakob Eng på Nygård gjorde upp i godo, i vad som troligen var det sista målet inför hallrätten i Nykarleby.",
       "people": [
         "Johan Monsin",
         "Jakob Eng"
@@ -275,21 +306,20 @@
       "places": [
         "Nygårds läderfabrik"
       ]
-    },
-    {
-      "title": "Spikfabrik startas",
-      "date": {
-        "year": 1908,
-        "circa": false
-      },
-      "description": "J. W. Nessler startade en spikfabrik som var i gång till hans död.",
-      "people": [
-        "J. W. Nessler"
-      ],
-      "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Gesällen Johan Monsin vill lämna garvaren Jakob Eng, men Eng vägrar släppa honom och hävdar att de kommit överens om ett år mot lön och ett par stövlar. Monsin drar sin husbonde inför rätta, vittnen kallas, och till slut gör de upp.",
+    "reason": "En ung arbetares kamp mot sin husbonde är en klar konflikt med början och slut.",
+    "characters": [
+      "Johan Monsin",
+      "Jakob Eng"
+    ],
+    "places": [
+      "Nygårds läderfabrik"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
@@ -298,14 +328,29 @@
       "relation": "owned"
     },
     {
+      "person": "Jakob Eng",
+      "place": "Nygårds tobaksspinneri",
+      "relation": "ran"
+    },
+    {
       "person": "Johan Monsin",
       "place": "Nygårds läderfabrik",
       "relation": "worked"
+    },
+    {
+      "person": "E. Rechardt",
+      "place": "Sandnäs glasbruk",
+      "relation": "ran"
+    },
+    {
+      "person": "O. v. Essen",
+      "place": "Keppo",
+      "relation": "ran"
     }
   ],
   "images": [],
   "contentHash": "d6b3c701d98913bc50383911b0c046fe71327bafbce1bf36c31ceeeab269fc0b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

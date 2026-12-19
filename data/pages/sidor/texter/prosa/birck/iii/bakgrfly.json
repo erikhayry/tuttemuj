@@ -1,90 +1,100 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/bakgrfly.htm",
-  "title": "Bakgrunden till flyttningen av hamnen",
-  "summary": "På 1860-talet räckte hamnarna vid Åminne, Djupsten och Alörn inte längre för den växande exporten av sågvirke och livsmedel. Handelsmän byggde en väg från Rehmahlsbacken till Bonäsfjärden – första steget i hamnflytten till Västra stranden.",
+  "title": "Bakgrunden till flyttningen",
+  "summary": "Den gamla hamnen vid Åminne blev för trång när plankorna tog över efter tjäran på 1860-talet. Varor måste ros ut till fartygen i slupar. Sågägaren von Essen började därför släpa sitt virke till Bonäsfjärden, och 1862 fick Hedström och Roos bygga en väg dit.",
   "topics": [
     "hamn",
-    "trävaruexport",
-    "Keppo såg",
-    "ångbåtstrafik",
-    "vägbygge"
+    "sågverk",
+    "trävaror",
+    "export",
+    "sjöfart"
   ],
   "people": [
     {
-      "name": "G. A. Lindqvist",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Otto v. Essen",
       "alternateNames": [
-        "v. Essen"
+        "von Essen"
       ],
-      "roles": []
+      "deathYear": 1876,
+      "roles": [
+        "sågägare",
+        "godsägare"
+      ],
+      "description": "Köpte Keppo 1838 och exporterade plankor över Munkgrundet."
+    },
+    {
+      "name": "G. A. Lindqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sålde Keppo hemman och såg 1838."
     },
     {
       "name": "Peter Malm",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handelsman"
+      ],
+      "description": "Delägare i Keppo såg från 1840; från Jakobstad."
     },
     {
       "name": "Otto Malm",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Peter Malm jun.",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Grundfeldt",
-      "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handelsman"
+      ],
+      "description": "Tog över faderns del 1860 och köpte hela sågen 1876."
     },
     {
       "name": "G. M. Hedström",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Byggde en sommarstuga och en väg till Bonäsfjärden."
     },
     {
       "name": "Elias Roos",
-      "alternateNames": [
-        "Roos"
-      ],
-      "roles": []
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fick 1862 rätt att bygga vägen tillsammans med Hedström."
     },
     {
       "name": "Frans Hedström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Var med och byggde briggen Toimi."
+    },
+    {
+      "name": "Carl Grundfeldt",
+      "alternateNames": [
+        "Grundfeldt"
+      ],
+      "roles": [
+        "handelsman"
+      ],
+      "description": "Fick brev 1864 om plancksläpningen."
     },
     {
       "name": "N. F. Nordman",
       "alternateNames": [],
       "roles": [
         "förvaltare"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Delade upp virket vid sågen från 1871."
     }
   ],
   "places": [
     {
       "name": "Åminne",
-      "kind": "other",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Gamla hamnen med packhus och magasin.",
+      "description": "Gamla hamnen 1,5 km från staden, med stenkaj, 4 packhus och 25 magasin.",
       "uses": [
         {
           "use": "hamn"
+        },
+        {
+          "use": "magasin"
         }
       ],
       "geo": {
@@ -100,6 +110,7 @@
       "name": "Djupsten",
       "kind": "other",
       "alternateNames": [],
+      "description": "Lastplats och skeppsbyggeri.",
       "uses": [
         {
           "use": "hamn"
@@ -118,6 +129,7 @@
       "name": "Alörn",
       "kind": "island",
       "alternateNames": [],
+      "description": "Yttre hamn där fartyg lastades från slupar.",
       "uses": [
         {
           "use": "hamn"
@@ -134,8 +146,10 @@
     },
     {
       "name": "Beckbruket",
-      "kind": "other",
+      "kind": "building",
       "alternateNames": [],
+      "address": "på andra sidan älven från Åminne",
+      "description": "Beckbruk med sju magasin.",
       "uses": [
         {
           "use": "beckbruk"
@@ -143,73 +157,77 @@
       ]
     },
     {
-      "name": "Alörsfjärden",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.58629777431156,
-        "lng": 22.447330826826224,
-        "match": "name",
-        "gazetteerName": "alörsfjärden",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Djupstensfjärden",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
       "name": "Keppo såg",
-      "kind": "other",
+      "kind": "building",
       "alternateNames": [],
-      "address": "vid älven omkring 20 km från Nykarleby",
+      "description": "Största sågen, brann 1869 och 1893.",
       "uses": [
         {
-          "use": "såg"
+          "use": "såg",
+          "endYear": 1893
         }
       ]
+    },
+    {
+      "name": "Haraldsfors såg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Sågkvarn anlagd 1787.",
+      "uses": [
+        {
+          "use": "såg",
+          "startYear": 1787
+        }
+      ]
+    },
+    {
+      "name": "Kärrfors såg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Sågkvarn anlagd 1787.",
+      "uses": [
+        {
+          "use": "såg",
+          "startYear": 1787
+        }
+      ]
+    },
+    {
+      "name": "Bonäs varv",
+      "kind": "other",
+      "alternateNames": [],
+      "address": "Bonäs",
+      "description": "Här byggdes briggen Toimi 1858.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        }
+      ],
+      "geo": {
+        "lat": 63.42140101603979,
+        "lng": 22.262697788821946,
+        "match": "address",
+        "gazetteerName": "bonäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     },
     {
       "name": "Bonäsfjärden",
       "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Juthas",
-      "kind": "other",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "description": "Hit släpade von Essen sina plankor."
     },
     {
-      "name": "Rehmahlsbacken",
-      "kind": "landmark",
-      "alternateNames": [
-        "Remahlsbacken"
-      ]
-    },
-    {
-      "name": "Westra Strand",
-      "kind": "other",
+      "name": "Munkgrundet",
+      "kind": "island",
       "alternateNames": [],
+      "description": "Von Essens plankor lastades här från 1863.",
       "uses": [
         {
           "use": "hamn"
         }
-      ]
-    },
-    {
-      "name": "Munkgrundet",
-      "kind": "other",
-      "alternateNames": [],
+      ],
       "geo": {
         "lat": 63.4945965,
         "lng": 22.4341026,
@@ -218,6 +236,30 @@
         "gazetteerKind": "island",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Westra strand",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Namnet på det nya hamnområdet 1864–1865.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ]
+    },
+    {
+      "name": "Rehmahlsbacken",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Härifrån skulle den nya vägen gå till havet."
+    },
+    {
+      "name": "Hedströms sommarstuga",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "nära den blivande ångbåtsbryggan",
+      "description": "Nåddes bara på en gångstig genom skogen eller med båt."
     }
   ],
   "events": [
@@ -225,28 +267,31 @@
       "title": "Briggen Toimi byggs",
       "date": {
         "year": 1858,
-        "circa": false
+        "circa": false,
+        "text": "Redan 1858"
       },
-      "description": "Briggen Toimi byggdes på Bonäs varv för att exportera v. Essens plankor.",
+      "description": "Hedström, von Essen och Roos lät bygga briggen Toimi på Bonäs varv för att frakta plankor.",
       "people": [
         "G. M. Hedström",
         "Otto v. Essen",
         "Elias Roos",
         "Frans Hedström"
       ],
-      "places": []
+      "places": [
+        "Bonäs varv"
+      ]
     },
     {
-      "title": "Väg till Bonäsfjärden",
+      "title": "Vägen till Bonäsfjärden",
       "date": {
         "year": 1862,
         "circa": false,
         "text": "hösten 1862"
       },
-      "description": "Roos och handlanden G. M. Hedström fick rätt att anlägga en väg från Rehmahlsbacken till Bonäsfjärden för att skeppa ut virke.",
+      "description": "Roos och Hedström fick lov att bygga en väg från Rehmahlsbacken till havet, första steget mot en ny hamn för Nykarleby.",
       "people": [
-        "Elias Roos",
-        "G. M. Hedström"
+        "G. M. Hedström",
+        "Elias Roos"
       ],
       "places": [
         "Rehmahlsbacken",
@@ -259,33 +304,23 @@
         "year": 1869,
         "month": 9,
         "day": 9,
-        "circa": false
+        "circa": false,
+        "text": "Den 9 sept. 1869"
       },
-      "description": "Keppo såg vid älven brann ner men byggdes genast upp igen.",
+      "description": "Keppo såg brann ner och byggdes upp igen direkt.",
       "people": [],
       "places": [
         "Keppo såg"
       ]
     },
     {
-      "title": "Malm köper sågen",
-      "date": {
-        "year": 1876,
-        "circa": false
-      },
-      "description": "Efter en process köpte Malm hela Keppo såg av v. Essen.",
-      "people": [],
-      "places": [
-        "Keppo såg"
-      ]
-    },
-    {
-      "title": "Sågen brinner för andra gången",
+      "title": "Keppo såg brinner igen",
       "date": {
         "year": 1893,
-        "circa": false
+        "circa": false,
+        "text": "År 1893"
       },
-      "description": "Keppo såg brann ner på nytt och byggdes inte upp mera.",
+      "description": "Keppo såg brann för andra gången och byggdes aldrig upp igen.",
       "people": [],
       "places": [
         "Keppo såg"
@@ -296,22 +331,46 @@
   "pageType": "article",
   "relations": [
     {
+      "person": "Otto v. Essen",
+      "place": "Keppo såg",
+      "relation": "owned",
+      "startYear": 1838,
+      "endYear": 1876
+    },
+    {
       "person": "G. A. Lindqvist",
       "place": "Keppo såg",
       "relation": "owned",
       "endYear": 1838
     },
     {
-      "person": "Otto v. Essen",
+      "person": "Peter Malm",
       "place": "Keppo såg",
       "relation": "owned",
-      "startYear": 1838,
-      "endYear": 1876
+      "startYear": 1840,
+      "endYear": 1860
+    },
+    {
+      "person": "Otto Malm",
+      "place": "Keppo såg",
+      "relation": "owned",
+      "startYear": 1860
+    },
+    {
+      "person": "N. F. Nordman",
+      "place": "Keppo såg",
+      "relation": "worked",
+      "startYear": 1871
+    },
+    {
+      "person": "G. M. Hedström",
+      "place": "Hedströms sommarstuga",
+      "relation": "built"
     }
   ],
   "images": [],
   "contentHash": "e18b74db959c96684f2dbaf3e27a984838dadc16a69e4f7cfdcedf7b629a0a50",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

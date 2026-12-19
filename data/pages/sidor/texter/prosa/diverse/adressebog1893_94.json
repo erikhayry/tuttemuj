@@ -1,75 +1,67 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/adressebog1893_94.html",
-  "title": "Adressebog 1893–94: fabriker i Nykarleby",
-  "summary": "En dansk adressbok från 1893–94 listar fabrikerna i Nykarlebytrakten. Här finns J.W. Nesslers tryckeri och filfabriker, Nygårds ölbryggeri, läderfabriker, Sandnäs glasbruk och en tändsticksfabrik.",
+  "title": "Fabriker i Nykarleby i Adressebog for Danmark, Sverige, Norge og Finland 1893–94",
+  "summary": "En dansk adressbok från 1893–94 visar vilka fabriker Nykarleby hade då: tryckeri, ölbryggeri, filfabrik, garverier och tändsticksfabrik. J. W. Nessler står för både tryckeriet och filerna, och glasbruket i Sandnäs listas under Kovjoki, närmaste järnvägsstation.",
   "topics": [
     "industri",
     "fabriker",
-    "1890-talet",
-    "näringsliv"
+    "hantverk",
+    "adressbok"
   ],
   "people": [
     {
       "name": "J. W. Nessler",
-      "alternateNames": [
-        "J.W. Nessler"
-      ],
+      "alternateNames": [],
       "roles": [
-        "fabrikant",
+        "fabrikör",
         "boktryckare"
-      ]
+      ],
+      "description": "Hade tryckeri och filfabrik."
     },
     {
       "name": "A. J. Thulin",
       "alternateNames": [],
       "roles": [
-        "fabrikant"
-      ]
+        "garvare"
+      ],
+      "description": "Hade läderfabrik."
     },
     {
       "name": "Johan Eng",
       "alternateNames": [],
       "roles": [
-        "fabrikant"
-      ]
-    },
-    {
-      "name": "Dan Kronqvist",
-      "alternateNames": [],
-      "roles": []
+        "garvare"
+      ],
+      "description": "Hade läderfabrik på Nygårds hemman."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "other",
+      "name": "Nesslers tryckeri",
+      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "tryckeri"
+        }
+      ]
     },
     {
-      "name": "Kovjoki",
-      "kind": "village",
+      "name": "Nesslers filhuggeri",
+      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.54094130000001,
-        "lng": 22.696428,
-        "match": "name",
-        "gazetteerName": "kovjoki",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
+      "uses": [
+        {
+          "use": "filfabrik"
+        }
+      ]
     },
     {
       "name": "Nygårds ölbryggeri",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nygårds Ölbryggeri"
+      ],
       "uses": [
         {
           "use": "bryggeri"
@@ -77,14 +69,29 @@
       ]
     },
     {
-      "name": "Nygård",
-      "kind": "farm",
+      "name": "Thulins garveri",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Hemman med Johan Engs läderfabrik.",
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ]
+    },
+    {
+      "name": "Engs garveri",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Nygård hemman",
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ],
       "geo": {
         "lat": 63.5182477084895,
         "lng": 22.52465889479854,
-        "match": "name",
+        "match": "address",
         "gazetteerName": "nygårds hemman",
         "gazetteerKind": "farm",
         "source": "manual"
@@ -101,6 +108,19 @@
       ]
     },
     {
+      "name": "Kiitola",
+      "kind": "building",
+      "alternateNames": [
+        "Kiitola Shoddyfabrik"
+      ],
+      "description": "Fabrik i Jeppo.",
+      "uses": [
+        {
+          "use": "textilfabrik"
+        }
+      ]
+    },
+    {
       "name": "Nykarleby tändsticksfabrik",
       "kind": "building",
       "alternateNames": [],
@@ -111,41 +131,14 @@
       ]
     },
     {
-      "name": "Kiitola shoddyfabrik",
+      "name": "Munsala läderfabrik",
       "kind": "building",
       "alternateNames": [],
-      "description": "Fabrik i Jeppo kapell.",
       "uses": [
         {
-          "use": "shoddyfabrik"
+          "use": "garveri"
         }
       ]
-    },
-    {
-      "name": "Jeppo",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4079847,
-        "lng": 22.6471336,
-        "match": "name",
-        "gazetteerName": "jeppo",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [],
@@ -153,14 +146,29 @@
   "pageType": "list",
   "relations": [
     {
+      "person": "J. W. Nessler",
+      "place": "Nesslers tryckeri",
+      "relation": "ran"
+    },
+    {
+      "person": "J. W. Nessler",
+      "place": "Nesslers filhuggeri",
+      "relation": "ran"
+    },
+    {
+      "person": "A. J. Thulin",
+      "place": "Thulins garveri",
+      "relation": "ran"
+    },
+    {
       "person": "Johan Eng",
-      "place": "Nygård",
+      "place": "Engs garveri",
       "relation": "ran"
     }
   ],
   "images": [],
   "contentHash": "1e59a0b4cfc30e0a580fbc83492aaf19bbc4ed84fed9c60a2f248d6d3ee9fe27",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:00:08.362Z"
 }

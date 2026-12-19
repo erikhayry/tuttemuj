@@ -1,13 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/mirka.htm",
-  "title": "Mirka Oy Keppo Ab",
-  "summary": "Slippapperstillverkaren Mirka flyttade 1962 från Helsingfors till Kiitola fabriker i Jeppo. Efter en fusion med Oy Keppo Ab 1973 fick företaget en ny industrihall och växte snabbt.",
+  "title": "Mirka OY Keppo AB",
+  "summary": "Mirka i Jeppo gör slippapper och flyttade hit från Helsingfors 1962, till Kiitola fabriker. Med en ny industrihall 1973 växte företaget snabbt, och 1975 var det med 72 anställda stadens näst största arbetsplats. Hälften av produktionen gick på export.",
   "topics": [
     "industri",
-    "Mirka",
     "slippapper",
-    "Jeppo",
-    "1970-talet"
+    "export"
   ],
   "people": [
     {
@@ -21,23 +19,13 @@
       "name": "Emil Höglund",
       "alternateNames": [],
       "roles": [
-        "bergsråd",
-        "delägare"
+        "bergsråd"
       ]
     },
     {
       "name": "Stefan Gustavsson",
       "alternateNames": [],
-      "roles": [
-        "representant"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -47,32 +35,40 @@
       "alternateNames": [
         "Mirka Oy Keppo Ab"
       ],
+      "address": "Jeppo",
+      "description": "Industrihall från 1973 för slipmaterial.",
+      "uses": [
+        {
+          "use": "slippappersfabrik",
+          "startYear": 1973
+        }
+      ],
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "address",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kiitola fabriker",
+      "kind": "building",
+      "alternateNames": [
+        "Kiitola"
+      ],
+      "address": "Jeppo",
       "uses": [
         {
           "use": "slippappersfabrik",
           "startYear": 1962
         }
-      ]
-    },
-    {
-      "name": "Kiitola fabriker",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "sandpappersfabrik",
-          "startYear": 1962
-        }
-      ]
-    },
-    {
-      "name": "Jeppo",
-      "kind": "village",
-      "alternateNames": [],
+      ],
       "geo": {
         "lat": 63.4079847,
         "lng": 22.6471336,
-        "match": "name",
+        "match": "address",
         "gazetteerName": "jeppo",
         "gazetteerKind": "village",
         "source": "nkby-2018"
@@ -84,28 +80,28 @@
       "title": "Mirka flyttar till Jeppo",
       "date": {
         "year": 1962,
-        "circa": false
+        "circa": false,
+        "text": "1962"
       },
-      "description": "Företaget Mirka, grundat 1943 i Helsingfors, flyttade till Kiitola fabriker i Jeppo.",
+      "description": "Slippappersföretaget Mirka, grundat 1943 i Helsingfors, flyttade till Kiitola fabriker i Jeppo när Emil Höglund blev delägare.",
       "people": [
         "Emil Höglund"
       ],
       "places": [
-        "Kiitola fabriker",
-        "Jeppo"
+        "Kiitola fabriker"
       ]
     },
     {
-      "title": "Fusion och ny industrihall",
+      "title": "Ny industrihall",
       "date": {
         "year": 1973,
-        "circa": false
+        "circa": false,
+        "text": "År 1973"
       },
-      "description": "Mirka gick samman med Oy Keppo Ab och tog en ny industrihall i Jeppo i bruk.",
+      "description": "Mirka gick ihop med Oy Keppo Ab och tog en ny fabrikshall i bruk i Jeppo.",
       "people": [],
       "places": [
-        "Mirka",
-        "Jeppo"
+        "Mirka"
       ]
     }
   ],
@@ -115,12 +111,14 @@
     {
       "person": "Henry Lindgård",
       "place": "Mirka",
-      "relation": "ran"
+      "relation": "worked",
+      "startYear": 1975,
+      "endYear": 1975
     }
   ],
   "images": [],
   "contentHash": "ea5c649b78545dcf569d493a4c66010697674ce9411158ac315da4586ebdf3d1",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

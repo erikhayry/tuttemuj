@@ -1,61 +1,94 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/majniemi_ex.html",
-  "title": "Majniemi, av Aarne i Excelsior 1888",
-  "summary": "En skildring från 1888 av Majniemi, Zacharias Topelius sommarstuga på Alön nordväst om Nykarleby, som hans hustru köpte 1855. Texten berättar om familjens somrar med fiske, båtfärder och sagonamn på stenar och skär.",
+  "title": "Majniemi",
+  "summary": "Topelius hustru köpte i smyg en sommarstuga på Alön medan han var utomlands 1855. Här fiskade familjen Topelius i tretton somrar, trots att det saknades brunn och köket sades spöka. En skribent besökte den tomma tomten på 1880-talet och skrev ner minnena.",
   "topics": [
-    "topelius",
-    "sommarstuga",
-    "skärgården",
+    "Topelius",
+    "Alön",
+    "sommarliv",
     "fiske",
-    "1850-talet"
+    "skärgården"
   ],
   "people": [
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
-        "Z. Topelius",
         "Z. T."
       ],
       "roles": [
-        "professor",
         "författare",
-        "redaktör"
-      ]
+        "professor"
+      ],
+      "description": "Tillbringade somrarna 1855–1877 på Majniemi och älskade att fiska."
+    },
+    {
+      "name": "Topelius hustru",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skaldens hustru, som köpte stället och gav det sitt namn."
     },
     {
       "name": "Doktorinnan Topelius",
       "alternateNames": [
         "doktorinnan"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Skaldens mor på Kuddnäs."
+    },
+    {
+      "name": "Collander",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde stugan före Topelius."
     },
     {
       "name": "Lybeck",
-      "alternateNames": [
-        "rådman Lybeck"
-      ],
+      "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Köpte Majniemi 1877 och sålde sedan husen."
     },
     {
-      "name": "Catrin Wiik",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Peter Gullback",
+      "name": "Aarne",
       "alternateNames": [],
       "roles": [
-        "fotograf"
-      ]
+        "författare"
+      ],
+      "description": "Skrev texten i kalendern Excelsior 1888."
     }
   ],
   "places": [
     {
+      "name": "Majniemi",
+      "kind": "building",
+      "alternateNames": [
+        "Collanderska stugan"
+      ],
+      "description": "Familjen Topelius sommarstuga på Lill-Alöns sydligaste udde.",
+      "uses": [
+        {
+          "use": "sommarstuga",
+          "startYear": 1855,
+          "endYear": 1877
+        }
+      ],
+      "nameOrigin": "Stugan fick sitt nya namn efter Topelius hustru, som köpte den 1855.",
+      "geo": {
+        "lat": 63.5733301,
+        "lng": 22.4538428,
+        "match": "name",
+        "gazetteerName": "majniemi",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Alön",
       "kind": "island",
       "alternateNames": [],
+      "description": "Lummig ö en timmes väg från staden, barrskog i norr och lövskog i söder.",
+      "nameOrigin": "Ön har fått sitt namn av alarna som växer längs stränderna.",
       "geo": {
         "lat": 63.58288673778681,
         "lng": 22.426419952651553,
@@ -67,34 +100,15 @@
     },
     {
       "name": "Lill-Alön",
-      "kind": "other",
+      "kind": "island",
       "alternateNames": [],
-      "description": "Alöns sydöstra del."
-    },
-    {
-      "name": "Majniemi",
-      "kind": "building",
-      "alternateNames": [
-        "Collanderska stugan"
-      ],
-      "uses": [
-        {
-          "use": "sommarstuga"
-        }
-      ],
-      "geo": {
-        "lat": 63.5733301,
-        "lng": 22.4538428,
-        "match": "name",
-        "gazetteerName": "majniemi",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Öns sydöstra del där Majniemi låg."
     },
     {
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius mors gård strax utanför Nykarleby.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -105,24 +119,37 @@
       }
     },
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Nykarleby elf"
-      ],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
+      "name": "Per Matts sten",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Sten som fick en egen saga."
     },
     {
-      "name": "Ragnörn",
-      "kind": "waterbody",
+      "name": "Gamla stugan på Alön",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Fiskarkoja på norra udden, sedan länge förstörd.",
+      "uses": [
+        {
+          "use": "fiskarkoja"
+        }
+      ]
+    },
+    {
+      "name": "Fjäderholmarna",
+      "kind": "island",
+      "alternateNames": [
+        "Fjäderholmarne"
+      ],
+      "description": "Små steniga skär som gav upphov till en saga."
+    },
+    {
+      "name": "Ragnörns fors",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Ragnörn"
+      ],
+      "description": "Liten fors där Topelius gärna metade id.",
       "geo": {
         "lat": 63.51797704112232,
         "lng": 22.52131347383679,
@@ -135,12 +162,16 @@
     {
       "name": "Lepugubben",
       "kind": "other",
-      "alternateNames": []
+      "alternateNames": [
+        "Lepugubbcn"
+      ],
+      "description": "Passerades på båtfärden till Alön."
     },
     {
       "name": "Åminne",
       "kind": "other",
       "alternateNames": [],
+      "description": "Här mynnar älven i havet.",
       "geo": {
         "lat": 63.55428336823829,
         "lng": 22.522567420169104,
@@ -151,14 +182,27 @@
       }
     },
     {
-      "name": "Fjäderholmarne",
-      "kind": "island",
-      "alternateNames": []
+      "name": "Kanalen",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Grävd kanal som kortade vägen till Majniemi."
+    },
+    {
+      "name": "Skeppsvarvet på Alön",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här byggdes många fartyg, men på 1880-talet låg bara barlast kvar.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        }
+      ]
     },
     {
       "name": "Andra sjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
+      "description": "Hit flyttades hamnen, och då lämnade de flesta Alön.",
       "uses": [
         {
           "use": "hamn"
@@ -172,28 +216,21 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Skeppsvarvet på Alön",
-      "kind": "other",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "skeppsvarv"
-        }
-      ]
     }
   ],
   "events": [
     {
-      "title": "Topelius hustru köper Majniemi",
+      "title": "Topelius får Majniemi",
       "date": {
         "year": 1855,
-        "circa": false
+        "circa": false,
+        "text": "1855"
       },
-      "description": "År 1855 köpte Zacharias Topelius hustru sommarstugan på Alön medan han var på resa, och stället fick namnet Majniemi.",
+      "description": "Topelius hustru köpte stugan på Alön medan maken reste i London och Paris, och överraskade honom med den.",
       "people": [
-        "Zacharias Topelius"
+        "Zacharias Topelius",
+        "Topelius hustru",
+        "Collander"
       ],
       "places": [
         "Majniemi",
@@ -201,28 +238,31 @@
       ]
     },
     {
-      "title": "Rådman Lybeck köper Majniemi",
+      "title": "Majniemi säljs",
       "date": {
         "year": 1877,
-        "circa": false
+        "circa": false,
+        "text": "1877"
       },
-      "description": "År 1877 köpte rådman Lybeck Majniemi, underhöll byggnaderna ett par år och sålde dem sedan för bortflyttning.",
+      "description": "Rådman Lybeck köpte Majniemi och lät senare föra bort husen.",
       "people": [
-        "Lybeck"
+        "Lybeck",
+        "Zacharias Topelius"
       ],
       "places": [
         "Majniemi"
       ]
     },
     {
-      "title": "Storm fäller den gamla alen",
+      "title": "Stormen fäller alen",
       "date": {
         "year": 1887,
         "month": 7,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 Juli 1887"
       },
-      "description": "Den stora alen vid Majniemis veranda föll i stormen den 3 juli 1887.",
+      "description": "En storm fällde den gamla alen som kallades hustomten på Majniemi.",
       "people": [],
       "places": [
         "Majniemi"
@@ -231,13 +271,15 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Topelius hustru köper i hemlighet en röd liten stuga på Alön och inför honom där som överraskning. Sedan följer somrar med soluppgångsfiske, spökkök och sagor om varje sten vid stranden.",
-    "reason": "En varm överraskningsberättelse med känd huvudperson och sagolik skärgårdsmiljö.",
+    "pitch": "Medan Topelius reser i Europa köper hans hustru i hemlighet en röd stuga på Alön. När han kommer hem leds han dit utan att ana något. Barnen hittar russin på träden längs kanalen och skrattar i vindskammaren, och i köket sägs det spöka.",
+    "reason": "Överraskningen, sagostenarna och barnens upptåg ger en ljus sommarberättelse.",
     "characters": [
-      "Zacharias Topelius"
+      "Zacharias Topelius",
+      "Topelius hustru"
     ],
     "places": [
       "Majniemi",
+      "Kanalen",
       "Alön"
     ]
   },
@@ -246,8 +288,22 @@
     {
       "person": "Zacharias Topelius",
       "place": "Majniemi",
-      "relation": "lived",
-      "startYear": 1855
+      "relation": "owned",
+      "startYear": 1855,
+      "endYear": 1877
+    },
+    {
+      "person": "Topelius hustru",
+      "place": "Majniemi",
+      "relation": "owned",
+      "startYear": 1855,
+      "endYear": 1877
+    },
+    {
+      "person": "Collander",
+      "place": "Majniemi",
+      "relation": "owned",
+      "endYear": 1855
     },
     {
       "person": "Lybeck",
@@ -265,27 +321,27 @@
     {
       "image": 1,
       "places": [
-        "Alön"
+        "Majniemi"
       ],
       "year": 2009
     },
     {
       "image": 2,
       "places": [
-        "Alön"
+        "Majniemi"
       ],
       "year": 2009
     },
     {
       "image": 3,
       "places": [
-        "Alön"
+        "Majniemi"
       ],
       "year": 2009
     }
   ],
   "contentHash": "2e07ab449af98690376b479d6f56c9ae09d057a87e3415c7c06d72e30c94ff8b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

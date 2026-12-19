@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/opwb/apotek150.htm",
-  "title": "Nykarleby stamapotek 150 år av Woldemar Backman",
-  "summary": "Woldemar Backman skriver 1932 om Nykarleby apotek, som fyllde 150 år sedan Johan Julin fick privilegier 1782. Apoteket var landets artonde, och sidan förklarar vad ett stamapotek var.",
+  "title": "Nykarleby stamapotek 150 år",
+  "summary": "Apoteket i Nykarleby öppnade 1782 på Rådhusgatan, flyttade 1785 till ett tvåvåningshus vid torget och brann ner 1858. Efter två år väster om älven fick det ett nytt rappat hus i hörnet av Kyrkogatan och Borgaregatan. Artikeln berättar också vad apotekarna betalade för rörelsen.",
   "topics": [
     "apotek",
-    "stamapotek",
-    "jubileum"
+    "byggnader",
+    "branden 1858"
   ],
   "people": [
     {
@@ -14,6 +14,74 @@
       "roles": [
         "apotekare"
       ]
+    },
+    {
+      "name": "Anders Kihlgren",
+      "alternateNames": [],
+      "roles": [
+        "apotekare"
+      ]
+    },
+    {
+      "name": "Sigrid Hamberg",
+      "alternateNames": [],
+      "roles": [
+        "änka"
+      ]
+    },
+    {
+      "name": "Reinhold Fredrik Vittstock",
+      "alternateNames": [],
+      "roles": [
+        "tullförvaltare"
+      ]
+    },
+    {
+      "name": "Ehrenfried Kantzau",
+      "alternateNames": [],
+      "roles": [
+        "apotekare"
+      ]
+    },
+    {
+      "name": "Adolf Fredrik Forsell",
+      "alternateNames": [],
+      "roles": [
+        "apotekare"
+      ]
+    },
+    {
+      "name": "Johan Benzelstierna",
+      "alternateNames": [],
+      "roles": [
+        "apotekare"
+      ]
+    },
+    {
+      "name": "Nils Malmberg",
+      "alternateNames": [],
+      "roles": [
+        "apotekare"
+      ]
+    },
+    {
+      "name": "Gustaf Mauritz Hedström",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ]
+    },
+    {
+      "name": "Regina Ölund",
+      "alternateNames": [],
+      "roles": [
+        "kaptensänka"
+      ]
+    },
+    {
+      "name": "Lotti Dyhr",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Woldemar Backman",
@@ -25,43 +93,218 @@
   ],
   "places": [
     {
-      "name": "Nykarleby apotek",
+      "name": "Första apoteket",
       "kind": "building",
-      "alternateNames": [
-        "Nykarleby stamapotek"
-      ],
+      "alternateNames": [],
+      "address": "gården nr 89 vid Rådhusgatan, andra tomten norrut från torget",
       "uses": [
         {
           "use": "apotek",
-          "startYear": 1782
+          "startYear": 1782,
+          "endYear": 1785
         }
       ]
+    },
+    {
+      "name": "Apoteket vid torget",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "gården nr 42 vid torgets östra sida",
+      "description": "Liten träbyggnad i två våningar som brann 1858.",
+      "uses": [
+        {
+          "use": "apotek",
+          "startYear": 1785,
+          "endYear": 1858
+        }
+      ]
+    },
+    {
+      "name": "Lotti Dyhrs gård",
+      "kind": "building",
+      "alternateNames": [
+        "Regina Ölunds gård"
+      ],
+      "address": "västra sidan av älven",
+      "description": "Apoteket låg provisoriskt här i två år efter branden.",
+      "uses": [
+        {
+          "use": "apotek",
+          "startYear": 1858,
+          "endYear": 1860
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby apotek",
+      "kind": "building",
+      "alternateNames": [
+        "Apoteket"
+      ],
+      "address": "hörnet av Kyrkogatan och Borgaregatan",
+      "description": "Envånings, rappad träbyggnad.",
+      "uses": [
+        {
+          "use": "apotek",
+          "startYear": 1860,
+          "endYear": 1979
+        }
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rådhusgatan",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby hälsobrunn",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Skjulet över källan ingick i apotekets köp 1804."
     }
   ],
   "events": [
     {
-      "title": "Julin får apotekets privilegier",
+      "title": "Apoteket grundas",
       "date": {
         "year": 1782,
         "month": 7,
         "day": 11,
         "circa": false
       },
-      "description": "Johan Julin fick privilegier på apoteket i Nykarleby, som blev landets artonde apotek.",
+      "description": "Den 11 juli 1782 fick Johan Julin privilegium på Nykarlebys första apotek, som han öppnade vid Rådhusgatan.",
       "people": [
         "Johan Julin"
       ],
       "places": [
-        "Nykarleby apotek"
+        "Första apoteket"
+      ]
+    },
+    {
+      "title": "Apoteket flyttar till torget",
+      "date": {
+        "year": 1785,
+        "month": 1,
+        "day": 17,
+        "circa": false
+      },
+      "description": "Anders Kihlgren köpte den 17 januari 1785 gården nr 42 vid torget i Nykarleby och flyttade apoteket dit.",
+      "people": [
+        "Anders Kihlgren",
+        "Sigrid Hamberg"
+      ],
+      "places": [
+        "Apoteket vid torget"
+      ]
+    },
+    {
+      "title": "Apoteket brinner",
+      "date": {
+        "year": 1858,
+        "circa": false
+      },
+      "description": "Apoteket vid torget i Nykarleby brann ner i stadsbranden i januari 1858 och flyttade tillfälligt till andra sidan älven.",
+      "people": [
+        "Nils Malmberg"
+      ],
+      "places": [
+        "Apoteket vid torget",
+        "Lotti Dyhrs gård"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
-  "images": [],
+  "relations": [
+    {
+      "person": "Johan Julin",
+      "place": "Första apoteket",
+      "relation": "owned"
+    },
+    {
+      "person": "Johan Julin",
+      "place": "Första apoteket",
+      "relation": "ran",
+      "startYear": 1782,
+      "endYear": 1783
+    },
+    {
+      "person": "Anders Kihlgren",
+      "place": "Apoteket vid torget",
+      "relation": "owned",
+      "startYear": 1785
+    },
+    {
+      "person": "Sigrid Hamberg",
+      "place": "Apoteket vid torget",
+      "relation": "owned",
+      "endYear": 1785
+    },
+    {
+      "person": "Gustaf Mauritz Hedström",
+      "place": "Första apoteket",
+      "relation": "owned"
+    },
+    {
+      "person": "Regina Ölund",
+      "place": "Lotti Dyhrs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Lotti Dyhr",
+      "place": "Lotti Dyhrs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Nils Malmberg",
+      "place": "Nykarleby apotek",
+      "relation": "ran",
+      "startYear": 1860
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Apoteket vid torget"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby apotek"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Nykarleby apotek"
+      ]
+    }
+  ],
   "contentHash": "dca05b2e4de6b57997931e3132290769d834b4760e00e0d5361de42b6b11017f",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T17:47:40.995Z"
 }

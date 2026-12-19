@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/ebnystak.htm",
-  "title": "Plan av Nykarleby stad 1860",
-  "summary": "Plankartan över Nykarleby efter branden kopierades av O. W. Kjellman den 12 maj 1860. Teckenförklaringen visar var sten- och trähus fick byggas och var kyrkan, rådhuset, skolan, kvarnen, vattenverket och brunnarna skulle ligga.",
+  "title": "Den nya stadsplanen av år 1858: kartan",
+  "summary": "Kartan från maj 1860 visar hur Nykarleby skulle byggas upp efter branden, med stadsdelar, gator och numrerade tomter. Lantmätaren O. W. Kjellman kopierade den efter C. A. Edelfelts plan. Kyrkan, klockstapeln, tomter för rådhus och skola, promenader, kvarn och brunnar är utsatta.",
   "topics": [
-    "stadsplan",
     "karta",
-    "stadsbranden"
+    "stadsplan",
+    "gator"
   ],
   "people": [
     {
@@ -13,59 +13,96 @@
       "alternateNames": [],
       "roles": [
         "lantmätare"
-      ]
+      ],
+      "description": "Ritade kopian."
     },
     {
       "name": "C. A. Edelfelt",
       "alternateNames": [],
       "roles": [
         "arkitekt"
-      ]
+      ],
+      "description": "Ritade stadsplanen."
     },
     {
       "name": "L. P. Kjäldström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skrev beskrivningen."
     },
     {
       "name": "Otto von Blom",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Undertecknade godkännandet."
+    },
+    {
+      "name": "Vikström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Undertecknade godkännandet."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "district",
-      "alternateNames": [
-        "Nycarleby Stad"
-      ],
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Stadsdelsindelningen godkänns",
+      "title": "Kartan kopieras",
+      "date": {
+        "year": 1860,
+        "month": 5,
+        "day": 12,
+        "circa": false,
+        "text": "den 12 maj 1860"
+      },
+      "description": "O. W. Kjellman ritade en kopia av stadsplanen för Nykarleby efter Edelfelts karta.",
+      "people": [
+        "O. W. Kjellman",
+        "C. A. Edelfelt"
+      ],
+      "places": []
+    },
+    {
+      "title": "Planen godkänns i Vasa",
       "date": {
         "year": 1860,
         "month": 5,
         "day": 16,
-        "circa": false
+        "circa": false,
+        "text": "den 16 Maji 1860"
       },
-      "description": "Landskansliet i Vasa godkände indelningen av Nykarleby i stadsdelar och namnen på gator och allmänna platser.",
+      "description": "Landskansliet i Vasa godkände indelningen i stadsdelar och namnen på gator och platser i Nykarleby.",
       "people": [
-        "Otto von Blom"
+        "Otto von Blom",
+        "Vikström"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -74,14 +111,12 @@
   "images": [
     {
       "image": 1,
-      "places": [
-        "Nykarleby"
-      ],
+      "places": [],
       "year": 1860
     }
   ],
   "contentHash": "fe0d6a9ce3d0e32220fef24a85c0044cee66fa3db87dc33ee70bbb0cfa5a9282",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:08:57.375Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:14:13.372Z"
 }

@@ -1,52 +1,81 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/ryskaink.htm",
   "title": "Den ryska inkvarteringen",
-  "summary": "Under första världskriget inkvarterades över tusen ryska soldater i lilla Nykarleby, bland annat i Normalskolan. Först togs de väl emot, med hornmusik och förlovningar, men trångboddhet, kostnader och stank väckte snart ovilja.",
+  "summary": "I slutet av 1916 fanns det fler ryska soldater än stadsbor i Nykarleby, omkring 1 150 mot 940. De bodde i Normalskolan, övade på torget och spelade för publik från skolans balkong. Flera flickor förlovade sig med soldater, men staden klagade över kostnaderna och smutsen.",
   "topics": [
     "första världskriget",
-    "ryska garnisonen",
+    "ryska militären",
     "inkvartering",
-    "Normalskolan",
-    "1915–1918"
+    "vardagsliv"
   ],
   "people": [
-    {
-      "name": "Aug. Björklund",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Aug. Casén",
-      "alternateNames": [],
-      "roles": []
-    },
     {
       "name": "Hj. Björkvall",
       "alternateNames": [],
       "roles": [
         "överlärare"
-      ]
+      ],
+      "description": "Medlem av inkvarteringsnämnden från maj 1916."
+    },
+    {
+      "name": "Aug. Casén",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Medlem av inkvarteringsnämnden från maj 1916."
+    },
+    {
+      "name": "Aug. Björklund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Medlem av inkvarteringsnämnden från maj 1916."
     },
     {
       "name": "K.J. Pensar",
       "alternateNames": [],
       "roles": [
         "handelsman"
-      ]
+      ],
+      "description": "Hyrde ut rum i sin gård till Normalskolan och rådhuset."
+    },
+    {
+      "name": "A.W. Blomqvist",
+      "alternateNames": [],
+      "roles": [
+        "gårdsägare"
+      ],
+      "description": "Utanför hans gård byggdes ett stort avträde åt soldaterna."
+    },
+    {
+      "name": "Öhrling",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ],
+      "description": "Frågade guvernören om stadens skyldigheter 1916."
+    },
+    {
+      "name": "Österlund",
+      "alternateNames": [],
+      "roles": [
+        "vaktmästare"
+      ],
+      "description": "Fick hämta toalettpapper åt militären."
     },
     {
       "name": "Stanisl. Brahotsky",
       "alternateNames": [],
       "roles": [
         "kornett"
-      ]
+      ],
+      "description": "Befäl för gränsbevakningen."
     },
     {
       "name": "Seliwerstoff",
       "alternateNames": [],
       "roles": [
         "fänrik"
-      ]
+      ],
+      "description": "Befäl för kulsprutekompaniet från september 1916."
     },
     {
       "name": "Fomin",
@@ -57,56 +86,13 @@
       ]
     },
     {
-      "name": "Rtscheuloff",
-      "alternateNames": [],
-      "roles": [
-        "ryttmästare",
-        "kommendant"
-      ]
-    },
-    {
       "name": "Razin",
       "alternateNames": [],
       "roles": [
         "löjtnant",
         "kommendant"
-      ]
-    },
-    {
-      "name": "Vinjarsky",
-      "alternateNames": [],
-      "roles": [
-        "kornett",
-        "kommendant"
-      ]
-    },
-    {
-      "name": "Österlund",
-      "alternateNames": [],
-      "roles": [
-        "vaktmästare"
-      ]
-    },
-    {
-      "name": "A.W. Blomqvist",
-      "alternateNames": [],
-      "roles": [
-        "gårdsägare"
-      ]
-    },
-    {
-      "name": "Öhrling",
-      "alternateNames": [],
-      "roles": [
-        "rådman"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Kommendant i staden från början av 1917."
     }
   ],
   "places": [
@@ -114,9 +100,11 @@
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
+      "address": "mot Bankgatan",
+      "description": "Kasern för ryska soldater; om sommarkvällarna spelade en hornorkester från balkongen.",
       "uses": [
         {
-          "use": "militärförläggning",
+          "use": "kasern",
           "startYear": 1916
         }
       ],
@@ -134,13 +122,10 @@
       "kind": "building",
       "alternateNames": [],
       "address": "vid torget",
+      "description": "Skolan och rådhuset hyrde rum i handelsman K.J. Pensars gård från augusti 1916.",
       "uses": [
         {
           "use": "skola",
-          "startYear": 1916
-        },
-        {
-          "use": "rådhus",
           "startYear": 1916
         }
       ],
@@ -154,22 +139,15 @@
       }
     },
     {
-      "name": "Torget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Missionshuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Normalskolans lägsta klasser gick i skola här under inkvarteringen.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52168882172475,
         "lng": 22.532311417528305,
@@ -180,16 +158,15 @@
       }
     },
     {
-      "name": "Nykarleby seminarium",
+      "name": "Seminariet",
       "kind": "building",
-      "alternateNames": [
-        "seminariet"
-      ],
+      "alternateNames": [],
+      "description": "Normalskolans tredje klass gick i skola här under inkvarteringen.",
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "nykarleby seminarium",
+        "gazetteerName": "seminariet",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -198,6 +175,12 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Normalskolans högre klasser gick tills vidare i skola här.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -209,11 +192,12 @@
     },
     {
       "name": "Kampen",
-      "kind": "landmark",
+      "kind": "district",
       "alternateNames": [],
+      "description": "Militären fick plats här i januari 1917 för att gräva löpgravar och öva med handgranater.",
       "uses": [
         {
-          "use": "övningsfält",
+          "use": "militärövningar",
           "startYear": 1917
         }
       ],
@@ -230,13 +214,9 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [
-        "kyrktornet"
+        "Kyrktornet"
       ],
-      "uses": [
-        {
-          "use": "utkikspunkt"
-        }
-      ],
+      "description": "Soldaterna använde tornet som utkikspunkt och fick telefon dit.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -247,10 +227,11 @@
       }
     },
     {
-      "name": "A.W. Blomqvists gård",
+      "name": "Blomqvists gård",
       "kind": "building",
       "alternateNames": [],
-      "address": "gård nr 43",
+      "address": "nr 43",
+      "description": "I åbacken nedanför byggdes ett fem meter långt avträde åt soldaterna 1917.",
       "geo": {
         "lat": 63.52334137631144,
         "lng": 22.526668366978203,
@@ -261,22 +242,36 @@
       }
     },
     {
-      "name": "Bankgatan",
-      "kind": "street",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Soldaterna övade här medan småpojkar såg på.",
       "geo": {
-        "lat": 63.5222074,
-        "lng": 22.5351597,
+        "lat": 63.522438,
+        "lng": 22.528594,
         "match": "name",
-        "gazetteerName": "bankgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
       }
+    },
+    {
+      "name": "Nylunds villa",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "vid Andra sjön",
+      "description": "Familjen Nylund fick ge upp sin villa som kasern och fick ersättning för skadorna först 1922.",
+      "uses": [
+        {
+          "use": "kasern"
+        }
+      ]
     },
     {
       "name": "Andra sjön",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Här låg familjen Nylunds villa som militären tog över.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -285,91 +280,97 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Nylunds villa",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "vid Andra sjön",
-      "uses": [
-        {
-          "use": "kasern"
-        }
-      ]
     }
   ],
   "events": [
     {
-      "title": "Första ryska truppen anländer",
+      "title": "De första ryska soldaterna kommer",
       "date": {
         "year": 1915,
         "month": 3,
-        "circa": false
+        "circa": false,
+        "text": "I mars 1915"
       },
-      "description": "Den första ryska truppavdelningen, ett litet gränsbevakningskommando, kom till Nykarleby.",
+      "description": "Femton ryska gränsbevakare med två hästar kom till Nykarleby som stadens första ryska trupp under kriget.",
       "people": [],
       "places": []
     },
     {
-      "title": "Normalskolan tas för inkvartering",
+      "title": "Normalskolan blir kasern",
       "date": {
         "year": 1916,
         "month": 5,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "Den 30 maj 1916"
       },
-      "description": "Senaten gav magistraten rätt att använda Normalskolan för inkvartering av rysk militär.",
-      "people": [],
+      "description": "Senaten lät Nykarleby använda Normalskolan som kasern, och klasserna spreds ut i staden.",
+      "people": [
+        "K.J. Pensar"
+      ],
       "places": [
-        "Normalskolan"
+        "Normalskolan",
+        "Pensars gård",
+        "Missionshuset",
+        "Seminariet",
+        "Rådhuset"
       ]
     },
     {
-      "title": "Övningsplats på Kampen",
+      "title": "Löpgravar på Kampen",
       "date": {
         "year": 1917,
         "month": 1,
-        "circa": false
+        "circa": false,
+        "text": "I jan. 1917"
       },
-      "description": "Militären fick Kampen som plats för löpgrav och övning i handgranatskastning.",
+      "description": "Den ryska militären fick Kampen i Nykarleby som plats för löpgravar och övning med handgranater.",
       "people": [],
       "places": [
         "Kampen"
       ]
     },
     {
-      "title": "Ersättning för skador",
+      "title": "Familjen Nylund får ersättning",
       "date": {
         "year": 1922,
         "month": 6,
-        "circa": false
+        "circa": false,
+        "text": "i juni 1922"
       },
-      "description": "Stadsfullmäktige beviljade familjen Nylund ersättning för skador som rysk militär orsakat i deras villa vid Andra sjön.",
+      "description": "Staden betalade 2 000 mark för skadorna som ryska soldater gjort på familjen Nylunds villa vid Andra sjön.",
       "people": [],
       "places": [
-        "Nylunds villa",
-        "Andra sjön"
+        "Nylunds villa"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Över tusen ryska soldater trängs i en stad med knappt tusen invånare. Hornorkestern spelar från skolans balkong och flickorna förlovar sig, men toaletterna stoppas igen och stanken sprider sig kring kyrkan.",
-    "reason": "Krocken mellan småstadsidyll och en jättegarnison ger både humor och allvar.",
-    "characters": [
-      "Öhrling"
-    ],
+    "potential": "medium",
+    "pitch": "En liten stad fylls av fler soldater än invånare. Pojkarna härmar exercisen, orkestern spelar från balkongen och flickorna promenerar öppet med sina ryssar. Några gifter sig och följer med till Ryssland 1918, och sedan hör man inte mer om dem.",
+    "reason": "Kärlek och vardag mitt under en ockupationslik inkvartering, med ett ovisst slut.",
+    "characters": [],
     "places": [
       "Normalskolan",
-      "Torget",
-      "Nykarleby kyrka"
+      "Torget"
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "K.J. Pensar",
+      "place": "Pensars gård",
+      "relation": "owned"
+    },
+    {
+      "person": "A.W. Blomqvist",
+      "place": "Blomqvists gård",
+      "relation": "owned"
+    }
+  ],
   "images": [],
   "contentHash": "58730af2a9c3cb33407b8ac1abbc2fefea48c5a04e70c23cd0e5ad29ee7f55e5",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:36:22.723Z"
 }

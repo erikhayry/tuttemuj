@@ -1,13 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/hamnenup.htm",
   "title": "Hamnen avvecklas",
-  "summary": "Sjöfarten på Nykarleby hamn vid Andra sjön var livlig från 1880 till första världskriget men dog nästan ut efter andra världskriget. Trafiken upphörde 1966, och fartygsbryggan förföll och revs.",
+  "summary": "Hamnen vid Andra sjön, en gång navet i Nykarlebys sjöfart, tömdes på fartyg efter andra världskriget. Från 1966 upphörde trafiken helt, bryggan förföll och revs, och 1973 lämnade staden Finlands hamnförbund. Så slutade den gamla stapelstadens tid som sjöfartsstad.",
   "topics": [
+    "hamn",
     "sjöfart",
-    "hamnen",
-    "Andra sjön",
-    "avveckling",
-    "tull"
+    "export"
   ],
   "people": [
     {
@@ -16,33 +14,20 @@
       "roles": [
         "fotograf"
       ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby hamn",
+      "name": "Andra sjön",
       "kind": "landmark",
       "alternateNames": [
-        "Hamnen vid Andra sjön"
+        "Åndra sjön"
       ],
+      "description": "Stadens hamn med fartygsbrygga, som revs sedan sjöfarten upphört.",
       "uses": [
         {
           "use": "hamn"
         }
-      ]
-    },
-    {
-      "name": "Andra sjön",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Åndra sjön"
       ],
       "geo": {
         "lat": 63.5202693,
@@ -54,14 +39,23 @@
       }
     },
     {
+      "name": "Ångbåtsbryggan",
+      "kind": "landmark",
+      "alternateNames": [
+        "Fartygsbryggan"
+      ],
+      "description": "Brygga vid Andra sjön, riven på grund av höga underhållskostnader.",
+      "uses": [
+        {
+          "use": "brygga"
+        }
+      ]
+    },
+    {
       "name": "Torsöfjärden",
       "kind": "waterbody",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "uthamn"
-        }
-      ],
+      "description": "Stadens uthamn, där fartygen låg för ankar på redden och tog sin sista last.",
       "geo": {
         "lat": 63.5953832,
         "lng": 22.4123875,
@@ -75,26 +69,19 @@
       "name": "Stora Alörsfjärden",
       "kind": "waterbody",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "redd"
-        }
-      ]
+      "description": "Skyddad redd för mindre fartyg."
     },
     {
       "name": "Kråkskärssund",
       "kind": "waterbody",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "redd"
-        }
-      ]
+      "description": "Skyddad redd för fartyg med litet djupgående."
     },
     {
       "name": "Soklothällan",
       "kind": "island",
       "alternateNames": [],
+      "description": "Här fanns en lotsstation som drogs in.",
       "uses": [
         {
           "use": "lotsstation"
@@ -110,95 +97,44 @@
       }
     },
     {
-      "name": "Ångbåtsbryggan",
-      "kind": "landmark",
-      "alternateNames": [
-        "Fartygsbryggan"
-      ]
-    },
-    {
       "name": "Kantlax",
       "kind": "village",
       "alternateNames": [],
+      "description": "Oljehamn i Munsala med 14 besökande fartyg 1968.",
       "uses": [
         {
           "use": "oljehamn"
         }
       ]
-    },
-    {
-      "name": "Monässund",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Storösund",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Kovjoki",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.54094130000001,
-        "lng": 22.696428,
-        "match": "name",
-        "gazetteerName": "kovjoki",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [
     {
-      "title": "Järnväg till Kovjoki",
-      "date": {
-        "year": 1949,
-        "circa": false
-      },
-      "description": "Nykarleby fick bredspårig järnvägsförbindelse med Kovjoki, vilket väckte hopp om ett uppsving för hamnen.",
-      "people": [],
-      "places": [
-        "Kovjoki"
-      ]
-    },
-    {
-      "title": "Trafiken upphör",
+      "title": "Trafiken på hamnen upphör",
       "date": {
         "year": 1966,
-        "circa": false
+        "circa": false,
+        "text": "från 1966"
       },
-      "description": "Fartygstrafiken på Nykarleby hamn upphörde helt.",
+      "description": "Fartygstrafiken på Nykarleby hamn vid Andra sjön upphörde helt.",
       "people": [],
       "places": [
-        "Nykarleby hamn"
+        "Andra sjön"
       ]
     },
     {
-      "title": "Sista hamninkomsterna",
-      "date": {
-        "year": 1970,
-        "circa": false
-      },
-      "description": "Nykarleby stad uppbar inkomster från hamnen för sista gången.",
-      "people": [],
-      "places": [
-        "Nykarleby hamn"
-      ]
-    },
-    {
-      "title": "Utträde ur Hamnförbundet",
+      "title": "Staden lämnar hamnförbundet",
       "date": {
         "year": 1973,
         "month": 1,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "från den 1 jan. 1973"
       },
-      "description": "Nykarleby stad lämnade Finlands Hamnförbund eftersom ingen båttrafik längre förekom på hamnen.",
+      "description": "Nykarleby gick ur Finlands Hamnförbund efter nästan 50 år, eftersom hamnen inte längre hade någon båttrafik.",
       "people": [],
       "places": [
-        "Nykarleby hamn"
+        "Andra sjön"
       ]
     }
   ],
@@ -227,6 +163,6 @@
   ],
   "contentHash": "d3ff3c2da8cac704a95b11aa30a410f8af3fbf4b35446c838f52e2668eb09793",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T10:50:19.159Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:18:53.486Z"
 }

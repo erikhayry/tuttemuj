@@ -1,68 +1,59 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/detarjuhuvudlost.html",
-  "title": "Utdrag ur Det är ju huvudlöst, sa pappa",
-  "summary": "Eirik Granqvist minns sin barndom vid Kyrkoby skola, med tomtar, spöken, troll och skogsrået. Han berättar också om gäddfiske och dykning i Bonäs och om sin första andjakt på Sandön 1959.",
+  "title": "Utdrag ur Det är ju huvudlöst, sa pappa av Eirik Granqvist",
+  "summary": "På gjuteriets vind spökade Ramt, och söder om Kyrkoby skola kunde man smittas av Nattsuggon. Eirik Granqvist minns sin barndom på Rajåkern, där tomtar, änglar och skogsrå var verkliga. Han berättar också om gäddor han tog med köksgaffel i Bonäs och sin första and med Graftongevär.",
   "topics": [
     "barndomsminnen",
+    "spöken",
     "folktro",
     "jakt",
-    "fiske",
-    "1950-talet"
+    "fiske"
   ],
   "people": [
     {
       "name": "Eirik Granqvist",
       "alternateNames": [],
-      "birthYear": 1944,
       "roles": [
-        "författare"
-      ]
+        "författare",
+        "jägare"
+      ],
+      "description": "Växte upp i Kyrkoby skola."
     },
     {
       "name": "Tage Granqvist",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "Tage"
+      ],
+      "roles": [],
+      "description": "Eiriks bror."
     },
     {
       "name": "Gea",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Eiriks syster."
     },
     {
       "name": "Håkan",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Ernst Jouper",
-      "alternateNames": [
-        "Jouper"
-      ],
-      "roles": [
-        "fabrikör"
-      ]
-    },
-    {
-      "name": "Håkan Holmberg",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Jan-Erik Högdahl",
-      "alternateNames": [],
-      "roles": [
-        "stadsstyrelseordförande"
-      ]
+      "roles": [],
+      "description": "Eiriks äldsta bror."
     },
     {
       "name": "Armas Mäenpää",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade gjuteriet där Ramt sades bo."
     },
     {
-      "name": "Kytola Pär",
-      "alternateNames": [],
-      "roles": []
+      "name": "Ernst Jouper",
+      "alternateNames": [
+        "Joupers"
+      ],
+      "roles": [
+        "fabrikör"
+      ],
+      "description": "Höll auktion när han flyttade till Sverige."
     },
     {
       "name": "Dahlstedt",
@@ -72,9 +63,24 @@
       ]
     },
     {
-      "name": "Lars Pensar",
+      "name": "Jan-Erik Högdahl",
+      "alternateNames": [],
+      "roles": [
+        "stadsstyrelseordförande"
+      ]
+    },
+    {
+      "name": "Håkan Holmberg",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Pär",
+      "alternateNames": [
+        "Kytola Pär"
+      ],
+      "roles": [],
+      "description": "Berättade om flickan som skogsrået lockade ut."
     }
   ],
   "places": [
@@ -82,12 +88,13 @@
       "name": "Kyrkoby skola",
       "kind": "building",
       "alternateNames": [],
+      "description": "Eiriks barndomshem. Det tidigare uthuset brann 1933.",
       "uses": [
         {
           "use": "skola"
         },
         {
-          "use": "lärarbostad"
+          "use": "bostad"
         }
       ],
       "geo": {
@@ -103,7 +110,7 @@
       "name": "Rajåkern",
       "kind": "district",
       "alternateNames": [],
-      "description": "Område söder om Kyrkoby skola där egnahemshus byggdes på frontmannajordar.",
+      "description": "Här byggdes egnahemshus på frontmannajordar.",
       "geo": {
         "lat": 63.51610819236524,
         "lng": 22.535090149581507,
@@ -114,28 +121,15 @@
       }
     },
     {
-      "name": "Andra lomon",
-      "kind": "waterbody",
+      "name": "Mäenpääs gjuteri",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Stället där stadsbäcken rann ut i älven och barnen åkte kälke."
-    },
-    {
-      "name": "Mejerisberget",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Brännos backan",
-      "kind": "landmark",
-      "alternateNames": [
-        "Brännos Backan"
-      ],
-      "description": "Skog mot Forsbyhållet med en skogstjärn."
-    },
-    {
-      "name": "Mejmossan",
-      "kind": "other",
-      "alternateNames": []
+      "description": "På vinden sades spöket Ramt bo.",
+      "uses": [
+        {
+          "use": "gjuteri"
+        }
+      ]
     },
     {
       "name": "Joupers fabrik",
@@ -156,19 +150,34 @@
       }
     },
     {
-      "name": "Mäenpääs gjuteri",
-      "kind": "building",
+      "name": "Mejerisberget",
+      "kind": "landmark",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "gjuteri"
-        }
-      ]
+      "description": "Här tjudrade bönderna sina hästar när de hämtade mjölk vid mejeriet."
+    },
+    {
+      "name": "Andra lomon",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Branterna där stadsbäcken mynnar i älven, barnens kälkbacke."
+    },
+    {
+      "name": "Brännos backan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Skog med en svart tjärn bortom Rajåkern."
+    },
+    {
+      "name": "Mejmossan",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Mosse där en flicka enligt sägnen lockades bort av skogsrået."
     },
     {
       "name": "Bonäs",
-      "kind": "village",
+      "kind": "district",
       "alternateNames": [],
+      "description": "Här fiskade Eirik gäddor.",
       "geo": {
         "lat": 63.42140101603979,
         "lng": 22.262697788821946,
@@ -180,8 +189,14 @@
     },
     {
       "name": "Munkgrundet",
-      "kind": "other",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Brokistor fanns kvar efter en gammal lastbrygga.",
+      "uses": [
+        {
+          "use": "lastbrygga"
+        }
+      ],
       "geo": {
         "lat": 63.4945965,
         "lng": 22.4341026,
@@ -194,17 +209,32 @@
     {
       "name": "Sandön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här sköt Eirik sin första and."
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Branden vid skolans uthus",
+      "title": "Uthuset vid Kyrkoby skola brinner",
       "date": {
         "year": 1933,
-        "circa": false
+        "circa": false,
+        "text": "1933"
       },
-      "description": "År 1933 brann det uthus vid Kyrkoby skola som stod före det senare stora uthuset.",
+      "description": "Det gamla uthuset vid Kyrkoby skola brann ner.",
       "people": [],
       "places": [
         "Kyrkoby skola"
@@ -216,11 +246,13 @@
         "year": 1959,
         "month": 8,
         "day": 20,
-        "circa": false
+        "circa": false,
+        "text": "DEN 20 AUGUSTI 1959"
       },
-      "description": "Den 20 augusti 1959 jagade den femtonårige Eirik Granqvist änder för första gången, på Sandön, och fällde en gräsand.",
+      "description": "Den femtonårige Eirik Granqvist sköt sin första and på Sandön med ett gammalt Graftongevär.",
       "people": [
-        "Eirik Granqvist"
+        "Eirik Granqvist",
+        "Tage Granqvist"
       ],
       "places": [
         "Sandön"
@@ -229,19 +261,18 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Lille Eirik ser en tomte i kalsonger jagas av en schäfer, räds julgubbens ansikte och spanar förgäves efter älvor vid en svart skogstjärn. Som femtonåring vadar han ut med ett gammalt Graftongevär och smyger sig på sin första and på knappt tre meters håll.",
-    "reason": "Självupplevda scener med barnets fantasi, dialog och tydliga poänger.",
+    "pitch": "För Eirik är staden full av väsen: en tomte jagad av en schäfer, Ramt på gjuteriets vind och en ängel över hustaken. Pappa har förklaringar på allt, men Eirik vet vad han har sett. Han sitter i timmar vid den svarta tjärnen och väntar på älvorna som aldrig kommer.",
+    "reason": "Barnets blick gör en helt vanlig stad magisk och rolig med ett vemodigt slut.",
     "characters": [
       "Eirik Granqvist",
-      "Tage Granqvist",
       "Gea",
-      "Håkan"
+      "Armas Mäenpää"
     ],
     "places": [
       "Kyrkoby skola",
-      "Rajåkern",
+      "Mäenpääs gjuteri",
       "Brännos backan",
-      "Sandön"
+      "Rajåkern"
     ]
   },
   "pageType": "story",
@@ -250,6 +281,11 @@
       "person": "Eirik Granqvist",
       "place": "Kyrkoby skola",
       "relation": "lived"
+    },
+    {
+      "person": "Armas Mäenpää",
+      "place": "Mäenpääs gjuteri",
+      "relation": "ran"
     }
   ],
   "images": [
@@ -261,12 +297,11 @@
         "Rajåkern",
         "Andra lomon",
         "Brännos backan"
-      ],
-      "year": 1952
+      ]
     }
   ],
   "contentHash": "6eab74569581e6f54016bb05589c8424de1e329b2f09f75f00b000959ddb526e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

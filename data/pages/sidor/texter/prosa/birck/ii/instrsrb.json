@@ -1,39 +1,40 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/instrsrb.htm",
   "title": "Instruktionen för stads- och rättsbetjänte 1845",
-  "summary": "År 1845 fick Nykarlebys stadsbetjänt och rådhusvaktmästare en egen instruktion när Johan Lingonblad tillträdde. Han skulle patrullera stan, vakta häktet och elda och städa i rådhuset i uniform och polisbricka.",
+  "summary": "Stadsbetjänten i Nykarleby skulle 1845 vara både polis, fångvaktare och vaktmästare i rådhuset. En ny instruktion skrevs när skomakargesällen Johan Lingonblad efterträdde Henrik Lööf. Han skulle patrullera, sköta stadshäktet, elda och sopa i rådhuset och bära uniform med polisbricka på bröstet.",
   "topics": [
     "polis",
-    "rådhuset",
-    "häkte",
-    "stadsförvaltning"
+    "rådhus",
+    "ordning",
+    "yrken"
   ],
   "people": [
-    {
-      "name": "Johan Lingonblad",
-      "alternateNames": [
-        "Lingonblad"
-      ],
-      "roles": [
-        "stadsbetjänt",
-        "rådhusvaktmästare",
-        "skomakargesäll"
-      ]
-    },
     {
       "name": "Henrik Lööf",
       "alternateNames": [],
       "roles": [
         "stadsbetjänt",
         "rådhusvaktmästare"
-      ]
+      ],
+      "description": "Tidigare stadsbetjänt och rådhusvaktmästare som hade tagit avsked."
+    },
+    {
+      "name": "Johan Lingonblad",
+      "alternateNames": [],
+      "roles": [
+        "skomakargesäll",
+        "stadsbetjänt",
+        "rådhusvaktmästare"
+      ],
+      "description": "Anställdes som ny stadsbetjänt och rådhusvaktmästare efter Henrik Lööf."
     },
     {
       "name": "Petter Olof Wahlberg",
       "alternateNames": [],
       "roles": [
         "stadsbetjänt"
-      ]
+      ],
+      "description": "Andre stadsbetjänt vid sidan av Lingonblad."
     }
   ],
   "places": [
@@ -41,11 +42,10 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här skulle vaktmästaren passa upp rätten och magistraten, elda, sopa och hålla rummen rena.",
       "uses": [
         {
-          "use": "rådhus",
-          "startYear": 1845,
-          "endYear": 1845
+          "use": "rådhus"
         }
       ],
       "geo": {
@@ -61,11 +61,10 @@
       "name": "Stadshäktet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Stadens häkte, som stadsbetjänten skulle hålla rent och varmt.",
       "uses": [
         {
-          "use": "häkte",
-          "startYear": 1845,
-          "endYear": 1845
+          "use": "häkte"
         }
       ]
     }
@@ -75,9 +74,10 @@
       "title": "Ny instruktion för stadsbetjänten",
       "date": {
         "year": 1845,
-        "circa": false
+        "circa": false,
+        "text": "1845"
       },
-      "description": "En särskild instruktion för stadsbetjänt och rådhusvaktmästare utfärdades när Johan Lingonblad anställdes efter Henrik Lööf.",
+      "description": "Nykarleby fick en särskild instruktion för stadsbetjänten och rådhusvaktmästaren när Johan Lingonblad anställdes efter Henrik Lööf.",
       "people": [
         "Johan Lingonblad",
         "Henrik Lööf"
@@ -87,12 +87,13 @@
       ]
     },
     {
-      "title": "Lönerna höjs",
+      "title": "Stadsbetjänterna får högre lön",
       "date": {
         "year": 1847,
-        "circa": false
+        "circa": false,
+        "text": "1847"
       },
-      "description": "Stadsbetjänterna Lingonblad och Wahlberg fick höjd lön och plikt att patrullera dagligen som poliser.",
+      "description": "Lönen för Nykarlebys två stadsbetjänter, Johan Lingonblad och Petter Olof Wahlberg, höjdes till 40 silverrubel.",
       "people": [
         "Johan Lingonblad",
         "Petter Olof Wahlberg"
@@ -104,15 +105,19 @@
   "pageType": "article",
   "relations": [
     {
+      "person": "Henrik Lööf",
+      "place": "Rådhuset",
+      "relation": "worked"
+    },
+    {
       "person": "Johan Lingonblad",
       "place": "Rådhuset",
-      "relation": "worked",
-      "startYear": 1845
+      "relation": "worked"
     }
   ],
   "images": [],
   "contentHash": "f16f8cf01f8ec6c893ac41d33192cba736eae643ed414eecfe4414be2978c089",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:17:37.536Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

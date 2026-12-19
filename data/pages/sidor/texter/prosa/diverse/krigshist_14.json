@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/krigshist_14.html",
   "title": "En krigshistoria i Frisk Bris 1914",
-  "summary": "Lotsen Jakobsson råkade 1854 ut för engelska krigsfartyg vid sina nät utanför Nykarleby. Fiskarna hann undan till åmynningen, och engelsmännens strandhugg på Alörn slutade med att två fat rom togs som byte.",
+  "summary": "En höstmorgon 1854 låg två engelska krigsfartyg ankrade vid lotsarnas nät utanför Nykarleby. Lotsen Anders Jakobsson rodde ändå ut och drog upp sin fisk mitt framför dem. En ångbarkass jagade honom, men körde på grund. Engelsmännen fick nöja sig med två fat rom från en villa på Alörn.",
   "topics": [
     "Krimkriget",
     "lotsar",
@@ -14,65 +14,91 @@
       "alternateNames": [],
       "roles": [
         "lots"
-      ]
+      ],
+      "description": "Den äldre lotsen som hellre riskerade fångenskap än lämnade sina nät."
     },
     {
       "name": "Simon Söderlund",
       "alternateNames": [],
       "roles": [
         "lotslärling"
-      ]
+      ],
+      "description": "Jakobssons lärling, som darrade av rädsla vid årorna."
     },
     {
       "name": "Matts Jungell",
       "alternateNames": [],
       "roles": [
         "lots"
-      ]
+      ],
+      "description": "Lämnade näten och rodde hemåt."
     },
     {
       "name": "Anders Djupö",
       "alternateNames": [],
       "roles": [
         "lotslärling"
-      ]
+      ],
+      "description": "Jungells lärling."
     },
     {
       "name": "Berger",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Ägde villan där engelsmännen tog två fat rom."
     }
   ],
   "places": [
     {
+      "name": "Per-Matts sten",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Lotsarna skulle hålla utkik efter fartyg bakom stenen."
+    },
+    {
       "name": "Alö norra udde",
       "kind": "other",
-      "alternateNames": [
-        "Alörn",
-        "Alö"
+      "alternateNames": [],
+      "description": "Här restes en hög flaggstång för varningssignaler.",
+      "uses": [
+        {
+          "use": "signalplats"
+        }
+      ]
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här satt en vakt som skulle se signalerna från Alön.",
+      "uses": [
+        {
+          "use": "utkikstorn"
+        }
       ],
-      "description": "Här restes en signalstång 1854.",
       "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
+        "lat": 63.5228438,
+        "lng": 22.527364,
         "match": "name",
-        "gazetteerName": "alörn",
-        "gazetteerKind": "island",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
-      "name": "Per-Matts sten",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Socklot-Hällan",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Lotsplats.",
+      "kind": "island",
+      "alternateNames": [
+        "Socklot—Hällan"
+      ],
+      "description": "Lotsplats i yttre skärgården.",
+      "uses": [
+        {
+          "use": "lotsplats"
+        }
+      ],
       "geo": {
         "lat": 63.641935178752654,
         "lng": 22.417153909643126,
@@ -84,40 +110,53 @@
     },
     {
       "name": "Tufvan",
-      "kind": "other",
-      "alternateNames": []
+      "kind": "island",
+      "alternateNames": [
+        "Tufvans sydprick"
+      ],
+      "description": "Lotsarna lade näten ett par kilometer utanför dess sydprick."
     },
     {
-      "name": "Torsö",
+      "name": "Torsön",
       "kind": "island",
       "alternateNames": [
         "Thorsö-landet"
-      ]
+      ],
+      "description": "Jungell föreslog att de skulle smyga hem längs land här.",
+      "geo": {
+        "lat": 63.6093081,
+        "lng": 22.3860427,
+        "match": "name",
+        "gazetteerName": "torsön",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Åminne",
-      "kind": "other",
+      "name": "Alörn",
+      "kind": "island",
       "alternateNames": [],
+      "description": "Engelsmännen gjorde strandhugg här.",
       "geo": {
-        "lat": 63.55428336823829,
-        "lng": 22.522567420169104,
+        "lat": 63.5748625,
+        "lng": 22.4329816,
         "match": "name",
-        "gazetteerName": "åminne",
-        "gazetteerKind": "other",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
         "source": "manual"
       }
     },
     {
-      "name": "Sandöudden",
+      "name": "Sandö-udden",
       "kind": "other",
-      "alternateNames": [
-        "Sandö-udden"
-      ]
+      "alternateNames": [],
+      "description": "Barkassen rände upp på en sandbank vid udden."
     },
     {
       "name": "Djupsten",
       "kind": "other",
       "alternateNames": [],
+      "description": "Lotsarna flydde inåt hit.",
       "geo": {
         "lat": 63.5677881,
         "lng": 22.4825295,
@@ -128,84 +167,114 @@
       }
     },
     {
-      "name": "Nykarleby älvmynning",
+      "name": "Kanalen",
       "kind": "waterbody",
-      "alternateNames": [
-        "åmynningen"
+      "alternateNames": [],
+      "description": "Fiskarna smög sig genom kanalen in i åmynningen."
+    },
+    {
+      "name": "Åmynningen",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Här stod två jordvallar med ryska soldater och kanoner.",
+      "uses": [
+        {
+          "use": "försvarsställning"
+        }
       ]
+    },
+    {
+      "name": "Åminne",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Jungell ville ta sig upp hit.",
+      "geo": {
+        "lat": 63.55428336823829,
+        "lng": 22.522567420169104,
+        "match": "name",
+        "gazetteerName": "åminne",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
     },
     {
       "name": "Rådman Bergers villa",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Klockstapeln",
-      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5228438,
-        "lng": 22.527364,
-        "match": "name",
-        "gazetteerName": "klockstapeln",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Magasinet bröts upp och två fat rom togs.",
+      "uses": [
+        {
+          "use": "villa"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Lotsarna möter engelska krigsfartyg",
+      "title": "Engelsmännen vid Nykarleby",
       "date": {
         "year": 1854,
-        "circa": false
+        "circa": false,
+        "text": "nådens år 1854"
       },
-      "description": "År 1854 hittade lotsen Anders Jakobsson och lärlingen Simon Söderlund två engelska krigsfartyg förankrade vid sina nät utanför Nykarleby, bärgade fångsten och seglade in mot Alörn.",
+      "description": "Två engelska krigsfartyg ankrade utanför Nykarleby. En barkass jagade lotsen Anders Jakobsson, gick på grund och tog sedan två fat rom från rådman Bergers villa på Alörn.",
       "people": [
         "Anders Jakobsson",
-        "Simon Söderlund"
-      ],
-      "places": [
-        "Tufvan",
-        "Alö norra udde"
-      ]
-    },
-    {
-      "title": "Engelsmännen tar rom på Alörn",
-      "date": {
-        "year": 1854,
-        "circa": false
-      },
-      "description": "En engelsk ångbarkass gjorde 1854 strandhugg vid rådman Bergers villa på Alörn, bröt upp ett magasin och förde bort två fat västindisk rom.",
-      "people": [
+        "Simon Söderlund",
+        "Matts Jungell",
+        "Anders Djupö",
         "Berger"
       ],
       "places": [
-        "Rådman Bergers villa",
-        "Alö norra udde"
+        "Alörn",
+        "Sandö-udden",
+        "Rådman Bergers villa"
       ]
+    },
+    {
+      "title": "Berättelsen trycks",
+      "date": {
+        "year": 1914,
+        "month": 12,
+        "day": 1,
+        "circa": false,
+        "text": "1 december 1914"
+      },
+      "description": "Lotsen Jakobssons berättelse om engelsmännen 1854 publicerades i Frisk Bris.",
+      "people": [
+        "Anders Jakobsson"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Gubben Jakobsson vägrar överge sina nät fast två engelska krigsfartyg ligger intill, och den skräckslagna lärlingen Simon får ro för livet när en ångbarkass jagar dem in genom fjärden – tills den kör fast på en sandbank.",
-    "reason": "Jakt till sjöss med spänning, replikskiften och en komisk slutpoäng med rommen.",
+    "pitch": "Två lotsar upptäcker engelska krigsfartyg vid sina nät. Den ena flyr, men gubben Jakobsson ror ut och drar lugnt upp tre tunnor siklöja medan lärlingen darrar. Sedan jagar en ångbarkass dem genom skärgården och kör på grund.",
+    "reason": "Jakt, humor och rappa repliker, och allt slutar med stulen rom i stället för blod.",
     "characters": [
       "Anders Jakobsson",
       "Simon Söderlund",
-      "Matts Jungell"
+      "Matts Jungell",
+      "Berger"
     ],
     "places": [
-      "Alö norra udde",
-      "Sandöudden",
-      "Nykarleby älvmynning"
+      "Alörn",
+      "Sandö-udden",
+      "Åmynningen",
+      "Rådman Bergers villa"
     ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Berger",
+      "place": "Rådman Bergers villa",
+      "relation": "owned"
+    }
+  ],
   "images": [],
   "contentHash": "80a695a4cb1c042ea8c3430dd8b239d1a024f4f418178bb20317d3908918db9e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

@@ -1,71 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/350fdikt.htm",
   "title": "Festdikt vid Nykarleby stads 350-årsjubileum",
-  "summary": "Sebastian Lybeck hyllar Nykarleby i sin festdikt till stadens 350-årsjubileum 1970. Dikten går från grundandet via krigen och tjärhandelns glansdagar till Topelius, Kuddnäs och författaren Mikael Lybeck.",
+  "summary": "När Nykarleby fyllde 350 år 1970 hyllade Sebastian Lybeck staden på vers, från grundandet och krigsåren till skeppsbyggets glansdagar. Han minns också sin farfar Mikael Lybecks hem Vallmogård, där Nykarleby fanns med i varje rum.",
   "topics": [
     "dikt",
-    "jubileum",
-    "stadshistoria",
-    "litteratur"
+    "stadsjubileum",
+    "stadens historia",
+    "skeppsbyggeri",
+    "författare"
   ],
   "people": [
     {
       "name": "Sebastian Lybeck",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Gustav II Adolf",
-      "alternateNames": [
-        "Gustav Adolf"
+        "poet"
       ],
-      "roles": [
-        "kung"
-      ]
+      "description": "Skrev festdikten 1970, sonson till Mikael Lybeck."
     },
     {
-      "name": "Georg Carl von Döbeln",
-      "alternateNames": [
-        "Döbeln"
-      ],
-      "roles": []
-    },
-    {
-      "name": "Adlercreutz",
+      "name": "Mikael Lybeck",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "J. L. Runeberg",
-      "alternateNames": [
-        "Runeberg"
-      ],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "Zacharias Topelius",
-      "alternateNames": [
-        "Topelius",
-        "Morbror Zackris"
-      ],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Växte upp i rådmansgården mitt emot Kuddnäs."
     },
     {
       "name": "Paul Werner Lybeck",
       "alternateNames": [
         "Paul Werner"
       ],
-      "roles": []
+      "roles": [
+        "författare"
+      ],
+      "description": "Mikael Lybecks bror."
     },
     {
-      "name": "Mikael Lybeck",
-      "alternateNames": [],
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Morbror Zachris"
+      ],
       "roles": [
         "författare"
       ]
@@ -74,39 +49,91 @@
       "name": "Jacob Tegengren",
       "alternateNames": [],
       "roles": [
-        "skald"
-      ]
+        "poet"
+      ],
+      "description": "Skrev festdikten till 300-årsjubileet 1920."
     },
     {
-      "name": "Eugen Boehm",
-      "alternateNames": [],
-      "roles": []
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "Döbeln"
+      ],
+      "roles": [
+        "general"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "other",
+      "name": "Kuddnäs",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Topelius barndomshem.",
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.5303,
+        "lng": 22.5337,
         "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
         "source": "manual"
       }
     },
     {
-      "name": "Lappo å",
-      "kind": "waterbody",
-      "alternateNames": [],
+      "name": "Lybecks gård",
+      "kind": "building",
+      "alternateNames": [
+        "Rådmansgården"
+      ],
+      "description": "Rådmansgården mitt emot Kuddnäs där bröderna Lybeck växte upp."
+    },
+    {
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [
+        "Alön"
+      ],
+      "description": "Här tillbringade släkterna somrarna.",
       "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
+        "lat": 63.5748625,
+        "lng": 22.4329816,
         "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brunnsholmen",
+      "kind": "island",
+      "alternateNames": [
+        "Brunnsholmarna"
+      ],
+      "description": "Holmar med sommarvärdshus.",
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
+      "geo": {
+        "lat": 63.51789660647075,
+        "lng": 22.521220181493575,
+        "match": "name",
+        "gazetteerName": "brunnsholmen",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Döbelns hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hus vid älvens branta strand.",
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
@@ -126,154 +153,69 @@
       }
     },
     {
-      "name": "Brunnsholmen",
-      "kind": "island",
-      "alternateNames": [
-        "Brunnsholmarna"
-      ],
-      "geo": {
-        "lat": 63.51789660647075,
-        "lng": 22.521220181493575,
-        "match": "name",
-        "gazetteerName": "brunnsholmen",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Döbelns hus",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5221167,
-        "lng": 22.5260132,
-        "match": "name",
-        "gazetteerName": "södra tullhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Sandnäs glasbruk",
       "kind": "building",
-      "alternateNames": [
-        "Sandnäs"
+      "alternateNames": [],
+      "description": "Hit hämtades mästare från Skottland och Tyskland.",
+      "uses": [
+        {
+          "use": "glasbruk"
+        }
       ]
-    },
-    {
-      "name": "Kuddnäs",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Zacharias Topelius barndomshem.",
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Rådmansgården",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Gård mitt emot Kuddnäs, över älvbukten."
-    },
-    {
-      "name": "Alörn",
-      "kind": "island",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
-        "match": "name",
-        "gazetteerName": "alörn",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Vallmogård",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Juthasmonumentet",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
-        "match": "name",
-        "gazetteerName": "monumentet vid juthas",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Stadens 350-årsjubileum",
-      "date": {
-        "year": 1970,
-        "month": 9,
-        "circa": false
-      },
-      "description": "Sebastian Lybeck skrev festdikten till Nykarleby stads 350-årsjubileum 1970.",
-      "people": [
-        "Sebastian Lybeck"
-      ],
-      "places": [
-        "Nykarleby"
-      ]
-    },
-    {
-      "title": "Trehundraårsjubileet",
+      "title": "Nykarleby firar 300 år",
       "date": {
         "year": 1920,
-        "circa": false
+        "circa": false,
+        "text": "1920"
       },
-      "description": "Vid Nykarlebys trehundraårsjubileum 1920 skrevs festdikten av Jacob Tegengren.",
+      "description": "Nykarleby firade 300-årsjubileum med en festdikt av Jacob Tegengren.",
       "people": [
         "Jacob Tegengren"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
+    },
+    {
+      "title": "Nykarleby firar 350 år",
+      "date": {
+        "year": 1970,
+        "circa": false,
+        "text": "1970"
+      },
+      "description": "Nykarleby stad firade 350-årsjubileum med en festdikt av Sebastian Lybeck.",
+      "people": [
+        "Sebastian Lybeck"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "story",
   "relations": [
     {
-      "person": "Zacharias Topelius",
-      "place": "Kuddnäs",
-      "relation": "lived"
-    },
-    {
       "person": "Mikael Lybeck",
-      "place": "Rådmansgården",
+      "place": "Lybecks gård",
       "relation": "lived"
     },
     {
       "person": "Paul Werner Lybeck",
-      "place": "Rådmansgården",
+      "place": "Lybecks gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
       "relation": "lived"
     }
   ],
   "images": [
     {
       "image": 1,
-      "places": [
-        "Nykarleby"
-      ],
-      "year": 1970
-    },
-    {
-      "image": 2,
       "places": [],
-      "year": 1920
+      "year": 1970
     },
     {
       "image": 3,
@@ -283,6 +225,6 @@
   ],
   "contentHash": "f83c3205e780be321d396224f62d6c141df0cbc2bde6c1d4bacc0ec869c7e477",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

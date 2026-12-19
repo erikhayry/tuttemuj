@@ -1,14 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/hildaols.htm",
-  "title": "Hilda Olson 1832–1915, en nykarlebykonstnär",
-  "summary": "Hilda Olson (1832–1915) skildrade det gamla Nykarleby före branden i akvareller, teckningar och anteckningar. Hon studerade i Helsingfors, ritade spindlar på en forskningsresa till Krim och slutade sina dagar i London.",
+  "title": "En nykarlebykonstnär: Hilda Olson",
+  "summary": "Hilda Olson målade Nykarleby och dess original som staden såg ut före branden 1858. Sedan tecknade hon spindlar åt en professor på Krim och blev mönsterriterska i London. Där levde hon till sin död, på slutet med katten som sällskap. Flera akvareller finns på Herlers museum.",
   "topics": [
     "konst",
-    "akvarell",
+    "kvinnohistoria",
     "resor",
-    "översättning",
-    "Krim",
-    "London"
+    "london"
   ],
   "people": [
     {
@@ -17,10 +15,11 @@
       "birthYear": 1832,
       "deathYear": 1915,
       "roles": [
-        "målarinna",
+        "konstnär",
         "mönsterriterska",
         "översättare"
-      ]
+      ],
+      "description": "Född i Nykarleby, dog i London."
     },
     {
       "name": "Olov Olson",
@@ -30,12 +29,15 @@
       "deathYear": 1851,
       "roles": [
         "sjökapten"
-      ]
+      ],
+      "description": "Hildas far, från Korshamn i Norge."
     },
     {
       "name": "Karin Palm",
       "alternateNames": [],
-      "roles": []
+      "deathYear": 1877,
+      "roles": [],
+      "description": "Hildas mor, från Gamlakarleby."
     },
     {
       "name": "Carl Oskar Olson",
@@ -44,40 +46,74 @@
       ],
       "roles": [
         "sjökapten"
-      ]
+      ],
+      "description": "Hildas bror, förde fartyget Österbotten 1858–1873."
     },
     {
       "name": "Fritz Olson",
       "alternateNames": [],
       "roles": [
         "stadsfiskal"
-      ]
+      ],
+      "description": "Hildas brorson, målade också."
     },
     {
-      "name": "Alexander von Nordmann",
-      "alternateNames": [
-        "Alex. von Nordmann"
-      ],
+      "name": "Kerrman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde Kuddnäs före Carl Oskar Olson."
+    },
+    {
+      "name": "Alex. von Nordmann",
+      "alternateNames": [],
       "roles": [
         "professor"
-      ]
+      ],
+      "description": "Anlitade Hilda som tecknare."
     },
     {
       "name": "Torkel Hellström",
       "alternateNames": [],
       "roles": [
         "magister"
-      ]
+      ],
+      "description": "Skrev om Hilda Olson och listade hennes verk."
+    },
+    {
+      "name": "Annie Hongell",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde ett femtiotal av akvarellerna, i Gamlakarleby."
     },
     {
       "name": "A. W. Öller",
       "alternateNames": [],
       "roles": [
         "stationschef"
-      ]
+      ],
+      "description": "Målad av Hilda när han kör dressin."
     }
   ],
   "places": [
+    {
+      "name": "Herlers museum",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Har ett rum och akvareller av Hilda Olson.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "herlers museum",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Kuddnäs",
       "kind": "building",
@@ -94,33 +130,17 @@
     {
       "name": "Åminnegården",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Herlers museum",
-      "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "museum"
-        }
-      ],
-      "geo": {
-        "lat": 63.5272847,
-        "lng": 22.5333886,
-        "match": "name",
-        "gazetteerName": "herlers museum",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Här bodde Carl Oskar Olson 1906."
     },
     {
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här togs Hilda emot vid sitt sista besök.",
       "uses": [
         {
-          "use": "station"
+          "use": "järnvägsstation"
         }
       ],
       "geo": {
@@ -135,54 +155,60 @@
   ],
   "events": [
     {
-      "title": "Familjen Olson kommer till staden",
+      "title": "Familjen Olson flyttar hit",
       "date": {
         "year": 1828,
-        "circa": false
+        "circa": false,
+        "text": "År 1828"
       },
-      "description": "Den norskfödde sjökaptenen Olov Olson flyttade till Nykarleby.",
+      "description": "Sjökaptenen Olov Olson flyttade till Nykarleby.",
       "people": [
         "Olov Olson"
       ],
       "places": []
     },
     {
-      "title": "Studieresan till Krim",
+      "title": "Pris för målningar",
+      "date": {
+        "year": 1858,
+        "month": 3,
+        "circa": false,
+        "text": "I mars 1858"
+      },
+      "description": "Hilda Olson från Nykarleby fick det mindre priset i Finska konstföreningens första tävling.",
+      "people": [
+        "Hilda Olson"
+      ],
+      "places": []
+    },
+    {
+      "title": "Resan till Krim",
       "date": {
         "year": 1860,
         "month": 5,
         "day": 27,
-        "endYear": 1861,
-        "circa": false
+        "circa": false,
+        "text": "den 27 maj 1860"
       },
-      "description": "Hilda Olson följde professor Nordmann på en studieresa till södra Ryssland och Krim för att teckna spindlar.",
+      "description": "Hilda Olson reste med professor Nordmann till Sydryssland och Krim för att teckna spindlar.",
       "people": [
         "Hilda Olson",
-        "Alexander von Nordmann"
+        "Alex. von Nordmann"
       ],
       "places": []
     },
     {
-      "title": "Hilda återvänder hem",
+      "title": "Hilda vårdar sin mor",
       "date": {
         "year": 1873,
-        "circa": false
+        "endYear": 1877,
+        "circa": false,
+        "text": "1873"
       },
-      "description": "Hilda Olson flyttade tillbaka till Nykarleby för att vårda sin mor.",
+      "description": "Hilda Olson flyttade tillbaka till Nykarleby och skötte sin mor till dennas död.",
       "people": [
-        "Hilda Olson"
-      ],
-      "places": []
-    },
-    {
-      "title": "Flytten till London",
-      "date": {
-        "year": 1877,
-        "circa": false
-      },
-      "description": "Efter moderns död tog Hilda Olson en plats som mönsterriterska i London.",
-      "people": [
-        "Hilda Olson"
+        "Hilda Olson",
+        "Karin Palm"
       ],
       "places": []
     },
@@ -190,25 +216,28 @@
       "title": "Sista besöket",
       "date": {
         "year": 1906,
-        "circa": false
+        "circa": false,
+        "text": "År 1906"
       },
-      "description": "Hilda Olson besökte Nykarleby för sista gången, kom med lilla tåget från Kovjoki station och fann staden mycket förändrad.",
+      "description": "Hilda Olson besökte Nykarleby en sista gång och for tillbaka till London på hösten.",
       "people": [
         "Hilda Olson",
-        "Fritz Olson"
+        "Fritz Olson",
+        "Carl Oskar Olson"
       ],
       "places": [
-        "Kovjoki station"
+        "Kovjoki station",
+        "Åminnegården"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En ung konstnär från den nedbrunna småstaden reser genom Europa till Krim för att rita spindlar, och slutar årtionden senare ensam med sin katt i ett kallt London under världskriget.",
-    "reason": "Ett stort livsöde med resor och tydlig kontrast mellan början och slut.",
+    "pitch": "En sjökaptensdotter från Nykarleby far genom hela Europa till Krim för att rita av en professors spindlar. Många år senare sitter hon i ett kallt rum i London under kriget, med en katt, och skriver hem att man får ta dagen som den kommer.",
+    "reason": "Ett ovanligt kvinnoliv med starka kontraster mellan äventyr och ensamhet.",
     "characters": [
       "Hilda Olson",
-      "Alexander von Nordmann"
+      "Alex. von Nordmann"
     ],
     "places": []
   },
@@ -216,6 +245,11 @@
   "relations": [
     {
       "person": "Carl Oskar Olson",
+      "place": "Kuddnäs",
+      "relation": "owned"
+    },
+    {
+      "person": "Kerrman",
       "place": "Kuddnäs",
       "relation": "owned"
     },
@@ -229,11 +263,6 @@
   ],
   "images": [
     {
-      "image": 1,
-      "places": [],
-      "year": 1864
-    },
-    {
       "image": 3,
       "places": [
         "Herlers museum"
@@ -242,6 +271,6 @@
   ],
   "contentHash": "e0854457e0eb0cbe8ca4655071f2381a310294415e7c587e6127e9dcf7e8f877",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:17:37.536Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:23:56.004Z"
 }

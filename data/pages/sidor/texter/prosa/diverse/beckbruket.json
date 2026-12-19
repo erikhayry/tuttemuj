@@ -1,54 +1,60 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/beckbruket.html",
   "title": "Beckbruket i Nationalbibliotekets samlingar",
-  "summary": "Gamla tidningsutdrag om Nykarlebys beckbruk, stadens inkomster och handeln med tjära och beck. Notiserna från 1800-talet tar bland annat upp andelar i bruket som auktionerades ut och ett möte 1889 om dess framtid.",
+  "summary": "Nykarlebys beckbruk ägdes gemensamt av stadens handelsmän, och andelar i det såldes när någon gick i konkurs. Tidningsklipp från 1800-talet visar hur viktig tjär- och beckhandeln var, hur mycket som exporterades 1876 och hur delägarna kallades samman 1889 för att avgöra om bruket skulle få leva vidare.",
   "topics": [
     "beckbruk",
-    "tjärhandel",
+    "tjära",
+    "handel",
     "export",
-    "auktioner",
-    "1800-talet"
+    "konkurs"
   ],
   "people": [
-    {
-      "name": "J. K. Gadd",
-      "alternateNames": [],
-      "roles": [
-        "borgmästare"
-      ]
-    },
     {
       "name": "Albert Dyhr",
       "alternateNames": [],
       "roles": [
-        "rådman"
-      ]
-    },
-    {
-      "name": "Theodor Häggblom",
-      "alternateNames": [],
-      "roles": []
+        "rådman",
+        "handlande"
+      ],
+      "description": "Hans konkursmassa ägde delar i beckbruket och skeppsvarvet på Alörn."
     },
     {
       "name": "M. Joel Hedström",
-      "alternateNames": [
-        "Joel Hedström"
-      ],
+      "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Hans konkursmassa ägde en åttondel av beckbruket 1885."
     },
     {
       "name": "G. Hedström",
       "alternateNames": [],
       "roles": [
         "lektor"
-      ]
+      ],
+      "description": "I hans gård hölls auktionen 1885."
     },
     {
       "name": "Carl Nylund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Kallade till möte om beckbrukets framtid 1889."
+    },
+    {
+      "name": "J. K. Gadd",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ],
+      "description": "Borgmästare i Nykarleby 1795."
+    },
+    {
+      "name": "Theodor Häggblom",
+      "alternateNames": [],
+      "roles": [
+        "auktionsförrättare"
+      ]
     }
   ],
   "places": [
@@ -58,6 +64,7 @@
       "alternateNames": [
         "Nykarleby Beckbruk"
       ],
+      "description": "Ägdes i andelar av stadens handlande.",
       "uses": [
         {
           "use": "beckbruk"
@@ -65,22 +72,10 @@
       ]
     },
     {
-      "name": "Sandnäs glasbruk",
+      "name": "Alörns skeppsvarv",
       "kind": "building",
       "alternateNames": [
-        "Sandnäs"
-      ],
-      "uses": [
-        {
-          "use": "glasbruk"
-        }
-      ]
-    },
-    {
-      "name": "Ahlö",
-      "kind": "island",
-      "alternateNames": [
-        "Ahlö holme"
+        "Ahlö skeppsvarf"
       ],
       "uses": [
         {
@@ -89,32 +84,75 @@
       ]
     },
     {
-      "name": "Norra tull",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Norra tullen",
+      "kind": "other",
+      "alternateNames": [
+        "stadens norra tull"
+      ],
+      "description": "Här låg Joel Hedströms magasin."
     },
     {
-      "name": "Lektor G. Hedströms gård",
+      "name": "Alörn",
+      "kind": "island",
+      "alternateNames": [
+        "Ahlö holme"
+      ],
+      "description": "Albert Dyhrs konkursmassa hade en villa här.",
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "name",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sandnäs glasbruk",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "glasbruk"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Auktion på Albert Dyhrs konkursbo",
+      "title": "Auktion efter Albert Dyhrs konkurs",
       "date": {
         "year": 1869,
         "month": 7,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 instundande Juli"
       },
-      "description": "Den 13 juli 1869 började auktionen i Nykarleby på rådman Albert Dyhrs konkursbo, där bland annat andelar i beckbruket och en villa på Ahlö holme skulle säljas.",
+      "description": "Rådman Albert Dyhrs konkursmassa auktionerades ut i Nykarleby, med bland annat andelar i beckbruket och varvet samt en hartsfabrik.",
       "people": [
         "Albert Dyhr"
       ],
       "places": [
         "Beckbruket",
-        "Ahlö"
+        "Alörns skeppsvarv"
+      ]
+    },
+    {
+      "title": "Auktion efter Joel Hedströms konkurs",
+      "date": {
+        "year": 1885,
+        "month": 11,
+        "day": 13,
+        "circa": false,
+        "text": "Fredagen den 13 nästkommande November"
+      },
+      "description": "Handlanden Joel Hedströms konkursmassa med en åttondel i beckbruket skulle säljas på auktion i lektor Hedströms gård.",
+      "people": [
+        "M. Joel Hedström",
+        "G. Hedström"
+      ],
+      "places": [
+        "Beckbruket"
       ]
     },
     {
@@ -123,9 +161,10 @@
         "year": 1889,
         "month": 4,
         "day": 27,
-        "circa": false
+        "circa": false,
+        "text": "lördagen den 27 innevarande April"
       },
-      "description": "Delägarna i Nykarleby beckbruk kallades till möte den 27 april 1889 för att besluta om brukets fortsatta existens.",
+      "description": "Delägarna i Nykarleby beckbruk kallades till Carl Nylund för att besluta om bruket skulle fortsätta.",
       "people": [
         "Carl Nylund"
       ],
@@ -146,11 +185,16 @@
       "person": "M. Joel Hedström",
       "place": "Beckbruket",
       "relation": "owned"
+    },
+    {
+      "person": "Albert Dyhr",
+      "place": "Alörns skeppsvarv",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "90fc85a14b13a1de3c68d5042d92b15219be21e71f4eed0b123078af2b19eee5",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

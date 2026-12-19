@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/lanebibl.htm",
   "title": "Lånebiblioteket",
-  "summary": "Förmögna borgare i Nykarleby grundade ett läsebibliotek 1813 eller 1814, som rådman Isak Lindqvist länge skötte. Efter att det skingrats instiftade dr Forsius 1864 ett nytt bibliotek, som Lotta Lindqvist förestod till 1913.",
+  "summary": "Nykarlebys första bibliotek grundades 1813 eller 1814 av förmögna borgare och rymdes i ett vitt skåp. Det stod i rådman Isak Lindqvists tambur. Ett nytt lånebibliotek kom till 1864 genom doktor Forsius, som var ”tacksam för huslig lycka”, och Lotta Lindqvist skötte det till 1913.",
   "topics": [
     "bibliotek",
-    "läsning",
+    "böcker",
     "kulturliv",
-    "fattigskolan"
+    "skola"
   ],
   "people": [
     {
@@ -15,7 +15,8 @@
       "deathYear": 1853,
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Skötte läsebiblioteket på 1820- och 1830-talet i sitt hem."
     },
     {
       "name": "Kr. Fredr. Forsius",
@@ -23,48 +24,45 @@
         "dr Forsius"
       ],
       "roles": [
-        "doktor"
-      ]
+        "läkare"
+      ],
+      "description": "Grundade det nya lånebiblioteket 1864 och skänkte böcker."
     },
     {
       "name": "Lotta Lindqvist",
       "alternateNames": [],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Kom hem från Brahestad 1866 och skötte biblioteket till 1913."
     },
     {
       "name": "Maria Sofia Backlund",
       "alternateNames": [],
       "roles": [
-        "föreståndarinna"
-      ]
+        "föreståndarinna för Fattigskolan"
+      ],
+      "description": "Tros ha varit den första som skötte det nya biblioteket."
+    },
+    {
+      "name": "Caisa Brunberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fattigskolan låg i Caisa Brunbergs gård på Källbacken."
     }
   ],
   "places": [
     {
-      "name": "Kuddnäs",
-      "kind": "farm",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Caisa Brunbergs gård",
+      "name": "Fattigskolan",
       "kind": "building",
       "alternateNames": [
-        "Gården nr 108"
+        "Caisa Brunbergs gård"
       ],
-      "address": "nr 108 på Källbacken",
+      "address": "gård nr 108 på Källbacken",
+      "description": "Skola i Caisa Brunbergs gård, där det nya lånebiblioteket först ska ha funnits. Platsen är sydöstra hörnet av Gustav Adolfsgatan och Grev Tottgatan.",
       "uses": [
         {
-          "use": "fattigskola"
+          "use": "skola"
         },
         {
           "use": "bibliotek"
@@ -75,6 +73,7 @@
       "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
+      "description": "Stadsdel där Fattigskolan låg.",
       "geo": {
         "lat": 63.52508289999999,
         "lng": 22.5386329,
@@ -83,40 +82,72 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Hit kom en del av böckerna när det äldre biblioteket skingrades.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Läsebiblioteket stiftas",
+      "title": "Första läsebiblioteket grundas",
       "date": {
         "year": 1813,
         "circa": true,
         "text": "1813 eller 1814"
       },
-      "description": "Några förmögna borgare i Nykarleby bildade en förening som grundade ett läsebibliotek.",
-      "people": [],
+      "description": "Några förmögna borgare i Nykarleby bildade en förening som köpte in böcker för medlemmarnas årsavgifter.",
+      "people": [
+        "Isak Lindqvist"
+      ],
       "places": []
     },
     {
-      "title": "Nytt bibliotek instiftas",
+      "title": "Det gamla biblioteket skingras",
+      "date": {
+        "year": 1853,
+        "circa": false,
+        "text": "1853"
+      },
+      "description": "När rådman Isak Lindqvist dog skingrades läsebiblioteket, och en del av böckerna hamnade på Kuddnäs.",
+      "people": [
+        "Isak Lindqvist"
+      ],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Nytt lånebibliotek",
       "date": {
         "year": 1864,
-        "circa": false
+        "circa": false,
+        "text": "1864"
       },
-      "description": "Dr Kr. Fredr. Forsius instiftade ett nytt lånebibliotek i Nykarleby och donerade böcker till det.",
+      "description": "Doktor Kr. Fredr. Forsius skänkte böcker till ett nytt lånebibliotek i Nykarleby, som också fick pengar från lotterier.",
       "people": [
         "Kr. Fredr. Forsius"
       ],
       "places": []
     },
     {
-      "title": "Lotta Lindqvist tar över",
+      "title": "Lotta Lindqvist tar över biblioteket",
       "date": {
         "year": 1866,
-        "endYear": 1913,
-        "circa": false
+        "circa": false,
+        "text": "År 1866"
       },
-      "description": "Lotta Lindqvist kom hem från Brahestad, tog emot lånebiblioteket och skötte det i flera decennier.",
+      "description": "Lotta Lindqvist återvände från Brahestad och tog hand om Nykarlebys lånebibliotek, som hon skötte till 1913.",
       "people": [
         "Lotta Lindqvist"
       ],
@@ -125,10 +156,16 @@
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Maria Sofia Backlund",
+      "place": "Fattigskolan",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "824ad8d8b156449fb47707a217623a9629fc1e6cc3631dce054742d0117eba67",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:21:46.483Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

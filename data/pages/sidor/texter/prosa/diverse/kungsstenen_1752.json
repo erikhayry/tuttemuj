@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kungsstenen_1752.html",
-  "title": "Kungabesöket i Nykarleby 1752",
-  "summary": "Kung Adolf Fredrik besökte Nykarleby den 20 juli 1752 på sin resa norrut. Stadens kavalleri mötte honom, kanoner dånade vid södra tullporten och torget, och kungen spisade hos handelsman Erik Rydman.",
+  "title": "Adolf Fredrik i Nykarleby 1752",
+  "summary": "Den 20 juli 1752 kom kung Adolf Fredrik till Nykarleby och åt middag hos handelsmannen Erik Rydman vid torget. Kanonerna dånade och granar stod uppställda längs gatan. Medan kungen åt fick stadens och landets folk komma in och titta på honom. Klockan fyra for han vidare.",
   "topics": [
     "kungabesök",
+    "Adolf Fredrik",
     "1700-talet",
-    "borgerskap",
-    "tidningsnotis"
+    "borgargarde"
   ],
   "people": [
     {
@@ -14,7 +14,8 @@
       "alternateNames": [],
       "roles": [
         "kung"
-      ]
+      ],
+      "description": "Besökte Nykarleby under sin resa."
     },
     {
       "name": "Erik Rydman",
@@ -22,21 +23,34 @@
       "roles": [
         "handelsman",
         "korpral"
-      ]
+      ],
+      "description": "Kungen åt middag i hans hus."
     }
   ],
   "places": [
     {
-      "name": "Södra tullporten",
+      "name": "Södra tulporten",
       "kind": "landmark",
       "alternateNames": [
         "Stadsens södra Tulport"
+      ],
+      "description": "Här togs kungen emot med åtta kanonskott.",
+      "uses": [
+        {
+          "use": "tullport"
+        }
       ]
     },
     {
       "name": "Torget",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Infanteriet stod uppställt här.",
+      "uses": [
+        {
+          "use": "torg"
+        }
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -49,30 +63,41 @@
     {
       "name": "Erik Rydmans gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här åt kungen middag och tog emot stadens ledning."
     },
     {
       "name": "Passagegatan",
       "kind": "street",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Kantades av granar till kungens ära."
+    },
+    {
+      "name": "Kråknäs vägskäl",
+      "kind": "other",
+      "alternateNames": [
+        "Kråknäs vegagreinen"
+      ],
+      "description": "I Sundby, troligen platsen där Jakobstads kavalleri mötte kungen."
     }
   ],
   "events": [
     {
-      "title": "Adolf Fredrik besöker Nykarleby",
+      "title": "Kungen besöker Nykarleby",
       "date": {
         "year": 1752,
         "month": 7,
         "day": 20,
-        "circa": false
+        "circa": false,
+        "text": "den 20. Julii"
       },
-      "description": "Den 20 juli 1752 togs kung Adolf Fredrik emot i Nykarleby med salutskott, spisade hos handelsman Erik Rydman och reste klockan fyra vidare mot Gamlakarleby.",
+      "description": "Kung Adolf Fredrik togs emot i Nykarleby med kanonskott, åt middag hos Erik Rydman och fortsatte till Gamlakarleby.",
       "people": [
         "Adolf Fredrik",
         "Erik Rydman"
       ],
       "places": [
-        "Södra tullporten",
+        "Södra tulporten",
         "Torget",
         "Erik Rydmans gård"
       ]
@@ -80,22 +105,29 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Kungen rullar in genom södra tullporten, granar kantar gatan, 32 kanonskott dånar på torget och stadens folk får titta på medan majestätet äter.",
-    "reason": "Ett pampigt skådespel med komisk detalj i den bevakade måltiden.",
+    "pitch": "Kungen kommer till lilla Nykarleby och hela staden är på benen. Granar kantar gatan, kanonerna smäller, och medan majestätet äter sin middag får folk gå in och titta på.",
+    "reason": "Kontrasten mellan pompa och nyfikna småstadsbor är både rolig och bildstark.",
     "characters": [
       "Adolf Fredrik",
       "Erik Rydman"
     ],
     "places": [
-      "Södra tullporten",
-      "Torget"
+      "Torget",
+      "Erik Rydmans gård",
+      "Södra tulporten"
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Erik Rydman",
+      "place": "Erik Rydmans gård",
+      "relation": "lived"
+    }
+  ],
   "images": [],
   "contentHash": "8ac489993d8269ed1b7213af694827fe6a4a2a5d1723244448c544e1140f6d60",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

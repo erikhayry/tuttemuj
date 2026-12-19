@@ -1,28 +1,32 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/lappo_adal.html",
-  "title": "Nykarleby i Värdefulla kulturlandskap i Lappo ådal (Nykarleby älvdal) 1994",
-  "summary": "En rapport från 1994 beskriver värdefulla kulturlandskap längs Nykarleby älv: gårdsgrupper från Jeppo till Drakabacka, trähuskvarteren i centrum, bygatan i Soklot och fiskehamnen på Grisselören.",
+  "title": "Nykarleby i Värdefulla kulturlandskap i Lappo ådal 1994",
+  "summary": "Från Jungarå till Drakabacka följer odlade fält Nykarleby älv i två mil, med gårdarna på rad längs stranden. En rapport från 1994 pekar ut de mest värdefulla miljöerna i trakten: trähusen på Seminariegatan och Frill, bygatan i Soklot och fiskehamnen på Grisselören.",
   "topics": [
     "kulturlandskap",
     "bebyggelse",
-    "natur",
-    "historia",
-    "älvdalen"
+    "älvdal",
+    "trähus",
+    "byar"
   ],
   "people": [
-    {
-      "name": "Zacharias Topelius",
-      "alternateNames": [
-        "Z. Topelius"
-      ],
-      "roles": []
-    },
     {
       "name": "Karl Gustav Hedberg",
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ]
+      ],
+      "description": "Tog bilderna från Soklot och Grisselören 1936."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Z. Topelius"
+      ],
+      "roles": [
+        "författare"
+      ],
+      "description": "Föddes på Kuddnäs."
     }
   ],
   "places": [
@@ -32,6 +36,7 @@
       "alternateNames": [
         "Lappo å"
       ],
+      "description": "Älvens nedre lopp är ett två mil långt odlat landskap.",
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -42,29 +47,38 @@
       }
     },
     {
+      "name": "Jungarå",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här i Överjeppo börjar kulturlandskapet."
+    },
+    {
       "name": "Drakabacka",
-      "kind": "village",
-      "alternateNames": []
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Gammal by strax utanför staden med omkring fem gårdar."
     },
     {
       "name": "Höivis-Back",
-      "kind": "other",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Gårdsgrupp vid älven omkring nio kilometer från stadskärnan."
+      "description": "Täta gårdsgrupper ungefär nio kilometer från staden."
     },
     {
-      "name": "Grägfolksbacka",
-      "kind": "other",
+      "name": "Gräggfolksbacken",
+      "kind": "farm",
       "alternateNames": [
-        "Gräggfolksbacken"
-      ]
+        "Grägfolksbacka"
+      ],
+      "description": "Omkring tio gårdar på en kulle i Bro gamla by."
     },
     {
-      "name": "Haralds gårdsgrupp",
+      "name": "Haralds",
       "kind": "farm",
       "alternateNames": [
         "Haralds gårdar"
       ],
+      "description": "Fem bondgårdar i halvcirkel nära älven, troligen från 1800-talet.",
       "geo": {
         "lat": 63.4766530878393,
         "lng": 22.537315932150378,
@@ -78,6 +92,7 @@
       "name": "Keppo",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Nämns bland de värdefulla byggnadsgrupperna.",
       "geo": {
         "lat": 63.3736529,
         "lng": 22.6816164,
@@ -88,14 +103,33 @@
       }
     },
     {
+      "name": "Lavast",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Nämns bland de värdefulla byggnadsgrupperna."
+    },
+    {
+      "name": "Stenbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Nämns bland de värdefulla byggnadsgrupperna."
+    },
+    {
       "name": "Lassila hängbro",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Hängbro från 1930-talet.",
+      "uses": [
+        {
+          "use": "bro"
+        }
+      ]
     },
     {
       "name": "Jutas slagfält",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Känt från historien.",
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
@@ -108,25 +142,14 @@
     {
       "name": "Joupersforsen",
       "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Seminariegatan",
-      "kind": "street",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5261522,
-        "lng": 22.5248821,
-        "match": "name",
-        "gazetteerName": "seminariegatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "description": "Nedanför forsen börjar stadens kulturlandskap."
     },
     {
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här börjar raden av gamla trähus på västra stranden.",
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -137,13 +160,27 @@
       }
     },
     {
-      "name": "Seminariebyggnaderna",
+      "name": "Seminariegatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Väl bevarad trästad från 1800-talet.",
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Byggnader vid älvstranden, de första från 1873.",
       "uses": [
         {
-          "use": "seminarium",
-          "startYear": 1873
+          "use": "seminarium"
         }
       ],
       "geo": {
@@ -157,8 +194,9 @@
     },
     {
       "name": "Nygårds gård",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Del av en miljö från 1700-talet på östra stranden.",
       "geo": {
         "lat": 63.5182477084895,
         "lng": 22.52465889479854,
@@ -169,10 +207,27 @@
       }
     },
     {
-      "name": "Sankta Birgitta kyrka",
+      "name": "Vattenkvarnen vid Nygård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kvarn av sten nära Nygårds gård.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [
         "S:ta Birgittakyrkan"
+      ],
+      "description": "S:ta Birgittakyrkan på östra stranden.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
       ],
       "geo": {
         "lat": 63.5225543,
@@ -187,6 +242,12 @@
       "name": "Trivialskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Platsen för den forna skolan ligger vid kyrkan.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.521920603003906,
         "lng": 22.52700863939408,
@@ -200,6 +261,7 @@
       "name": "Frill",
       "kind": "district",
       "alternateNames": [],
+      "description": "Sluttning med gamla trähus, mest från 1800-talet.",
       "geo": {
         "lat": 63.52744458331194,
         "lng": 22.535213407320192,
@@ -213,7 +275,7 @@
       "name": "Herlers museum",
       "kind": "building",
       "alternateNames": [],
-      "description": "Äldsta delen byggd på 1600-talet.",
+      "description": "Den äldsta delen byggdes på 1600-talet.",
       "uses": [
         {
           "use": "museum"
@@ -230,8 +292,9 @@
     },
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Vitrappat stockhus från slutet av 1700-talet, Topelius födelsehem.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -244,38 +307,20 @@
     {
       "name": "Gamla hamnen",
       "kind": "other",
-      "alternateNames": [
-        "Gamla Hamn"
-      ],
-      "geo": {
-        "lat": 63.528147961516225,
-        "lng": 22.532372737074724,
-        "match": "name",
-        "gazetteerName": "gamla hamn",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Gamla begravningsplatsen",
-      "kind": "landmark",
-      "alternateNames": [
-        "Gamla begravningsplanen"
-      ],
-      "geo": {
-        "lat": 63.5222949,
-        "lng": 22.5316629,
-        "match": "name",
-        "gazetteerName": "gamla begravningsplatsen",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
+      "alternateNames": [],
+      "description": "Blev hamn efter 1721 och användes fram till 1860-talet.",
+      "uses": [
+        {
+          "use": "hamn",
+          "startYear": 1721
+        }
+      ]
     },
     {
       "name": "Nålören",
       "kind": "other",
       "alternateNames": [],
-      "description": "Nykarlebys första hamn.",
+      "description": "Nykarlebys första hamn, med båthus vid stranden.",
       "uses": [
         {
           "use": "hamn",
@@ -293,8 +338,9 @@
     },
     {
       "name": "Andra sjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
+      "description": "Hit flyttades hamnen på 1860-talet.",
       "uses": [
         {
           "use": "hamn"
@@ -312,7 +358,10 @@
     {
       "name": "Soklot",
       "kind": "village",
-      "alternateNames": [],
+      "alternateNames": [
+        "Socklot"
+      ],
+      "description": "Jordbruksby med en tre kilometer lång bygata.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -323,16 +372,10 @@
       }
     },
     {
-      "name": "Soklotdiket",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
       "name": "Grisselören",
       "kind": "other",
-      "alternateNames": [
-        "Grisselörens fiskehamn"
-      ],
+      "alternateNames": [],
+      "description": "Fiskehamn med strandskjul och små stugor på en karg udde.",
       "uses": [
         {
           "use": "fiskehamn"
@@ -346,21 +389,17 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Grisselörsskatan",
-      "kind": "other",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Hamnen flyttas till Gamla Hamn",
+      "title": "Hamnen flyttar till Gamla hamnen",
       "date": {
         "year": 1721,
-        "circa": false
+        "circa": false,
+        "text": "1721"
       },
-      "description": "Efter stora ofreden 1721 flyttades Nykarlebys hamnfunktioner officiellt från Nålören till Gamla Hamn.",
+      "description": "Efter Stora ofreden flyttades Nykarlebys hamn från Nålören till Gamla hamnen.",
       "people": [],
       "places": [
         "Nålören",
@@ -368,24 +407,41 @@
       ]
     },
     {
-      "title": "Hamnen flyttas till Andra sjön",
+      "title": "Hamnen flyttar till Andra sjön",
       "date": {
         "year": 1860,
         "endYear": 1869,
         "circa": false,
         "text": "på 1860-talet"
       },
-      "description": "På 1860-talet flyttades hamnen från Gamla hamn till Andra sjön.",
+      "description": "Hamnen flyttades från Gamla hamnen till Andra sjön.",
       "people": [],
       "places": [
         "Gamla hamnen",
         "Andra sjön"
       ]
+    },
+    {
+      "title": "Trettiosex bönder i Lepua by",
+      "date": {
+        "year": 1548,
+        "circa": false,
+        "text": "1548"
+      },
+      "description": "I området som nu är Nykarleby, Jeppo och Munsala fanns enligt en källa 36 bönder.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born"
+    }
+  ],
   "images": [
     {
       "image": 2,
@@ -411,13 +467,13 @@
     {
       "image": 5,
       "places": [
-        "Grisselörsskatan"
+        "Grisselören"
       ],
       "year": 1936
     }
   ],
   "contentHash": "c13d9dd08f0716cdccecfa6c4b96d11689818ec24e1a450377a411db15b49f7c",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

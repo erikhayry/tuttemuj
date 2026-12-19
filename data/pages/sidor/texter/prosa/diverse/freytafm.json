@@ -1,84 +1,65 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/freytafm.htm",
-  "title": "Den starke prästen: folksägen från Munsala",
-  "summary": "En samling sägner om Johan Freytag, ”den starke prästen” i Nykarleby och Munsala på 1760-talet. Han lyfter hästar, stoppar väderkvarnar, reser en sten vid Jutas och retar gesällerna i Uppsala.",
+  "title": "Den starke prästen. Folksägen från Munsala",
+  "summary": "Kapellanen Johan Freitag i Munsala lyfte hästar över gärdsgårdar och stoppade kvarnar med armarna, berättar sägnerna. Vid Jutas kastade han undan en sten som sex man inte rådde på, och stenen med årtalet 1777 bär ännu hans namn. Här finns också historien om när han skrämde 150 studenter i Uppsala.",
   "topics": [
-    "folksägner",
+    "folksägen",
     "präster",
-    "1700-talet",
-    "styrka",
-    "Munsala"
+    "starka män",
+    "munsala",
+    "jutas"
   ],
   "people": [
     {
       "name": "Johan Freytag",
       "alternateNames": [
-        "Freitag",
-        "den starke prästen"
+        "Johan Freitag",
+        "Den starke prästen"
       ],
       "birthYear": 1723,
       "deathYear": 1775,
       "roles": [
-        "kaplan",
+        "kapellan",
         "sockneadjunkt",
         "pedagog"
-      ]
+      ],
+      "description": "Född i Brahestad, till Nykarleby 1760; känd för ofattbara kroppskrafter."
     },
     {
       "name": "Ahlqvist",
       "alternateNames": [],
       "roles": [
+        "student",
         "bonde"
       ],
-      "description": "Före detta student som fiskade med Freytag."
+      "description": "Freitags fiskekamrat, som slutade sitt liv som bonde i Munsala."
     },
     {
       "name": "J. R. Aspelin",
       "alternateNames": [],
       "roles": [
-        "skribent"
+        "författare"
       ]
     }
   ],
   "places": [
     {
-      "name": "Isakas",
-      "kind": "farm",
-      "alternateNames": [],
-      "description": "Freytags första boställe, i Nykarleby, som byttes mot Hagas.",
-      "uses": [
-        {
-          "use": "prästboställe"
-        }
-      ]
-    },
-    {
-      "name": "Hagas",
-      "kind": "farm",
-      "alternateNames": [
-        "hagas i munsala"
-      ],
-      "description": "Boställe i Munsala dit Freytag flyttade 1768.",
-      "uses": [
-        {
-          "use": "prästboställe"
-        }
-      ]
-    },
-    {
-      "name": "Freitags sten",
+      "name": "Freytags sten",
       "kind": "landmark",
       "alternateNames": [
-        "Freytags sten"
+        "Freitags sten",
+        "Präststenen"
       ],
-      "description": "Otuktad stenobelisk med årtalet 1777 nära vägskälet vid Jutas, enligt sägen rest av Freytag.",
-      "nameOrigin": "Stenen kallas efter prästen Freytag, som enligt sägnen reste den till minne av vägbygget."
+      "description": "Hög, otuktad stenobelisk med årtalet 1777 nära vägskälet vid Jutas.",
+      "nameOrigin": "Stenen ska ha rests av prästen Freitag till minne av att vägen byggdes på 1770-talet."
     },
     {
       "name": "Jutas",
-      "kind": "district",
-      "alternateNames": [],
-      "description": "Plats söder om Nykarleby där vägen mot Lappo viker av från strandvägen.",
+      "kind": "village",
+      "alternateNames": [
+        "Juthas"
+      ],
+      "description": "Här viker vägen mot Lappo av från strandvägen.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -89,38 +70,49 @@
       }
     },
     {
+      "name": "Isakas",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Freitags boställe i Nykarleby innan det byttes mot Hagas."
+    },
+    {
+      "name": "Hagas",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Freitags boställe i Munsala från 1768, ovanför en havsvik där han fiskade.",
+      "uses": [
+        {
+          "use": "kapellansboställe",
+          "startYear": 1768
+        }
+      ]
+    },
+    {
       "name": "Munsala kyrka",
       "kind": "building",
-      "alternateNames": [
-        "gråstenskyrkan i Munsala"
-      ],
+      "alternateNames": [],
+      "description": "Gråstenskyrka som enligt sidans kommentar byggdes först 1777–87, efter Freitags död.",
       "uses": [
         {
           "use": "kyrka"
         }
       ]
+    },
+    {
+      "name": "Tuckur",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "By i Vörå där Freitag höll upp en stugknut medan hörnstenen lades."
     }
   ],
   "events": [
     {
-      "title": "Freytag kommer till Nykarleby",
-      "date": {
-        "year": 1760,
-        "circa": false
-      },
-      "description": "Johan Freytag blev 1760 sockneadjunkt och pedagog i Nykarleby.",
-      "people": [
-        "Johan Freytag"
-      ],
-      "places": []
-    },
-    {
-      "title": "Flytten till Hagas",
+      "title": "Freitag flyttar till Hagas",
       "date": {
         "year": 1768,
         "circa": false
       },
-      "description": "År 1768 flyttade kaplan Johan Freytag till Hagas i Munsala, sedan han bytt bort bostället Isakas i Nykarleby.",
+      "description": "År 1768 bosatte sig kapellanen Johan Freitag på Hagas i Munsala, som han fått i byte mot sitt boställe i Nykarleby.",
       "people": [
         "Johan Freytag"
       ],
@@ -128,40 +120,54 @@
         "Hagas",
         "Isakas"
       ]
+    },
+    {
+      "title": "Munsala kyrka byggs",
+      "date": {
+        "year": 1777,
+        "endYear": 1787,
+        "circa": false,
+        "text": "1777—87"
+      },
+      "description": "Gråstenskyrkan i Munsala byggdes 1777–1787.",
+      "people": [],
+      "places": [
+        "Munsala kyrka"
+      ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Den godmodige men omänskligt starke prästen lyfter hästen över gärdsgården, håller fast väderkvarnens hjulstock, släpar båten med en motspänstig fiskekamrat och kastar ett skjul för dörren på gesällernas bal.",
-    "reason": "En rad humoristiska och mycket visuella kraftprov med en minnesvärd hjälte.",
+    "pitch": "Prästen Freitag snurrar en stenlastad kärra runt sig så att 150 motståndare backar, lyfter hästen över gärdet på väg till gudstjänsten och släpar hem en full båt med en hand medan vännen håller emot.",
+    "reason": "En rad fartfyllda och roliga kraftprov som fungerar som egna serieepisoder.",
     "characters": [
       "Johan Freytag",
       "Ahlqvist"
     ],
     "places": [
+      "Freytags sten",
       "Hagas",
-      "Freitags sten",
-      "Jutas"
+      "Tuckur"
     ]
   },
   "pageType": "story",
   "relations": [
     {
       "person": "Johan Freytag",
-      "place": "Hagas",
-      "relation": "lived",
-      "startYear": 1768
-    },
-    {
-      "person": "Johan Freytag",
       "place": "Isakas",
       "relation": "lived",
       "endYear": 1768
+    },
+    {
+      "person": "Johan Freytag",
+      "place": "Hagas",
+      "relation": "lived",
+      "startYear": 1768
     }
   ],
   "images": [],
   "contentHash": "ef5912a667093c729a450e49792f9a453ba3dc734705744409d1228f0e85901e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:29:22.137Z"
 }

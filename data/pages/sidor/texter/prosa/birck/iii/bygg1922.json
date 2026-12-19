@@ -1,114 +1,105 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/bygg1922.htm",
   "title": "1922 års byggnadsordning",
-  "summary": "Nykarleby fick en ny byggnadsordning 1922, med regler om avstånd mellan trähus, stenfötter och rumshöjd. Sidan visar också foton av små stugor, bland dem lotsen Bromans stuga vid Källbackgatan.",
+  "summary": "Trähus i Nykarleby fick från 1922 bara ha en våning och måste stå minst 4,5 meter från nästa hus. Ministeriet tyckte att stadsplanen med brandgator var föråldrad, men staden gjorde ingenting åt det. På 1940-talet fick gatorna nya enhetliga skyltar.",
   "topics": [
-    "byggnadsordning",
-    "stadsplanering",
-    "gatuskyltar",
-    "stugor"
+    "byggregler",
+    "stadsplan",
+    "gatuskyltar"
   ],
   "people": [
     {
-      "name": "A.W. Stenfors",
+      "name": "A. W. Stenfors",
       "alternateNames": [],
       "roles": [
         "länsarkitekt"
-      ]
-    },
-    {
-      "name": "Johan Broman",
-      "alternateNames": [],
-      "roles": [
-        "lots",
-        "fyrvaktare"
-      ]
-    },
-    {
-      "name": "Aina Broman",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Hade synpunkter på förslaget."
     },
     {
       "name": "Gunnar Hedberg",
       "alternateNames": [],
       "roles": [
         "lantmäteriingenjör"
-      ]
+      ],
+      "description": "Gjorde upp numreringen av tomterna 1939."
     },
     {
-      "name": "J.L. Birck",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
+      "name": "Johan Broman",
+      "alternateNames": [
+        "Johan Boman"
+      ],
       "roles": [
-        "författare",
-        "fotograf"
-      ]
+        "lots",
+        "fyrvaktare"
+      ],
+      "description": "Bodde med sin dotter i en stuga med ett enda rum."
+    },
+    {
+      "name": "Aina Broman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Lotsens dotter."
+    },
+    {
+      "name": "Vist-Jutts",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade en stuga på Smedsbacken."
     }
   ],
   "places": [
     {
       "name": "Bromans stuga",
       "kind": "building",
-      "alternateNames": [],
-      "address": "tomt nr 91 vid Källbackgatan",
-      "description": "Stuga med ett enda rum."
-    },
-    {
-      "name": "Källbackgatan",
-      "kind": "street",
       "alternateNames": [
-        "Östra Långgatan",
-        "Karleborgsgatan"
+        "Bomans stuga"
       ],
-      "geo": {
-        "lat": 63.52501299999999,
-        "lng": 22.5386757,
-        "match": "name",
-        "gazetteerName": "källbackgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "address": "tomt nr 91 vid Källbackgatan, Östra Långgatan, senare Karleborgsgatan",
+      "description": "Enrumsstuga där lotsen bodde 1897–1912; förfallen 1963."
     },
     {
       "name": "Vist-Jutts stuga",
       "kind": "building",
       "alternateNames": [],
-      "address": "på Smedsbacken"
+      "address": "Smedsbacken",
+      "description": "Stuga fotograferad vid sekelskiftet."
     },
     {
       "name": "Smedsbacken",
-      "kind": "other",
-      "alternateNames": []
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Här låg Vist-Jutts stuga."
     }
   ],
   "events": [
     {
-      "title": "Fullmäktige godkänner byggnadsordningen",
-      "date": {
-        "year": 1921,
-        "month": 6,
-        "day": 15,
-        "circa": false
-      },
-      "description": "Nykarlebys stadsfullmäktige godkände det ändrade förslaget till ny byggnadsordning.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Byggnadsordningen fastställs",
+      "title": "Ny byggnadsordning",
       "date": {
         "year": 1922,
         "month": 4,
         "day": 11,
-        "circa": false
+        "circa": false,
+        "text": "Den 11 april 1922"
       },
-      "description": "Inrikesministeriet godkände Nykarlebys nya byggnadsordning.",
-      "people": [],
+      "description": "Ministeriet godkände nya regler för hur man fick bygga i Nykarleby.",
+      "people": [
+        "A. W. Stenfors"
+      ],
+      "places": []
+    },
+    {
+      "title": "Nya gatuskyltar",
+      "date": {
+        "year": 1945,
+        "month": 6,
+        "circa": false,
+        "text": "I juni 1945"
+      },
+      "description": "Nykarleby beslöt att skaffa likadana gatuskyltar och nummerskyltar till alla gårdar.",
+      "people": [
+        "Gunnar Hedberg"
+      ],
       "places": []
     }
   ],
@@ -128,14 +119,18 @@
       "relation": "lived",
       "startYear": 1897,
       "endYear": 1912
+    },
+    {
+      "person": "Vist-Jutts",
+      "place": "Vist-Jutts stuga",
+      "relation": "lived"
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Bromans stuga",
-        "Källbackgatan"
+        "Bromans stuga"
       ],
       "year": 1963
     },
@@ -149,6 +144,6 @@
   ],
   "contentHash": "b2b3b09e1481427903e767ecb3d2f95dd5217915233f553908f71e4ba27f7646",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

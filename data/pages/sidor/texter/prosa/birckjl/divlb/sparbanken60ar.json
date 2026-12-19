@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/divlb/sparbanken60ar.html",
-  "title": "Hälsning till Nykarleby Sparbank på 60-årsdagen",
-  "summary": "J. L. Birck minns hur han som liten pojke satte in sina slantar på Nykarleby Sparbank, som hade bord och kassaskåp i rådhuset. Hälsningen till 60-årsdagen 1934 slår ett slag för skolbarnens sparande.",
+  "title": "Hälsning till Nykarleby Sparbank på 60-årsdagen den 24 oktober 1934",
+  "summary": "På 1890-talet var Nykarleby sparbank ett bord och ett litet kassaskåp i rådhuset. Blyga pojkar kom dit med slantar de tjänat på att pumpa luft i seminariets orgel. Efter kvällspasset sprang J. L. Birck hem i mörkret förbi kyrkan, med huvudet fullt av spökhistorier.",
   "topics": [
-    "sparbanken",
-    "skolsparande",
-    "rådhuset",
-    "barndomsminnen"
+    "sparbank",
+    "barndomsminnen",
+    "sparande",
+    "seminariet",
+    "orgel"
   ],
   "people": [
     {
@@ -14,31 +15,42 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Kund i sparbanken som liten pojke omkring 1894."
+    },
+    {
+      "name": "Matilda Nessler",
+      "alternateNames": [
+        "Mathilda Nessler"
+      ],
+      "roles": [
+        "banktjänsteman"
+      ],
+      "description": "Klockarfru som tog emot pojkarnas sparpengar."
     },
     {
       "name": "Lillqvist",
       "alternateNames": [],
       "roles": [
         "vaktmästare"
-      ]
-    },
-    {
-      "name": "Matilda Nessler",
-      "alternateNames": [],
-      "roles": [
-        "klockarfru"
-      ]
+      ],
+      "description": "Före detta skomakare, bankens vaktmästare."
     }
   ],
   "places": [
     {
-      "name": "rådhuset",
+      "name": "Rådhuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby rådhus"
+      ],
+      "description": "Här hade sparbanken sitt bord och sitt kassaskåp.",
       "uses": [
         {
-          "use": "sparbank"
+          "use": "rådhus"
+        },
+        {
+          "use": "bank"
         }
       ],
       "geo": {
@@ -51,67 +63,87 @@
       }
     },
     {
-      "name": "gamla begravningsplatsen",
-      "kind": "landmark",
+      "name": "Seminariet",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Pojkar fick 5–10 penni i timmen för att pumpa luft i orgeln.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
-        "lat": 63.5222949,
-        "lng": 22.5316629,
+        "lat": 63.5263663,
+        "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "gamla begravningsplatsen",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Orgelpojkarna sprang rädda förbi kyrkan och den gamla begravningsplatsen om kvällarna.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Sparbankens 60-årsdag",
+      "title": "Sparbanken fyller 60 år",
       "date": {
         "year": 1934,
         "month": 10,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "den 24 oktober 1934"
       },
-      "description": "Nykarleby Sparbank fyllde 60 år och J. L. Birck skrev en hälsning med minnen från banken i rådhuset.",
+      "description": "Nykarleby Sparbank firade 60 år, och J. L. Birck skickade en hälsning med barndomsminnen.",
       "people": [
         "J. L. Birck"
       ],
-      "places": [
-        "rådhuset"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "En blyg pojke stiger in genom rådhusdörren med bankbok och några mark, till klockarfruns vänliga hand och de strama herrarna vid bordet. Slantarna har han tjänat som orgelpumpare, med spökhistorier i huvudet och mörka kyrkogården på vägen hem.",
-    "reason": "Barnets perspektiv på den högtidliga banken och den nattliga hemfärden ger fina bilder.",
+    "potential": "medium",
+    "pitch": "En blyg pojke pumpar seminariets orgel för några penni i timmen och slukar spökhistorier under tiden. Klockan tio ska han hem i kolmörkret, förbi kyrkan och de gamla gravarna. På lördagen står han i rådhuset med sina slantar framför stadens stränga herrar.",
+    "reason": "En liten hjälte, en läskig hemväg och en rolig belöning.",
     "characters": [
       "J. L. Birck",
       "Matilda Nessler",
       "Lillqvist"
     ],
     "places": [
-      "rådhuset",
-      "gamla begravningsplatsen"
+      "Seminariet",
+      "Nykarleby kyrka",
+      "Rådhuset"
     ]
   },
   "pageType": "story",
   "relations": [
     {
-      "person": "Lillqvist",
-      "place": "rådhuset",
+      "person": "Matilda Nessler",
+      "place": "Rådhuset",
       "relation": "worked"
     },
     {
-      "person": "Matilda Nessler",
-      "place": "rådhuset",
+      "person": "Lillqvist",
+      "place": "Rådhuset",
       "relation": "worked"
     }
   ],
   "images": [],
   "contentHash": "56df7bda8d9b6de9d67b2b14dd41802f69e9e2d659e7b745f97faff9dbd39e6b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:00:08.362Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kuddnas_dn19.html",
-  "title": "Sommaridyll i Topelius barndomsland, av Anci Holm i Dagens Nyheter 2019",
-  "summary": "Kuddnäs, Zacharias Topelius barndomshem vid Nykarleby älv, nyinvigdes som museum 2018 efter två års restaurering. Reportaget i Dagens Nyheter 2019 visar huvudbyggnaden, vindskammaren, vaggan och klippan vid stranden.",
+  "title": "Sommaridyll i Topelius barndomsland",
+  "summary": "Dagens Nyheter besökte Kuddnäs 2019, året efter att Topelius barndomshem öppnat igen efter två års restaurering. Här står vaggan han låg i och skrivbordet i vindskammaren där han skrev sina första texter. Nere vid älven finns klippan som var hans favoritplats.",
   "topics": [
     "Topelius",
+    "Kuddnäs",
     "museum",
-    "restaurering",
-    "turism"
+    "resereportage"
   ],
   "people": [
     {
@@ -17,26 +17,28 @@
       "roles": [
         "författare",
         "historieprofessor"
-      ]
+      ],
+      "description": "Växte upp på Kuddnäs och återvände dit om somrarna."
     },
     {
       "name": "Anci Holm",
       "alternateNames": [],
       "roles": [
-        "journalist",
-        "fotograf"
-      ]
+        "journalist"
+      ],
+      "description": "Skrev och fotograferade reportaget."
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [
         "Kuddnäs museum",
         "Topeliusmuseet"
       ],
       "address": "Jakobstadsvägen 22",
+      "description": "Topelius barndomshem, museum som återinvigdes 2018.",
       "uses": [
         {
           "use": "museum"
@@ -52,40 +54,52 @@
       }
     },
     {
-      "name": "Vita huset",
+      "name": "Café Emilie",
       "kind": "building",
       "alternateNames": [],
-      "description": "Huvudbyggnaden på Kuddnäs."
+      "description": "Kafé på Kuddnäs.",
+      "uses": [
+        {
+          "use": "kafé"
+        }
+      ]
     },
     {
       "name": "Klippan vid älvstranden",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Topelius favoritställe vid Kuddnäs."
+      "description": "Topelius favoritplats, där han fiskade."
     },
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
+      "name": "Gula huset på Kuddnäs",
+      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
+      "description": "Står bredvid det vita huvudhuset."
+    },
+    {
+      "name": "Bagarstugan på Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Röd byggnad bredvid huvudhuset.",
+      "uses": [
+        {
+          "use": "bagarstuga"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Kuddnäs nyinvigs",
+      "title": "Kuddnäs återinvigs",
       "date": {
         "year": 2018,
-        "circa": false
+        "circa": false,
+        "text": "förra året"
       },
-      "description": "Museet Kuddnäs, Topelius barndomshem, nyinvigdes 2018 efter en tvåårig restaurering.",
-      "people": [],
+      "description": "Kuddnäs museum i Nykarleby öppnade igen efter en tvåårig restaurering, samma år som Topelius skulle ha fyllt 200.",
+      "people": [
+        "Zacharias Topelius"
+      ],
       "places": [
         "Kuddnäs"
       ]
@@ -104,7 +118,6 @@
     {
       "image": 2,
       "places": [
-        "Vita huset",
         "Kuddnäs"
       ]
     },
@@ -141,6 +154,6 @@
   ],
   "contentHash": "503a39e2550b8fdb923cb7a6f0fb119cd58e1040b1a061adb2ce2a46c17be824",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

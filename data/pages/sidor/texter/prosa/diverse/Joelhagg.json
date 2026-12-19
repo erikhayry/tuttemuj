@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/Joelhagg.htm",
-  "title": "En säregen nykarlebyspelman – Joel Hägglund",
-  "summary": "Spelmannen Joel Hägglund (1879–1953) från Ytterjeppo byggde fioler, spelade i en roddbåt på älven och samlade bygdens låtar. Sigfrid Bertlin berättar vad vännerna mindes om originalet.",
+  "title": "En säregen nykarlebyspelman: Joel Hägglund av Sigfrid Bertlin",
+  "summary": "Småpojkarna trodde att näcken spelade när Joel Hägglund satt i sin båt på älven med fiolen. Spelmannen från Ytterjeppo, född 1879, förbjöds att spela hemma och satt då på taket. Sigfrid Bertlin berättar om fiolerna han byggde, åren i Amerika och de hundra låtar han skrev ner.",
   "topics": [
     "folkmusik",
     "spelmän",
@@ -18,18 +18,18 @@
       "roles": [
         "spelman",
         "fiolbyggare",
-        "småbrukare",
-        "försäkringsagent",
-        "tullvakt"
-      ]
+        "småbrukare"
+      ],
+      "description": "Född i Ytterjeppo; arbetade tio år i Amerika."
     },
     {
       "name": "Sigfrid Bertlin",
       "alternateNames": [],
       "roles": [
         "spelman",
-        "författare"
-      ]
+        "skribent"
+      ],
+      "description": "Räddade Joels noter och tidningsklipp."
     },
     {
       "name": "William Knuts",
@@ -37,26 +37,21 @@
       "roles": [
         "spelman"
       ],
-      "description": "Lärde sig spela hos Joel Hägglund."
-    },
-    {
-      "name": "Manda",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Joel Hägglunds syster, som bodde med honom i föräldrahemmet."
+      "description": "Lärde sig spela av Joel."
     },
     {
       "name": "Maria Knuts",
       "alternateNames": [],
       "roles": [],
-      "description": "Joel Hägglunds mor."
+      "description": "Joels mor, som ansåg att fiolen kom från djävulen."
     },
     {
-      "name": "Eliel Backlund",
-      "alternateNames": [],
-      "roles": [
-        "verkmästare"
-      ]
+      "name": "Manda Hägglund",
+      "alternateNames": [
+        "Manda"
+      ],
+      "roles": [],
+      "description": "Syster som bodde med Joel hela livet."
     },
     {
       "name": "Wilhelm Marklund",
@@ -64,23 +59,28 @@
       "roles": []
     },
     {
-      "name": "Torsten Johnson",
+      "name": "Eliel Backlund",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "verkmästare"
+      ],
+      "description": "Var tillsammans med Joel i Kronoby och Amerika."
     },
     {
       "name": "Viktor Andersson",
       "alternateNames": [],
       "roles": [
         "spelman"
-      ]
+      ],
+      "description": "Mästerspelman från Jeppo."
     },
     {
-      "name": "Pehr Tonberg",
+      "name": "Torsten Johnson",
       "alternateNames": [],
       "roles": [
-        "skoldirektör"
-      ]
+        "fiolbyggare"
+      ],
+      "description": "Gjorde färdigt Joels sista fiol."
     },
     {
       "name": "Paavo Hauta-aho",
@@ -88,19 +88,31 @@
       "roles": []
     },
     {
-      "name": "Ann-Marie Häggman",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Antti Hosioja",
+      "name": "Pehr Tonberg",
       "alternateNames": [],
       "roles": [
-        "musiklärare"
+        "skoldirektör"
       ]
     }
   ],
   "places": [
+    {
+      "name": "Joel Hägglunds hem",
+      "kind": "farm",
+      "alternateNames": [
+        "Joels gård"
+      ],
+      "address": "Ytterjeppo",
+      "description": "Föräldrahemmet vid älven.",
+      "geo": {
+        "lat": 63.44318990000001,
+        "lng": 22.5643332,
+        "match": "address",
+        "gazetteerName": "ytterjeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Ytterjeppo",
       "kind": "village",
@@ -118,7 +130,7 @@
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Här brukade Joel Hägglund sitta och spela i sin båt.",
+      "description": "Joel spelade fiol i en liten båt, och tonerna ekade mellan stränderna.",
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -129,15 +141,18 @@
       }
     },
     {
-      "name": "Nystedts",
+      "name": "Nystedts gård",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nystedts"
+      ],
       "address": "Bankgatan 17",
       "description": "Sjukstuga för ryska fångar 1918.",
       "uses": [
         {
           "use": "sjukstuga",
-          "startYear": 1918
+          "startYear": 1918,
+          "endYear": 1918
         }
       ],
       "geo": {
@@ -150,9 +165,10 @@
       }
     },
     {
-      "name": "Finska folkskolan i Nykarleby",
+      "name": "Finska folkskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Joel spelade till skolans folkdanser.",
       "uses": [
         {
           "use": "skola"
@@ -160,100 +176,62 @@
       ]
     },
     {
-      "name": "Karvatskogen",
-      "kind": "other",
-      "alternateNames": []
+      "name": "Nykarleby begravningsplats",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Här fann Joel en planka som blev ett fiollock."
     },
     {
-      "name": "Vexala",
-      "kind": "village",
+      "name": "Karvatskogen",
+      "kind": "other",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.4826,
-        "lng": 22.3829,
-        "match": "name",
-        "gazetteerName": "vexala",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
+      "description": "Här mötte Joel en spelman som sades ha lärt sig en låt av den onde."
     }
   ],
   "events": [
     {
-      "title": "Joel Hägglund föds",
-      "date": {
-        "year": 1879,
-        "month": 10,
-        "day": 26,
-        "circa": false
-      },
-      "description": "Spelmannen Joel Hägglund föddes i Ytterjeppo den 26 oktober 1879.",
-      "people": [
-        "Joel Hägglund"
-      ],
-      "places": [
-        "Ytterjeppo"
-      ]
-    },
-    {
-      "title": "Hemkomst från Amerika",
-      "date": {
-        "year": 1907,
-        "circa": false
-      },
-      "description": "År 1907 återvände Joel Hägglund och Eliel Backlund från Amerika, och Hägglund hade då sparat ihop 15 000 dollar.",
-      "people": [
-        "Joel Hägglund",
-        "Eliel Backlund"
-      ],
-      "places": []
-    },
-    {
-      "title": "Fiolspelet i fångsjukstugan",
+      "title": "Krigsfångens fiol",
       "date": {
         "year": 1918,
         "circa": false
       },
-      "description": "År 1918 gav Joel Hägglund bröd åt en rysk fånge vid Nystedts utan att ta dennes fiol.",
+      "description": "År 1918 ville William Knuts och Joel Hägglund köpa en rysk fånges fiol i Nykarleby, men Joel gav honom brödet och lät honom behålla den.",
       "people": [
         "Joel Hägglund",
         "William Knuts"
       ],
       "places": [
-        "Nystedts"
+        "Nystedts gård"
       ]
     },
     {
-      "title": "Joel Hägglund dör",
+      "title": "Joel kommer hem från Amerika",
       "date": {
-        "year": 1953,
-        "month": 1,
-        "day": 17,
+        "year": 1907,
         "circa": false
       },
-      "description": "Spelmannen Joel Hägglund avled i Nykarleby den 17 januari 1953.",
+      "description": "År 1907 återvände Joel Hägglund från Amerika med 15 000 sparade dollar.",
       "people": [
-        "Joel Hägglund"
+        "Joel Hägglund",
+        "Eliel Backlund"
       ],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Pojken vars mor kallar fiolspel djävulskt spelar på stugtaket medan hon bankar underifrån, och på älven låter hans fiol så att småpojkar tror att det är näcken.",
-    "reason": "Ett färgstarkt original med flera scener, konflikt och stämningsfulla bilder.",
+    "pitch": "En gryning 1918 hör vakten en rysk fånge spela så att det värker i hjärtat. Joel kommer med tio bröd för att köpa fiolen, men ser hur fången håller i den. Han lämnar brödet och går utan att ta något.",
+    "reason": "En kort och stark berättelse om musik och medmänsklighet mitt i kriget.",
     "characters": [
       "Joel Hägglund",
-      "Maria Knuts",
       "William Knuts"
     ],
     "places": [
-      "Ytterjeppo",
-      "Nykarleby älv",
-      "Nystedts"
+      "Nystedts gård",
+      "Nykarleby älv"
     ]
   },
-  "pageType": "story",
+  "pageType": "article",
   "relations": [
     {
       "person": "Joel Hägglund",
@@ -261,11 +239,28 @@
       "relation": "born",
       "startYear": 1879,
       "endYear": 1879
+    },
+    {
+      "person": "Joel Hägglund",
+      "place": "Joel Hägglunds hem",
+      "relation": "lived"
+    },
+    {
+      "person": "Manda Hägglund",
+      "place": "Joel Hägglunds hem",
+      "relation": "lived"
+    },
+    {
+      "person": "William Knuts",
+      "place": "Nystedts gård",
+      "relation": "worked",
+      "startYear": 1918,
+      "endYear": 1918
     }
   ],
   "images": [],
   "contentHash": "c6f9babb6dcf54f0bc73475773c6704e1ca003f8b4e142b6ce6c7b52d5aa74c2",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:37:45.785Z"
 }

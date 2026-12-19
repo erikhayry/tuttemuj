@@ -1,44 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/topomgam.htm",
   "title": "Topelius om det gamla Nykarleby",
-  "summary": "Zachris Topelius mindes på äldre dagar sin hemstad som den var under 1800-talets första hälft: krokiga gator, låga trähus och kor på väg till bete. Tjärflottor kom nerför Lappo älv, och stadens egna skepp förde hem salt, kaffe och varor.",
+  "summary": "Under sitt sista år i livet målade Topelius upp barndomens Nykarleby: korna på gatorna, tullportarna med en brinnande tjärtunna och lindansare på styltor som kikade in i fönstren. Rådhusklockan ringde klockan sex och nio, och hela livet rymdes mellan två tullar.",
   "topics": [
     "Topelius",
-    "stadsliv",
-    "tjärhandel",
-    "sjöfart",
-    "minnen"
+    "barndomsminnen",
+    "vardagsliv",
+    "tull"
   ],
   "people": [
     {
-      "name": "Zachris Topelius",
+      "name": "Zacharias Topelius",
       "alternateNames": [
-        "Topelius"
+        "Zachris Topelius"
       ],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev minnesbilden av sin hemstad."
     },
     {
       "name": "Gustaf Adolf",
       "alternateNames": [],
       "roles": [
         "kung"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Topelius tackar honom för att staden grundades."
     }
   ],
   "places": [
     {
-      "name": "Lappo älv",
+      "name": "Nykarleby älv",
       "kind": "waterbody",
-      "alternateNames": [],
+      "alternateNames": [
+        "Lappo älv"
+      ],
+      "description": "Stadens livsåder, som varje maj ryckte med sig av stranden.",
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -52,6 +49,7 @@
       "name": "Juthforsen",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Forsen söder om staden.",
       "geo": {
         "lat": 63.52084241328539,
         "lng": 22.52395539238511,
@@ -76,10 +74,26 @@
       }
     },
     {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Stora bron"
+      ],
+      "description": "Brändes av ryssarna midsommardagen 1808.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Hade torn och klocka, med arrest i bottenvåningen.",
+      "description": "Hade torn, klocka och en arrestlokal i bottenvåningen.",
       "uses": [
         {
           "use": "rådhus"
@@ -98,32 +112,52 @@
       }
     },
     {
-      "name": "Stora bron",
+      "name": "Södra tullen",
       "kind": "landmark",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
-        "match": "name",
-        "gazetteerName": "stora bron",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
+      "description": "Hög gulmålad tullport med stadens vapen.",
+      "uses": [
+        {
+          "use": "tull"
+        }
+      ]
+    },
+    {
+      "name": "Norra tullen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Hög gulmålad tullport med stadens vapen.",
+      "uses": [
+        {
+          "use": "tull"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Stora bron bränns",
+      "title": "Ryssarna bränner stora bron",
       "date": {
         "year": 1808,
         "circa": false,
         "text": "midsommardagen 1808"
       },
-      "description": "Ryssarna brände Nykarlebys stora bro midsommardagen 1808.",
+      "description": "Ryssarna brände den stora bron i Nykarleby på midsommardagen.",
       "people": [],
       "places": [
-        "Stora bron"
+        "Storbron"
       ]
+    },
+    {
+      "title": "Borgargardet upplöses",
+      "date": {
+        "year": 1808,
+        "circa": false,
+        "text": "ända till 1808"
+      },
+      "description": "Nykarlebys borgargarde, som gatpojkarna brukade skratta åt, lades ned.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -132,6 +166,6 @@
   "images": [],
   "contentHash": "23dca635ec3ccd00bd713140de5dfb18c3163dff04f0795235b3b9fecfd57bfa",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:48:28.910Z"
 }

@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/markegag.htm",
   "title": "Markegångstaxan 1837",
-  "summary": "Sidan listar de priser Nykarlebys magistrat satte 1837 på spannmål, boskap, ved, fisk och dagsverken. Därtill kommer en tullberättelse från 1840 om stadens invånare, fartyg, verkstäder och risken för smuggling.",
+  "summary": "År 1837 kostade en oxe 10 rubel i Nykarleby, en gås 50 kopek och ett tjog ägg 30. En dagsverkare värderades till 30 kopek om dagen. Sidan listar priserna på allt från råg till rävskinn och återger tullförvaltare Lundmarks berättelse om stadens fartyg och goda möjligheter till smuggling.",
   "topics": [
     "priser",
     "handel",
     "tull",
-    "sjöfart",
     "smuggling"
   ],
   "people": [
@@ -15,115 +14,149 @@
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
-      ]
-    },
-    {
-      "name": "G. W. Turdin",
-      "alternateNames": [],
-      "roles": [
-        "handlande"
-      ]
-    },
-    {
-      "name": "Mats Lithén",
-      "alternateNames": [],
-      "roles": [
-        "rådman"
-      ]
-    },
-    {
-      "name": "Ad. Hammarin",
-      "alternateNames": [],
-      "roles": [
-        "rådman"
-      ]
-    },
-    {
-      "name": "Olof Brunström",
-      "alternateNames": [],
-      "roles": [
-        "kapten"
-      ]
+      ],
+      "description": "Skrev berättelsen om stadens handel och smugglingsvägar."
     },
     {
       "name": "J. R. Kempe",
       "alternateNames": [],
       "roles": [
-        "uppsyningsman"
-      ]
+        "tulluppsyningsman"
+      ],
+      "description": "Arbetade på tullkammaren."
     },
     {
       "name": "C. R. Kempe",
       "alternateNames": [],
       "roles": [
         "vaktmästare"
-      ]
+      ],
+      "description": "Arbetade på tullkammaren."
     },
     {
       "name": "P. Engström",
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
-      ]
+      ],
+      "description": "Tidigare tullförvaltare, vars änka fick pension."
     },
     {
       "name": "P. Högdahl",
       "alternateNames": [],
       "roles": [
         "vaktmästare"
-      ]
+      ],
+      "description": "Tidigare vaktmästare med pension."
     },
     {
       "name": "C. J. Stadtlander",
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
+      ],
+      "description": "Tidigare tullförvaltare, vars änka fick en nådegåva."
+    },
+    {
+      "name": "G. W. Turdin",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ],
+      "description": "Ägde barkskeppet Hoppet fram till sin konkurs."
+    },
+    {
+      "name": "Mats Lithén",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ],
+      "description": "Köpte barkskeppet Hoppet efter Turdins konkurs."
+    },
+    {
+      "name": "Ad. Hammarin",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ],
+      "description": "Köpte barkskeppet Hoppet efter Turdins konkurs."
+    },
+    {
+      "name": "Olof Brunström",
+      "alternateNames": [],
+      "roles": [
+        "kapten"
+      ],
+      "description": "Förde barkskeppet Hoppet 1839."
+    }
+  ],
+  "places": [
+    {
+      "name": "Tullkammaren",
+      "kind": "building",
+      "alternateNames": [
+        "Sjötullkammaren"
+      ],
+      "description": "Stadens tullkammare med en uppsyningsman och en vaktmästare utöver förvaltaren.",
+      "uses": [
+        {
+          "use": "tullkammare"
+        }
       ]
     }
   ],
-  "places": [],
   "events": [
     {
-      "title": "Markegångstaxan fastställs",
+      "title": "Priserna i Nykarleby fastställs",
       "date": {
         "year": 1837,
-        "circa": false
+        "circa": false,
+        "text": "Hösten 1837"
       },
-      "description": "Magistraten i Nykarleby satte värden på jordbruks-, skogs- och sjöprodukter och dagsverken.",
+      "description": "Magistraten i Nykarleby bestämde värdet på varor och arbete, till exempel 2 rubel för en tunna tjära.",
       "people": [],
       "places": []
     },
     {
-      "title": "Stadens storlek",
-      "date": {
-        "year": 1839,
-        "circa": false
-      },
-      "description": "Nykarleby hade 1 054 invånare, 11 handelshus och 13 egna fartyg.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Hoppet anländer med salt",
+      "title": "Barkskeppet Hoppet kommer med salt",
       "date": {
         "year": 1839,
         "month": 6,
         "day": 8,
-        "circa": false
+        "circa": false,
+        "text": "den 8 juni 1839"
       },
-      "description": "Barkskeppet Hoppet anlöpte Nykarleby under kapten Olof Brunström med en saltlast från Lissabon.",
+      "description": "Barkskeppet Hoppet kom till Nykarleby med 400 tunnor salt från Lissabon och såldes senare samma år.",
       "people": [
-        "Olof Brunström"
+        "Olof Brunström",
+        "Mats Lithén",
+        "Ad. Hammarin"
       ],
       "places": []
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
-  "relations": [],
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Pehr Lundmark",
+      "place": "Tullkammaren",
+      "relation": "worked"
+    },
+    {
+      "person": "J. R. Kempe",
+      "place": "Tullkammaren",
+      "relation": "worked"
+    },
+    {
+      "person": "C. R. Kempe",
+      "place": "Tullkammaren",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "f82fc9caf6ef748f741e2567ab6851947a58da4027172d895710f06789464755",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:25:19.720Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

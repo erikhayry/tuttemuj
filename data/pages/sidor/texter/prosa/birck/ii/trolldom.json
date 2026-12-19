@@ -1,23 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/trolldom.htm",
   "title": "Trolldom, spökerier och annan vidskepelse",
-  "summary": "I det gamla Nykarleby trodde man på drakeldar över nedgrävda skatter, midsommarnattens spådomar och spöken. Erik Birck berättar om två damer som 1814 mötte ett eldsprutande djur nära Nybron och om ett varsel på Storbron.",
+  "summary": "En juninatt 1814 mötte två damer ett mörkt djur med eld ur munnen vid Nybron. Nästa dag fick de höra att rådman Wiklunds hustru var död. Här finns också drakeldar över nedgrävda skatter, midsommarspådomar och en kvinna som försvann på Storbron.",
   "topics": [
+    "spökhistorier",
     "vidskepelse",
-    "spöken",
     "midsommar",
-    "skattgrävning",
-    "gravskick"
+    "skatter",
+    "begravningar"
   ],
   "people": [
     {
-      "name": "Zachris Topelius",
+      "name": "Zacharias Topelius",
       "alternateNames": [
         "Topelius"
       ],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev noveller om skattgrävare och midsommarnätter."
     },
     {
       "name": "Jonas Wiklund",
@@ -25,7 +26,8 @@
       "roles": [
         "rådman",
         "bagare"
-      ]
+      ],
+      "description": "Köpte gården nr 24 år 1816."
     },
     {
       "name": "Maria Katarina Wiklund",
@@ -34,65 +36,62 @@
       ],
       "birthYear": 1781,
       "deathYear": 1814,
-      "roles": []
+      "roles": [],
+      "description": "Wiklunds hustru, som dränkte sig i juni 1814."
     },
     {
       "name": "Jonas Friborg",
       "alternateNames": [],
       "roles": [
         "kopparslagare"
-      ]
-    },
-    {
-      "name": "J. A. Lybeck",
-      "alternateNames": [],
-      "roles": [
-        "rådman"
-      ]
+      ],
+      "description": "I hans port gömde sig de två damerna."
     },
     {
       "name": "Brita Alexandra Gyllenberg",
       "alternateNames": [
         "Brita Alexandra Lybeck"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Såg drakelden vid älven och en stoftning på gravgården."
     },
     {
       "name": "Nyman",
       "alternateNames": [],
       "roles": [
         "bonde",
-        "skrivare",
-        "klockringare"
-      ]
-    },
-    {
-      "name": "Zacharias Schalin",
-      "alternateNames": [
-        "Z. Schalin"
+        "klockringare",
+        "sockenskrivare"
       ],
-      "roles": [
-        "skribent"
-      ]
+      "description": "Bonde på Högbacka som såg en kvinna försvinna och krossade handen samma morgon."
     },
     {
-      "name": "Erik Birck",
+      "name": "Z. Schalin",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Kallade stoftningen en barbarisk sed."
     }
   ],
   "places": [
     {
-      "name": "Kuddnässkogen",
-      "kind": "other",
-      "alternateNames": []
+      "name": "Wiklunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "gården nr 24, i hörnet av Strandgatan och tvärgatan ovanför Nybron",
+      "description": "Jonas Wiklunds gård från 1816, där spökdjuret sågs."
+    },
+    {
+      "name": "Friborgs gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "nr 76",
+      "description": "Kopparslagare Friborgs gård, där damerna gömde sig."
     },
     {
       "name": "Nybron",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Nära bron mötte damerna spökdjuret 1814.",
       "geo": {
         "lat": 63.51643660255903,
         "lng": 22.526813782591933,
@@ -103,31 +102,17 @@
       }
     },
     {
-      "name": "Strandgatan",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Gården nr 24",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "i hörnet av Strandgatan och tvärgatan ovanför Nybron"
-    },
-    {
-      "name": "Gården nr 76",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Synnerbergs trädgård",
       "kind": "other",
       "alternateNames": [],
-      "address": "nordligaste delen av staden"
+      "address": "nordligaste delen av staden",
+      "description": "Söder om trädgården sågs drakeld i åbacken."
     },
     {
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Här såg Nyman en kvinna som plötsligt försvann.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -141,6 +126,7 @@
       "name": "Högbacka",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Nymans hem.",
       "geo": {
         "lat": 63.5329078,
         "lng": 22.5301899,
@@ -151,13 +137,20 @@
       }
     },
     {
+      "name": "Kuddnässkogen",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här utspelar sig Topelius berättelse om skattgrävare."
+    },
+    {
       "name": "Gamla gravgården",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
       "address": "inne i staden",
+      "description": "Här tömdes gamla kistor i en gemensam grop före 1833.",
       "uses": [
         {
-          "use": "gravgård",
+          "use": "begravningsplats",
           "endYear": 1833
         }
       ],
@@ -174,6 +167,7 @@
       "name": "Soklot",
       "kind": "village",
       "alternateNames": [],
+      "description": "Här bodde Nymans fästmö.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -186,63 +180,59 @@
   ],
   "events": [
     {
-      "title": "Spökmöte efter en bjudning",
-      "date": {
-        "year": 1814,
-        "circa": false,
-        "text": "i mitten av juni 1814"
-      },
-      "description": "Två damer på väg hem nära Nybron mötte enligt berättelsen ett mörkt djur som sprutade eld, och flydde in i en port.",
-      "people": [],
-      "places": [
-        "Nybron"
-      ]
-    },
-    {
-      "title": "Fru Wiklunds död",
+      "title": "Spökdjuret vid Nybron",
       "date": {
         "year": 1814,
         "month": 6,
-        "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "i mitten av juni"
       },
-      "description": "Rådman Wiklunds fru Maria Katarina dränkte sig, vilket damerna fick höra dagen efter spökmötet.",
+      "description": "Två damer mötte ett mörkt djur med eld ur munnen nära Nybron i Nykarleby, samma natt som rådmansfrun Maria Katarina Wiklund dog.",
       "people": [
-        "Maria Katarina Wiklund"
+        "Maria Katarina Wiklund",
+        "Jonas Wiklund",
+        "Jonas Friborg"
       ],
-      "places": []
+      "places": [
+        "Nybron",
+        "Friborgs gård"
+      ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Två damer vandrar hem med lykta en ljus junikväll 1814 och möter ett mörkt odjur som sprutar eld ur mun och näsa. Skakade gömmer de sig i en port, och nästa dag får de veta att rådmansfrun Wiklund har dött.",
-    "reason": "En spökhistoria med scen, flykt och en kuslig upplösning.",
+    "pitch": "Två damer tackar nej till sällskap och går hem med en enda lykta i juninatten. Vid Nybron kommer ett stort svart djur emot dem med eld ur munnen, och de gömmer sig i en port. På morgonen får de veta att en kvinna i huset är död.",
+    "reason": "En klassisk spökhistoria på en plats som går att peka ut.",
     "characters": [
-      "Maria Katarina Wiklund",
-      "Jonas Wiklund"
+      "Maria Katarina Wiklund"
     ],
     "places": [
       "Nybron",
-      "Strandgatan"
+      "Friborgs gård"
     ]
   },
   "pageType": "article",
   "relations": [
     {
       "person": "Jonas Wiklund",
-      "place": "Gården nr 24",
+      "place": "Wiklunds gård",
       "relation": "owned",
       "startYear": 1816
     },
     {
+      "person": "Jonas Friborg",
+      "place": "Friborgs gård",
+      "relation": "owned"
+    },
+    {
       "person": "Nyman",
       "place": "Högbacka",
-      "relation": "worked"
+      "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "56fa67cfbe51dbd8c6eb3d1ca3368d0d3e81b36989d52a0b4a524ca28ba372cd",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:48:28.910Z"
 }

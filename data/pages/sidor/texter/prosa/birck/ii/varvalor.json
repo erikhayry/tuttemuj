@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/varvalor.htm",
   "title": "Skeppsvarven på Alörn",
-  "summary": "Alörn blev från slutet av 1830-talet platsen för Nykarlebys skeppsvarv och bryggor. Rådman J. A. Lybeck byggde det första privata varvet där, och sjöfarten blomstrade tills hamnen på 1860-talet flyttade till Bonäsfjärden.",
+  "summary": "På Alörn låg minst tre skeppsvarv i mitten av 1800-talet, och där byggdes stadens skepp tills hamnen flyttade på 1860-talet. Under hungeråren 1867–68 byggdes en stor stenkaj vid J. A. Lybecks villa Charlottenlund. Falckens brygga blev stadens första stora brygga för ångbåtar.",
   "topics": [
     "skeppsvarv",
     "sjöfart",
-    "hamn",
-    "bryggor"
+    "bryggor",
+    "ångbåtar",
+    "nödåren"
   ],
   "people": [
     {
@@ -14,24 +15,28 @@
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Byggde ett privat varv på Alörn i slutet av 1830-talet."
     },
     {
       "name": "C. Grundfeldt",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Tog över och förnyade Hammarinska varvet."
     },
     {
       "name": "Petter Jacob Falck",
       "alternateNames": [],
       "roles": [
         "tullförvaltare"
-      ]
+      ],
+      "description": "Lät bygga bryggan vid sin sommarstuga 1838."
     },
     {
       "name": "Gustaf Turdin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Tidigare ägare till stugan Emilienburg."
     },
     {
       "name": "Nils Malmberg",
@@ -39,19 +44,14 @@
       "roles": [
         "apotekare",
         "ångbåtsagent"
-      ]
+      ],
+      "description": "Bad 1858 om lov att sätta ut förtöjningspålar."
     },
     {
       "name": "J. Nordling",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": [],
+      "description": "Hade villa på Alörn omkring 1920."
     }
   ],
   "places": [
@@ -59,6 +59,7 @@
       "name": "Alörn",
       "kind": "island",
       "alternateNames": [],
+      "description": "Ö med flera skeppsvarv från slutet av 1830-talet.",
       "uses": [
         {
           "use": "skeppsvarv"
@@ -74,9 +75,93 @@
       }
     },
     {
+      "name": "Lybecks varv",
+      "kind": "other",
+      "alternateNames": [],
+      "address": "Alörn",
+      "description": "Privat varv som byggdes för att färdigställa skeppet Alltid.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        }
+      ],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "address",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Hammarinska varvet",
+      "kind": "other",
+      "alternateNames": [],
+      "address": "Alörn",
+      "description": "Flyttades från Djupsten på 1840-talet.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        }
+      ],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "address",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Falckens brygga",
+      "kind": "landmark",
+      "alternateNames": [],
+      "address": "Alörsstranden",
+      "description": "Vinkelbyggd trämölja från 1838, där en engelsk ångbarkass fastnade under Krimkriget.",
+      "uses": [
+        {
+          "use": "brygga",
+          "startYear": 1838
+        }
+      ]
+    },
+    {
+      "name": "Emilienburg",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Alörn",
+      "description": "Falcks sommarstuga, tidigare Gustaf Turdins.",
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "address",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Charlottenlund",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Alörn",
+      "description": "J. A. Lybecks villa, med en stor stenkaj från 1867–68.",
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "address",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Djupsten",
       "kind": "other",
       "alternateNames": [],
+      "description": "Härifrån flyttades varv och skepp till Alörn.",
       "uses": [
         {
           "use": "skeppsvarv"
@@ -94,100 +179,48 @@
     {
       "name": "Bonäsfjärden",
       "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Falckens brygga",
-      "kind": "landmark",
       "alternateNames": [],
-      "address": "på Alörsstranden",
+      "description": "Hit flyttades hamnen på 1860-talet.",
       "uses": [
         {
-          "use": "brygga"
+          "use": "hamn"
         }
       ]
-    },
-    {
-      "name": "Emilienburg",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Sommarstuga på Alörn, tidigare Gustaf Turdins.",
-      "uses": [
-        {
-          "use": "sommarstuga"
-        }
-      ]
-    },
-    {
-      "name": "Gråsön",
-      "kind": "island",
-      "alternateNames": []
-    },
-    {
-      "name": "Charlottenlund",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "J. A. Lybecks villa.",
-      "uses": [
-        {
-          "use": "villa"
-        }
-      ],
-      "geo": {
-        "lat": 63.55951991698526,
-        "lng": 22.43378997179907,
-        "match": "name",
-        "gazetteerName": "charlottenlund",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Lybecks varv på Alörn",
+      "title": "Falckens brygga byggs",
       "date": {
-        "year": 1830,
-        "endYear": 1839,
+        "year": 1838,
+        "month": 8,
         "circa": false,
-        "text": "i slutet på 1830-talet"
+        "text": "i aug. 1838"
       },
-      "description": "Rådman J. A. Lybeck lät bygga ett privat varv på Alörn för att färdigställa barkskeppet Alltid.",
+      "description": "Tullförvaltare Falck lät bygga en brygga på Alörn lagom till ångfartyget Norrlands besök.",
       "people": [
-        "J. A. Lybeck"
+        "Petter Jacob Falck"
       ],
       "places": [
+        "Falckens brygga",
         "Alörn"
       ]
     },
     {
-      "title": "Förtöjningspålar vid ångbåtsbryggan",
-      "date": {
-        "year": 1858,
-        "month": 3,
-        "circa": false
-      },
-      "description": "Apotekare Malmberg anhöll om att få sätta två förtöjningspålar utanför landningsbryggan på Alörn.",
-      "people": [
-        "Nils Malmberg"
-      ],
-      "places": [
-        "Alörn"
-      ]
-    },
-    {
-      "title": "Stenkaj byggs vid Charlottenlund",
+      "title": "Stenkaj byggs under hungeråren",
       "date": {
         "year": 1867,
         "endYear": 1868,
-        "circa": false
+        "circa": false,
+        "text": "Under hungeråren 1867—68"
       },
-      "description": "Under hungeråren byggdes en stor kaj av sten utanför J. A. Lybecks villa Charlottenlund.",
+      "description": "En stor stenkaj byggdes utanför J. A. Lybecks villa Charlottenlund på Alörn.",
       "people": [
         "J. A. Lybeck"
       ],
       "places": [
-        "Charlottenlund"
+        "Charlottenlund",
+        "Alörn"
       ]
     }
   ],
@@ -195,14 +228,36 @@
   "pageType": "article",
   "relations": [
     {
+      "person": "J. A. Lybeck",
+      "place": "Lybecks varv",
+      "relation": "built"
+    },
+    {
       "person": "Petter Jacob Falck",
       "place": "Falckens brygga",
-      "relation": "built"
+      "relation": "built",
+      "startYear": 1838,
+      "endYear": 1838
+    },
+    {
+      "person": "Petter Jacob Falck",
+      "place": "Emilienburg",
+      "relation": "owned"
+    },
+    {
+      "person": "Gustaf Turdin",
+      "place": "Emilienburg",
+      "relation": "owned"
+    },
+    {
+      "person": "J. A. Lybeck",
+      "place": "Charlottenlund",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "5bdb9acbcdb7fb0479c6ce4aa5e7a45c3f60220ec3041e2130eba2a5c04bbf3d",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:58:20.372Z"
 }

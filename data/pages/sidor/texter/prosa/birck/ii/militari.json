@@ -1,66 +1,71 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/militari.htm",
-  "title": "Militärinkvarteringen i staden under Krimkriget",
-  "summary": "Under Krimkriget 1854–1856 var rysk och finländsk militär inkvarterad i Nykarleby, på Högbacka och i byarna omkring. Erik Birck berättar om bataljonsstaben, brännvinsaffärerna på Nybondas hemman i Socklot och tvisterna om inkvarteringskassans pengar.",
+  "title": "Militärinkvarteringen i staden",
+  "summary": "Under Krimkriget bodde ryska och finländska soldater i Nykarleby från 1854. Överste Etholén hade sin stab på Kuddnäs, och soldater låg också på Högbacka och Nybondas. När bonden Nybonde inte vågade sälja brännvin klagade soldaterna, och översten gav order om en sup åt varje man.",
   "topics": [
     "Krimkriget",
-    "militär",
     "inkvartering",
-    "stadens ekonomi"
+    "ryska soldater",
+    "brännvin"
   ],
   "people": [
+    {
+      "name": "Gabriel Etholén",
+      "alternateNames": [
+        "överste Etholén"
+      ],
+      "roles": [
+        "överste"
+      ],
+      "description": "Förde befälet över bataljonsstaben, troligen på Kuddnäs."
+    },
     {
       "name": "Krook",
       "alternateNames": [],
       "roles": [
         "löjtnant"
-      ]
+      ],
+      "description": "Förde befälet över stadens inkvarterade soldater hösten 1855; troligen Edvard Johan Krook."
     },
     {
-      "name": "Gabriel Etholén",
-      "alternateNames": [
-        "Etholén"
-      ],
+      "name": "Nybonde",
+      "alternateNames": [],
       "roles": [
-        "överste"
-      ]
+        "bonde"
+      ],
+      "description": "Blev välmående på att sälja brännvin till soldaterna."
     },
     {
       "name": "Sofia Lybeck",
       "alternateNames": [],
       "roles": [
         "handlandeänka"
-      ]
+      ],
+      "description": "Hyrde ut stall till militären."
     },
     {
-      "name": "C.G. Ekholm",
-      "alternateNames": [
-        "Ekholm"
-      ],
+      "name": "C. G. Ekholm",
+      "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Levererade ved till militären, vilket ledde till gräl om mängden."
     },
     {
       "name": "J. Lingonblad",
       "alternateNames": [],
       "roles": [
         "rådhusvaktmästare"
-      ]
+      ],
+      "description": "Skickades ut i byarna för att köpa ved."
     },
     {
-      "name": "C.W. Sundström",
+      "name": "C. W. Sundström",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
-    },
-    {
-      "name": "Erik Birck",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Sålde ved till militären."
     }
   ],
   "places": [
@@ -68,7 +73,7 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Bataljonsstaben var av allt att döma förlagd här.",
+      "description": "Här låg av allt att döma bataljonsstaben under överste Etholén.",
       "uses": [
         {
           "use": "militärstab"
@@ -85,9 +90,14 @@
     },
     {
       "name": "Högbacka",
-      "kind": "other",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Ryska soldater var förlagda här.",
+      "description": "Här bodde ryska soldater, och ungdomarna lärde sig ryska och exercis.",
+      "uses": [
+        {
+          "use": "inkvartering"
+        }
+      ],
       "geo": {
         "lat": 63.5329078,
         "lng": 22.5301899,
@@ -100,20 +110,30 @@
     {
       "name": "Nybondas hemman",
       "kind": "farm",
-      "alternateNames": [
-        "Nybondas i Socklot"
-      ],
-      "description": "Hemman i Socklot där ryssar var inkvarterade."
+      "alternateNames": [],
+      "address": "i Socklot",
+      "description": "Bonden här sålde brännvin till inkvarterade ryssar.",
+      "uses": [
+        {
+          "use": "inkvartering"
+        },
+        {
+          "use": "brännvinsbränning"
+        }
+      ]
     },
     {
-      "name": "Socklot",
+      "name": "Soklot",
       "kind": "village",
-      "alternateNames": [],
+      "alternateNames": [
+        "Socklot"
+      ],
+      "description": "Här fanns troligen en postering soldater.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "socklot",
+        "gazetteerName": "soklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
@@ -121,47 +141,58 @@
   ],
   "events": [
     {
-      "title": "Militär inkvarteras i staden",
+      "title": "Soldater inkvarteras i staden",
       "date": {
         "year": 1854,
-        "circa": false
+        "circa": false,
+        "text": "från 1854"
       },
-      "description": "Från 1854, under Krimkriget, var både rysk och indelt finländsk militär inkvarterad i Nykarleby.",
-      "people": [],
-      "places": []
+      "description": "Ryska och finländska soldater inkvarterades i Nykarleby under Krimkriget.",
+      "people": [
+        "Gabriel Etholén"
+      ],
+      "places": [
+        "Kuddnäs",
+        "Högbacka",
+        "Nybondas hemman"
+      ]
     },
     {
-      "title": "Beslut om kosthåll åt indelta soldater",
+      "title": "Staden betalar soldaternas mat",
       "date": {
         "year": 1855,
         "month": 8,
         "day": 10,
-        "circa": false
+        "circa": false,
+        "text": "den 10 aug. 1855"
       },
-      "description": "Magistraten och borgerskapets äldste i Nykarleby beslöt om kosthållet för elva indelta soldater.",
+      "description": "Magistraten och borgerskapet i Nykarleby beslöt att stå för maten åt elva finländska soldater.",
       "people": [],
       "places": []
     },
     {
-      "title": "Ekholm avsäger sig vedleveransen",
+      "title": "Veden tar slut",
       "date": {
         "year": 1856,
         "month": 4,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "Den 7 april 1856"
       },
-      "description": "Handlanden C.G. Ekholm meddelade att han inte längre kunde leverera ved till militären i Nykarleby.",
+      "description": "Handlanden C. G. Ekholm kunde inte längre leverera ved till militären i Nykarleby på grund av menföre.",
       "people": [
-        "C.G. Ekholm"
+        "C. G. Ekholm",
+        "J. Lingonblad"
       ],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Inkvarterade ryssar på Nybondas i Socklot vill ha en sup, men bonden vågar inte sälja. De klagar hos översten på Kuddnäs, bonden får order att sälja – och blir välmående på kuppen.",
-    "reason": "En liten komisk förveckling med en tydlig vändning.",
+    "pitch": "Ryska soldater tjatar dag och natt om en sup hos bonden Nybonde i Soklot, som inte vågar sälja. De klagar hos översten på Kuddnäs, och en löjtnant kommer med order: en kronans sup åt varje man.",
+    "reason": "En kort och lustig krigsepisod där byråkrati möter törst.",
     "characters": [
+      "Nybonde",
       "Gabriel Etholén"
     ],
     "places": [
@@ -170,10 +201,21 @@
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Gabriel Etholén",
+      "place": "Kuddnäs",
+      "relation": "worked"
+    },
+    {
+      "person": "Nybonde",
+      "place": "Nybondas hemman",
+      "relation": "owned"
+    }
+  ],
   "images": [],
   "contentHash": "a516fa065bfdd39abe80a289b5901a29031c00fd4392d1cbaa0bfa03cb6de661",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

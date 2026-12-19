@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/dansen.htm",
   "title": "Dansen på bron",
-  "summary": "Dans på Storbron i Nykarleby var förbjuden men förekom ändå, och magistraten satte vite på den 1896. Birck berättar om en dans den 1 maj 1862 som slutade med att en dräng slogs ihjäl, om byslagsmål på bron och om flottarna som senare gjorde staden orolig.",
+  "summary": "På Storbron i Nykarleby dansades det trots upprepade förbud, och den 1 maj 1862 slutade dansen med dråp. En dräng från Forsbacka slogs ihjäl i ett gräl. 1896 hotade magistraten med 20 marks vite för dem som samlades på bron, som också var en plats för slagsmål mellan byarna.",
   "topics": [
-    "ordning",
     "dans",
+    "ordning",
     "slagsmål",
-    "Storbron",
+    "polisordning",
     "flottning"
   ],
   "people": [
@@ -16,28 +16,52 @@
       "roles": [
         "skald",
         "stadsläkare"
-      ]
+      ],
+      "description": "Stadsläkare 1902–1908, diktade om dansen på bron."
     },
     {
-      "name": "Mikael Lybeck",
+      "name": "Forsbom",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "K. Fr. Forsius",
-      "alternateNames": [],
-      "roles": [
-        "provinsialläkare"
-      ]
+        "brandvakt"
+      ],
+      "description": "Dömdes för att ha vållat drängens död 1862 och satt 12 år i fängelse."
     },
     {
       "name": "Woldemar Backman",
       "alternateNames": [],
       "roles": [
         "professor"
-      ]
+      ],
+      "description": "Ynglingen på ett foto från bron omkring 1885."
+    },
+    {
+      "name": "Mikael Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Nämner dans på bron i en dikt från 1890-talet."
+    },
+    {
+      "name": "Pelkus Ant",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gjorde en visa om byslagsmålen på 1850–1860-talet."
+    },
+    {
+      "name": "Nissas Leander",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Nämns i visan om byslagsmålen."
+    },
+    {
+      "name": "K. Fr. Forsius",
+      "alternateNames": [],
+      "roles": [
+        "provinsialläkare"
+      ],
+      "description": "Berättade om att fylleriet minskade."
     }
   ],
   "places": [
@@ -46,8 +70,9 @@
       "kind": "landmark",
       "alternateNames": [
         "Stora bron",
-        "stora bron"
+        "Nykarleby stora bro"
       ],
+      "description": "Bron över älven, med en svängbar bom vid västra änden. Broavgiften för utsocknes avskaffades 1889.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -61,6 +86,7 @@
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Vid brons västra ände, där brovakterna tog upp avgift.",
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -72,8 +98,9 @@
     },
     {
       "name": "Forsbacka",
-      "kind": "village",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Hemort för drängen som dödades 1862.",
       "geo": {
         "lat": 63.51043758248433,
         "lng": 22.530463770389918,
@@ -112,19 +139,62 @@
   ],
   "events": [
     {
-      "title": "Dödligt slagsmål vid dansen",
+      "title": "Ny polisordning",
+      "date": {
+        "year": 1838,
+        "circa": false
+      },
+      "description": "Polisordningen i Nykarleby förbjöd folkskockningar på torg och gator och krävde tillstånd för dans.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Byslagsmål på bron",
+      "date": {
+        "year": 1850,
+        "endYear": 1869,
+        "circa": false,
+        "text": "på 1850—1860-talet"
+      },
+      "description": "Ynglingar från Forsby och Kyrkoby slogs vid stora bron i Nykarleby, vilket Pelkus Ant gjorde en visa om.",
+      "people": [
+        "Pelkus Ant"
+      ],
+      "places": [
+        "Storbron",
+        "Forsby",
+        "Kyrkoby"
+      ]
+    },
+    {
+      "title": "Dråp vid dansen på Storbron",
       "date": {
         "year": 1862,
         "month": 5,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "den 1 maj 1862"
       },
-      "description": "Vid dans på Storbron i Nykarleby uppstod slagsmål och en dräng från Forsbacka slogs ihjäl.",
-      "people": [],
+      "description": "En dräng från Forsbacka slogs ihjäl i ett slagsmål under dansen på Storbron. Forsbom dömdes och satt 12 år i fängelse.",
+      "people": [
+        "Forsbom"
+      ],
       "places": [
         "Storbron",
         "Forsbacka"
       ]
+    },
+    {
+      "title": "Flottarnas oroliga tid",
+      "date": {
+        "year": 1874,
+        "endYear": 1926,
+        "circa": true,
+        "text": "började omkring 1874 och fortsatte tills dammen över älven byggdes 1926"
+      },
+      "description": "Propsflottare från finska socknar gjorde Nykarleby osäkert med fylleri och våld tills dammen byggdes.",
+      "people": [],
+      "places": []
     },
     {
       "title": "Broavgiften avskaffas",
@@ -132,21 +202,22 @@
         "year": 1889,
         "circa": false
       },
-      "description": "Broavgiften för utsocknebor som gick över Storbron avskaffades.",
+      "description": "Avgiften för utsocknes som gick över stora bron i Nykarleby togs bort.",
       "people": [],
       "places": [
         "Storbron"
       ]
     },
     {
-      "title": "Dans på bron förbjuds",
+      "title": "Vite mot dans på bron",
       "date": {
         "year": 1896,
         "month": 8,
         "day": 31,
-        "circa": false
+        "circa": false,
+        "text": "den 31 Augusti 1896"
       },
-      "description": "Magistraten satte 20 marks vite för folksamlingar med dans och oljud på Stora bron.",
+      "description": "Magistraten i Nykarleby satte 20 marks vite för den som deltog i folksamlingar med dans och oljud på stora bron.",
       "people": [],
       "places": [
         "Storbron"
@@ -155,9 +226,11 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Majdansen på Storbron 1862 urartar i slagsmål, en dräng dör och en Forsbo döms till tukthus, men kommer efter tolv år hem och gifter sig med sin gamla flamma.",
-    "reason": "En dramatisk och oväntat försonande historia med tydlig plats.",
-    "characters": [],
+    "pitch": "Första maj 1862 dansar ungdomen på Storbron. Pojkarna råkar i gräl och en dräng blir liggande död. Den dömde kommer hem efter tolv års fängelse, gifter sig med flickan han hade före olyckan och slutar som stadens brandvakt.",
+    "reason": "En danskväll som vänder på ett ögonblick, med ett livsöde som fortsätter långt efteråt.",
+    "characters": [
+      "Forsbom"
+    ],
     "places": [
       "Storbron"
     ]
@@ -167,6 +240,6 @@
   "images": [],
   "contentHash": "6f348a2beda4f5860a5d9137e42e293b2f61f024b36c85ce590d3719ee3e7aa3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:06:55.919Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:14:13.372Z"
 }

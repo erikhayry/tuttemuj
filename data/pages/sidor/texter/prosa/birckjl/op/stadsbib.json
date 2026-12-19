@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/op/stadsbib.htm",
   "title": "Minnen från stadsbiblioteket i Nykarleby",
-  "summary": "På 1890-talet rymdes Nykarlebys folkbibliotek i ett brunmålat skåp i rådhusets folkskolrum. J. L. Birck minns hur läshungriga barn på lördagarna väntade på den fåordiga bibliotekarien Charlotte Lindqvist och slukade äventyrsböcker.",
+  "summary": "Hela folkbiblioteket i Nykarleby rymdes på 1890-talet i ett brunt skåp i rådhuset. Varje lördag väntade barnen otåligt på den buttra bibliotekarien Charlotte Lindqvist. J. L. Birck bläddrar också i hennes katalog, som hon förde från 1865 till 1903.",
   "topics": [
     "bibliotek",
     "läsning",
-    "barnböcker",
-    "1890-talet"
+    "böcker",
+    "barndomsminnen"
   ],
   "people": [
     {
@@ -23,22 +23,30 @@
       ],
       "roles": [
         "bibliotekarie"
-      ]
+      ],
+      "description": "Förde bibliotekets katalog 1865–1903."
     },
     {
       "name": "Maria Sofia Backlund",
       "alternateNames": [],
       "roles": [
-        "skepparänka",
         "lärarinna"
-      ]
+      ],
+      "description": "Skepparänka som drev ett lånebibliotek vid sidan av fattigskolan."
     },
     {
       "name": "Alma Backlund",
       "alternateNames": [],
       "roles": [
         "lärarinna"
-      ]
+      ],
+      "description": "Maria Sofia Backlunds dotter."
+    },
+    {
+      "name": "Sigurd Forsberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bircks skolkamrat och läskamrat."
     },
     {
       "name": "J. J. Huldén",
@@ -46,25 +54,23 @@
       "roles": [
         "författare"
       ]
-    },
-    {
-      "name": "Sigurd Forsberg",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
     {
-      "name": "rådhuset",
+      "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Folkskolrummet blev senare lokal för stadskansliet.",
+      "description": "Biblioteket fanns i ett skåp i folkskolrummet, som senare blev lokal för stadskansliet.",
       "uses": [
         {
           "use": "bibliotek"
         },
         {
-          "use": "folkskola"
+          "use": "skola"
+        },
+        {
+          "use": "stadskansli"
         }
       ],
       "geo": {
@@ -75,6 +81,12 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Rådman Lybecks gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Charlotte Lindqvist kom ut genom porten här på väg till biblioteket."
     },
     {
       "name": "Kyrkogatan",
@@ -90,64 +102,58 @@
       }
     },
     {
-      "name": "rådman Lybecks port",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Småbarns Fattigskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Skola där Maria Sofia Backlund och dottern Alma undervisade.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1860
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Småbarns Fattigskolan startar",
-      "date": {
-        "year": 1860,
-        "circa": false
-      },
-      "description": "I Småbarns Fattigskolan i Nykarleby undervisade skepparänkan Maria Sofia Backlund och dottern Alma, som också höll ett lånebibliotek.",
-      "people": [
-        "Maria Sofia Backlund",
-        "Alma Backlund"
-      ],
-      "places": []
-    },
-    {
-      "title": "Bibliotekskatalogen",
+      "title": "Folkbibliotekets katalog påbörjas",
       "date": {
         "year": 1865,
-        "endYear": 1903,
-        "circa": false
+        "circa": false,
+        "text": "1865"
       },
-      "description": "Charlotte Lindqvist förde katalogen över folkbibliotekets böcker i Nykarleby.",
+      "description": "Charlotte Lindqvist började föra katalog över Folkbiblioteket i Nykarleby, ett arbete hon avslutade 1903.",
       "people": [
         "Charlotte Lindqvist"
       ],
-      "places": []
+      "places": [
+        "Rådhuset"
+      ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Varje lördag spanar barnskaran längs Kyrkogatan efter den buttra fröken Lindqvist, som långsamt och värdigt närmar sig bokskåpet. Sedan kämpar pojkarna om att få äventyrsböckerna i rätt ordning och hälsar varandra på latin.",
-    "reason": "Den stränga bibliotekarien och de otåliga bokslukarna ger en humoristisk scen.",
-    "characters": [
-      "J. L. Birck",
-      "Charlotte Lindqvist",
-      "Sigurd Forsberg"
-    ],
-    "places": [
-      "rådhuset",
-      "Kyrkogatan"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "story",
   "relations": [
     {
       "person": "Charlotte Lindqvist",
-      "place": "rådhuset",
+      "place": "Rådhuset",
+      "relation": "worked",
+      "endYear": 1903
+    },
+    {
+      "person": "Maria Sofia Backlund",
+      "place": "Småbarns Fattigskolan",
+      "relation": "worked"
+    },
+    {
+      "person": "Alma Backlund",
+      "place": "Småbarns Fattigskolan",
       "relation": "worked"
     }
   ],
   "images": [],
   "contentHash": "64323f2b731ab97cfa6fdf68d9bcfaccbb97af8ca4de83fb5fc20e7c4ca105a4",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T14:38:46.994Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:59:45.915Z"
 }

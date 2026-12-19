@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/blamandb.htm",
   "title": "Ur Johan Blåmans dagbok",
-  "summary": "Bonden Johan Blåmans dagboksanteckningar 1800–1809 om händelser i Nykarleby, utvalda av Lars Pensar. Här möter man bland annat kungaparets besök, bygget av Stora bron, en avrättning, vårfloden 1807 och striderna 1808.",
+  "summary": "Bonden Johan Blåman i Munsala såg kungaparet resa förbi 1802 och en piga avrättas 1805. Han körde sten till den nya Storbron och upplevde hur den brändes midsommardagen 1808. Hans anteckningar om Nykarleby åren 1800–1809 visar kungars, krigs och dagsverkens tid med en vanlig mans ögon.",
   "topics": [
     "dagbok",
     "1808–09 års krig",
-    "Stora bron",
-    "kungabesök",
-    "1800-talet"
+    "storbron",
+    "avrättning",
+    "kungabesök"
   ],
   "people": [
     {
@@ -16,26 +16,24 @@
       "birthYear": 1773,
       "deathYear": 1816,
       "roles": [
-        "bonde"
-      ]
+        "bonde",
+        "dagboksförfattare"
+      ],
+      "description": "Bonde i Munsala."
     },
     {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Jakob Kämpe",
+      "name": "Petter Klockars",
       "alternateNames": [],
       "roles": [
-        "rådman"
-      ]
+        "bonde",
+        "nämndeman",
+        "riksdagsman"
+      ],
+      "description": "Från Nykarleby, ombud vid riksdagen i Norrköping 1800."
     },
     {
-      "name": "Gustaf IV Adolf",
-      "alternateNames": [
-        "Gustaf Adof"
-      ],
+      "name": "Gustav IV Adolf",
+      "alternateNames": [],
       "roles": [
         "kung"
       ]
@@ -48,6 +46,25 @@
       ]
     },
     {
+      "name": "Jakob Kempe",
+      "alternateNames": [
+        "Jakob Kämpe"
+      ],
+      "roles": [
+        "rådman"
+      ],
+      "description": "Kungaparet åt middag hos honom 1802."
+    },
+    {
+      "name": "Maria",
+      "alternateNames": [],
+      "deathYear": 1805,
+      "roles": [
+        "piga"
+      ],
+      "description": "Från Jalasjärvi, tjänade hos hattmakare Henelius. Avrättad för barnamord."
+    },
+    {
       "name": "Henelius",
       "alternateNames": [],
       "roles": [
@@ -55,46 +72,85 @@
       ]
     },
     {
-      "name": "Maria",
-      "alternateNames": [],
+      "name": "Mauritz Klingspor",
+      "alternateNames": [
+        "Maurtz Klingspor"
+      ],
       "roles": [
-        "piga"
+        "fältmarskalk"
       ]
+    },
+    {
+      "name": "Magnus Wanberg",
+      "alternateNames": [
+        "Wamberg"
+      ],
+      "roles": [
+        "landshövding"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Valde ut, digitaliserade och kommenterade texten."
     }
   ],
   "places": [
     {
-      "name": "Kempes gård",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "tomt nr 12",
-      "description": "Rådman Jakob Kämpes gård, där Florastatyn i dag står enligt kommentaren."
-    },
-    {
-      "name": "Turdins gård",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "tomt nr 11"
-    },
-    {
-      "name": "Stora bron",
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [
-        "storbron"
+        "Stora bron"
       ],
+      "description": "Ny bro byggd 1804–1805 och delvis bränd midsommardagen 1808.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
         "match": "name",
-        "gazetteerName": "stora bron",
+        "gazetteerName": "storbron",
         "gazetteerKind": "landmark",
         "source": "manual"
       }
     },
     {
-      "name": "Nålörn",
-      "kind": "other",
+      "name": "Kempes gård",
+      "kind": "building",
       "alternateNames": [],
+      "address": "tomt nr 12",
+      "description": "Här åt kungaparet middag 1802. Låg granne med Turdins gård, tomt nr 11."
+    },
+    {
+      "name": "Turdins gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "tomt nr 11",
+      "description": "Här övernattade Alexander I ungefär ett decennium efter kungaparets besök."
+    },
+    {
+      "name": "Sockens avrättsplats",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Här avrättades pigan Maria 1805.",
+      "uses": [
+        {
+          "use": "avrättsplats"
+        }
+      ]
+    },
+    {
+      "name": "Domarbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Hit kallades allmogen för att svära trohetsed till den ryske kejsaren 1808."
+    },
+    {
+      "name": "Nålören",
+      "kind": "island",
+      "alternateNames": [
+        "Nålörn"
+      ],
+      "description": "Här byggdes en krigsbro i juli 1808.",
       "geo": {
         "lat": 63.542340705307474,
         "lng": 22.532501198257712,
@@ -105,40 +161,10 @@
       }
     },
     {
-      "name": "Stadens kvarn",
-      "kind": "building",
+      "name": "Nåkarebron",
+      "kind": "landmark",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "kvarn"
-        }
-      ],
-      "geo": {
-        "lat": 63.5209475,
-        "lng": 22.5250358,
-        "match": "name",
-        "gazetteerName": "stadskvarnen",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Domarbacka",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
+      "description": "Spolades bort av vårfloden 1807."
     }
   ],
   "events": [
@@ -148,31 +174,33 @@
         "year": 1802,
         "month": 7,
         "day": 18,
-        "circa": false
+        "circa": false,
+        "text": "Juli 18"
       },
-      "description": "Den 18 juli 1802 reste kung Gustaf IV Adolf och drottningen genom trakten och åt middag hos rådman Jakob Kämpe i Nykarleby.",
+      "description": "Gustav IV Adolf och drottningen åt middag hos rådman Jakob Kempe i Nykarleby på sin resa genom Österbotten.",
       "people": [
-        "Gustaf IV Adolf",
+        "Gustav IV Adolf",
         "Fredrika Dorothea Wilhelmina",
-        "Jakob Kämpe"
+        "Jakob Kempe"
       ],
       "places": [
         "Kempes gård"
       ]
     },
     {
-      "title": "Stora bron grundläggs",
+      "title": "Storbron börjar byggas på ny plats",
       "date": {
         "year": 1804,
         "month": 9,
-        "circa": false
+        "circa": false,
+        "text": "I september"
       },
-      "description": "I september 1804 lades grunden till Stora bron i Nykarleby på en ny plats.",
+      "description": "Grunden till Storbron lades på ett nytt ställe, och bönderna gjorde dagsverken ända till november.",
       "people": [
         "Johan Blåman"
       ],
       "places": [
-        "Stora bron"
+        "Storbron"
       ]
     },
     {
@@ -181,15 +209,18 @@
         "year": 1805,
         "month": 3,
         "day": 30,
-        "circa": false
+        "circa": false,
+        "text": "Mars 30"
       },
-      "description": "Den 30 mars 1805 avrättades pigan Maria, som tjänat hos hattmakare Henelius i Nykarleby, för att ha dödat sitt nyfödda barn.",
+      "description": "Pigan Maria, som tjänat hos hattmakare Henelius i Nykarleby, halshöggs och brändes på sockens avrättsplats.",
       "people": [
         "Maria",
         "Henelius",
         "Johan Blåman"
       ],
-      "places": []
+      "places": [
+        "Sockens avrättsplats"
+      ]
     },
     {
       "title": "Stor vårflod",
@@ -197,73 +228,70 @@
         "year": 1807,
         "month": 5,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 dennes"
       },
-      "description": "Den 13 maj 1807 förde en ovanligt stor vårflod bort Nåkarebron och hotade Stora bron i Nykarleby.",
+      "description": "En ovanligt kraftig vårflod förde bort Nåkarebron och hotade Storbron.",
       "people": [],
       "places": [
-        "Stora bron"
+        "Nåkarebron",
+        "Storbron"
       ]
     },
     {
-      "title": "Strid i Nykarleby",
+      "title": "Storbron bränns",
       "date": {
         "year": 1808,
         "month": 6,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "Juni 24 eller midsommardagen"
       },
-      "description": "Midsommardagen 1808 stred man i Nykarleby, och ryssarna brände Stora bron när de lämnade staden.",
+      "description": "Ryska trupper brände Storbron när de lämnade Nykarleby efter en strid på midsommardagens morgon.",
       "people": [],
       "places": [
-        "Stora bron"
+        "Storbron"
       ]
     },
     {
-      "title": "Provianten lossas i Nykarleby",
+      "title": "Tillfälliga broar byggs",
       "date": {
         "year": 1808,
         "month": 7,
-        "day": 14,
-        "circa": false
+        "day": 1,
+        "circa": false,
+        "text": "Juli 1"
       },
-      "description": "I juli 1808 lossade skepp från Sverige dagligen proviant i Nykarleby, varifrån den fördes vidare mot Lappo och Vasa.",
+      "description": "En bockbro byggdes vid stadens kvarn och en annan bro vid Nålören.",
       "people": [],
-      "places": []
+      "places": [
+        "Nålören"
+      ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "År 1802 ska kungaparet resa förbi, och bönderna måste måla grindar röda och rensa bort varenda grästuva längs vägen. Till slut glider vagnen förbi med nådiga ögonkast och kungen sätter sig till bords i Nykarleby.",
-    "reason": "En bondes egen ironiska syn på allt ståhej ger en komisk och visuell berättelse.",
+    "pitch": "Pigan Maria har dödat sitt nyfödda barn och döms till döden. Bonden Blåman står i folkmassan när skarprättaren måste hugga fem gånger. Han som nyss hurrat för kungen går hem skakad.",
+    "reason": "Ett ögonvittne berättar kort och omskakat om ett grymt straff mot en utsatt ung kvinna.",
     "characters": [
-      "Johan Blåman",
-      "Gustaf IV Adolf",
-      "Fredrika Dorothea Wilhelmina",
-      "Jakob Kämpe"
+      "Maria",
+      "Johan Blåman"
     ],
     "places": [
-      "Kempes gård"
+      "Sockens avrättsplats"
     ]
   },
-  "pageType": "story",
+  "pageType": "list",
   "relations": [
     {
-      "person": "Jakob Kämpe",
+      "person": "Jakob Kempe",
       "place": "Kempes gård",
       "relation": "lived"
-    },
-    {
-      "person": "Maria",
-      "place": "Munsala",
-      "relation": "died",
-      "startYear": 1805,
-      "endYear": 1805
     }
   ],
   "images": [],
   "contentHash": "ce60eee3c89d40e240587a112abaa3a78fa32b2b429f0a9111f7500b152edcf0",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

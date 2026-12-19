@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/jacsoder.htm",
-  "title": "Kulörta lyktor – minnen från krigsvintern 1944",
-  "summary": "Jacob Söderman minns hur familjen 1944 flydde Helsingfors bombningar till släktingen Katri Roos i Nykarleby. Bomber på åns is, råttjakt, lasarettet och glädjen när kriget tog slut.",
+  "title": "Kulörta lyktor: Jacob Södermans minnen från krigsvintern 1944",
+  "summary": "”I Nykarleby bombas int'!” röt mommu Katri Roos 1944, sekunderna innan bomberna slog ner på älvens is. Jacob Söderman kom hit som femåring undan bombningarna av Helsingfors. Han minns råttjakt, slagsmål på läkarens bakgård och hur han tolkade åt förälskade par i parken.",
   "topics": [
-    "fortsättningskriget",
-    "barndomsminnen",
-    "bombningar",
+    "andra världskriget",
     "evakuering",
-    "1940-talet"
+    "barndomsminnen",
+    "bomber"
   ],
   "people": [
     {
@@ -16,25 +15,27 @@
         "Jacke Söderman"
       ],
       "roles": [
-        "författare"
-      ]
+        "skribent"
+      ],
+      "description": "Fyllde sex år i Nykarleby våren 1944."
     },
     {
       "name": "Katri Roos",
       "alternateNames": [
-        "mommu"
+        "Mommu"
       ],
       "roles": [
         "farmaceut"
       ],
-      "description": "Släktingen som gav familjen en tillflykt i Nykarleby."
+      "description": "Kusin till Jacobs mor, som tog emot familjen."
     },
     {
       "name": "Karl Roos",
       "alternateNames": [],
       "roles": [
         "provisor"
-      ]
+      ],
+      "description": "Provisor på apoteket i Nykarleby."
     },
     {
       "name": "Sylvi",
@@ -44,20 +45,25 @@
       ]
     },
     {
-      "name": "O. Paatela",
+      "name": "Roos",
       "alternateNames": [],
       "roles": [
-        "konstnär"
-      ]
+        "kommunalläkare"
+      ],
+      "description": "Läkare vars gårdsbyggnad familjen bodde i."
     }
   ],
   "places": [
     {
+      "name": "Mommus hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gårdsbyggnad invid apoteket där Katri Roos bodde."
+    },
+    {
       "name": "Apoteket",
       "kind": "building",
-      "alternateNames": [
-        "apoteket i Nykarleby"
-      ],
+      "alternateNames": [],
       "uses": [
         {
           "use": "apotek"
@@ -73,23 +79,26 @@
       }
     },
     {
-      "name": "Mommus hus",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Gårdsbyggnad invid apoteket där Katri Roos bodde.",
-      "uses": [
-        {
-          "use": "bostad"
-        }
-      ]
-    },
-    {
-      "name": "Kommunalläkare Roos gård",
+      "name": "Doktor Roos gård",
       "kind": "building",
       "alternateNames": [
-        "stadsläkarens bakgård"
+        "Kommunalläkare Roos gård"
       ],
-      "description": "Familjen bodde senare i en råttfylld gårdsbyggnad här."
+      "description": "Familjen Söderman bodde i en gårdsbyggnad full av råttor."
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Två bomber föll på isen 1944, och en av dem exploderade inte.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     },
     {
       "name": "Normalskolan",
@@ -99,9 +108,10 @@
       ],
       "uses": [
         {
-          "use": "lasarett",
-          "startYear": 1944,
-          "endYear": 1944
+          "use": "skola"
+        },
+        {
+          "use": "lasarett"
         }
       ],
       "geo": {
@@ -114,35 +124,44 @@
       }
     },
     {
-      "name": "Stadsparken",
+      "name": "Topeliusparken",
       "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
       "alternateNames": [
-        "ån"
+        "Stadsparken"
+      ],
+      "uses": [
+        {
+          "use": "park"
+        }
       ],
       "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
+        "lat": 63.5251781,
+        "lng": 22.5308346,
         "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
+        "gazetteerName": "topeliusparken",
+        "gazetteerKind": "landmark",
         "source": "manual"
       }
     },
     {
-      "name": "Bron",
-      "kind": "landmark",
+      "name": "Kiosken vid bron",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Vid bron fanns en kiosk som sålde limonad."
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
     },
     {
       "name": "Busstationen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "busstation"
+        }
+      ],
       "geo": {
         "lat": 63.52222387418698,
         "lng": 22.53014916884063,
@@ -155,16 +174,17 @@
   ],
   "events": [
     {
-      "title": "Bomber på åns is",
+      "title": "Bomber på älvens is",
       "date": {
         "year": 1944,
         "circa": false,
         "text": "vintern 1944"
       },
-      "description": "Vintern 1944 släppte bombplan bomber som föll på åns is i Nykarleby, nära Katri Roos hem.",
+      "description": "Vintern 1944 släppte ryska plan bomber på älvens is i Nykarleby medan Katri Roos drack kaffe och vägrade gå till källaren.",
       "people": [
         "Katri Roos",
-        "Jacob Söderman"
+        "Jacob Söderman",
+        "Sylvi"
       ],
       "places": [
         "Nykarleby älv",
@@ -172,13 +192,13 @@
       ]
     },
     {
-      "title": "Vapenstilleståndet",
+      "title": "Beskedet om vapenstillestånd",
       "date": {
         "year": 1944,
         "circa": false,
         "text": "på hösten"
       },
-      "description": "Hösten 1944 nådde budet om vapenstilleståndet Nykarleby, och barnen jublade vid den lilla busstationen.",
+      "description": "En solig höstdag 1944 nådde beskedet om vapenstillestånd Nykarleby, och barnen jublade på planket vid busstationen.",
       "people": [
         "Jacob Söderman"
       ],
@@ -189,8 +209,8 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Bombplanen närmar sig mitt under kvällskaffet, men mommu stampar i golvet och förklarar att i Nykarleby bombas det inte, medan bomberna slår ner på åns is och ingen går ner i källaren.",
-    "reason": "Starka karaktärer, repliker och en blandning av fara och komik.",
+    "pitch": "Mommu stampar i golvet och förbjuder kriget att komma till Nykarleby, just som bomberna viner ner mot isen. Ingen rör sig från kaffebordet, och hembiträdet konstaterar lugnt att det nog föll några ändå.",
+    "reason": "Stark karaktär, svart humor och färdig dialog i ett slutet rum.",
     "characters": [
       "Katri Roos",
       "Jacob Söderman",
@@ -217,7 +237,7 @@
     },
     {
       "person": "Jacob Söderman",
-      "place": "Kommunalläkare Roos gård",
+      "place": "Doktor Roos gård",
       "relation": "lived",
       "startYear": 1944,
       "endYear": 1944
@@ -226,11 +246,16 @@
       "person": "Karl Roos",
       "place": "Apoteket",
       "relation": "worked"
+    },
+    {
+      "person": "Roos",
+      "place": "Doktor Roos gård",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "42fc4d101bd1b15eb2713db24d00e83f6acf2fbb736faa917ada490fb47536d3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:37:45.785Z"
 }

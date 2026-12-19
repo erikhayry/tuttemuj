@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/natingha.htm",
-  "title": "Är nejonögonen på upphällningen? av Håkan Anttila",
-  "summary": "Håkan Anttila följer 1973 muraren Joel Willman som fiskar nejonögon i Nykarleby älv. Fångsterna har rasat sedan 1930-talet, enligt Willman på grund av föroreningar och kraftverksdammen.",
+  "title": "Är nejonögonen på upphällningen?",
+  "summary": "På 1930-talet kunde muraren Joel Willman få trehundra nejonögon i varje mjärde på en natt. År 1973 fick han ett tiotal. Reportaget följer honom ut i Nykarleby älv och förklarar hur nejonögat lever, varför fångsterna krympt och hur man halstrar det.",
   "topics": [
     "nejonögon",
     "fiske",
-    "miljö",
+    "älven",
     "matlagning",
-    "1970-talet"
+    "miljö"
   ],
   "people": [
     {
@@ -16,31 +16,38 @@
       "roles": [
         "murare",
         "fiskare"
-      ]
+      ],
+      "description": "Fångade nejonögon i älven och byggde en egen ugn att halstra dem i."
+    },
+    {
+      "name": "Håkan Anttila",
+      "alternateNames": [],
+      "roles": [
+        "journalist"
+      ],
+      "description": "Skrev reportaget 1973."
     },
     {
       "name": "Alpo Tuikkala",
       "alternateNames": [],
       "roles": [
         "fiskmästare"
-      ]
+      ],
+      "description": "Har undersökt nejonögats liv."
     },
     {
-      "name": "Håkan Anttila",
+      "name": "Gustav Vasa",
       "alternateNames": [],
       "roles": [
-        "skribent"
-      ]
+        "kung"
+      ],
+      "description": "Befallde 1556 att redskap för nejonögonfångst skulle byggas."
     },
     {
       "name": "Elna Andersson",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Lämnade artikeln till webbplatsen."
     }
   ],
   "places": [
@@ -48,9 +55,10 @@
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Här fiskade Joel Willman nejonögon med mjärdar.",
       "uses": [
         {
-          "use": "nejonögonfiske"
+          "use": "fiskeplats"
         }
       ],
       "geo": {
@@ -61,9 +69,45 @@
         "gazetteerKind": "waterbody",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kraftverksdammen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "En av orsakerna till att fångsterna minskade.",
+      "uses": [
+        {
+          "use": "damm"
+        }
+      ],
+      "geo": {
+        "lat": 63.5255386,
+        "lng": 22.5281527,
+        "match": "name",
+        "gazetteerName": "kraftverksdammen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Reportage om nejonögonfisket",
+      "date": {
+        "year": 1973,
+        "circa": false,
+        "text": "nr 4/1973"
+      },
+      "description": "Bara två personer fiskade ännu nejonögon i Nykarleby, och Joel Willman berättade om de krympande fångsterna.",
+      "people": [
+        "Joel Willman",
+        "Håkan Anttila"
+      ],
+      "places": [
+        "Nykarleby älv"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [],
@@ -77,6 +121,6 @@
   ],
   "contentHash": "8312aaafe984671389357e45e0dcfd277f58dad82385e479df2232c9f4c748d1",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/kompanib.htm",
-  "title": "\"Kompanibåten\" Nykarleby. M. E. Sarlins äventyr",
-  "summary": "Under Krimkriget fick skonaren Ceres namnet \"Kompanibåten\" då flera affärsmän delade på lasterna. M. E. Sarlin, då styrman, kapades utanför Hällgrund, skröt om försvaret och förde engelsmannen till Monå i stället för staden.",
+  "title": "”Kompanibåten” och M. E. Sarlins äventyr",
+  "summary": "Skonaren Ceres från Nykarleby kallades ”Kompanibåten” eftersom flera affärsmän delade på lasterna under Krimkriget. Kapten ”Joggun” Sjöberg förde henne till Sverige trots engelsmännens blockad. Styrmannen Matts Edvard Sarlin kapades utanför Hällgrund men vägrade visa fienden vägen och överdrev stadens försvar.",
   "topics": [
     "Krimkriget",
-    "blockadbrytning",
     "sjöfart",
-    "anekdot"
+    "blockad",
+    "anekdoter"
   ],
   "people": [
     {
@@ -17,36 +17,51 @@
       "birthYear": 1817,
       "roles": [
         "sjökapten"
-      ]
+      ],
+      "description": "Förde skonaren Ceres och tänkte gärna över ett toddyglas innan han svarade."
     },
     {
-      "name": "Alb. Dyhr",
-      "alternateNames": [],
+      "name": "Albert Dyhr",
+      "alternateNames": [
+        "Alb. Dyhr"
+      ],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Ägare till skonaren Ceres."
     },
     {
       "name": "Matts Edvard Sarlin",
-      "alternateNames": [
-        "M. E. Sarlin"
-      ],
+      "alternateNames": [],
       "roles": [
-        "styrman",
-        "sjökapten"
-      ]
+        "sjökapten",
+        "styrman"
+      ],
+      "description": "Kapades av engelsmännen och ljög om vallar och kanoner vid inloppet till Nykarleby."
     },
     {
       "name": "E. A. Rechardt",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Ägde klipperskonaren Iris, som Sarlin förde."
+    },
+    {
+      "name": "Gustaf Nyman",
+      "alternateNames": [
+        "Nyman"
+      ],
+      "roles": [
+        "sjökapten"
+      ],
+      "description": "Kapades samma år som Sarlin med jakten Iris."
     }
   ],
   "places": [
     {
       "name": "Hällgrund",
-      "kind": "island",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Utanför Hällgrund kapades Sarlins fartyg.",
       "geo": {
         "lat": 63.641935178752654,
         "lng": 22.417153909643126,
@@ -58,8 +73,9 @@
     },
     {
       "name": "Monå",
-      "kind": "village",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Hit lurade Sarlin engelsmännen i stället för till Nykarleby redd.",
       "geo": {
         "lat": 63.38986419999999,
         "lng": 22.3625299,
@@ -72,12 +88,39 @@
   ],
   "events": [
     {
+      "title": "Sjöberg flyttar till Nykarleby",
+      "date": {
+        "year": 1853,
+        "circa": false,
+        "text": "1853"
+      },
+      "description": "Sjökapten Carl August Sjöberg flyttade från Gamlakarleby till Nykarleby, där han blev kvar till 1871.",
+      "people": [
+        "Carl August Sjöberg"
+      ],
+      "places": []
+    },
+    {
       "title": "Sarlin blir skeppare",
       "date": {
         "year": 1859,
-        "circa": false
+        "circa": false,
+        "text": "1859"
       },
-      "description": "Matts Edvard Sarlin avlade skepparexamen och började föra fartyg.",
+      "description": "Matts Edvard Sarlin avlade skepparexamen och började som fartygsbefälhavare.",
+      "people": [
+        "Matts Edvard Sarlin"
+      ],
+      "places": []
+    },
+    {
+      "title": "Sarlin för sitt första Nykarlebyfartyg",
+      "date": {
+        "year": 1861,
+        "circa": false,
+        "text": "1861"
+      },
+      "description": "Matts Edvard Sarlin fick befälet på skonaren Wänskapen, hans första Nykarlebyfartyg enligt författaren.",
       "people": [
         "Matts Edvard Sarlin"
       ],
@@ -86,10 +129,11 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Den kapade Sarlin målar upp skyddsvallar, kanoner och tusentals soldater för engelsmännen, och när han tvingas lotsa dem till Nykarleby styr han dem till Monå i stället.",
-    "reason": "En listig fånge som lurar en övermäktig fiende är en klassisk äventyrsberättelse.",
+    "pitch": "Engelsmännen kapar Sarlins fartyg och kräver att han lotsar dem till Nykarleby. Han skryter om vallar och kanoner som han själv byggt och styr dem i stället mot Monå.",
+    "reason": "En fräck bluff under hot, i sällskap med en toddydrickande kapten som tänker innan han svarar.",
     "characters": [
-      "Matts Edvard Sarlin"
+      "Matts Edvard Sarlin",
+      "Carl August Sjöberg"
     ],
     "places": [
       "Hällgrund",
@@ -101,6 +145,6 @@
   "images": [],
   "contentHash": "5ffcbeb435806e6d065ab044fdf15ed142e2b87308c6a9475857dd30c9155d22",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:21:46.483Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:33:32.715Z"
 }

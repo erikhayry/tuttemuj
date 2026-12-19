@@ -1,20 +1,31 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/1874diverse.html",
   "title": "Notiser 1874",
-  "summary": "Tidningsnotiser från Nykarleby 1874 om allt från sparbanksplaner till knivdåd. Här auktioneras plankor från det förlista norska skeppet Georg Washington ut, och bonden Matts Bäck omtalas som ny kirurg.",
+  "summary": "Plankor från det förlista norska skeppet Georg Washington auktionerades ut i Nykarleby våren 1874. Tidningsnotiserna från året berättar också om knivdåd i stadens finnstuga och på barkskeppet Veritas, och om bonden Matts Bäck som lagade brutna ben.",
   "topics": [
-    "notiser",
-    "1874",
+    "tidningsnotiser",
     "skeppsbrott",
-    "folkmedicin",
-    "emigration",
-    "brott"
+    "brott",
+    "läkekonst",
+    "auktioner",
+    "utvandring"
   ],
   "people": [
     {
       "name": "Oskar Lindbohm",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Utlyste tullkammarens auktion på sjöskadade plankor."
+    },
+    {
+      "name": "Svensen",
+      "alternateNames": [
+        "F. Svendsen"
+      ],
+      "roles": [
+        "kapten"
+      ],
+      "description": "Förde skeppet Georg Washington."
     },
     {
       "name": "N. Malmberg",
@@ -30,20 +41,38 @@
       "roles": [
         "bonde",
         "kirurg"
-      ]
+      ],
+      "description": "Behandlade benbrott i kyrkobyn efter att brodern flyttat till Vasa."
     },
     {
       "name": "J. Bäck",
       "alternateNames": [],
       "roles": [
         "kirurg"
-      ]
+      ],
+      "description": "Matts Bäcks berömda bror."
+    },
+    {
+      "name": "Rehnström",
+      "alternateNames": [],
+      "roles": [
+        "kirurg"
+      ],
+      "description": "Madam som lärde bröderna Bäck de första handgreppen."
     },
     {
       "name": "G. Hedström",
       "alternateNames": [],
       "roles": [
         "kandidat"
+      ],
+      "description": "Skickade in växtfynd från Nykarleby."
+    },
+    {
+      "name": "Häggblom",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
       ]
     },
     {
@@ -51,33 +80,38 @@
       "alternateNames": [],
       "roles": [
         "torpare"
-      ]
+      ],
+      "description": "Från Munsala, skadade en man med kniv."
     },
     {
       "name": "Anders Eriksson Knuts",
       "alternateNames": [],
       "roles": [
-        "landbo"
-      ]
+        "landbonde"
+      ],
+      "description": "Skadades med kniv i juni 1874."
     },
     {
       "name": "Katarina Danielsson",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Sålde gården nr 1."
     },
     {
       "name": "Anna Sofia Strömbäck",
       "alternateNames": [],
       "roles": [
         "rådmansänka"
-      ]
+      ],
+      "description": "Gården nr 130 såldes efter hennes död."
     },
     {
       "name": "Johan Villehad Pettersson",
       "alternateNames": [],
       "roles": [
         "styrman"
-      ]
+      ],
+      "description": "Livshotande skadad ombord på Veritas."
     },
     {
       "name": "Johan Herman Johansson",
@@ -89,32 +123,29 @@
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "other",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Tullkammaren",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här hölls auktionen på de bärgade plankorna.",
+      "uses": [
+        {
+          "use": "tullkammare"
+        }
+      ]
     },
     {
       "name": "Äggskär",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Bärgade plankor lades upp här."
     },
     {
-      "name": "Thornskär",
+      "name": "Torsskär",
       "kind": "island",
-      "alternateNames": [],
+      "alternateNames": [
+        "Thornskär"
+      ],
+      "description": "Bärgade plankor lades upp här; stavas Thornskär på sidan.",
       "geo": {
         "lat": 63.59797996305235,
         "lng": 22.334004107983414,
@@ -127,23 +158,32 @@
     {
       "name": "Stor-Lamaluoto",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Bärgade plankor lades upp här."
     },
     {
       "name": "Lill-Lamaluoto",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Bärgade plankor lades upp här."
     },
     {
       "name": "Frösön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Bärgade plankor lades upp här."
     },
     {
-      "name": "Åminne lastageplats",
+      "name": "Åminne",
       "kind": "landmark",
       "alternateNames": [
-        "Åminne"
+        "Åminne lastageplats"
+      ],
+      "description": "Lastageplats där resten av plankorna låg.",
+      "uses": [
+        {
+          "use": "lastageplats"
+        }
       ],
       "geo": {
         "lat": 63.55428336823829,
@@ -155,64 +195,73 @@
       }
     },
     {
-      "name": "Häggbloms finnstuga",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Gården n:o 1 i 1:a kvarteret",
+      "name": "Häggbloms gård",
       "kind": "building",
       "alternateNames": [],
-      "address": "1:a qvarteret och 1:a stadsdelen"
+      "description": "I handlanden Häggbloms finnstuga skedde ett knivdåd i juni 1874."
+    },
+    {
+      "name": "Gården nr 1",
+      "kind": "building",
+      "alternateNames": [
+        "gård 1 efter branden"
+      ],
+      "address": "gården n:o 1 i 1:a qvarteret och 1:a stadsdelen",
+      "description": "Till salu för 3 000 mark 1874."
+    },
+    {
+      "name": "Gården nr 130",
+      "kind": "building",
+      "alternateNames": [
+        "gård 130 efter branden"
+      ],
+      "address": "gården n:o 130",
+      "description": "Såldes på auktion i oktober 1874."
+    },
+    {
+      "name": "Nykarleby hamn",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Barkskeppet Veritas låg här i september 1874."
     },
     {
       "name": "Nykarleby kyrkoby",
       "kind": "village",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här bodde Matts Bäck på faderns hemman."
     }
   ],
   "events": [
     {
-      "title": "Georg Washington förolyckas",
+      "title": "Georg Washington förliser",
       "date": {
         "year": 1873,
         "month": 10,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 dennes"
       },
-      "description": "Det norska skeppet Georg Washington, på resa från Uleåborg till London med plankor, förliste i Östra Kvarken den 13 oktober 1873.",
-      "people": [],
+      "description": "Det norska skeppet Georg Washington, lastat med plankor, strandade vid Holmö Södra Storgrund i Östra Kvarken; besättningen räddades.",
+      "people": [
+        "Svensen"
+      ],
       "places": []
     },
     {
-      "title": "Auktion på bärgade plankor",
+      "title": "Auktion på skeppets plankor",
       "date": {
         "year": 1874,
         "month": 4,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 instundande april"
       },
-      "description": "Bärgade plankor från skeppet Georg Washington, upplagda på holmar i Nykarleby skärgård, auktionerades ut vid tullkammaren i Nykarleby 1874.",
+      "description": "På tullkammaren i Nykarleby utlystes auktion på plankor som bärgats från Georg Washington och låg på öar i skärgården.",
       "people": [
         "Oskar Lindbohm"
       ],
       "places": [
-        "Tullkammaren",
-        "Äggskär",
-        "Frösön",
-        "Åminne lastageplats"
-      ]
-    },
-    {
-      "title": "Sparbank planeras",
-      "date": {
-        "year": 1874,
-        "circa": false
-      },
-      "description": "I mars 1874 planerade man i Nykarleby att inrätta en sparbank.",
-      "people": [],
-      "places": [
-        "Nykarleby"
+        "Tullkammaren"
       ]
     },
     {
@@ -221,38 +270,68 @@
         "year": 1874,
         "month": 6,
         "day": 18,
-        "circa": false
+        "circa": false,
+        "text": "den 18 sistlidne juni"
       },
-      "description": "Torparen Gustaf Puss knivskar landbon Anders Knuts under ett slagsmål i handlanden Häggbloms finnstuga i Nykarleby.",
+      "description": "Torparen Gustaf Gustafsson Puss skadade Anders Eriksson Knuts med kniv under ett slagsmål i handlanden Häggbloms finnstuga i Nykarleby.",
       "people": [
         "Gustaf Gustafsson Puss",
-        "Anders Eriksson Knuts"
+        "Anders Eriksson Knuts",
+        "Häggblom"
       ],
       "places": [
-        "Häggbloms finnstuga"
+        "Häggbloms gård"
       ]
     },
     {
-      "title": "Knivhugg i hamnen",
+      "title": "Knivdåd på barkskeppet Veritas",
       "date": {
         "year": 1874,
         "month": 9,
         "day": 15,
-        "circa": false
+        "circa": false,
+        "text": "den 15 september"
       },
-      "description": "En berusad sjöman knivhögg styrmannen Pettersson på barkskeppet Veritas i Nykarleby hamn den 15 september 1874.",
+      "description": "En berusad sjöman högg styrmannen Johan Villehad Pettersson med kniv på barkskeppet Veritas i Nykarleby hamn.",
       "people": [
         "Johan Villehad Pettersson",
         "Johan Herman Johansson"
       ],
       "places": [
-        "Nykarleby"
+        "Nykarleby hamn"
+      ]
+    },
+    {
+      "title": "Auktion på gården nr 130",
+      "date": {
+        "year": 1874,
+        "month": 10,
+        "day": 27,
+        "circa": false,
+        "text": "tisdagen den 27 instundande Oktober"
+      },
+      "description": "Rådmansänkan Anna Sofia Strömbäcks gård nr 130 i Nykarleby utlystes till försäljning på auktion.",
+      "people": [
+        "Anna Sofia Strömbäck"
+      ],
+      "places": [
+        "Gården nr 130"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [
+    {
+      "person": "Häggblom",
+      "place": "Häggbloms gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Anna Sofia Strömbäck",
+      "place": "Gården nr 130",
+      "relation": "owned"
+    },
     {
       "person": "Matts Bäck",
       "place": "Nykarleby kyrkoby",
@@ -262,6 +341,6 @@
   "images": [],
   "contentHash": "a8d7e6c044d5be3788cf4a4295b10629bce5c70c1ff1b14e130e1e18de5527e4",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:00:08.362Z"
 }

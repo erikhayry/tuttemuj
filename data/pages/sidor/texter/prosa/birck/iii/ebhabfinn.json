@@ -1,84 +1,100 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/ebhabfinn.htm",
   "title": "HAB:s gårdsbyggnader",
-  "summary": "Helsingfors Aktiebank restaurerade sitt hus i hörnet av Bankgatan och Esplanaden men lät riva gårdens ”finnstuga” och ekonomibyggnader. På platsen byggdes 1966 ett affärshus med sju lokaler, enligt Erik Birck.",
+  "summary": "Banken lät riva den gamla finnstugan vid esplanaden och byggde ett affärshus med sju butikslokaler där 1966. Stugan hörde till P. Aug. Lybecks gamla handelsgård i hörnet av Bankgatan. Själva bankhuset rustades upp och finns kvar.",
   "topics": [
-    "rivning",
-    "bank",
-    "finnstugan",
+    "rivningar",
     "handelsgård",
-    "gamla foton"
+    "bank",
+    "affärshus"
   ],
   "people": [
     {
       "name": "P. Aug. Lybeck",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handlande"
+      ],
+      "description": "Finnstugan hörde till hans gård."
     },
     {
-      "name": "Rolf Gandell",
-      "alternateNames": [],
+      "name": "Rolf Grandell",
+      "alternateNames": [
+        "Rolf Gandell"
+      ],
       "roles": [
         "fotograf"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Peter Gullback",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Krister Nordström",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Fotograferade finnstugan."
     },
     {
       "name": "Nils-Ole Nordström",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "seminarist"
+      ],
+      "description": "Med på bilderna från 1945 eller 1946."
     },
     {
       "name": "Ragnar Nordström",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "seminarist"
+      ],
+      "description": "Med på bilderna från 1945 eller 1946."
     },
     {
       "name": "Else-Maj Nabb",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Med på bilderna från 1945 eller 1946."
     },
     {
       "name": "Gunvor Nabb",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Med på bilderna från 1945 eller 1946."
     },
     {
-      "name": "Erik Birck",
+      "name": "Forstén",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
+        "guldsmed"
+      ],
+      "description": "Hade affär i gården."
+    },
+    {
+      "name": "Slotte",
+      "alternateNames": [],
+      "roles": [
+        "handlande"
+      ],
+      "description": "Hade affär i gården."
     }
   ],
   "places": [
     {
-      "name": "Finnstugan",
+      "name": "Lybecks finnstuga",
       "kind": "building",
       "alternateNames": [
-        "P. Aug. Lybecks finnstuga"
+        "Finnstugan"
       ],
-      "address": "Topeliusesplanaden 10, i hörnet av Esplanaden och Bankgatan"
+      "address": "Topeliusesplanaden 10, V. Esplanadgatan",
+      "description": "Gårdsbyggnad som revs på 1960-talet.",
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
     },
     {
       "name": "Helsingfors Aktiebanks hus",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "HAB:s hus"
+      ],
       "address": "hörnet av Bankgatan och V. Esplanadgatan",
+      "description": "Bankhus som restaurerades och finns kvar.",
       "uses": [
         {
           "use": "bank"
@@ -88,8 +104,11 @@
     {
       "name": "Föreningsbankens hus",
       "kind": "building",
-      "alternateNames": [],
-      "address": "tomt 41, vid torget",
+      "alternateNames": [
+        "NFB:s hus"
+      ],
+      "address": "tomt 41",
+      "description": "Finns kvar men med ändrad fasad mot torget.",
       "uses": [
         {
           "use": "bank"
@@ -105,38 +124,10 @@
       }
     },
     {
-      "name": "Bankgatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5222074,
-        "lng": 22.5351597,
-        "match": "name",
-        "gazetteerName": "bankgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "V. Esplanadgatan",
-      "kind": "street",
-      "alternateNames": [
-        "Esplanaden",
-        "Topeliusesplanaden"
-      ],
-      "geo": {
-        "lat": 63.52218544975374,
-        "lng": 22.530324736737978,
-        "match": "name",
-        "gazetteerName": "västra esplanadgatan",
-        "gazetteerKind": "street",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Samskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Syns i bakgrunden på en bild.",
       "uses": [
         {
           "use": "skola"
@@ -155,6 +146,7 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Ungdomarna tog en utflykt hit.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -163,56 +155,68 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
-    },
-    {
-      "name": "Kuddnäs park",
-      "kind": "landmark",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Affärshus byggs där finnstugan stod",
+      "title": "Affärshuset byggs",
       "date": {
         "year": 1966,
-        "circa": false
+        "circa": false,
+        "text": "1966"
       },
-      "description": "Jakobstads byggnadsbyrå byggde ett affärshus med sju lokaler på bankens tomt vid Esplanaden, där finnstugan rivits.",
+      "description": "Ett affärshus med sju butikslokaler byggdes på finnstugans plats vid esplanaden i Nykarleby.",
       "people": [],
       "places": [
-        "Finnstugan",
-        "V. Esplanadgatan"
+        "Lybecks finnstuga"
       ]
     },
     {
       "title": "Staden köper gården",
       "date": {
         "year": 2013,
-        "circa": false
+        "circa": false,
+        "text": "2013"
       },
-      "description": "Gården i hörnet av Esplanaden och Bankgatan köptes 2013 av staden.",
+      "description": "Nykarleby stad köpte affärsgården vid esplanaden.",
       "people": [],
       "places": [
-        "Helsingfors Aktiebanks hus"
+        "Lybecks finnstuga"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "P. Aug. Lybeck",
+      "place": "Lybecks finnstuga",
+      "relation": "owned"
+    },
+    {
+      "person": "Forstén",
+      "place": "Lybecks finnstuga",
+      "relation": "ran"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Finnstugan"
+        "Lybecks finnstuga"
       ],
       "year": 1960
     },
     {
+      "image": 2,
+      "places": [
+        "Lybecks finnstuga"
+      ]
+    },
+    {
       "image": 3,
       "places": [
-        "V. Esplanadgatan",
-        "Bankgatan"
+        "Samskolan"
       ]
     },
     {
@@ -224,12 +228,12 @@
     {
       "image": 5,
       "places": [
-        "Kuddnäs park"
+        "Kuddnäs"
       ]
     }
   ],
   "contentHash": "a79e829619a831a175cb62fd50c60f903226e9c51fb54d11db0d4166b116d965",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-27T03:17:45.150Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T19:05:51.405Z"
 }

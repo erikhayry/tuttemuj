@@ -1,38 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbyslagbk.html",
-  "title": "Striden vid Nykarleby i Georg Carl von Döbeln: liv och känsla",
-  "summary": "Bengt Kummel skildrar slaget om Nykarleby midsommaren 1808. Döbelns trupper vadade genom skogen öster om staden, men Adlercreutz anföll för tidigt och ryssarna brände bron och kom undan.",
+  "title": "Striden vid Nykarleby",
+  "summary": "Döbelns officerare gömde trumslagaren och dukade frukost på trumman. Så fick den stränge chefen rast i Esse på väg mot Nykarleby. På midsommarnatten 1808 vadade tusen man genom kärren öster om staden, men när de kom fram brann bron redan. Bengt Kummel förklarar hur segern gick förlorad.",
   "topics": [
     "1808–09 års krig",
     "Döbeln",
-    "slaget vid Nykarleby",
-    "björneborgarna"
+    "bron",
+    "Jutas",
+    "humor"
   ],
   "people": [
-    {
-      "name": "Georg Carl von Döbeln",
-      "alternateNames": [
-        "Döbeln"
-      ],
-      "birthYear": 1758,
-      "deathYear": 1820,
-      "roles": [
-        "officer"
-      ]
-    },
     {
       "name": "Bengt Kummel",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev boken om Döbeln 1998."
+    },
+    {
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "Döbeln"
+      ],
+      "roles": [
+        "officer",
+        "brigadchef"
+      ],
+      "description": "Ledde nattmarschen genom skogen öster om staden."
     },
     {
       "name": "Adlercreutz",
       "alternateNames": [],
       "roles": [
-        "generaladjutant"
-      ]
+        "general"
+      ],
+      "description": "Anföll för tidigt, innan Döbeln hade kommit fram."
     },
     {
       "name": "Carl von Otter",
@@ -41,57 +44,65 @@
       ],
       "roles": [
         "major"
-      ]
+      ],
+      "description": "Skulle stoppa ryssarnas reträtt söder om staden."
     },
     {
       "name": "Brakel",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "officer"
+      ],
+      "description": "Berömde Döbeln men kritiserade Otter."
     },
     {
       "name": "Klingspor",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Johan Bergenstråhle",
-      "alternateNames": [],
       "roles": [
-        "general"
-      ]
-    },
-    {
-      "name": "Cronstedt",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Aminoff",
-      "alternateNames": [],
-      "roles": []
+        "fältmarskalk"
+      ],
+      "description": "Stannade i Nykarleby i stället för att förfölja ryssarna."
     },
     {
       "name": "Gustav IV Adolf",
       "alternateNames": [],
       "roles": [
         "kung"
-      ]
+      ],
+      "description": "Tvekade om hur kriget skulle föras."
+    },
+    {
+      "name": "Johan Bergenstråhle",
+      "alternateNames": [],
+      "roles": [
+        "general"
+      ],
+      "description": "Landsteg i Vasa och blev besegrad."
+    },
+    {
+      "name": "Aminoff",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Föreslog att armén skulle gå längre söderut."
+    },
+    {
+      "name": "Cronstedt",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hann inte fram till striden vid Revolax."
     }
   ],
   "places": [
     {
-      "name": "Esse",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "Här åt Döbelns trupp frukost under marschen mot Nykarleby."
-    },
-    {
-      "name": "Bron vid kyrkan",
+      "name": "Storbron",
       "kind": "landmark",
-      "alternateNames": [
-        "Nykarleby bro"
+      "alternateNames": [],
+      "description": "Brändes av ryssarna innan Döbeln hann fram.",
+      "uses": [
+        {
+          "use": "bro"
+        }
       ],
-      "description": "Bron över älven som ryssarna antände.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -105,6 +116,7 @@
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Döbeln försökte vada men vattnet var för högt.",
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -115,13 +127,29 @@
       }
     },
     {
-      "name": "Jutas vägskäl",
-      "kind": "landmark",
-      "alternateNames": [
-        "Jutas",
-        "Juthas"
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bron låg vid kyrkan.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Jutas",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Andra brigaden låg här och Döbeln planerade försvaret av vägskälet.",
+      "uses": [
+        {
+          "use": "militärläger"
+        }
       ],
-      "description": "Vägkorsningen där ryssarnas reträtt kunde ha stoppats och där Döbeln planerade ett försvar.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -132,86 +160,80 @@
       }
     },
     {
-      "name": "Nykarleby kyrka",
-      "kind": "building",
+      "name": "Skogen öster om staden",
+      "kind": "other",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
+      "description": "Tusen man tog sig genom våta kärr här under midsommarnatten."
     }
   ],
   "events": [
     {
-      "title": "Slaget om Nykarleby",
+      "title": "Frukosten på trumman",
       "date": {
         "year": 1808,
         "month": 6,
         "circa": false,
+        "text": "1808"
+      },
+      "description": "På väg mot Nykarleby gömde Döbelns officerare trumslagaren i Esse så att de skulle få äta frukost i fred.",
+      "people": [
+        "Georg Carl von Döbeln"
+      ],
+      "places": []
+    },
+    {
+      "title": "Striden vid Nykarleby",
+      "date": {
+        "year": 1808,
+        "month": 6,
+        "day": 24,
+        "circa": false,
         "text": "midsommarnatten"
       },
-      "description": "På midsommaren 1808 anföll den finska armén Nykarleby, men Adlercreutz började för tidigt och ryssarna drog sig över älven och brände bron.",
+      "description": "Adlercreutz anföll för tidigt, ryssarna brände bron och hann lämna Nykarleby innan Döbeln kom fram.",
       "people": [
         "Georg Carl von Döbeln",
         "Adlercreutz",
         "Carl von Otter"
       ],
       "places": [
-        "Bron vid kyrkan",
+        "Storbron",
         "Nykarleby älv"
       ]
     },
     {
-      "title": "Skålarna vid Jutas",
+      "title": "Lägret vid Jutas",
       "date": {
         "year": 1808,
-        "circa": false
+        "month": 6,
+        "circa": false,
+        "text": "sommaren 1808"
       },
-      "description": "Efter segern förlades andra brigaden till Jutas, där officerarna drack riddarskålar ur älven för att fira Brakel.",
+      "description": "Döbelns brigad låg vid Jutas, firade med punsch och planerade hur vägskälet skulle försvaras.",
       "people": [
         "Georg Carl von Döbeln",
         "Brakel"
       ],
       "places": [
-        "Jutas vägskäl"
+        "Jutas"
       ]
-    },
-    {
-      "title": "Bergenstråhles kår når Nykarleby",
-      "date": {
-        "year": 1808,
-        "circa": false
-      },
-      "description": "Efter nederlaget i Vasa anslöt sig omkring 900 man av general Bergenstråhles kår till Klingspor i Nykarleby sommaren 1808.",
-      "people": [
-        "Johan Bergenstråhle",
-        "Klingspor"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Döbeln rasar över att trumslagaren rymt under frukostrasten, tills officerarna lockar honom till punschskålen och det visar sig att trumman är frukostbordet. Sedan marscherar trupperna genom myggsvärmar och gyttja bara för att se bron i Nykarleby brinna.",
-    "reason": "En komisk scen följd av en mödosam nattmarsch och ett dramatiskt slut.",
+    "pitch": "Döbeln ryter marsch, men ingen trumma hörs. Trumslagaren är borta! Officerarna tar honom under armen och bjuder på snus ur en dosa full med punsch. Frukosten är dukad på den försvunna trumman, och den arge chefen börjar skratta.",
+    "reason": "En lustig vändning mitt i kriget visar hur en sträng chef vann sina mäns hjärtan.",
     "characters": [
       "Georg Carl von Döbeln",
-      "Adlercreutz"
+      "Brakel"
     ],
-    "places": [
-      "Esse",
-      "Bron vid kyrkan"
-    ]
+    "places": []
   },
   "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "ff0c69cb3ed12d8799c9579a70f745d7a37fe81ea77309bb60cc266e8e2a4234",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

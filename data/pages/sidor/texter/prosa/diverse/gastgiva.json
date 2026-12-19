@@ -1,61 +1,69 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/gastgiva.htm",
-  "title": "En enkel allmogemans liv: Abraham Andersson Gästgivars",
-  "summary": "Abraham Andersson Gästgivars (1845–1918) minns tiden som roddare och dräng hos rådman Lybeck: turerna till Alörn, skeppsbygget på 1860-talet, en brudsalut med skeppskanon och romlossning i Gamla hamn.",
+  "title": "En enkel allmogemans liv – Abraham Andersson Gästgivars",
+  "summary": "Drängen Abraham Gästgivars rodde Topelius till Alörn, såg barkskeppet Usko löpa av stapeln och sköt brudsalut med en smusslad skeppskanon. Han tjänade hos rådman Lybeck i Nykarleby på 1860-talet. Berättelsen handlar också om romlaster som lossades nattetid i Gamla hamn.",
   "topics": [
     "minnen",
-    "skärgård",
+    "drängliv",
     "sjöfart",
     "skeppsbygge",
-    "1860-talet",
-    "pojkstreck"
+    "bröllopsseder",
+    "alkohol"
   ],
   "people": [
     {
       "name": "Abraham Andersson Gästgivars",
       "alternateNames": [
-        "Gästgivars",
-        "Abraham"
+        "Gästgivars"
       ],
       "birthYear": 1845,
       "deathYear": 1918,
       "roles": [
         "dräng",
         "timmerman",
-        "kyrkväktare",
-        "roddare"
+        "kyrkväktare"
       ]
     },
     {
       "name": "Janne Lybeck",
       "alternateNames": [
-        "rådman Lybeck"
+        "Rådman Lybeck"
       ],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Gästgivars husbonde, sträng men gudfruktig; bad tjänarna om förlåtelse före varje resa."
     },
     {
       "name": "Johan Lybeck",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Rådmannens son, som pratade kamratligt med drängarna."
     },
     {
-      "name": "Zachris Topelius",
+      "name": "Zacharias Topelius",
       "alternateNames": [
         "Z. Topelius"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Roddes flera gånger av Gästgivars."
     },
     {
       "name": "Bäckis-Pitter",
       "alternateNames": [],
+      "roles": [],
+      "description": "Gifte sig vintern 1867 med Forsback-Jakopas dotter."
+    },
+    {
+      "name": "Forsback-Jakopas",
+      "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Lars Pensar",
+      "name": "Johan Jakob Nyman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Berättelsen kommer ur hans skrivbordslåda."
     }
   ],
   "places": [
@@ -63,7 +71,15 @@
       "name": "Alörn",
       "kind": "island",
       "alternateNames": [],
-      "description": "Ö med sommarvillor, skeppsvarv och en redd där skepp lastade tjära och virke.",
+      "description": "Här låg rådman Lybecks sommarvilla, en redd och ett skeppsvarv.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        },
+        {
+          "use": "hamn"
+        }
+      ],
       "geo": {
         "lat": 63.5748625,
         "lng": 22.4329816,
@@ -82,14 +98,10 @@
       "description": "Brygga på Alörn."
     },
     {
-      "name": "Alörns redd",
-      "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
       "name": "Forsbacka",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Brudens hem, där drängarna sköt brudsalut 1867.",
       "geo": {
         "lat": 63.51043758248433,
         "lng": 22.530463770389918,
@@ -101,9 +113,9 @@
     },
     {
       "name": "Rajåkern",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Åker vid vägen tillbaka till staden över älven.",
+      "description": "Åker på vägen mellan Forsbacka och staden.",
       "geo": {
         "lat": 63.51610819236524,
         "lng": 22.535090149581507,
@@ -115,9 +127,9 @@
     },
     {
       "name": "Gamla hamn",
-      "kind": "district",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Här tappades rom ur ett skjul under en lossning.",
+      "description": "Här lossades romlaster.",
       "uses": [
         {
           "use": "hamn"
@@ -135,28 +147,44 @@
   ],
   "events": [
     {
-      "title": "Barkskeppet Usko byggs",
+      "title": "Barkskeppet Usko byggs på Alörn",
       "date": {
         "year": 1866,
         "circa": false
       },
-      "description": "Sommaren 1866 timrades barkskeppet Usko på Alörn, och följande sommar gick det av stapeln under stora festligheter.",
+      "description": "Sommaren 1866 timrades barkskeppet Usko på Alörn; följande sommar sjösattes det under fest och slagsmål.",
+      "people": [
+        "Abraham Andersson Gästgivars"
+      ],
+      "places": [
+        "Alörn"
+      ]
+    },
+    {
+      "title": "Usko löper av stapeln",
+      "date": {
+        "year": 1867,
+        "circa": false,
+        "text": "den följande sommaren"
+      },
+      "description": "Sommaren 1867 gick barkskeppet Usko av stapeln på Alörn inför en stor folkmassa.",
       "people": [],
       "places": [
         "Alörn"
       ]
     },
     {
-      "title": "Brudsalut med skeppskanon",
+      "title": "Brudsaluten på Forsbacka",
       "date": {
         "year": 1867,
         "circa": false,
         "text": "Vintern 1867"
       },
-      "description": "Vintern 1867 smugglade rådman Lybecks drängar ut en skeppskanon och saluterade Bäckis-Pitters brud vid Forsbacka så att ett fönster trycktes in.",
+      "description": "Vintern 1867 släpade Lybecks drängar en skeppskanon till Forsbacka och sköt salut för Bäckis-Pitters lysning så att ett farstufönster trycktes in.",
       "people": [
         "Abraham Andersson Gästgivars",
-        "Bäckis-Pitter"
+        "Bäckis-Pitter",
+        "Forsback-Jakopas"
       ],
       "places": [
         "Forsbacka",
@@ -166,10 +194,11 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Drängarna smugglar ned rådman Lybecks skeppskanon från vinden, laddar den utanför en sovande brudgård och smäller in ett fönster, skjuter en gång till mitt på en åker och ställer sedan tillbaka kanonen som om inget hänt.",
-    "reason": "Ett komiskt nattligt pojkstreck med tydlig spänning och poäng.",
+    "pitch": "Drängarna smyger ut husbondens skeppskanon från vinden, släpar den genom vinternatten till Forsbacka och skjuter så att fönstret flyger in. Sedan måste den tillbaka på sin bjälke innan rådmannen märker något.",
+    "reason": "Ett busstreck med smygande, smäll och risk att bli avslöjad.",
     "characters": [
       "Abraham Andersson Gästgivars",
+      "Janne Lybeck",
       "Bäckis-Pitter"
     ],
     "places": [
@@ -180,23 +209,34 @@
   "pageType": "story",
   "relations": [
     {
+      "person": "Janne Lybeck",
+      "place": "Alörn",
+      "relation": "lived"
+    },
+    {
       "person": "Abraham Andersson Gästgivars",
       "place": "Alörn",
       "relation": "worked",
       "startYear": 1866
+    },
+    {
+      "person": "Forsback-Jakopas",
+      "place": "Forsbacka",
+      "relation": "lived"
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Lybeckska bryggan"
+        "Lybeckska bryggan",
+        "Alörn"
       ],
       "year": 2005
     }
   ],
   "contentHash": "a261edc223c4f822bb0e371ab187f4053c112b265df32088e53c58d3a42afa88",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T03:25:06.560Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:29:22.137Z"
 }

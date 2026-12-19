@@ -1,112 +1,107 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/bomans_pp.html",
-  "title": "Bomans på Tornskär",
-  "summary": "Pia Prost porträtterar fiskarsläkten Boman, vars namn sedan tidigt 1800-tal hör ihop med ön Tornskär utanför Nykarleby. Rolf Boman berättar om fiske, spritsmugglande släktingar, farfaderns Amerikaår och ett liv ensam på havet.",
+  "title": "Bomans på Tornskär av Pia Prost",
+  "summary": "När Rolf Boman slutade fiska 2010 tog en omkring 200-årig era slut på Tornskär. Släkten for ut från Tullstranden för att fånga strömming, sik och lax. Här berättas om farfadern som lämnade två tunnor fisk åt familjen när han for till Amerika, och om fadern Erik som smugglade sprit.",
   "topics": [
     "fiske",
     "skärgård",
-    "släkten Boman",
     "smuggling",
-    "Tornskär"
+    "släkten boman",
+    "emigration"
   ],
   "people": [
     {
       "name": "Rolf Boman",
-      "alternateNames": [],
+      "alternateNames": [
+        "Bomans Rolf"
+      ],
       "birthYear": 1944,
       "roles": [
         "fiskare"
       ]
     },
     {
-      "name": "Erik Boman",
+      "name": "Erik Johannes Boman",
       "alternateNames": [
-        "Erik Johannes Boman",
+        "Erik Boman",
         "Bomans Erik"
       ],
       "birthYear": 1914,
       "roles": [
         "fiskare",
         "smugglare"
-      ]
+      ],
+      "description": "Rolf Bomans far."
     },
     {
       "name": "Ester Boman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Gift med Erik Boman."
     },
     {
       "name": "Johan Boman",
-      "alternateNames": [
-        "Johan"
-      ],
-      "roles": [
-        "snickare",
-        "mästerskytt"
-      ]
-    },
-    {
-      "name": "Gustav Boman",
-      "alternateNames": [
-        "Gustav"
-      ],
-      "roles": []
-    },
-    {
-      "name": "Bror Boman",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "fiskare",
+        "snickare"
+      ],
+      "description": "Rolfs farfar, fosterbarn som var i Amerika 1903–1912."
     },
     {
       "name": "Matts Boman",
       "alternateNames": [],
       "roles": [
         "fiskare"
-      ]
+      ],
+      "description": "Bjöd högst på stadens fiskevatten 1859."
     },
     {
       "name": "Emil Boman",
       "alternateNames": [
         "Emil"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Barnbarn till Matts Boman."
+    },
+    {
+      "name": "Gustav Boman",
+      "alternateNames": [
+        "Gustav"
+      ],
+      "roles": [
+        "smugglare"
+      ],
+      "description": "Eriks bror, reste till Australien."
+    },
+    {
+      "name": "Bror Boman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Rolfs yngre bror, bor en stor del av året på Tornskär."
     },
     {
       "name": "Watthana Ruangrung-Boman",
       "alternateNames": [
         "Mora"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Gift med Rolf Boman sedan 2003."
     },
     {
       "name": "Ronny Kengo",
       "alternateNames": [],
       "roles": [
         "fiskare"
-      ]
+      ],
+      "description": "Fortsätter fisket utanför Tornskär."
     },
     {
       "name": "Pia Prost",
-      "alternateNames": [
-        "Pia Nyman"
-      ],
+      "alternateNames": [],
       "roles": [
         "redaktör",
         "författare"
-      ]
-    },
-    {
-      "name": "Andreas Forsberg",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
       ]
     }
   ],
@@ -119,15 +114,19 @@
         "Kasgrund",
         "Karsgrund"
       ],
+      "description": "Ö i havsbandet som tidigare var två holmar.",
       "uses": [
         {
-          "use": "fiskeläge"
+          "use": "fiskeplats"
         },
         {
           "use": "lotsplats"
+        },
+        {
+          "use": "vårdkase"
         }
       ],
-      "nameOrigin": "De gamla namnen Torngrund och Kasgrund kommer av kasen, senare kumlet, som visade var farleden in till staden började.",
+      "nameOrigin": "De äldre namnen Torngrund och Kasgrund kommer av kasen som på 1600-talet visade var farleden till staden började.",
       "geo": {
         "lat": 63.59797996305235,
         "lng": 22.334004107983414,
@@ -141,16 +140,25 @@
       "name": "Bomans hus på Frillan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Gult hus med brutet tak nära Kuddnäs.",
+      "address": "Frillan",
+      "description": "Gult hus med brutet tak nära Kuddnäs, hem för flera generationer Boman.",
       "uses": [
         {
           "use": "bostad"
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.52744458331194,
+        "lng": 22.535213407320192,
+        "match": "address",
+        "gazetteerName": "frillan",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     },
     {
       "name": "Frillan",
-      "kind": "other",
+      "kind": "district",
       "alternateNames": [],
       "geo": {
         "lat": 63.52744458331194,
@@ -163,9 +171,11 @@
     },
     {
       "name": "Tullstranden",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Forna båtplatsen inne i staden.",
+      "kind": "landmark",
+      "alternateNames": [
+        "Tullstrand"
+      ],
+      "description": "Härifrån startade släkten Boman sina båtfärder.",
       "geo": {
         "lat": 63.5278562,
         "lng": 22.5319114,
@@ -195,13 +205,9 @@
     },
     {
       "name": "Hällgrund",
-      "kind": "landmark",
+      "kind": "island",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "fyr"
-        }
-      ],
+      "description": "Fyr.",
       "geo": {
         "lat": 63.641935178752654,
         "lng": 22.417153909643126,
@@ -213,34 +219,47 @@
     },
     {
       "name": "Gåshällan",
-      "kind": "other",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Vid åmynningen."
+      "description": "Plats i åmynningen där Matts Boman hade lakryssjor."
     },
     {
       "name": "Stubben",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Hit for man från Tornskär för att fiska strömming efter midsommar."
     },
     {
       "name": "Helsingkallan",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Granskärssundet",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Här låg fiskare för ankar med sina öppna båtar."
+    },
+    {
+      "name": "Kovjoki station",
+      "kind": "building",
+      "alternateNames": [
+        "tågstationen i Kovjoki"
+      ],
       "uses": [
         {
-          "use": "flygbas"
+          "use": "järnvägsstation"
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5240598,
+        "lng": 22.6970429,
+        "match": "name",
+        "gazetteerName": "kovjoki station",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Grisselören",
       "kind": "island",
       "alternateNames": [],
+      "description": "Här landade Rolf Boman fisk och hämtade is.",
       "geo": {
         "lat": 63.61204689999999,
         "lng": 22.4921221,
@@ -249,71 +268,48 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kuddnäs",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Matts Boman arrenderar fiskevatten",
+      "title": "Matts Boman får fiskevattnen",
       "date": {
         "year": 1859,
-        "circa": false
+        "circa": false,
+        "text": "År 1859"
       },
-      "description": "År 1859 gav fiskaren Matts Boman högsta budet på arrendet av Nykarleby stads fiskevatten.",
+      "description": "Fiskaren Matts Boman gav högsta budet på arrendet av Nykarleby stads fiskevatten.",
       "people": [
         "Matts Boman"
       ],
       "places": []
     },
     {
-      "title": "Johan Boman reser till Amerika",
+      "title": "Johan Boman i Amerika",
       "date": {
         "year": 1903,
         "endYear": 1912,
-        "circa": false
+        "circa": false,
+        "text": "mellan åren 1903 och 1912"
       },
-      "description": "Johan Boman från Nykarleby var i Amerika 1903–1912 och byggde sedan ut huset på Frillan för pengarna.",
+      "description": "Johan Boman arbetade i Amerika medan familjen i Nykarleby levde på två stora tunnor saltad fisk.",
       "people": [
         "Johan Boman"
       ],
       "places": [
-        "Bomans hus på Frillan"
+        "Kovjoki station"
       ]
     },
     {
-      "title": "Tornskär avskiljs till Bomans",
+      "title": "Tornskär avskiljs åt Bomans",
       "date": {
         "year": 1956,
-        "circa": false
+        "circa": false,
+        "text": "år 1956"
       },
-      "description": "År 1956 avskildes Tornskär genom jordanskaffningslagen åt fiskaren Erik Boman och hans hustru Ester.",
+      "description": "Tornskär avskildes enligt jordanskaffningslagen åt fiskaren Erik Boman och hans hustru Ester.",
       "people": [
-        "Erik Boman",
+        "Erik Johannes Boman",
         "Ester Boman"
       ],
       "places": [
@@ -324,9 +320,10 @@
       "title": "Rolf Boman slutar fiska",
       "date": {
         "year": 2010,
-        "circa": false
+        "circa": false,
+        "text": "år 2010"
       },
-      "description": "År 2010 slutade Rolf Boman fiska, och släktens långa yrkesfiske från Tornskär tog slut.",
+      "description": "Rolf Boman slutade fiska, och därmed tog släktens långa fiskeverksamhet på Tornskär slut.",
       "people": [
         "Rolf Boman"
       ],
@@ -337,20 +334,28 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Fiskaren Erik smugglar sprit, lockar sjöbevakningen på grund och tar sedan betalt för att dra loss deras båt, ända tills bevakningen skaffar flygplan. I en rasande höststorm kommer han lugnt in i hamn och säger att han bara drog ner till halv maskin.",
-    "reason": "Slagfärdiga anekdoter, havsstormar och katt-och-råtta-lek med myndigheterna ger starka scener.",
+    "pitch": "Johan bygger två väldiga tunnor, fyller dem med saltad fisk och reser till Amerika. Hemma äter familjen braxen ena dagen och strömming den andra tills tunnorna är tomma. Sonen Erik blir smugglare, jagas av flygplan och kör hem genom stormen på halv maskin.",
+    "reason": "Tre generationer med torr humor, faror till havs och starka bilder.",
     "characters": [
-      "Erik Boman",
+      "Johan Boman",
+      "Erik Johannes Boman",
       "Rolf Boman"
     ],
     "places": [
-      "Tornskär"
+      "Tornskär",
+      "Bomans hus på Frillan"
     ]
   },
   "pageType": "story",
   "relations": [
     {
-      "person": "Erik Boman",
+      "person": "Rolf Boman",
+      "place": "Tornskär",
+      "relation": "worked",
+      "endYear": 2010
+    },
+    {
+      "person": "Erik Johannes Boman",
       "place": "Tornskär",
       "relation": "owned",
       "startYear": 1956
@@ -363,13 +368,7 @@
     },
     {
       "person": "Rolf Boman",
-      "place": "Tornskär",
-      "relation": "worked",
-      "endYear": 2010
-    },
-    {
-      "person": "Bror Boman",
-      "place": "Tornskär",
+      "place": "Bomans hus på Frillan",
       "relation": "lived"
     },
     {
@@ -378,8 +377,8 @@
       "relation": "lived"
     },
     {
-      "person": "Rolf Boman",
-      "place": "Bomans hus på Frillan",
+      "person": "Bror Boman",
+      "place": "Tornskär",
       "relation": "lived"
     }
   ],
@@ -417,6 +416,6 @@
   ],
   "contentHash": "cf5537928d242f3e4c564956d76b3ea3ea5649a06b2a647afe1a0a2c632feb98",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

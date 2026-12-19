@@ -1,28 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/ai_rumba25.htm",
   "title": "AI-koloreringsrumbor med Gemini",
-  "summary": "Gamla svartvita Nykarlebyfoton färgläggs med AI-verktyget Gemini, med både lyckade och tokiga resultat. Bilderna visar bland annat en hingst vid stamboksintagning, Bergfeldts personal och gård samt ett läktarbygge.",
+  "summary": "Vad händer när en AI ska färglägga gamla Nykarlebyfoton? Hästar hamnar fel, en extra kvinna dyker upp i personalen och en hel bild byts ut. Webbplatsens redaktör återger sina dialoger om bland annat Bergfeldts gård, butikens 25-årsjubileum och läktarbygget vid idrottsplanen.",
   "topics": [
-    "foto",
-    "färgläggning",
-    "AI",
-    "bilder"
+    "ai",
+    "fotografi",
+    "bildkolorering"
   ],
   "people": [
     {
       "name": "Gunnar Östman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Upphovsman till texten Stamboksintagning av häst, varifrån ett av fotona kommer."
     },
     {
       "name": "Elvi Bergfeldt",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev Att stå på egna ben, varifrån två av fotona kommer."
     },
     {
       "name": "Kjell Svarvar",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "trävaruhandlare"
+      ],
+      "description": "Lämnade efter 45 år över Svarvars Trävaruhandel till nästa generation."
     }
   ],
   "places": [
@@ -30,40 +36,20 @@
       "name": "Bergfeldts gård",
       "kind": "building",
       "alternateNames": [],
-      "description": "Hus med träpanel och röd neonskylt med texten Bergfeldt."
-    },
-    {
-      "name": "Svarvars Trävaruhandel",
-      "kind": "building",
-      "alternateNames": [],
+      "description": "Hus med liggande, mycket ljusgrå träpanel och en röd neonskylt med namnet Bergfeldt ovanför entrén.",
       "uses": [
         {
-          "use": "trävaruhandel"
+          "use": "butik"
         }
       ]
     },
     {
       "name": "Nya idrottsplanen",
       "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "idrottsplan"
-        }
-      ]
-    },
-    {
-      "name": "Majniemi",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5733301,
-        "lng": 22.4538428,
-        "match": "name",
-        "gazetteerName": "majniemi",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "alternateNames": [
+        "idrottsplanen"
+      ],
+      "description": "Här byggdes en läktare av impregnerat virke."
     }
   ],
   "events": [],
@@ -73,6 +59,24 @@
   "images": [
     {
       "image": 11,
+      "places": [
+        "Bergfeldts gård"
+      ]
+    },
+    {
+      "image": 12,
+      "places": [
+        "Bergfeldts gård"
+      ]
+    },
+    {
+      "image": 13,
+      "places": [
+        "Bergfeldts gård"
+      ]
+    },
+    {
+      "image": 14,
       "places": [
         "Bergfeldts gård"
       ]
@@ -88,10 +92,22 @@
       "places": [
         "Nya idrottsplanen"
       ]
+    },
+    {
+      "image": 17,
+      "places": [
+        "Nya idrottsplanen"
+      ]
+    },
+    {
+      "image": 18,
+      "places": [
+        "Nya idrottsplanen"
+      ]
     }
   ],
   "contentHash": "7aac23386b4402c741bd2d17b137630e078768726a0d34bfd7b5d33ccc3a8baf",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

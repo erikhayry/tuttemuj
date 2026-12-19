@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/finanser.html",
   "title": "Finanserna",
-  "summary": "Nykarlebys ekonomi före branden vilade på osäkra inkomster och en rad skilda kassor, och underskotten täcktes genom uttaxering. Erik Birck förklarar kassorna, sjömanshuset, donationsjorden och stadskällarens förmåner, med ett talesätt om att allt slutar i någons konkurs.",
+  "summary": "Nykarlebys pengar låg i många kassor som sköttes var för sig. Folk skämtade om att alltihop en dag skulle hamna i någons konkurs. Inkomsterna kom från betesavgifter, åkerskatt, böter och sjöfart. Staden ägde fem avhysta hemman men fick ofta ta ut extra skatt.",
   "topics": [
-    "stadens ekonomi",
-    "kassor",
+    "ekonomi",
+    "stadskassa",
+    "skatt",
     "sjömanshus",
-    "donationsjord",
-    "skatter"
+    "donationsjord"
   ],
   "people": [
     {
@@ -15,14 +15,16 @@
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Skötte sjömanshuskassan från 1826."
     },
     {
       "name": "Ad. Hammarin",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Skötte sjömanshuskassan 1842."
     },
     {
       "name": "Johan Juthe",
@@ -30,7 +32,8 @@
       "roles": [
         "rådman",
         "handelsman"
-      ]
+      ],
+      "description": "Förestod sjömanshuset 1814."
     },
     {
       "name": "Jakob Johan Kerrman",
@@ -39,37 +42,55 @@
       ],
       "roles": [
         "rådman",
-        "skeppare",
-        "waterschout"
-      ]
+        "skeppare"
+      ],
+      "description": "Waterschout vid sjömanshuset 1844."
     },
     {
       "name": "Johan Ölund",
       "alternateNames": [],
       "roles": [
-        "handlande",
-        "direktor"
-      ]
+        "handlande"
+      ],
+      "description": "Direktor vid sjömanshuset 1844."
     },
     {
       "name": "C. J. Berger",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Valdes till sjömanshuset 1847."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "district",
+      "name": "Sjömanshuset",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Inrättning med egen kassa för sjömän.",
+      "uses": [
+        {
+          "use": "sjömanshus"
+        }
+      ]
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fick sex tunnland jord av staden 1873.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.5263663,
+        "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     }
@@ -81,41 +102,52 @@
         "year": 1814,
         "circa": false
       },
-      "description": "Nykarlebys sjömanshuskassa bildades, och sjömanshuset förestods av råd- och handelsmannen Johan Juthe.",
+      "description": "Nykarleby fick en kassa för sjömän, förestådd av Johan Juthe.",
       "people": [
         "Johan Juthe"
       ],
       "places": [
-        "Nykarleby"
+        "Sjömanshuset"
       ]
     },
     {
-      "title": "Sjömanshus inrättas på nytt",
+      "title": "Sjömanshuset får ny ledning",
       "date": {
         "year": 1844,
         "month": 2,
         "day": 12,
-        "circa": false
+        "circa": false,
+        "text": "Den 12 febr. s.å."
       },
-      "description": "En sjömanshusdirektion bildades i Nykarleby efter att länsstyrelsen kungjort att ett sjömanshus skulle inrättas.",
+      "description": "En direktion för sjömanshuset bildades i Nykarleby efter order från kejsaren.",
       "people": [
         "Johan Ölund",
         "Jakob Johan Kerrman"
       ],
       "places": [
-        "Nykarleby"
+        "Sjömanshuset"
       ]
     },
     {
-      "title": "Mark till seminariet",
+      "title": "Ägobyte med prästgården",
+      "date": {
+        "year": 1859,
+        "circa": false
+      },
+      "description": "Nykarlebys donationsjord minskade när staden bytte jord med kyrkoherdebolet.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Jord till seminariet",
       "date": {
         "year": 1873,
         "circa": false
       },
-      "description": "Nykarleby avstod 6 tunnland jord till det nygrundade seminariet.",
+      "description": "Nykarleby stad gav sex tunnland jord till det nygrundade seminariet.",
       "people": [],
       "places": [
-        "Nykarleby"
+        "Seminariet"
       ]
     }
   ],
@@ -125,6 +157,6 @@
   "images": [],
   "contentHash": "4e221600507f10728a2c362ad302e37c7bb0b40fab6a3efe6b24a0a0cf3185de",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:10:39.311Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:23:56.004Z"
 }

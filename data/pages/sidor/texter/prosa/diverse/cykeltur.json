@@ -1,19 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/cykeltur.html",
-  "title": "Velocipedrutter i Finland 1900",
-  "summary": "Finska Cyklistförbundets ruttbok från 1900 beskriver vägarna till Nykarleby, bland annat via Munsala och Jeppo, med avstånd, vägskick och gästgiverier. Nykarleby framhålls som en vacker stad med välskötta gator.",
+  "title": "Finska Cyclistförbundet, Velociped-ruter i Finland 1900",
+  "summary": "För cyklister år 1900 var Nykarleby en vacker stad med välskötta gator och utmärkta vägar i nästan alla riktningar. Finska Cyclistförbundets ruttbok beskriver färderna från Vasa, Seinäjoki och Jyväskylä, med avstånd, väglag och omdömen om gästgiverierna. Till stadens hamn var det fem kilometer.",
   "topics": [
     "cykling",
     "vägar",
-    "gästgiveri",
-    "resehandbok",
-    "1900-talet"
+    "turism",
+    "gästgiverier"
   ],
   "people": [
     {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Tillhandahöll texten."
     }
   ],
   "places": [
@@ -21,6 +28,7 @@
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius födelseort utanför staden.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -31,24 +39,10 @@
       }
     },
     {
-      "name": "Jakobstadsvägen",
-      "kind": "street",
-      "alternateNames": [
-        "Jakobstads vägen"
-      ],
-      "geo": {
-        "lat": 63.5661983,
-        "lng": 22.5711643,
-        "match": "name",
-        "gazetteerName": "jakobstadsvägen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Nykarleby hamn",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Fem kilometer från staden längs en god och vacker väg.",
       "uses": [
         {
           "use": "hamn"
@@ -56,54 +50,43 @@
       ]
     },
     {
-      "name": "Lappo älv",
-      "kind": "waterbody",
+      "name": "Munsala gästgiveri",
+      "kind": "building",
       "alternateNames": [
-        "Lappo älf"
+        "Gästgifvars i Munsala"
       ],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ]
     },
     {
-      "name": "Jeppo",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4079847,
-        "lng": 22.6471336,
-        "match": "name",
-        "gazetteerName": "jeppo",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
+      "name": "Jeppo gästgiveri",
+      "kind": "building",
+      "alternateNames": [
+        "Silfvast gästgiveri"
+      ],
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "article",
-  "relations": [],
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born"
+    }
+  ],
   "images": [],
   "contentHash": "615ca37acc8de3691d29a99638a50fc55ba502be2cbc08309dd5391d98472444",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-28T19:41:05.695Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T20:21:41.502Z"
 }

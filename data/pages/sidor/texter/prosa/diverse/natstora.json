@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/natstora.htm",
-  "title": "Nejonögonfisket i Nykarleby, av Nils Storå",
-  "summary": "Folklivsforskaren Nils Storå beskriver nättingfisket i Nykarleby älvs forsar: mjärdar, träbockar, tillredning och försäljning. Fisket minskade kraftigt när kraftverket byggdes på 1920-talet.",
+  "title": "Nejonögonfisket i Nykarleby",
+  "summary": "Ragnörsforsen kallades Guldgruvan, för en höstnatt kunde tio kassar ge 700–800 nättingar. Folklivsforskaren Nils Storå följde fisket 1966–1970 hos Hannes och Rosa Nylund. Han fick se hur kassarna bands av videspröt och hur fångsten halstrades, strax innan fisket tog slut.",
   "topics": [
     "nejonögon",
     "fiske",
-    "forsar",
-    "folkliv",
-    "kraftverk"
+    "hantverk",
+    "älven",
+    "folkliv"
   ],
   "people": [
     {
@@ -16,7 +16,8 @@
       "roles": [
         "folklivsforskare",
         "författare"
-      ]
+      ],
+      "description": "Dokumenterade nättingfisket 1966–1970."
     },
     {
       "name": "Hannes Nylund",
@@ -24,65 +25,73 @@
       "birthYear": 1895,
       "roles": [
         "tryckerifaktor",
-        "nättingfiskare"
-      ]
+        "fiskare"
+      ],
+      "description": "Gjorde sin första nättingkass 1913 och fiskade i Ragnörsforsen."
     },
     {
       "name": "Rosa Nylund",
-      "alternateNames": [],
+      "alternateNames": [
+        "Rosa Mårtens"
+      ],
       "birthYear": 1895,
-      "roles": []
+      "roles": [],
+      "description": "Expert på att bereda nättingar, från Högbacka hemman."
     },
     {
       "name": "Hugo Solvin",
       "alternateNames": [],
       "roles": [
-        "nättingfiskare"
-      ]
+        "fiskare"
+      ],
+      "description": "En av de två sista som fiskade på 1970-talet."
+    },
+    {
+      "name": "Klara Mårtens Ekblad",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mindes att nättingar gick till president Kekkonen."
+    },
+    {
+      "name": "Gunilla Vesterlund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Dotterdotter som bekräftade minnet om presidenten."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby älv",
+      "name": "Ragnörsforsen",
       "kind": "waterbody",
       "alternateNames": [
-        "Lappo å"
-      ],
-      "uses": [
-        {
-          "use": "nejonögonfiske"
-        }
-      ],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Ragnör fors",
-      "kind": "waterbody",
-      "alternateNames": [
+        "Ragnör fors",
         "Ragnörforsen",
         "Guldgruvan"
       ],
+      "description": "Fors på 200 meter där det fiskades nättingar.",
       "uses": [
         {
-          "use": "nejonögonfiske"
+          "use": "fiskeplats"
         }
-      ]
+      ],
+      "nameOrigin": "Forsen kallades Guldgruvan för att den gav snabba inkomster.",
+      "geo": {
+        "lat": 63.5358546,
+        "lng": 22.5325748,
+        "match": "name",
+        "gazetteerName": "ragnörsforsen",
+        "gazetteerKind": "waterbody",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Stadsforsen",
       "kind": "waterbody",
       "alternateNames": [],
-      "address": "vid kyrkan",
+      "description": "Fors vid kyrkan som försvann när dammen blev klar 1927.",
       "uses": [
         {
-          "use": "nejonögonfiske",
+          "use": "fiskeplats",
           "endYear": 1927
         }
       ],
@@ -96,16 +105,55 @@
       }
     },
     {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Lappo å"
+      ],
+      "description": "Nejonögon fiskades här redan på 1500-talet.",
+      "uses": [
+        {
+          "use": "fiskeplats"
+        }
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kraftverk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggdes 1926 och minskade fisket kraftigt.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ]
+    },
+    {
       "name": "Högbackstranden",
       "kind": "other",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här torkades kassarna.",
+      "uses": [
+        {
+          "use": "torkplats"
+        }
+      ]
     },
     {
       "name": "Högbacka",
       "kind": "farm",
       "alternateNames": [
-        "Mårtens"
+        "Mårtens hemman"
       ],
+      "description": "Rosa Nylunds hemgård, med fiskerätt i forsen.",
       "geo": {
         "lat": 63.5329078,
         "lng": 22.5301899,
@@ -114,38 +162,65 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stadsforsen låg vid kyrkan.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Dammen står färdig",
+      "title": "Kraftverket byggs",
       "date": {
-        "year": 1927,
-        "circa": false
+        "year": 1926,
+        "circa": false,
+        "text": "1926"
       },
-      "description": "När dammen i Nykarleby älv stod färdig 1927 försvann Stadsforsen vid kyrkan som fiskeplats för nejonögon.",
+      "description": "Kraftverket i Nykarleby byggdes och nejonögonfisket minskade kraftigt.",
       "people": [],
       "places": [
-        "Stadsforsen",
-        "Nykarleby älv"
+        "Nykarleby kraftverk"
       ]
     },
     {
-      "title": "Storå dokumenterar nättingfisket",
+      "title": "Stadsforsen försvinner",
+      "date": {
+        "year": 1927,
+        "circa": false,
+        "text": "1927"
+      },
+      "description": "Stadsforsen vid kyrkan i Nykarleby försvann när dammen blev klar.",
+      "people": [],
+      "places": [
+        "Stadsforsen"
+      ]
+    },
+    {
+      "title": "Forskaren följer fisket",
       "date": {
         "year": 1966,
         "endYear": 1970,
         "circa": false,
-        "text": "åren 1966–1970"
+        "text": "åren 1966—1970"
       },
-      "description": "Åren 1966–1970 studerade folklivsforskaren Nils Storå nättingfisket i Ragnörforsen med Hannes och Rosa Nylund som sagesmän.",
+      "description": "Nils Storå dokumenterade hur Hannes och Rosa Nylund fiskade och beredde nättingar vid Ragnörsforsen.",
       "people": [
         "Nils Storå",
         "Hannes Nylund",
         "Rosa Nylund"
       ],
       "places": [
-        "Ragnör fors"
+        "Ragnörsforsen"
       ]
     }
   ],
@@ -154,7 +229,7 @@
   "relations": [
     {
       "person": "Hannes Nylund",
-      "place": "Ragnör fors",
+      "place": "Ragnörsforsen",
       "relation": "worked"
     }
   ],
@@ -162,7 +237,7 @@
     {
       "image": 1,
       "places": [
-        "Ragnör fors"
+        "Ragnörsforsen"
       ],
       "year": 1966
     },
@@ -175,6 +250,6 @@
   ],
   "contentHash": "7f31444866f0862d487cf577e55c23a50097beb56fa812164d0d735be3130603",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T12:23:54.268Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T21:02:27.379Z"
 }

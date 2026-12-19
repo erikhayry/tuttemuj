@@ -1,75 +1,67 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/folkmfor.htm",
   "title": "Folkmängdsförändringarna 1865–70",
-  "summary": "Under nödåren dog ingen i Nykarleby stad av svält, men på landsbygden runtom skördade hunger och tyfus hundratals liv 1868. Erik Birck redovisar siffrorna, fattigvårdens soppkokning och minnet av rimsmidaren Pelkus-Ant, som själv gick under.",
+  "summary": "Hungeråret 1868 dog 1 199 människor i Nykarleby pastorat, de flesta i tyfus och svält på landet. I själva staden svalt ingen ihjäl. Ett av offren var rimsmidaren Pelkus-Ant från Forsby, som skämtade på rim även om sin egen hunger.",
   "topics": [
     "nödåren",
-    "hungersnöd",
+    "svält",
     "tyfus",
     "befolkning",
-    "fattigvård"
+    "rim"
   ],
   "people": [
     {
       "name": "Pelkus-Ant",
-      "alternateNames": [
-        "Pelkus"
-      ],
+      "alternateNames": [],
       "deathYear": 1868,
       "roles": [
         "rimsmidare"
-      ]
+      ],
+      "description": "Känt original från Forsby, dog i hungertyfus."
     },
     {
       "name": "Matts Boman",
       "alternateNames": [],
       "roles": [
         "fiskare"
-      ]
+      ],
+      "description": "Fick besök av Pelkus-Ant på Källbacken."
     },
     {
       "name": "Aug. Heikel",
       "alternateNames": [],
       "roles": [
         "pastor"
-      ]
+      ],
+      "description": "Höll förhör om en brand på Jeansborg, bodde på Forsbacka."
+    },
+    {
+      "name": "Lena Höglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kokade soppa och bakade bröd åt de fattiga."
     },
     {
       "name": "Berger",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Sålde mjöl till soppköket."
     },
     {
       "name": "G. M. Hedström",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Lena Höglund",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Sålde mjöl och råg till fattigvården."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
+      "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
-        "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Källbacken",
-      "kind": "landmark",
-      "alternateNames": [],
+      "description": "Här bodde fiskaren Matts Boman.",
       "geo": {
         "lat": 63.52508289999999,
         "lng": 22.5386329,
@@ -81,11 +73,12 @@
     },
     {
       "name": "Jeansborg",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Kyrkoherdeboställe där en ria brann.",
       "uses": [
         {
-          "use": "kyrkoherdeboställe"
+          "use": "prästgård"
         }
       ],
       "geo": {
@@ -99,7 +92,7 @@
     },
     {
       "name": "Forsbacka",
-      "kind": "village",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.51043758248433,
@@ -111,24 +104,10 @@
       }
     },
     {
-      "name": "Forsby",
-      "kind": "village",
-      "alternateNames": [
-        "Fotsby"
-      ],
-      "geo": {
-        "lat": 63.49979843502178,
-        "lng": 22.54475819706958,
-        "match": "name",
-        "gazetteerName": "forsby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kyrkan",
+      "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Rappningen började falla av, vilket Pelkus-Ant rimmade om.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -137,45 +116,74 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Forsby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.49979843502178,
+        "lng": 22.54475819706958,
+        "match": "name",
+        "gazetteerName": "forsby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Hungeråret 1868",
+      "title": "Hungerdöden kulminerar",
       "date": {
         "year": 1868,
         "circa": false
       },
-      "description": "I Nykarleby landsförsamling dog 224 personer av hunger eller följdsjukdomar, medan ingen i stadsförsamlingen svalt ihjäl.",
+      "description": "I Nykarleby pastorat dog 1 199 personer, minst 625 av dem i hungertyfus eller svält.",
       "people": [],
+      "places": []
+    },
+    {
+      "title": "Pelkus-Ant dör",
+      "date": {
+        "year": 1868,
+        "circa": false,
+        "text": "Hungerdöden 1868"
+      },
+      "description": "Rimsmidaren Pelkus-Ant från Forsby dog av nöden.",
+      "people": [
+        "Pelkus-Ant"
+      ],
       "places": [
-        "Nykarleby"
+        "Forsby"
       ]
     },
     {
-      "title": "Soppkokning för de fattiga",
+      "title": "Fattigvårdens dyraste år",
       "date": {
         "year": 1868,
         "circa": false
       },
-      "description": "Fattigvården i Nykarleby betalade ut sitt största belopp före första världskriget, bland annat för soppkokning och bakning som Lena Höglund skötte.",
+      "description": "Fattigvården i Nykarleby köpte mat till soppkök, där Lena Höglund kokade och bakade.",
       "people": [
-        "Lena Höglund"
+        "Lena Höglund",
+        "Berger",
+        "G. M. Hedström"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Rimsmidaren Pelkus-Ant möter på en stadspromenad prästen, koppkärringen och svarvaren, döper om dem till storljugaren, blodsugaren och träskruvaren och förutspår att det går illa för honom den dagen.",
-    "reason": "En kvicktänkt originalgestalt med färdiga dialektrepliker mot en mörk nödårsbakgrund.",
+    "potential": "high",
+    "pitch": "Rimsmidaren Pelkus-Ant möter prästen, koppkäringen och svarvaren på väg till stan och förutspår på rim att dagen går illa. Han skämtar om branden och om kyrkans fallande puts. Under fattigåren säger han på rim att han svälter, och 1868 tystnar rimmen.",
+    "reason": "En rolig ordkonstnär vars skämt får ett gripande slut.",
     "characters": [
-      "Pelkus-Ant"
+      "Pelkus-Ant",
+      "Matts Boman",
+      "Aug. Heikel"
     ],
     "places": [
-      "Nykarleby"
+      "Källbacken",
+      "Nykarleby kyrka"
     ]
   },
   "pageType": "article",
@@ -184,11 +192,21 @@
       "person": "Matts Boman",
       "place": "Källbacken",
       "relation": "lived"
+    },
+    {
+      "person": "Pelkus-Ant",
+      "place": "Forsby",
+      "relation": "lived"
+    },
+    {
+      "person": "Aug. Heikel",
+      "place": "Forsbacka",
+      "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "3228e151c3ef9ca8b143d1a0ca07fa7ae621defd7d11ec2bb84436e5a6c9f924",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-26T03:10:39.311Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T18:23:56.004Z"
 }
