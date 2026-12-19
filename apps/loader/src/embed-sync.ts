@@ -1,4 +1,4 @@
-import { createClient } from "@supabase/supabase-js";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { embed } from "@tuttemuj/embeddings";
 import { EMBEDDING_MODEL } from "@tuttemuj/schema";
 import type { EmbedItem } from "./embed-items.ts";
@@ -31,10 +31,9 @@ type EmbeddingRow = {
   model: string;
   embedding: string;
 };
-type Db = ReturnType<typeof createClient>;
 
 /** Write rows; on a statement timeout, split the write in half and try again, down to one row. */
-async function writeRows(db: Db, rows: EmbeddingRow[]): Promise<void> {
+async function writeRows(db: SupabaseClient, rows: EmbeddingRow[]): Promise<void> {
   const { error } = await db.from("embeddings").upsert(rows, { onConflict: "kind,ref" });
   if (!error) return;
   if (rows.length > 1 && error.message.includes("statement timeout")) {
