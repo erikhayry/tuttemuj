@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/vattentorn.html",
   "title": "Nykarlebystjärnor i vattentornet",
-  "summary": "Fyra små Nykarlebystjärnor lyser i vattentornets fönster, en i varje väderstreck. Efter en efterlysning 2011 identifierades tillverkaren som Raoul Envik i Vexala.",
+  "summary": "I vattentornet lyser fyra Nykarlebystjärnor, en i varje väderstreck, gjorda av Raoul Envik i Vexala. Det tog nästan ett år av brev och efterlysningar innan hans systerdotter Marie-Louise Juthbacka och Lars Pensar hade löst gåtan i december 2011. Nerifrån såg de bara ut som röda lampor.",
   "topics": [
-    "vattentornet",
     "nykarlebystjärna",
-    "adventskalender",
-    "raoul envik"
+    "jul",
+    "vattentornet",
+    "hantverk"
   ],
   "people": [
     {
@@ -15,29 +15,46 @@
       "birthYear": 1921,
       "deathYear": 2005,
       "roles": [
-        "stjärntillverkare"
+        "stjärntillverkare",
+        "hemslöjdshandlare"
       ],
-      "description": "Tillverkade stjärnorna; bodde i Vexala."
+      "description": "Född och bosatt i Vexala; gjorde vattentornets stjärnor."
     },
     {
       "name": "Marie-Louise Juthbacka",
       "alternateNames": [],
       "roles": [],
-      "description": "Identifierade sin morbror Raoul Envik som tillverkare."
+      "description": "Systerdotter till Raoul Envik; hjälpte till att hitta tillverkaren."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ],
+      "description": "Fotograferade stjärnorna i vattentornet."
+    },
+    {
+      "name": "Gustav Häger",
+      "alternateNames": [],
       "roles": [],
-      "description": "Hjälpte till att hitta stjärnorna och tog bilder."
+      "description": "Hans 50-årsfilm visar södra stjärnan från en drönare."
     }
   ],
   "places": [
     {
       "name": "Vattentornet",
-      "kind": "building",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Fyra Nykarlebystjärnor lyser i fönstren, en i varje väderstreck.",
+      "description": "Har en stjärna i varje väderstreck och ett café.",
+      "uses": [
+        {
+          "use": "vattentorn"
+        },
+        {
+          "use": "café"
+        }
+      ],
       "geo": {
         "lat": 63.524336,
         "lng": 22.5377093,
@@ -51,7 +68,7 @@
       "name": "Vexala",
       "kind": "village",
       "alternateNames": [],
-      "description": "Där Raoul Envik bodde.",
+      "description": "Raoul Envik och hans fru hade en liten hemslöjdsbutik i sitt hus här.",
       "geo": {
         "lat": 63.4826,
         "lng": 22.3829,
@@ -60,28 +77,146 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Lybecksgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "name",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52508289999999,
+        "lng": 22.5386329,
+        "match": "name",
+        "gazetteerName": "källbacken",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Vattentornsstjärnorna publiceras i adventskalendern",
+      "title": "Raoul Envik dör",
+      "date": {
+        "year": 2005,
+        "month": 12,
+        "day": 12,
+        "circa": false,
+        "text": "den 12.12 2005"
+      },
+      "description": "Raoul Envik från Vexala, som gjorde vattentornets Nykarlebystjärnor, dog den 12 december 2005.",
+      "people": [
+        "Raoul Envik"
+      ],
+      "places": [
+        "Vexala"
+      ]
+    },
+    {
+      "title": "Gåtan med vattentornets stjärnor löses",
       "date": {
         "year": 2011,
         "month": 12,
-        "day": 17,
         "circa": false,
-        "text": "17 december 2011"
+        "text": "15 december 2011"
       },
-      "description": "Vattentornsstjärnorna publiceras som lucka 17 i adventskalendern.",
-      "people": [],
+      "description": "Lars Pensars bilder från vattentornet visade att stjärnorna hade samma färg runt hela udden, och Marie-Louise Juthbacka kände igen sin morbror Raoul Enviks arbete.",
+      "people": [
+        "Lars Pensar",
+        "Marie-Louise Juthbacka",
+        "Raoul Envik"
+      ],
       "places": [
         "Vattentornet"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "På sin sista bädd undrar Raoul Envik om hans stjärnor lyser i vattentornet. Flera år senare letar hans systerdotter efter svaret, men ingen i staden vet vem som gjort stjärnorna. Till slut klättrar Lars Pensar upp i tornet med kamera, och färgerna på uddarna avslöjar att de är morbroderns.",
+    "reason": "En gåta med en sista fråga, ett sökande genom staden och ett rörande svar högt uppe i tornet.",
+    "characters": [
+      "Raoul Envik",
+      "Marie-Louise Juthbacka",
+      "Lars Pensar"
+    ],
+    "places": [
+      "Vattentornet",
+      "Vexala"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Raoul Envik",
+      "place": "Vexala",
+      "relation": "born",
+      "startYear": 1921,
+      "endYear": 1921
+    },
+    {
+      "person": "Raoul Envik",
+      "place": "Vexala",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Vattentornet"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 2,
+      "places": [
+        "Vattentornet"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 3,
+      "places": [
+        "Vattentornet",
+        "Lybecksgatan"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 4,
+      "places": [
+        "Vattentornet"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 5,
+      "places": [
+        "Vattentornet"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Vattentornet"
+      ],
+      "year": 2023
+    }
+  ],
   "contentHash": "aed5996a4f66529c73e7f34459c5af25da7299892295ad7b3e91cefc5ff5497c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

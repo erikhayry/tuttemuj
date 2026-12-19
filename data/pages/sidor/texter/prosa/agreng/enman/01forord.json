@@ -1,44 +1,98 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/agreng/enman/01forord.htm",
-  "title": "Förord m.m. till En man gick genom stormen. Leo Ågrens liv och diktning av Gösta Ågren",
-  "summary": "Förordet och inledande kapitel i Gösta Ågrens bok om Leo Ågren. Förordsskribenten minns Leo som allvarlig skolkamrat i Nykarleby samskola, och texten tar upp författargruppen Liftraser som bildades hösten 1957.",
+  "title": "En man gick genom stormen: förord, Hunger i skördetid och Motsols",
+  "summary": "I backstugan Skogslund i Lippjärv växte Leo Ågren upp, lantarbetarsonen som bestämde sig för att bli författare. Brodern Gösta Ågren berättar om åren som typograflärling, refuserade manuskript och debuten 1954 med Hunger i skördetid, en roman inspirerad av hembyn. Förordet är av Lars Huldén.",
   "topics": [
-    "Leo Ågren",
+    "leo ågren",
+    "författare",
     "litteratur",
-    "Liftraser",
-    "biografi"
+    "fattigdom",
+    "backstugor"
   ],
   "people": [
     {
       "name": "Leo Ågren",
       "alternateNames": [],
+      "birthYear": 1928,
       "roles": [
-        "författare"
-      ]
+        "författare",
+        "typograf"
+      ],
+      "description": "Växte upp i Lippjärv och debuterade 1954 med Hunger i skördetid."
     },
     {
       "name": "Gösta Ågren",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Leos yngsta syskon, som skrev boken."
     },
     {
       "name": "Lars Huldén",
       "alternateNames": [],
+      "roles": [],
+      "description": "Skrev förordet; gick i samskolan samtidigt som Leo Ågren."
+    },
+    {
+      "name": "Rudolf Ågren",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Far till Leo och Gösta Ågren."
+    },
+    {
+      "name": "Olga Ågren",
+      "alternateNames": [
+        "Olga Rosenblad"
+      ],
+      "deathYear": 1953,
+      "roles": [],
+      "description": "Mor till Leo och Gösta Ågren."
+    },
+    {
+      "name": "Inga Ågren",
+      "alternateNames": [],
       "roles": [
-        "förordsskribent"
-      ]
+        "författare"
+      ],
+      "description": "Syster till Leo och Gösta Ågren."
     },
     {
       "name": "Evert Huldén",
       "alternateNames": [],
       "roles": [
-        "skald"
-      ]
+        "författare"
+      ],
+      "description": "Gav ut sin första diktsamling 1951."
+    },
+    {
+      "name": "Ida Granlund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade det kafé i Nykarleby där Leo Ågren bestämde sig för att skriva."
     }
   ],
   "places": [
+    {
+      "name": "Lippjärv",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Liten by fyra kilometer öster om Nykarleby, förebild för miljön i Hunger i skördetid.",
+      "geo": {
+        "lat": 63.5281064,
+        "lng": 22.6058524,
+        "match": "name",
+        "gazetteerName": "lippjärv",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Skogslund",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Backstuga i skogsliden i Lippjärv, Leo Ågrens barndomshem."
+    },
     {
       "name": "Nykarleby samskola",
       "kind": "building",
@@ -58,9 +112,20 @@
       }
     },
     {
+      "name": "Ida Granlunds kafé",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "café"
+        }
+      ]
+    },
+    {
       "name": "Esplanaden",
       "kind": "street",
       "alternateNames": [],
+      "description": "Här minns Lars Huldén Leo Ågren med en klumpig cykel.",
       "geo": {
         "lat": 63.5222646,
         "lng": 22.5305322,
@@ -75,43 +140,158 @@
       "kind": "farm",
       "alternateNames": [],
       "description": "Gård i Monå där författargruppen Liftraser bildades."
+    },
+    {
+      "name": "Monå",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.38986419999999,
+        "lng": 22.3625299,
+        "match": "name",
+        "gazetteerName": "monå",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Lidarände",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Torp i Monå som Leo och Gösta Ågren köpte tillsammans."
     }
   ],
   "events": [
     {
-      "title": "Liftraser bildas",
+      "title": "Leo Ågren bestämmer sig för att bli författare",
+      "date": {
+        "year": 1940,
+        "circa": false,
+        "text": "1940"
+      },
+      "description": "Leo Ågren bestämde sig på Ida Granlunds kafé i Nykarleby för att bli författare.",
+      "people": [
+        "Leo Ågren"
+      ],
+      "places": [
+        "Ida Granlunds kafé"
+      ]
+    },
+    {
+      "title": "Leo Ågren debuterar",
+      "date": {
+        "year": 1954,
+        "circa": false,
+        "text": "1954"
+      },
+      "description": "Leo Ågren debuterade med romanen Hunger i skördetid, som bygger på minnen från Lippjärv och Nykarleby.",
+      "people": [
+        "Leo Ågren"
+      ],
+      "places": [
+        "Lippjärv"
+      ]
+    },
+    {
+      "title": "Romanen Motsols kommer ut",
+      "date": {
+        "year": 1955,
+        "circa": false,
+        "text": "hösten 1955"
+      },
+      "description": "Leo Ågrens andra roman Motsols kom ut, byggd på hans föräldrars tidiga liv.",
+      "people": [
+        "Leo Ågren"
+      ],
+      "places": []
+    },
+    {
+      "title": "Författargruppen Liftraser bildas",
       "date": {
         "year": 1957,
         "circa": false,
         "text": "Hösten 1957"
       },
-      "description": "Författargruppen Liftraser bildades hos Lars Huldéns föräldrar på Nörråkers i Monå.",
+      "description": "Författargruppen Liftraser bildades på gården Nörråkers i Monå.",
       "people": [
-        "Lars Huldén"
+        "Leo Ågren",
+        "Evert Huldén"
       ],
       "places": [
-        "Nörråkers"
+        "Nörråkers",
+        "Monå"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "I en backstuga i Lippjärv fyller en skranglig pojke tusentals ark med sin vackra handstil. Han skriver uppsatser åt äldre elever för pengar, får manuskript i retur och ber sin mor bränna alltihop. Fjorton år efter beslutet på kaféet kommer romanen om hembyn, och en snål granne känner igen sig.",
+    "reason": "Fattigdom, envishet och bister humor i tydliga scener, sedda av en beundrande lillebror.",
+    "characters": [
+      "Leo Ågren",
+      "Gösta Ågren"
+    ],
+    "places": [
+      "Lippjärv",
+      "Skogslund",
+      "Ida Granlunds kafé"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Leo Ågren",
+      "place": "Skogslund",
+      "relation": "lived"
+    },
+    {
+      "person": "Gösta Ågren",
+      "place": "Skogslund",
+      "relation": "lived"
+    },
+    {
+      "person": "Rudolf Ågren",
+      "place": "Skogslund",
+      "relation": "lived"
+    },
+    {
+      "person": "Olga Ågren",
+      "place": "Skogslund",
+      "relation": "lived"
+    },
+    {
+      "person": "Leo Ågren",
+      "place": "Lidarände",
+      "relation": "owned"
+    },
+    {
+      "person": "Gösta Ågren",
+      "place": "Lidarände",
+      "relation": "owned"
+    },
+    {
+      "person": "Ida Granlund",
+      "place": "Ida Granlunds kafé",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lippjärv",
+        "Skogslund"
       ]
     },
     {
-      "title": "Leo Ågrens första roman",
-      "date": {
-        "year": 1954,
-        "circa": false
-      },
-      "description": "Leo Ågrens första roman kom ut.",
-      "people": [
-        "Leo Ågren"
-      ],
-      "places": []
+      "image": 2,
+      "places": [
+        "Nykarleby samskola"
+      ]
     }
   ],
-  "comicCandidate": null,
-  "pageType": "article",
-  "relations": [],
-  "images": [],
   "contentHash": "3929bf8f1c9b8b828e7bf90a9edb6d054ba3382804afd66a8f7154ab76d08455",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

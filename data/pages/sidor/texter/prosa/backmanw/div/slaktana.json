@@ -1,67 +1,100 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/div/slaktana.htm",
-  "title": "Ett försök till släktanalys av Woldemar Backman",
-  "summary": "Föredrag av Woldemar Backman för läkarföreningarna i Nykarleby 1934 om hur släktforskning och stamtavlor kan användas för att studera ärftlighet hos människan. Sidan tar upp Mendels lag och exempel på stora släktutredningar.",
+  "title": "Ett försök till släktanalys",
+  "summary": "Läkaren Woldemar Backman kartlade 2 675 personer i bondsläkten Lassila från Kovjoki i ett föredrag i Nykarleby 1934. Han jämför släktens barnantal, dödsorsaker och utvandring med hela landskommunen under fjorton generationer. Resonemanget om goda och dåliga arvsanlag är präglat av 1930-talets syn på ärftlighet.",
   "topics": [
     "släktforskning",
-    "ärftlighet",
-    "genealogi"
+    "lassila",
+    "statistik",
+    "sjukdomar",
+    "emigration",
+    "ärftlighet"
   ],
   "people": [
     {
       "name": "Woldemar Backman",
-      "alternateNames": [],
+      "alternateNames": [
+        "Wold. Backman"
+      ],
       "roles": [
-        "föredragshållare"
+        "författare"
       ]
     },
     {
-      "name": "Margareta Burea",
+      "name": "Lasse Grelsson",
       "alternateNames": [],
-      "birthYear": 1594,
-      "deathYear": 1647,
-      "roles": []
+      "roles": [
+        "bonde"
+      ],
+      "description": "Stamfaderns son. Hemmanet Lassila fick troligen namn efter honom."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "district",
+      "name": "Lassila",
+      "kind": "farm",
+      "alternateNames": [
+        "lassila i kovjoki"
+      ],
+      "description": "Hemman i Kovjoki by som stannat i samma släkt i över 300 år. På 1930-talet var det delat i åtta hemman.",
+      "nameOrigin": "Hemmanet heter troligen så efter Lasse Grelsson, som ägde det när gårdarna fick namn i mitten av 1600-talet."
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
         "match": "name",
-        "gazetteerName": "nykarleby",
+        "gazetteerName": "kovjoki",
         "gazetteerKind": "village",
-        "source": "manual"
+        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Föredrag vid läkarföreningarnas möte",
+      "title": "Lassila delas mellan fyra syskon",
+      "date": {
+        "year": 1757,
+        "circa": false,
+        "text": "År 1757"
+      },
+      "description": "Hemmanet Lassila i Kovjoki delades 1757 mellan fyra syskon.",
+      "people": [],
+      "places": [
+        "Lassila"
+      ]
+    },
+    {
+      "title": "Föredrag om Lassilasläkten",
       "date": {
         "year": 1934,
         "month": 5,
         "day": 27,
-        "circa": false
+        "circa": false,
+        "text": "den 27/5 1934"
       },
-      "description": "Woldemar Backman höll ett föredrag om släktanalys vid Vasa- och Mellersta Österbottens läkarföreningars möte i Nykarleby.",
+      "description": "Woldemar Backman höll den 27 maj 1934 ett föredrag om släkten Lassila vid ett läkarmöte i Nykarleby.",
       "people": [
         "Woldemar Backman"
       ],
-      "places": [
-        "Nykarleby"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Lasse Grelsson",
+      "place": "Lassila",
+      "relation": "owned"
+    }
+  ],
   "images": [],
   "contentHash": "0c825d5204c6c00f64acb29afa7b21e706411cd2be10c9579b2cce961c74e2dc",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:25:59.040Z"
 }

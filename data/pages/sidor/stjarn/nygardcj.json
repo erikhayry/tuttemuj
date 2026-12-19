@@ -1,48 +1,46 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/nygardcj.htm",
   "title": "Nykarlebystjärna hos Nygård, Nykarleby",
-  "summary": "En femuddig Nykarlebystjärna lyser på Juthasvägen 17 och är gjord av Jarl Örndahl under hans seminarietid i Nykarleby 1923–28. Färgerna är omvända jämfört med Jakobstadsstjärnan.",
+  "summary": "Stjärnan på Juthasvägen 17 byggdes av Jarl Örndahl när han gick på Nykarleby seminarium 1923–1928. Dottersonen Carl-Johan Nygård har den kvar, femuddig och med färgerna omvända mot Jakobstadsstjärnan.",
   "topics": [
-    "nykarlebystjärna",
-    "seminarium",
-    "jakobstad",
-    "släkt"
+    "nykarlebystjärnan",
+    "jul",
+    "seminariet",
+    "1920-talet"
   ],
   "people": [
     {
       "name": "Carl-Johan Nygård",
       "alternateNames": [],
       "roles": [],
-      "description": "Sände bilden av stjärnan."
+      "description": "Dotterson till Jarl Örndahl."
     },
     {
       "name": "Jarl Örndahl",
       "alternateNames": [],
       "roles": [
-        "stjärntillverkare"
+        "stjärntillverkare",
+        "seminarist"
       ],
-      "description": "Gjorde stjärnan under sin tid vid seminariet i Nykarleby; står på minnestavlan över stupade under vinterkriget 1939–40."
+      "description": "Finns på minnestavlan över stupade i vinterkriget."
     }
   ],
   "places": [
     {
-      "name": "Juthasvägen",
-      "kind": "street",
+      "name": "Juthasvägen 17",
+      "kind": "building",
       "alternateNames": [],
-      "address": "Juthasvägen 17",
-      "geo": {
-        "lat": 63.5058416,
-        "lng": 22.5287879,
-        "match": "name",
-        "gazetteerName": "juthasvägen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "address": "Juthasvägen 17"
     },
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -53,21 +51,22 @@
       }
     },
     {
-      "name": "Jakobstad",
-      "kind": "other",
-      "alternateNames": []
+      "name": "Tändsticksfabriken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Flyttad och ombyggd, syns till höger i bilden."
     }
   ],
   "events": [
     {
-      "title": "Jarl Örndahl gör stjärnan under seminarietiden",
+      "title": "Jarl Örndahl går på seminariet",
       "date": {
         "year": 1923,
         "endYear": 1928,
         "circa": false,
-        "text": "under hans seminarietid 1923-28"
+        "text": "1923-28"
       },
-      "description": "Jarl Örndahl gör en femuddig Nykarlebystjärna under sin tid vid seminariet i Nykarleby.",
+      "description": "Jarl Örndahl gick på Nykarleby seminarium 1923–1928 och byggde under den tiden en femuddig Nykarlebystjärna.",
       "people": [
         "Jarl Örndahl"
       ],
@@ -77,8 +76,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Juthasvägen 17",
+        "Tändsticksfabriken"
+      ]
+    }
+  ],
   "contentHash": "86a7582d37085457ea6b983c187f522ae3119cce1a28709175008c83bcec983e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

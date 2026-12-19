@@ -1,30 +1,107 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/anderssson_k.html",
-  "title": "Nykarlebystjärna av Kalle Andersson",
-  "summary": "Kalle Andersson gjorde en 43 cm stor stjärna efter en gammal Marklundare och skänkte stjärnor till släktingar i USA inför julen 2014. Därefter tillverkades stjärnan i en egen variant.",
+  "title": "Nykarlebystjärna, konstruktör Kalle Andersson",
+  "summary": "Kalle Andersson på Brännan började bygga Nykarlebystjärnor inför julen 2014, när han ville ge en till nyfunna småkusiner i USA. Han utgick från sin gamla stjärna av Edvin Marklund men gjorde den mindre, så att den gick att posta. Stjärnor har sedan rest till Nordamerika och Australien.",
   "topics": [
     "nykarlebystjärnan",
-    "stjärnkonstruktion"
+    "jul",
+    "hantverk",
+    "släktforskning",
+    "utflyttade"
   ],
   "people": [
     {
       "name": "Kalle Andersson",
       "alternateNames": [],
       "roles": [
-        "stjärnkonstruktör"
+        "stjärntillverkare"
+      ],
+      "description": "Bygger mindre stjärnor efter Edvin Marklunds modell."
+    },
+    {
+      "name": "Ann-Mari Andersson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gift med Kalle Andersson."
+    },
+    {
+      "name": "Edvin Marklund",
+      "alternateNames": [],
+      "roles": [
+        "stjärntillverkare"
       ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "skribent",
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Patricia Wassmund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fick en av stjärnorna, i New Mexico."
+    },
+    {
+      "name": "Selma Kingston",
+      "alternateNames": [
+        "Selma Nylund"
+      ],
+      "roles": [],
+      "description": "Född Nylund, fick en stjärna i New South Wales i Australien."
+    },
+    {
+      "name": "Marianne Hägglund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lisa Wells",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Stephen Hanley",
+      "alternateNames": [
+        "Stewen Hanly"
+      ],
+      "roles": [],
+      "description": "Fick en stjärna i Oregon."
+    },
+    {
+      "name": "Theresa Hanley",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "brännan",
+      "name": "Brännan",
       "kind": "district",
       "alternateNames": []
     },
     {
-      "name": "juthbacka",
-      "kind": "district",
+      "name": "Charlottenlund",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Här bodde Kalle och Ann-Mari Andersson en del av året.",
+      "geo": {
+        "lat": 63.55951991698526,
+        "lng": 22.43378997179907,
+        "match": "name",
+        "gazetteerName": "charlottenlund",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "En av stjärnorna gjordes för allén här.",
       "geo": {
         "lat": 63.5157,
         "lng": 22.5246,
@@ -37,22 +114,58 @@
   ],
   "events": [
     {
-      "title": "Stjärnor skänks till USA",
+      "title": "Stjärnor till släkten i USA",
       "date": {
         "year": 2014,
         "circa": false,
-        "text": "inför julen 2014"
+        "text": "Inför julen 2014"
       },
-      "description": "Kalle Andersson skänkte stjärnor till släktingar i USA inför julen 2014.",
+      "description": "Inför julen 2014 ville Kalle Andersson ge sina nyupptäckta småkusiner i USA en Nykarlebystjärna och byggde en mindre modell som gick att skicka med post.",
       "people": [
         "Kalle Andersson"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Släktforskning leder Kalle till okända småkusiner i USA. Han vill ge dem något från Nykarleby, krymper en gammal julstjärna till postpaketstorlek och snart lyser stjärnor i fönster från Oregon till Australien.",
+    "reason": "En enkel gåva blir en resa över världen och ger tydliga bilder från verkstad till främmande fönster.",
+    "characters": [
+      "Kalle Andersson",
+      "Ann-Mari Andersson",
+      "Patricia Wassmund"
+    ],
+    "places": [
+      "Brännan"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Kalle Andersson",
+      "place": "Brännan",
+      "relation": "lived"
+    },
+    {
+      "person": "Ann-Mari Andersson",
+      "place": "Brännan",
+      "relation": "lived"
+    },
+    {
+      "person": "Kalle Andersson",
+      "place": "Charlottenlund",
+      "relation": "lived"
+    },
+    {
+      "person": "Ann-Mari Andersson",
+      "place": "Charlottenlund",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "3015958e52fb58dae5e066505c9781a56ea701076c88e9f3c114ccf3f85cad2d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

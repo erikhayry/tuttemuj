@@ -1,27 +1,68 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/astrome/indohant/01indhan.htm",
-  "title": "Industri och hantverk i Nkbynejden på 1800-talet, del 1",
-  "summary": "Erik Åström inleder serien med att konstatera att industrin söder om Nykarleby på 1800-talet gav få arbetstillfällen. Han räknar upp gamla kvarnar som Wernamo kvarn på Juthbacka (1817), Gasängskvarnen på Renvaktar (1856) samt Nygårds garveri, tobaksfabrik och ölbryggeri.",
+  "title": "Industri och hantverk i Nykarlebynejden på 1800-talet, del 1",
+  "summary": "Wernamo kvarn på Juthbacka malde redan 1817, och på Nygård gjordes läder, tobak och öl. Erik Åström letade i arkiven 1962 och berättar vad som tillverkades 1869, från buteljer vid Sandnäs glasbruk till linolja på Keppo.",
   "topics": [
     "industri",
     "hantverk",
+    "1800-talet",
     "kvarnar",
-    "garverier"
+    "garverier",
+    "bryggerier",
+    "glasbruk"
   ],
   "people": [
     {
       "name": "Erik Åström",
       "alternateNames": [],
       "roles": [
+        "häradsskrivare",
         "författare"
-      ]
+      ],
+      "description": "Skrev artikelserien i Österbottniska Posten 1962."
     },
     {
       "name": "Johan Eng",
+      "alternateNames": [
+        "John Eng"
+      ],
+      "roles": [
+        "fabrikör",
+        "garvare"
+      ],
+      "description": "Ägde garveri och tobaksfabrik på Nygård."
+    },
+    {
+      "name": "Nils Malmberg",
       "alternateNames": [],
       "roles": [
-        "fabrikör"
-      ]
+        "apotekare"
+      ],
+      "description": "Ägde Sandnäs glasbruk 1869."
+    },
+    {
+      "name": "I. Häggblom",
+      "alternateNames": [],
+      "roles": [
+        "bryggare"
+      ],
+      "description": "Ägde Nygårds ölbryggeri 1869."
+    },
+    {
+      "name": "O. von Essen",
+      "alternateNames": [],
+      "roles": [
+        "brukspatron"
+      ],
+      "description": "Ägde oljeslageriet och sågverket på Keppo."
+    },
+    {
+      "name": "J. W. Lindqvist",
+      "alternateNames": [],
+      "roles": [
+        "garvare"
+      ],
+      "description": "Hans och Sundströms arvingar drev garveri 1869."
     }
   ],
   "places": [
@@ -29,19 +70,29 @@
       "name": "Wernamo kvarn",
       "kind": "building",
       "alternateNames": [
-        "Wernamo"
+        "Vernamo",
+        "Saarelakvarnen",
+        "Juthbacka mjölkvarn"
       ],
-      "description": "Mycket gammal kvarn i Nykarleby landskommun, på Juthbacka.",
+      "description": "Kvarn på Juthbacka, grundad 1817.",
       "uses": [
         {
           "use": "kvarn",
           "startYear": 1817
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.51745045615829,
+        "lng": 22.514660378336742,
+        "match": "name",
+        "gazetteerName": "värnamogården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Juthbacka",
-      "kind": "village",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.5157,
@@ -53,12 +104,12 @@
       }
     },
     {
-      "name": "Gasängskvarnen",
+      "name": "Gasängs kvarn",
       "kind": "building",
       "alternateNames": [
-        "Gasängs kvarn"
+        "Gasängskvarnen"
       ],
-      "description": "Kvarn på Renvaktar i Kyrkobyn.",
+      "description": "Kvarn på Renvaktar i Kyrkobyn, byggd 1856.",
       "uses": [
         {
           "use": "kvarn",
@@ -67,33 +118,136 @@
       ]
     },
     {
-      "name": "Renvaktar",
-      "kind": "farm",
-      "alternateNames": []
+      "name": "Mjölnars kvarn",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kvarn i Överjeppo, i drift från 1762.",
+      "uses": [
+        {
+          "use": "kvarn",
+          "startYear": 1762
+        }
+      ]
     },
     {
-      "name": "Nygård",
-      "kind": "district",
+      "name": "Stadskvarnen",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Plats med garveri, tobaksfabrik och ölbryggeri.",
+      "description": "Har anor från 1600-talet.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
-        "lat": 63.5182477084895,
-        "lng": 22.52465889479854,
+        "lat": 63.5209475,
+        "lng": 22.5250358,
         "match": "name",
-        "gazetteerName": "nygårds hemman",
-        "gazetteerKind": "farm",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nygårds garveri",
+      "kind": "building",
+      "alternateNames": [
+        "Nygårds lädergarveri",
+        "Nygårds Läderfabrik"
+      ],
+      "description": "Johan Engs lädergarveri.",
+      "uses": [
+        {
+          "use": "garveri",
+          "startYear": 1859
+        }
+      ]
+    },
+    {
+      "name": "Nygårds ölbryggeri",
+      "kind": "building",
+      "alternateNames": [
+        "Nygårdska ölbryggeriet"
+      ],
+      "description": "Gjorde 28 000 buteljer öl 1869.",
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ]
+    },
+    {
+      "name": "Nygårds tobaksfabrik",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ägdes av Johan Eng.",
+      "uses": [
+        {
+          "use": "tobaksfabrik"
+        }
+      ]
+    },
+    {
+      "name": "Sandnäs glasbruk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gjorde fönsterglas och buteljer 1869.",
+      "uses": [
+        {
+          "use": "glasbruk"
+        }
+      ]
+    },
+    {
+      "name": "Keppo såg",
+      "kind": "building",
+      "alternateNames": [
+        "Keppo vattensåg",
+        "Kjeppo Sågverk"
+      ],
+      "description": "Förstördes av eld 1869.",
+      "uses": [
+        {
+          "use": "såg"
+        }
+      ]
+    },
+    {
+      "name": "Keppo oljeslageri",
+      "kind": "building",
+      "alternateNames": [
+        "Kjeppo Oljeslageri"
+      ],
+      "description": "Gjorde linolja och oljekakor 1861.",
+      "uses": [
+        {
+          "use": "oljeslageri"
+        }
+      ]
     }
   ],
   "events": [
     {
+      "title": "Mjölnars kvarn börjar mala",
+      "date": {
+        "year": 1762,
+        "circa": false,
+        "text": "år 1762"
+      },
+      "description": "Mjölnars kvarn i Överjeppo tog upp sin verksamhet.",
+      "people": [],
+      "places": [
+        "Mjölnars kvarn"
+      ]
+    },
+    {
       "title": "Wernamo kvarn grundas",
       "date": {
         "year": 1817,
-        "circa": false
+        "circa": false,
+        "text": "år 1817"
       },
-      "description": "Wernamo kvarn på Juthbacka i Nykarleby landskommun grundades.",
+      "description": "Wernamo kvarn grundades på Juthbacka i Nykarleby.",
       "people": [],
       "places": [
         "Wernamo kvarn",
@@ -101,30 +255,31 @@
       ]
     },
     {
-      "title": "Nygårds lädergarveri grundas",
+      "title": "Nygårds garveri grundas",
       "date": {
         "year": 1859,
-        "circa": false
+        "circa": false,
+        "text": "år 1859"
       },
-      "description": "Nygårds lädergarveri grundades, och fabrikör Johan Eng drev det.",
-      "people": [
-        "Johan Eng"
-      ],
+      "description": "Lädergarveriet på Nygård i Nykarleby grundades.",
+      "people": [],
       "places": [
-        "Nygård"
+        "Nygårds garveri"
       ]
     },
     {
-      "title": "Gasängskvarnen byggs",
+      "title": "Keppo såg brinner",
       "date": {
-        "year": 1856,
-        "circa": false
+        "year": 1869,
+        "circa": false,
+        "text": "År 1869"
       },
-      "description": "Gasängskvarnen på Renvaktar i Kyrkobyn byggdes.",
-      "people": [],
+      "description": "Sågverket på Keppo i Jeppo förstördes av eld.",
+      "people": [
+        "O. von Essen"
+      ],
       "places": [
-        "Gasängskvarnen",
-        "Renvaktar"
+        "Keppo såg"
       ]
     }
   ],
@@ -133,13 +288,42 @@
   "relations": [
     {
       "person": "Johan Eng",
-      "place": "Nygård",
+      "place": "Nygårds garveri",
       "relation": "ran"
+    },
+    {
+      "person": "Johan Eng",
+      "place": "Nygårds tobaksfabrik",
+      "relation": "owned"
+    },
+    {
+      "person": "Nils Malmberg",
+      "place": "Sandnäs glasbruk",
+      "relation": "owned",
+      "startYear": 1869,
+      "endYear": 1869
+    },
+    {
+      "person": "I. Häggblom",
+      "place": "Nygårds ölbryggeri",
+      "relation": "owned",
+      "startYear": 1869,
+      "endYear": 1869
+    },
+    {
+      "person": "O. von Essen",
+      "place": "Keppo såg",
+      "relation": "owned"
+    },
+    {
+      "person": "O. von Essen",
+      "place": "Keppo oljeslageri",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "2147783079ab314ebf6c352bb5920b6da3be1fe7708df77e7aec437fcd9585db",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:23:15.053Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:50:36.786Z"
 }

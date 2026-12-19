@@ -1,25 +1,44 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/glascirklar.html",
   "title": "Glascirklar",
-  "summary": "Glasskivor med bilder på bland annat Nykarleby järnvägsstation och Normalskolan. Baksidan har årtalet 1915 skrivet med bläck.",
+  "summary": "Järnvägsstationen med ett tåg och Normalskolan, på två små runda glasskivor märkta 1915. Henrik Dumells syster Arla fick dem av en släkting i Björneborg på 1950-talet. Vad de har använts till är okänt.",
   "topics": [
     "souvenirer",
-    "glas",
-    "järnväg"
+    "järnväg",
+    "skola"
   ],
   "people": [
     {
       "name": "Henrik Dumell",
       "alternateNames": [],
       "roles": [],
-      "description": "Hade bilderna och visade dem för sidan."
+      "description": "Fick glasskivorna av sin syster."
+    },
+    {
+      "name": "Arla",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Henrik Dumells äldre syster, som fick skivorna i Björneborg."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättar om fyndet."
     }
   ],
   "places": [
     {
       "name": "Nykarleby järnvägsstation",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby Jernvägs station"
+      ],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
       "geo": {
         "lat": 63.5264,
         "lng": 22.5446,
@@ -32,9 +51,7 @@
     {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [
-        "Normen"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -47,8 +64,26 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby järnvägsstation"
+      ],
+      "year": 1915
+    },
+    {
+      "image": 2,
+      "places": [
+        "Normalskolan"
+      ],
+      "year": 1915
+    }
+  ],
   "contentHash": "2ca85386d949709f845496efb95fce43aeea9deb4b2c99c9f1d39a5b913d99ad",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

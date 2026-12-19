@@ -1,19 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/renvalla.htm",
   "title": "Nykarlebystjärna hos Alf Renvall, Åbo",
-  "summary": "Alf Renvall i Åbo har en Nykarlebystjärna av sin pappa Valter, bror till Runar Renvall. Stjärnan har hängt i olika fönster i Åbo sedan omkring 1980 och på Hallonvägen 28 sedan 1993.",
+  "summary": "Alf Renvalls Nykarlebystjärna med ovanliga tofsar hänger i ett fönster i Åbo. Hans far Valter, bror till stjärnmakaren Runar Renvall, gjorde den omkring 1980 och byggde bara fyra stjärnor, alla till familjen. På en tur i Nykarleby såg Alf bara två stjärnor med tofsar, en av dem i stadsbibliotekets fönster.",
   "topics": [
     "nykarlebystjärna",
-    "åbo",
-    "tofsar",
-    "renvall"
+    "jul",
+    "hantverk"
   ],
   "people": [
     {
       "name": "Alf Renvall",
       "alternateNames": [],
       "roles": [],
-      "description": "Fotograferade stjärnan och kommenterade tofsstjärnorna."
+      "description": "Äger stjärnan och har fotograferat den."
     },
     {
       "name": "Valter Renvall",
@@ -21,62 +20,95 @@
       "roles": [
         "stjärntillverkare"
       ],
-      "description": "Bror till Runar Renvall; gjorde stjärnor endast till familjen."
+      "description": "Far till Alf och bror till Runar; gjorde fyra stjärnor till familjen."
     },
     {
       "name": "Runar Renvall",
       "alternateNames": [],
       "roles": [
         "stjärntillverkare"
+      ]
+    },
+    {
+      "name": "Charlotta",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Dotter till Alf Renvall; har också en stjärna gjord av Valter."
+    },
+    {
+      "name": "Göran Wikström",
+      "alternateNames": [
+        "Träkukku"
       ],
-      "description": "Bror till Valter Renvall."
+      "roles": [],
+      "description": "Gav Valter Renvall information om stjärnorna."
+    },
+    {
+      "name": "Mauritz Siegfrids",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gjorde egna stjärnor och gav Valter Renvall information."
     }
   ],
   "places": [
     {
-      "name": "Hallonvägen",
-      "kind": "street",
+      "name": "Stadsbiblioteket",
+      "kind": "building",
       "alternateNames": [],
-      "address": "Hallonvägen 28"
+      "description": "Hade en stor stjärna med tofsar i fönstret.",
+      "geo": {
+        "lat": 63.523042627586705,
+        "lng": 22.53046318427079,
+        "match": "name",
+        "gazetteerName": "stadsbiblioteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Åbo",
       "kind": "other",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Hallonvägen 28"
     }
   ],
   "events": [
     {
-      "title": "Valter Renvall gör stjärnan",
+      "title": "Valter Renvall gör en stjärna åt Alf Renvall",
       "date": {
         "year": 1980,
         "circa": true,
         "text": "ca 1980"
       },
-      "description": "Valter Renvall gör en Nykarlebystjärna åt sin son Alf Renvall.",
+      "description": "Valter Renvall gjorde en Nykarlebystjärna med tofsar åt Alf Renvall, som har haft den i olika fönster i Åbo.",
       "people": [
         "Valter Renvall",
         "Alf Renvall"
       ],
-      "places": []
-    },
-    {
-      "title": "Stjärnan hänger på Hallonvägen 28 i Åbo",
-      "date": {
-        "year": 1993,
-        "circa": false,
-        "text": "sedan 93"
-      },
-      "description": "Stjärnan hänger sedan 1993 i fönstret på Hallonvägen 28 i Åbo.",
-      "people": [],
       "places": [
-        "Hallonvägen"
+        "Åbo"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Alf Renvall",
+      "place": "Åbo",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Åbo"
+      ]
+    }
+  ],
   "contentHash": "4daae2f57a3edb6fcd5630d40ad01aea5f1c44201f006d583a8c0652d2d8d3d7",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

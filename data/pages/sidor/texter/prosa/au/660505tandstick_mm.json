@@ -1,76 +1,104 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/660505tandstick_mm.html",
-  "title": "Nödtider, skeppsbygge och tändsticksfabriken i Åbo Underrättelser 1866",
-  "summary": "Ett insändare från Nykarleby 28 april 1866 beskriver penningbrist och brist på arbete. Skribenten försvarar planerna på en tändsticksfabrik i ett gammalt brännvinsbränneri söder om staden och ett skepp som byggs på Ahlö holme.",
+  "title": "Nödtider, skeppsbygge, tändsticksfabriken och Bäck, Åbo Underrättelser 1866",
+  "summary": "Våren 1866 var pengar och arbete slut för många i Nykarleby, och både barn och gamla gick ut för att tigga. En insändare berättar om ett avstannat skeppsbygge på varvet på Alholmen och om striden kring en tändsticksfabrik i ett tidigare brännvinsbränneri söder om staden. Skribenten försvarar också kirurgen Bäck mot påståenden om att han skulle ha blivit rik på sina patienter.",
   "topics": [
     "nödår",
+    "fattigdom",
+    "skeppsbygge",
     "tändsticksfabrik",
-    "skeppsbyggeri",
-    "kirurgen Bäck"
+    "läkekonst"
   ],
   "people": [
     {
       "name": "Bäck",
       "alternateNames": [],
       "roles": [
-        "kirurg"
-      ]
+        "praktiserande kirurg"
+      ],
+      "description": "Läkte krossade armar och ben och lät patienterna själva bestämma ersättningen."
+    },
+    {
+      "name": "Nabopolassar",
+      "alternateNames": [],
+      "roles": [
+        "tidningsskribent"
+      ],
+      "description": "Signatur i Åbo Underrättelser vars uppgifter om Bäck ifrågasätts."
     }
   ],
   "places": [
     {
-      "name": "Ahlö holme",
+      "name": "Alholmen",
       "kind": "island",
       "alternateNames": [
-        "Alörn"
+        "Ahlö holme"
       ],
-      "description": "Varvsplats där ett stort skepp påbörjats av stadens handlande.",
+      "description": "Här låg varvet där ett större skepp var under byggnad 1866.",
       "uses": [
         {
           "use": "varv"
         }
-      ],
-      "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
-        "match": "name",
-        "gazetteerName": "alörn",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
+      ]
     },
     {
-      "name": "Gammalt brännvinsbränneri",
+      "name": "Tändsticksfabriken",
       "kind": "building",
       "alternateNames": [],
-      "description": "Beläget 350 alnar söder om den obetydligaste stadsdelen; där ville man anlägga en tändsticksfabrik.",
+      "address": "350 alnar söder om den obetydligaste stadsdelen",
+      "description": "Tidigare brännvinsbränneri söder om staden som skulle göras om till tändsticksfabrik, men tillståndet dröjde.",
       "uses": [
         {
           "use": "brännvinsbränneri"
+        },
+        {
+          "use": "tändsticksfabrik"
         }
       ]
     }
   ],
   "events": [
     {
-      "title": "Ansökan om tändsticksfabrik",
+      "title": "Skeppsbygget på varvet avstannar",
       "date": {
         "year": 1866,
-        "circa": false
+        "circa": false,
+        "text": "den 28 april 1866"
       },
-      "description": "Man ansökte om att ändra ett gammalt brännvinsbränneri söder om staden till tändsticksfabrik, men planen motarbetades av några män i staden.",
+      "description": "Ett större skepp som sex handlande i Nykarleby börjat bygga på varvet på Alholmen väntades inte bli färdigt 1866, troligen av brist på pengar.",
       "people": [],
       "places": [
-        "Gammalt brännvinsbränneri"
+        "Alholmen"
+      ]
+    },
+    {
+      "title": "Strid om tändsticksfabriken",
+      "date": {
+        "year": 1866,
+        "circa": false,
+        "text": "den 28 april 1866"
+      },
+      "description": "Tändsticksfabriken söder om Nykarleby stod halvfärdig 1866 eftersom inflytelserika stadsbor motarbetade tillståndet och ansåg att den låg för nära staden.",
+      "people": [],
+      "places": [
+        "Tändsticksfabriken"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Nödåret 1866 står en halvfärdig tändsticksfabrik tom utanför staden medan hungriga barn tigger vid köksdörrarna och får moralpredikningar i stället för bröd. Stadens mäktiga säger att fabriken är för farlig, fast de själva tillåter smedjor mitt bland trähusen.",
+    "reason": "Det finns en tydlig konflikt mellan fattiga och makthavare och en bitande ironi.",
+    "characters": [],
+    "places": [
+      "Tändsticksfabriken"
+    ]
+  },
   "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "abd48dd31364aa042170693f3b19c8b9be1728f5b46a1cac4634716c8f4d749b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

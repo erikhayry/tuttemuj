@@ -1,18 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/etikett/opeslimo.htm",
-  "title": "Etiketter från Emil Ström & Co / Olutpanimo Emil Ström & K:ni",
-  "summary": "Emil Ström drev bryggeri under olika firmanamn 1927–36, och sidan visar etiketter för läsk och skogsvin. Stig Haglund tillhandahöll de flesta av etiketterna.",
+  "title": "Etiketter från Emil Ström & Co",
+  "summary": "Emil Ström drev bryggeri i Nykarleby 1927–36 och sålde även citronsoda, limonad och ett \"skogsvin\" av skogsbär. Sex etiketter på svenska och finska finns bevarade, och sidan undrar om någon minns hur bärdrycken smakade.",
   "topics": [
     "etiketter",
     "bryggeri",
-    "läsk",
-    "skogsvin"
+    "läskedrycker"
   ],
   "people": [
     {
       "name": "Emil Ström",
       "alternateNames": [],
-      "roles": [],
+      "roles": [
+        "bryggare"
+      ],
       "description": "Drev bryggeri under olika firmanamn 1927–36."
     },
     {
@@ -22,26 +23,55 @@
       "description": "Tillhandahöll de flesta etiketterna."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Emil Ströms bryggeri",
+      "kind": "building",
+      "alternateNames": [
+        "Emil Ström & Co",
+        "Olutpanimo Emil Ström & K:ni"
+      ],
+      "uses": [
+        {
+          "use": "bryggeri",
+          "startYear": 1927,
+          "endYear": 1936
+        }
+      ]
+    }
+  ],
   "events": [
     {
-      "title": "Emil Ström driver bryggeri under olika firmanamn",
+      "title": "Emil Ström driver bryggeri",
       "date": {
         "year": 1927,
         "endYear": 1936,
         "circa": false,
         "text": "1927–36"
       },
-      "description": "Emil Ström driver bryggeri under olika firmanamn, och etiketterna för läsk och skogsvin kommer från denna tid.",
+      "description": "Emil Ström drev under olika firmanamn ett bryggeri i Nykarleby som också gjorde citronsoda, limonad och skogsvin.",
       "people": [
         "Emil Ström"
       ],
-      "places": []
+      "places": [
+        "Emil Ströms bryggeri"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Emil Ström",
+      "place": "Emil Ströms bryggeri",
+      "relation": "ran",
+      "startYear": 1927,
+      "endYear": 1936
+    }
+  ],
+  "images": [],
   "contentHash": "6244073ded77f9289bcb45504d787eb0de558d42d50a745a63f486c7c13e3584",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

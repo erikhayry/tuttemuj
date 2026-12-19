@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/751020brhlykt.html",
-  "title": "Gatubelysning, inlösning av Brunnsholmarna och normalskolan 1875",
-  "summary": "Kommunalstämman 5 oktober 1875 beslöt om gatubelysning med lyktor, bland annat vid bron, och att staden skulle lösa in Brunnsholmarnas brunnshus, restaurang, simhus och kägelbana. Normalskolan vid seminariet hade börjat sin verksamhet med knappt sextio elever.",
+  "title": "Gatubelysning, Brunnsholmarna och normalskolan, Åbo Underrättelser 1875",
+  "summary": "Hösten 1875 skulle Nykarleby få sina första gatlyktor: gårdsägarna betalade var sin vid porten och staden två vid bron. Samma stämma beslöt köpa brunnshuset, restaurangen, simhuset och kägelbanan vid Brunnsholmarna för att ordna en badanstalt. Normalskolan hade just öppnat med nästan sextio små elever.",
   "topics": [
     "gatubelysning",
-    "Brunnsholmarna",
+    "brunnsholmarna",
+    "bad",
     "normalskolan",
-    "kommunalpolitik"
+    "kommunalstämma"
   ],
   "people": [
     {
@@ -14,14 +15,16 @@
       "alternateNames": [],
       "roles": [
         "elementarlärare"
-      ]
+      ],
+      "description": "Lärare vid normalskolan hösten 1875."
     },
     {
       "name": "Renvall",
       "alternateNames": [],
       "roles": [
         "lärarinna"
-      ]
+      ],
+      "description": "Fröken Renvall var lärarinna vid normalskolan hösten 1875."
     }
   ],
   "places": [
@@ -31,19 +34,16 @@
       "alternateNames": [
         "Brunnsholmarne"
       ],
-      "description": "Holmar i forsen med brunnshus, restaurang, simhus och kägelbana; underlyder Nygård hemman.",
+      "description": "Lummiga holmar i forsen, skilda åt av strida sund, som hörde till Nygård hemman.",
       "uses": [
         {
-          "use": "brunnshus"
+          "use": "kägelbana"
         },
         {
           "use": "restaurang"
         },
         {
           "use": "simhus"
-        },
-        {
-          "use": "kägelbana"
         }
       ],
       "geo": {
@@ -56,15 +56,29 @@
       }
     },
     {
-      "name": "Nygård",
-      "kind": "farm",
+      "name": "Brunnshuset",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Staden beslöt 1875 att lösa in huset av ägaren, som flyttat från orten.",
+      "uses": [
+        {
+          "use": "brunnshus"
+        }
+      ]
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "bron"
+      ],
+      "description": "Bron över ån genom staden, där staden skulle bekosta en lykta i vardera änden.",
       "geo": {
-        "lat": 63.5182477084895,
-        "lng": 22.52465889479854,
+        "lat": 63.522451,
+        "lng": 22.524766,
         "match": "name",
-        "gazetteerName": "nygårds hemman",
-        "gazetteerKind": "farm",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
         "source": "manual"
       }
     },
@@ -72,6 +86,7 @@
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Skola vid seminariet som började i oktober 1875 med närmare sextio elever.",
       "uses": [
         {
           "use": "skola",
@@ -88,58 +103,53 @@
       }
     },
     {
-      "name": "Bron",
-      "kind": "landmark",
+      "name": "Nygård",
+      "kind": "farm",
       "alternateNames": [
-        "Storbron"
+        "Nygård hemman"
       ],
+      "description": "Hemman som Brunnsholmarna hörde till.",
       "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
         "match": "name",
-        "gazetteerName": "storbron",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Beslut om gatubelysning",
+      "title": "Beslut om gatubelysning och Brunnsholmarna",
       "date": {
         "year": 1875,
         "month": 10,
         "day": 5,
-        "circa": false
+        "circa": false,
+        "text": "Vid kommunalstämma den 5 dennes"
       },
-      "description": "Kommunalstämman beslöt att gårdsägarna vid de större gatorna skulle bekosta lyktor och att staden skulle sätta en lykta i vardera änden av bron.",
+      "description": "Kommunalstämman i Nykarleby beslöt om gatlyktor vid portarna och bron samt om att lösa in anläggningarna vid Brunnsholmarna.",
       "people": [],
       "places": [
-        "Bron"
-      ]
-    },
-    {
-      "title": "Beslut att inlösa Brunnsholmarnas byggnader",
-      "date": {
-        "year": 1875,
-        "month": 10,
-        "day": 5,
-        "circa": false
-      },
-      "description": "Stämman beslöt att staden skulle inlösa brunnshuset, restaurangen, simhuset och kägelbanan på Brunnsholmarna för att inrätta en badanstalt.",
-      "people": [],
-      "places": [
-        "Brunnsholmarna"
+        "Brunnsholmarna",
+        "Brunnshuset",
+        "Storbron"
       ]
     },
     {
       "title": "Normalskolan börjar",
       "date": {
         "year": 1875,
-        "circa": false
+        "month": 10,
+        "circa": false,
+        "text": "i början af innevarande månad"
       },
-      "description": "Normalskolan vid seminariet började sin verksamhet i början av oktober 1875.",
-      "people": [],
+      "description": "Normalskolan vid seminariet i Nykarleby började sin verksamhet med Thor Stenbäck och fröken Renvall som lärare.",
+      "people": [
+        "Thor Stenbäck",
+        "Renvall"
+      ],
       "places": [
         "Normalskolan"
       ]
@@ -147,10 +157,23 @@
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Thor Stenbäck",
+      "place": "Normalskolan",
+      "relation": "worked",
+      "startYear": 1875
+    },
+    {
+      "person": "Renvall",
+      "place": "Normalskolan",
+      "relation": "worked",
+      "startYear": 1875
+    }
+  ],
   "images": [],
   "contentHash": "13ad553f753142043eb34e1899a714ce7e540ef91bc6336801747bd9389d6152",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:29:26.330Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

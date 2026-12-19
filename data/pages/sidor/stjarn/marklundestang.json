@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/marklundestang.html",
-  "title": "Edvin Marklunds stång, Nykarleby.",
-  "summary": "En stjärnstång efter Edvin Marklund (1900–1980) stod bakom ett uthus vid Lybecksgatan 9 och dokumenterades 2008. I juli 2011 var den borta.",
+  "title": "Edvin Marklunds stjärnstång, Nykarleby",
+  "summary": "Bakom uthuset vid Lybecksgatan 9 hängde 2008 ännu stången där stjärntillverkaren Edvin Marklund (1900–1980) hissade sin julstjärna. Tre år senare var den borta. Julen 2012 hittade dottersonen Karl-Gustav Henriksson den: den hade bara fallit till marken.",
   "topics": [
-    "stjärnstång",
-    "edvin marklund",
-    "uthus",
-    "nykarlebystjärna"
+    "nykarlebystjärnan",
+    "jul",
+    "traditioner",
+    "hantverk"
   ],
   "people": [
     {
@@ -16,27 +16,50 @@
       "deathYear": 1980,
       "roles": [
         "stjärntillverkare"
-      ]
+      ],
+      "description": "Hissade sin stjärna på stången."
     },
     {
       "name": "Karl-Gustav Henriksson",
       "alternateNames": [],
       "roles": [],
-      "description": "Hittade stången på marken efter att den fallit ner."
+      "description": "Dotterson till Edvin Marklund, hittade stången 2012."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skickade bild av stången 2013."
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
+      "name": "Edvin Marklunds gård",
+      "kind": "building",
+      "alternateNames": [
+        "Lybecksgatan 9"
+      ],
+      "address": "Gustav Adolfsgatan 27",
+      "description": "Bostadshuset ligger vid Gustav Adolfsgatan 27 och uthuset vid Lybecksgatan 9.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
+      "geo": {
+        "lat": 63.5243061,
+        "lng": 22.5341452,
+        "match": "address",
+        "gazetteerName": "gustav adolfsgatan 27",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Lybecksgatan",
       "kind": "street",
       "alternateNames": [],
-      "address": "Lybecksgatan 9",
       "geo": {
         "lat": 63.5242987,
         "lng": 22.536147,
@@ -50,45 +73,82 @@
       "name": "Gustav Adolfsgatan",
       "kind": "street",
       "alternateNames": [],
-      "address": "Gustav Adolfsgatan 27",
       "geo": {
-        "lat": 63.5243061,
-        "lng": 22.5341452,
-        "match": "address",
-        "gazetteerName": "gustav adolfsgatan 27",
-        "gazetteerKind": "address",
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Moffas gård",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Gården där stången hittades på marken bakom uthuset."
     }
   ],
   "events": [
     {
-      "title": "Edvin Marklunds stjärnstång är borta",
+      "title": "Den försvunna stjärnstången hittas",
       "date": {
-        "year": 2011,
-        "month": 7,
-        "day": 22,
+        "year": 2012,
+        "month": 12,
+        "day": 26,
         "circa": false,
-        "text": "den 22 juli 2011"
+        "text": "2012 Annandag jul"
       },
-      "description": "Stjärnstången bakom uthuset vid Lybecksgatan 9 är försvunnen.",
+      "description": "På annandag jul 2012 hittade Karl-Gustav Henriksson sin morfar Edvin Marklunds försvunna stjärnstång på marken bakom uthuset vid Lybecksgatan 9.",
       "people": [
+        "Karl-Gustav Henriksson",
         "Edvin Marklund"
       ],
       "places": [
-        "Lybecksgatan"
+        "Edvin Marklunds gård"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En gammal stjärnstång hänger kvar bakom uthuset långt efter att stjärnmakaren Edvin dött. En dag är den borta. På annandag jul rastar hans dotterson hunden, tittar bakom uthuset och hittar stången på marken.",
+    "reason": "Ett litet mysterium med ett varmt slut, där ett föremål binder ihop morfar och barnbarn.",
+    "characters": [
+      "Edvin Marklund",
+      "Karl-Gustav Henriksson"
+    ],
+    "places": [
+      "Edvin Marklunds gård"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Edvin Marklund",
+      "place": "Edvin Marklunds gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Edvin Marklunds gård",
+        "Lybecksgatan"
+      ],
+      "year": 2008
+    },
+    {
+      "image": 3,
+      "places": [
+        "Edvin Marklunds gård"
+      ],
+      "year": 2011
+    },
+    {
+      "image": 4,
+      "places": [
+        "Edvin Marklunds gård"
+      ],
+      "year": 2013
+    }
+  ],
   "contentHash": "7b030a221a70d9d83e66f1278c2e1769934dde66a353b26d4cf51303a8c310a8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

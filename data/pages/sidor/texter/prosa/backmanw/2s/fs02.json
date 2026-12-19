@@ -1,42 +1,76 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/2s/fs02.htm",
-  "title": "Branden i Nykarleby forna stadsplan av Woldemar Backman",
-  "summary": "Woldemar Backman skildrar stadsbranden som började kl. 7.15 på kvällen den 12 januari 1858 i ett stall på tomt 10 och lade nästan hela staden i aska. Kyrkan från 1708 och skolhustomten undgick branden.",
+  "title": "Nykarleby forna stadsplan: branden",
+  "summary": "Klockan 19.15 den 12 januari 1858 började det brinna i ett tomt stall hos kaptenen Anders Granholm, och nästa morgon låg nästan hela Nykarleby i aska. Tre sprutor höll elden i schack i två timmar innan stormen förde den till husen vid torget. Kyrkan, den gamla skolan från 1729, några gårdar i utkanten och hela Nystaden klarade sig.",
   "topics": [
-    "stadsbranden",
-    "1858",
-    "brand"
+    "stadsbranden 1858",
+    "skola",
+    "kyrkan",
+    "tullhus",
+    "brandkår"
   ],
   "people": [
-    {
-      "name": "Woldemar Backman",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
     {
       "name": "Anders Granholm",
       "alternateNames": [],
       "roles": [
-        "kapten",
+        "sjökapten",
         "handlande"
-      ]
+      ],
+      "description": "Ägde tomt 10, där branden började, och bodde i övre våningen."
     },
     {
       "name": "Abraham Vestlin",
       "alternateNames": [],
       "roles": [
         "handlande"
+      ],
+      "description": "Hyrde nedre våningen i Granholms hus."
+    },
+    {
+      "name": "Aina Granholm",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Lämnade uppgifter om stallet till författaren."
+    },
+    {
+      "name": "Arne Jernström",
+      "alternateNames": [],
+      "roles": [
+        "fotograf",
+        "lektor"
+      ]
+    },
+    {
+      "name": "Woldemar Backman",
+      "alternateNames": [],
+      "roles": [
+        "författare"
       ]
     }
   ],
   "places": [
     {
+      "name": "Gård 10",
+      "kind": "building",
+      "alternateNames": [
+        "gård 10 i gamla Nykarleby"
+      ],
+      "description": "Här började stadsbranden 1858 i ett stall som stått tomt sedan den ryska inkvarteringen."
+    },
+    {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Anlagd 1708 och klarade sig undan branden 1858.",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "description": "Kyrkan, anlagd 1708, klarade sig i branden.",
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1708
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -47,46 +81,199 @@
       }
     },
     {
-      "name": "Skolhustomten",
-      "kind": "landmark",
+      "name": "Gamla rådhuset",
+      "kind": "building",
+      "alternateNames": [
+        "gamla pedagogin",
+        "lägre elementarskolan",
+        "Skoltomten"
+      ],
+      "description": "Skolhus från 1729 söder om kyrkan, med en flygel från 1856 som senare blev rådhus. Klarade branden.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1729
+        },
+        {
+          "use": "rådhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "gamla rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gård 130",
+      "kind": "building",
+      "alternateNames": [
+        "gård 130 i gamla Nykarleby",
+        "v. Döbelns gård",
+        "gamla tullhuset"
+      ],
+      "description": "Tullgård till och med 1808. Klarade branden.",
+      "uses": [
+        {
+          "use": "tullhus",
+          "endYear": 1808
+        }
+      ]
+    },
+    {
+      "name": "Gård 136",
+      "kind": "building",
+      "alternateNames": [
+        "gård 136 i gamla Nykarleby",
+        "Heikelska gården"
+      ],
+      "description": "Klarade branden.",
+      "geo": {
+        "lat": 63.52168176762176,
+        "lng": 22.525897480773796,
+        "match": "name",
+        "gazetteerName": "heikelska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra tullgården",
+      "kind": "building",
+      "alternateNames": [
+        "Sundska gården",
+        "Nykarleby museum"
+      ],
+      "description": "Skadades något av elden men räddades.",
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gård 127",
+      "kind": "building",
+      "alternateNames": [
+        "gård 127 i gamla Nykarleby"
+      ],
+      "description": "Låg nära Kuddnäs och räddades undan branden."
+    },
+    {
+      "name": "Gård 87",
+      "kind": "building",
+      "alternateNames": [
+        "gård 87 i gamla Nykarleby"
+      ],
+      "description": "Klarade branden och rymde tillfälligt postkontoret 1858.",
+      "uses": [
+        {
+          "use": "postkontor",
+          "startYear": 1858
+        }
+      ]
+    },
+    {
+      "name": "Nystaden",
+      "kind": "district",
       "alternateNames": [],
-      "description": "Söder om kyrkan; trivialskolan fanns här 1640/41–1684."
+      "description": "Alla hus väster om älven klarade sig i branden.",
+      "geo": {
+        "lat": 63.5223479,
+        "lng": 22.5198902,
+        "match": "name",
+        "gazetteerName": "nystaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Stadsbranden i Nykarleby",
+      "title": "Stadsbranden",
       "date": {
         "year": 1858,
         "month": 1,
         "day": 12,
-        "circa": false
+        "circa": false,
+        "text": "kl 7,15 på kvällen den 12 januari 1858"
       },
-      "description": "En brand som började i ett stall på tomt 10 lade under natten nästan hela Nykarleby stad i aska, trots en storm som försvårade släckningen.",
+      "description": "Elden började i Anders Granholms stall på tomt 10 och spreds i stark storm, så att nästan hela Nykarleby låg i aska nästa morgon. Orsaken blev aldrig klarlagd.",
       "people": [
-        "Anders Granholm"
+        "Anders Granholm",
+        "Abraham Vestlin"
       ],
       "places": [
-        "Nykarleby kyrka"
+        "Gård 10"
+      ]
+    },
+    {
+      "title": "Ny skola byggs",
+      "date": {
+        "year": 1729,
+        "circa": false,
+        "text": "år 1729"
+      },
+      "description": "Nykarleby byggde ett nytt skolhus 1729 i stället för det gamla, som var förfallet.",
+      "people": [],
+      "places": [
+        "Gamla rådhuset"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "En stormig januarikväll tar ett gammalt stall eld. Brandkåren med sina tre sprutor håller elden tillbaka i två timmar, men när husen vid torget tar eld förstår alla att staden är förlorad.",
-    "reason": "Dramatisk katastrof med tydligt förlopp över en natt.",
+    "potential": "high",
+    "pitch": "I ett stall som stått tomt sedan ryska soldater bodde där flammar elden upp en stormig januarikväll. Brandkåren kämpar med tre sprutor i två timmar och verkar vinna, men plötsligt brinner flera hus vid torget på en gång. På morgonen står kyrkan kvar bland askhögarna, och ingen får någonsin veta vem eller vad som tände elden.",
+    "reason": "Stadens största katastrof har tydlig dramaturgi, ett klockslag och en olöst gåta.",
     "characters": [
-      "Anders Granholm"
+      "Anders Granholm",
+      "Abraham Vestlin"
     ],
     "places": [
+      "Gård 10",
       "Nykarleby kyrka"
     ]
   },
   "pageType": "article",
-  "relations": [],
-  "images": [],
+  "relations": [
+    {
+      "person": "Anders Granholm",
+      "place": "Gård 10",
+      "relation": "owned",
+      "startYear": 1858,
+      "endYear": 1858
+    },
+    {
+      "person": "Anders Granholm",
+      "place": "Gård 10",
+      "relation": "lived",
+      "startYear": 1858,
+      "endYear": 1858
+    },
+    {
+      "person": "Abraham Vestlin",
+      "place": "Gård 10",
+      "relation": "lived",
+      "startYear": 1858,
+      "endYear": 1858
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Gamla rådhuset"
+      ]
+    }
+  ],
   "contentHash": "724e02fdcd088ca99e7c32f3ccde42159056e18ad31f57971a0384ac041b6e3c",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:29:26.330Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

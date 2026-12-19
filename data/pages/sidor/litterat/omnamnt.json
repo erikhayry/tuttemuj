@@ -1,37 +1,80 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/litterat/omnamnt.htm",
-  "title": "Omnämnt",
-  "summary": "Samling av omnämnanden av Nykarleby i litteraturen, bland annat ett utdrag ur Göran Schildts memoarer Tvivlets gåva om kaplanen August Heikel.",
+  "title": "Nykarleby omnämnt i litteraturen",
+  "summary": "Göran Schildt berättar i sina memoarer om kaplanen August Heikel i Nykarleby, som tyckte att kustens svenskar tog religionen för lätt. När han dog vid femtio lämnade han åtta barn efter sig. Äldste sonen, nybliven student och inte prästvigd, fick predika i kyrkan så att familjen kunde behålla bostad och lön.",
   "topics": [
     "litteratur",
-    "omnämnanden"
+    "präster",
+    "kyrka",
+    "memoarer"
   ],
   "people": [
+    {
+      "name": "August Heikel",
+      "alternateNames": [],
+      "roles": [
+        "kaplan",
+        "präst"
+      ],
+      "description": "Pietistiskt sinnad kaplan i Nykarleby, dog vid femtio års ålder och efterlämnade åtta barn."
+    },
     {
       "name": "Göran Schildt",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
-    },
-    {
-      "name": "August Heikel",
-      "alternateNames": [],
-      "roles": [
-        "kaplan"
-      ]
+      ],
+      "description": "Skriver om Nykarleby i memoarboken Tvivlets gåva; hans morfar var August Heikels äldste son."
     },
     {
       "name": "Klara Ekblad",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "Klara Mårtens"
+      ],
+      "roles": [],
+      "description": "Hittade och skickade in citatet."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrkan"
+      ],
+      "description": "Här predikade August Heikels äldste son efter faderns död, utan att vara prästvigd.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Kaplanen dör plötsligt och lämnar änka och åtta barn. Äldste sonen har just blivit student och är inte präst, men kliver upp i predikstolen i Nykarleby kyrka för att familjen ska få behålla hem och lön.",
+    "reason": "En ung människa tvingas in i en roll för stor för honom, med familjens framtid som insats.",
+    "characters": [
+      "August Heikel"
+    ],
+    "places": [
+      "Nykarleby kyrka"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "550388912ec42a3134e243ddcc66bcd4b526fddb6e3b5cb2bf0ac431d04e660a",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:27.041Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:52:35.917Z"
 }

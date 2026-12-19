@@ -1,35 +1,45 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/konsten/kyrk_stram.html",
   "title": "Kyrkan som stramaljtavlor",
-  "summary": "Sankta Birgitta kyrka finns avbildad i två broderade stramaljtavlor, varav en gjordes av Doris Liljeström i början av 1970-talet. Den andra köptes 2010 från Ateljé Victoria, som Benita Nystrand drev.",
+  "summary": "Doris Liljeström broderade Nykarleby kyrka på stramalj under lugna stunder på jobbet i Torggrillen i början av 1970-talet. En annan broderisats med kyrkan såldes i Ateljé Victoria, handarbetsaffären i ALKO-huset som Benita Nystrand drivit i 20 år och där dottern Johanna tog över skötseln 2022.",
   "topics": [
-    "stramaljtavla",
-    "kyrkan",
     "handarbete",
-    "konst"
+    "kyrka",
+    "konst",
+    "handel"
   ],
   "people": [
     {
       "name": "Doris Liljeström",
       "alternateNames": [],
       "roles": [],
-      "description": "Broderade tavlan under lugnare stunder när hon arbetade på Torggrillen i början av 1970-talet."
+      "description": "Broderade kyrkan när hon arbetade på Torggrillen."
     },
     {
       "name": "Benita Nystrand",
       "alternateNames": [],
-      "roles": [],
-      "description": "Ägare av handarbetsaffären Ateljé Victoria."
+      "roles": [
+        "affärsidkare"
+      ],
+      "description": "Äger Ateljé Victoria."
+    },
+    {
+      "name": "Johanna Nystrand",
+      "alternateNames": [],
+      "roles": [
+        "butikschef"
+      ],
+      "description": "Dotter till Benita; sköter affären."
     }
   ],
   "places": [
     {
-      "name": "Sankta Birgitta kyrka",
+      "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [
-        "Kyrkan",
-        "Nykarleby kyrka"
+        "Kyrkan"
       ],
+      "description": "Fick koppartak 1992.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -40,16 +50,107 @@
       }
     },
     {
+      "name": "Torggrillen",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "grill"
+        }
+      ]
+    },
+    {
       "name": "Ateljé Victoria",
       "kind": "building",
       "alternateNames": [],
-      "description": "Handarbetsaffär; tidigare Galleri Viktor."
+      "description": "Handarbetsaffär i f.d. Alkolokalen.",
+      "uses": [
+        {
+          "use": "handarbetsaffär"
+        }
+      ]
+    },
+    {
+      "name": "Alko-huset",
+      "kind": "building",
+      "alternateNames": [
+        "ALKO-huset"
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Kyrkan får koppartak",
+      "date": {
+        "year": 1992,
+        "circa": false,
+        "text": "1992"
+      },
+      "description": "Nykarleby kyrka fick koppartak 1992.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Ny butikschef i Ateljé Victoria",
+      "date": {
+        "year": 2022,
+        "month": 11,
+        "circa": false,
+        "text": "den 8 november 2022"
+      },
+      "description": "Benita Nystrand behöll handarbetsaffären Ateljé Victoria i Nykarleby, men dottern Johanna Nystrand blev butikschef.",
+      "people": [
+        "Benita Nystrand",
+        "Johanna Nystrand"
+      ],
+      "places": [
+        "Ateljé Victoria"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Doris Liljeström",
+      "place": "Torggrillen",
+      "relation": "worked"
+    },
+    {
+      "person": "Benita Nystrand",
+      "place": "Ateljé Victoria",
+      "relation": "owned"
+    },
+    {
+      "person": "Benita Nystrand",
+      "place": "Ateljé Victoria",
+      "relation": "ran"
+    },
+    {
+      "person": "Johanna Nystrand",
+      "place": "Ateljé Victoria",
+      "relation": "worked",
+      "startYear": 2022
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    }
+  ],
   "contentHash": "97150b4dd914874d34a7fc3d86be7b35b9cbb78785dda2925ec1f5d724f54e51",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

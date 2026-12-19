@@ -1,19 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/nkby25_kl.html",
   "title": "Nykarlebystjärnor december 2025",
-  "summary": "Kurt Levlin fotograferade Nykarlebystjärnorna i stadens centrum första helgen i december 2025, bland annat vid esplanaden, Nykarleby museum och i Stadshuset. Bilderna visar också en ovanlig upphängning med grankvistar.",
+  "summary": "Första helgen i december 2025 fotograferade Kurt Levlin stadens julstjärnor, från esplanaden till museet och folkhögskolan. I Stadshuset hamnade en stjärna mitt bland konstnären Sachiko Mikis lerskulpturer. Sidan berättar också vad som tidigare fanns i korsningen med Bangatan.",
   "topics": [
-    "nykarlebystjärna",
-    "julpynt",
-    "stadshuset",
-    "konst"
+    "nykarlebystjärnan",
+    "jul",
+    "konst",
+    "butiker"
   ],
   "people": [
     {
       "name": "Kurt Levlin",
       "alternateNames": [],
-      "roles": [],
-      "description": "Besökte hemstaden och tog bilderna."
+      "roles": [
+        "fotograf"
+      ]
     },
     {
       "name": "Sachiko Miki",
@@ -21,21 +22,50 @@
       "roles": [
         "konstnär"
       ],
-      "description": "Donerade skulpturerna i Stadshuset efter ett besök sommaren 2024."
+      "description": "Skänkte lerskulpturer till staden efter ett besök sommaren 2024."
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättar om stjärnan vid museet."
+    },
+    {
+      "name": "Tina Svenlin",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Anne Mårtens",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Esplanaden",
+      "name": "Topeliusesplanaden",
       "kind": "street",
       "alternateNames": [],
-      "description": "Stadens stjärna vid esplanadens norra ände.",
       "geo": {
-        "lat": 63.5222646,
-        "lng": 22.5305322,
+        "lat": 63.523653,
+        "lng": 22.531456,
         "match": "name",
-        "gazetteerName": "esplanaden",
-        "gazetteerKind": "district",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusparken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Hade förr massor av björkar.",
+      "geo": {
+        "lat": 63.5251781,
+        "lng": 22.5308346,
+        "match": "name",
+        "gazetteerName": "topeliusparken",
+        "gazetteerKind": "landmark",
         "source": "manual"
       }
     },
@@ -53,9 +83,58 @@
       }
     },
     {
+      "name": "Nesslers tryckeri",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Topeliusesplanadens korsning med Bangatan",
+      "uses": [
+        {
+          "use": "tryckeri"
+        }
+      ]
+    },
+    {
+      "name": "Nordlings gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Senare Andelskassan.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
+      "geo": {
+        "lat": 63.52166921690244,
+        "lng": 22.529908755695946,
+        "match": "name",
+        "gazetteerName": "nylunds/nordlings gård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Hedströms",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Senare Stadshotellet och Handelslaget, där Sale nu är.",
+      "uses": [
+        {
+          "use": "hotell"
+        },
+        {
+          "use": "handelslag"
+        }
+      ]
+    },
+    {
       "name": "Nykarleby museum",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -68,7 +147,71 @@
     {
       "name": "Stadshuset",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "stadshus"
+        }
+      ]
+    },
+    {
+      "name": "Kristliga Folkhögskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Kredu"
+      ],
+      "uses": [
+        {
+          "use": "folkhögskola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5275083,
+        "lng": 22.5269437,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan i nykarleby",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Busstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -79,7 +222,7 @@
         "circa": false,
         "text": "sommaren 2024"
       },
-      "description": "Konstnären Sachiko Miki besöker Nykarleby och donerar skulpturerna i Stadshuset till staden.",
+      "description": "Konstnären Sachiko Miki besökte Nykarleby sommaren 2024 och skänkte därefter lerskulpturer till staden.",
       "people": [
         "Sachiko Miki"
       ],
@@ -89,8 +232,57 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topeliusesplanaden",
+        "Topeliusparken"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 2,
+      "places": [
+        "Topeliusesplanaden",
+        "Bangatan"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 2025
+    },
+    {
+      "image": 4,
+      "places": [
+        "Nykarleby museum"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 5,
+      "places": [
+        "Stadshuset",
+        "Busstationen",
+        "Normen",
+        "Klockstapeln"
+      ],
+      "year": 2025
+    },
+    {
+      "image": 6,
+      "places": [
+        "Kristliga Folkhögskolan"
+      ],
+      "year": 2025
+    }
+  ],
   "contentHash": "8ae1eb9710ab97cb00a866136ff5d4b8471f440882cc87a7d4e55c5fc3abea87",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

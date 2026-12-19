@@ -1,41 +1,141 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/kyrktallrik2.html",
-  "title": "Kyrktallrik från 1987",
-  "summary": "En kyrktallrik med Sankta Birgitta kyrka, signerad 1987 och gjord efter ett foto som Blomsteraffär Asta beställde. Sidan ber läsarna hitta de elva fel som finns i motivet.",
+  "title": "Kyrktallrik 1987",
+  "summary": "Blomsteraffär Asta beställde ett fat med Nykarleby kyrka, signerat B. Jarnild 1987 och gjort efter ett foto av Leif Sjöholm. Konstnären tog bort lampor, flaggstänger och ett trafikmärke. Baksidan berättar om kyrkan, byggd 1708 och ritad av Elias Brenner.",
   "topics": [
     "souvenirer",
     "kyrkan",
-    "sankta birgitta kyrka"
+    "1980-talet"
   ],
   "people": [
     {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ],
+      "description": "Tog fotot som fatet bygger på."
+    },
+    {
       "name": "B. Jarnild",
       "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Signerade fatet 1987."
+    },
+    {
+      "name": "Elias Brenner",
+      "alternateNames": [],
       "roles": [],
-      "description": "Signerade tallriken '-87'."
+      "description": "Ritade kyrkan enligt fatets text."
+    },
+    {
+      "name": "Daniel Hjulström",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Gjorde altartavlan samt tak- och väggmålningarna."
+    },
+    {
+      "name": "Lennart Segerstråle",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ],
+      "description": "Gjorde glasmålningarna."
     }
   ],
   "places": [
     {
-      "name": "sankta birgitta kyrkan",
-      "kind": "landmark",
+      "name": "Kyrkan",
+      "kind": "building",
       "alternateNames": [
-        "Sankta Birgitta kyrka"
+        "Sancta Birgitta kyrka"
       ],
+      "description": "Byggd 1708.",
       "geo": {
-        "lat": 63.522607735052134,
-        "lng": 22.526510424138955,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "sankta birgitta kyrkan",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Blomsteraffär Asta",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "blomsteraffär"
+        }
+      ]
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
         "gazetteerKind": "building",
         "source": "manual"
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Kyrkan byggs",
+      "date": {
+        "year": 1708,
+        "circa": false,
+        "text": "Byggd 1708"
+      },
+      "description": "Sancta Birgitta kyrka i Nykarleby byggdes 1708 och ritades av Elias Brenner.",
+      "people": [
+        "Elias Brenner"
+      ],
+      "places": [
+        "Kyrkan"
+      ]
+    },
+    {
+      "title": "Kyrktallriken görs",
+      "date": {
+        "year": 1987,
+        "circa": false,
+        "text": "-87"
+      },
+      "description": "B. Jarnild signerade 1987 ett fat med Nykarleby kyrka som Blomsteraffär Asta hade beställt.",
+      "people": [
+        "B. Jarnild",
+        "Leif Sjöholm"
+      ],
+      "places": [
+        "Kyrkan",
+        "Blomsteraffär Asta"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkan"
+      ],
+      "year": 1987
+    }
+  ],
   "contentHash": "50b8f692f68ca99dbc62c13d58414663f5279825a8a6614921d09baa403d01c8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

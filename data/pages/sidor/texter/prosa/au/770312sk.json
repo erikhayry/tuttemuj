@@ -1,19 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/770312sk.htm",
-  "title": "Beskattningen och romantiskt i Åbo Underrättelser 1877",
-  "summary": "Korrespondens 5 mars 1877: stadens inkomstbeskattning, där G. M. Hedström, Grundfeldt och Häggblom är högst taxerade. Därtill en berättelse om bonden Johan Sorfvist och hans hustru som gifte sig i Nykarleby kyrka och dog med en veckas mellanrum efter ett långt äktenskap.",
+  "title": "Beskattningen och Romantiskt, Åbo Underrättelser 1877",
+  "summary": "Samma kyrkorgel som spelat bröllopsmarsch för Johan Sorvist och Brita Stina spelade sorgmusik när de begravdes tillsammans i mars 1877. De hade varit gifta i omkring 40 år och dog inom en vecka i lunginflammation. Brevet räknar också upp stadens högst beskattade, med handlanden G. M. Hedström i topp.",
   "topics": [
-    "beskattning",
-    "släkter",
-    "äktenskap"
+    "begravning",
+    "bröllop",
+    "kärlek",
+    "skatter",
+    "handelsmän"
   ],
   "people": [
+    {
+      "name": "Johan Sorvist",
+      "alternateNames": [
+        "Johan Sorfvist",
+        "Sorfvist-Jutt"
+      ],
+      "deathYear": 1877,
+      "roles": [
+        "bonde"
+      ],
+      "description": "Dog 64 år gammal i lunginflammation, inom en vecka från sin hustru."
+    },
+    {
+      "name": "Brita Stina Sorvist",
+      "alternateNames": [
+        "Brita Stina"
+      ],
+      "deathYear": 1877,
+      "roles": [],
+      "description": "Från Forsby. Dog 62 år gammal."
+    },
     {
       "name": "G. M. Hedström",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Högst beskattad i Nykarleby för 1876."
     },
     {
       "name": "C. Grundfeldt",
@@ -26,7 +50,8 @@
       "name": "A. Häggblom",
       "alternateNames": [],
       "roles": [
-        "konsul"
+        "konsul",
+        "fabriksägare"
       ]
     },
     {
@@ -37,19 +62,29 @@
       ]
     },
     {
-      "name": "Johan Sorfvist",
-      "alternateNames": [
-        "Sorfvist-Jutt"
-      ],
+      "name": "N. Malmberg",
+      "alternateNames": [],
       "roles": [
-        "bonde"
-      ]
+        "apotekare"
+      ],
+      "description": "Hans dödsbo beskattades för inkomster från Keppo såg."
     },
     {
-      "name": "Brita Stina",
+      "name": "O. v. Essen",
+      "alternateNames": [
+        "Otto von Essen"
+      ],
+      "roles": [
+        "patron"
+      ],
+      "description": "Hans dödsbo beskattades för inkomster från Keppo såg."
+    },
+    {
+      "name": "V. Heikel",
       "alternateNames": [],
-      "roles": [],
-      "description": "Johan Sorfvists maka från Forsby."
+      "roles": [
+        "lektor"
+      ]
     }
   ],
   "places": [
@@ -57,6 +92,12 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här vigdes och jordfästes makarna Sorvist.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -69,12 +110,19 @@
     {
       "name": "Nykarleby begravningsplats",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Begravningsplatsen fick en ny del, som skulle få järnport 1877.",
+      "uses": [
+        {
+          "use": "begravningsplats"
+        }
+      ]
     },
     {
       "name": "Forsby",
       "kind": "village",
       "alternateNames": [],
+      "description": "Brita Stinas hemby.",
       "geo": {
         "lat": 63.49979843502178,
         "lng": 22.54475819706958,
@@ -83,45 +131,80 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Keppo såg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Såg som apotekare N. Malmberg och O. v. Essen hade ägt gemensamt.",
+      "uses": [
+        {
+          "use": "såg"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Makarna Sorfvist begravs",
+      "title": "Makarna Sorvist begravs",
       "date": {
         "year": 1877,
         "month": 3,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "Den 3 dennes"
       },
-      "description": "Johan Sorfvist och hans maka Brita Stina, som dött med en veckas mellanrum, jordfästes i Nykarleby kyrka och begravdes samma dag.",
+      "description": "Johan Sorvist och hans hustru Brita Stina, som dött inom samma vecka, jordfästes i Nykarleby kyrka och fördes på var sin likvagn till begravningsplatsen.",
       "people": [
-        "Johan Sorfvist",
-        "Brita Stina"
+        "Johan Sorvist",
+        "Brita Stina Sorvist"
       ],
       "places": [
         "Nykarleby kyrka",
         "Nykarleby begravningsplats"
       ]
+    },
+    {
+      "title": "Skatt för stadens utgifter",
+      "date": {
+        "year": 1877,
+        "circa": false,
+        "text": "för det löpande året"
+      },
+      "description": "Nykarlebyborna skulle betala 9 000 mark i skatt 1877 för att täcka bland annat reparationer av stadens byggnader och bro.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Ett par som gifte sig under brudmarsch i Nykarleby kyrka för 40 år sedan dör med en veckas mellanrum. Samma orgel som spelade glad bröllopsmarsch spelar nu sorgmusik när de följs åt på två likvagnar.",
-    "reason": "Starkt, rörande symmetriskt slut på ett helt liv.",
+    "potential": "high",
+    "pitch": "För fyrtio år sedan gick ett ungt par fram till altaret till en glad marsch på orgeln. Nu dör de inom en vecka från varandra, och vid samma altare och till samma orgel följer barn, barnbarn och en lång procession dem ut på två likvagnar.",
+    "reason": "Bröllopet och begravningen speglar varandra och ger en enkel, rörande bildberättelse.",
     "characters": [
-      "Johan Sorfvist",
-      "Brita Stina"
+      "Johan Sorvist",
+      "Brita Stina Sorvist"
     ],
     "places": [
-      "Nykarleby kyrka"
+      "Nykarleby kyrka",
+      "Nykarleby begravningsplats"
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "N. Malmberg",
+      "place": "Keppo såg",
+      "relation": "owned"
+    },
+    {
+      "person": "O. v. Essen",
+      "place": "Keppo såg",
+      "relation": "owned"
+    }
+  ],
   "images": [],
   "contentHash": "0b8faaedfa88426c77a5e268fe23f20537d4292066552c88b9233beecd51175d",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

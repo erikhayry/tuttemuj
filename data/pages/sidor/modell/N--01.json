@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/N--01.HTM",
-  "title": "Stadsmodellen från norr",
-  "summary": "Stadsmodellen sedd från norr, med Topeliusparken längst fram och Lybeckska gården vid älven. Torget, Normalskolan och Storbron syns i bakgrunden.",
+  "title": "Stadsmodellen från norr: Topeliusparken och Lybeckska gården",
+  "summary": "Stadsmodellen av Nykarleby från norr, med Topeliusparken längst fram och Lybeckska gården vid älven. Till höger syns Nybroforsen och längre bort torget, Normalskolan, kyrkan och Storbron.",
   "topics": [
-    "stadsmodell",
-    "utsikt"
+    "stadsmodellen",
+    "stadsbild"
   ],
   "people": [],
   "places": [
@@ -25,6 +25,7 @@
       "name": "Lybeckska gården",
       "kind": "building",
       "alternateNames": [],
+      "description": "Ligger närmast älven på modellen.",
       "geo": {
         "lat": 63.524822180066515,
         "lng": 22.529184560208723,
@@ -48,7 +49,7 @@
       }
     },
     {
-      "name": "Nykarleby torg",
+      "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
       "geo": {
@@ -63,14 +64,27 @@
     {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [
-        "Normen"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
         "match": "name",
         "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
@@ -91,8 +105,24 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topeliusparken",
+        "Lybeckska gården",
+        "Nybroforsen",
+        "Torget",
+        "Normalskolan",
+        "Nykarleby kyrka",
+        "Storbron"
+      ]
+    }
+  ],
   "contentHash": "056d9d6ff11d41de3b7f20beed2c0b3b01a2b64bc8aa8f0468efbe36801ae335",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/NV-02.HTM",
-  "title": "Stadsmodellen från nordväst",
-  "summary": "Från nordväst syns seminarieområdet, med granen som också finns på flera vykort. Kosthållet och Lybeckska huset syns också.",
+  "title": "Stadsmodellen från nordväst: seminarieområdet",
+  "summary": "Seminarieområdet på stadsmodellen, med huvudbyggnaden, verkstadsbyggnaden och kosthållet. Mellan de två första skymtar granen som också syns på flera vykort, och över älven anas Lybeckska huset.",
   "topics": [
-    "stadsmodell",
-    "seminarium"
+    "stadsmodellen",
+    "stadsbild",
+    "seminariet"
   ],
   "people": [],
   "places": [
@@ -22,10 +23,21 @@
       }
     },
     {
-      "name": "Kosthållet",
+      "name": "Seminariets huvudbyggnad",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Syns till vänster i bilden.",
+      "alternateNames": []
+    },
+    {
+      "name": "Seminariets verkstadsbyggnad",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Seminariets kosthåll",
+      "kind": "building",
+      "alternateNames": [
+        "Kosthållet"
+      ],
       "geo": {
         "lat": 63.526229379193424,
         "lng": 22.525960855692333,
@@ -36,16 +48,36 @@
       }
     },
     {
+      "name": "Seminariegranen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Granen mellan huvudbyggnaden och verkstadsbyggnaden syns också på flera vykort."
+    },
+    {
       "name": "Lybeckska huset",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Ligger på andra sidan älven."
+      "alternateNames": []
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminarieområdet",
+        "Seminariets huvudbyggnad",
+        "Seminariets verkstadsbyggnad",
+        "Seminariets kosthåll",
+        "Seminariegranen",
+        "Lybeckska huset"
+      ]
+    }
+  ],
   "contentHash": "5e81ad90aaa0ba052f44bf22317a6cbd5df387531fa0e1fd3ca707e0ed237679",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

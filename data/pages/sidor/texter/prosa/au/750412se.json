@@ -1,28 +1,102 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/750412se.htm",
-  "title": "Korrespondens från Nykarleby i Åbo Underrättelser 1875",
-  "summary": "Nabopolassar skriver 6 april 1875 om förändringar i staden: gamla tjänstemän har lämnat, och lärarseminariet står inför öppnande med normalskolan. Han tar upp lärartjänster, borgmästarens lön, hantverkare och en harpkonsert i seminariets sal.",
+  "title": "Seminariet, elementarskolan och stadens skräddare, Åbo Underrättelser 1875",
+  "summary": "Våren 1875 byggde Nykarleby dyra hus för sitt nya folkskollärarseminarium, medan den lägre elementarskolan med 40 elever skulle läggas ner. Samma kväll som brevet skrevs spelade harpvirtuosen Adolf Sjödén i seminariets solennitetssal. Skribenten suckar över att Vasa, som tog stadens trivialskola 1684, nu även tar den enda skräddaren.",
   "topics": [
     "seminariet",
-    "skolväsen",
-    "hantverk",
-    "stadsliv"
+    "skola",
+    "hantverkare",
+    "musik",
+    "kommunalförvaltning"
   ],
   "people": [
+    {
+      "name": "Blank",
+      "alternateNames": [],
+      "roles": [
+        "doktor"
+      ],
+      "description": "Rättfram läkare som sörjdes av tacksamma landsmän."
+    },
+    {
+      "name": "Karsten",
+      "alternateNames": [],
+      "roles": [
+        "rektor"
+      ],
+      "description": "Flyttade från staden."
+    },
+    {
+      "name": "K. Appelqvist",
+      "alternateNames": [],
+      "roles": [
+        "elementarlärare"
+      ],
+      "description": "Flyttade från staden."
+    },
+    {
+      "name": "Höckert",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ],
+      "description": "Lämnade staden för Vasa hovrätt."
+    },
+    {
+      "name": "Falck",
+      "alternateNames": [],
+      "roles": [
+        "tullförvaltare"
+      ],
+      "description": "Känd för att ordna glada fester."
+    },
+    {
+      "name": "Stromberg",
+      "alternateNames": [],
+      "roles": [
+        "polismästare",
+        "baron"
+      ]
+    },
+    {
+      "name": "Kullman",
+      "alternateNames": [],
+      "roles": [
+        "prost",
+        "pedagog"
+      ]
+    },
+    {
+      "name": "Forsén",
+      "alternateNames": [],
+      "roles": [
+        "fiskal"
+      ]
+    },
+    {
+      "name": "Cygnaeus",
+      "alternateNames": [],
+      "roles": [
+        "folkskolornas överinspektor",
+        "pastor"
+      ]
+    },
     {
       "name": "V. Heikel",
       "alternateNames": [],
       "roles": [
         "lektor"
-      ]
+      ],
+      "description": "Lärare vid seminariet, ensam på förslag till en tjänst vid universitetet i Helsingfors."
     },
     {
       "name": "G. Hedström",
       "alternateNames": [],
       "roles": [
-        "filosofiekandidat",
-        "lärare"
-      ]
+        "lärare",
+        "filosofie kandidat"
+      ],
+      "description": "Lärare vid stadens privata fruntimmersskola, nämnd som efterträdare till Heikel."
     },
     {
       "name": "Adolf Sjödén",
@@ -30,27 +104,24 @@
       "roles": [
         "harpvirtuos"
       ]
-    },
-    {
-      "name": "Kullman",
-      "alternateNames": [],
-      "roles": [
-        "prost"
-      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby seminarium",
+      "name": "Seminariet",
       "kind": "building",
-      "alternateNames": [
-        "seminariet"
+      "alternateNames": [],
+      "description": "Folkskollärarseminarium vars byggnader uppfördes av Nykarleby stad.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
       ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "nykarleby seminarium",
+        "gazetteerName": "seminariet",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -59,37 +130,80 @@
       "name": "Nygårds bryggeri",
       "kind": "building",
       "alternateNames": [],
+      "description": "Bryggeri som 1875 snart fyllde elva år.",
       "uses": [
         {
           "use": "bryggeri"
+        }
+      ]
+    },
+    {
+      "name": "Lägre elementarskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Skola med 40 elever 1875, föreslagen för indragning när normalskolan skulle öppna.",
+      "uses": [
+        {
+          "use": "skola"
         }
       ]
     }
   ],
   "events": [
     {
+      "title": "Trivialskolan flyttas till Vasa",
+      "date": {
+        "year": 1684,
+        "circa": false,
+        "text": "År 1684"
+      },
+      "description": "Nykarleby förlorade sin trivialskola till Vasa 1684.",
+      "people": [],
+      "places": []
+    },
+    {
       "title": "Harpkonsert i seminariet",
       "date": {
         "year": 1875,
         "month": 4,
         "day": 6,
-        "circa": false
+        "circa": false,
+        "text": "i afton (brev den 6 april 1875)"
       },
-      "description": "Harpvirtuosen Adolf Sjödén gav en konsert i seminariets solennitetssal.",
+      "description": "Harpvirtuosen Adolf Sjödén gav konsert i solennitetssalen i seminariet i Nykarleby.",
       "people": [
         "Adolf Sjödén"
       ],
       "places": [
-        "Nykarleby seminarium"
+        "Seminariet"
       ]
+    },
+    {
+      "title": "Borgmästaren nekas extra lön",
+      "date": {
+        "year": 1875,
+        "month": 3,
+        "day": 31,
+        "circa": false,
+        "text": "den 31 sistlidne mars"
+      },
+      "description": "Rådhusstämman i Nykarleby sade nej till borgmästarens begäran om särskild lön för notariearbete åt kommunen.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "V. Heikel",
+      "place": "Seminariet",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "bfe385057c4b9496fde303dc3cdcb27c3450bccc368c73fb3b91932828b05532",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

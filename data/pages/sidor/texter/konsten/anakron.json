@@ -1,32 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/konsten/anakron.html",
   "title": "Anakronistiska fotomontage av Johan Pensar",
-  "summary": "Johan Pensar har gjort fotomontage som jämför gamla bilder med nutida foton av Bönehuset i Socklot, Bangatan, Kyrkbrunnen, Forsvik, Stora bron och Sancta Birgitta kyrka. Kyrkbrunnen är flyttad från Normens gårdsplan sedan originalbilden togs.",
+  "summary": "Johan Pensar har blandat gamla och nya fotografier från samma platser, så att till exempel ett tyskt krigsflygplan står på en åker i Socklot bredvid en nutida hund. Montagen visar också Bangatan, kyrkbrunnen, Forsvik, Stora bron och kyrkan. Bilderna finns även vid Juthbacka.",
   "topics": [
     "fotomontage",
-    "nykarlebys historia",
-    "konst"
+    "konst",
+    "fotografi"
   ],
   "people": [
     {
       "name": "Johan Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotade de nutida bilderna och gjorde montagen."
+      "roles": [
+        "fotograf"
+      ],
+      "description": "Fotade nutida bilder och gjorde montagen."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [],
-      "description": "Fotograferad med beaglen Affe och ett flygplan på en åker i Socklot."
+      "description": "Är med på ett av montagen med beageln Affe."
+    },
+    {
+      "name": "Spolander",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ],
+      "description": "Tog originalbilden från Forsvik."
     }
   ],
   "places": [
     {
-      "name": "Bönehuset",
+      "name": "Socklot bönehus",
       "kind": "building",
-      "alternateNames": [],
-      "description": "I Socklot."
+      "alternateNames": [
+        "Bönehuset"
+      ]
     },
     {
       "name": "Socklot",
@@ -69,14 +80,32 @@
       }
     },
     {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [
+        "Normalskolan"
+      ],
+      "description": "Brunnen stod tidigare på gårdsplanen här.",
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Forsvik",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": []
     },
     {
       "name": "Stora bron",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Storbron"
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -90,7 +119,7 @@
       "name": "Sancta Birgitta kyrka",
       "kind": "building",
       "alternateNames": [
-        "Kyrkan"
+        "Nykarleby kyrka"
       ],
       "geo": {
         "lat": 63.5225543,
@@ -102,25 +131,64 @@
       }
     },
     {
-      "name": "Normalskolan",
+      "name": "Juthbacka",
       "kind": "building",
-      "alternateNames": [
-        "Normen"
-      ],
+      "alternateNames": [],
+      "description": "Här finns fotografierna också.",
       "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
+        "lat": 63.5157,
+        "lng": 22.5246,
         "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
       }
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Socklot"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Bangatan"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Kyrkbrunnen"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Forsvik"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Stora bron"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Sancta Birgitta kyrka"
+      ]
+    }
+  ],
   "contentHash": "ff185210a860470a7c04007d0abfdb6b963a67073980f82ad7feb5d9cdb4b86d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/ritning/normalskolan04.html",
   "title": "Ritningar till Normalskolans nya hus",
-  "summary": "Normalskolan byggdes 1906–07 i jugendstil efter ritningar av arkitekt Karl Viktor Reinius och togs i bruk i januari 1908. Skolan var stadens ståtligaste byggnad tills den togs ur bruk våren 2014.",
+  "summary": "Normalskolan i jugendstil byggdes 1906–07 efter ritningar av arkitekten Karl Viktor Reinius och togs i bruk i januari 1908. Det första förslaget hade små torn, jordglob och Minervas uggla, men de ströks. Våren 2014 togs huset ur bruk efter hälsoproblem.",
   "topics": [
-    "Normalskolan",
-    "jugendstil",
-    "bygghistoria",
-    "skola"
+    "skola",
+    "jugend",
+    "arkitektur",
+    "ritningar"
   ],
   "people": [
     {
@@ -15,7 +15,15 @@
       "roles": [
         "arkitekt"
       ],
-      "description": "Gjorde ritningarna från 1904."
+      "description": "Ritade Normalskolan."
+    },
+    {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
+      "roles": [
+        "bildredaktör"
+      ],
+      "description": "Tillhandahöll ritningarna."
     }
   ],
   "places": [
@@ -24,6 +32,14 @@
       "kind": "building",
       "alternateNames": [
         "Normen"
+      ],
+      "description": "Byggd 1906–07 i jugendstil.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1908,
+          "endYear": 2014
+        }
       ],
       "geo": {
         "lat": 63.52274980000001,
@@ -38,9 +54,10 @@
       "name": "Seminariegatan",
       "kind": "street",
       "alternateNames": [
+        "Västra Långgatan",
         "Westra Långgatan"
       ],
-      "description": "Fick namnet Seminariegatan i stadsplanen 1912.",
+      "description": "Hette Västra Långgatan före stadsplanen av 1912.",
       "geo": {
         "lat": 63.5261522,
         "lng": 22.5248821,
@@ -49,21 +66,52 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [
+        "Rådhusboulevarden"
+      ],
+      "description": "Hette Rådhusboulevarden i stadsplanen av 1858.",
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Ritningarna godkänns i Senaten",
+      "title": "Ritningarna fastställs",
       "date": {
         "year": 1905,
         "month": 2,
         "day": 20,
-        "circa": false
+        "circa": false,
+        "text": "den 20 Februari 1905"
       },
-      "description": "Ritningen för Normalskolan godkändes av Ekonomidepartementet i Kejserliga Senaten.",
+      "description": "Senatens ekonomidepartement fastställde den 20 februari 1905 ritningarna till Normalskolan i Nykarleby.",
       "people": [
         "Karl Viktor Reinius"
       ],
+      "places": [
+        "Normalskolan"
+      ]
+    },
+    {
+      "title": "Normalskolan byggs",
+      "date": {
+        "year": 1906,
+        "endYear": 1907,
+        "circa": false,
+        "text": "1906–07"
+      },
+      "description": "Normalskolan i Nykarleby byggdes 1906–07 i jugendstil.",
+      "people": [],
       "places": [
         "Normalskolan"
       ]
@@ -73,9 +121,10 @@
       "date": {
         "year": 1908,
         "month": 1,
-        "circa": false
+        "circa": false,
+        "text": "januari 1908"
       },
-      "description": "Normalskolan togs i bruk i januari 1908.",
+      "description": "Normalskolans nya hus i Nykarleby togs i bruk i januari 1908.",
       "people": [],
       "places": [
         "Normalskolan"
@@ -85,9 +134,10 @@
       "title": "Normalskolan tas ur bruk",
       "date": {
         "year": 2014,
-        "circa": false
+        "circa": false,
+        "text": "våren 2014"
       },
-      "description": "Normalskolan togs ur bruk våren 2014.",
+      "description": "Normalskolan i Nykarleby togs ur bruk våren 2014 efter att elever och lärare börjat få hälsoproblem.",
       "people": [],
       "places": [
         "Normalskolan"
@@ -95,8 +145,48 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "map",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Normalskolan",
+        "Seminariegatan"
+      ],
+      "year": 1904
+    },
+    {
+      "image": 2,
+      "places": [
+        "Normalskolan"
+      ],
+      "year": 1904
+    },
+    {
+      "image": 3,
+      "places": [
+        "Normalskolan"
+      ],
+      "year": 1904
+    },
+    {
+      "image": 4,
+      "places": [
+        "Normalskolan"
+      ],
+      "year": 1904
+    },
+    {
+      "image": 5,
+      "places": [
+        "Normalskolan"
+      ],
+      "year": 1904
+    }
+  ],
   "contentHash": "d34fccdb24e8d58cc95e3adfe546250e26911acf1f59d8390b22910226c89835",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

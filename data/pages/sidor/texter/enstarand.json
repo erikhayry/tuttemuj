@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/enstarand.htm",
   "title": "Utsikten från Zacharias Topelius vindsfönster",
-  "summary": "Zacharias Topelius dikt En vindskammare från 1889 beskriver utsikten från hans vindsfönster mot älven, Nybroforsen och kyrkans torn. Sidan jämför den äldre vyn ca 1900 med hur utsikten ser ut idag.",
+  "summary": "Från sitt vindsfönster såg Zacharias Topelius älven, Nybroforsen, Storbron och kyrktornet. Ett foto från omkring 1900 jämförs med hans dikt \"En vindskammare\", där han minns hur mor hade allt i ordning när studenten kom hem efter terminen.",
   "topics": [
-    "topelius",
-    "dikt",
-    "vindskammare",
+    "zacharias topelius",
+    "poesi",
+    "älven",
     "utsikt"
   ],
   "people": [
@@ -13,24 +13,38 @@
       "name": "Zacharias Topelius",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "författare",
+        "skald"
       ],
-      "description": "Skrev dikten och bodde i vindskammaren."
+      "description": "Skrev dikten En vindskammare (Ljung, 1889)."
     }
   ],
   "places": [
     {
-      "name": "Sankta Birgitta kyrka",
-      "kind": "building",
+      "name": "Nybroviken",
+      "kind": "waterbody",
       "alternateNames": [],
-      "description": "Kyrkans torn syns från vindsfönstret.",
+      "description": "Vik i Nykarleby älv.",
       "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
+        "lat": 63.5263362,
+        "lng": 22.5293878,
         "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
+        "gazetteerName": "nybroviken",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
       }
     },
     {
@@ -47,22 +61,10 @@
       }
     },
     {
-      "name": "Nybroviken",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5263362,
-        "lng": 22.5293878,
-        "match": "name",
-        "gazetteerName": "nybroviken",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Syns ovanför Nybroforsen.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -86,6 +88,21 @@
       }
     },
     {
+      "name": "S:ta Birgitta kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby kyrka"
+      ],
+      "geo": {
+        "lat": 63.522607735052134,
+        "lng": 22.526510424138955,
+        "match": "name",
+        "gazetteerName": "sankta birgitta kyrkan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Lybeckska gården",
       "kind": "building",
       "alternateNames": [],
@@ -101,22 +118,41 @@
   ],
   "events": [
     {
-      "title": "Topelius skriver dikten En vindskammare",
+      "title": "Vyn från Topelius vindsfönster fotograferas",
       "date": {
-        "year": 1889,
-        "circa": false,
-        "text": "1889"
+        "year": 1900,
+        "circa": true,
+        "text": "Ca 1900"
       },
-      "description": "Zacharias Topelius skriver dikten En vindskammare, som beskriver utsikten från hans vindsfönster.",
+      "description": "J. Wahlbergs förlag gav ut ett foto av Nybroviken, Storbron och kyrkan i Nykarleby, den utsikt som Topelius beskriver i En vindskammare.",
       "people": [
         "Zacharias Topelius"
       ],
-      "places": []
+      "places": [
+        "Nybroviken",
+        "Storbron",
+        "S:ta Birgitta kyrka"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nybroviken",
+        "Nybroforsen",
+        "Storbron",
+        "Tullstranden",
+        "S:ta Birgitta kyrka",
+        "Lybeckska gården"
+      ]
+    }
+  ],
   "contentHash": "1264038ab5c90b7e27784b3a8e7b043f10ad1826caf5147887411e0d34598bed",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

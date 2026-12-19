@@ -1,26 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/lykta.html",
   "title": "Lykta dekorerad med Nykarlebystjärnor",
-  "summary": "En lykta dekorerad med Nykarlebystjärnor visas i adventskalendern 2013, lucka 11. Bakgrunden visar apoteket i den tidigare Poliskammarens lokal, och bilden är tillhandahållen av Stig Haglund.",
+  "summary": "En elev vid Topeliusgymnasiets företagslinje har gjort en lykta med Nykarlebystjärnor. I bakgrunden syns apoteket, som tagit över Poliskammarens lokal, tidigare Kemikalia och Asgård.",
   "topics": [
     "nykarlebystjärnan",
-    "lykta",
-    "adventskalendern"
+    "jul",
+    "hantverk",
+    "skola"
   ],
   "people": [
     {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll bilden."
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Apoteket",
       "kind": "building",
-      "alternateNames": [],
-      "description": "I den f.d. Poliskammarens lokal.",
+      "alternateNames": [
+        "Asgård",
+        "Kemikalia",
+        "Poliskammaren"
+      ],
+      "description": "Tog över Poliskammarens lokal, tidigare Kemikalia och Asgård.",
+      "uses": [
+        {
+          "use": "apotek"
+        },
+        {
+          "use": "poliskammare"
+        }
+      ],
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -29,12 +41,32 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Topeliusgymnasiet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gymnasium"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Apoteket"
+      ]
+    }
+  ],
   "contentHash": "35ec5c1f80de11dc893484bb6ffe4a41139aca3a17a078f2ae90860b59af58d8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:23.882Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

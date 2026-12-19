@@ -1,26 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1995lucia.htm",
-  "title": "Nykarlebys Lucia 1995: Sara Finskas med tärnorna Jenny Sundqvist och Sari Järvenpää",
-  "summary": "Nykarlebys Lucia 1995 var Sara Finskas med tärnorna Jenny Sundqvist och Sari Järvenpää. Tidningstext om luciatåget som startade klockan 18.02 från Hagalund med ryttare från Nykarleby ridklubb.",
+  "title": "Nykarlebys Lucia 1995: Sara Finskas",
+  "summary": "Klockan 18.02 gav sig luciatåget med Sara Finskas från Jeppo av från Hagalund 1995. I snålblåsten vågade sig bara en enda stjärngosse med, under sin höga hatt. Efter kröningen på torget bjöds det på kaffe och fest i Normens skola.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "julfrid",
+    "stjärngossar",
+    "1990-talet"
   ],
   "people": [
     {
       "name": "Sara Finskas",
       "alternateNames": [],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "lucia"
+      ],
+      "description": "Nykarlebys lucia 1995, från Jeppo."
     },
     {
       "name": "Jenny Sundqvist",
       "alternateNames": [],
       "roles": [
         "tärna"
-      ]
+      ],
+      "description": "Från Socklot."
     },
     {
       "name": "Sari Järvenpää",
@@ -28,14 +32,32 @@
       "roles": [
         "tärna"
       ]
+    },
+    {
+      "name": "Stig Östdahl",
+      "alternateNames": [],
+      "roles": [
+        "stadsdirektör"
+      ]
+    },
+    {
+      "name": "Michael Karlsson",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Hagalund pensionärscenter",
+      "name": "Hagalund",
       "kind": "building",
-      "alternateNames": [
-        "Hagalund"
+      "alternateNames": [],
+      "description": "Luciatågets startplats.",
+      "uses": [
+        {
+          "use": "pensionärshem"
+        }
       ],
       "geo": {
         "lat": 63.519185566198,
@@ -45,26 +67,86 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [
+        "Nykarleby torg"
+      ],
+      "description": "Här kröntes lucian.",
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [
+        "Normens skola"
+      ],
+      "description": "Här hölls luciafesten 1995.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Sara Finskas",
       "date": {
         "year": 1995,
-        "circa": false
+        "month": 12,
+        "day": 13,
+        "circa": false,
+        "text": "den trettonde december"
       },
+      "description": "Sara Finskas från Jeppo åkte släde från Hagalund till torget i Nykarleby, där hon kröntes till lucia, och festen hölls i Normens skola.",
       "people": [
-        "Sara Finskas"
+        "Sara Finskas",
+        "Jenny Sundqvist",
+        "Sari Järvenpää",
+        "Stig Östdahl"
       ],
       "places": [
-        "Hagalund pensionärscenter"
+        "Hagalund",
+        "Torget",
+        "Normen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1995
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1995
+    }
+  ],
   "contentHash": "b39f89331462b34ab7fe3efa444a15b8560bd11cedf0122d0fc820205fcd4bdf",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

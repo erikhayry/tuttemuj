@@ -1,26 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1957lucia.htm",
   "title": "Nykarlebys Lucia 1957: Gea Hägg",
-  "summary": "Nykarlebys Lucia 1957 var Gea Hägg. Tidningstext om luciavalet bland fem kandidater, tåget från Sockenstugan längs Kyrkogatan och balen på Karleborg. Lucian kom från Kovjoki.",
+  "summary": "Gea Hägg från Kovjoki valdes bland fem kandidater till Nykarlebys lucia 1957, den sista som idrottsklubben NIK ordnade. Den 13 december skulle luciatåget med ridande härolder gå från Sockenstugan längs Kyrkogatan till torget, följt av bal på Karleborg.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "välgörenhet",
+    "1950-talet"
   ],
   "people": [
     {
       "name": "Gea Hägg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gea Vikström"
+      ],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "lucia"
+      ],
+      "description": "Från Kovjoki, Nykarlebys lucia 1957."
     }
   ],
   "places": [
     {
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här hölls luciavalet och luciabalen.",
+      "uses": [
+        {
+          "use": "festlokal"
+        }
+      ],
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Sockenstugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Luciatågets startplats.",
       "geo": {
         "lat": 63.52121940637777,
         "lng": 22.52634999385902,
@@ -44,24 +68,33 @@
       }
     },
     {
-      "name": "Karleborg",
+      "name": "De Gamlas Hem",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
       "geo": {
-        "lat": 63.52419927115089,
-        "lng": 22.536381564668112,
+        "lat": 63.5250366,
+        "lng": 22.5294727,
         "match": "name",
-        "gazetteerName": "karleborg",
+        "gazetteerName": "de gamlas hem",
         "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
-      "name": "Nykarleby torg",
+      "name": "Esplanadgatan",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Torget",
       "kind": "landmark",
-      "alternateNames": [
-        "torget"
-      ],
+      "alternateNames": [],
+      "description": "Här väntade manskör, recitation och stjärngossar.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -70,26 +103,58 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Lucians hemby.",
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Gea Hägg",
       "date": {
         "year": 1957,
-        "circa": false
+        "month": 12,
+        "day": 13,
+        "circa": false,
+        "text": "den 13 december"
       },
+      "description": "Gea Hägg från Kovjoki var Nykarlebys lucia 1957, med luciatåg från Sockenstugan till torget och bal på Karleborg på programmet.",
       "people": [
         "Gea Hägg"
       ],
       "places": [
-        "Sockenstugan"
+        "Sockenstugan",
+        "Kyrkogatan",
+        "De Gamlas Hem",
+        "Esplanadgatan",
+        "Torget",
+        "Karleborg"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1957
+    }
+  ],
   "contentHash": "740e9d2042f2a5ce94bce09bf2affa61444239bcb83e96bc8b3fd5813a56f244",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:52:35.917Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/agreng/div/leosmdor.htm",
-  "title": "Leo Ågrens berättelse om hur han blev författare i En man gick genom stormen. Leo Ågrens liv och diktning av Gösta Ågren",
-  "summary": "Leo Ågren berättar i ett brev från 21 juli 1954 hur han som tolvåring fick idén att bli författare när han läste en berättelse om Stevenson på Ida Granlunds kafé i Nykarleby. Utdraget är ur Gösta Ågrens bok om honom.",
+  "title": "Leo Ågrens berättelse om hur han blev författare",
+  "summary": "På Ida Granlunds kafé i Nykarleby bestämde sig tolvåringen Leo Ågren för att bli författare. Det var under en frukostrast från skolan, när han läste om Robert Louis Stevenson i en veckotidning. Fjorton år senare, 1954, berättade han om det i ett brev när hans första roman skulle komma ut.",
   "topics": [
-    "Leo Ågren",
+    "leo ågren",
     "författare",
-    "barndom"
+    "caféer",
+    "barndomsminnen"
   ],
   "people": [
     {
@@ -13,28 +14,24 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Berättar i ett brev om hur han bestämde sig för att skriva."
     },
     {
       "name": "Gösta Ågren",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev boken som texten kommer från."
     },
     {
       "name": "Ida Granlund",
       "alternateNames": [],
       "roles": [
-        "kaféägare"
-      ]
-    },
-    {
-      "name": "Robert Louis Stevenson",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+        "caféidkare"
+      ],
+      "description": "Hade kafé i Nykarleby."
     }
   ],
   "places": [
@@ -42,33 +39,57 @@
       "name": "Ida Granlunds kafé",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kafé i Nykarleby som upphört."
+      "description": "Fanns inte längre kvar 1954.",
+      "uses": [
+        {
+          "use": "café"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Brev om hur Leo blev författare",
+      "title": "Leo Ågren berättar hur han blev författare",
       "date": {
         "year": 1954,
         "month": 7,
         "day": 21,
-        "circa": false
+        "circa": false,
+        "text": "den 21 juli 1954"
       },
-      "description": "Leo Ågren skrev ett brev där han berättade hur han som tolvåring bestämde sig för att bli författare.",
+      "description": "Leo Ågren berättade i ett brev att han som tolvåring på Ida Granlunds kafé i Nykarleby bestämde sig för att bli författare.",
       "people": [
-        "Leo Ågren"
+        "Leo Ågren",
+        "Ida Granlund"
       ],
       "places": [
         "Ida Granlunds kafé"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "En fattig tolvåring sitter på Ida Granlunds kafé under skolans frukostrast och slår ihjäl tiden med en veckotidning. En berättelse om författaren Stevenson slår ner som en blixt: han ska också bli författare. Fjorton år och nästan ingen uppmuntran senare kommer hans första roman.",
+    "reason": "Ett tydligt livsavgörande ögonblick på en verklig plats, berättat med självironi.",
+    "characters": [
+      "Leo Ågren",
+      "Ida Granlund"
+    ],
+    "places": [
+      "Ida Granlunds kafé"
+    ]
+  },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Ida Granlund",
+      "place": "Ida Granlunds kafé",
+      "relation": "ran"
+    }
+  ],
   "images": [],
   "contentHash": "1ae2a84a0a87fd11637a7901b00876fb23a4c9cda916b51e8b33f059de1dffad",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

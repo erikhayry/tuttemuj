@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/appelgrk/svosthis/klassika.htm",
-  "title": "Om den skulpterade och målade inredningen i svenska Österbottens kyrkor, Klassicismen av Kari Appelgren",
-  "summary": "Kari Appelgren skriver om klassicismen i Svenska Österbottens kyrkoinredning efter förordningen 1776 som krävde att ritningar godkändes i Stockholm. Han beskriver bland annat predikstolen i Munsala kyrka och Rijfarnas verkstad.",
+  "title": "Om den skulpterade och målade inredningen i svenska Österbottens kyrkor: Klassicismen",
+  "summary": "I familjen Rijfs slöjdsal i Socklot snidades predikstolar till kyrkorna i Munsala och Vörå på 1790-talet. Kari Appelgren jämför dem med ritningar från Stockholm, som sedan 1776 måste godkännas av kungen, och visar hur Nykarlebysnickaren Magnus Holländer arbetade för Vasa och Jakobstad.",
   "topics": [
-    "kyrkokonst",
-    "klassicism",
-    "predikstolar"
+    "predikstolar",
+    "träsnideri",
+    "kyrkor",
+    "hantverk",
+    "1700-talet"
   ],
   "people": [
     {
@@ -13,55 +15,221 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev artikeln i Svenska Österbottens historia del V."
+    },
+    {
+      "name": "Rijf",
+      "alternateNames": [
+        "Rijfarna"
+      ],
+      "roles": [
+        "kyrkobyggare",
+        "snickare"
+      ],
+      "description": "Familjen Rijf hade en slöjdsal i Socklot."
+    },
+    {
+      "name": "Eric Cainberg",
+      "alternateNames": [],
+      "birthYear": 1771,
+      "deathYear": 1816,
+      "roles": [
+        "skulptör"
+      ],
+      "description": "Började som dräng hos Rijf i Socklot och skulpterade änglahuvudena i Munsala."
+    },
+    {
+      "name": "Magnus Holländer",
+      "alternateNames": [],
+      "roles": [
+        "snickare"
+      ],
+      "description": "Snickare i Nykarleby. Gjorde predikstolar till Jakobstad och Vasa."
+    },
+    {
+      "name": "Johan Back",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fick 1798 betalt för sju dagsverken i Munsala kyrka."
+    },
+    {
+      "name": "Johan Telin",
+      "alternateNames": [],
+      "roles": [
+        "målare"
+      ],
+      "description": "Grundmålade altartavlan och predikstolen i Munsala."
+    },
+    {
+      "name": "Matts Kjötar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skötte transporten av predikstolen till Vörå."
     },
     {
       "name": "Carl Hårleman",
       "alternateNames": [],
+      "birthYear": 1700,
+      "deathYear": 1753,
       "roles": [
-        "överintendent",
-        "arkitekt"
+        "arkitekt",
+        "överintendent"
       ]
     }
   ],
   "places": [
     {
-      "name": "Munsala kyrka",
+      "name": "Rijfarnas slöjdsal i Socklot",
       "kind": "building",
       "alternateNames": [
-        "Munsala"
+        "Rijfs slöjdsal"
       ],
-      "description": "Predikstolen står i nordöstra korshörnet.",
+      "description": "Verkstad där predikstolar till flera kyrkor snidades.",
+      "uses": [
+        {
+          "use": "snickeriverkstad"
+        }
+      ]
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [],
       "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
+        "lat": 63.5756575,
+        "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "munsala",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
-        "source": "nkby-2018"
+        "source": "manual"
       }
+    },
+    {
+      "name": "Munsala kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Predikstolen och altarinramningen blev färdiga 1792.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ]
+    },
+    {
+      "name": "Keppo såg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Levererade virke till predikstolen i Munsala.",
+      "uses": [
+        {
+          "use": "såg"
+        }
+      ]
+    },
+    {
+      "name": "Vörå kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fick sin predikstol från Socklot 1794."
+    },
+    {
+      "name": "Jakobstads kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Predikstolen beställdes av Magnus Holländer 1773."
+    },
+    {
+      "name": "Purmo kyrka",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Pedersöre kyrka",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Förordning om kyrkors inredning",
+      "title": "Kungen ska godkänna kyrkoinredning",
       "date": {
         "year": 1776,
         "month": 7,
         "day": 31,
-        "circa": false
+        "circa": false,
+        "text": "31 juli 1776"
       },
-      "description": "En förordning krävde att ritningar till kyrkors inredning, som predikstolar och orglar, skulle granskas och godkännas i Stockholm innan de tillverkades.",
+      "description": "En förordning krävde att ritningar till orglar och predikstolar skulle godkännas i Stockholm innan de fick tillverkas.",
       "people": [],
       "places": []
+    },
+    {
+      "title": "Jakobstad beställer en predikstol",
+      "date": {
+        "year": 1773,
+        "circa": false,
+        "text": "1773"
+      },
+      "description": "Jakobstads kyrka beställde en predikstol av snickaren Magnus Holländer i Nykarleby.",
+      "people": [
+        "Magnus Holländer"
+      ],
+      "places": [
+        "Jakobstads kyrka"
+      ]
+    },
+    {
+      "title": "Munsala kyrka får ny predikstol",
+      "date": {
+        "year": 1792,
+        "circa": false,
+        "text": "år 1792"
+      },
+      "description": "Predikstolen och altarinramningen i Munsala kyrka blev färdiga, med virke från Keppo såg.",
+      "people": [
+        "Eric Cainberg"
+      ],
+      "places": [
+        "Munsala kyrka",
+        "Keppo såg"
+      ]
+    },
+    {
+      "title": "Predikstol till Vörå",
+      "date": {
+        "year": 1794,
+        "circa": false,
+        "text": "år 1794"
+      },
+      "description": "En predikstol från Rijfarnas slöjdsal i Socklot levererades till Vörå kyrka av Matts Kjötar.",
+      "people": [
+        "Matts Kjötar",
+        "Rijf"
+      ],
+      "places": [
+        "Rijfarnas slöjdsal i Socklot",
+        "Vörå kyrka"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Rijf",
+      "place": "Rijfarnas slöjdsal i Socklot",
+      "relation": "ran"
+    },
+    {
+      "person": "Eric Cainberg",
+      "place": "Rijfarnas slöjdsal i Socklot",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "b7b87e601adba09162a45a788cabf7dfd4a6445b4d7aaec19ec1bf54687288f4",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:50:36.786Z"
 }

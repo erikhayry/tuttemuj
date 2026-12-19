@@ -1,26 +1,82 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/761221elementar.html",
-  "title": "Lägre elementarskolans historia, brännvinsbolaget m.m. 1876",
-  "summary": "Korrespondens 14 december 1876 om stark kyla, utskänkningsbolagets bodar och kommunens ekonomi. Skribenten avslutar lägre elementarskolans historia med en anekdot om pedagogen Remahl och skolhemmanet Nybacka.",
+  "title": "Elementarskolans historia, brännvinsbodar och vinterköld, Åbo Underrättelser 1876",
+  "summary": "Läraren Remahl gick en gång hem över torget i Nykarleby med ett grått papper hängande ur hatten, och hela skolan fick stryk för det. Anekdoten ingår i ett brev från 1876 som räknar upp skolans lärare från 1742 till 1802. Där berättas också om stadens brännvinsbodar och om hästen som sägs ha dragit både landshövdingen och trivialskolan till Vasa.",
   "topics": [
-    "skolhistoria",
-    "brännvinsutskänkning",
-    "kommunalekonomi"
+    "skola",
+    "lärare",
+    "skolaga",
+    "brännvin",
+    "anekdoter"
   ],
   "people": [
     {
-      "name": "Johannes Remahl",
+      "name": "Remahl",
       "alternateNames": [],
       "roles": [
         "pedagog"
-      ]
+      ],
+      "description": "Sträng lärare som bodde på skolhemmanet Nybacka."
     },
     {
-      "name": "J. G. Toppelius",
+      "name": "Olaus Kickovius",
+      "alternateNames": [],
+      "deathYear": 1770,
+      "roles": [
+        "pedagog",
+        "kapellan"
+      ],
+      "description": "Pedagog från 1742 och kapellan i Nykarleby 1753."
+    },
+    {
+      "name": "Henricus Hedberg",
+      "alternateNames": [],
+      "deathYear": 1791,
+      "roles": [
+        "pedagog",
+        "kapellan"
+      ],
+      "description": "Pedagog från 1753, kapellan i Övervetil 1760."
+    },
+    {
+      "name": "Johannes Freitag",
+      "alternateNames": [],
+      "deathYear": 1775,
+      "roles": [
+        "pedagog",
+        "kapellan"
+      ],
+      "description": "Pedagog från 1760, kapellan i Munsala 1762."
+    },
+    {
+      "name": "Kristian Salmenius",
+      "alternateNames": [],
+      "deathYear": 1791,
+      "roles": [
+        "pedagog",
+        "kapellan",
+        "pastor"
+      ],
+      "description": "Pedagog från 1763, kapellan i Vasa 1775 och pastor i Lappo 1790."
+    },
+    {
+      "name": "Andreas Kickovius",
       "alternateNames": [],
       "roles": [
+        "pedagog",
+        "prost"
+      ],
+      "description": "Pedagog 1775, pastor och prost i Uleåborg 1791."
+    },
+    {
+      "name": "Johan Gabriel Toppelius",
+      "alternateNames": [
+        "J. G. Toppelius"
+      ],
+      "roles": [
         "pedagog"
-      ]
+      ],
+      "description": "Pedagog 1791–1802 som skrev om trivialskolan i Nykarleby."
     }
   ],
   "places": [
@@ -28,47 +84,145 @@
       "name": "Nybacka",
       "kind": "farm",
       "alternateNames": [
-        "Skolhemmanet"
+        "Skolhemmanet",
+        "Olof Jönsson"
       ],
-      "description": "Skolhemman i Nykarleby sockens Kyrkoby, doneratet till staden för skolans underhåll."
+      "description": "Skattefritt hemman i Kyrkoby som kronan skänkt till staden för skolans underhåll."
     },
     {
-      "name": "Seminariets festivitetssal",
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Remahl gick hem över torget med papperet i hatten.",
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "I festsalen ordnades en fest för normalskolans elever 1876.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lägre elementarskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Pedagogin blev lägre elementarskola 1842 och fick en andra klass 1856. Pojkar och flickor gick tillsammans till 1836.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Forsen frös till is från Juthbacka ända till bron i december 1876.",
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "bron här i staden"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Fest för normalskolans elever",
+      "title": "Pedagogin blir lägre elementarskola",
+      "date": {
+        "year": 1842,
+        "circa": false,
+        "text": "år 1842"
+      },
+      "description": "Skolan i Nykarleby förändrades från pedagogi till lägre elementarskola.",
+      "people": [],
+      "places": [
+        "Lägre elementarskolan"
+      ]
+    },
+    {
+      "title": "Skolan får en andra klass",
+      "date": {
+        "year": 1856,
+        "circa": false,
+        "text": "år 1856"
+      },
+      "description": "Lägre elementarskolan i Nykarleby utvidgades med en andra klass, rektorsklassen.",
+      "people": [],
+      "places": [
+        "Lägre elementarskolan"
+      ]
+    },
+    {
+      "title": "Sträng köld i Nykarleby",
       "date": {
         "year": 1876,
         "month": 12,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "i går (brev den 14 december 1876)"
       },
-      "description": "En fest för normalskolans elever hölls i seminariets festivitetssal.",
+      "description": "Termometern visade 28 minusgrader i Nykarleby, och forsen frös från Juthbacka till bron i staden.",
       "people": [],
       "places": [
-        "Seminariets festivitetssal"
+        "Juthbacka",
+        "Storbron"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Pedagogen Remahl går hem över torget med en pappersbit hängande över örat utan att veta om det. Hans fru skrattar, och nästa dag får skolbarnen betala med plaggor.",
-    "reason": "Humoristisk anekdot med tydlig vändning och en komisk huvudperson.",
+    "potential": "high",
+    "pitch": "Skolläraren Remahl spatserar hem över torget med ett grått papper dinglande över örat, och hans fru möter honom med ett gapskratt. På eftermiddagen får vartenda barn i skolan umgälla det. Eleverna lär sig läsa hans humör på kläderna: kommer han i nattrock vankas det stryk.",
+    "reason": "Tydliga bilder, humor och en orättvis hämnd som berättas ur barnens synvinkel.",
     "characters": [
-      "Johannes Remahl"
+      "Remahl"
     ],
     "places": [
+      "Torget",
       "Nybacka"
     ]
   },
   "pageType": "article",
   "relations": [
     {
-      "person": "Johannes Remahl",
+      "person": "Remahl",
       "place": "Nybacka",
       "relation": "lived"
     }
@@ -76,6 +230,6 @@
   "images": [],
   "contentHash": "8847c02de70505ed7d7bb770231c54a8118676d9bda17b22c89ee808102af62c",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

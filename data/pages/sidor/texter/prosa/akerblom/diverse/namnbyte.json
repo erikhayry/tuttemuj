@@ -1,53 +1,122 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/akerblom/diverse/namnbyte.htm",
-  "title": "Historiskt stöd för namnet Karleborg av K. V. Åkerblom",
-  "summary": "K. V. Åkerblom föreslog 1944 att Nykarleby landskommun skulle återta det historiska namnet Karleborg, som i 1600-talet även var namn på grevskapet och socknen. Sidan har också Woldemar Backmans inlägg i namndebatten i Österbottniska Posten.",
+  "title": "Historiskt stöd för namnet Karleborg",
+  "summary": "Nykarleby landskommun sökte ett nytt namn 1944, och hembygdsforskaren K. V. Åkerblom föreslog Karleborg efter 1600-talets grevskap. Woldemar Backman avrådde samtidigt från Jutas, som bara var ett hemmansnamn efter 1500-talsbonden Erich Juthe.",
   "topics": [
-    "namndebatt",
-    "Karleborg",
-    "Nykarleby landskommun",
-    "1944"
+    "ortnamn",
+    "kommunnamn",
+    "1600-talet",
+    "grevskapet karleborg"
   ],
   "people": [
     {
       "name": "K. V. Åkerblom",
-      "alternateNames": [],
+      "alternateNames": [
+        "K. V. Å."
+      ],
       "roles": [
-        "hembygdsforskare"
+        "hembygdsforskare",
+        "författare"
       ]
     },
     {
       "name": "Woldemar Backman",
+      "alternateNames": [
+        "W. B."
+      ],
+      "roles": [
+        "insändarskribent"
+      ],
+      "description": "Skrev emot namnet Jutas."
+    },
+    {
+      "name": "Joel Rundt",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Föreslog namnet Karlefors."
     },
     {
       "name": "Lorentz Freese",
       "alternateNames": [],
       "roles": [
-        "t.f. hauptman"
-      ]
+        "hauptman"
+      ],
+      "description": "Grevskapets tillförordnade hauptman 1653."
     },
     {
       "name": "Erich Juthe",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "bonde"
+      ],
+      "description": "Ägde hemmanet Jutas omkring mitten av 1500-talet."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby landskommun",
-      "kind": "district",
-      "alternateNames": []
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [
+        "Carleborg",
+        "Residenset"
+      ],
+      "description": "Grevskapets residens väster om älven, mittemot staden. Seminariet byggdes senare på residenstomten.",
+      "uses": [
+        {
+          "use": "residens"
+        }
+      ],
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggdes på den gamla residenstomten.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Forsby",
+      "kind": "village",
+      "alternateNames": [
+        "Kyrkiebyen",
+        "Lapo"
+      ],
+      "description": "Byn hette tidigare Lapo eller Läpu och från 1624 Kyrkiebyen. Gårdarna öster om älven fick namnet Forsby på 1800-talet.",
+      "geo": {
+        "lat": 63.49979843502178,
+        "lng": 22.54475819706958,
+        "match": "name",
+        "gazetteerName": "forsby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     },
     {
       "name": "Jutas",
       "kind": "farm",
-      "alternateNames": [
-        "Juut",
-        "Jut"
-      ],
-      "nameOrigin": "Hemmanet fick enligt Backman sitt namn efter Erich Juthe, som ägde det omkring mitten av 1500-talet.",
+      "alternateNames": [],
+      "description": "Hemman i Nykarleby socken.",
+      "nameOrigin": "Hemmanet har fått sitt namn efter bonden Erich Juthe, som ägde det omkring mitten av 1500-talet.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -56,38 +125,68 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Jeansborg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Namn på kyrkoherdebostället.",
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ],
+      "geo": {
+        "lat": 63.5179146,
+        "lng": 22.5329914,
+        "match": "name",
+        "gazetteerName": "jeansborg",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Kommunalfullmäktige behandlar namnfrågan",
+      "title": "Häradsting i Carleborg",
+      "date": {
+        "year": 1653,
+        "month": 3,
+        "day": 4,
+        "circa": false,
+        "text": "den 4 och 5 mars"
+      },
+      "description": "Häradsvinterting hölls med allmogen i Carleborg, och sockenborna ålades att göra i ordning sitt fängelse.",
+      "people": [],
+      "places": [
+        "Karleborg"
+      ]
+    },
+    {
+      "title": "Timmer till residenset",
+      "date": {
+        "year": 1655,
+        "circa": false,
+        "text": "Hösten 1655"
+      },
+      "description": "Bönderna i Ilmola ålades att föra timmerstockar till bygget av Carleborgs gård, tre från varje gård.",
+      "people": [],
+      "places": [
+        "Karleborg"
+      ]
+    },
+    {
+      "title": "Landskommunen diskuterar namnbyte",
       "date": {
         "year": 1944,
         "month": 12,
         "day": 4,
-        "circa": false
+        "circa": false,
+        "text": "den 4 december [1944]"
       },
-      "description": "Kommunalfullmäktige i Nykarleby landskommun behandlade åter frågan om att ändra kommunens namn och beslöt att invänta nya förslag.",
+      "description": "Kommunalfullmäktige i Nykarleby landskommun behandlade frågan om ett nytt kommunnamn och beslöt vänta på fler förslag.",
       "people": [],
-      "places": [
-        "Nykarleby landskommun"
-      ]
-    },
-    {
-      "title": "Backmans inlägg i Österbottniska Posten",
-      "date": {
-        "year": 1944,
-        "month": 12,
-        "day": 22,
-        "circa": false
-      },
-      "description": "Woldemar Backman skrev i Österbottniska Posten emot förslaget att kalla socknen Jutas.",
-      "people": [
-        "Woldemar Backman"
-      ],
-      "places": [
-        "Jutas"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -102,6 +201,6 @@
   "images": [],
   "contentHash": "60d846f3e513b6e12f71e3e67937eb51e3a31f50db6c212a17370b10a608bd5b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:50:36.786Z"
 }

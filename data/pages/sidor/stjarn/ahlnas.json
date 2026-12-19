@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/ahlnas.html",
-  "title": "Ahlnäs Nykarlebystjärna",
-  "summary": "En sexuddig Nykarlebystjärna som hänger hos familjen Ahlnäs vid Rijfsvägen i Socklot sedan början av 1980-talet. Målningen av stjärnan från 2008 blev pärm i stadens kalender 2009.",
+  "title": "Ahlnäs Nykarlebystjärna, Socklot",
+  "summary": "Vid Rijfs väg i Socklot har familjen Ahlnäs hängt upp en sexuddig Nykarlebystjärna sedan början av 1980-talet. Håkan Ahlnäs målade den 2008, och målningen blev omslag på stadens kalender 2009. Här spelades också en del av Colorado Avenue in.",
   "topics": [
     "nykarlebystjärnan",
-    "målning",
-    "socklot"
+    "jul",
+    "konst",
+    "film"
   ],
   "people": [
     {
@@ -14,39 +15,105 @@
       "roles": [
         "konstnär"
       ],
-      "description": "Målade stjärnan 2008."
+      "description": "Målade stjärnan och hemmet 2008."
+    },
+    {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "ahlnäs",
-      "kind": "district",
-      "alternateNames": []
+      "name": "Ahlnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Rijfs väg",
+      "description": "Familjen Ahlnäs hem i Socklot, där en del av Colorado Avenue spelades in.",
+      "uses": [
+        {
+          "use": "inspelningsplats"
+        }
+      ],
+      "geo": {
+        "lat": 63.5650944,
+        "lng": 22.5503492,
+        "match": "address",
+        "gazetteerName": "rijfs väg",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "rijfsvägen",
+      "name": "Rijfs väg",
       "kind": "street",
-      "alternateNames": []
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5650944,
+        "lng": 22.5503492,
+        "match": "name",
+        "gazetteerName": "rijfs väg",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Stjärnan sätts upp hos familjen Ahlnäs",
+      "title": "Håkan Ahlnäs målar stjärnan",
       "date": {
-        "year": 1980,
-        "circa": true,
-        "text": "sedan början av 1980-talet"
+        "year": 2008,
+        "circa": false,
+        "text": "2008"
       },
-      "description": "Stjärnan har hängt hos familjen Ahlnäs vid Rijfsvägen i Socklot sedan början av 1980-talet.",
-      "people": [],
+      "description": "Håkan Ahlnäs målade 2008 familjens Nykarlebystjärna vid Rijfs väg i Socklot, en bild som blev pärm på stadens kalender 2009.",
+      "people": [
+        "Håkan Ahlnäs"
+      ],
       "places": [
-        "rijfsvägen"
+        "Ahlnäs",
+        "Rijfs väg",
+        "Socklot"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ahlnäs",
+        "Rijfs väg"
+      ],
+      "year": 2008
+    },
+    {
+      "image": 2,
+      "places": [
+        "Ahlnäs",
+        "Rijfs väg"
+      ]
+    }
+  ],
   "contentHash": "1032b7c6fa1619be1a2a9952e7da969962e7e6d6d7b3119d7bd6017cffabd7a6",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

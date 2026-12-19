@@ -1,19 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/750605al.htm",
-  "title": "Besök på Alön och ångaren Zachris Topelius i Åbo Underrättelser 1875",
-  "summary": "En båtfärd 31 maj 1875 från Nybron till Alö-fjärden och Alön, Nykarlebybornas sommarställe. Varvet där hade just sålts på auktion; ångaren Zachris Topelius var det sista fartyget som byggts. På ön nämns villan Myggan, Namnberget, Gamla Stugan och Charlottenlund.",
+  "title": "Besök på Alön och ångaren Zachris Topelius, Åbo Underrättelser 1875",
+  "summary": "Våren 1875 går båtfärden ut till Alön, där varvets byggnader just sålts på auktion och bortförts. Skribenten visar den gamla villan Myggan med klotter på dörrposterna, Namnberget där gäster ristar sina namn och Charlottenlund, där en engelsk krigsångare skadade sin propeller. Vid Andra Sjön hade ångaren Zachris Topelius legat infrusen hela vintern.",
   "topics": [
-    "Alön",
-    "varv",
-    "sommarnöje",
-    "hamn"
+    "alön",
+    "sommarvillor",
+    "skeppsvarv",
+    "ångbåtar",
+    "krimkriget",
+    "majfest"
   ],
   "people": [
     {
-      "name": "Zachris Topelius",
+      "name": "L. Lindskog",
       "alternateNames": [],
       "roles": [
-        "skald"
+        "lektor",
+        "besiktningsman"
+      ]
+    },
+    {
+      "name": "O. Olson",
+      "alternateNames": [],
+      "roles": [
+        "sjökapten",
+        "besiktningsman"
+      ]
+    },
+    {
+      "name": "G. W. Aspegrén",
+      "alternateNames": [],
+      "roles": [
+        "sjökapten",
+        "besiktningsman"
       ]
     }
   ],
@@ -24,7 +43,7 @@
       "alternateNames": [
         "Alö"
       ],
-      "description": "Nykarlebybornas sommarställe med varv, villan Myggan, Namnberget och Charlottenlund.",
+      "description": "Nykarlebybornas populära sommarställe med villor, gröna stränder och vikar.",
       "geo": {
         "lat": 63.58288673778681,
         "lng": 22.426419952651553,
@@ -35,57 +54,197 @@
       }
     },
     {
-      "name": "Alö hamn",
-      "kind": "landmark",
+      "name": "Alöfjärden",
+      "kind": "waterbody",
       "alternateNames": [
         "Alö-fjärden"
       ],
-      "description": "Stadens hamn för större fartyg, skyddad men med trångt och grunt inlopp."
+      "description": "Skyddad hamn för större fartyg med god ankarsättning men trångt och grunt inlopp.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ]
+    },
+    {
+      "name": "Torsöfjärden",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Thorsöfjärden"
+      ],
+      "description": "Här fick större fartyg lossa eller lasta en del av sin last före inloppet till Alöfjärden.",
+      "geo": {
+        "lat": 63.5953832,
+        "lng": 22.4123875,
+        "match": "name",
+        "gazetteerName": "torsöfjärden",
+        "gazetteerKind": "waterbody",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Varvet på Alön",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Skeppsvarv där ångaren Zachris Topelius var det sist byggda fartyget. Byggnaderna såldes på auktion våren 1875.",
+      "uses": [
+        {
+          "use": "varv"
+        }
+      ]
     },
     {
       "name": "Myggan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Den äldsta villan på Alön, med namnteckningar på väggar och dörrposter."
+      "description": "Äldsta villan på Alön 1875, med verser och namn skrivna på väggar och dörrposter.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ]
     },
     {
       "name": "Namnberget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Berg på Alön där besökare ristar in sitt namn i graniten."
+      "description": "Berg på Alön där besökare ristar in sina namn i graniten."
     },
     {
-      "name": "Alö varv",
+      "name": "Gamla Stugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Endast grunden fanns kvar 1875."
+    },
+    {
+      "name": "Charlottenlund",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Plats på Alön med kostsamma anläggningar. I närheten skadades en engelsk krigsångare under orientaliska kriget.",
+      "geo": {
+        "lat": 63.55951991698526,
+        "lng": 22.43378997179907,
+        "match": "name",
+        "gazetteerName": "charlottenlund",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Majniemi",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Villa på Alön.",
+      "geo": {
+        "lat": 63.5733301,
+        "lng": 22.4538428,
+        "match": "name",
+        "gazetteerName": "majniemi",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andra Sjön",
+      "kind": "landmark",
+      "alternateNames": [
+        "Andra sjön"
+      ],
+      "description": "Nykarlebys nyaste hamn 1875, med ångbåtsbrygga.",
       "uses": [
         {
-          "use": "varv",
-          "endYear": 1875
+          "use": "hamn"
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Hällbåken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Provturen 1875 gick ett litet stycke utanför båken."
+    },
+    {
+      "name": "Djupstensfjärden",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Djupstens fjärden"
+      ],
+      "description": "Här fiskade man med mete, nät och ryssjor."
     }
   ],
   "events": [
     {
-      "title": "Alö varvs byggnader säljs på auktion",
+      "title": "Provtur med ångaren Zachris Topelius",
       "date": {
         "year": 1875,
-        "circa": false
+        "month": 5,
+        "day": 28,
+        "circa": false,
+        "text": "fredagen den 28 dennes"
       },
-      "description": "Byggnaderna vid varvet på Alön såldes på auktion på våren 1875 och forslades bort av köparen.",
+      "description": "Ångaren Zachris Topelius, som frusit fast vid Andra Sjön över vintern, gjorde en provtur på 11 engelska mil ut förbi Hällbåken på en och en halv timme.",
+      "people": [
+        "L. Lindskog",
+        "O. Olson",
+        "G. W. Aspegrén"
+      ],
+      "places": [
+        "Andra Sjön",
+        "Hällbåken"
+      ]
+    },
+    {
+      "title": "Varvets byggnader på Alön säljs",
+      "date": {
+        "year": 1875,
+        "circa": false,
+        "text": "i vår"
+      },
+      "description": "Baracker, smedjor och andra byggnader på varvet på Alön såldes på auktion och fördes bort eftersom skeppsbygget inte längre lönade sig.",
       "people": [],
       "places": [
-        "Alö varv"
+        "Varvet på Alön"
       ]
+    },
+    {
+      "title": "Majföreningens fest",
+      "date": {
+        "year": 1875,
+        "month": 5,
+        "day": 27,
+        "circa": false,
+        "text": "den 27 dennes"
+      },
+      "description": "Majföreningens unga medlemmar i Nykarleby firade sin majfest med tal, lekar och tävlingar inför många åskådare.",
+      "people": [],
+      "places": []
     }
   ],
-  "comicCandidate": null,
-  "pageType": "article",
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Ett sällskap seglar ut till Alön med en betjäntpojke som bär korgen. Medan fisken kokar läser de döda gästers verser på dörrposterna i den förfallna villan Myggan och hör om den engelska krigsångaren som nästan gick förlorad vid Charlottenlund.",
+    "reason": "Utflykten ger en stämningsfull ram där platser och gamla minnen blir levande.",
+    "characters": [],
+    "places": [
+      "Alön",
+      "Myggan",
+      "Namnberget",
+      "Charlottenlund"
+    ]
+  },
+  "pageType": "story",
   "relations": [],
   "images": [],
   "contentHash": "58b118d0be0e16b00f5fab67bd1ef9176a8f02ff89749477925891e528594314",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

@@ -1,17 +1,52 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/snusdosa.html",
-  "title": "Snusdosa med Brunnsholmarna",
-  "summary": "En försilvrad snusdosa av bleckplåt med värdshuset på Brunnsholmarna i relief. Locket har texterna NYKARLEBY och BRUNNSHOLM.",
+  "title": "Snusdosa med motiv från Brunnsholmarna",
+  "summary": "Värdshuset på Brunnsholmarna i relief på en snusdosa av bleckplåt, som en gång var försilvrad. Dosan tillhör Nils Karhunmaa.",
   "topics": [
     "souvenirer",
-    "brunnsholmarna"
+    "värdshus",
+    "snus"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Nils Karhunmaa",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Äger dosan."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "värdshuset på brunnsholmarna",
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [
+        "Brunnsholm"
+      ],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Värdshuset på Brunnsholmarna",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
       "geo": {
         "lat": 63.51849194746259,
         "lng": 22.521803964142805,
@@ -24,8 +59,19 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Värdshuset på Brunnsholmarna",
+        "Brunnsholmarna"
+      ]
+    }
+  ],
   "contentHash": "535f8d6b00f0b56af719b57003774c385eae374d178882052eab9068eb5e206a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

@@ -1,18 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/NO-01.HTM",
-  "title": "Stadsmodellen från nordost",
-  "summary": "Från nordost syns torget med våghuset och Sollefteågatan, där husen är rivna utom ett uthus. Normalskolans uthus flyttades 1973 till Kampen och används nu som lager av staden.",
+  "title": "Stadsmodellen från nordost: torget och Sollefteågatan",
+  "summary": "Torget med våghuset på stadsmodellen, med Sollefteågatan bortom, där nästan alla husen sedan har rivits. Bara ett uthus står kvar. Normalskolans uthus finns inte med på modellen, men flyttades 1973 till Kampen och blev lager åt staden.",
   "topics": [
-    "stadsmodell",
+    "stadsmodellen",
+    "stadsbild",
     "rivna hus"
   ],
   "people": [],
   "places": [
     {
-      "name": "Nykarleby torg",
+      "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Med våghuset mitt i bild.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -23,9 +23,16 @@
       }
     },
     {
+      "name": "Våghuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stod på torget."
+    },
+    {
       "name": "Sollefteågatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Nästan alla hus från modellens tid är rivna.",
       "geo": {
         "lat": 63.52178359999999,
         "lng": 22.5301266,
@@ -36,24 +43,24 @@
       }
     },
     {
-      "name": "Normalskolan",
+      "name": "Normalskolans uthus",
       "kind": "building",
-      "alternateNames": [
-        "Normen"
-      ],
-      "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
-        "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
+      "alternateNames": [],
+      "description": "Flyttades 1973 till Kampen.",
+      "uses": [
+        {
+          "use": "uthus"
+        },
+        {
+          "use": "lager"
+        }
+      ]
     },
     {
       "name": "Kampen",
       "kind": "district",
       "alternateNames": [],
+      "description": "Hit flyttades Normalskolans uthus.",
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
@@ -66,22 +73,35 @@
   ],
   "events": [
     {
-      "title": "Normalskolans uthus flyttas till Kampen",
+      "title": "Normalskolans uthus flyttas",
       "date": {
         "year": 1973,
-        "circa": false
+        "circa": false,
+        "text": "1973"
       },
-      "description": "Normalskolans uthus flyttades till Kampen och används nu som lager av staden.",
+      "description": "Normalskolans uthus i Nykarleby flyttades 1973 till Kampen, där staden använder det som lager.",
       "people": [],
       "places": [
-        "Normalskolan",
+        "Normalskolans uthus",
         "Kampen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "Våghuset",
+        "Sollefteågatan"
+      ]
+    }
+  ],
   "contentHash": "e6e47e2aca3858c28f97b44ac6a82db46f5a98ae47b30c6090bf6a7c5ddd2ce9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

@@ -1,22 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/ONO01.HTM",
-  "title": "Stadsmodellen från ostnordost",
-  "summary": "Från ostnordost syns Viks hotell närmast, bankhusen vid Norra Torggatan och Normalskolan i mitten.",
+  "title": "Stadsmodellen från ostnordost: Viks hotell och bankhusen",
+  "summary": "Viks hotell syns närmast till höger på stadsmodellen, följt av bankhusen vid Norra Torggatan. Normalskolan ligger i mitten.",
   "topics": [
-    "stadsmodell",
-    "utsikt"
+    "stadsmodellen",
+    "stadsbild",
+    "hotell",
+    "banker"
   ],
   "people": [],
   "places": [
     {
       "name": "Viks hotell",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "hotell"
+        }
+      ]
     },
     {
       "name": "Norra Torggatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Här låg bankhusen.",
       "geo": {
         "lat": 63.52270006915547,
         "lng": 22.530149332227236,
@@ -29,9 +37,7 @@
     {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [
-        "Normen"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -44,8 +50,20 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Viks hotell",
+        "Norra Torggatan",
+        "Normalskolan"
+      ]
+    }
+  ],
   "contentHash": "51e102147f979b4cd6353982592eab513ddc8262794998fcca28f5e9bc9c0f6c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

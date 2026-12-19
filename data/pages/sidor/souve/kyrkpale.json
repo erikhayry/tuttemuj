@@ -1,29 +1,97 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/kyrkpale.htm",
   "title": "Kyrkan och klockstapeln på palett",
-  "summary": "En souvenirpalett med kyrkan och klockstapeln, troligen från 1880-talet. Staketet på bilden ersattes av stenplintar 1901, vilket används för att datera paletten.",
+  "summary": "Kyrkan och klockstapeln på en souvenirpalett, troligen från 1880-talet eftersom tornuret saknas. Staketet på bilden byttes mot stenplintar 1901. Paletten tillhör Göran Sandqvist och visades i möbelaffären på Bankgatan 2.",
   "topics": [
     "souvenirer",
-    "kyrkan"
+    "kyrkan",
+    "1880-talet"
   ],
-  "people": [],
-  "places": [],
+  "people": [
+    {
+      "name": "Göran Sandqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Äger paletten."
+    }
+  ],
+  "places": [
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Staketet ersattes av stenplintar 1901.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bankgatan 2",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 2",
+      "uses": [
+        {
+          "use": "möbelaffär"
+        }
+      ],
+      "geo": {
+        "lat": 63.52305989999999,
+        "lng": 22.5271176,
+        "match": "address",
+        "gazetteerName": "bankgatan 2",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Staketet ersätts av stenplintar",
+      "title": "Kyrkans staket byts ut",
       "date": {
         "year": 1901,
         "circa": false,
         "text": "1901"
       },
-      "description": "Staketet på bilden ersattes av stenplintar, något som används för att datera paletten.",
+      "description": "Staketet kring Nykarleby kyrka ersattes av stenplintar 1901.",
       "people": [],
-      "places": []
+      "places": [
+        "Kyrkan"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkan",
+        "Klockstapeln"
+      ]
+    }
+  ],
   "contentHash": "1737f36a863ee3241679b7d12f7b580ff6c6841b57c5895915f6adceff15746b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

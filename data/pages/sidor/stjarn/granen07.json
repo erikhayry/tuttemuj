@@ -1,21 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/granen07.html",
   "title": "Torggranen kläs 2007",
-  "summary": "Torggranen kläddes den 28 november 2007, med en Nykarlebystjärna i toppen. Bilderna visar hur Bankgatan såg ut då.",
+  "summary": "Stadens julgran vid Bankgatan kläddes den 28 november 2007 och fick en Nykarlebystjärna i toppen. På den tiden fanns Nordea ännu i bankhuset. Bilderna är tagna av Peter Gullback.",
   "topics": [
+    "nykarlebystjärnan",
     "jul",
-    "torget",
-    "nykarlebystjärnan"
+    "julgran"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Peter Gullback",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    }
+  ],
   "places": [
     {
-      "name": "torggranen",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "bankgatan",
+      "name": "Bankgatan",
       "kind": "street",
       "alternateNames": [],
       "geo": {
@@ -26,6 +29,43 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bankhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här fanns Nordea 2007.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
     }
   ],
   "events": [
@@ -36,18 +76,37 @@
         "month": 11,
         "day": 28,
         "circa": false,
-        "text": "28 november 2007"
+        "text": "den 28 november år 2007"
       },
-      "description": "Torggranen kläddes med en Nykarlebystjärna i toppen.",
+      "description": "Den 28 november 2007 kläddes torggranen i Nykarleby, med en Nykarlebystjärna i toppen.",
       "people": [],
       "places": [
-        "torggranen"
+        "Torget",
+        "Bankgatan"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Bankgatan"
+      ],
+      "year": 2007
+    },
+    {
+      "image": 2,
+      "places": [
+        "Torget"
+      ],
+      "year": 2007
+    }
+  ],
   "contentHash": "363079f214ea6aae14ae53df020e041d980c908b9136baaec70a38f339a12579",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

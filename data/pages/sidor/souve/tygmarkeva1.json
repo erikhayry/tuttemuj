@@ -1,17 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/tygmarkeva1.html",
-  "title": "Tygmärke på gitarrfodral",
-  "summary": "Ett gitarrfodral med påsydda märken från besökta orter, bland dem ett NYKARLEBY-märke som daterats till tidigt 1960-tal. Märket köptes på busstationen på torget.",
+  "title": "Tygmärke, tidigt 1960-tal",
+  "summary": "Henrik Boström köpte ett Nykarlebymärke på busstationen vid torget i början av 1960-talet och sydde fast det på sitt gitarrfodral. Många år senare, vid en flytt, kom fodralet fram igen med märken från ett tjugotal orter dit gitarren följt med.",
   "topics": [
     "souvenirer",
+    "tygmärken",
+    "musik",
     "1960-talet"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Henrik Boström",
+      "alternateNames": [],
+      "roles": [
+        "busschaufför"
+      ],
+      "description": "Ägde gitarrfodralet med de påsydda märkena."
+    }
+  ],
   "places": [
     {
-      "name": "busstationen",
+      "name": "Busstationen",
       "kind": "building",
       "alternateNames": [],
+      "description": "Låg på torget; här köptes tygmärket.",
+      "uses": [
+        {
+          "use": "busstation"
+        }
+      ],
       "geo": {
         "lat": 63.52222387418698,
         "lng": 22.53014916884063,
@@ -20,12 +37,56 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Tygmärket köps på busstationen",
+      "date": {
+        "year": 1960,
+        "circa": true,
+        "text": "tidigt 60-tal"
+      },
+      "description": "Henrik Boström köpte i början av 1960-talet ett tygmärke från Nykarleby på busstationen vid torget.",
+      "people": [
+        "Henrik Boström"
+      ],
+      "places": [
+        "Busstationen",
+        "Torget"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Vid en flytt hittar Henrik sitt gamla gitarrfodral, täckt av märken från alla orter dit han burit gitarren. Varje märke öppnar en resa, och ett av dem leder till busstationen på torget i Nykarleby.",
+    "reason": "Fodralet med sina märken är en tydlig bild som binder ihop ett helt liv med musik och resor.",
+    "characters": [
+      "Henrik Boström"
+    ],
+    "places": [
+      "Busstationen",
+      "Torget"
+    ]
+  },
+  "pageType": "story",
+  "relations": [],
+  "images": [],
   "contentHash": "2f4c86fe35262cae602ee5df2e7345a50547cbaed9807f416181f0073d934e17",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

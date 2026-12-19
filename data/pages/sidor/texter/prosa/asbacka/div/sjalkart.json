@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/asbacka/div/sjalkart.html",
-  "title": "Självbiografisk – KARTA Över Staden Nykarleby av Robert Åsbacka.",
-  "summary": "Robert Åsbacka berättar om sina uppväxtår i Nykarleby som en karta över adresser: Borgaregatan, Gustaf Adolfsgatan, Bankgatan och Källargrillen. Texten ger lokala minnen av Möbel-Kalle, bokhandlaren Shakespeare och von Döbeln.",
+  "title": "Självbiografisk karta över staden Nykarleby",
+  "summary": "På Borgaregatan 3 sjönk huset långsamt ner i marken, och på Gustaf Adolfsgatan 11 sålde en enarmad möbelhandlare lagade möbler som nya. Författaren Robert Åsbacka går från adress till adress genom sin uppväxt i Nykarleby, fram till Döbelns gränd som gav namn åt hans roman.",
   "topics": [
-    "minnen",
     "uppväxt",
-    "Nykarleby",
-    "Robert Åsbacka"
+    "minnen",
+    "litteratur",
+    "butiker",
+    "flyttningar"
   ],
   "people": [
     {
@@ -14,21 +15,22 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Flyttade från Sverige till Nykarleby med sin familj."
     },
     {
       "name": "Tom Johansson",
       "alternateNames": [],
-      "roles": [
-        "kusin"
-      ]
+      "roles": [],
+      "description": "Robert Åsbackas jämnåriga kusin."
     },
     {
       "name": "Möbel-Kalle",
       "alternateNames": [],
       "roles": [
         "möbelhandlare"
-      ]
+      ],
+      "description": "Ägde möbelaffären. Hade förlorat en arm i kriget."
     },
     {
       "name": "Ragnvald Thors",
@@ -37,21 +39,19 @@
       ],
       "roles": [
         "bokhandlare"
-      ]
+      ],
+      "description": "Kallades Shakespeare och tyckte om katter."
     },
     {
-      "name": "von Döbeln",
-      "alternateNames": [],
+      "name": "Georg Carl von Döbeln",
+      "alternateNames": [
+        "General von Döbeln",
+        "von Döbeln"
+      ],
       "roles": [
         "general"
-      ]
-    },
-    {
-      "name": "Ola Larsmo",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Ska ha legat skadad i ett gult hus vid ån."
     }
   ],
   "places": [
@@ -67,7 +67,7 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Borgaregatan 3",
-      "description": "Lågt gammalt trähus nere i backen mot ån, där enligt berättelsen von Döbeln låg skadad.",
+      "description": "Lågt, gammalt och dragigt trähus nära ån. Von Döbeln sägs ha legat skadad i ett tidigare hus på platsen.",
       "geo": {
         "lat": 63.52377,
         "lng": 22.5295899,
@@ -80,8 +80,11 @@
     {
       "name": "Gustaf Adolfsgatan 11",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gustav Adolfsgatan 11"
+      ],
       "address": "Gustaf Adolfsgatan 11",
+      "description": "Familjen delade huset med en möbelaffär.",
       "uses": [
         {
           "use": "möbelaffär"
@@ -93,6 +96,7 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Bankgatan 11",
+      "description": "Bokhandel på nedre våningen, bostad ovanpå.",
       "uses": [
         {
           "use": "bokhandel"
@@ -112,6 +116,7 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Mellangatan 11",
+      "description": "Hit flyttade Åsbackas föräldrar.",
       "geo": {
         "lat": 63.52520699999999,
         "lng": 22.5228164,
@@ -122,17 +127,6 @@
       }
     },
     {
-      "name": "Källargrillen",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Östra esplanadgatan 11",
-      "uses": [
-        {
-          "use": "grill"
-        }
-      ]
-    },
-    {
       "name": "Restaurang von Döbeln",
       "kind": "building",
       "alternateNames": [],
@@ -140,6 +134,9 @@
       "uses": [
         {
           "use": "restaurang"
+        },
+        {
+          "use": "danslokal"
         }
       ],
       "geo": {
@@ -152,10 +149,24 @@
       }
     },
     {
+      "name": "Källargrillen",
+      "kind": "building",
+      "alternateNames": [
+        "Källar-grillen"
+      ],
+      "address": "Östra Esplanadgatan 11",
+      "description": "Grill med pajazzospel, ungdomarnas stamställe.",
+      "uses": [
+        {
+          "use": "grill"
+        }
+      ]
+    },
+    {
       "name": "Döbelns gränd",
       "kind": "street",
       "alternateNames": [],
-      "description": "Enligt berättelsen låg von Döbeln skadad i ett gult hus här.",
+      "description": "Gränd vid ån som gav namn åt romanen.",
       "geo": {
         "lat": 63.5220775087621,
         "lng": 22.525682630490916,
@@ -169,6 +180,7 @@
       "name": "Södra tullhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Syns på målningen på sidan.",
       "geo": {
         "lat": 63.5221167,
         "lng": 22.5260132,
@@ -179,24 +191,22 @@
       }
     }
   ],
-  "events": [
-    {
-      "title": "Von Döbeln skadad i Nykarleby",
-      "date": {
-        "year": 1808,
-        "circa": false,
-        "text": "1808 (enligt en uppgift 1809)"
-      },
-      "description": "Enligt en berättelse låg general von Döbeln skadad i huset vid Borgaregatan 3, en uppgift som texten själv kallar en historia från småstaden.",
-      "people": [
-        "von Döbeln"
-      ],
-      "places": [
-        "Borgaregatan 3"
-      ]
-    }
-  ],
-  "comicCandidate": null,
+  "events": [],
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "En pojke flyttar från Sverige till ett hus som sjunker ner i marken, sedan till ett där en enarmad möbelhandlare viftar och skriker att familjen ska ut. Katten flyttar först till bokhandeln, och familjen följer efter. Från fönstret ser han fastrarna dansa förbi på restaurangen.",
+    "reason": "Varje adress är en egen scen med excentriska figurer och torr humor.",
+    "characters": [
+      "Robert Åsbacka",
+      "Möbel-Kalle",
+      "Ragnvald Thors"
+    ],
+    "places": [
+      "Borgaregatan 3",
+      "Gustaf Adolfsgatan 11",
+      "Bankgatan 11"
+    ]
+  },
   "pageType": "story",
   "relations": [
     {
@@ -208,6 +218,11 @@
       "person": "Robert Åsbacka",
       "place": "Gustaf Adolfsgatan 11",
       "relation": "lived"
+    },
+    {
+      "person": "Robert Åsbacka",
+      "place": "Gustaf Adolfsgatan 11",
+      "relation": "worked"
     },
     {
       "person": "Robert Åsbacka",
@@ -236,6 +251,6 @@
   ],
   "contentHash": "3ffa8069e724fb499010b008ec85a960207d6a02a611b0865ec4cc52369831e9",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:50:36.786Z"
 }

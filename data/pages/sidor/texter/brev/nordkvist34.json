@@ -1,48 +1,59 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/brev/nordkvist34.html",
-  "title": "Tackbrev från Anna Nordkvist den 15/8 1934",
-  "summary": "Anna Nordkvist tackar i ett brev från 15 augusti 1934 för en gåva till barnhemmet i Nykarleby, som har en skuld på 10 000 mark. Hon hade drivit hemmet i 15½ år och överväger att sätta det på auktion, men väljer att vänta.",
+  "title": "Tackbrev från Anna Nordkvist den 15 augusti 1934",
+  "summary": "Anna Nordkvist, som drev ett barnhem i Nykarleby, tackade i augusti 1934 en svensk givare för tio kronor. Hemmet måste inom två veckor betala en skuld på 10 000 mark och hade bara fått ihop 200. En nioårig flicka var säker på att de skulle få behålla sitt hem.",
   "topics": [
     "barnhem",
     "brev",
-    "välgörenhet",
-    "1934"
+    "religion",
+    "fattigdom"
   ],
   "people": [
     {
       "name": "Anna Nordkvist",
       "alternateNames": [],
       "roles": [
-        "föreståndare för barnhemmet"
+        "barnhemsföreståndare"
       ],
-      "description": "Skrev tackbrevet från Nykarleby."
+      "description": "Hade haft barnhemmet i 15½ år 1934."
     },
     {
       "name": "Edit Gustavsson",
       "alternateNames": [],
       "roles": [],
-      "description": "Mottagare av tackbrevet i Sverige."
+      "description": "Givare i Vilshult i Sverige."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "other",
+      "name": "Barnhemmet",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Där brevet skrevs.",
+      "description": "Anna Nordkvists barnhem.",
+      "uses": [
+        {
+          "use": "barnhem"
+        }
+      ]
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Kortet är stämplat här.",
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
         "match": "name",
-        "gazetteerName": "nykarleby",
+        "gazetteerName": "kovjoki",
         "gazetteerKind": "village",
-        "source": "manual"
+        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Anna Nordkvist skriver tackbrev",
+      "title": "Anna Nordkvist skriver om barnhemmets skuld",
       "date": {
         "year": 1934,
         "month": 8,
@@ -50,29 +61,50 @@
         "circa": false,
         "text": "15/8 1934"
       },
-      "description": "Anna Nordkvist tackar för en gåva på 10 kronor till barnhemmet i Nykarleby.",
+      "description": "Anna Nordkvist tackade Edit Gustavsson i Vilshult för en gåva och berättade att barnhemmet i Nykarleby snart måste betala en skuld på 10 000 mark.",
       "people": [
         "Anna Nordkvist",
         "Edit Gustavsson"
       ],
       "places": [
-        "Nykarleby"
+        "Barnhemmet"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Anna Nordkvist driver barnhemmet i Nykarleby i över femton år och har en skuld på 10 000 mark som ska betalas inom två veckor. Hon överväger att sätta hemmet på auktion, men de små barnen tror på att Gud ska hjälpa dem.",
-    "reason": "Ett litet vardagsdrama med barn, skuld och tro som ger en stark känsla och en möjlig kamp om hemmet.",
+    "potential": "high",
+    "pitch": "Anna Nordkvist har två veckor på sig att betala en stor skuld, annars går barnhemmet på auktion. Efter kvällens bön frågar hon barnen om de tror att de får behålla sitt hem, och en nioårig flicka svarar utan att tveka. Ett brev med tio kronor från Sverige har nyss gett henne nytt mod.",
+    "reason": "Tydligt hot, en stark huvudperson och en scen med barnen som bär hela berättelsen.",
     "characters": [
-      "Anna Nordkvist"
+      "Anna Nordkvist",
+      "Edit Gustavsson"
     ],
     "places": [
-      "Nykarleby"
+      "Barnhemmet"
     ]
   },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Anna Nordkvist",
+      "place": "Barnhemmet",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1934
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1934
+    }
+  ],
   "contentHash": "badc5557e7227ddd38254f7f1c29c4e3a6721ce999fad01c213a471930513de9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

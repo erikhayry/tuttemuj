@@ -1,23 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1985lucia.htm",
-  "title": "Nykarlebys Lucia 1985: Bettina Backström med tärnorna Eva-Stina Ström och Rosita Kronqvist",
-  "summary": "Nykarlebys Lucia 1985 var Bettina Backström med tärnorna Eva-Stina Ström och Rosita Kronqvist. Tidningstext om ovanligt många åskådare på torget, där lucian åkte i hästsläde från Rummelbackens daghem.",
+  "title": "Nykarlebys Lucia 1985: Bettina Backström",
+  "summary": "Ovanligt mycket folk såg Bettina Backström krönas till lucia på torget 1985. Hon kom i hästsläde från Rummelbackens daghem och fick sitt smycke av Per-Erik Lindgren. Festen hölls i Jeppo, där kyrkoherde Gustav Granvik talade om ljuskronans betydelse. Fyra år senare var systern Belinda lucia.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "julfrid",
+    "1980-talet"
   ],
   "people": [
     {
       "name": "Bettina Backström",
-      "alternateNames": [],
+      "alternateNames": [
+        "Bettina Backström-Vidjeskog"
+      ],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "lucia"
+      ],
+      "description": "Nykarlebys lucia 1985, från centrum, syster till 1989 års lucia Belinda."
     },
     {
       "name": "Eva-Stina Ström",
-      "alternateNames": [],
+      "alternateNames": [
+        "Evastina Ström"
+      ],
       "roles": [
         "tärna"
       ]
@@ -27,31 +33,68 @@
       "alternateNames": [],
       "roles": [
         "tärna"
+      ],
+      "description": "Från Jeppo."
+    },
+    {
+      "name": "Gustav Granvik",
+      "alternateNames": [],
+      "roles": [
+        "kyrkoherde"
+      ],
+      "description": "Höll talet till lucia."
+    },
+    {
+      "name": "Sören Lillkung",
+      "alternateNames": [],
+      "roles": [
+        "körledare"
       ]
+    },
+    {
+      "name": "Per-Erik Lindgren",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Krönte lucian."
+    },
+    {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Krönte en av tärnorna."
+    },
+    {
+      "name": "Yngve Bäck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Krönte en av tärnorna."
+    },
+    {
+      "name": "Myrtel Nyholm",
+      "alternateNames": [],
+      "roles": [
+        "stadsfullmäktiges viceordförande"
+      ],
+      "description": "Utlyste julfriden."
     }
   ],
   "places": [
     {
       "name": "Rummelbackens daghem",
       "kind": "building",
-      "alternateNames": [
-        "Rummelbacken"
-      ],
-      "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
-        "match": "name",
-        "gazetteerName": "rummelbacken",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "alternateNames": [],
+      "description": "Luciatågets startplats.",
+      "uses": [
+        {
+          "use": "daghem"
+        }
+      ]
     },
     {
-      "name": "Nykarleby torg",
+      "name": "Torget",
       "kind": "landmark",
-      "alternateNames": [
-        "torget"
-      ],
+      "alternateNames": [],
+      "description": "Här kröntes lucian.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -60,26 +103,59 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Jeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Här hölls luciafesten 1985.",
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Bettina Backström",
       "date": {
         "year": 1985,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 1985"
       },
+      "description": "Bettina Backström kröntes till lucia på torget i Nykarleby, där Myrtel Nyholm utlyste julfriden, och festen hölls i Jeppo.",
       "people": [
-        "Bettina Backström"
+        "Bettina Backström",
+        "Eva-Stina Ström",
+        "Rosita Kronqvist",
+        "Per-Erik Lindgren",
+        "Myrtel Nyholm",
+        "Gustav Granvik"
       ],
       "places": [
-        "Rummelbackens daghem"
+        "Rummelbackens daghem",
+        "Torget",
+        "Jeppo"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1985
+    }
+  ],
   "contentHash": "fd68cc4049c49e6de2c035274126818123d0d4f096d366b459004b3c2564e996",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

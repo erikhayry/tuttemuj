@@ -1,20 +1,84 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/haglundh.html",
-  "title": "Finne och Haglunds stjärnor",
-  "summary": "Stjärnor från barndomshemmet i Nykarleby: en stor utestjärna i flaggstången på Lybecksgatan 5 och en mindre stjärna på Topeliusesplanaden, som pappan tillverkade.",
+  "title": "Nykarlebystjärna hos Finne och Haglund, Nykarleby",
+  "summary": "Den stora femuddiga stjärnan från barndomshemmet på Kyrkogatan 8 hänger nu i flaggstången på Lybecksgatan 5. Systrarna Helena och Elisabet minns sin pappas bestämda åsikt: en Nykarlebystjärna ska ha fem uddar.",
   "topics": [
     "nykarlebystjärnan",
-    "släkt"
+    "jul",
+    "barndomsminnen"
   ],
-  "people": [],
-  "places": [
+  "people": [
     {
-      "name": "lybecksgatan 5",
-      "kind": "building",
-      "alternateNames": []
+      "name": "Elisabet Sund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättar om stjärnorna från barndomshemmet."
     },
     {
-      "name": "topeliusesplanaden",
+      "name": "Helena",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Syster till Elisabet, har den mindre stjärnan."
+    },
+    {
+      "name": "Kim Finne",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Äger den stora utestjärnan."
+    },
+    {
+      "name": "Marklund",
+      "alternateNames": [],
+      "roles": [
+        "stjärntillverkare"
+      ]
+    },
+    {
+      "name": "Ann-Maj Smedman-Skog",
+      "alternateNames": [
+        "Ann-Maj Smedman"
+      ],
+      "roles": [
+        "stjärntillverkare"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Kyrkogatan 8",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kyrkogatan 8",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
+      "geo": {
+        "lat": 63.52313299999999,
+        "lng": 22.5275323,
+        "match": "address",
+        "gazetteerName": "kyrkogatan 8",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Lybecksgatan 5",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Lybecksgatan 5",
+      "geo": {
+        "lat": 63.52476779999999,
+        "lng": 22.5305087,
+        "match": "address",
+        "gazetteerName": "lybecksgatan 5",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Topeliusesplanaden",
       "kind": "street",
       "alternateNames": [],
       "geo": {
@@ -29,8 +93,35 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Elisabet Sund",
+      "place": "Kyrkogatan 8",
+      "relation": "lived"
+    },
+    {
+      "person": "Helena",
+      "place": "Kyrkogatan 8",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lybecksgatan 5"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Topeliusesplanaden"
+      ]
+    }
+  ],
   "contentHash": "25d6a2bb584d24b9d1cb16d21c1728fa3f1195d9f7e14c504251c8ab48886618",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

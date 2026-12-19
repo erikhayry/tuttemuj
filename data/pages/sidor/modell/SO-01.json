@@ -1,30 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/SO-01.HTM",
-  "title": "Stadsmodellen från sydost",
-  "summary": "Från sydost syns en del av Källbacken och Karleborg på andra sidan esplanaden. Berget där vattentornet byggdes 1963 ligger i slutet av Lybecks- och Topeliusgatorna.",
+  "title": "Stadsmodellen från sydost: Källbacken",
+  "summary": "Källbacken på stadsmodellen, där Lybecksgatan och Topeliusgatan slutar vid berget. En del av berget sprängdes bort, och 1963 byggdes vattentornet där. Skribentens barndomshem saknas på modellen, fast ritningen godkändes redan 1909. På andra sidan esplanaden syns Karleborg.",
   "topics": [
-    "stadsmodell",
-    "stadshistoria",
-    "bygghistoria"
+    "stadsmodellen",
+    "stadsbild",
+    "byggnadsritningar",
+    "litteratur"
   ],
   "people": [
     {
       "name": "Arno Gyllenberg",
       "alternateNames": [],
       "roles": [],
-      "description": "Undertecknade en ritning till ett hus i Nykarleby 23 december 1908."
+      "description": "Undertecknade ritningen till skribentens barndomshem 1908."
     },
     {
       "name": "Oscar Calamnius",
       "alternateNames": [],
       "roles": [],
-      "description": "Intygade godkännandet av ritningen på magistratens vägnar. Fick tavlan av Brunnsholmarna som bröllopspresent."
+      "description": "Intygade ritningen på magistratens vägnar 1909. Fick en tavla av Brunnsholmarna i bröllopspresent."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [],
-      "description": "Har skrivit några rader om Karleborg."
+      "roles": [
+        "skribent"
+      ],
+      "description": "Har skrivit om Karleborg."
+    },
+    {
+      "name": "Anita Wikman",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Flera händelser i hennes bok Vingklippt utspelar sig på Karleborg."
     }
   ],
   "places": [
@@ -39,34 +50,6 @@
         "gazetteerName": "källbacken",
         "gazetteerKind": "district",
         "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Karleborg",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Andra huset från höger på andra sidan esplanaden.",
-      "geo": {
-        "lat": 63.52419927115089,
-        "lng": 22.536381564668112,
-        "match": "name",
-        "gazetteerName": "karleborg",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Vattentornet",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Byggdes 1963 på berget i slutet av Lybecks- och Topeliusgatorna.",
-      "geo": {
-        "lat": 63.524336,
-        "lng": 22.5377093,
-        "match": "name",
-        "gazetteerName": "vattentornet",
-        "gazetteerKind": "building",
-        "source": "manual"
       }
     },
     {
@@ -107,6 +90,40 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggdes 1963 på det delvis bortsprängda berget.",
+      "uses": [
+        {
+          "use": "vattentorn",
+          "startYear": 1963
+        }
+      ],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Karleborg",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Miljö för flera händelser i Anita Wikmans bok Vingklippt, bland annat ett bröllop.",
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -114,23 +131,27 @@
       "title": "Vattentornet byggs",
       "date": {
         "year": 1963,
-        "circa": false
+        "circa": false,
+        "text": "1963"
       },
-      "description": "Vattentornet byggdes 1963 på berget i slutet av Lybecks- och Topeliusgatorna.",
+      "description": "Nykarlebys vattentorn byggdes 1963 på det delvis bortsprängda berget där Lybecksgatan och Topeliusgatan slutar.",
       "people": [],
       "places": [
-        "Vattentornet"
+        "Vattentornet",
+        "Lybecksgatan",
+        "Topeliusgatan"
       ]
     },
     {
-      "title": "Ritning till ett hus godkänns av magistraten",
+      "title": "Magistraten godkänner en husritning",
       "date": {
         "year": 1909,
         "month": 1,
         "day": 18,
-        "circa": false
+        "circa": false,
+        "text": "den 18 Januari 1909"
       },
-      "description": "Ritningen till ett hus i Nykarleby, undertecknad av Arno Gyllenberg 23 december 1908, godkändes av magistraten.",
+      "description": "Magistraten i Nykarleby godkände Arno Gyllenbergs ritning till huset som blev skribentens barndomshem, intygat av Oscar Calamnius.",
       "people": [
         "Arno Gyllenberg",
         "Oscar Calamnius"
@@ -139,8 +160,22 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Källbacken",
+        "Karleborgsgatan",
+        "Lybecksgatan",
+        "Topeliusgatan",
+        "Karleborg"
+      ]
+    }
+  ],
   "contentHash": "4d75cddf7431740dcc6982213506fc5e9b264d75120436a73349969ab7d73daf",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

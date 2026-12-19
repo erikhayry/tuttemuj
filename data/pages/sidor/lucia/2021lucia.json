@@ -1,19 +1,31 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/2021lucia.html",
   "title": "Nykarlebys Lucia 2021",
-  "summary": "Nykarlebys Lucia 2021 var Sandra Holmgård med tärnorna Laura Lillas och Elin Sundholm. Tidningstext om hur luciakortegen fyllde staden. Alla kandidater deltog i luciafesten i kyrkan.",
+  "summary": "Manskören var försenad till kröningen på torget 2021, och då fick barnen komma upp på scenen och fotograferas med luciatrion. Det blev kvällens succé. Hästarna körde förbi så många hem som möjligt, eftersom pandemin stoppade besöken, och festen i Sankta Birgitta kyrka sändes på nätet.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "julfrid",
+    "coronapandemin",
+    "hästar",
+    "2020-talet"
   ],
   "people": [
+    {
+      "name": "Ida Stenvall",
+      "alternateNames": [],
+      "roles": [
+        "lucia"
+      ],
+      "description": "Uppges i tidningstexten vara årets lucia, från Jeppo. Bildtexten på sidan anger Sandra Holmgård."
+    },
     {
       "name": "Sandra Holmgård",
       "alternateNames": [],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "journalist"
+      ],
+      "description": "Skrev tidningsartikeln. Anges i en bildtext på sidan som lucia."
     },
     {
       "name": "Laura Lillas",
@@ -28,15 +40,41 @@
       "roles": [
         "tärna"
       ]
+    },
+    {
+      "name": "Fredrik Hemgård",
+      "alternateNames": [
+        "Fredric Hemgård"
+      ],
+      "roles": [],
+      "description": "Från Storstara gård, med i luciatåget för fjortonde gången."
+    },
+    {
+      "name": "Kajsa Lindvall",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Deltog för första gången, med ponnyn Vekara."
+    },
+    {
+      "name": "Steven Frostdahl",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Utlyste julfriden."
+    },
+    {
+      "name": "Britt Sund",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby torg",
+      "name": "Torget",
       "kind": "landmark",
-      "alternateNames": [
-        "torget"
-      ],
+      "alternateNames": [],
+      "description": "Här kröntes lucian.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -47,37 +85,100 @@
       }
     },
     {
-      "name": "Nykarleby kyrka",
+      "name": "Marthagården",
       "kind": "building",
       "alternateNames": [],
+      "address": "Bangatan",
+      "description": "Utanför huset fotograferades luciatrion före avfärden.",
       "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
+        "lat": 63.5196402,
+        "lng": 22.5392551,
+        "match": "address",
+        "gazetteerName": "bangatan",
+        "gazetteerKind": "street",
         "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Rummelbacken",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Tallarna här syns på fotot.",
+      "geo": {
+        "lat": 63.526907,
+        "lng": 22.52727,
+        "match": "name",
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sankta Birgitta kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Sankta Birgitta kyrka",
+        "Sta Birgitta kyrka"
+      ],
+      "description": "Luciafesten härifrån sändes på NY-TV och Youtube.",
+      "geo": {
+        "lat": 63.522607735052134,
+        "lng": 22.526510424138955,
+        "match": "name",
+        "gazetteerName": "sankta birgitta kyrkan",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciakröning med barn på scenen",
       "date": {
         "year": 2021,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 2021"
       },
+      "description": "När manskören dröjde på torget i Nykarleby fick barnen komma upp på scenen och fotograferas med luciatrion, och luciafesten sändes från Sankta Birgitta kyrka.",
       "people": [
-        "Sandra Holmgård"
+        "Laura Lillas",
+        "Elin Sundholm",
+        "Fredrik Hemgård",
+        "Steven Frostdahl"
       ],
       "places": [
-        "Nykarleby torg"
+        "Torget",
+        "Sankta Birgitta kyrkan"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 2021
+    },
+    {
+      "image": 2,
+      "places": [
+        "Sankta Birgitta kyrkan"
+      ],
+      "year": 2021
+    },
+    {
+      "image": 3,
+      "places": [
+        "Marthagården",
+        "Rummelbacken"
+      ]
+    }
+  ],
   "contentHash": "e556d78fb54732e99f4afbc0f8e0504f0e88d02e0a41c3c5b9a249631419c494",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

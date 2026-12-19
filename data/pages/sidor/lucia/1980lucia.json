@@ -1,41 +1,81 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1980lucia.htm",
-  "title": "Nykarlebys Lucia 1980 Maria Litens",
-  "summary": "Nykarlebys Lucia 1980 var Maria Litens. Tidningstext om en jämn omröstning där Maria Litens, 16 år från Monäs, blev Lucia med 672 röster. Tåget gick från Rummelbacken till torget.",
+  "title": "Nykarlebys Lucia 1980: Maria Litens",
+  "summary": "Maria Litens, 16 år och från Monäs, vann en jämn luciaomröstning 1980 med 672 röster. Hon åkte i lyktprydd kärra från Rummelbackens daghem till torget, där borgmästaren lyste julfrid med egna ord. Lions hade samlat in över åttatusen mark, och festen hölls i Munsalagården.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "julfrid",
+    "lions",
+    "välgörenhet",
+    "1980-talet"
   ],
   "people": [
     {
       "name": "Maria Litens",
+      "alternateNames": [
+        "Maria Rönnqvist"
+      ],
+      "roles": [
+        "lucia"
+      ],
+      "description": "Nykarlebys lucia 1980, från Monäs."
+    },
+    {
+      "name": "Birgitta Vidner",
       "alternateNames": [],
       "roles": [
-        "Nykarlebys Lucia"
+        "tärna"
+      ],
+      "description": "Från Vexala."
+    },
+    {
+      "name": "Ann-Christine Stenbacka",
+      "alternateNames": [],
+      "roles": [
+        "tärna"
+      ],
+      "description": "Från Jeppo."
+    },
+    {
+      "name": "Birger Fredriksson",
+      "alternateNames": [],
+      "roles": [
+        "Lionspresident"
+      ]
+    },
+    {
+      "name": "Lennart Johansson",
+      "alternateNames": [],
+      "roles": [
+        "borgmästare"
+      ]
+    },
+    {
+      "name": "Siv Åstrand",
+      "alternateNames": [],
+      "roles": [
+        "journalist"
       ]
     }
   ],
   "places": [
     {
-      "name": "Rummelbacken",
-      "kind": "district",
+      "name": "Rummelbackens daghem",
+      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
-        "match": "name",
-        "gazetteerName": "rummelbacken",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "description": "Luciatågets startplats.",
+      "uses": [
+        {
+          "use": "daghem"
+        }
+      ]
     },
     {
-      "name": "Nykarleby torg",
+      "name": "Torget",
       "kind": "landmark",
-      "alternateNames": [
-        "torget"
-      ],
+      "alternateNames": [],
+      "description": "Här fick lucian sitt smycke.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -48,27 +88,55 @@
     {
       "name": "Munsalagården",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här hölls luciafesten 1980.",
+      "uses": [
+        {
+          "use": "festlokal"
+        }
+      ]
+    },
+    {
+      "name": "Monäs",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Lucians hemby."
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Maria Litens",
       "date": {
         "year": 1980,
-        "circa": false
+        "circa": false,
+        "text": "1980"
       },
+      "description": "Lucian Maria Litens åkte med häst och kärra från Rummelbackens daghem till torget i Nykarleby, och kvällen fortsatte med fest i Munsalagården.",
       "people": [
-        "Maria Litens"
+        "Maria Litens",
+        "Birgitta Vidner",
+        "Ann-Christine Stenbacka",
+        "Lennart Johansson"
       ],
       "places": [
-        "Rummelbacken"
+        "Rummelbackens daghem",
+        "Torget",
+        "Munsalagården"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 2,
+      "places": [],
+      "year": 1980
+    }
+  ],
   "contentHash": "f7083e91bbaed43c0ba7d5d8a6f4803da1f45345dca4fdd3df83defd42cc4448",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:59:17.054Z"
 }

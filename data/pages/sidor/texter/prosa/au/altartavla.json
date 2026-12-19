@@ -1,34 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/altartavla.html",
-  "title": "En 1700-tals altarmålning döljande spår av en äldre i Åbo Underrättelser 1928",
-  "summary": "Altartavlan Nattvarden i Nykarleby kyrka har restaurerats och visar sig dölja en äldre målning med en gyllene kalk, som kan komma från den gamla träkyrkan. Målningen tillskrivs den svenske målaren Daniel Hiulström, verksam i Österbotten på 1740–50-talen.",
+  "title": "En 1700-tals altarmålning döljer spår av en äldre, Åbo Underrättelser 1928",
+  "summary": "När en vitmålad altartavla från Nykarleby kyrka restaurerades 1928 kom en nattvardsbild fram, och under den ännu en målning. Den äldsta bilden visade en gyllene kalk med strålar och keruber och tros komma från stadens 1600-talskyrka. Nattvarden målades troligen av Daniel Hiulströms, som arbetade i Österbotten på 1740- och 1750-talen.",
   "topics": [
-    "kyrkan",
-    "konst",
+    "kyrkokonst",
+    "altartavla",
     "restaurering",
-    "altartavla"
+    "kyrkan"
   ],
   "people": [
     {
-      "name": "Daniel Hiulström",
+      "name": "Daniel Hiulströms",
       "alternateNames": [],
       "roles": [
         "målare"
-      ]
+      ],
+      "description": "Svensk målare som troligen gjorde nattvardsbilden."
     },
     {
       "name": "Axel Haartman",
       "alternateNames": [],
       "roles": [
-        "restauratör"
-      ]
+        "konservator"
+      ],
+      "description": "Restaurerade kyrkans målningar."
     },
     {
       "name": "Karl Nygren",
       "alternateNames": [],
       "roles": [
-        "restauratör"
-      ]
+        "konservator",
+        "tecknare"
+      ],
+      "description": "Restaurerade målningarna och tecknade av den dolda bilden."
     }
   ],
   "places": [
@@ -36,7 +40,12 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
-      "description": "Altartavlan Nattvarden hänger i kyrkan; bräder med bildfragment från den gamla träkyrkan finns bevarade.",
+      "description": "Kyrkan har en nattvardsbild vid altaret och brädor med målningsrester från den gamla kyrkan.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -45,16 +54,28 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nykarleby gamla kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Träkyrka från 1600-talet som den dolda målningen tros komma från.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Altartavlan Nattvarden restaureras",
+      "title": "Dold målning hittas under nattvardsbilden",
       "date": {
         "year": 1928,
-        "circa": false
+        "circa": false,
+        "text": "oktober 1928"
       },
-      "description": "Altartavlan Nattvarden i Nykarleby kyrka restaurerades, och en äldre målning av en gyllene kalk upptäcktes under övermålningen.",
+      "description": "Vid restaureringen av en altarmålning från Nykarleby kyrka upptäckte Axel Haartman och Karl Nygren spår av en äldre bild under nattvardsscenen.",
       "people": [
         "Axel Haartman",
         "Karl Nygren"
@@ -77,6 +98,6 @@
   ],
   "contentHash": "5f7f890608f466f6afad866a68b012a4ef5085e5f7e2346ac4b0f3cb39aace09",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

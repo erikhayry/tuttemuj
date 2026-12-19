@@ -1,13 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/lindroosk.html",
-  "title": "Nykarlebystjärna hos Lindroos & Sandström, Nykarleby",
-  "summary": "Kjell Lindroos och Ann-Sophie Sandström på Källbacken har en fotstjärna med asymmetriska uddar, troligen gjord av Karl Forsman. Stjärnan blev en lucka i adventskalendern 2012.",
+  "title": "Nykarlebystjärna hos Lindroos och Sandström, Nykarleby",
+  "summary": "I Karl Forsmans tidigare gård på Källbacken, vid korsningen Mathesiusgatan–Borgaregatan, finns en stjärna på svarvad fot med olikformade uddar. Den är troligen gjord av Karl Forsman själv. Bilderna är från 2012.",
   "topics": [
-    "nykarlebystjärna",
-    "adventskalender",
-    "forsman"
+    "nykarlebystjärnan",
+    "jul",
+    "hantverk"
   ],
   "people": [
+    {
+      "name": "Karl Forsman",
+      "alternateNames": [],
+      "roles": [
+        "stjärntillverkare"
+      ],
+      "description": "Gjorde troligen stjärnan."
+    },
     {
       "name": "Kjell Lindroos",
       "alternateNames": [],
@@ -16,23 +24,22 @@
     {
       "name": "Ann-Sophie Sandström",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Karl Forsman",
-      "alternateNames": [],
       "roles": [
-        "stjärntillverkare"
-      ],
-      "description": "Troligen tillverkare av stjärnan."
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Källbacken",
+      "name": "Karl Forsmans gård",
       "kind": "building",
       "alternateNames": [],
-      "description": "Före detta Karl Forsmans gård.",
+      "address": "korsningen Mathesiusgatan-Borgaregatan"
+    },
+    {
+      "name": "Källbacken",
+      "kind": "district",
+      "alternateNames": [],
       "geo": {
         "lat": 63.52508289999999,
         "lng": 22.5386329,
@@ -69,29 +76,37 @@
       }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
     {
-      "title": "Fotstjärna upptäcks vid Källbacken",
-      "date": {
-        "year": 2012,
-        "month": 7,
-        "day": 22,
-        "circa": false,
-        "text": "den 22 juli 2012"
-      },
-      "description": "En kvällspromenad leder till att en fotstjärna med asymmetriska uddar upptäcks vid Källbacken.",
-      "people": [
-        "Kjell Lindroos",
-        "Ann-Sophie Sandström"
-      ],
-      "places": [
-        "Källbacken"
-      ]
+      "person": "Kjell Lindroos",
+      "place": "Karl Forsmans gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Ann-Sophie Sandström",
+      "place": "Karl Forsmans gård",
+      "relation": "lived"
     }
   ],
-  "comicCandidate": null,
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Karl Forsmans gård"
+      ],
+      "year": 2012
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 2012
+    }
+  ],
   "contentHash": "3ca537cf916b2a65b09da74095c15b8cca4b8b2bbd4a77b2fd90edfaf729f41c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

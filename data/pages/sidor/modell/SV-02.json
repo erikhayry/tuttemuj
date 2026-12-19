@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/SV-02.HTM",
-  "title": "Stadsmodellen från sydväst",
-  "summary": "Från sydväst syns seminarieområdet, där flera byggnader revs. Den röda trädgårdsmästarbostaden var tonsättaren Erik Bergmans barndomshem.",
+  "title": "Stadsmodellen från sydväst: seminarieområdet",
+  "summary": "I den röda trädgårdsmästarbostaden vid seminariet växte tonsättaren Erik Bergman upp. Huset står på en välvd källare och är en rest av greve Totts residens. Direktorsbostaden revs 1978 men återuppstod som Segelsällskapet Ägirs paviljong på Loppan, och på trädgårdslanden byggdes Högstadieskolan.",
   "topics": [
-    "seminarium",
-    "stadsmodell",
-    "musik"
+    "stadsmodellen",
+    "seminariet",
+    "rivna hus",
+    "musik",
+    "stadsplan"
   ],
   "people": [
     {
@@ -14,7 +16,16 @@
       "roles": [
         "tonsättare"
       ],
-      "description": "Hans barndomshem var den röda trädgårdsmästarbostaden."
+      "description": "Växte upp i trädgårdsmästarbostaden."
+    },
+    {
+      "name": "greve Tott",
+      "alternateNames": [
+        "Totts"
+      ],
+      "roles": [
+        "greve"
+      ]
     }
   ],
   "places": [
@@ -32,10 +43,76 @@
       }
     },
     {
-      "name": "Trädgårdsmästarbostaden",
+      "name": "Seminariets direktorsbostad",
       "kind": "building",
       "alternateNames": [],
-      "description": "Röd, står på en välvd källare."
+      "description": "Direktorsbostad och internat, rivet 1978 och återuppfört på Loppan.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "internat"
+        }
+      ]
+    },
+    {
+      "name": "Segelsällskapet Ägirs paviljong",
+      "kind": "building",
+      "alternateNames": [
+        "Ägirs paviljong"
+      ],
+      "description": "På Loppan, byggd av den rivna direktorsbostaden.",
+      "uses": [
+        {
+          "use": "paviljong"
+        }
+      ]
+    },
+    {
+      "name": "Seminariets verkstadsbyggnad",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Seminariets huvudbyggnad",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Seminariets kosthåll",
+      "kind": "building",
+      "alternateNames": [
+        "kosthållet"
+      ],
+      "description": "Rivet.",
+      "geo": {
+        "lat": 63.526229379193424,
+        "lng": 22.525960855692333,
+        "match": "name",
+        "gazetteerName": "seminariets kosthåll",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariets trädgårdsmästarbostad",
+      "kind": "building",
+      "alternateNames": [
+        "trädgårdsmästarbostaden"
+      ],
+      "description": "Rött hus på en välvd källare, en rest av greve Totts residens.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
+    },
+    {
+      "name": "Greve Totts residens",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "En rest av residenset finns kvar i trädgårdsmästarbostaden."
     },
     {
       "name": "Seminariegatan",
@@ -51,37 +128,105 @@
       }
     },
     {
-      "name": "Loppan",
-      "kind": "landmark",
+      "name": "Högstadieskolan",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Segelsällskapet Ägirs paviljong står här.",
+      "description": "Byggdes 1978 på trädgårdslanden vid Seminariegatan.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1978
+        }
+      ]
+    },
+    {
+      "name": "Folkhögskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
-        "lat": 63.5189373,
-        "lng": 22.4200284,
+        "lat": 63.527452,
+        "lng": 22.5269353,
         "match": "name",
-        "gazetteerName": "loppan",
-        "gazetteerKind": "island",
+        "gazetteerName": "kristliga folkhögskolan",
+        "gazetteerKind": "building",
         "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
+      "title": "Direktorsbostaden rivs",
+      "date": {
+        "year": 1978,
+        "circa": false,
+        "text": "rivet 1978"
+      },
+      "description": "Seminariets direktorsbostad i Nykarleby revs 1978 och blev i stället Segelsällskapet Ägirs paviljong på Loppan.",
+      "people": [],
+      "places": [
+        "Seminariets direktorsbostad",
+        "Segelsällskapet Ägirs paviljong"
+      ]
+    },
+    {
       "title": "Högstadieskolan byggs",
       "date": {
         "year": 1978,
-        "circa": false
+        "circa": false,
+        "text": "1978"
       },
-      "description": "Högstadieskolan byggdes 1978 på trädgårdslanden till vänster om Seminariegatan.",
+      "description": "Högstadieskolan i Nykarleby byggdes 1978 på trädgårdslanden vid Seminariegatan.",
       "people": [],
       "places": [
+        "Högstadieskolan",
         "Seminariegatan"
+      ]
+    },
+    {
+      "title": "Stadsplan med ny esplanad",
+      "date": {
+        "year": 1912,
+        "circa": false,
+        "text": "stadsplanen från 1912"
+      },
+      "description": "Enligt stadsplanen från 1912 skulle en motsvarighet till esplanaden anläggas framför seminarieområdet i Nykarleby.",
+      "people": [],
+      "places": [
+        "Seminarieområdet"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Erik Bergman",
+      "place": "Seminariets trädgårdsmästarbostad",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminarieområdet",
+        "Seminariets direktorsbostad",
+        "Seminariets verkstadsbyggnad",
+        "Seminariets huvudbyggnad",
+        "Seminariets kosthåll",
+        "Seminariets trädgårdsmästarbostad",
+        "Seminariegatan",
+        "Folkhögskolan"
+      ]
+    }
+  ],
   "contentHash": "12d2934995241bee95fe2a39b813fd0bb417ebe366a396d17e517e102f2bdc5b",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

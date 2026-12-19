@@ -1,28 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/div/keppo2.htm",
-  "title": "Hemmanets natur, mantal, namn m.m. Keppo gård av Woldemar Backman",
-  "summary": "Woldemar Backman beskriver Keppo gård i Jeppo 1944: markens areal, skogen, parcelleringarna 1907, byggnaderna och jordbruket. Sidan följer ägarna från von Essen till Schauman och folkhögskolan. Branden 1869 förstörde sågen och gårdsbyggnaderna.",
+  "title": "Keppo gård: skog, byggnader och jordbruk",
+  "summary": "Alla hus på Keppo gård i Jeppo stod på förfall när Carl Otto von Essen flyttade in 1838. En augustidag 1869 brann sågen och tog huvudbyggnaden med sig, så den nya familjebostaden hamnade 200 meter söderut. Efter 1918 rustade Viktor och Ragni Schauman upp gården med stor ladugård, blomsterträdgård och prisbelönta ayrshirekor.",
   "topics": [
-    "Keppo gård",
+    "keppo",
     "jordbruk",
     "skogsbruk",
-    "parcellering",
-    "gårdshistoria"
+    "brand",
+    "trädgård",
+    "boskap"
   ],
   "people": [
     {
-      "name": "Otto von Essen",
-      "alternateNames": [],
+      "name": "Carl Otto von Essen",
+      "alternateNames": [
+        "Otto von Essen"
+      ],
       "roles": [
-        "ägare av Keppo"
+        "godsägare"
       ]
     },
     {
       "name": "Otto Henrik von Essen",
       "alternateNames": [],
       "roles": [
-        "son till Otto von Essen"
+        "godsägare"
       ]
+    },
+    {
+      "name": "Jonathan von Essen",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hans anteckningar berättar om gårdens skick 1838."
+    },
+    {
+      "name": "Johan Wilhelm Snellman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Svåger till Carl Otto von Essen och ofta gäst på Keppo."
     },
     {
       "name": "Hugo Grönlund",
@@ -35,14 +50,36 @@
       "name": "Viktor Schauman",
       "alternateNames": [],
       "roles": [
-        "ägare av Keppo"
+        "godsägare"
       ]
     },
     {
-      "name": "Johan Wilhelm Snellman",
+      "name": "Ragni Schauman",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Hugo Roos",
       "alternateNames": [],
       "roles": [
-        "svåger till Otto von Essen"
+        "forstmästare"
+      ],
+      "description": "Skötte skogen på Keppo åt sin svärson Viktor Schauman."
+    },
+    {
+      "name": "Bengt Schalin",
+      "alternateNames": [],
+      "roles": [
+        "trädgårdsarkitekt"
+      ],
+      "description": "Ritade blomsterträdgården."
+    },
+    {
+      "name": "Henrik Värnhjelm",
+      "alternateNames": [],
+      "roles": [
+        "förvaltare",
+        "agronom"
       ]
     },
     {
@@ -60,13 +97,22 @@
       "alternateNames": [
         "Keppo"
       ],
-      "description": "Gård på en holme i Jeppo.",
+      "description": "Gården låg först på en kulle vid forsen, cirka 200 meter norr om den nuvarande gårdstomten.",
       "uses": [
         {
           "use": "jordbruk"
         },
         {
-          "use": "sågverk"
+          "use": "mejeri",
+          "startYear": 1885
+        },
+        {
+          "use": "folkhögskola",
+          "startYear": 1930
+        },
+        {
+          "use": "träslöjdsfabrik",
+          "startYear": 1943
         }
       ],
       "geo": {
@@ -81,80 +127,79 @@
     {
       "name": "Keppo fors",
       "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Fällan",
-      "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Fors i Nykarleby älv vid Keppo, där dammfästena syns på båda stränderna."
     },
     {
       "name": "Tollikko",
       "kind": "farm",
-      "alternateNames": []
-    },
-    {
-      "name": "Jeppo",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4079847,
-        "lng": 22.6471336,
-        "match": "name",
-        "gazetteerName": "jeppo",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
+      "alternateNames": [
+        "tollikko i jeppo"
+      ],
+      "description": "Grannhemman dit Otto Henrik von Essen flyttade."
     }
   ],
   "events": [
     {
-      "title": "Storskiftet i Jeppo slutfört",
-      "date": {
-        "year": 1807,
-        "circa": false
-      },
-      "description": "Storskiftet i Jeppo slutfördes, och en komplettering gjordes 1882.",
-      "people": [],
-      "places": [
-        "Jeppo"
-      ]
-    },
-    {
-      "title": "Parcellering av Keppo",
-      "date": {
-        "year": 1907,
-        "circa": false
-      },
-      "description": "Större delen av Keppos odlade mark avsöndrades i 20 parceller sedan firman Wilhelm Schauman övertagit hemmanet.",
-      "people": [],
-      "places": [
-        "Keppo gård"
-      ]
-    },
-    {
-      "title": "Eld i sågen",
+      "title": "Keppo brinner",
       "date": {
         "year": 1869,
         "month": 8,
-        "circa": false
+        "circa": false,
+        "text": "En dag i augusti 1869"
       },
-      "description": "I augusti 1869 brann sågen på Keppo ned tillsammans med brädgårdar och karaktärsbyggnad.",
-      "people": [],
+      "description": "I augusti 1869 brann sågen på Keppo i Jeppo ner, och elden tog också huvudbyggnaden och alla uthus utom ett magasin.",
+      "people": [
+        "Carl Otto von Essen"
+      ],
       "places": [
         "Keppo gård"
       ]
     },
     {
-      "title": "Otto von Essen tar gården i besittning",
+      "title": "Vatten indraget",
       "date": {
-        "year": 1838,
+        "year": 1921,
         "circa": false,
-        "text": "slutet av 1838"
+        "text": "År 1921"
       },
-      "description": "Otto von Essen flyttade med sin unga maka till Keppo och bröt därmed den 80-åriga traditionen med ägare som inte bodde på gården.",
+      "description": "Keppo gård i Jeppo fick vattenledning 1921.",
       "people": [
-        "Otto von Essen"
+        "Viktor Schauman"
+      ],
+      "places": [
+        "Keppo gård"
+      ]
+    },
+    {
+      "title": "Hederspris för korna",
+      "date": {
+        "year": 1929,
+        "month": 6,
+        "day": 29,
+        "circa": false,
+        "text": "29/6 1929"
+      },
+      "description": "Viktor Schauman på Keppo fick flera första pris för sina ayrshirekor och en tjur i brons vid lantbruksutställningen i Gamlakarleby den 29 juni 1929.",
+      "people": [
+        "Viktor Schauman"
+      ],
+      "places": [
+        "Keppo gård"
+      ]
+    },
+    {
+      "title": "Träslöjdsverkstad",
+      "date": {
+        "year": 1943,
+        "month": 3,
+        "circa": false,
+        "text": "I mars 1943"
+      },
+      "description": "Viktor och Ragni Schauman öppnade i mars 1943 en träslöjdsverkstad på Keppo i Jeppo, som snart hade 90 arbetare.",
+      "people": [
+        "Viktor Schauman",
+        "Ragni Schauman"
       ],
       "places": [
         "Keppo gård"
@@ -165,20 +210,81 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "Otto von Essen",
+      "person": "Carl Otto von Essen",
       "place": "Keppo gård",
       "relation": "lived",
       "startYear": 1838
     },
     {
-      "person": "Viktor Schauman",
+      "person": "Otto Henrik von Essen",
       "place": "Keppo gård",
       "relation": "owned"
+    },
+    {
+      "person": "Otto Henrik von Essen",
+      "place": "Tollikko",
+      "relation": "lived"
+    },
+    {
+      "person": "Hugo Grönlund",
+      "place": "Keppo gård",
+      "relation": "owned",
+      "endYear": 1906
+    },
+    {
+      "person": "Viktor Schauman",
+      "place": "Keppo gård",
+      "relation": "owned",
+      "startYear": 1918,
+      "endYear": 1930
+    },
+    {
+      "person": "Ragni Schauman",
+      "place": "Keppo gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Hugo Roos",
+      "place": "Keppo gård",
+      "relation": "worked"
+    },
+    {
+      "person": "Henrik Värnhjelm",
+      "place": "Keppo gård",
+      "relation": "worked",
+      "startYear": 1930,
+      "endYear": 1932
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Keppo gård"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Keppo gård",
+        "Keppo fors"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Keppo gård"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Keppo gård"
+      ]
+    }
+  ],
   "contentHash": "9b949d24265f87caa64312d25c23113da374827f0cd7c0e98ab4260390f87dcd",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T22:15:36.576Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:25:59.040Z"
 }

@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/nfvykort.htm",
   "title": "Vykort enligt Nordisk familjebok 1921",
-  "summary": "Ett uppslagsverksavsnitt från 1921 om vykortets och brefkortets uppkomst, från de första förslagen på 1860-talet till vykortens genombrott och spridning.",
+  "summary": "Vykortets historia berättas med artiklar ur uppslagsverket Nordisk familjebok från 1921. Brevkortet föreslogs av Heinrich von Stephan 1865 och infördes på initiativ av Emanuel Herrmann i Österrike. Det första vykortet postades av bokhandlaren A. Schwartz i Oldenburg i juli 1870.",
   "topics": [
     "vykort",
-    "post",
+    "posthistoria",
     "uppslagsverk"
   ],
   "people": [
@@ -12,8 +12,9 @@
       "name": "Heinrich von Stephan",
       "alternateNames": [],
       "roles": [
-        "tysk postreformator"
-      ]
+        "postreformator"
+      ],
+      "description": "Föreslog brevkortet 1865."
     },
     {
       "name": "Emanuel Herrmann",
@@ -21,52 +22,77 @@
       "roles": [
         "professor"
       ],
-      "description": "Väckte 1869 förslaget om brefkort i Österrike."
+      "description": "Tog 1869 initiativ till brevkort i Österrike."
+    },
+    {
+      "name": "A. Schwartz",
+      "alternateNames": [],
+      "roles": [
+        "bokhandlare",
+        "boktryckare"
+      ],
+      "description": "Postade det första vykortet."
+    },
+    {
+      "name": "R. G. F. Lundgren",
+      "alternateNames": [],
+      "roles": [
+        "aktuarie"
+      ],
+      "description": "Författare till en av artiklarna."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Oldenburg",
+      "kind": "other",
+      "alternateNames": []
+    }
+  ],
   "events": [
     {
-      "title": "Stephan föreslår brefkort",
+      "title": "Brevkortet föreslås",
       "date": {
         "year": 1865,
-        "circa": false
+        "circa": false,
+        "text": "år 1865"
       },
-      "description": "Den tyske postreformatorn Heinrich von Stephan föreslog 1865 att brefkort skulle införas i posttrafiken.",
+      "description": "Den tyske postreformatorn Heinrich von Stephan föreslog att brevkort skulle införas.",
       "people": [
         "Heinrich von Stephan"
       ],
       "places": []
     },
     {
-      "title": "Brefkort föreslås i Österrike",
+      "title": "Det första vykortet postas",
       "date": {
-        "year": 1869,
-        "circa": false
+        "year": 1870,
+        "month": 7,
+        "day": 16,
+        "circa": false,
+        "text": "16 juli 1870"
       },
-      "description": "Professor Emanuel Herrmann tog 1869 initiativ till brefkort i Österrike, där de snabbt togs i bruk med billigare porto.",
+      "description": "Bokhandlaren A. Schwartz i Oldenburg postade ett brevkort med tryckt teckning, som räknas som det första vykortet.",
       "people": [
-        "Emanuel Herrmann"
+        "A. Schwartz"
       ],
-      "places": []
-    },
-    {
-      "title": "Brefkorten införs i Sverige",
-      "date": {
-        "year": 1872,
-        "circa": false
-      },
-      "description": "Brefkorten infördes i Sverige vid ingången av 1872, först med samma porto som brev.",
-      "people": [],
-      "places": []
+      "places": [
+        "Oldenburg"
+      ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "A. Schwartz",
+      "place": "Oldenburg",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "47a9011dfc3decb941c8043d5cdfe2b03e411298dc15e511ea1bd373d353be02",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-24T20:35:10.530Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

@@ -1,42 +1,91 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1999lucia.htm",
-  "title": "Nykarlebys Lucia 1999: Malin Östman med tärnorna Magdalena Fors och Mariana Envik",
-  "summary": "Nykarlebys Lucia 1999 var Malin Östman med tärnorna Magdalena Fors och Mariana Envik. Tidningstext om lucian Malin Östman, en hängiven skidåkare som trotsade snöyran.",
+  "title": "Nykarlebys Lucia 1999: Malin Östman",
+  "summary": "Skidåkaren Malin Östman var lucia mitt i snöyran 1999. Pappa Bjarne, en av Lionspresidenterna, skulle ha varit med vid kröningen på torget men låg på sjukhus med brutna revben och punkterad lunga. Malin och tärnorna lovade att lussa vid hans säng. Festen hölls i Munsalagården.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "julfrid",
+    "skidåkning",
+    "lions",
+    "1990-talet"
   ],
   "people": [
     {
       "name": "Malin Östman",
       "alternateNames": [],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "lucia",
+        "skidåkare"
+      ],
+      "description": "Nykarlebys lucia 1999, från centrum."
     },
     {
       "name": "Magdalena Fors",
       "alternateNames": [],
       "roles": [
         "tärna"
-      ]
+      ],
+      "description": "Från Jeppo."
     },
     {
       "name": "Mariana Envik",
       "alternateNames": [],
       "roles": [
         "tärna"
+      ],
+      "description": "Från Vexala."
+    },
+    {
+      "name": "Bjarne Östman",
+      "alternateNames": [],
+      "roles": [
+        "Lionspresident"
+      ],
+      "description": "Pappa till Malin Östman."
+    },
+    {
+      "name": "Frej Högdahl",
+      "alternateNames": [],
+      "roles": [
+        "körledare"
+      ]
+    },
+    {
+      "name": "Stig Östdahl",
+      "alternateNames": [],
+      "roles": [
+        "stadsdirektör"
+      ]
+    },
+    {
+      "name": "Britt Sund",
+      "alternateNames": [],
+      "roles": [
+        "journalist"
       ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby torg",
+      "name": "Hagalund",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Luciatågets startplats.",
+      "geo": {
+        "lat": 63.519185566198,
+        "lng": 22.531305293375013,
+        "match": "name",
+        "gazetteerName": "hagalund",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
       "kind": "landmark",
-      "alternateNames": [
-        "torget"
-      ],
+      "alternateNames": [],
+      "description": "Här kröntes lucian på den nya julbelysta utescenen.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -45,26 +94,71 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Munsalagården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här hölls luciafesten 1999.",
+      "uses": [
+        {
+          "use": "festlokal"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Malin Östman",
       "date": {
         "year": 1999,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 1999"
       },
+      "description": "Malin Östman åkte hästsläde genom snöyran från Hagalund till torget i Nykarleby och kröntes till lucia, men hennes pappa, Lionspresidenten Bjarne Östman, låg på sjukhus.",
       "people": [
-        "Malin Östman"
+        "Malin Östman",
+        "Magdalena Fors",
+        "Mariana Envik",
+        "Bjarne Östman",
+        "Stig Östdahl"
       ],
       "places": [
-        "Nykarleby torg"
+        "Hagalund",
+        "Torget",
+        "Munsalagården"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Malin ska krönas till lucia, och hennes egen pappa skulle ha varit en av dem som delade ut smyckena. Men han har snubblat på en löprunda och ligger på sjukhus med spräckta revben. Dottern trotsar snöovädret i släden och lovar att lussa för honom vid sjuksängen.",
+    "reason": "Berättelsen har både snöstorm, stolthet och ett varmt slut mellan far och dotter.",
+    "characters": [
+      "Malin Östman",
+      "Bjarne Östman"
+    ],
+    "places": [
+      "Torget"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1999
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1999
+    }
+  ],
   "contentHash": "dc4245ba54e7c9e75c2fdc8466fd9fb50013738f4ab9089aed8dadf0e3eaee7d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

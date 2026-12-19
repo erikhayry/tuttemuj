@@ -1,11 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/div/befostat.htm",
-  "title": "Några befolkningsstatistiska data rörande Nykarleby socken av Woldemar Backman",
-  "summary": "Backman redovisar folkmängd, vigda, födda, dödlighet och dödsorsaker i Nykarleby socken. Han förklarar att socknen bildades 1607 och att stora delar av den senare avskilts, bland annat Munsala och Jeppo.",
+  "title": "Några befolkningsstatistiska data rörande Nykarleby socken",
+  "summary": "Under tvåhundra år dog var femte person i Nykarleby socken i smittsamma sjukdomar som koppor, tyfus och rödsot. Läkaren Woldemar Backman har räknat födda, vigda och döda ur kyrkböckerna 1730–1930. Han visar hur folkmängden växte till drygt 5 000 år 1860, hur barnadödligheten rasade och hur var fjärde invånare var utflyttad 1930.",
   "topics": [
-    "demografi",
-    "socknen",
-    "statistik"
+    "befolkning",
+    "statistik",
+    "sjukdomar",
+    "dödlighet",
+    "emigration",
+    "nödår"
   ],
   "people": [
     {
@@ -14,13 +17,47 @@
       "roles": [
         "författare"
       ]
+    },
+    {
+      "name": "Carin Thomasdotter Mietala",
+      "alternateNames": [
+        "Carin Thomasd. Mietala"
+      ],
+      "roles": [],
+      "description": "Bonddotter som avrättades för barnamord."
     }
   ],
   "places": [
     {
       "name": "Nykarleby socken",
       "kind": "district",
-      "alternateNames": []
+      "alternateNames": [
+        "Nykarleby landskommun"
+      ],
+      "description": "Bildades 1607 av delar av Pedersöre och Vörå. Senare avskildes bland annat Munsala och Jeppo."
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Hörde till Pedersöre socken under 1800-talet, tills byn helt anslöts till Nykarleby 1875.",
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Karby",
+      "kind": "village",
+      "alternateNames": [
+        "Söder-Karleby",
+        "Strömmen"
+      ],
+      "description": "Överfördes 1875 kyrkligt till Pedersöre."
     }
   ],
   "events": [
@@ -28,9 +65,53 @@
       "title": "Nykarleby socken bildas",
       "date": {
         "year": 1607,
-        "circa": false
+        "circa": false,
+        "text": "år 1607"
       },
       "description": "Nykarleby socken bildades 1607 av delar av Pedersöre och Vörå socknar.",
+      "people": [],
+      "places": [
+        "Nykarleby socken"
+      ]
+    },
+    {
+      "title": "Avrättning för barnamord",
+      "date": {
+        "year": 1787,
+        "month": 8,
+        "day": 9,
+        "circa": false,
+        "text": "den 9 aug. 1787"
+      },
+      "description": "Bonddottern Carin Thomasdotter Mietala från Nykarleby socken avrättades den 9 augusti 1787 för barnamord.",
+      "people": [
+        "Carin Thomasdotter Mietala"
+      ],
+      "places": [
+        "Nykarleby socken"
+      ]
+    },
+    {
+      "title": "Svår koppepidemi",
+      "date": {
+        "year": 1803,
+        "circa": false,
+        "text": "år 1803"
+      },
+      "description": "Hundra personer dog i koppor i Nykarleby socken 1803.",
+      "people": [],
+      "places": [
+        "Nykarleby socken"
+      ]
+    },
+    {
+      "title": "Nödåret 1868",
+      "date": {
+        "year": 1868,
+        "circa": false,
+        "text": "nödåret 1868"
+      },
+      "description": "Under nödåret 1868 dog 199 personer i tyfus och 25 av svält i Nykarleby socken.",
       "people": [],
       "places": [
         "Nykarleby socken"
@@ -43,6 +124,6 @@
   "images": [],
   "contentHash": "b7a5a4ed49352db5174fa1dc92f143ae808e26b55dee77e0130cc3422c4258e8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:29:26.330Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:25:59.040Z"
 }

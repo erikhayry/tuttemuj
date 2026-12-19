@@ -1,24 +1,44 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/keramik.htm",
-  "title": "Keramiktavlor",
-  "summary": "Två små keramiktavlor med motiven Kuddnäs och kyrkan. En läsare minns att de tillverkades av Ulla-Brita Ståhle ungefär 1967–68 och såldes i Herlers bokhandel.",
+  "title": "Keramiktavlor med Kuddnäs och kyrkan",
+  "summary": "Ulla-Brita Ståhle, teckningslärare på samskolan omkring 1967–68, gjorde små keramiktavlor med Kuddnäs och kyrkan. De såldes på Herlers bokhandel för fyra mark, med priset skrivet av Ragnvald Thors.",
   "topics": [
     "souvenirer",
-    "kuddnäs",
-    "kyrkan"
+    "keramik",
+    "1960-talet"
   ],
   "people": [
     {
       "name": "Ulla-Brita Ståhle",
       "alternateNames": [],
+      "roles": [
+        "teckningslärare"
+      ],
+      "description": "Tillverkade tavlorna."
+    },
+    {
+      "name": "Ragnvald Thors",
+      "alternateNames": [],
       "roles": [],
-      "description": "Tillverkare av keramiktavlorna enligt en läsare."
+      "description": "Skrev priset på tavlorna."
+    },
+    {
+      "name": "Sören Ahinko",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Visar tavlorna."
+    },
+    {
+      "name": "Gunilla Häll Jäger",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättar vem som gjorde tavlorna."
     }
   ],
   "places": [
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kuddnäs",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -28,27 +48,83 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Keramiktavlorna tillverkas",
-      "date": {
-        "year": 1967,
-        "endYear": 1968,
-        "circa": true,
-        "text": "ungefär 1967–68"
-      },
-      "description": "Ulla-Brita Ståhle tillverkade enligt en läsare keramiktavlor som såldes i Herlers bokhandel.",
-      "people": [
-        "Ulla-Brita Ståhle"
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Herlers bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
       ],
-      "places": []
+      "geo": {
+        "lat": 63.5234,
+        "lng": 22.5306,
+        "match": "name",
+        "gazetteerName": "herlers bokhandel",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Ulla-Brita Ståhle",
+      "place": "Samskolan",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kyrkan"
+      ]
+    }
+  ],
   "contentHash": "b4b69ff392f9eb8e83095255a8dd7ca0e3bf29bbd95ec60a05be7b9e54d51d1a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

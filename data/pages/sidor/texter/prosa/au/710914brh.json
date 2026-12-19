@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/710914brh.html",
-  "title": "Besök på Alön och ångaren Zachris Topelius i Åbo Underrättelser 1871",
-  "summary": "En resenär beskriver 1871 en utflykt från Vasa via Jakobstad till Nykarleby. Han berömmer Brunnsholmen med alar, gångbroar, brunnshus, kägelbana och restaurang samt utsikten längs älven.",
+  "title": "Besök på Brunnsholmen, Åbo Underrättelser 1871",
+  "summary": "I september 1871 lovordade en resenär från Vasa Brunnsholmen i Nykarleby med dess små vattenfall, gångbroar och lövskuggor. Där fanns brunnshus, kägelbana och en enkel restaurang med trevlig värd och låga priser. Skribenten driver med en fransk resehandbok som tyckte att vägen var platt och tröttande.",
   "topics": [
-    "resa",
-    "Brunnsholmen",
-    "turism"
+    "resor",
+    "brunnsholmen",
+    "restaurang",
+    "nöjen"
   ],
   "people": [],
   "places": [
@@ -15,10 +16,13 @@
       "alternateNames": [
         "Brunnsholmarna"
       ],
-      "description": "Park med alar, gångbroar, stigar, brunnshus, kägelbana och restaurang; älven på båda sidor.",
+      "description": "Grönskande holme i älven med stigar, gångbroar, brunnshus, kägelbana och restaurang.",
       "uses": [
         {
           "use": "brunnshus"
+        },
+        {
+          "use": "kägelbana"
         },
         {
           "use": "restaurang"
@@ -32,15 +36,46 @@
         "gazetteerKind": "island",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "elfven"
+      ],
+      "description": "Älven omger Brunnsholmen, och en mindre gren var uppdämd för kvarnar och ölbryggeri.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Resenär besöker Brunnsholmen",
+      "date": {
+        "year": 1871,
+        "month": 9,
+        "circa": false,
+        "text": "Den 2 dennes (brev den 8 september)"
+      },
+      "description": "En resenär från Vasa tillbringade en kväll på Brunnsholmen i Nykarleby och skrev uppskattande om grönskan, restaurangen och värden.",
+      "people": [],
+      "places": [
+        "Brunnsholmen"
+      ]
+    }
+  ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "story",
   "relations": [],
   "images": [],
   "contentHash": "a18940a3c2ef70c2b7dd2c0175bdb75e546942e5b4773ff69f4bcd7eebd087d6",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

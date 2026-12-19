@@ -1,31 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/sjoblomr/edengast.htm",
   "title": "Hotellgäster",
-  "summary": "Ett fotografi från utsidan av Restaurang von Döbeln och Hotell Eden, med två okända herrar framför entrén. Betongtrappan till Bankgatan ersattes av en ståltrappa i samband med en renovering 2004.",
+  "summary": "Två okända herrar står utanför Restaurang von Döbeln och Hotell Eden, nära Post- och telegrafskylten. Betongtrappan byttes mot en ståltrappa när Bankgatan grundrenoverades 2004.",
   "topics": [
     "hotell",
-    "fotografi",
-    "bygghistoria"
+    "restaurang",
+    "post"
   ],
   "people": [
     {
       "name": "Rafael Sjöblom",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotograf."
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Hotell Eden",
+      "name": "Restaurang von Döbeln",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Restaurang von Döbeln och Hotell Eden.",
+      "alternateNames": [
+        "Hotell Eden"
+      ],
+      "uses": [
+        {
+          "use": "restaurang"
+        },
+        {
+          "use": "hotell"
+        }
+      ],
       "geo": {
-        "lat": 63.522445654003285,
-        "lng": 22.531176547364193,
+        "lat": 63.522418769115106,
+        "lng": 22.531700963103503,
         "match": "name",
-        "gazetteerName": "hotell eden",
+        "gazetteerName": "restaurang von döbeln",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -46,21 +56,33 @@
   ],
   "events": [
     {
-      "title": "Betongtrappan byts mot ståltrappa",
+      "title": "Bankgatan grundrenoveras",
       "date": {
         "year": 2004,
-        "circa": false
+        "circa": false,
+        "text": "2004"
       },
-      "description": "Betongtrappan ersattes av en ståltrappa i samband med grundrenoveringen av Bankgatan.",
+      "description": "När Bankgatan i Nykarleby grundrenoverades 2004 fick huset med von Döbeln och Hotell Eden en ståltrappa i stället för den gamla i betong.",
       "people": [],
       "places": [
+        "Restaurang von Döbeln",
         "Bankgatan"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Restaurang von Döbeln"
+      ]
+    }
+  ],
   "contentHash": "c6d0a8bd02091886a82ec5d2de0c1c95defe6b8f195c598392a34b4aca977db7",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

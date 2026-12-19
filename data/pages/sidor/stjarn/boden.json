@@ -1,38 +1,54 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/boden.html",
-  "title": "Stjärnor i Österbotten",
-  "summary": "En artikel om Nykarlebystjärnans bakgrund i sjöfarten, med sjömännens stjärnor från 1700-talet och kanske tidigare. Topelius kallade Nykarleby för Nordens Betlehem, och artikeln förklarar stjärnans färger och symbolik.",
+  "title": "Stjärnor i Österbotten av Lottie Rasmusson",
+  "summary": "Enligt traditionen tände sjömännen från Nykarleby sin hembygds stjärna ombord medan fruarna tände en likadan hemma på gården. Lottie Rasmusson skriver om sedens rötter, färgernas symbolik och Kuddnäs, men webbplatsen påpekar att sjömansbruket inte är belagt.",
   "topics": [
     "nykarlebystjärnan",
+    "jul",
     "sjöfart",
-    "topelius"
+    "symbolik",
+    "topelius",
+    "jakobstadsstjärnan"
   ],
   "people": [
+    {
+      "name": "Lottie Rasmusson",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ],
+      "description": "Skrev artikeln i Bodens församlingstidning 2005."
+    },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
       "birthYear": 1818,
       "deathYear": 1898,
       "roles": [
-        "skald",
         "författare"
       ],
-      "description": "Kallade Nykarleby för Nordens Betlehem."
+      "description": "Växte upp på Kuddnäs."
     },
     {
-      "name": "Lottie Rasmusson",
+      "name": "Zacharias Topelius d.ä.",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "provinsialläkare"
       ],
-      "description": "Skrev artikeln i Bodens församlingstidning."
+      "description": "Köpte Kuddnäs 1814."
     }
   ],
   "places": [
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kuddnäs",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Zacharias Topelius barndomshem. Stjärnorna sägs ha tänts allra först här på julafton.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -45,24 +61,50 @@
   ],
   "events": [
     {
-      "title": "Kuddnäs köps",
+      "title": "Nykarleby grundas",
+      "date": {
+        "year": 1620,
+        "circa": false,
+        "text": "1620"
+      },
+      "description": "Nykarleby stad grundades 1620.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Kuddnäs köps av familjen Topelius",
       "date": {
         "year": 1814,
         "circa": false,
         "text": "år 1814"
       },
-      "description": "Topelius far, provinsialläkaren, köpte hemmanet Kuddnäs.",
+      "description": "Provinsialläkaren Zacharias Topelius d.ä. köpte hemmanet Kuddnäs 1814.",
       "people": [
-        "Zacharias Topelius"
+        "Zacharias Topelius d.ä."
       ],
       "places": [
-        "kuddnäs"
+        "Kuddnäs"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius d.ä.",
+      "place": "Kuddnäs",
+      "relation": "owned",
+      "startYear": 1814
+    }
+  ],
+  "images": [],
   "contentHash": "54de69cac8e03f63f310c0d0f1f45ba8f592183a42b2665837db44cad0a9af9c",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/agreng/div/nkbymal1.htm",
-  "title": "Nykarlebymålet, Ett språkeri, Del 1 av Gösta Ågren.",
-  "summary": "Gösta Ågrens språkeri, del 1, om Nykarleby-målet och dialektföraktets gamla anor. Han berättar om hur arbetet med en dialektbeskrivning började 1992 och om hur dialekter vuxit i status efter Vridin 1966.",
+  "title": "Nykarlebymålet, ett språkeri, del 1 av Gösta Ågren",
+  "summary": "På Nykarlebymålet är en gård han, en stuga hon och ett hus det, förklarar Gösta Ågren i sin lekfulla grammatik. Dialekten har behållit adjektivens gamla böjning och talas längs älven från Jeppo till Åminne och i byarna från Markby till Socklot.",
   "topics": [
     "dialekt",
-    "Nykarleby-målet",
-    "språk"
+    "språk",
+    "grammatik"
   ],
   "people": [
     {
@@ -13,43 +13,141 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev texten, publicerad i Vasabladet 1992 och bearbetad 2003."
     },
     {
-      "name": "Lasse Huldén",
-      "alternateNames": [],
+      "name": "Lars Huldén",
+      "alternateNames": [
+        "Lasse Huldén"
+      ],
       "roles": [
         "skald",
         "filolog"
-      ]
+      ],
+      "description": "Uppmuntrade och hjälpte Ågren."
     },
     {
       "name": "Axel Olof Freudenthal",
       "alternateNames": [],
       "roles": [
-        "folkväckare"
-      ]
+        "språkforskare"
+      ],
+      "description": "Skrev Vöråmålet (1889)."
+    },
+    {
+      "name": "Bertil Andersson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hjälpte till med sin kunskap om dialekten."
+    },
+    {
+      "name": "Torsten Häger",
+      "alternateNames": [],
+      "roles": [
+        "skådespelare"
+      ],
+      "description": "Talade ett vackert Nykarlebymål, privat och på scenen."
+    },
+    {
+      "name": "Alfred Björk",
+      "alternateNames": [],
+      "roles": [
+        "bonde"
+      ],
+      "description": "Citeras om en lantmätare som lät vänta på sig."
     }
   ],
   "places": [
     {
-      "name": "Närpes",
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Dialekten talas längs älven.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Åminne",
       "kind": "village",
-      "alternateNames": []
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.55428336823829,
+        "lng": 22.522567420169104,
+        "match": "name",
+        "gazetteerName": "åminne",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Markby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4605731,
+        "lng": 22.8216389,
+        "match": "name",
+        "gazetteerName": "markby",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Stadsbiblioteket",
+      "kind": "building",
+      "alternateNames": [
+        "Nykarleby stadsbibliotek"
+      ],
+      "uses": [
+        {
+          "use": "bibliotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.523042627586705,
+        "lng": 22.53046318427079,
+        "match": "name",
+        "gazetteerName": "stadsbiblioteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Premiär på Vridin",
+      "title": "Nykarlebymålet publiceras i Vasabladet",
       "date": {
-        "year": 1966,
-        "circa": false
+        "year": 1992,
+        "month": 6,
+        "day": 6,
+        "circa": false,
+        "text": "den 6 juni 1992"
       },
-      "description": "Vridin hade sin första premiär i Närpes och blev en vändpunkt för användningen av österbottniska dialekter på scen.",
-      "people": [],
-      "places": [
-        "Närpes"
-      ]
+      "description": "Första delen av Gösta Ågrens text om Nykarlebymålet trycktes i Vasabladet.",
+      "people": [
+        "Gösta Ågren"
+      ],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -58,6 +156,6 @@
   "images": [],
   "contentHash": "cf42eb33579a471dd083ce9a6eb02d9f52c8e0a8bffe9eceb9038820f9f12ca2",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

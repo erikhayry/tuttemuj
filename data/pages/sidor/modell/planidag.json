@@ -1,18 +1,100 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/planidag.htm",
   "title": "Stadsmodellens utbredning",
-  "summary": "Karta som visar vilket område stadsmodellen omfattar, inlagd på stadens adresskarta från slutet av nittiotalet. Området är i stort sett samma som stadsplanen från 1858 omfattade.",
+  "summary": "Kartan visar hur stor del av Nykarleby som stadsmodellen täcker, från Grev Tottgatan i norr till Bangatan i söder. I öster går gränsen vid Mathesiusgatan och i väster vid Seminariegatan. Det är ungefär samma område som i stadsplanen från 1858.",
   "topics": [
-    "stadsmodell",
-    "stadsplan",
-    "karta"
+    "stadsmodellen",
+    "kartor",
+    "stadsplan"
   ],
   "people": [],
-  "places": [],
-  "events": [],
+  "places": [
+    {
+      "name": "Grev Tottgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Modellens norra gräns går vid tomterna norr om gatan.",
+      "geo": {
+        "lat": 63.5260036,
+        "lng": 22.5362541,
+        "match": "name",
+        "gazetteerName": "grev tottgatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Mathesiusgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Modellens östra gräns går mitt på gatan.",
+      "geo": {
+        "lat": 63.5230674,
+        "lng": 22.5377496,
+        "match": "name",
+        "gazetteerName": "mathesiusgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bangatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Modellens södra gräns går vid tomterna söder om gatan.",
+      "geo": {
+        "lat": 63.5196402,
+        "lng": 22.5392551,
+        "match": "name",
+        "gazetteerName": "bangatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Seminariegatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Modellens västra gräns går vid tomterna väster om gatan.",
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": "Stadsplan för Nykarleby",
+      "date": {
+        "year": 1858,
+        "circa": false,
+        "text": "stadsplanen av år 1858"
+      },
+      "description": "Stadsplanen från 1858 omfattade i stort sett samma del av Nykarleby som stadsmodellen visar.",
+      "people": [],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "map",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Grev Tottgatan",
+        "Mathesiusgatan",
+        "Bangatan",
+        "Seminariegatan"
+      ]
+    }
+  ],
   "contentHash": "6fe0d3a9b94603c595429901f4f05f2462ab26d382158a230ba293c5daaccd35",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/landsorten_96.html",
-  "title": "Bref från landsorten i Åbo Underrättelser 1896",
-  "summary": "Brev från Nykarleby 17 februari 1896: en mild vinter, ett föredrag om djurskydd i seminariets festsal och nykterhetsföreningens nya läsesal. Brons ombyggnad beslöts i stället för en ny stenbro, och en skidtävling hölls från Andra sjön mot Alön.",
+  "title": "Brev från landsorten, Åbo Underrättelser 1896",
+  "summary": "Den 16 februari 1896 hölls troligen Nykarlebys första skidtävling, med start vid lastbryggan vid Andra sjön och bana ut mot Alön. N. Viitala från Gamlakarleby vann åttakilometersloppet på drygt en timme, i hård vind och på blank is. Samma vinter öppnade nykterhetsföreningen en läsesal med tidningar och billigt te, och staden beslöt att laga den gamla bron i stället för att bygga en av sten.",
   "topics": [
-    "vinter",
-    "djurskydd",
-    "nykterhet",
     "skidtävling",
-    "bron"
+    "nykterhet",
+    "djurskydd",
+    "broar",
+    "väder"
   ],
   "people": [
     {
@@ -15,34 +15,97 @@
       "alternateNames": [],
       "roles": [
         "föredragshållare"
-      ]
+      ],
+      "description": "Talade om djurskydd i seminariets festsal och i stadens skolor."
     },
     {
       "name": "Alfr. Herler",
-      "alternateNames": [],
+      "alternateNames": [
+        "Alfred Herler"
+      ],
       "roles": [
         "kontorist"
-      ]
+      ],
+      "description": "Tog initiativ till skidtävlingen."
     },
     {
       "name": "N. Viitala",
       "alternateNames": [],
       "roles": [
         "arbetare"
+      ],
+      "description": "Från Gamlakarleby. Vann 8 km på 1 timme, 3 minuter och 7 sekunder."
+    },
+    {
+      "name": "Henrik Pietiilä",
+      "alternateNames": [],
+      "roles": [
+        "arbetare"
+      ],
+      "description": "Från Gamlakarleby. Tvåa på 8 km."
+    },
+    {
+      "name": "V. Hackzell",
+      "alternateNames": [],
+      "roles": [
+        "seminarist"
+      ],
+      "description": "Trea på 8 km."
+    },
+    {
+      "name": "Paul Nessler",
+      "alternateNames": [],
+      "roles": [
+        "lyceist"
+      ],
+      "description": "Vann 5 km för 12–16-åringar."
+    },
+    {
+      "name": "Onni Polén",
+      "alternateNames": [],
+      "roles": [
+        "normalskoleelev"
+      ]
+    },
+    {
+      "name": "Lennart Björklund",
+      "alternateNames": [],
+      "roles": [
+        "handelsbiträde"
+      ]
+    },
+    {
+      "name": "O. Rank",
+      "alternateNames": [],
+      "roles": [
+        "normalskoleelev"
+      ],
+      "description": "Vann barnens lopp på 2 km."
+    },
+    {
+      "name": "J. G. Rintamäki",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "V. Björklund",
+      "alternateNames": [],
+      "roles": [
+        "normalskoleelev"
       ]
     }
   ],
   "places": [
     {
-      "name": "Seminariets festsal",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Andra sjön",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Stadens hamn med stor lastbrygga.",
+      "description": "Stadens hamn med en stor lastbrygga, där skidtävlingen startade 1896.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -56,6 +119,7 @@
       "name": "Alön",
       "kind": "island",
       "alternateNames": [],
+      "description": "Skidbanan gick ut mot Alön.",
       "geo": {
         "lat": 63.58288673778681,
         "lng": 22.426419952651553,
@@ -66,49 +130,91 @@
       }
     },
     {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I festsalen hölls ett föredrag om djurskydd den 6 februari 1896.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Nykterhetsföreningens läsesal",
       "kind": "building",
       "alternateNames": [],
+      "description": "Öppen för allmänheten tre kvällar i veckan med tidningar och te.",
       "uses": [
         {
-          "use": "läsesal",
-          "startYear": 1896
+          "use": "läsesal"
         }
       ]
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "bron över Nykarleby älv"
+      ],
+      "description": "Den gamla bron skulle byggas om 1896 eftersom en stenbro ansågs för dyr.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
+    {
+      "title": "Skidtävling vid Andra sjön",
+      "date": {
+        "year": 1896,
+        "month": 2,
+        "day": 16,
+        "circa": false,
+        "text": "söndagen den 16 februari"
+      },
+      "description": "På initiativ av Alfr. Herler hölls en skidtävling i tre klasser från Andra sjön mot Alön, troligen den första i Nykarleby.",
+      "people": [
+        "Alfr. Herler",
+        "N. Viitala",
+        "Henrik Pietiilä",
+        "V. Hackzell",
+        "Paul Nessler",
+        "O. Rank"
+      ],
+      "places": [
+        "Andra sjön",
+        "Alön"
+      ]
+    },
     {
       "title": "Föredrag om djurskydd",
       "date": {
         "year": 1896,
         "month": 2,
         "day": 6,
-        "circa": false
+        "circa": false,
+        "text": "Torsdagen den 6 februari kl. 7½"
       },
-      "description": "Constance Ullner höll ett föredrag om djurskyddets uppfostrande betydelse i seminariets festsal.",
+      "description": "Constance Ullner talade om djurskyddets betydelse för ungdomen inför en stor publik i seminariets festsal i Nykarleby.",
       "people": [
         "Constance Ullner"
       ],
       "places": [
-        "Seminariets festsal"
-      ]
-    },
-    {
-      "title": "Skidtävling från Andra sjön",
-      "date": {
-        "year": 1896,
-        "month": 2,
-        "day": 16,
-        "circa": false
-      },
-      "description": "En skidtävling i distansåkning hölls med bana från lastbryggan vid Andra sjön ut mot Alön.",
-      "people": [
-        "Alfr. Herler"
-      ],
-      "places": [
-        "Andra sjön",
-        "Alön"
+        "Seminariet"
       ]
     }
   ],
@@ -118,6 +224,6 @@
   "images": [],
   "contentHash": "bc981e20b34e54e0b23c0786093d37b0639bc4e91e0a4be3d5d5ed36be2b735b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

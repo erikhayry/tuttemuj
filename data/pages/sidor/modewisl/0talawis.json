@@ -1,21 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modewisl/0talawis.htm",
   "title": "Rekonstruktion av staden före branden 1858",
-  "summary": "En tredimensionell rekonstruktion av Nykarleby före branden 1858, med bilder av gårdar och deras ägare som borgmästare Samuel Brink och handlanden Lars Wesler. Kuddnäs och Storbron visas också.",
+  "summary": "Så kan Nykarleby ha sett ut före branden 1858, återskapat i 3D av Erkki Finni med Wislanders stadsplan från 1750 som grund. Här finns kyrkan, rådhuset, spöpålen, tullhusen och köpmännens gårdar, delvis byggda på gissningar eftersom inga fotografier av den gamla staden finns.",
   "topics": [
-    "stadsmodell",
-    "brand 1858",
-    "stadshistoria",
-    "rekonstruktion"
+    "rekonstruktion",
+    "stadsbranden 1858",
+    "stadsplan",
+    "3d-modell",
+    "1700-talet"
   ],
   "people": [
+    {
+      "name": "Erkki Finni",
+      "alternateNames": [],
+      "roles": [
+        "modellbyggare"
+      ],
+      "description": "Rekonstruerar det gamla Nykarleby i 3D; född i Kauhava och numera Vandabo."
+    },
+    {
+      "name": "Fredrik Liljeström",
+      "alternateNames": [],
+      "roles": [
+        "sakkunnig"
+      ],
+      "description": "Bidrar med sakkunskap till rekonstruktionen."
+    },
+    {
+      "name": "Gullich Wislander",
+      "alternateNames": [
+        "Wislander"
+      ],
+      "roles": [
+        "kommissionslantmätare"
+      ],
+      "description": "Ritade stadsplanen från 1750."
+    },
     {
       "name": "Samuel Brink",
       "alternateNames": [],
       "roles": [
         "borgmästare"
       ],
-      "description": "Ägare till gård 25 före branden."
+      "description": "Ägde gård 25 år 1750."
     },
     {
       "name": "Johan Schrifvare",
@@ -23,7 +50,7 @@
       "roles": [
         "borgare"
       ],
-      "description": "Ägare till gård 26 före branden."
+      "description": "Ägde gård 26 år 1750."
     },
     {
       "name": "Anders Munstrin",
@@ -31,30 +58,176 @@
       "roles": [
         "kramhandlare",
         "handelsman"
-      ],
-      "description": "Ägare till gård 16 före branden."
+      ]
     },
     {
       "name": "Lars Wesler",
       "alternateNames": [],
       "roles": [
-        "bruks patron",
+        "brukspatron",
         "rådman",
         "kramhandlare",
         "handelsman"
-      ],
-      "description": "Ägare till gård 24 före branden."
+      ]
     },
     {
       "name": "Johan Holm",
       "alternateNames": [],
       "roles": [
         "handelsman"
+      ]
+    },
+    {
+      "name": "Peldan",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
       ],
-      "description": "Ägare till gård 28 före branden."
+      "description": "Besökte staden året före branden men tog bara porträtt."
     }
   ],
   "places": [
+    {
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Sankta Birgitta kyrka"
+      ],
+      "description": "I huvudsak från 1708. Rödmålad 1750 och med tjärat spåntak fram till 1889.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggd 1702.",
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Pedagogin",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Från 1729, senare bland annat rådhus.",
+      "uses": [
+        {
+          "use": "pedagogi",
+          "startYear": 1729
+        },
+        {
+          "use": "rådhus"
+        }
+      ]
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Det gamla rådhuset vid torgets östra sida. Bara tornurets lod och slaghjul finns kvar.",
+      "uses": [
+        {
+          "use": "rådhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Salutorget",
+      "kind": "landmark",
+      "alternateNames": [
+        "torget"
+      ],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Spöpålen",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Från 1817, ursprungligen med spännbockar i alla tre spannen. Ombyggd flera gånger.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Tullstranden",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5278562,
+        "lng": 22.5319114,
+        "match": "name",
+        "gazetteerName": "tullstranden",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Södra tullhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Gård 130",
+      "description": "Här kom inlandsvägen från Lappo in till staden.",
+      "uses": [
+        {
+          "use": "tullhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra tullhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "tullhus"
+        }
+      ]
+    },
     {
       "name": "Kuddnäs",
       "kind": "farm",
@@ -69,50 +242,322 @@
       }
     },
     {
-      "name": "Storbron",
+      "name": "Kyrktorget",
       "kind": "landmark",
       "alternateNames": [],
       "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
+        "lat": 63.52235437065672,
+        "lng": 22.526422516825875,
         "match": "name",
-        "gazetteerName": "storbron",
+        "gazetteerName": "kyrkotorget",
         "gazetteerKind": "landmark",
         "source": "manual"
       }
     },
     {
-      "name": "Rådhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
-        "match": "name",
-        "gazetteerName": "rådhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "name": "Rådhusgatan",
+      "kind": "street",
+      "alternateNames": []
     },
     {
-      "name": "Nykarleby torg",
-      "kind": "landmark",
+      "name": "Norra gatan",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Ågatan",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Gård 25",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Kyrkan och kyrktorget visas i rekonstruktionen.",
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "address": "Korsningen Rådhusgatan – Norra gatan"
+    },
+    {
+      "name": "Gård 26",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "Korsningen Rådhusgatan – Nybro gatan"
+    },
+    {
+      "name": "Gård 16",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "korsningen Ågatan–Södra torggatan",
+      "description": "Vid torgets sydvästra hörn."
+    },
+    {
+      "name": "Gård 24",
+      "kind": "farm",
+      "alternateNames": [],
+      "address": "korsningen Rådhusgatan–Norra gatan",
+      "description": "I kvarteret norr om torget."
+    },
+    {
+      "name": "Gård 28",
+      "kind": "farm",
+      "alternateNames": []
+    },
+    {
+      "name": "Gård 29",
+      "kind": "farm",
+      "alternateNames": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Stadsbranden",
+      "date": {
+        "year": 1858,
+        "circa": false,
+        "text": "Tjugondagen 1858"
+      },
+      "description": "Den gamla staden Nykarleby härjades av en förödande brand tjugondagen 1858.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Wislanders stadsplan",
+      "date": {
+        "year": 1750,
+        "circa": false,
+        "text": "1750"
+      },
+      "description": "Lantmätaren Gullich Wislander ritade 1750 en karta över Nykarleby där byggnadernas konturer är med.",
+      "people": [
+        "Gullich Wislander"
+      ],
+      "places": []
+    },
+    {
+      "title": "Klockstapeln byggs",
+      "date": {
+        "year": 1702,
+        "circa": false,
+        "text": "den 1702 byggda klockstapelns"
+      },
+      "description": "Klockstapeln vid Nykarleby kyrka byggdes 1702.",
+      "people": [],
+      "places": [
+        "Klockstapeln"
+      ]
+    },
+    {
+      "title": "Salut på torget",
+      "date": {
+        "year": 1750,
+        "month": 7,
+        "circa": false,
+        "text": "I juli 1750"
+      },
+      "description": "I juli 1750 sköts det salut på kyrktorget i Nykarleby.",
+      "people": [],
+      "places": [
+        "Kyrktorget"
+      ]
+    },
+    {
+      "title": "Kyrkmuren rivs",
+      "date": {
+        "year": 1806,
+        "endYear": 1816,
+        "circa": true,
+        "text": "någon gång mellan 1806 och 1816"
+      },
+      "description": "Gråstensmuren runt Nykarleby kyrka revs någon gång mellan 1806 och 1816.",
+      "people": [],
+      "places": [
+        "Kyrkan"
+      ]
+    },
+    {
+      "title": "Kyrkan får tornur",
+      "date": {
+        "year": 1889,
+        "circa": false,
+        "text": "1889"
+      },
+      "description": "År 1889 fick Nykarleby kyrka sitt tornur, samma år som det tjärade spåntaket försvann.",
+      "people": [],
+      "places": [
+        "Kyrkan"
+      ]
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Samuel Brink",
+      "place": "Gård 25",
+      "relation": "owned",
+      "startYear": 1750,
+      "endYear": 1750
+    },
+    {
+      "person": "Johan Schrifvare",
+      "place": "Gård 26",
+      "relation": "owned",
+      "startYear": 1750,
+      "endYear": 1750
+    },
+    {
+      "person": "Anders Munstrin",
+      "place": "Gård 16",
+      "relation": "owned",
+      "startYear": 1750,
+      "endYear": 1750
+    },
+    {
+      "person": "Lars Wesler",
+      "place": "Gård 24",
+      "relation": "owned",
+      "startYear": 1750,
+      "endYear": 1750
+    },
+    {
+      "person": "Johan Holm",
+      "place": "Gård 28",
+      "relation": "owned",
+      "startYear": 1750,
+      "endYear": 1750
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkan"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Pedagogin",
+        "Kyrkan"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Kyrkan",
+        "Klockstapeln",
+        "Rådhusgatan",
+        "Kyrktorget",
+        "Rådhuset"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [
+        "Tullstranden"
+      ]
+    },
+    {
+      "image": 6,
+      "places": [
+        "Storbron",
+        "Kyrkan"
+      ]
+    },
+    {
+      "image": 7,
+      "places": [
+        "Rådhuset",
+        "Salutorget"
+      ]
+    },
+    {
+      "image": 8,
+      "places": [
+        "Spöpålen"
+      ]
+    },
+    {
+      "image": 9,
+      "places": [
+        "Gård 25"
+      ]
+    },
+    {
+      "image": 10,
+      "places": [
+        "Gård 26"
+      ]
+    },
+    {
+      "image": 11,
+      "places": [
+        "Gård 16"
+      ]
+    },
+    {
+      "image": 12,
+      "places": [
+        "Gård 24"
+      ]
+    },
+    {
+      "image": 13,
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "image": 14,
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "image": 15,
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "image": 16,
+      "places": [
+        "Gård 28"
+      ]
+    },
+    {
+      "image": 17,
+      "places": [
+        "Gård 29"
+      ]
+    },
+    {
+      "image": 18,
+      "places": [
+        "Södra tullhuset"
+      ]
+    },
+    {
+      "image": 19,
+      "places": [
+        "Kyrkan",
+        "Kyrktorget"
+      ]
+    },
+    {
+      "image": 20,
+      "places": [
+        "Salutorget",
+        "Rådhuset"
+      ]
+    },
+    {
+      "image": 21,
+      "places": [
+        "Södra tullhuset"
+      ]
+    }
+  ],
   "contentHash": "fee5c6e8f1792b2b5bcfe7cfbd6638f9a6ff7b7cc67e7e27822d925f58d0da3e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:15:33.157Z"
 }

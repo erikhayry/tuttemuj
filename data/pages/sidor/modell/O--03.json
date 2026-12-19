@@ -1,18 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/O--03.HTM",
-  "title": "Stadsmodellen från öst",
-  "summary": "Vy från öst över Rummelbacken, Bankgatan och Karleborgsgatan. Mellan flyttblocken stod Karlssons smedja, och R.R. Eklund skrev om brunnen vid Sollefteågatan.",
+  "title": "Stadsmodellen från öst: flyttblocken och Karlssons smedja",
+  "summary": "Rummelbacken på stadsmodellen, med brunnen som R.R. Eklund skriver om i ”Liten drömmarpilt” intill flyttblocken vid Sollefteågatans början. Mellan de mittersta blocken stod Karlssons smedja.",
   "topics": [
-    "stadsmodell",
-    "utsikt",
-    "litteratur"
+    "stadsmodellen",
+    "stadsbild",
+    "flyttblock",
+    "litteratur",
+    "smeder"
   ],
   "people": [
     {
       "name": "R.R. Eklund",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skrev om brunnen i Liten drömmarpilt."
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev om brunnen i ”Liten drömmarpilt”."
     }
   ],
   "places": [
@@ -59,6 +63,7 @@
       "name": "Sollefteågatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Vid gatans början låg två flyttblock och en brunn.",
       "geo": {
         "lat": 63.52178359999999,
         "lng": 22.5301266,
@@ -69,15 +74,46 @@
       }
     },
     {
+      "name": "Brunnen vid Sollefteågatan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "R.R. Eklund skriver om brunnen i ”Liten drömmarpilt”.",
+      "uses": [
+        {
+          "use": "brunn"
+        }
+      ]
+    },
+    {
       "name": "Karlssons smedja",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Stod mitt emellan de mittersta flyttblocken.",
+      "uses": [
+        {
+          "use": "smedja"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rummelbacken",
+        "Bankgatan",
+        "Karleborgsgatan",
+        "Sollefteågatan",
+        "Brunnen vid Sollefteågatan"
+      ]
+    }
+  ],
   "contentHash": "be5e1fba667a8f511535a8cedd17c91f7dddc8cf9690c5fa6dc7a2b6f4418804",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

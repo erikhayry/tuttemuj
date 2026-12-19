@@ -1,30 +1,58 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/asbacka/dg/117dg.htm",
-  "title": "Utsikt från bron i Döbelns gränd av Robert Åsbacka",
-  "summary": "Utdrag ur Robert Åsbackas Döbelns gränd där Balder hala upp en sprittunna ur ån vid bron. Han bär den längs åbranten mot stora bron och fäster den i vattnet.",
+  "title": "Utsikt från bron",
+  "summary": "Balder halar upp sin gömda sprittunna ur ån vid Brunnsholmarna och bär den längs stranden till stora bron. Där sänker han ner den igen medan skolbussarna får träbron att skaka. Ett kort utdrag ur Robert Åsbackas roman Döbelns gränd från 2000.",
   "topics": [
-    "skönlitteratur",
-    "sprit"
+    "roman",
+    "spritsmuggling",
+    "älven"
   ],
   "people": [
-    {
-      "name": "Balder",
-      "alternateNames": [],
-      "roles": []
-    },
     {
       "name": "Robert Åsbacka",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev texten."
     }
   ],
   "places": [
     {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Stora bron"
+      ],
+      "description": "Träbron skakar när skolbussarna kör över.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tyst och stängd i romanen.",
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Brunnsholmarna",
       "kind": "island",
       "alternateNames": [],
+      "description": "Här satt stadens herrar förr med toddy om somrarna.",
       "geo": {
         "lat": 63.5181215,
         "lng": 22.5215525,
@@ -35,26 +63,39 @@
       }
     },
     {
-      "name": "stora bron",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Ån",
+        "Lappo å"
+      ],
+      "description": "Här gömmer Balder sin sprittunna.",
       "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
         "match": "name",
-        "gazetteerName": "stora bron",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
         "source": "manual"
       }
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Balder drar upp en dold tunna med trettiosex flaskor ur ån och släpar den blöt och svärande längs stranden. Under bron sänker han ner den på nytt. Ovanför honom dånar skolbussarna förbi utan att ana något.",
+    "reason": "Spänning och stillhet i en miljö som går att känna igen.",
+    "characters": [],
+    "places": [
+      "Storbron",
+      "Brunnsholmarna"
+    ]
+  },
   "pageType": "story",
   "relations": [],
   "images": [],
   "contentHash": "0195e0d926c954ecaf63a9a754a30614d5aadcbadc8f12f784ecce334a263077",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:50:36.786Z"
 }

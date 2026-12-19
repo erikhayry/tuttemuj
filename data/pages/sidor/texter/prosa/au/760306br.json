@@ -1,12 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/760306br.htm",
-  "title": "Kolportören Sundholm, packhuset, tändsticksfabriken och Nygårds bryggeri 1876",
-  "summary": "Korrespondens 29 februari 1876: packhuset ska flyttas från Åminnet till den nya hamnen Andra Sjön, tändsticksfabriken byggs ut och Nygårds bryggeri ska byggas till. Därtill nämns en kringresande kolportör, hundskatt och fastlagstisdagen.",
+  "title": "Kolportören Sundholm, packhuset, tändsticksfabriken och hundskatt, Åbo Underrättelser 1876",
+  "summary": "Vintern 1876 skulle packhuset flyttas från Åminne till Nykarlebys nya hamn vid Andra Sjön, dit många handlande redan flyttat sina magasin. Både A. Häggbloms tändsticksfabrik och Nygårds bryggeri byggdes ut. Brevet berättar också om en kolportör som drog stor publik, ett förslag om hundskatt och fastlagstisdagens åkning i skurrbacken.",
   "topics": [
     "hamn",
     "tändsticksfabrik",
     "bryggeri",
-    "stadsliv"
+    "väckelse",
+    "hundskatt",
+    "fastlag"
   ],
   "people": [
     {
@@ -14,8 +16,9 @@
       "alternateNames": [],
       "roles": [
         "kolportör",
-        "skollärare"
-      ]
+        "skolmästare"
+      ],
+      "description": "Höll välbesökta bibelförklaringar i privata hus för Lutherska evangeliföreningen."
     },
     {
       "name": "A. Häggblom",
@@ -23,16 +26,29 @@
       "roles": [
         "konsul",
         "fabriksägare"
-      ]
+      ],
+      "description": "Ägde tändsticksfabriken."
     }
   ],
   "places": [
     {
-      "name": "Åminnet",
-      "kind": "district",
+      "name": "Packhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Skulle vintern 1876 flyttas från Åminne till Andra Sjön.",
+      "uses": [
+        {
+          "use": "packhus"
+        }
+      ]
+    },
+    {
+      "name": "Åminne",
+      "kind": "landmark",
       "alternateNames": [
-        "Åminne"
+        "Åminnet"
       ],
+      "description": "Packhusets tidigare plats.",
       "geo": {
         "lat": 63.55428336823829,
         "lng": 22.522567420169104,
@@ -45,8 +61,15 @@
     {
       "name": "Andra Sjön",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Stadens nya hamn.",
+      "alternateNames": [
+        "Andra sjön"
+      ],
+      "description": "Stadens nya hamn 1876.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ],
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -57,14 +80,10 @@
       }
     },
     {
-      "name": "Alö hamn",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Tändsticksfabriken",
       "kind": "building",
       "alternateNames": [],
+      "description": "Byggdes ut vintern 1876 för att klara alla beställningar.",
       "uses": [
         {
           "use": "tändsticksfabrik"
@@ -75,24 +94,92 @@
       "name": "Nygårds bryggeri",
       "kind": "building",
       "alternateNames": [],
+      "description": "Skulle byggas ut 1876 med fler rum och ett mer än dubbelt så stort mälteri.",
       "uses": [
         {
           "use": "bryggeri"
         }
       ]
+    },
+    {
+      "name": "Alö hamn",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Äldre hamn vid Alön som skribenten trodde skulle behövas igen.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ]
+    },
+    {
+      "name": "Torsöfjärden",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Thorsöfjärden"
+      ],
+      "description": "Fjärd utanför Alö hamn för större lastade fartyg.",
+      "geo": {
+        "lat": 63.5953832,
+        "lng": 22.4123875,
+        "match": "name",
+        "gazetteerName": "torsöfjärden",
+        "gazetteerKind": "waterbody",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Skurrbacken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Backe där ungdomen roade sig på fastlagstisdagen."
+    },
+    {
+      "name": "Lägre elementarskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I skolans lokal ordnades fastlagsbal 1876.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "description": "Syns tillsammans med bryggeriet på en målning daterad 1934.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Packhuset flyttas till nya hamnen",
+      "title": "Packhuset flyttas till Andra Sjön",
       "date": {
         "year": 1876,
-        "circa": false
+        "circa": false,
+        "text": "under denna vinter"
       },
-      "description": "Packhuset skulle under vintern flyttas från Åminnet till stadens nya hamn Andra Sjön.",
+      "description": "Packhuset i Nykarleby skulle flyttas från Åminne till den nya hamnen vid Andra Sjön.",
       "people": [],
       "places": [
-        "Åminnet",
+        "Packhuset",
+        "Åminne",
         "Andra Sjön"
       ]
     },
@@ -100,15 +187,43 @@
       "title": "Tändsticksfabriken byggs ut",
       "date": {
         "year": 1876,
-        "circa": false
+        "circa": false,
+        "text": "i denna vinter"
       },
-      "description": "Konsul A. Häggbloms tändsticksfabrik fick betydande tillbyggnader under vintern.",
+      "description": "Konsul A. Häggbloms tändsticksfabrik i Nykarleby fick nya tillbyggnader eftersom fler arbetare behövdes.",
       "people": [
         "A. Häggblom"
       ],
       "places": [
         "Tändsticksfabriken"
       ]
+    },
+    {
+      "title": "Fastlagsbal i elementarskolan",
+      "date": {
+        "year": 1876,
+        "month": 2,
+        "day": 29,
+        "circa": false,
+        "text": "i afton (brev den 29 februari 1876)"
+      },
+      "description": "På fastlagstisdagen åkte ungdomen i Skurrbacken och på kvällen ordnades bal i lägre elementarskolans lokal i Nykarleby.",
+      "people": [],
+      "places": [
+        "Skurrbacken",
+        "Lägre elementarskolan"
+      ]
+    },
+    {
+      "title": "Hundskatt införd",
+      "date": {
+        "year": 1883,
+        "circa": false,
+        "text": "År 1883"
+      },
+      "description": "År 1883 fanns hundskatt införd i Nykarleby.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -125,11 +240,15 @@
   "images": [
     {
       "image": 1,
-      "places": []
+      "places": [
+        "Nykarleby kyrka",
+        "Nygårds bryggeri"
+      ],
+      "year": 1934
     }
   ],
   "contentHash": "129d9421d2868118a2949c679286efb0ec9a17a5fc6c3614ed1bca12a6b796f5",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

@@ -1,19 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1984lucia.htm",
-  "title": "Nykarlebys Lucia 1984: Petra Malmsten med tärnorna Lilian Grönlund och Nina Back",
-  "summary": "Nykarlebys Lucia 1984 var Petra Malmsten med tärnorna Lilian Grönlund och Nina Back. Tidningstext om omkring 600 personer vid kröningen på torget. Tåget startade från Rummelbackens daghem.",
+  "title": "Nykarlebys Lucia 1984: Petra Malmsten",
+  "summary": "Omkring 600 människor såg Petra Malmsten från Markby krönas till lucia på torget 1984. Tåget kom från Rummelbackens daghem längs Västra Esplanadgatan. På festen i Munsalagården talade pastor Mikael Lidman om barmhärtighet, med svälten i Afrika i tankarna.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "julfrid",
+    "1980-talet"
   ],
   "people": [
     {
       "name": "Petra Malmsten",
-      "alternateNames": [],
+      "alternateNames": [
+        "Petra Nygård"
+      ],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "lucia"
+      ],
+      "description": "Nykarlebys lucia 1984, från Markby."
     },
     {
       "name": "Lilian Grönlund",
@@ -27,31 +31,59 @@
       "alternateNames": [],
       "roles": [
         "tärna"
-      ]
+      ],
+      "description": "Från Jeppo."
+    },
+    {
+      "name": "John Strang",
+      "alternateNames": [],
+      "roles": [
+        "stadsfullmäktiges ordförande"
+      ],
+      "description": "Utlyste julfriden."
+    },
+    {
+      "name": "Mikael Lidman",
+      "alternateNames": [],
+      "roles": [
+        "pastor"
+      ],
+      "description": "Höll talet till lucia."
     }
   ],
   "places": [
     {
       "name": "Rummelbackens daghem",
       "kind": "building",
-      "alternateNames": [
-        "Rummelbacken"
-      ],
+      "alternateNames": [],
+      "description": "Luciatågets startplats.",
+      "uses": [
+        {
+          "use": "daghem"
+        }
+      ]
+    },
+    {
+      "name": "Västra Esplanadgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Luciatåget gick här till torget.",
       "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
+        "lat": 63.52218544975374,
+        "lng": 22.530324736737978,
         "match": "name",
-        "gazetteerName": "rummelbacken",
-        "gazetteerKind": "district",
+        "gazetteerName": "västra esplanadgatan",
+        "gazetteerKind": "street",
         "source": "manual"
       }
     },
     {
-      "name": "Nykarleby torg",
+      "name": "Torget",
       "kind": "landmark",
       "alternateNames": [
-        "torget"
+        "Nykarleby torg"
       ],
+      "description": "Här kröntes lucian.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -62,37 +94,100 @@
       }
     },
     {
-      "name": "Västra Esplanadgatan",
-      "kind": "street",
+      "name": "Hälsovårdscentralen",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Här uppträdde lucian under torsdagen."
+    },
+    {
+      "name": "Hagalund pensionärscenter",
+      "kind": "building",
+      "alternateNames": [
+        "Hagalund"
+      ],
+      "uses": [
+        {
+          "use": "pensionärscenter"
+        }
+      ],
       "geo": {
-        "lat": 63.52218544975374,
-        "lng": 22.530324736737978,
+        "lat": 63.519185566198,
+        "lng": 22.531305293375013,
         "match": "name",
-        "gazetteerName": "västra esplanadgatan",
-        "gazetteerKind": "street",
+        "gazetteerName": "hagalund",
+        "gazetteerKind": "building",
         "source": "manual"
+      }
+    },
+    {
+      "name": "Munsalagården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här hölls luciafesten 1984.",
+      "uses": [
+        {
+          "use": "festlokal"
+        }
+      ]
+    },
+    {
+      "name": "Markby",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Lucians hemby.",
+      "geo": {
+        "lat": 63.4605731,
+        "lng": 22.8216389,
+        "match": "name",
+        "gazetteerName": "markby",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Petra Malmsten",
       "date": {
         "year": 1984,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 1984"
       },
+      "description": "Petra Malmsten från Markby kröntes till lucia på torget i Nykarleby inför omkring 600 personer, och festen hölls i Munsalagården.",
       "people": [
-        "Petra Malmsten"
+        "Petra Malmsten",
+        "Lilian Grönlund",
+        "Nina Back",
+        "John Strang",
+        "Mikael Lidman"
       ],
       "places": [
-        "Rummelbackens daghem"
+        "Rummelbackens daghem",
+        "Västra Esplanadgatan",
+        "Torget",
+        "Munsalagården"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Petra Malmsten",
+      "place": "Markby",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1984
+    }
+  ],
   "contentHash": "55877a05f4e3a24be13cbf7ad0825a2acdd4c28a793524561bbaa5b8f197ed98",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

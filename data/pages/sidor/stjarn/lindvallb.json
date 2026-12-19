@@ -1,17 +1,18 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/lindvallb.htm",
   "title": "Nykarlebystjärna hos Lindvall, Kållby",
-  "summary": "Bert Lindvall i Kållby har en sjuuddig Nykarlebystjärna av Torsten Johnson. Stjärnan hängde förr mellan husen men flyttades när stora snöplogar kom för nära.",
+  "summary": "Bert Lindvalls sjuuddiga stjärna hängde mellan två hus i Kållby tills snöplogarnas traktorer blev för höga. Den är gjord på 1970-talet av Torsten Johnson, som bodde mellan Farm Frys och gravgården i Nykarleby.",
   "topics": [
-    "nykarlebystjärna",
-    "kållby",
-    "snöplog"
+    "nykarlebystjärnan",
+    "jul",
+    "hantverk"
   ],
   "people": [
     {
       "name": "Bert Lindvall",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Född i Ytterjeppo, har också bott i Nykarleby."
     },
     {
       "name": "Torsten Johnson",
@@ -19,35 +20,66 @@
       "roles": [
         "stjärntillverkare"
       ],
-      "description": "Tillverkade stjärnan på 1970-talet."
+      "description": "Bodde mellan Farm Frys och gravgården."
     }
   ],
   "places": [
     {
-      "name": "Kållby",
-      "kind": "village",
+      "name": "Farm Frys",
+      "kind": "building",
       "alternateNames": []
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Torsten Johnson tillverkar stjärnan",
-      "date": {
-        "year": 1970,
-        "endYear": 1979,
-        "circa": false,
-        "text": "nångång på 1970-talet"
-      },
-      "description": "Torsten Johnson tillverkar den sjuuddiga Nykarlebystjärnan som senare hänger i Kållby.",
-      "people": [
-        "Torsten Johnson"
+      "name": "Gravgården",
+      "kind": "landmark",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gravgård"
+        }
       ],
-      "places": []
+      "geo": {
+        "lat": 63.5222949,
+        "lng": 22.5316629,
+        "match": "name",
+        "gazetteerName": "gamla begravningsplatsen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Liljedahls hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här bodde Bert Lindvalls mamma 2007."
+    },
+    {
+      "name": "Ytterjeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.44318990000001,
+        "lng": 22.5643332,
+        "match": "name",
+        "gazetteerName": "ytterjeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Bert Lindvall",
+      "place": "Ytterjeppo",
+      "relation": "born"
+    }
+  ],
+  "images": [],
   "contentHash": "b9565550b769acba64537be144a576bb384bb45487b25ba81da6672a41470c9e",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

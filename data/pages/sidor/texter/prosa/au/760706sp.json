@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/760706sp.htm",
-  "title": "Nesslers filar på utställning, stöld av telegrafkassan och flyttning av spruthuset 1876",
-  "summary": "Korrespondens 30 juni 1876: kantor J. W. Nessler skickade filar till utställningen i Helsingfors, telegrafkassan stals men hittades i en kakelugn, och spruthuset flyttas för att ge plats åt rådstugu- och skolhustomter. Ett nytt stadsfängelse byggs vid spruthuset.",
+  "title": "Nesslers filar, stölden av telegrafkassan och spruthuset, Åbo Underrättelser 1876",
+  "summary": "Sommaren 1876 försvann hela telegrafstationens kassa, men den hittades orörd i en kakelugn sedan en spåkvinna anlitats. Spruthuset, som klarat stadsbranden 1858 och stod halvvägs ut i gatan, flyttades till tomterna öster om torget och fick ett stadsfängelse med två rum bredvid sig. Kantor J. W. Nessler skickade filar från sin verkstad till utställningen i Helsingfors.",
   "topics": [
-    "filhuggning",
     "stöld",
-    "spruthus",
-    "stadsfängelse"
+    "telegraf",
+    "brandväsen",
+    "fängelse",
+    "hantverk"
   ],
   "people": [
     {
@@ -15,27 +16,54 @@
       "roles": [
         "kantor",
         "filhuggare"
-      ]
+      ],
+      "description": "Drev en filhuggningsanstalt med ångdriven maskin och ställde ut filar i Helsingfors 1876."
     },
     {
       "name": "Holländer",
       "alternateNames": [],
       "roles": [
         "polisbetjänt"
-      ]
+      ],
+      "description": "Känd som skicklig detektiv, men kunde inte hitta telegrafkassan."
     },
     {
       "name": "Tjäder",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Dömdes till tio års tvångsarbete för ett dråp i Jeppo kapell."
+    },
+    {
+      "name": "Peter Slotte",
+      "alternateNames": [],
+      "roles": [
+        "språkforskare"
+      ],
+      "description": "Förklarade orden kortegal och korvkittel år 2005."
     }
   ],
   "places": [
     {
+      "name": "Telegrafstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Härifrån försvann kassan på 180 mark 1876.",
+      "uses": [
+        {
+          "use": "telegrafstation"
+        }
+      ]
+    },
+    {
       "name": "Spruthuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Skonades av branden 1858 och står halvvägs ut i gatan enligt nya planen; flyttas österut vid torget.",
+      "description": "Klarade branden 1858 och flyttades 1876 till södra sidan av tomterna öster om torget.",
+      "uses": [
+        {
+          "use": "spruthus"
+        }
+      ],
       "geo": {
         "lat": 63.52279294332854,
         "lng": 22.52734212032026,
@@ -46,14 +74,21 @@
       }
     },
     {
-      "name": "Telegrafstationen",
+      "name": "Stadsfängelset",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Nytt fängelse vid spruthuset med ett rum för män och ett för kvinnor samt vaktrum.",
+      "uses": [
+        {
+          "use": "fängelse"
+        }
+      ]
     },
     {
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Öster om torget planerades tomter för rådstuga och skolhus.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -62,41 +97,59 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nesslers filhuggningsanstalt",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Verkstad där ångkraft drev slipstenar, grynverk, maltkross och cirkelsåg.",
+      "uses": [
+        {
+          "use": "filhuggeri"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Spruthuset flyttas",
+      "title": "Stölden av telegrafkassan",
       "date": {
         "year": 1876,
-        "circa": false
+        "month": 6,
+        "circa": true,
+        "text": "För par veckor sedan (brev den 30 juni 1876)"
       },
-      "description": "Spruthuset flyttades till södra sidan av de planerade rådstugu- och skolhustomterna öster om torget, och intill uppfördes ett nytt stadsfängelse.",
-      "people": [],
-      "places": [
-        "Spruthuset",
-        "Torget"
-      ]
-    },
-    {
-      "title": "Stöld av telegrafkassan",
-      "date": {
-        "year": 1876,
-        "circa": false
-      },
-      "description": "Hela kassan på telegrafstationen, 180 mark, stals men återfanns orörd i en kakelugn.",
-      "people": [],
+      "description": "Kassan på 180 mark försvann från telegrafstationen i Nykarleby och hittades orörd i en kakelugn sedan en spåkvinna rådfrågats.",
+      "people": [
+        "Holländer"
+      ],
       "places": [
         "Telegrafstationen"
       ]
     },
     {
-      "title": "Nykarleby stad brinner",
+      "title": "Spruthuset flyttas och fängelse byggs",
+      "date": {
+        "year": 1876,
+        "circa": false,
+        "text": "den 30 juni 1876"
+      },
+      "description": "Spruthuset i Nykarleby flyttades till tomterna öster om torget, och intill byggdes ett nytt stadsfängelse med två rum.",
+      "people": [],
+      "places": [
+        "Spruthuset",
+        "Stadsfängelset",
+        "Torget"
+      ]
+    },
+    {
+      "title": "Stadsbranden",
       "date": {
         "year": 1858,
-        "circa": false
+        "circa": false,
+        "text": "år 1858"
       },
-      "description": "Spruthuset skonades av stadsbranden 1858.",
+      "description": "Nykarleby brann 1858, men spruthuset klarade sig.",
       "people": [],
       "places": [
         "Spruthuset"
@@ -104,9 +157,9 @@
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Telegrafkassan försvinner efter en glad kväll hos stationschefen. Polisen hittar ingenting förrän en siare pekar ut gömstället: en kakelugn i stationsrummet.",
-    "reason": "Liten kriminalgåta med lustig upplösning och tydliga roller.",
+    "potential": "high",
+    "pitch": "Stationschefen har glada gäster till långt in på natten och går sedan på promenad, och när han är borta försvinner telegrafkassan. Stadens berömda detektiv går bet, men en spåkvinna löser gåtan: pengarna ligger orörda i stationens egen kakelugn.",
+    "reason": "En liten deckare med fest, misstankar, spådom och en ironisk upplösning.",
     "characters": [
       "Holländer"
     ],
@@ -115,10 +168,16 @@
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "J. W. Nessler",
+      "place": "Nesslers filhuggningsanstalt",
+      "relation": "ran"
+    }
+  ],
   "images": [],
   "contentHash": "e308b5d148232a8ff3fdf81df54ec2aacdd3d0a30be8a0109eab45f64a06340b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

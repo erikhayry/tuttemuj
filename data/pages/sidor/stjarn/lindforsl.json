@@ -1,44 +1,56 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/lindforsl.html",
   "title": "Nykarlebystjärna hos Lindfors, Eskilstuna",
-  "summary": "Lars Lindfors och Kerstin i Skogstorp, Eskilstuna, har gjort egna Nykarlebystjärnor av papper, köpt i Nykarleby Bokhandel. Lars är född i Nykarleby och flyttade till Sverige 1959.",
+  "summary": "Lars Lindfors växte upp i det sista huset längs Andrasjövägen, där Skogsvallen ligger i dag. Huset är borta, men i Eskilstuna lyser hans två egenbyggda stjärnor, klädda med papper från Nykarleby Bokhandel.",
   "topics": [
-    "nykarlebystjärna",
-    "eskilstuna",
-    "utlandet",
-    "hemtillverkat"
+    "nykarlebystjärnan",
+    "jul",
+    "utflyttade",
+    "försvunna hus"
   ],
   "people": [
     {
       "name": "Lars Lindfors",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Gjorde stjärnorna; flyttade till Sverige 1959."
+      "alternateNames": [
+        "Lasse Lindfors"
+      ],
+      "roles": [
+        "stjärntillverkare",
+        "fotograf"
+      ],
+      "description": "Yngst av Lindforspojkarna."
     },
     {
       "name": "Kerstin",
       "alternateNames": [],
-      "roles": [],
-      "description": "Bor med Lars Lindfors i Skogstorp, Eskilstuna."
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Skogstorp",
-      "kind": "other",
+      "name": "Lindfors hus vid Andrasjövägen",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Område i Eskilstuna."
-    },
-    {
-      "name": "Eskilstuna",
-      "kind": "other",
-      "alternateNames": []
+      "address": "Andrasjövägen",
+      "description": "Sista huset längs vägen, där Skogsvallen är i dag. Finns inte kvar.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
+      "geo": {
+        "lat": 63.5219692,
+        "lng": 22.4894431,
+        "match": "address",
+        "gazetteerName": "andrasjövägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Andrasjövägen",
       "kind": "street",
       "alternateNames": [],
-      "description": "Lars Lindfors växte upp i det sista huset efter vägen; huset finns inte kvar.",
       "geo": {
         "lat": 63.5219692,
         "lng": 22.4894431,
@@ -51,13 +63,17 @@
     {
       "name": "Skogsvallen",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Finns i dag där Lindfors barndomshem låg."
+      "alternateNames": []
     },
     {
       "name": "Nykarleby Bokhandel",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ],
       "geo": {
         "lat": 63.5234,
         "lng": 22.5306,
@@ -76,7 +92,7 @@
         "circa": false,
         "text": "1959"
       },
-      "description": "Lars Lindfors, yngst av Lindforsbröderna, flyttar från Nykarleby till Sverige.",
+      "description": "Lars Lindfors, uppvuxen vid Andrasjövägen i Nykarleby, flyttade till Sverige 1959.",
       "people": [
         "Lars Lindfors"
       ],
@@ -84,8 +100,22 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Lars Lindfors",
+      "place": "Lindfors hus vid Andrasjövägen",
+      "relation": "born"
+    },
+    {
+      "person": "Lars Lindfors",
+      "place": "Lindfors hus vid Andrasjövägen",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "851d191229d438bfad006a3d3acde5302d84b0e87e00604d5d3716619471f7bc",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

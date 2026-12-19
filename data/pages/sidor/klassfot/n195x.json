@@ -1,18 +1,70 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/klassfot/n195x.html",
   "title": "Normalskolans klass 6 1949–50",
-  "summary": "Klassfoto från Normalskolans klass 6 1949–50 med en historia om en lärare som förlorade sitt hus i en eldsvåda.",
+  "summary": "Sex elever och lärarkandidaten Olof Kuhlberg från Normalskolans klass 6 läsåret 1949–50, på ett kolorerat foto. Sidan berättar också om Christian Hellund, busschaufför i Ekerö, som blev så ivrig av att få prata dialekt med en Nykarlebybo att han glömde stanna vid hållplatserna.",
   "topics": [
     "klassfoton",
-    "skolor"
+    "skolor",
+    "dialekt",
+    "eldsvåda"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Olof Kuhlberg",
+      "alternateNames": [],
+      "roles": [
+        "lärarkandidat"
+      ]
+    },
+    {
+      "name": "Barbro Sandvik",
+      "alternateNames": [
+        "Barbro Hjort"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Barbro Olson",
+      "alternateNames": [
+        "Barbro Fors"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Christian Hellund",
+      "alternateNames": [],
+      "roles": [
+        "busschaufför"
+      ],
+      "description": "Bodde i Ekerö i Sverige, körde SL-buss och hade fjäderfän som hobby."
+    },
+    {
+      "name": "Stig Olson",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ingemar Finne",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mauno Huhtikangas",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
       "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [
         "Normen"
+      ],
+      "uses": [
+        {
+          "use": "skola"
+        }
       ],
       "geo": {
         "lat": 63.52274980000001,
@@ -22,25 +74,61 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Ekerö",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Ort i Sverige där Christian Hellund bodde."
     }
   ],
   "events": [
     {
-      "title": "Klassfoto",
+      "title": "Klassfoto i Normalskolan",
       "date": {
         "year": 1949,
+        "endYear": 1950,
         "circa": false,
         "text": "1949–50"
       },
-      "people": [],
+      "description": "Läsåret 1949–50 fotograferades Normalskolans klass 6 med lärarkandidaten Olof Kuhlberg.",
+      "people": [
+        "Olof Kuhlberg"
+      ],
       "places": [
         "Normalskolan"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En busschaufför i Ekerö får en passagerare från barndomens Nykarleby och blir så lycklig över att prata dialekt att han glömmer hållplatserna. En jul går han ut efter tidningen, och under den korta stunden brinner huset ner.",
+    "reason": "Den varma komiken på bussen vänds tvärt i en olycka där bara morgonrocken, tofflorna och tidningen räddas.",
+    "characters": [
+      "Christian Hellund"
+    ],
+    "places": [
+      "Ekerö"
+    ]
+  },
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Christian Hellund",
+      "place": "Ekerö",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Normalskolan"
+      ]
+    }
+  ],
   "contentHash": "c9b067bac76190c8f4c10935b876f7588fc5b122536b2f4c3b9eaec3affe9a64",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:59:03.416Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:44:56.200Z"
 }

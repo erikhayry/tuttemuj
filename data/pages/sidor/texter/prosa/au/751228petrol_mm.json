@@ -1,19 +1,45 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/751228petrol_mm.html",
-  "title": "Petroleumlyktor på storbron, eldsvåda i stadskvarnen m.m. 1875",
-  "summary": "Korrespondens 20 december 1875: sedan november lyser två petroleumlyktor vid brons ändar, och en eldsvåda i stadskvarnen släcktes i tid. Texten tar också upp ett mord på en banvakt och hans hustru i Hangö och en polemik om kommunens åtgärder.",
+  "title": "Petroleumlyktor på Storbron, eldsvåda i stadskvarnen och mordet på banvakten, Åbo Underrättelser 1875",
+  "summary": "I slutet av november 1875 tändes två petroleumlyktor på Storbron, en i vardera änden. Kort därpå började det brinna en natt i stadskvarnen, ett stenhus som sägs vara en gåva av drottning Kristina, men elden släcktes snabbt. Brevet berättar också om banvakten Gustaf Olin från Kovjoki och hans hustru från Socklot, som mördades nära Hangö.",
   "topics": [
     "gatubelysning",
     "brand",
-    "stadskvarnen",
-    "brott"
+    "kvarn",
+    "mord",
+    "torka"
   ],
   "people": [
     {
       "name": "Gustaf Olin",
       "alternateNames": [],
+      "deathYear": 1875,
       "roles": [
         "banvakt"
+      ],
+      "description": "Från Kovjoki. Mördades tillsammans med sin hustru nära Hangö."
+    },
+    {
+      "name": "Nikonen",
+      "alternateNames": [],
+      "roles": [
+        "nämndeman"
+      ],
+      "description": "Från Socklot, far till banvaktens mördade hustru."
+    },
+    {
+      "name": "drottning Kristina",
+      "alternateNames": [],
+      "roles": [
+        "drottning"
+      ],
+      "description": "Uppges ha skänkt stadens kvarn."
+    },
+    {
+      "name": "Kaldén",
+      "alternateNames": [],
+      "roles": [
+        "motionär"
       ]
     }
   ],
@@ -24,7 +50,7 @@
       "alternateNames": [
         "bron"
       ],
-      "description": "Belystes från slutet av november 1875 med två petroleumlyktor.",
+      "description": "Bron över ån, upplyst av två petroleumlyktor från slutet av november 1875.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -37,8 +63,10 @@
     {
       "name": "Stadskvarnen",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Byggd av granit och skänkt av drottning Kristina, i ån inom Nygårds område.",
+      "alternateNames": [
+        "stadens kvarn"
+      ],
+      "description": "Granitkvarn i ån på Nygårds område, enligt brevet skänkt av drottning Kristina.",
       "uses": [
         {
           "use": "kvarn"
@@ -54,49 +82,111 @@
       }
     },
     {
-      "name": "Nygårds ölbryggeri",
+      "name": "Nygårds bryggeri",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nygårds ölbryggeri"
+      ],
+      "description": "Ölbryggeri nära kvarnen som hotades av branden 1875.",
       "uses": [
         {
           "use": "bryggeri"
         }
       ]
+    },
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [
+        "Kofjoki"
+      ],
+      "description": "Banvakten Gustaf Olins hemby.",
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Hemby för banvaktens hustru.",
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Petroleumlyktor på bron",
+      "title": "Lyktor tänds på Storbron",
       "date": {
         "year": 1875,
         "month": 11,
-        "circa": false
+        "circa": false,
+        "text": "Sedan slutet af november detta år"
       },
-      "description": "Från slutet av november 1875 belystes bron över ån på kvällarna med två petroleumlyktor, en i vardera änden.",
+      "description": "Två petroleumlyktor på stolpar började lysa upp Storbron i Nykarleby, en i vardera änden.",
       "people": [],
       "places": [
         "Storbron"
       ]
     },
     {
-      "title": "Eldsvåda i stadskvarnen",
+      "title": "Brand i stadskvarnen",
       "date": {
         "year": 1875,
-        "circa": false
+        "circa": false,
+        "text": "för kort tid tillbaka (brev den 20 december 1875)"
       },
-      "description": "En eldsvåda utbröt på natten i stadskvarnen men släcktes snabbt innan den hann sprida sig till bryggeriet och garveriet intill.",
+      "description": "En natt bröt eld ut i Stadskvarnen i Nykarleby, men den släcktes innan den nådde bryggeriet och garveriet intill.",
       "people": [],
       "places": [
-        "Stadskvarnen"
+        "Stadskvarnen",
+        "Nygårds bryggeri"
       ]
+    },
+    {
+      "title": "Själaringning för banvakten och hans hustru",
+      "date": {
+        "year": 1875,
+        "month": 11,
+        "circa": false,
+        "text": "i slutet af sistlidne november"
+      },
+      "description": "Det ringdes i Nykarleby för banvakten Gustaf Olin från Kovjoki och hans hustru från Socklot, som mördats nära Hangö och lämnade små barn efter sig.",
+      "people": [
+        "Gustaf Olin"
+      ],
+      "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Ett ungt par från Kovjoki och Socklot reser söderut för att tjäna pengar och får det först bra, men hittas mördade vid banvaktsstugan nära Hangö. Hemma ringer själaklockan och farfadern och morfadern skickar efter de föräldralösa småbarnen.",
+    "reason": "Ett olöst brott och två familjers sorg ger en stark och gripande berättelse.",
+    "characters": [
+      "Gustaf Olin",
+      "Nikonen"
+    ],
+    "places": [
+      "Kovjoki",
+      "Socklot"
+    ]
+  },
   "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "effb7e24ad501347009013a3407ce3d97caf6d8a1ee39400c00b0dde4514d829",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

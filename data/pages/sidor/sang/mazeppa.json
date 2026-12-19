@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/sang/mazeppa.htm",
-  "title": "Nykarlebybandet Mazeppa av Harry Holmberg och Peter Siegfrids",
-  "summary": "Mazeppa startade ca 1974 och spelade på dansplatser från Jakobstad i norr till Åminne Folkpark i söder. Bandet övade i Kliniken på Seminariegatan 3 och upplöstes 1977.",
+  "title": "Nykarlebybandet Mazeppa",
+  "summary": "Mazeppa spelade musik i stil med Status Quo, Creedence och Slade på dansbanorna ca 1974–1977 och vägrade envist svensk dansbandsmusik. Peter Siegfrids och Harry Holmberg började med plastämbare och badmintonracket, och vattnade minkar i iskylan för att få råd med förstärkare.",
   "topics": [
-    "musik",
+    "rockmusik",
     "band",
-    "1970-tal",
-    "dans"
+    "danser",
+    "1970-talet",
+    "minkfarmning"
   ],
   "people": [
     {
@@ -15,7 +16,8 @@
       "roles": [
         "basist",
         "sångare"
-      ]
+      ],
+      "description": "Berättar om bandet."
     },
     {
       "name": "Harry Holmberg",
@@ -24,7 +26,7 @@
         "gitarrist",
         "sångare"
       ],
-      "description": "Skrev berättelsen om bandet 2006."
+      "description": "Berättar om bandet."
     },
     {
       "name": "Sten Sandvik",
@@ -32,7 +34,8 @@
       "roles": [
         "trummis",
         "sångare"
-      ]
+      ],
+      "description": "Från Jeppo."
     },
     {
       "name": "Kjell Helsing",
@@ -40,6 +43,21 @@
       "roles": [
         "gitarrist",
         "sångare"
+      ]
+    },
+    {
+      "name": "Leo Holmberg",
+      "alternateNames": [],
+      "roles": [
+        "chaufför"
+      ],
+      "description": "Harrys pappa, körde bandet."
+    },
+    {
+      "name": "Sven-Erik Glader",
+      "alternateNames": [],
+      "roles": [
+        "reporter"
       ]
     }
   ],
@@ -49,7 +67,13 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Seminariegatan 3",
-      "description": "Övningslokal; Oskar Kronqvists hus finns där nu.",
+      "description": "Bandets övningslokal, där Oskar Kronqvists hus nu finns.",
+      "uses": [
+        {
+          "use": "replokal"
+        }
+      ],
+      "nameOrigin": "Peter Siegfrids och Harry Holmberg hittade på namnet för att det lät häftigt.",
       "geo": {
         "lat": 63.52360239999999,
         "lng": 22.5238262,
@@ -58,40 +82,88 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Joupers industrilokal",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Före detta industrilokal där bandet The New Kings övade.",
+      "uses": [
+        {
+          "use": "industrilokal"
+        },
+        {
+          "use": "replokal"
+        }
+      ],
+      "geo": {
+        "lat": 63.51762782406637,
+        "lng": 22.522706368305755,
+        "match": "name",
+        "gazetteerName": "jouperfabriken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Farm-Frys",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här vattnade bandmedlemmarna minkar på veckosluten under vinterhalvåret."
     }
   ],
   "events": [
     {
-      "title": "Mazeppa startar",
+      "title": "Mazeppa spelar",
       "date": {
         "year": 1974,
-        "circa": true
+        "endYear": 1977,
+        "circa": true,
+        "text": "ca 1974—1977"
       },
-      "description": "Bandet Mazeppa startade ca 1974 och spelade på dansplatser från Jakobstad till Åminne Folkpark.",
+      "description": "Nykarlebybandet Mazeppa spelade på dansplatser från Jakobstad i norr till Åminne i söder omkring 1974–1977.",
       "people": [
         "Peter Siegfrids",
-        "Harry Holmberg"
-      ],
-      "places": [
-        "Kliniken"
-      ]
-    },
-    {
-      "title": "Mazeppa upplöses",
-      "date": {
-        "year": 1977,
-        "circa": false
-      },
-      "description": "Mazeppa upplöstes 1977, enligt Harry Holmberg.",
-      "people": [
-        "Harry Holmberg"
+        "Harry Holmberg",
+        "Sten Sandvik",
+        "Kjell Helsing"
       ],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Två pojkar spelar på plastämbare och badmintonracket och drömmer om ett band. De drar styva vattenslangar mellan minkhusen i mörkret för att köpa förstärkare. När de väl står på scenen vägrar de spela svensk dansbandsmusik, trots varningar om att spelningarna ska ta slut.",
+    "reason": "Drömmen, slitet och trotset ger en hel berättelse med starka bilder och rapp dialog.",
+    "characters": [
+      "Peter Siegfrids",
+      "Harry Holmberg",
+      "Sten Sandvik",
+      "Leo Holmberg",
+      "Sven-Erik Glader"
+    ],
+    "places": [
+      "Farm-Frys",
+      "Joupers industrilokal",
+      "Kliniken"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Peter Siegfrids",
+      "place": "Farm-Frys",
+      "relation": "worked"
+    },
+    {
+      "person": "Harry Holmberg",
+      "place": "Farm-Frys",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "ccb218f910fc4c5d30e76a4c79a2cfde66afe9e657b27fae7fdad66d1fda1800",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

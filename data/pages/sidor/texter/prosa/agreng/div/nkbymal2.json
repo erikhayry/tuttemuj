@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/agreng/div/nkbymal2.htm",
-  "title": "Nykarlebymålet, Ett språkeri, Del 2 av Gösta Ågren.",
-  "summary": "Gösta Ågrens språkeri, del 2, om Nykarleby-målets grammatik: artiklar, nekningsord och hjälpverb. Han förklarar skillnaden mellan int och it och formerna av vara och ha.",
+  "title": "Nykarlebymålet, ett språkeri, del 2 av Gösta Ågren",
+  "summary": "Nykarlebydialektens ord och traktens ortnamn bär spår av hav, gudar och vikingatid, visar Gösta Ågren. Torsön och Frösön har troligen namn efter Tor och Frej, och Kackurdunten, nejdens högsta berg, efter fågeln lom. Här finns också Runebergs Soldatgossen översatt till målet.",
   "topics": [
     "dialekt",
-    "Nykarleby-målet",
-    "grammatik"
+    "ortnamn",
+    "språk",
+    "landhöjning"
   ],
   "people": [
     {
@@ -13,19 +14,274 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev texten, bearbetad 2003."
     },
     {
-      "name": "Tor Bergner",
-      "alternateNames": [
-        "Broder Tor"
-      ],
+      "name": "Ralf Norrman",
+      "alternateNames": [],
       "roles": [
-        "sångare"
-      ]
+        "ortnamnsforskare"
+      ],
+      "description": "Hans bok om vattennamn från 1988 ligger till grund för ortnamnsavsnittet."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Torsön",
+      "kind": "island",
+      "alternateNames": [],
+      "nameOrigin": "Ön är troligen uppkallad efter åskguden Tor.",
+      "geo": {
+        "lat": 63.6093081,
+        "lng": 22.3860427,
+        "match": "name",
+        "gazetteerName": "torsön",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Frösön",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Har numera blivit udde.",
+      "nameOrigin": "Ön är troligen uppkallad efter fruktbarhetsguden Frej."
+    },
+    {
+      "name": "Korsören",
+      "kind": "island",
+      "alternateNames": [],
+      "nameOrigin": "Namnet minner om när katolicismen kom till kusten."
+    },
+    {
+      "name": "Munkgrundet",
+      "kind": "island",
+      "alternateNames": [],
+      "nameOrigin": "Namnet minner om när katolicismen kom till kusten.",
+      "geo": {
+        "lat": 63.4945965,
+        "lng": 22.4341026,
+        "match": "name",
+        "gazetteerName": "munkgrundet",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Korsörsfjärden",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
+      "name": "Öskatan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "nameOrigin": "Namnet betyder öns yttersta spets."
+    },
+    {
+      "name": "Åminne",
+      "kind": "village",
+      "alternateNames": [],
+      "nameOrigin": "Namnet betyder åmynningen.",
+      "geo": {
+        "lat": 63.55428336823829,
+        "lng": 22.522567420169104,
+        "match": "name",
+        "gazetteerName": "åminne",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bonäs",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Ett tidigt bebyggelsenamn.",
+      "geo": {
+        "lat": 63.42140101603979,
+        "lng": 22.262697788821946,
+        "match": "name",
+        "gazetteerName": "bonäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Svinbacka",
+      "kind": "other",
+      "alternateNames": [],
+      "nameOrigin": "Förleden betydde sannolikt en torr del av havsstranden och har inget med svin att göra."
+    },
+    {
+      "name": "Källrusbacken",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Svartholmen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "nameOrigin": "Höjden fick sitt namn när havet ännu omgav den."
+    },
+    {
+      "name": "Svartholmsmossen",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Blekmossen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "nameOrigin": "Namnet betyder Vitmossen, som kontrast till Svartholmsmossen."
+    },
+    {
+      "name": "Blekmossholmen",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
+      "name": "Bötesberget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "nameOrigin": "Här tändes varningselden när fiender närmade sig."
+    },
+    {
+      "name": "Rijärv",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Stor mosse öster om Bötesberget.",
+      "nameOrigin": "Förleden ri- är ett gammalt ord för ström eller vatten."
+    },
+    {
+      "name": "Rikilmossen",
+      "kind": "landmark",
+      "alternateNames": [
+        "Ritjilmåsan"
+      ],
+      "description": "Öster om centrum, i dag industriområde.",
+      "nameOrigin": "Kil är ett gammalt ord för havsvik, och viken blev mosse när havet drog sig undan."
+    },
+    {
+      "name": "Langrapan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Stor mosse."
+    },
+    {
+      "name": "Tjädurrapan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Stor mosse."
+    },
+    {
+      "name": "Kackurdunten",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Nejdens högsta berg.",
+      "nameOrigin": "Förleden är fågelnamnet lom och dunt betyder backe."
+    },
+    {
+      "name": "Rivas udden",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Höjd i Lippjärv, felskriven på grundkartan.",
+      "nameOrigin": "Ordet riva betyder strand, så namnet tolkas som Strandudden."
+    },
+    {
+      "name": "Lippjärv",
+      "kind": "village",
+      "alternateNames": [],
+      "nameOrigin": "Första ledet syftar enligt Ralf Norrman på gyttja eller dy.",
+      "geo": {
+        "lat": 63.5281064,
+        "lng": 22.6058524,
+        "match": "name",
+        "gazetteerName": "lippjärv",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Hysal",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Stor sjö söder om Lippjärv."
+    },
+    {
+      "name": "Pensala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.3444708,
+        "lng": 22.5553281,
+        "match": "name",
+        "gazetteerName": "pensala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Vexala",
+      "kind": "village",
+      "alternateNames": [],
+      "nameOrigin": "Efterleden -sal är ett vattenord, inte det finska salo.",
+      "geo": {
+        "lat": 63.4826,
+        "lng": 22.3829,
+        "match": "name",
+        "gazetteerName": "vexala",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Hulten",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Skog i Markby.",
+      "nameOrigin": "Namnet betyder Skogen."
+    },
+    {
+      "name": "Markby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4605731,
+        "lng": 22.8216389,
+        "match": "name",
+        "gazetteerName": "markby",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [],
   "comicCandidate": null,
   "pageType": "article",
@@ -33,6 +289,6 @@
   "images": [],
   "contentHash": "07f2e95f6b50545b46d1ba328323591147d3416921aee57741c51b4a358fc31c",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

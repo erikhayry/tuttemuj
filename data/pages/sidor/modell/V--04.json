@@ -1,13 +1,51 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/V--04.HTM",
   "title": "Stadsmodellen från väst",
-  "summary": "Från väst syns Apoteksbacken och Borgaregatan, med trädgården Fåfängan och apoteket i bild. Ritningen till apotekets entré visas också.",
+  "summary": "Stadsmodellen från väst, med Apoteksbacken och Borgaregatan mitt i bilden. Till vänster syns halva Lybeckska huset, och till höger om det trädgården Fåfängan med apoteket bakom.",
   "topics": [
-    "stadsmodell",
-    "apotek"
+    "stadsmodellen",
+    "apotek",
+    "trädgårdar"
   ],
   "people": [],
   "places": [
+    {
+      "name": "Lybeckska huset",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Fåfängan",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Trädgård till höger om Lybeckska huset.",
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Apoteket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Apoteksbacken",
       "kind": "street",
@@ -33,45 +71,26 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Fåfängan",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Trädgård till höger om Lybeckska huset.",
-      "geo": {
-        "lat": 63.5242424,
-        "lng": 22.527701,
-        "match": "name",
-        "gazetteerName": "fåfängan",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Apoteket",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5241233,
-        "lng": 22.5285013,
-        "match": "name",
-        "gazetteerName": "apoteket",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Lybeckska huset",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Halva huset syns längst till vänster."
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lybeckska huset",
+        "Fåfängan",
+        "Apoteket",
+        "Apoteksbacken",
+        "Borgaregatan"
+      ]
+    }
+  ],
   "contentHash": "fa81fc2d2ff86301d34d8166555a00439f7e4e63d4c3017e705dbebef59cb044",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:15:33.157Z"
 }

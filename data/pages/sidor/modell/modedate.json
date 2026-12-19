@@ -1,53 +1,79 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/modedate.htm",
   "title": "Datering av stadsmodellen",
-  "summary": "Ett brev från 2003 visar att stadsmodellen gjordes av Joel Nilsson mellan 1910 och 1917, inte 1916 som Birck skrivit. Lars Pensar och Stig Haglund läste texten inne i modellen.",
+  "summary": "När locket skruvades loss 2003 löstes frågan om hur gammal modellen av Nykarleby är. På bottnen stod att konstförvanten Joel Nilsson byggt den 1910–1917 och att Hilding Haglund renoverat den 1989–90. Hilding hade då nytillverkat en del hus vars tak var skadade.",
   "topics": [
-    "stadsmodell",
-    "datering",
-    "stadshistoria"
+    "stadsmodellen",
+    "modeller",
+    "1910-talet"
   ],
   "people": [
     {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Ifrågasatte 1916 som tillverkningsår och undersökte modellen 2003."
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Var med och lyfte ut modellen 2003."
-    },
-    {
       "name": "Joel Nilsson",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillverkade stadsmodellen 1910–1917."
+      "roles": [
+        "konstförvant",
+        "modellbyggare"
+      ],
+      "description": "Byggde modellen på fritiden 1910–1917."
     },
     {
       "name": "Hilding Haglund",
       "alternateNames": [],
       "birthYear": 1913,
       "roles": [],
-      "description": "Renoverade modellen 1989–1990."
+      "description": "Född på Högbacken. Renoverade modellen 1989–90."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tvivlade på dateringen till 1916 och undersökte modellen."
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Undersökte modellen tillsammans med Lars Pensar."
+    },
+    {
+      "name": "Eva Sundsten",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kopierade den gamla texten till den nya fanerbottnen."
+    },
+    {
+      "name": "Birck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Daterade modellen till 1916."
+    },
+    {
+      "name": "Arne Blomqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hans vindflöjel är en gammal råsegelskonert, enligt brevet."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Högbacken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Här föddes Hilding Haglund 1913."
+    }
+  ],
   "events": [
     {
-      "title": "Tillverkningen av stadsmodellen klarläggs",
+      "title": "Stadsmodellen byggs",
       "date": {
-        "year": 2003,
-        "month": 4,
-        "day": 24,
-        "circa": false
+        "year": 1910,
+        "endYear": 1917,
+        "circa": false,
+        "text": "1910-1917"
       },
-      "description": "Lars Pensar och Stig Haglund läste den gamla texten inne i stadsmodellen, som visar att Joel Nilsson arbetade med den 1910–1917.",
+      "description": "Konstförvanten Joel Nilsson byggde modellen av Nykarleby under åren 1910–1917.",
       "people": [
-        "Lars Pensar",
-        "Stig Haglund",
         "Joel Nilsson"
       ],
       "places": []
@@ -57,18 +83,45 @@
       "date": {
         "year": 1989,
         "endYear": 1990,
-        "circa": false
+        "circa": false,
+        "text": "1989-90"
       },
-      "description": "Hilding Haglund renoverade stadsmodellen 1989–1990.",
+      "description": "Hilding Haglund renoverade modellen av Nykarleby och tillverkade några av husen på nytt.",
       "people": [
         "Hilding Haglund"
+      ],
+      "places": []
+    },
+    {
+      "title": "Modellens ålder klarläggs",
+      "date": {
+        "year": 2003,
+        "month": 4,
+        "circa": false,
+        "text": "den 24 april 2003"
+      },
+      "description": "Lars Pensar och Stig Haglund öppnade modellen av Nykarleby och fann texten som anger när den byggdes.",
+      "people": [
+        "Lars Pensar",
+        "Stig Haglund"
       ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hilding Haglund",
+      "place": "Högbacken",
+      "relation": "born",
+      "startYear": 1913,
+      "endYear": 1913
+    }
+  ],
+  "images": [],
   "contentHash": "5c1ccda4a130e6e5b830257fb1327e8d6544392561ef6e7609976e320c0f6733",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

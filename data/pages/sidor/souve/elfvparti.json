@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/elfvparti.html",
   "title": "Parti af elfven",
-  "summary": "Ett glaskort med motiv av älven från Tullstranden norrut mot Ragnörn. Kortet tillhandahölls av Carl-Johan Eriksson.",
+  "summary": "Älven från Tullstranden norrut mot Ragnörn, på en liten välvd glastavla som glimmar på stenarna och huset. Carl-Johan Eriksson hittade souveniren.",
   "topics": [
     "souvenirer",
     "älven"
@@ -11,10 +11,25 @@
       "name": "Carl-Johan Eriksson",
       "alternateNames": [],
       "roles": [],
-      "description": "Tillhandahöll kortet."
+      "description": "Tillhandahöll bilden."
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
     {
       "name": "Tullstranden",
       "kind": "landmark",
@@ -44,8 +59,20 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby älv",
+        "Tullstranden",
+        "Ragnörn"
+      ]
+    }
+  ],
   "contentHash": "1d28dcbc75dfaad9337682125eec322ac4d8679cce3691122a99d5978a1834a9",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

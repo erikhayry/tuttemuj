@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/761025appelberg.html",
-  "title": "Kyrkoherde Appelberg och moderkyrkoförsamlingen 1876",
-  "summary": "Korrespondens 18 oktober 1876: kyrkoherde F. O. Appelberg tog farväl av Nykarleby moderkyrkoförsamling efter drygt sex år och flyttade till Lappajärvi. Skribenten återger även en vers om församlingens tillkomst år 1607 under Karl IX.",
+  "title": "Kyrkoherde Appelbergs avsked och moderkyrkoförsamlingens uppkomst, Åbo Underrättelser 1876",
+  "summary": "Den 15 oktober 1876 höll F. O. Appelberg sin avskedspredikan i Nykarleby efter drygt sex år i församlingen. Brevet återger också en gammal rimkrönika om hur kyrkan grundades 1607 på Karl IX:s befallning. Där berättas om den första kyrkoherden Jakobus Sigfridi Borgensis och hans söner, som byggde till kyrkan och lät gjuta klockor.",
   "topics": [
-    "kyrkan",
+    "kyrka",
     "präster",
-    "församlingen",
-    "1600-talet"
+    "kyrkklockor",
+    "församlingshistoria"
   ],
   "people": [
     {
@@ -15,28 +15,46 @@
       "roles": [
         "kyrkoherde",
         "kapellan"
-      ]
+      ],
+      "description": "Lämnade Nykarleby 1876 för att bli kyrkoherde i Lappajärvi."
     },
     {
       "name": "Kr. Kullman",
       "alternateNames": [],
       "roles": [
-        "prost",
-        "kyrkoherde"
+        "prost"
       ]
     },
     {
       "name": "Jakobus Sigfridi Borgensis",
       "alternateNames": [],
       "roles": [
-        "pastor"
-      ]
+        "kyrkoherde",
+        "landsprost"
+      ],
+      "description": "Församlingens första pastor, som lät uppföra kyrka, prästgård och storklocka."
     },
     {
       "name": "Johannes Jacobi Nicarlus",
       "alternateNames": [],
       "roles": [
-        "pastor"
+        "kyrkoherde"
+      ],
+      "description": "Son och efterträdare till Jakobus Sigfridi. Förlängde kyrkan och bekostade det lilla södertornet."
+    },
+    {
+      "name": "Jacobus",
+      "alternateNames": [],
+      "roles": [
+        "kyrkoherde"
+      ],
+      "description": "Tredje pastorn, bror till Johannes Jacobi. Lät måla kyrkan och gjuta den andra storklockan."
+    },
+    {
+      "name": "Karl IX",
+      "alternateNames": [],
+      "roles": [
+        "kung"
       ]
     }
   ],
@@ -44,8 +62,13 @@
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [
-        "moderkyrkan"
+      "alternateNames": [],
+      "description": "Kyrkan grundades 1607 enligt rimkrönikan och byggdes senare till med ett södertorn.",
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1607
+        }
       ],
       "geo": {
         "lat": 63.5225543,
@@ -59,14 +82,15 @@
   ],
   "events": [
     {
-      "title": "Appelberg tar farväl av församlingen",
+      "title": "Appelbergs avskedspredikan",
       "date": {
         "year": 1876,
         "month": 10,
         "day": 15,
-        "circa": false
+        "circa": false,
+        "text": "Söndagen den 15 dennes"
       },
-      "description": "Kyrkoherde F. O. Appelberg höll sin avskedspredikan i Nykarleby moderkyrkoförsamling och flyttade till Lappajärvi.",
+      "description": "F. O. Appelberg tog avsked av Nykarleby moderkyrkoförsamling efter lite över sex års tjänst för att flytta till Lappajärvi.",
       "people": [
         "F. O. Appelberg"
       ],
@@ -75,14 +99,16 @@
       ]
     },
     {
-      "title": "Nykarleby kyrka tillkommer",
+      "title": "Nykarleby församling och kyrka grundas",
       "date": {
         "year": 1607,
-        "circa": false
+        "circa": false,
+        "text": "ettusend sexhundrade sju"
       },
-      "description": "Enligt en versifierad berättelse uppstod församlingen och kyrkan i Nykarleby år 1607 under Karl IX.",
+      "description": "På Karl IX:s befallning byggdes den första kyrkan i Nykarleby, med Jakobus Sigfridi Borgensis som pådrivande och första kyrkoherde.",
       "people": [
-        "Jakobus Sigfridi Borgensis"
+        "Jakobus Sigfridi Borgensis",
+        "Karl IX"
       ],
       "places": [
         "Nykarleby kyrka"
@@ -93,16 +119,15 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "F. O. Appelberg",
+      "person": "Jakobus Sigfridi Borgensis",
       "place": "Nykarleby kyrka",
-      "relation": "worked",
-      "startYear": 1870,
-      "endYear": 1876
+      "relation": "built",
+      "startYear": 1607
     }
   ],
   "images": [],
   "contentHash": "346f4ec7a84102477706e1c75e80d8924e1f9a511b95df8851431eb2ed067f84",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

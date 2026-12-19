@@ -1,20 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/enstran2.htm",
-  "title": "Kraftverket",
-  "summary": "Bukten vid Lybeckska gården har nästan försvunnit på grund av landhöjning, forsrensning och kraftverksbygget. Det gamla kraftverket byggdes 1926 och en ny damm 1984.",
+  "title": "Kraftverket och Tullstranden",
+  "summary": "Vid kraftverket från 1926 är den vik som Topelius såg från sitt fönster nästan borta, efter landhöjning, forsrensning och dammbygge. Tullstranden har sitt namn av den norra tullen, och i det gamla tullhuset finns stadens museum sedan 1952.",
   "topics": [
-    "kraftverket",
-    "landhöjning",
-    "tullstranden",
-    "nykarleby historia"
+    "kraftverk",
+    "älven",
+    "landskapsförändring",
+    "museum"
   ],
   "people": [],
   "places": [
     {
       "name": "Kraftverket",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Gamla kraftverket från 1926 och den nya dammen från 1984.",
+      "alternateNames": [
+        "Gamla kraftverket"
+      ],
+      "description": "Från 1926, med en ny damm från 1984.",
+      "uses": [
+        {
+          "use": "kraftverk",
+          "startYear": 1926
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -25,24 +33,10 @@
       }
     },
     {
-      "name": "Lybeckska gården",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Döljs bakom byggnaden som innehöll stadsbastu, reningsverk och tvättinrättning.",
-      "geo": {
-        "lat": 63.524822180066515,
-        "lng": 22.529184560208723,
-        "match": "name",
-        "gazetteerName": "lybeckska gården",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Tullstranden",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Stranden låg nedanför den norra tullen.",
+      "nameOrigin": "Stranden fick sitt namn av att den låg nedanför den norra tullen.",
       "geo": {
         "lat": 63.5278562,
         "lng": 22.5319114,
@@ -53,10 +47,26 @@
       }
     },
     {
+      "name": "Norra tullen",
+      "kind": "landmark",
+      "alternateNames": []
+    },
+    {
       "name": "Tullhuset",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Stadens museum har funnits här sedan 1952.",
+      "alternateNames": [
+        "Nykarleby museum"
+      ],
+      "description": "Det gamla tullhuset.",
+      "uses": [
+        {
+          "use": "tullhus"
+        },
+        {
+          "use": "museum",
+          "startYear": 1952
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -65,52 +75,77 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Lybeckska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524822180066515,
+        "lng": 22.529184560208723,
+        "match": "name",
+        "gazetteerName": "lybeckska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Gamla kraftverket byggs",
+      "title": "Kraftverket byggs",
       "date": {
         "year": 1926,
         "circa": false,
         "text": "1926"
       },
-      "description": "Det gamla kraftverket i Nykarleby byggs.",
+      "description": "Det gamla kraftverket i Nykarleby är från 1926 och förändrade utsikten över älven.",
       "people": [],
       "places": [
         "Kraftverket"
       ]
     },
     {
-      "title": "Ny damm byggs vid kraftverket",
-      "date": {
-        "year": 1984,
-        "circa": false,
-        "text": "1984"
-      },
-      "description": "En ny damm byggs vid kraftverket i Nykarleby.",
-      "people": [],
-      "places": [
-        "Kraftverket"
-      ]
-    },
-    {
-      "title": "Stadens museum flyttar till gamla tullhuset",
+      "title": "Museet flyttar in i tullhuset",
       "date": {
         "year": 1952,
         "circa": false,
         "text": "sedan 1952"
       },
-      "description": "Stadens museum är sedan 1952 inrymt i det gamla tullhuset.",
+      "description": "Nykarleby museum har funnits i det gamla tullhuset sedan 1952.",
       "people": [],
       "places": [
         "Tullhuset"
       ]
+    },
+    {
+      "title": "Ny damm vid kraftverket",
+      "date": {
+        "year": 1984,
+        "circa": false,
+        "text": "1984"
+      },
+      "description": "En ny damm byggdes vid kraftverket i Nykarleby.",
+      "people": [],
+      "places": [
+        "Kraftverket"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kraftverket",
+        "Tullstranden"
+      ],
+      "year": 2002
+    }
+  ],
   "contentHash": "4fcbd1eb8b08d3e3ef4290c18bac4f4c489bc3a2eaa9b0867bd7aa75e0fe70fc",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

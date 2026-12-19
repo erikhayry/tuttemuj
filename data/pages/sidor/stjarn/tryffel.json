@@ -1,52 +1,69 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/tryffel.html",
   "title": "Tryffelask med Nykarlebystjärna",
-  "summary": "Ungdomsföretaget CHOCO UF, grundat av två elever vid Topeliusgymnasiet, säljer en tryffelask med Nykarlebystjärnan på locket. Asken är tryckt hos NYKOPRINT och tryffeln är tillverkad av Brunberg i Borgå.",
+  "summary": "Två elever vid Topeliusgymnasiet, Michelle Björkholm och Kim Blomqvist, sålde tryffel i en ask med Nykarlebystjärnan. Asken visar också Tripp-trapp-trullhusen på Seminariegatan. Något eget stadsgodis lär inte ha funnits sedan Alfred Herlers karamellfabrik lades ner 1899.",
   "topics": [
-    "tryffel",
-    "choco uf",
+    "nykarlebystjärna",
+    "godis",
     "ungdomsföretag",
-    "karameller"
+    "karamellfabrik"
   ],
   "people": [
     {
       "name": "Michelle Björkholm",
       "alternateNames": [],
       "roles": [],
-      "description": "En av grundarna av CHOCO UF."
+      "description": "Elev som drev ungdomsföretaget Choco UF."
     },
     {
       "name": "Kim Blomqvist",
       "alternateNames": [],
       "roles": [],
-      "description": "En av grundarna av CHOCO UF."
+      "description": "Elev som drev ungdomsföretaget Choco UF."
     },
     {
       "name": "Alfred Herler",
       "alternateNames": [],
       "roles": [
         "karamellfabrikör"
-      ],
-      "description": "Hans karamellfabrik lades ner 1899."
+      ]
     },
     {
       "name": "Stig Haglund",
       "alternateNames": [],
       "roles": [],
-      "description": "Tillhandahöll bilden."
+      "description": "Tillhandahöll asken eller bilderna."
     }
   ],
   "places": [
     {
       "name": "Topeliusgymnasiet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gymnasium"
+        }
+      ]
+    },
+    {
+      "name": "Tripp-trapp-trullhusen",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Seminariegatan",
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "address",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Seminariegatan",
       "kind": "street",
       "alternateNames": [],
-      "description": "Där tripp-trapp-trullhusen står.",
       "geo": {
         "lat": 63.5261522,
         "lng": 22.5248821,
@@ -57,9 +74,15 @@
       }
     },
     {
-      "name": "Borgå",
-      "kind": "other",
-      "alternateNames": []
+      "name": "Alfred Herlers karamellfabrik",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "karamellfabrik",
+          "endYear": 1899
+        }
+      ]
     }
   ],
   "events": [
@@ -70,16 +93,36 @@
         "circa": false,
         "text": "1899"
       },
-      "description": "Alfred Herlers karamellfabrik i Nykarleby läggs ner, och sedan dess har det inte funnits några Nykarlebykarameller.",
+      "description": "Alfred Herlers karamellfabrik i Nykarleby lades ner 1899.",
       "people": [
         "Alfred Herler"
       ],
-      "places": []
+      "places": [
+        "Alfred Herlers karamellfabrik"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Alfred Herler",
+      "place": "Alfred Herlers karamellfabrik",
+      "relation": "ran",
+      "endYear": 1899
+    }
+  ],
+  "images": [
+    {
+      "image": 3,
+      "places": [
+        "Tripp-trapp-trullhusen",
+        "Seminariegatan"
+      ]
+    }
+  ],
   "contentHash": "a7ab0d21cef8a30424cb9209f30d73b3597565f0fa6a88e5e9a1ce28cf00e791",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

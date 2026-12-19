@@ -1,18 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/planr.htm",
-  "title": "Stadsmodellen i dag",
-  "summary": "Stadsmodellen i dag visar vilka hus som försvunnit sedan 1910–17: vita fläckar för rivna hus och röda kryss för eldsvådor. Endast tre hus är kvar längs Topeliusesplanaden.",
+  "title": "Stadsmodellen i dag: hus som försvunnit",
+  "summary": "Bara tre hus från stadsmodellens tid, 1910–17, är kvar längs Topeliusesplanaden. Vita fläckar på modellen visar rivna hus och röda kryss hus som brunnit. En del hus har hunnit både byggas och försvinna sedan dess, som Normens vedlider från 1927 och Asta-huset.",
   "topics": [
-    "stadsmodell",
+    "stadsmodellen",
     "rivna hus",
-    "stadshistoria"
+    "bränder",
+    "stadsbild"
   ],
   "people": [
     {
       "name": "Hilding Haglund",
       "alternateNames": [],
       "roles": [],
-      "description": "Renoverade hus som markeras blå i kartan."
+      "description": "Renoverade husen som är markerade med blått."
     }
   ],
   "places": [
@@ -20,7 +21,7 @@
       "name": "Topeliusesplanaden",
       "kind": "street",
       "alternateNames": [],
-      "description": "Endast tre hus är kvar längs gatan.",
+      "description": "Endast tre hus från modellens tid är kvar här.",
       "geo": {
         "lat": 63.523653,
         "lng": 22.531456,
@@ -31,27 +32,15 @@
       }
     },
     {
-      "name": "Gustav Adolfsgatan",
-      "kind": "street",
+      "name": "Torget",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Området söder om torget har förlorat många hus.",
       "geo": {
-        "lat": 63.5234563,
-        "lng": 22.5335698,
+        "lat": 63.522438,
+        "lng": 22.528594,
         "match": "name",
-        "gazetteerName": "gustav adolfsgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Rummelbacken",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
-        "match": "name",
-        "gazetteerName": "rummelbacken",
+        "gazetteerName": "torget",
         "gazetteerKind": "district",
         "source": "manual"
       }
@@ -60,6 +49,7 @@
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
+      "description": "Stadsdelen på älvens västra sida.",
       "geo": {
         "lat": 63.5223479,
         "lng": 22.5198902,
@@ -70,50 +60,71 @@
       }
     },
     {
-      "name": "Normalskolan",
-      "kind": "building",
-      "alternateNames": [
-        "Normen"
-      ],
+      "name": "Gustav Adolfsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Ett uthus här hade fått rivningslov sommaren 2002.",
       "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
+        "lat": 63.5234563,
+        "lng": 22.5335698,
         "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Normens vedlider",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt 1927, efter modellen, och sedan borta från platsen."
+    },
+    {
+      "name": "Asta-huset",
+      "kind": "building",
+      "alternateNames": [
+        "Astahuset"
+      ],
+      "description": "Byggt efter modellen och redan försvunnet."
+    },
+    {
+      "name": "Barnträdgården i Rummelbacken",
+      "kind": "building",
+      "alternateNames": [
+        "Rummelbackens barnträdgård"
+      ],
+      "description": "Kom till parkmarken i Rummelbacken i slutet av 1960-talet och används senare av ryttarklubben Nurk.",
+      "uses": [
+        {
+          "use": "barnträdgård"
+        },
+        {
+          "use": "ryttarklubb"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Rivningslov för uthus vid Gustav Adolfsgatan",
-      "date": {
-        "year": 2002,
-        "circa": false
-      },
-      "description": "Rivningslov för ett uthus vid Gustav Adolfsgatan hade sökts och beviljats när stadsmodellens kartor togs fram.",
-      "people": [],
-      "places": [
-        "Gustav Adolfsgatan"
-      ]
-    },
-    {
       "title": "Normens vedlider byggs",
       "date": {
         "year": 1927,
-        "circa": false
+        "circa": false,
+        "text": "byggt 1927"
       },
-      "description": "Normens vedlider byggdes 1927 och har sedan försvunnit.",
+      "description": "Normalskolans vedlider i Nykarleby byggdes 1927.",
       "people": [],
       "places": [
-        "Normalskolan"
+        "Normens vedlider"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "map",
+  "relations": [],
+  "images": [],
   "contentHash": "38c6d537a9f6abf82c3fae241d1862150c0c392c03f7e494594b28aebae6cc5d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

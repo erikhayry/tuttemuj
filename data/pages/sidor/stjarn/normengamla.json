@@ -1,39 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/normengamla.html",
   "title": "Normens gamla Nykarlebystjärna",
-  "summary": "En stor, gammal Nykarlebystjärna med fransar hittades på vinden på Normen i samband med en vindsröjning och ska få ny plats på museet. Den har troligen varit teaterrekvisita eller dekor.",
+  "summary": "Vid en vindsröjning på Normen 2013 dök en stor stjärna med fransar och tofsar upp, troligen gammal teaterrekvisita. Vaktmästaren Oskar Kronqvist berättade hur han en gång hämtade ned den, just när Rolf Herler och Göran Wikström kom med en nybeställd stjärna till balkongen.",
   "topics": [
-    "nykarlebystjärna",
-    "normen",
-    "vind",
-    "museum"
+    "nykarlebystjärnan",
+    "jul",
+    "skola",
+    "teater"
   ],
   "people": [
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Fotograferade stjärnan och kom med uppgifter."
-    },
     {
       "name": "Oskar Kronqvist",
       "alternateNames": [],
       "roles": [
         "vaktmästare"
       ],
-      "description": "Vaktmästare på Normen som visade stjärnan."
+      "description": "Vaktmästare på Normen, lät klä den gamla stjärnan med tyg."
+    },
+    {
+      "name": "Maj-Britt Kronqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gift med Oskar, satte tyg på stjärnan."
     },
     {
       "name": "Rolf Herler",
       "alternateNames": [],
       "roles": [],
-      "description": "Beställde en sexuddig stjärna till balkongen på Normen."
+      "description": "Beställde en sexuddig stjärna till Normen."
     },
     {
       "name": "Göran Wikström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Levererade stjärnan till Normens balkong."
+      "roles": [
+        "stjärntillverkare"
+      ],
+      "description": "Gjorde den sjuuddiga stjärnan till Normens balkong."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
@@ -41,6 +50,11 @@
       "name": "Normen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -54,7 +68,11 @@
       "name": "Nykarleby museum",
       "kind": "building",
       "alternateNames": [],
-      "description": "Dit stjärnan ska flyttas.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -65,10 +83,46 @@
       }
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Normens gamla stjärna hittas på vinden",
+      "date": {
+        "year": 2013,
+        "circa": false,
+        "text": "2013"
+      },
+      "description": "Inför en vindsröjning på Normen 2013 hittades en stor gammal stjärna med fransar, som skulle få ny plats på museet.",
+      "people": [],
+      "places": [
+        "Normen",
+        "Nykarleby museum"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Rolf Herler och Göran Wikström kommer högtidligt till Normen med en nybeställd stjärna. Vaktmästaren Oskar går då upp på vinden och hämtar ned skolans gamla stjärna med fransar. De två försvinner hastigt och kommer tillbaka med en ny, nu med sju uddar.",
+    "reason": "En komisk kamp om vem som har den finaste stjärnan, med tydliga personer och en poäng.",
+    "characters": [
+      "Oskar Kronqvist",
+      "Rolf Herler",
+      "Göran Wikström"
+    ],
+    "places": [
+      "Normen"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Oskar Kronqvist",
+      "place": "Normen",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "615d1d08f0ee6e2604d418dc8252d4ec59d5100e7fe84bd0e8a957c7e6ff48b1",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

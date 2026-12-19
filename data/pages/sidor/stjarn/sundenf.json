@@ -1,71 +1,115 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/sundenf.html",
   "title": "Nykarlebystjärna hos Sundén, Nagu",
-  "summary": "Fred Sundén i Nagu har en sjuuddig Nykarlebystjärna av Ann-Maj Smedman-Skog, som han skaffade inför julen. Hans morfar Arnold Schalin föddes i Nykarleby, och släkten har anknytning till seminariet och Topelius.",
+  "summary": "Fred Sundén i Nagu skaffade en sjuuddig Nykarlebystjärna för släktens skull. Hans morfar Arnold Schalin föddes i Nykarleby, där morfars far Zackris Schalin var direktor för seminariet. Zackris far Lars Wilhelm var i sin tur gift med Zacharias Topelius syster.",
   "topics": [
     "nykarlebystjärna",
-    "nagu",
-    "schalin",
-    "topelius"
+    "jul",
+    "släkthistoria",
+    "seminariet"
   ],
   "people": [
     {
       "name": "Fred Sundén",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Ann-Maj Smedman-Skog",
-      "alternateNames": [],
-      "roles": [
-        "stjärntillverkare"
-      ]
+      "roles": [],
+      "description": "Äger stjärnan; dotterson till Arnold Schalin."
     },
     {
       "name": "Arnold Schalin",
       "alternateNames": [],
       "roles": [],
-      "description": "Morfar till Fred Sundén; född i Nykarleby."
+      "description": "Född i Nykarleby, son till Zackris Schalin."
     },
     {
       "name": "Zackris Schalin",
       "alternateNames": [],
       "roles": [
-        "direktor för seminariet i Nykarleby"
+        "seminariedirektor"
       ],
-      "description": "Far till Arnold Schalin."
+      "description": "Direktor för seminariet i Nykarleby."
     },
     {
       "name": "Lars Wilhelm Schalin",
       "alternateNames": [],
       "roles": [],
-      "description": "Far till Zackris Schalin; gift med en syster till Zacharias Topelius."
+      "description": "Far till Zackris Schalin, gift med Topelius syster."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Zackris Topelius"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Ann-Maj Smedman-Skog",
+      "alternateNames": [
+        "Ann-Maj Smedman"
+      ],
+      "roles": [
+        "stjärntillverkare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nagu",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby seminarium",
+      "name": "Seminariet",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby seminarium"
+      ],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
-        "gazetteerName": "nykarleby seminarium",
+        "gazetteerName": "seminariet",
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nagu",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Zackris Schalin",
+      "place": "Seminariet",
+      "relation": "worked"
+    },
+    {
+      "person": "Fred Sundén",
+      "place": "Nagu",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nagu"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nagu"
+      ]
+    }
+  ],
   "contentHash": "7783188a17cc0459994b2658c9ba2d56a1657d8885fe98da40c1cfb1f5b27dd8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

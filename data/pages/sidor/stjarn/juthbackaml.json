@@ -1,10 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/juthbackaml.html",
-  "title": "Nykarlebystjärna hos Juthbacka, Nykarleby",
-  "summary": "Marie-Louise Juthbacka har fyra Nykarlebystjärnor hemma, två av dem köpta av morbror Raoul Envik, som också gjorde större stjärnor. Raoul och hans fru Karin drev en liten hemslöjdsbutik i Vexala.",
+  "title": "Nykarlebystjärna hos Juthbacka, Nykarleby, och Envik, Smedsby",
+  "summary": "Raoul Envik byggde många Nykarlebystjärnor och hade med hustrun Karin en liten hemslöjdsbutik i Vexala. Systerdottern Marie-Louise Juthbacka köpte två små stjärnor av honom 2005, samma år som han dog, 84 år gammal.",
   "topics": [
-    "nykarlebystjärna",
-    "stjärntillverkare",
+    "nykarlebystjärnan",
+    "jul",
+    "hantverk",
     "hemslöjd"
   ],
   "people": [
@@ -13,41 +14,63 @@
       "alternateNames": [],
       "deathYear": 2005,
       "roles": [
-        "stjärntillverkare"
+        "stjärntillverkare",
+        "butiksägare"
       ],
-      "description": "Gjorde Nykarlebystjärnor; hade en hemslöjdsbutik i Vexala tillsammans med sin fru Karin."
+      "description": "Dog 84 år gammal."
     },
     {
       "name": "Karin Envik",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fru till Raoul Envik; de hade en hemslöjdsbutik i Vexala."
+      "roles": [
+        "butiksägare"
+      ],
+      "description": "Gift med Raoul Envik."
     },
     {
       "name": "Marie-Louise Juthbacka",
       "alternateNames": [],
-      "roles": [],
-      "description": "Skickade bidraget och bilder av stjärnorna."
+      "roles": [
+        "fotograf"
+      ],
+      "description": "Systerdotter till Raoul Envik."
+    },
+    {
+      "name": "Torsten Johnsson",
+      "alternateNames": [
+        "Torsten Johnson"
+      ],
+      "roles": [
+        "stjärntillverkare"
+      ]
+    },
+    {
+      "name": "Nisse Österlund",
+      "alternateNames": [],
+      "roles": [
+        "stjärntillverkare"
+      ]
+    },
+    {
+      "name": "Göran Wikström",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ],
+      "description": "Lärare i stjärnbygge på Arbis."
     }
   ],
   "places": [
     {
-      "name": "Juthbacka",
-      "kind": "street",
+      "name": "Enviks hemslöjdsbutik",
+      "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5157,
-        "lng": 22.5246,
-        "match": "name",
-        "gazetteerName": "juthbacka",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Smedsby",
-      "kind": "village",
-      "alternateNames": []
+      "description": "Raoul och Karin Enviks lilla butik i Vexala.",
+      "uses": [
+        {
+          "use": "hemslöjdsbutik"
+        }
+      ]
     },
     {
       "name": "Vexala",
@@ -61,32 +84,26 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    }
+  ],
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Raoul Envik",
+      "place": "Enviks hemslöjdsbutik",
+      "relation": "ran"
     },
     {
-      "name": "Envik",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Nämns som Raoul Enviks adress i Smedsby."
+      "person": "Karin Envik",
+      "place": "Enviks hemslöjdsbutik",
+      "relation": "ran"
     }
   ],
-  "events": [
-    {
-      "title": "Raoul Envik dör",
-      "date": {
-        "year": 2005,
-        "circa": false,
-        "text": "2005"
-      },
-      "description": "Raoul Envik, som tillverkade Nykarlebystjärnor, dör 84 år gammal.",
-      "people": [
-        "Raoul Envik"
-      ],
-      "places": []
-    }
-  ],
-  "comicCandidate": null,
+  "images": [],
   "contentHash": "5ffd6a9394bc35db8d75680c7050b69c6984b18d3ce78af9b87551103c2f359d",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

@@ -1,21 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/660705os.htm",
-  "title": "Nödår, ångfartyget Österbotten och drunkningsolycka ur Åbo Underrättelser 1866",
-  "summary": "Korrespondens från Nykarleby 27 juni 1866 om nödåret: sinande spannmålsförråd och dyrt mjöl. Ångfartyget Österbotten anlöpte stadens nya hamn första gången den 10 juni, och farmaceuten Johan Jakob Jakobsson, 29 år, drunknade i älven norr om staden.",
+  "title": "Nödår, ångfartyget Österbotten och en drunkningsolycka, Åbo Underrättelser 1866",
+  "summary": "Den 10 juni 1866 lade ångfartyget Österbotten för första gången till vid Nykarlebys nya hamn, och folk i alla åldrar gick ner för att titta. En fattig änka som sålde öl vid bryggan kallades till magistraten dagen därpå, medan styresmannens tjänarinna ostört sålde punsch och konjak. Brevet berättar också om tomma sädesmagasin och om farmaceuten Johan Jakob Jakobsson, som drunknade i älven.",
   "topics": [
     "nödår",
-    "ångfartyg",
+    "ångbåtar",
     "hamn",
-    "drunkning"
+    "drunkning",
+    "fattigdom"
   ],
   "people": [
     {
       "name": "Johan Jakob Jakobsson",
       "alternateNames": [],
+      "deathYear": 1866,
       "roles": [
         "farmaceut"
       ],
-      "description": "Drunknade vid simning i älven, 29 år gammal."
+      "description": "Son till en sjöman. Drunknade 29 år gammal när han simmade i älven norr om staden."
     }
   ],
   "places": [
@@ -23,24 +25,63 @@
       "name": "Nya hamnen",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Stadens nya hamn med ångbåtsbrygga, cirka tre verst från staden."
+      "description": "Stadens nya hamn, omkring tre verst landsväg från staden, med en ny ångbåtsbrygga.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ]
     },
     {
       "name": "Långöfjärden",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Fjärd som inget större fartyg veterligen hade trafikerat före ångfartyget Österbotten 1866."
+    },
+    {
+      "name": "Klockstapeln",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkans klockstapel"
+      ],
+      "description": "Härifrån signalerades ångfartygets ankomst med en rysk flagga, som råkade hissas upp och ner.",
+      "geo": {
+        "lat": 63.5228438,
+        "lng": 22.527364,
+        "match": "name",
+        "gazetteerName": "klockstapeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "elfven"
+      ],
+      "description": "Johan Jakob Jakobsson drunknade i älven norr om staden 1866.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Ångfartyget Österbotten anländer",
+      "title": "Första ångfartyget i nya hamnen",
       "date": {
         "year": 1866,
         "month": 6,
         "day": 10,
-        "circa": false
+        "circa": false,
+        "text": "den 10 dennes"
       },
-      "description": "Ångfartyget Österbotten anlöpte för första gången stadens nya ångbåtsbrygga, och många gick ned till hamnen för att se det.",
+      "description": "Ångfartyget Österbotten närmade sig för första gången den nya ångbåtsbryggan i Nykarlebys nya hamn genom den okända Långöfjärden.",
       "people": [],
       "places": [
         "Nya hamnen",
@@ -48,34 +89,46 @@
       ]
     },
     {
-      "title": "Farmaceut drunknar",
+      "title": "Farmaceuten Jakobsson drunknar",
       "date": {
         "year": 1866,
         "month": 6,
         "day": 26,
-        "circa": false
+        "circa": false,
+        "text": "I går eft. midd. (brev den 27 juni 1866)"
       },
-      "description": "Farmaceuten Johan Jakob Jakobsson drunknade under simning i älven norr om staden.",
+      "description": "Farmaceuten Johan Jakob Jakobsson, 29 år, drunknade när han simmade i älven norr om Nykarleby och hittades efter omkring tre timmars sökande.",
       "people": [
         "Johan Jakob Jakobsson"
       ],
-      "places": []
+      "places": [
+        "Nykarleby älv"
+      ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Ångfartyget Österbotten närmar sig hamnen för första gången, och ryska flaggan hissas upp och ned i klockstapeln av två pojkar. Folk skräms och tror på olycka, medan en fattig enka stäms inför magistraten för att ha sålt öl vid bryggan.",
-    "reason": "Humoristiska scener och en sympatisk fattig huvudperson i en liten stad vid en stor händelse.",
+    "potential": "high",
+    "pitch": "Hela staden går ner för att se det första ångfartyget, två pojkar hissar flaggan upp och ner och folk tror att en olycka är på gång. En fattig änka med fyra barn säljer öl vid bryggan och ställs inför magistraten, men hon hör så illa att hela strafftalet går henne förbi.",
+    "reason": "Folkfest, orättvisa och en komisk poäng finns redan färdiga i berättelsen.",
     "characters": [],
     "places": [
-      "Nya hamnen"
+      "Nya hamnen",
+      "Klockstapeln"
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Johan Jakob Jakobsson",
+      "place": "Nykarleby älv",
+      "relation": "died",
+      "startYear": 1866,
+      "endYear": 1866
+    }
+  ],
   "images": [],
   "contentHash": "8b03c46af287c621a15101a64bf2fe3de9801795ff9986cb1bfdbabd3d3680ab",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

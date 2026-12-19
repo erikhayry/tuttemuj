@@ -1,46 +1,107 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/litterat/efte1809.htm",
-  "title": "Nykarleby i \"Efter 1809\"",
-  "summary": "En förteckning över sidor i boken Efter 1809 där Nykarleby förekommer, ordnade efter årtal från 1801 till 1980, bland annat om Brunnsholmarna, Kuddnäs, stadskvarnen och 300-årsjubileet 1920.",
+  "title": "Nykarleby i ”Efter 1809”",
+  "summary": "En vägvisare till allt om Nykarleby i boken ”Efter 1809”, ordnad efter årtal från 1801 till 1980. Här skymtar stadsbranden 1858, värdshuset på Brunnsholmen, bankskandalen 1913, 300-årsjubileet 1920 och ett fornfynd som höggs till ved.",
   "topics": [
     "litteratur",
-    "Efter 1809",
-    "Nykarleby"
+    "stadshistoria",
+    "register"
   ],
   "people": [
     {
-      "name": "Zacharias Topelius",
+      "name": "von Döbeln",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Lars Huldén",
+      "name": "Mari Sarlin",
+      "alternateNames": [
+        "Moster Mari Sarlin"
+      ],
+      "roles": [],
+      "description": "Nämns i samband med Brunnsholmen."
+    },
+    {
+      "name": "Slarv-Forsberg",
       "alternateNames": [],
       "roles": []
+    },
+    {
+      "name": "Karl August Tavaststjerna",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Mikael Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Topelius",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Olga Svanström",
+      "alternateNames": [],
+      "roles": [
+        "modehandlare"
+      ]
+    },
+    {
+      "name": "Casén",
+      "alternateNames": [],
+      "roles": [
+        "handlare"
+      ]
     },
     {
       "name": "Anita Wikman",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "författare"
+      ]
+    },
+    {
+      "name": "Lars Huldén",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Brunnsholmarna",
+      "name": "Brunnsholmen",
       "kind": "island",
-      "alternateNames": [],
+      "alternateNames": [
+        "Brunnsholmarna"
+      ],
+      "description": "Utvärdshus med brunnshus och danshus.",
+      "uses": [
+        {
+          "use": "värdshus"
+        },
+        {
+          "use": "danshus"
+        }
+      ],
       "geo": {
-        "lat": 63.5181215,
-        "lng": 22.5215525,
+        "lat": 63.51789660647075,
+        "lng": 22.521220181493575,
         "match": "name",
-        "gazetteerName": "brunnsholmarna",
+        "gazetteerName": "brunnsholmen",
         "gazetteerKind": "island",
         "source": "manual"
       }
     },
     {
       "name": "Kuddnäs",
-      "kind": "district",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -52,9 +113,32 @@
       }
     },
     {
+      "name": "Juthas",
+      "kind": "village",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -63,43 +147,155 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Kovjoki station",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5240598,
+        "lng": 22.6970429,
+        "match": "name",
+        "gazetteerName": "kovjoki station",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby Aktiebank",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ]
+    },
+    {
+      "name": "Vattentornet",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Caséns handelsbod",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "handelsbod"
+        }
+      ]
+    },
+    {
+      "name": "Olga Svanströms modeaffär",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "modeaffär"
+        }
+      ]
     }
   ],
   "events": [
     {
+      "title": "Nykarleby brinner",
+      "date": {
+        "year": 1858,
+        "circa": false,
+        "text": "1858"
+      },
+      "description": "Staden Nykarleby brann 1858; boken anger felaktigt 1857.",
+      "people": [],
+      "places": []
+    },
+    {
       "title": "Brunnsholmarna rivs",
       "date": {
         "year": 1892,
+        "endYear": 1893,
         "circa": false,
         "text": "1892–93"
       },
+      "description": "Anläggningen på Brunnsholmarna i Nykarleby revs 1892–93.",
       "people": [],
       "places": [
-        "Brunnsholmarna"
+        "Brunnsholmen"
+      ]
+    },
+    {
+      "title": "Släkten Benzelstjerna dör ut",
+      "date": {
+        "year": 1892,
+        "endYear": 1893,
+        "circa": false,
+        "text": "1892–93"
+      },
+      "description": "Släkten Benzelstjerna dog ut 1892–93.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Bankskandalen",
+      "date": {
+        "year": 1913,
+        "circa": false,
+        "text": "1913"
+      },
+      "description": "Nykarleby Aktiebank drabbades av en bankskandal 1913.",
+      "people": [],
+      "places": [
+        "Nykarleby Aktiebank"
       ]
     },
     {
       "title": "Stadens 300-årsjubileum",
       "date": {
         "year": 1920,
-        "circa": false
+        "circa": false,
+        "text": "1920"
       },
+      "description": "Nykarleby firade 300 år som stad 1920.",
       "people": [],
       "places": []
     },
     {
-      "title": "Bankskandal i Nykarleby Aktiebank",
+      "title": "Fornfynd blir ved",
       "date": {
-        "year": 1913,
-        "circa": false
+        "year": 1928,
+        "circa": false,
+        "text": "1928"
       },
+      "description": "Ett fornfynd höggs till ved 1928.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Olga Svanström",
+      "place": "Olga Svanströms modeaffär",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "e129dcd43028e405dfb6b88c74c5b98fc51410efde35b33472fffdff4b85fae2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:27.041Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:52:35.917Z"
 }

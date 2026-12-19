@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/wikstrom_m.html",
   "title": "Nykarlebystjärna hos Wikström, Sibbo",
-  "summary": "Margareta och Gustav Wikström i Sibbo har en Nykarlebystjärna av Ann-Maj Smedman i fönstret i lillstugan på gården. Stjärnan köptes vid FMS missionsfest i Nykarleby 2003.",
+  "summary": "Margareta och Gustav Wikström, från Ytterjeppo och Socklot, har sin Nykarlebystjärna i lillstugans fönster i Sibbo. De köpte den på en missionsfest i Nykarleby 2003 och den är gjord av Ann-Maj Smedman. De har också kvar en äldre stjärna av papper med tofsar, gjord av Gustavs far Erik.",
   "topics": [
     "nykarlebystjärna",
-    "sibbo",
-    "fms missionsfest",
-    "gård"
+    "jul",
+    "utflyttade nykarlebybor"
   ],
   "people": [
     {
@@ -14,14 +13,12 @@
       "alternateNames": [
         "Margareta Knuts"
       ],
-      "roles": [],
-      "description": "Född Knuts; från Ytterjeppo."
+      "roles": []
     },
     {
       "name": "Gustav Wikström",
       "alternateNames": [],
-      "roles": [],
-      "description": "Från Socklot."
+      "roles": []
     },
     {
       "name": "Erik Wikström",
@@ -29,7 +26,7 @@
       "roles": [
         "stjärntillverkare"
       ],
-      "description": "Gustav Wikströms far; gjorde en tidigare, mindre stjärna i papper."
+      "description": "Far till Gustav; gjorde den äldre stjärnan."
     },
     {
       "name": "Ann-Maj Smedman",
@@ -41,9 +38,17 @@
   ],
   "places": [
     {
-      "name": "Sibbo",
-      "kind": "other",
-      "alternateNames": []
+      "name": "Ytterjeppo",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.44318990000001,
+        "lng": 22.5643332,
+        "match": "name",
+        "gazetteerName": "ytterjeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Socklot",
@@ -59,28 +64,20 @@
       }
     },
     {
-      "name": "Ytterjeppo",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.44318990000001,
-        "lng": 22.5643332,
-        "match": "name",
-        "gazetteerName": "ytterjeppo",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
+      "name": "Sibbo",
+      "kind": "other",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Wikström köper stjärnan vid FMS missionsfest",
+      "title": "Wikströms köper en stjärna på missionsfesten",
       "date": {
         "year": 2003,
         "circa": false,
         "text": "2003"
       },
-      "description": "Margareta och Gustav Wikström köper en Nykarlebystjärna av Ann-Maj Smedman när FMS missionsfest hålls i Nykarleby.",
+      "description": "Margareta och Gustav Wikström köpte en Nykarlebystjärna gjord av Ann-Maj Smedman när FMS höll missionsfest i Nykarleby.",
       "people": [
         "Margareta Wikström",
         "Gustav Wikström",
@@ -90,8 +87,29 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Margareta Wikström",
+      "place": "Sibbo",
+      "relation": "lived"
+    },
+    {
+      "person": "Gustav Wikström",
+      "place": "Sibbo",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sibbo"
+      ]
+    }
+  ],
   "contentHash": "893b1fef8eca9cda30aebcbfdaa3d412e83dff24cbe4d0c43cb205d5e62597ed",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-24T03:11:00.402Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:42:30.296Z"
 }

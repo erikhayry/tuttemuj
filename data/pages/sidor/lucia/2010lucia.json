@@ -1,26 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/2010lucia.html",
   "title": "Nykarlebys Lucia 2010: Johanna Juselius",
-  "summary": "Nykarlebys Lucia 2010 var Johanna Juselius med tärnorna Johanna Sandberg och Paula Lindén. Tidningstext om luciavalet med drygt 2 200 röster. Lucian kom från Lippjärv och tåget startade från Hagalund.",
+  "summary": "Johanna Juselius från Lippjärv vann luciavalet 2010 och kröntes på torget i omkring tio graders kyla. Drygt 2 200 röster hade lämnats in. Luciatåget gick från Hagalund, och festen hölls i Sankta Birgitta kyrka. Vid museet, med nytt staket och ny stjärna, bjöds det på glögg.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "luciaval",
+    "kyrka",
+    "2010-talet"
   ],
   "people": [
     {
       "name": "Johanna Juselius",
       "alternateNames": [],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "lucia"
+      ],
+      "description": "Nykarlebys lucia 2010, från Lippjärv."
     },
     {
       "name": "Johanna Sandberg",
       "alternateNames": [],
       "roles": [
         "tärna"
-      ]
+      ],
+      "description": "Från Jeppo."
     },
     {
       "name": "Paula Lindén",
@@ -28,15 +32,28 @@
       "roles": [
         "tärna"
       ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Britt Sund",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Hagalund pensionärscenter",
+      "name": "Hagalund",
       "kind": "building",
-      "alternateNames": [
-        "Hagalund"
-      ],
+      "alternateNames": [],
+      "description": "Luciatågets startplats.",
       "geo": {
         "lat": 63.519185566198,
         "lng": 22.531305293375013,
@@ -45,26 +62,119 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Här kröntes lucian.",
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sankta Birgitta kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Sankta Birgitta kyrka"
+      ],
+      "description": "Här hölls luciafesten 2010.",
+      "geo": {
+        "lat": 63.522607735052134,
+        "lng": 22.526510424138955,
+        "match": "name",
+        "gazetteerName": "sankta birgitta kyrkan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby museum",
+      "kind": "building",
+      "alternateNames": [
+        "museet"
+      ],
+      "description": "Här bjöds det på glögg och pepparkakor på luciakvällen.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
+      "geo": {
+        "lat": 63.5272847,
+        "lng": 22.5333886,
+        "match": "name",
+        "gazetteerName": "tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lippjärv",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Lucians hemby.",
+      "geo": {
+        "lat": 63.5281064,
+        "lng": 22.6058524,
+        "match": "name",
+        "gazetteerName": "lippjärv",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Johanna Juselius",
       "date": {
         "year": 2010,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 2010"
       },
+      "description": "Johanna Juselius från Lippjärv kröntes till lucia på torget i Nykarleby, och luciafesten hölls i Sankta Birgitta kyrka.",
       "people": [
-        "Johanna Juselius"
+        "Johanna Juselius",
+        "Johanna Sandberg",
+        "Paula Lindén"
       ],
       "places": [
-        "Hagalund pensionärscenter"
+        "Hagalund",
+        "Torget",
+        "Sankta Birgitta kyrkan"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 2010
+    },
+    {
+      "image": 4,
+      "places": [
+        "Nykarleby museum"
+      ],
+      "year": 2010
+    },
+    {
+      "image": 5,
+      "places": [],
+      "year": 2010
+    }
+  ],
   "contentHash": "7c568dab3f708115b9ee797c3d3974a7387af934953218e489a0ae75e949b8a6",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

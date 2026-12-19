@@ -1,12 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/haglundg.htm",
   "title": "Nykarlebystjärna hos Haglund, Halmstad",
-  "summary": "En stjärna av Runar Renvall som hänger i Halmstad hos Göran Haglund, vars far är född och uppvuxen på Högbackan i Nykarleby.",
+  "summary": "Göran Haglund i Halmstad köpte sin stjärna i Nykarleby några år före sekelskiftet. De diagonalt ställda röda uddarna visar att Runar Renvall gjort den. Görans far Svante var född och uppvuxen på Högbackan.",
   "topics": [
     "nykarlebystjärnan",
-    "släkt"
+    "jul",
+    "utflyttade"
   ],
   "people": [
+    {
+      "name": "Göran Haglund",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Svante Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Far till Göran, född på Högbackan."
+    },
     {
       "name": "Runar Renvall",
       "alternateNames": [],
@@ -17,15 +31,39 @@
   ],
   "places": [
     {
-      "name": "högbackan",
+      "name": "Högbackan",
       "kind": "district",
-      "alternateNames": []
+      "alternateNames": [
+        "Högbacka"
+      ],
+      "geo": {
+        "lat": 63.5329078,
+        "lng": 22.5301899,
+        "match": "name",
+        "gazetteerName": "högbacka hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Svante Haglund",
+      "place": "Högbackan",
+      "relation": "born"
+    },
+    {
+      "person": "Svante Haglund",
+      "place": "Högbackan",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "32d9db5a610f0d5d3572dfa4ff8d2943edf79458ba7e1b51ccee8fa1cae744f3",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/eftbrand.html",
-  "title": "Efter stadsbranden i Nykarleby, Åbo Underrättelser 1858",
-  "summary": "En korrespondens 1 februari 1858 beskriver läget efter stadsbranden: många köpmän ruinerade, apoteket illa utrustat och invånarna hopträngda i de 30–40 hus som återstod. Försäkringsbolaget Skandia betalade ut mindre än hälften av den försäkrade summan.",
+  "title": "Efter Nykarleby brand, Åbo Underrättelser 1858",
+  "summary": "Bara 30 till 40 utspridda hus stod kvar efter branden i Nykarleby, och i februari 1858 trängdes folk ihop i dem eller flyttade ut på landet. Mat och pengar kom från när och fjärran, men de flesta köpmän antogs vara ruinerade. Handlanden V. Sundström med sin stora familj hade förlorat allt, medan rådman Berger hann rädda nästan hela sin egendom.",
   "topics": [
-    "stadsbranden",
-    "1858",
-    "nödhjälp"
+    "stadsbranden 1858",
+    "nödhjälp",
+    "försäkring",
+    "apotek",
+    "handelsmän"
   ],
   "people": [
     {
@@ -13,28 +15,53 @@
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Aktad köpman som förlorade alla sina besparingar i branden."
     },
     {
       "name": "N. Malmberg",
       "alternateNames": [],
       "roles": [
         "apotekare"
-      ]
+      ],
+      "description": "Skaffade snabbt de nödvändigaste läkemedlen efter branden."
     },
     {
       "name": "Berger",
       "alternateNames": [],
       "roles": [
         "rådman"
-      ]
+      ],
+      "description": "Hade försäkrat för 6 000 rubel men fick nästan allt räddat."
     }
   ],
   "places": [
     {
+      "name": "Bergers gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "invid kyrkotorget",
+      "description": "Rådman Bergers gård låg i lovart från eldens början, så det fanns tid att rädda egendomen."
+    },
+    {
+      "name": "Kyrkotorget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Öppen plats där det fanns utrymme att bärga egendom under branden.",
+      "geo": {
+        "lat": 63.52235437065672,
+        "lng": 22.526422516825875,
+        "match": "name",
+        "gazetteerName": "kyrkotorget",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
+      "description": "Efter branden sämre försett än ett gott skeppsapotek.",
       "uses": [
         {
           "use": "apotek"
@@ -48,31 +75,21 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Kyrkotorget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52235437065672,
-        "lng": 22.526422516825875,
-        "match": "name",
-        "gazetteerName": "kyrkotorget",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Stadsbranden i Nykarleby",
+      "title": "Läget efter stadsbranden",
       "date": {
         "year": 1858,
-        "circa": false
+        "circa": false,
+        "text": "1 febr."
       },
-      "description": "Efter branden återstod bara 30–40 små hus av Nykarleby stad, och flera köpmän förlorade allt.",
+      "description": "Efter branden i Nykarleby fanns 30 till 40 hus kvar, och de hemlösa bodde trångt i dem eller ute på landet medan nödhjälpen strömmade in.",
       "people": [
-        "V. Sundström"
+        "V. Sundström",
+        "N. Malmberg",
+        "Berger"
       ],
       "places": []
     }
@@ -81,21 +98,19 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "N. Malmberg",
-      "place": "Apoteket",
-      "relation": "owned",
-      "startYear": 1858,
-      "endYear": 1858
+      "person": "Berger",
+      "place": "Bergers gård",
+      "relation": "owned"
     },
     {
-      "person": "Berger",
-      "place": "Kyrkotorget",
-      "relation": "lived"
+      "person": "N. Malmberg",
+      "place": "Apoteket",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "268beea03587dd3607de0a7976bf2f247391192153a63d6dda843b83b9371632",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

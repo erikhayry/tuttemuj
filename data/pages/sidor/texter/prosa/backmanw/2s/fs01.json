@@ -1,11 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/2s/fs01.htm",
-  "title": "Stadsplanen i Nykarleby forna stadsplan av Woldemar Backman",
-  "summary": "Backman reder ut den gamla stadsplanens tillkomst före branden 1858. Han visar att den kända kartan av C. W. Gyldén från 1841 troligen återger en betydligt äldre plan och inte förhållandena 1841.",
+  "title": "Nykarleby forna stadsplan: stadsplanen",
+  "summary": "Före branden 1858 var Nykarleby en trång stad med smala gator och ett torg där apotekstomten senare låg. Woldemar Backman visar att den kända kartan från 1841 egentligen bygger på en plan från omkring 1740. Han går igenom gator, torg och tomter, trädgården Fåfängan vid Ågatan och hur Nystaden växte fram väster om älven.",
   "topics": [
     "stadsplan",
+    "gator",
+    "torg",
     "kartor",
-    "stadshistoria"
+    "nystaden",
+    "branden 1858"
   ],
   "people": [
     {
@@ -17,10 +20,83 @@
     },
     {
       "name": "C. W. Gyldén",
-      "alternateNames": [],
+      "alternateNames": [
+        "Claës Vilhelm Gyldén"
+      ],
       "roles": [
         "lantmätare"
+      ],
+      "description": "Gav ut en karta över Nykarleby 1841."
+    },
+    {
+      "name": "Wislander",
+      "alternateNames": [
+        "Wistlander"
+      ],
+      "roles": [
+        "lantmätare"
+      ],
+      "description": "Troligen upphovsman till den äldre stadsplanen."
+    },
+    {
+      "name": "Vilhelm Kjellman",
+      "alternateNames": [],
+      "roles": [
+        "lantmäteriauskultant"
+      ],
+      "description": "Fick i uppdrag att kopiera kartan och rita nya gatulinjer på 1840-talet."
+    },
+    {
+      "name": "A. Edelfelt",
+      "alternateNames": [],
+      "roles": [
+        "arkitekt"
+      ],
+      "description": "Gjorde stadsplanen efter branden 1858."
+    },
+    {
+      "name": "Petter Abraham Lybeck",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ],
+      "description": "Ägde Residenstomtåkern vid tiden för branden."
+    },
+    {
+      "name": "Falck",
+      "alternateNames": [],
+      "roles": [
+        "tullförvaltare"
+      ],
+      "description": "Köpte Residenstomtåkern 1859 och byggde en gård med stor trädgård."
+    },
+    {
+      "name": "K. A. Björklund",
+      "alternateNames": [],
+      "roles": [
+        "byggmästare"
       ]
+    },
+    {
+      "name": "Matts Lithén",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ],
+      "description": "Anlade trädgården Fåfängan."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": [
+        "skald"
+      ],
+      "description": "Skrev om Fåfängan i sina dagböcker."
+    },
+    {
+      "name": "Lotti Dyhr",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
@@ -28,7 +104,7 @@
       "name": "Nystaden",
       "kind": "district",
       "alternateNames": [],
-      "description": "Del av staden väster om älven.",
+      "description": "Stadsdelen väster om älven, där 14 nya tomter kom till 1816–1858. Den klarade sig helt i branden.",
       "geo": {
         "lat": 63.5223479,
         "lng": 22.5198902,
@@ -37,42 +113,376 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Källbacksgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Källbackgatan"
+      ],
+      "description": "Gata i gamla staden vid tomterna 104–108.",
+      "geo": {
+        "lat": 63.52501299999999,
+        "lng": 22.5386757,
+        "match": "name",
+        "gazetteerName": "källbackgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Repslagarbanan",
+      "kind": "street",
+      "alternateNames": [
+        "Repslagarebanan",
+        "Staketgatan"
+      ],
+      "description": "Gata längs stadens östra gräns, senare kallad Staketgatan.",
+      "geo": {
+        "lat": 63.5221321,
+        "lng": 22.5201394,
+        "match": "name",
+        "gazetteerName": "staketgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Gamla begravningsplatsen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Begravningsplats 1797–1832 strax utanför stadsgränsen, senare polisgårdens tomt.",
+      "uses": [
+        {
+          "use": "begravningsplats",
+          "startYear": 1797,
+          "endYear": 1832
+        }
+      ],
+      "geo": {
+        "lat": 63.5222949,
+        "lng": 22.5316629,
+        "match": "name",
+        "gazetteerName": "gamla begravningsplatsen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra tullgården",
+      "kind": "building",
+      "alternateNames": [
+        "Sundska gården",
+        "Gård 125"
+      ],
+      "description": "Tullgård för lanttullen norr om staden, bostadstomt efter 1817.",
+      "uses": [
+        {
+          "use": "tullhus"
+        }
+      ]
+    },
+    {
+      "name": "Gård 130",
+      "kind": "building",
+      "alternateNames": [
+        "gård 130 i gamla Nykarleby",
+        "södra tullhuset"
+      ],
+      "description": "Tullhus i söder som 1817 blev privat bostad.",
+      "uses": [
+        {
+          "use": "tullhus",
+          "endYear": 1817
+        }
+      ],
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gård 136",
+      "kind": "building",
+      "alternateNames": [
+        "gård 136 i gamla Nykarleby",
+        "Heikelska gården"
+      ],
+      "description": "Bebodd sedan 1700-talet men stadstomt först efter 1828.",
+      "geo": {
+        "lat": 63.52168176762176,
+        "lng": 22.525897480773796,
+        "match": "name",
+        "gazetteerName": "heikelska gården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Gård 131",
+      "kind": "building",
+      "alternateNames": [
+        "gård 131 i gamla Nykarleby",
+        "Lotti Dyhrs gård"
+      ],
+      "description": "Blev stadstomt relativt sent."
+    },
+    {
+      "name": "Residenstomtåkern",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Åker i Nystaden som tullförvaltaren Falck köpte 1859 och bebyggde.",
+      "uses": [
+        {
+          "use": "åker"
+        }
+      ]
+    },
+    {
+      "name": "Falck-Lindbohmska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gård med stor trädgård i Nystaden, byggd av tullförvaltaren Falck efter 1859."
+    },
+    {
+      "name": "Gamla salutorget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Torget före branden, 36 gånger 45 meter, låg nästan precis på den senare apotekstomten.",
+      "uses": [
+        {
+          "use": "torg"
+        }
+      ]
+    },
+    {
+      "name": "Kyrktorget",
+      "kind": "landmark",
+      "alternateNames": [
+        "Kyrkotorget"
+      ],
+      "description": "Öppen plats norr och öster om kyrkan.",
+      "geo": {
+        "lat": 63.52235437065672,
+        "lng": 22.526422516825875,
+        "match": "name",
+        "gazetteerName": "kyrkotorget",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Ågatan",
+      "kind": "street",
+      "alternateNames": [
+        "Strandgatan"
+      ],
+      "description": "Gata närmast älven, med något annan riktning än Kyrkogatan."
+    },
+    {
+      "name": "Rådhusgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "En av de fem längsgående gatorna i gamla staden."
+    },
+    {
+      "name": "Östra gatan",
+      "kind": "street",
+      "alternateNames": [
+        "Östragatan",
+        "Östra storgatan"
+      ],
+      "description": "Längsgående gata i gamla staden."
+    },
+    {
+      "name": "Trädgårdsgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Östra lillgatan"
+      ],
+      "description": "Hette Östra lillgatan till 1844."
+    },
+    {
+      "name": "Storgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Bred gata norrut mot landsvägen, med stadsbäcken längs en del av sträckan."
+    },
+    {
+      "name": "Skolgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Kort gata öster om skolhuset."
+    },
+    {
+      "name": "Södra torggatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Gata från gamla torget åt sydost.",
+      "geo": {
+        "lat": 63.521850546282025,
+        "lng": 22.53077032844419,
+        "match": "name",
+        "gazetteerName": "södra torggatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra torggatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Tvärgata i gamla staden.",
+      "geo": {
+        "lat": 63.52270006915547,
+        "lng": 22.530149332227236,
+        "match": "name",
+        "gazetteerName": "norra torggatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nybrogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Tvärgata mellan tomterna 25 och 26."
+    },
+    {
+      "name": "Lillkällgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Nybrogatans fortsättning öster om Östra gatan."
+    },
+    {
+      "name": "Vattengången",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Tvärgata mellan tomterna 26 och 29."
+    },
+    {
+      "name": "Källgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Tvärgata som mynnade i Källbacksgatan."
+    },
+    {
+      "name": "Gamla Fåfängan",
+      "kind": "landmark",
+      "alternateNames": [
+        "Fåfängan",
+        "Gård 15"
+      ],
+      "description": "Rådman Matts Lithéns trädgård vid Ågatan, norr och öster om den nuvarande Fåfängan.",
+      "uses": [
+        {
+          "use": "trädgård"
+        }
+      ],
+      "geo": {
+        "lat": 63.5242424,
+        "lng": 22.527701,
+        "match": "name",
+        "gazetteerName": "fåfängan",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Ny stadsplan fastställs",
+      "title": "Stadsplan stadfästs",
       "date": {
         "year": 1844,
         "month": 4,
         "day": 29,
-        "circa": false
+        "circa": false,
+        "text": "29/4 1844"
       },
-      "description": "En ny stadsplan med små ändringar fastställdes 29 april 1844 men hann knappast tillämpas.",
+      "description": "En ny stadsplan för Nykarleby stadfästes 1844 men hann knappt genomföras före branden 1858.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Staden bränns och överges under stora ofreden",
+      "date": {
+        "year": 1721,
+        "circa": false,
+        "text": "freden slöts 1721"
+      },
+      "description": "Under stora ofreden flydde de flesta från Nykarleby, ett tiotal familjer stannade och gårdarna brändes. Efter freden 1721 dröjde återuppbyggnaden flera år.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Gatorna stenläggs",
+      "date": {
+        "year": 1767,
+        "circa": false,
+        "text": "sedan år 1767"
+      },
+      "description": "Från 1767 var gatorna och torget i Nykarleby stenlagda i stället för belagda med trä.",
       "people": [],
       "places": [
-        "Nystaden"
+        "Gamla salutorget"
       ]
     },
     {
-      "title": "Gyldéns plankarta över Nykarleby",
+      "title": "Ny stadsplan efter branden",
       "date": {
-        "year": 1841,
-        "circa": false
+        "year": 1858,
+        "circa": false,
+        "text": "efter branden uppgjord år 1858"
       },
-      "description": "C. W. Gyldén utgav 1841 en plankarta över Nykarleby.",
+      "description": "Arkitekten A. Edelfelt gjorde en ny, mer än tre gånger så stor stadsplan för Nykarleby efter branden.",
       "people": [
-        "C. W. Gyldén"
+        "A. Edelfelt"
       ],
       "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Petter Abraham Lybeck",
+      "place": "Residenstomtåkern",
+      "relation": "owned"
+    },
+    {
+      "person": "Falck",
+      "place": "Residenstomtåkern",
+      "relation": "owned",
+      "startYear": 1859
+    },
+    {
+      "person": "Falck",
+      "place": "Falck-Lindbohmska gården",
+      "relation": "built"
+    },
+    {
+      "person": "K. A. Björklund",
+      "place": "Falck-Lindbohmska gården",
+      "relation": "owned"
+    },
+    {
+      "person": "Matts Lithén",
+      "place": "Gamla Fåfängan",
+      "relation": "owned"
+    },
+    {
+      "person": "Lotti Dyhr",
+      "place": "Gård 131",
+      "relation": "owned"
+    }
+  ],
   "images": [],
   "contentHash": "c73e176e3a2bc810e6dea51fe017714935627bd13b451a0f4de0b3ff1856647b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:29:26.330Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

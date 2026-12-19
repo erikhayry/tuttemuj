@@ -1,17 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/tygmarkekuoky.html",
   "title": "Tygmärke med kyrkan och Kuddnäs",
-  "summary": "Ett tygmärke med kyrkan och Kuddnäs, som sidan daterar till efter dammhöjningen 1984 eftersom vattenståndet är högt på bilden.",
+  "summary": "Kyrkan och Kuddnäs på ett tygmärke. Det höga vattenståndet tyder på att märket är gjort efter att dammen höjdes 1984.",
   "topics": [
     "souvenirer",
-    "kuddnäs",
+    "tygmärken",
     "kyrkan"
   ],
   "people": [],
   "places": [
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -23,10 +36,33 @@
       }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Dammen höjs",
+      "date": {
+        "year": 1984,
+        "circa": false,
+        "text": "dammhöjningen 1984"
+      },
+      "description": "Dammen i Nykarleby höjdes 1984, vilket gav högre vattenstånd.",
+      "people": [],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkan",
+        "Kuddnäs"
+      ]
+    }
+  ],
   "contentHash": "21114b3706de872fb4c9d43a0af5c26800ccedb0d7081b04a795cbfa7e5457c1",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

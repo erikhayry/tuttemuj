@@ -1,18 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1958lucia.htm",
   "title": "Nykarlebys Lucia 1958: Arla Granvik",
-  "summary": "Nykarlebys Lucia 1958 var Arla Granvik. Det blev inget luciatåg detta år eftersom idrottsklubben avsagt sig uppdraget. I stället ordnades en ljusfest i kyrkan där Lucian gick upp till altaret med 16 tärnor.",
+  "summary": "En ljusfest i kyrkan ersatte luciatåget 1958, när idrottsklubben inte längre ville ordna firandet. Lucian Arla Granvik gick med 16 tärnor fram till altaret i en nästan fullsatt kyrka. Före det hade hon lussat för patienterna på sjukhuset. Därefter dröjde det till 1961 innan Nykarleby hade en lucia igen.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "kyrka",
+    "välgörenhet",
+    "1950-talet"
   ],
   "people": [
     {
       "name": "Arla Granvik",
       "alternateNames": [],
       "roles": [
-        "Nykarlebys Lucia"
+        "lucia"
+      ],
+      "description": "Nykarlebys lucia 1958."
+    },
+    {
+      "name": "Sandvik",
+      "alternateNames": [],
+      "roles": [
+        "kyrkoherde"
+      ]
+    },
+    {
+      "name": "Forsgård",
+      "alternateNames": [],
+      "roles": [
+        "kantor"
       ]
     }
   ],
@@ -20,7 +37,10 @@
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "description": "Här hölls ljusfesten 1958.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -29,26 +49,74 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Sjukhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här uppvaktade lucian patienterna med sång och kaffe.",
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Ljusfest i kyrkan med lucian Arla Granvik",
       "date": {
         "year": 1958,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 1958"
       },
+      "description": "I stället för luciatåg hölls en ljusfest i Nykarleby kyrka, där lucian Arla Granvik och 16 tärnor stod vid altaret och omkring 22 000 mark samlades in till mindre bemedlade.",
       "people": [
-        "Arla Granvik"
+        "Arla Granvik",
+        "Sandvik",
+        "Forsgård"
       ],
       "places": [
-        "Nykarleby kyrka"
+        "Nykarleby kyrka",
+        "Sjukhuset"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sjukhuset"
+      ],
+      "year": 1958
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 1958
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 1958
+    }
+  ],
   "contentHash": "f0ad0eaa2b32b7332ec5ea75de5ab7288fd79148c628c78f6fe471bf412bc16f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:59:17.054Z"
 }

@@ -1,34 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/770417br.htm",
-  "title": "Strejk vid ombyggnaden av brons lock och hästhållningen 1877",
-  "summary": "Korrespondens 14 april 1877: arbetarna vid ombyggnaden av brons lock strejkade den 9 april för högre dagspenning och ersattes av män från Gåsängs såg. Notisen nämner också hästhållningen, Nesslers vattenverk i forsen och Achtés konsert i seminariet.",
+  "title": "Strejk vid ombyggnaden av bron och Nesslers vattenverk, Åbo Underrättelser 1877",
+  "summary": "Måndagen den 9 april 1877 strejkade alla arbetare som byggde om Storbrons brolock: de ville ha 2 mark om dagen i stället för 1,50. Redan nästa dag var de ersatta av folk från bland annat Gåsängs såg, som nöjde sig med 1,75. I forsen söder om staden byggde Nessler ett vattenverk för sin filfabrik, och makarna Achté gav konsert i seminariet.",
   "topics": [
     "strejk",
-    "bron",
-    "hästhållning",
-    "filfabrik"
+    "broar",
+    "arbetare",
+    "vattenkraft",
+    "musik",
+    "skjutsväsen"
   ],
   "people": [
     {
-      "name": "J. W. Nessler",
+      "name": "Nessler",
       "alternateNames": [],
       "roles": [
         "filfabrikör"
-      ]
+      ],
+      "description": "Byggde ett vattenverk i forsen söder om staden för att driva sin filfabrik."
     },
     {
       "name": "Julius Sund",
       "alternateNames": [],
       "roles": [
-        "viktualiehandlare"
-      ]
+        "viktualiehandlande"
+      ],
+      "description": "Övertog hästhållningen i Nykarleby från den 1 juni 1877 tillsammans med en annan person."
     },
     {
       "name": "Achté",
       "alternateNames": [],
       "roles": [
         "musiker"
-      ]
+      ],
+      "description": "Makarna Achté gav konsert på sin resa norrut."
     }
   ],
   "places": [
@@ -36,8 +41,9 @@
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [
-        "bron"
+        "vår bro"
       ],
+      "description": "Brolocket byggdes om våren 1877 med stöttor på den starka isen.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -53,6 +59,7 @@
       "alternateNames": [
         "Gåsäng"
       ],
+      "description": "Härifrån kom arbetare som ersatte de strejkande.",
       "uses": [
         {
           "use": "såg"
@@ -60,19 +67,34 @@
       ]
     },
     {
-      "name": "Nesslers filfabrik",
+      "name": "Nesslers vattenverk",
       "kind": "building",
       "alternateNames": [],
+      "description": "Vattenverk i forsen söder om staden för slipstenar, grynverk och grynkross.",
       "uses": [
         {
-          "use": "filfabrik"
+          "use": "vattenverk"
         }
       ]
     },
     {
-      "name": "Seminariets festivitetssal",
+      "name": "Seminariet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Makarna Achté gav konsert i festsalen 1877.",
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -82,9 +104,10 @@
         "year": 1877,
         "month": 4,
         "day": 9,
-        "circa": false
+        "circa": false,
+        "text": "måndagen den 9 dennes"
       },
-      "description": "Arbetarna som byggde om locket på bron strejkade och ville ha 2 mark i dagspenning, men fick ersättare från Gåsängs såg.",
+      "description": "Arbetarna på Storbron i Nykarleby strejkade för 2 mark om dagen men ersattes redan dagen därpå av andra arbetare.",
       "people": [],
       "places": [
         "Storbron",
@@ -92,33 +115,43 @@
       ]
     },
     {
-      "title": "Konsert i seminariet",
+      "title": "Julius Sund får hästhållningen",
       "date": {
         "year": 1877,
-        "month": 4,
-        "circa": false
+        "month": 6,
+        "day": 1,
+        "circa": false,
+        "text": "från 1 instundande juni"
       },
-      "description": "Herrskapet Achté gav en konsert i seminariets festivitetssal inför en för orten stor publik.",
+      "description": "Julius Sund och en annan person övertog hästhållningen i Nykarleby för fem år mot 1 150 mark om året.",
       "people": [
-        "Achté"
+        "Julius Sund"
       ],
-      "places": [
-        "Seminariets festivitetssal"
-      ]
+      "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Femtio brobyggare lägger ner verktygen mitt i vintern och kräver 2 mark om dagen. Medan en del firar med brännvin hämtar arbetsgivaren nytt folk från Gåsängs såg, och på tisdagen får de strejkande gå hem tomhänta.",
+    "reason": "En tydlig konflikt med hopp, övermod och ett hårt bakslag på bara två dagar.",
+    "characters": [],
+    "places": [
+      "Storbron"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
-      "person": "J. W. Nessler",
-      "place": "Nesslers filfabrik",
-      "relation": "owned"
+      "person": "Nessler",
+      "place": "Nesslers vattenverk",
+      "relation": "built",
+      "startYear": 1877,
+      "endYear": 1877
     }
   ],
   "images": [],
   "contentHash": "237cae340746e7605a2247a03da6a204668f228c62d546ee616165111c9bba21",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

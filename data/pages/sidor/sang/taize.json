@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/sang/taize.htm",
-  "title": "Nykarlebybandet Taizé av Peter Siegfrids och Fredrik Eng",
-  "summary": "Taizé var ett ungdomsband från Nykarleby som bildades 1974 och spelade på tonårsdanser och konvent. Bandet repeterade i en hyrd rivningsbyggnad och upplöstes under åren 1975–76.",
+  "title": "Nykarlebybandet Taizé",
+  "summary": "Taizé bildades i början av 1974 och hyrde ett rivningshus som värmdes med kakelugnar, för 50 mark i månaden. Bandet spelade på skoldanser och tonårsdanser; till Monå kom omkring 150 ungdomar. Orkestern upplöstes 1975–76, och flera medlemmar dök senare upp i Machine.",
   "topics": [
     "musik",
     "band",
-    "1970-tal",
-    "tonårsdans"
+    "tonårsdanser",
+    "1970-talet"
   ],
   "people": [
     {
@@ -21,15 +21,16 @@
       "name": "Fredrik Eng",
       "alternateNames": [],
       "roles": [
-        "sologitarrist"
+        "gitarrist"
       ],
-      "description": "Berättar om bandet tillsammans med Peter Siegfrids."
+      "description": "Berättar om bandet."
     },
     {
       "name": "Leif Ström",
       "alternateNames": [],
       "roles": [
-        "kompgitarrist"
+        "gitarrist",
+        "sångare"
       ]
     },
     {
@@ -42,53 +43,128 @@
     },
     {
       "name": "Yvonne Dahlbo",
-      "alternateNames": [],
+      "alternateNames": [
+        "Vonna"
+      ],
       "roles": [
         "sångerska"
-      ]
+      ],
+      "description": "Sjöng också i duon Teta och Vonna."
     },
     {
       "name": "Peter Siegfrids",
       "alternateNames": [],
       "roles": [],
-      "description": "Berättar om bandet tillsammans med Fredrik Eng."
+      "description": "Berättar om bandet."
+    },
+    {
+      "name": "Margareta Smeds",
+      "alternateNames": [
+        "Teta"
+      ],
+      "roles": [
+        "sångerska"
+      ],
+      "description": "Sjöng i duon Teta och Vonna."
+    },
+    {
+      "name": "Böttler",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde folkvagnsbussen som förstärkarna kördes hem i."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Idrottsgården",
+      "kind": "building",
+      "alternateNames": [
+        "Idrotts- och ungdomsgården"
+      ],
+      "geo": {
+        "lat": 63.52068762498356,
+        "lng": 22.514781434637346,
+        "match": "name",
+        "gazetteerName": "idrotts- och ungdomsgården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Monå",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Taizé spelade på en tonårsdans här.",
+      "geo": {
+        "lat": 63.38986419999999,
+        "lng": 22.3625299,
+        "match": "name",
+        "gazetteerName": "monå",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Taizé spelar tonårsdans",
+      "title": "Taizé bildas",
       "date": {
-        "year": 1975,
-        "month": 1,
-        "day": 31,
-        "circa": true
+        "year": 1974,
+        "circa": false,
+        "text": "i början av 1974"
       },
-      "description": "Taizé spelade på en tonårsdans i Nykarleby en fredag i januari, enligt tidningsurklipp.",
+      "description": "Orkestern Taizé bildades i Nykarleby i början av 1974.",
       "people": [
-        "Yvonne Dahlbo",
-        "Fredrik Eng"
+        "Johan Nordling",
+        "Fredrik Eng",
+        "Leif Ström",
+        "Ola Sundqvist",
+        "Yvonne Dahlbo"
       ],
       "places": []
     },
     {
-      "title": "Taizé upplöses",
+      "title": "Tonårsdans i Nykarleby",
       "date": {
         "year": 1975,
-        "endYear": 1976,
-        "circa": false
+        "month": 1,
+        "day": 31,
+        "circa": true,
+        "text": "fredagen den 31.1. Årtalet torde vara 1975"
       },
-      "description": "Orkestern upplöstes under åren 1975–1976.",
-      "people": [
-        "Peter Siegfrids",
-        "Fredrik Eng"
-      ],
+      "description": "Taizé spelade på en tonårsdans i Nykarleby den 31 januari, troligen 1975.",
+      "people": [],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Några unga musiker ser förstärkare som glöder grönt i mörkret och blir sålda direkt. De fyller Böttlers folkvagnsbuss på avbetalning, och först på vägen hem börjar de undra hur de ska betala.",
+    "reason": "Impulsköpet och den sena eftertanken är en komisk scen med ett starkt ljusmotiv.",
+    "characters": [
+      "Peter Siegfrids",
+      "Böttler"
+    ],
+    "places": []
+  },
+  "pageType": "story",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Idrottsgården"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Idrottsgården"
+      ]
+    }
+  ],
   "contentHash": "e65e9dbaa438402acfe4575785826e340ba588a477de9c6ca72ab0f85053d0d0",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

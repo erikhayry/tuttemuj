@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/allas/herler_26.html",
-  "title": "På besök i finländska hem. Hos bokhandlare Josef Herler i Nykarleby av Zero i Allas Krönika 1926",
-  "summary": "Reportage i Allas Krönika 1926 om bokhandlare Josef Herlers hem vid älven i Nykarleby. Herler hade tidigare varit skådespelare vid Svenska Inhemska Teatern i Åbo, och texten skildrar staden, älven och bokhandeln.",
+  "title": "På besök i finländska hem: Hos bokhandlare Josef Herler i Nykarleby",
+  "summary": "Bokhandlaren Josef Herler lämnade skådespelarlivet i Åbo för sitt barndomshem vid älven, där skalden Mikael Lybeck föddes 1864. En reporter från Allas Krönika fick 1926 se spinetten, schmelzmålningarna och katten Schimmi, och magasinet som en gång var danshus på Brunnsholmarna.",
   "topics": [
     "bokhandel",
-    "Nykarleby 1926",
-    "tidningsreportage"
+    "konsthantverk",
+    "hem",
+    "teater",
+    "brunnsholmarna"
   ],
   "people": [
     {
@@ -13,21 +15,60 @@
       "alternateNames": [],
       "roles": [
         "bokhandlare",
-        "skådespelare"
-      ]
+        "skådespelare",
+        "schmelzmålare"
+      ],
+      "description": "Bodde på Nygård med sin mor, sin syster och sin katt."
+    },
+    {
+      "name": "Mikael Lybeck",
+      "alternateNames": [],
+      "birthYear": 1864,
+      "roles": [
+        "skald"
+      ],
+      "description": "Född på Nygård i mars 1864."
+    },
+    {
+      "name": "Zero",
+      "alternateNames": [
+        "Ester Standertskjöld"
+      ],
+      "roles": [
+        "journalist"
+      ],
+      "description": "Signaturen bakom reportaget, troligen Ester Standertskjöld."
     },
     {
       "name": "Aleko Lilius",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Köpte stadens järnväg och sålde den vidare till ryssarna."
     }
   ],
   "places": [
     {
+      "name": "Nygård",
+      "kind": "building",
+      "alternateNames": [
+        "Herlerska gården",
+        "Herlers"
+      ],
+      "description": "Vit tvåvåningsgård vid älven, omkring 200 år gammal 1926. Ägdes av familjen Lybeck och sedan av familjen Herler.",
+      "geo": {
+        "lat": 63.5182477084895,
+        "lng": 22.52465889479854,
+        "match": "name",
+        "gazetteerName": "nygårds hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Herlers bokhandel",
       "kind": "building",
       "alternateNames": [],
-      "description": "Boklådan låg i stadens centrum utan älvutsikt.",
+      "description": "Sålde även teddybjörnar, puder och tvål. Låg i stadens centrum.",
       "uses": [
         {
           "use": "bokhandel"
@@ -43,15 +84,32 @@
       }
     },
     {
-      "name": "Rådhustorget",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Här drack man brunn under 1700-talet och början av 1800-talet, och här fanns restaurang och brunnshus.",
+      "uses": [
+        {
+          "use": "hälsobrunn"
+        },
+        {
+          "use": "restaurang"
+        }
+      ],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
     },
     {
       "name": "Sockenstuguberget",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Berget är numera delvis bortsprängt.",
+      "description": "Backen mellan Rådhustorget och Nygård, senare delvis bortsprängd.",
       "geo": {
         "lat": 63.521384222901204,
         "lng": 22.52662328781764,
@@ -62,32 +120,106 @@
       }
     },
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
+      "name": "Rådhustorget",
+      "kind": "landmark",
+      "alternateNames": []
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Mikael Lybeck föds",
+      "date": {
+        "year": 1864,
+        "month": 3,
+        "circa": false,
+        "text": "i mars år 1864"
+      },
+      "description": "Skalden Mikael Lybeck föddes på gården Nygård vid älven i Nykarleby.",
+      "people": [
+        "Mikael Lybeck"
+      ],
+      "places": [
+        "Nygård"
+      ]
+    },
+    {
+      "title": "Reportage hos Josef Herler",
+      "date": {
+        "year": 1926,
+        "month": 3,
+        "day": 31,
+        "circa": false,
+        "text": "31 mars 1926"
+      },
+      "description": "Allas Krönika publicerade ett hemma hos-reportage från Josef Herlers Nygård i Nykarleby.",
+      "people": [
+        "Josef Herler",
+        "Zero"
+      ],
+      "places": [
+        "Nygård"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En skådespelare i Åbo minns plötsligt hur vackra träden är mittemot barndomshemmet. Han ger teatern på båten, öppnar bokhandel i lilla Nykarleby och fyller huset vid älven med spinett, siden och en svart katt.",
+    "reason": "En varm och egensinnig huvudperson i en miljö full av detaljer.",
+    "characters": [
+      "Josef Herler"
+    ],
+    "places": [
+      "Nygård"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
       "person": "Josef Herler",
+      "place": "Nygård",
+      "relation": "lived"
+    },
+    {
+      "person": "Josef Herler",
       "place": "Herlers bokhandel",
       "relation": "ran"
+    },
+    {
+      "person": "Mikael Lybeck",
+      "place": "Nygård",
+      "relation": "born",
+      "startYear": 1864,
+      "endYear": 1864
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nygård"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nygård"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Nygård"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Nygård"
+      ]
+    }
+  ],
   "contentHash": "bcbe8924e5d301a15e7e524bb5384ddb34c26ca66874d1874e54b65bef9fd585",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:50:36.786Z"
 }

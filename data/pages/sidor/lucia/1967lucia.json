@@ -1,19 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1967lucia.htm",
-  "title": "Nykarlebys Lucia 1967: Gurli Knuts med tärnorna Klara Mårtens och Yvonne Dahlbo",
-  "summary": "Nykarlebys Lucia 1967 var Gurli Knuts med tärnorna Klara Mårtens och Yvonne Dahlbo. Tidningstext om luciatåget från övningsskolan och julspelet Stjärngossarna av J. L. Birck. Rådmännen förkunnade julfriden.",
+  "title": "Nykarlebys Lucia 1967: Gurli Knuts",
+  "summary": "Gurli Knuts från Karby satt högst i släden som Nykarlebys lucia 1967. Tåget gick från övningsskolan via De gamlas hem och sjukhuset, och vid granen på torget väntade fyrverkeri och ringdans. Senare på kvällen hälsade lucian på hos rotaryklubben. Tärnan Yvonne Dahlbo blev senare sångerska i Taizé.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "stjärngossar",
+    "julfrid",
+    "fyrverkeri",
+    "1960-talet"
   ],
   "people": [
     {
       "name": "Gurli Knuts",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gurli Sjöberg"
+      ],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "lucia",
+        "lärarstuderande"
+      ],
+      "description": "Nykarlebys lucia 1967, från Karby."
     },
     {
       "name": "Klara Mårtens",
@@ -26,7 +33,66 @@
       "name": "Yvonne Dahlbo",
       "alternateNames": [],
       "roles": [
-        "tärna"
+        "tärna",
+        "sångerska"
+      ]
+    },
+    {
+      "name": "Georg Tarvos",
+      "alternateNames": [
+        "G Tarvos"
+      ],
+      "roles": [
+        "rådman"
+      ]
+    },
+    {
+      "name": "Väinö Kivinen",
+      "alternateNames": [
+        "V Kivinen"
+      ],
+      "roles": [
+        "rådman"
+      ]
+    },
+    {
+      "name": "Yngve Svarvar",
+      "alternateNames": [
+        "Svarfvar"
+      ],
+      "roles": [
+        "lärarstuderande",
+        "körledare"
+      ]
+    },
+    {
+      "name": "Emil Viklund",
+      "alternateNames": [],
+      "roles": [
+        "kusk"
+      ]
+    },
+    {
+      "name": "John Fors",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Carl-Johan Palm",
+      "alternateNames": [],
+      "roles": [
+        "rektor för arbetarinstitutet"
+      ]
+    },
+    {
+      "name": "J L Birck",
+      "alternateNames": [
+        "J. L. Birck"
+      ],
+      "roles": [
+        "författare till julspelet"
       ]
     }
   ],
@@ -34,7 +100,15 @@
     {
       "name": "Övningsskolan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "seminariefolkskolan"
+      ],
+      "description": "Luciatåget startade och slutade här.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -43,26 +117,102 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "De gamlas hem",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "ålderdomshem"
+        }
+      ],
+      "geo": {
+        "lat": 63.5250366,
+        "lng": 22.5294727,
+        "match": "name",
+        "gazetteerName": "de gamlas hem",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sjukhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Här brann fyrverkeriet och dansades det kring granen.",
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Karby",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Lucians hemby."
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Gurli Knuts",
       "date": {
         "year": 1967,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 1967"
       },
+      "description": "Lucian Gurli Knuts åkte släde genom Nykarleby, varefter det blev program i övningsskolan och fyrverkeri och dans kring granen på torget.",
       "people": [
-        "Gurli Knuts"
+        "Gurli Knuts",
+        "Klara Mårtens",
+        "Yvonne Dahlbo",
+        "Georg Tarvos",
+        "Väinö Kivinen",
+        "Emil Viklund"
       ],
       "places": [
-        "Övningsskolan"
+        "Övningsskolan",
+        "De gamlas hem",
+        "Sjukhuset",
+        "Torget"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1967
+    }
+  ],
   "contentHash": "96f09232c2b2982f92a5656af92436c0f21abe6336a1a556bc0af058d87c1889",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:59:17.054Z"
 }

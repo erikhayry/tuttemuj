@@ -1,18 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/1956lucia.htm",
   "title": "Nykarlebys Lucia 1956: Ritva Hanhila",
-  "summary": "Nykarlebys Lucia 1956 var Ritva Hanhila. Tidningstext om luciavalet på Karleborg, där fyra kandidater representerade staden, Socklot, Kovjoki och Forsby, och om festen på torget. Lucian kom från Forsby.",
+  "summary": "Ritva Hanhila från Forsby vann luciavalet på Karleborg 1956 före kandidater från staden, Socklot och Kovjoki. Ruskvädret gav med sig till kvällen, och stora folkmassor mötte luciatåget på torget. På fotot lussar Ritva på sjukhuset tillsammans med sjuksköterskan Airi Mikkonen.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "välgörenhet",
+    "1950-talet"
   ],
   "people": [
     {
       "name": "Ritva Hanhila",
+      "alternateNames": [
+        "Ritva Ljung"
+      ],
+      "roles": [
+        "lucia"
+      ],
+      "description": "Från Forsby, Nykarlebys lucia 1956."
+    },
+    {
+      "name": "Airi Mikkonen",
       "alternateNames": [],
       "roles": [
-        "Nykarlebys Lucia"
+        "sjuksköterska"
       ]
     }
   ],
@@ -21,6 +32,12 @@
       "name": "Karleborg",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här hölls både luciavalet och luciabalen.",
+      "uses": [
+        {
+          "use": "festlokal"
+        }
+      ],
       "geo": {
         "lat": 63.52419927115089,
         "lng": 22.536381564668112,
@@ -31,11 +48,10 @@
       }
     },
     {
-      "name": "Nykarleby torg",
+      "name": "Torget",
       "kind": "landmark",
-      "alternateNames": [
-        "torget"
-      ],
+      "alternateNames": [],
+      "description": "Här hyllades lucian av en stor folkmassa.",
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -44,26 +60,80 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Sjukhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här lussade Ritva Hanhila.",
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.52275674593732,
+        "lng": 22.53856439306395,
+        "match": "name",
+        "gazetteerName": "sjukhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Forsby",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Lucians hemby.",
+      "geo": {
+        "lat": 63.49979843502178,
+        "lng": 22.54475819706958,
+        "match": "name",
+        "gazetteerName": "forsby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Ritva Hanhila",
       "date": {
         "year": 1956,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 1956"
       },
+      "description": "Ritva Hanhila från Forsby valdes till lucia på Karleborg och hyllades på torget i Nykarleby, med sång av manskören och stjärngossespel.",
       "people": [
         "Ritva Hanhila"
       ],
       "places": [
-        "Karleborg"
+        "Karleborg",
+        "Torget"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Airi Mikkonen",
+      "place": "Sjukhuset",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Sjukhuset"
+      ],
+      "year": 1956
+    }
+  ],
   "contentHash": "5135926b32fb88bda1ac4a9717d97f0c915a1b548c25a623a0a0ea9a1479c1d6",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:52:35.917Z"
 }

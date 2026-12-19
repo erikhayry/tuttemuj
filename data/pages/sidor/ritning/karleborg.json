@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/ritning/karleborg.html",
-  "title": "Ritning till uthusbyggnad på Nykarleby Arbetarförenings egen tomt i Nykarleby",
-  "summary": "Ritningen till ett uthus på Nykarleby Arbetarförenings egen tomt godkändes av magistraten 16 januari 1911. Ritningen är gjord av en amatör, enligt sidan.",
+  "title": "Ritning till uthus på Nykarleby Arbetarförenings tomt (Karleborg)",
+  "summary": "Nykarleby Arbetarförening fick 1911 magistratens godkännande för ett uthus på sin tomt nr 74, vid dagens Karleborgsgatan 17. Ritningen är på finska och ser ut att vara gjord av en kunnig amatör.",
   "topics": [
-    "bygghistoria",
-    "arbetarförening",
-    "ritningar"
+    "ritningar",
+    "arbetarrörelsen",
+    "uthus"
   ],
   "people": [
     {
@@ -17,18 +17,27 @@
   ],
   "places": [
     {
-      "name": "Nykarleby Arbetarförenings tomt",
+      "name": "Karleborg",
       "kind": "building",
       "alternateNames": [],
-      "description": "Tomt med huvudbyggnaden Karleborg."
+      "address": "Karleborgsgatan 17",
+      "description": "På Nykarleby Arbetarförenings tomt nr 74.",
+      "geo": {
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
+        "match": "name",
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Karleborgsgatan",
       "kind": "street",
       "alternateNames": [
-        "Östra Långgatan"
+        "Östra Långgatan",
+        "Itäinen Pitkäkatu"
       ],
-      "address": "Karleborgsgatan 17",
       "geo": {
         "lat": 63.5232479,
         "lng": 22.5356973,
@@ -41,7 +50,9 @@
     {
       "name": "Nybroboulevarden",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Uudensillan Poulevarden"
+      ],
       "geo": {
         "lat": 63.524336941770116,
         "lng": 22.53613626981032,
@@ -54,25 +65,36 @@
   ],
   "events": [
     {
-      "title": "Uthusritningen godkänns",
+      "title": "Uthuset godkänns",
       "date": {
         "year": 1911,
         "month": 1,
         "day": 16,
-        "circa": false
+        "circa": false,
+        "text": "den 16 Januari 1911"
       },
-      "description": "Magistraten i Nykarleby godkände ritningen till uthusbyggnaden på Arbetarföreningens tomt.",
+      "description": "Magistraten godkände den 16 januari 1911 ritningen till ett uthus på Nykarleby Arbetarförenings tomt, Karleborg.",
       "people": [
         "Oscar Calamnius"
       ],
       "places": [
-        "Nykarleby Arbetarförenings tomt"
+        "Karleborg"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "map",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Karleborg"
+      ]
+    }
+  ],
   "contentHash": "8750205c79507132bdeb08363fc001bd48ccf3fe173071471585071d5098e4b8",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

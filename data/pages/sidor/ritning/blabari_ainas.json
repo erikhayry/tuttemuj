@@ -1,18 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/ritning/blabari_ainas.html",
-  "title": "Ritning å en boningsstuga, port och plank å tomten N:o 91",
-  "summary": "Ritningen till en boningsstuga, port och plank på tomten nummer 91 i Nykarleby, ritad av C. Carlberg för Lovisa Söderlund, godkändes av magistraten 9 juni 1879. Ritningen visar också grannkvarteren och de gamla gatunamnen.",
+  "title": "Ritning till boningsstuga, port och plank på tomten nr 91",
+  "summary": "Lovisa Söderlund fick 1879 godkänt för en timrad stuga med ett rum och bakugn på tomt 91, vid dagens Karleborgsgatan 34. C. Carlbergs ritning visar också uthus, port och plank. Senare ägdes stugan av Blåbäri-Aina.",
   "topics": [
-    "bygghistoria",
-    "gatunamn",
-    "ritningar"
+    "ritningar",
+    "stugor",
+    "byggnadslov",
+    "1870-talet"
   ],
   "people": [
     {
       "name": "Lovisa Söderlund",
       "alternateNames": [],
       "roles": [],
-      "description": "Ägde tomten N:o 91."
+      "description": "Tomtens ägare 1879."
     },
     {
       "name": "C. Carlberg",
@@ -24,16 +25,58 @@
       "name": "Theodor Wilander",
       "alternateNames": [],
       "roles": [],
-      "description": "Undertecknade godkännandet på magistratens vägnar."
+      "description": "Bestyrkte magistratens godkännande."
+    },
+    {
+      "name": "Albert Dyhr",
+      "alternateNames": [
+        "F. A. Dyhr"
+      ],
+      "roles": [
+        "byggnadsrådman",
+        "brandstodsagent"
+      ]
+    },
+    {
+      "name": "Blåbäri-Aina",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde senare stugan."
     }
   ],
   "places": [
     {
+      "name": "Blåbäri-Ainas stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "tomten N:o 91",
+      "description": "Timrad stuga vid nuvarande Karleborgsgatan 34.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
+    },
+    {
+      "name": "Karleborgsgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Östra Långgatan"
+      ],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Gustav Adolfsgatan",
       "kind": "street",
       "alternateNames": [
-        "Skolgatan",
-        "Skol gatan"
+        "Skolgatan"
       ],
       "geo": {
         "lat": 63.5234563,
@@ -60,21 +103,6 @@
       }
     },
     {
-      "name": "Karleborgsgatan",
-      "kind": "street",
-      "alternateNames": [
-        "Östra Långgatan"
-      ],
-      "geo": {
-        "lat": 63.5232479,
-        "lng": 22.5356973,
-        "match": "name",
-        "gazetteerName": "karleborgsgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Källbackgatan",
       "kind": "street",
       "alternateNames": [],
@@ -90,24 +118,57 @@
   ],
   "events": [
     {
-      "title": "Ritningen godkänns av magistraten",
+      "title": "Ritningen godkänns",
       "date": {
         "year": 1879,
         "month": 6,
         "day": 9,
-        "circa": false
+        "circa": false,
+        "text": "den 9 juni 1879"
       },
-      "description": "Magistraten i Nykarleby godkände ritningen till boningsstugan på tomten N:o 91.",
+      "description": "Magistraten i Nykarleby godkände den 9 juni 1879 ritningen till Lovisa Söderlunds stuga på tomt 91.",
       "people": [
-        "Theodor Wilander",
-        "Lovisa Söderlund"
+        "Lovisa Söderlund",
+        "Theodor Wilander"
       ],
-      "places": []
+      "places": [
+        "Blåbäri-Ainas stuga"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "map",
+  "relations": [
+    {
+      "person": "Lovisa Söderlund",
+      "place": "Blåbäri-Ainas stuga",
+      "relation": "owned",
+      "startYear": 1879
+    },
+    {
+      "person": "Blåbäri-Aina",
+      "place": "Blåbäri-Ainas stuga",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Blåbäri-Ainas stuga"
+      ],
+      "year": 1879
+    },
+    {
+      "image": 2,
+      "places": [
+        "Blåbäri-Ainas stuga"
+      ],
+      "year": 1879
+    }
+  ],
   "contentHash": "fcf74c51fe64b7ac1da7d18be5115ec4ce04caa0b62f133ca2f585a3d3f714f6",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

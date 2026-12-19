@@ -1,27 +1,25 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/astrome/indohant/04indhan.htm",
-  "title": "Industri och hantverk i Nkbynejden på 1800-talet, del 4",
-  "summary": "Del 4 följer industrin 1888–90: smeden Gustaf Blomquist i Vörå, glasbruket i Munsala och i Nykarleby landskommun Axel Oldenburgs benkvarn och Johan Engs garveri. Åström redovisar råvaror, arbetare och försäljningsvärden.",
+  "title": "Industri och hantverk i Nykarlebynejden på 1800-talet, del 4",
+  "summary": "Garvaren Johan Eng var ensam om att bereda läder i Nykarleby landskommun 1888–1890, medan Anders Silén och Nils Trött slogs om hudarna i Munsala. Erik Åström visar i siffror hur mycket ved, sand och soda som gick åt när Sandnäs glasbruk gjorde fönsterglas.",
   "topics": [
     "industri",
     "hantverk",
-    "garveri",
-    "benmjöl"
+    "1800-talet",
+    "garverier",
+    "glasbruk",
+    "benmjöl",
+    "smeder"
   ],
   "people": [
     {
       "name": "Erik Åström",
       "alternateNames": [],
       "roles": [
+        "häradsskrivare",
         "författare"
-      ]
-    },
-    {
-      "name": "Axel Oldenburg",
-      "alternateNames": [],
-      "roles": [
-        "fabrikör"
-      ]
+      ],
+      "description": "Skrev artikelserien i Österbottniska Posten 1962."
     },
     {
       "name": "Johan Eng",
@@ -29,31 +27,106 @@
         "John Eng"
       ],
       "roles": [
+        "fabrikör",
         "garvare"
+      ],
+      "description": "Enda garvaren i Nykarleby landskommun 1888–1890."
+    },
+    {
+      "name": "Axel Oldenburg",
+      "alternateNames": [],
+      "roles": [
+        "fabrikör"
+      ],
+      "description": "Höll benkvarnen i gång 1888–1890."
+    },
+    {
+      "name": "Johan Brundén",
+      "alternateNames": [],
+      "roles": [
+        "glasbruksägare"
       ]
+    },
+    {
+      "name": "Anders Silén",
+      "alternateNames": [],
+      "roles": [
+        "garvare"
+      ],
+      "description": "Garvare i Munsala."
+    },
+    {
+      "name": "Nils Trött",
+      "alternateNames": [],
+      "roles": [
+        "garvare"
+      ],
+      "description": "Garvare i Munsala, konkurrent till Silén."
+    },
+    {
+      "name": "Gustaf Blomquist",
+      "alternateNames": [],
+      "roles": [
+        "smed",
+        "gelbgjutare"
+      ],
+      "description": "Gjorde 800–1100 liar om året i Vörå."
     }
   ],
   "places": [
     {
-      "name": "Oldenburgs benkvarn",
+      "name": "Nygårds garveri",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby benmjölsfabrik"
+        "Nygårds lädergarveri",
+        "Nygårds Läderfabrik"
       ],
+      "description": "Johan Engs lädergarveri.",
       "uses": [
         {
-          "use": "benkvarn",
-          "startYear": 1888,
-          "endYear": 1890
+          "use": "garveri"
         }
       ]
     },
     {
-      "name": "Engs garveri",
+      "name": "Nykarleby benmjölsfabrik",
       "kind": "building",
       "alternateNames": [
-        "Nygårds lädergarveri"
+        "Oldenburgs benkvarn"
       ],
+      "description": "Malde 14 000 lispund ben 1888.",
+      "uses": [
+        {
+          "use": "benmjölsfabrik"
+        }
+      ]
+    },
+    {
+      "name": "Sandnäs glasbruk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hade 13 arbetare 1889 och gjorde 656 lådor fönsterglas 1890.",
+      "uses": [
+        {
+          "use": "glasbruk"
+        }
+      ]
+    },
+    {
+      "name": "Trötts garveri",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "garveri"
+        }
+      ]
+    },
+    {
+      "name": "Siléns garveri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Garveri i Munsala.",
       "uses": [
         {
           "use": "garveri"
@@ -61,24 +134,55 @@
       ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Sandnäs glasbruk i full drift",
+      "date": {
+        "year": 1889,
+        "circa": false,
+        "text": "År 1889"
+      },
+      "description": "Tolv män och en kvinna gjorde 597 lådor fönsterglas vid Sandnäs glasbruk i Munsala.",
+      "people": [
+        "Johan Brundén"
+      ],
+      "places": [
+        "Sandnäs glasbruk"
+      ]
+    }
+  ],
   "comicCandidate": null,
   "pageType": "article",
   "relations": [
     {
+      "person": "Johan Eng",
+      "place": "Nygårds garveri",
+      "relation": "ran"
+    },
+    {
       "person": "Axel Oldenburg",
-      "place": "Oldenburgs benkvarn",
+      "place": "Nykarleby benmjölsfabrik",
+      "relation": "ran"
+    },
+    {
+      "person": "Johan Brundén",
+      "place": "Sandnäs glasbruk",
       "relation": "owned"
     },
     {
-      "person": "Johan Eng",
-      "place": "Engs garveri",
+      "person": "Anders Silén",
+      "place": "Siléns garveri",
+      "relation": "ran"
+    },
+    {
+      "person": "Nils Trött",
+      "place": "Trötts garveri",
       "relation": "ran"
     }
   ],
   "images": [],
   "contentHash": "d7dc83a1db4188e100c16c218803de7898714eff8bcb15f1a3b10adee66e39c3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:23:15.053Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:50:36.786Z"
 }

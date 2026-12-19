@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/2022lucia.html",
-  "title": "Nykarlebys Lucia 2022",
-  "summary": "Maja Semskar blev Nykarlebys lucia 2022 och kröntes på torget med tärnorna Nathalie Nyman och Kaisa Lillvik. Luciafesten hölls i församlingshemmet, eftersom Sankta Birgitta kyrka var stängd för renovering.",
+  "title": "Nykarlebys Lucia 2022: Maja Semskar",
+  "summary": "Maja Semskar kröntes till lucia på ett välfyllt torg 2022, och Martin Norrgård utlyste julfreden för första gången som stadsdirektör. Sankta Birgitta kyrka renoverades, så festen hölls i Församlingshemmet, där bara 250 personer fick plats.",
   "topics": [
     "lucia",
-    "julfirande",
-    "tradition"
+    "traditioner",
+    "julfred",
+    "lions",
+    "2020-talet"
   ],
   "people": [
     {
@@ -13,7 +15,8 @@
       "alternateNames": [],
       "roles": [
         "lucia"
-      ]
+      ],
+      "description": "Nykarlebys lucia 2022."
     },
     {
       "name": "Nathalie Nyman",
@@ -48,19 +51,33 @@
       "alternateNames": [],
       "roles": [
         "stadsdirektör"
-      ],
-      "description": "Utlyste julfreden vid luciafesten."
+      ]
     },
     {
       "name": "Ralf Häggblom",
       "alternateNames": [],
+      "roles": [
+        "konferencier"
+      ]
+    },
+    {
+      "name": "Nina Lassander",
+      "alternateNames": [],
       "roles": [],
-      "description": "Kvällens konferencier vid luciafesten."
+      "description": "Medverkade på luciafesten."
+    },
+    {
+      "name": "Britt Sund",
+      "alternateNames": [],
+      "roles": [
+        "journalist",
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Nykarleby torg",
+      "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
       "description": "Här kröntes lucian.",
@@ -74,24 +91,15 @@
       }
     },
     {
-      "name": "Sankta Birgitta kyrka",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Stängd för renovering 2022.",
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "församlingshemmet",
+      "name": "Församlingshemmet",
       "kind": "building",
       "alternateNames": [],
       "description": "Här hölls luciafesten 2022.",
+      "uses": [
+        {
+          "use": "festlokal"
+        }
+      ],
       "geo": {
         "lat": 63.520578859366424,
         "lng": 22.53289007604204,
@@ -100,45 +108,85 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Sankta Birgitta kyrkan",
+      "kind": "building",
+      "alternateNames": [
+        "Sankta Birgitta kyrka"
+      ],
+      "description": "Kyrkan var stängd för renovering 2022.",
+      "geo": {
+        "lat": 63.522607735052134,
+        "lng": 22.526510424138955,
+        "match": "name",
+        "gazetteerName": "sankta birgitta kyrkan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Lucia 2022 kröns på torget",
+      "title": "Luciafirande med Maja Semskar",
       "date": {
         "year": 2022,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "december 2022"
       },
-      "description": "Maja Semskar kröntes till lucia på torget i Nykarleby med tärnorna Nathalie Nyman och Kaisa Lillvik.",
+      "description": "Maja Semskar kröntes till lucia på torget i Nykarleby, och festen hölls i Församlingshemmet eftersom Sankta Birgitta kyrka var under renovering.",
       "people": [
         "Maja Semskar",
         "Nathalie Nyman",
-        "Kaisa Lillvik"
-      ],
-      "places": [
-        "Nykarleby torg"
-      ]
-    },
-    {
-      "title": "Luciafesten i församlingshemmet",
-      "date": {
-        "year": 2022,
-        "circa": false
-      },
-      "description": "Luciafesten hölls i församlingshemmet, eftersom Sankta Birgitta kyrka var stängd för renovering.",
-      "people": [
+        "Kaisa Lillvik",
         "Martin Norrgård",
         "Ralf Häggblom"
       ],
       "places": [
-        "församlingshemmet",
-        "Sankta Birgitta kyrka"
+        "Torget",
+        "Församlingshemmet"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 2022
+    },
+    {
+      "image": 2,
+      "places": [
+        "Torget"
+      ],
+      "year": 2022
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 2022
+    },
+    {
+      "image": 4,
+      "places": [
+        "Torget"
+      ],
+      "year": 2022
+    },
+    {
+      "image": 5,
+      "places": [
+        "Torget"
+      ],
+      "year": 2022
+    }
+  ],
   "contentHash": "96eeb082c02f0fb77a41f454a94d808361a49c2490d283485df3c6152b799414",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

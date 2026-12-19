@@ -1,29 +1,126 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/nyckelri.htm",
-  "title": "Nyckelringar med vyer",
-  "summary": "Två nyckelringar, den ena med vy från vattentornet i början av 1970-talet och den andra med en detalj av stora bron och Holmströms gård. Sidan efterlyser fler varianter.",
+  "title": "Nyckelringar",
+  "summary": "På en nyckelring från Udd syns några hem fotograferade från vattentornet i början av 1970-talet. Där finns huset som Alfred och Aina Sund byggde, Blomströms hus och folkskolläraren Thure Granqvists hem. En annan nyckelring visar Storbron och Holmströms gård.",
   "topics": [
     "souvenirer",
-    "vattentornet",
-    "storbron"
+    "vykort",
+    "bostadshus",
+    "1970-talet"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Alfred Sund",
+      "alternateNames": [],
+      "roles": [
+        "chaufför"
+      ]
+    },
+    {
+      "name": "Aina Sund",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Verner Blomström",
+      "alternateNames": [],
+      "roles": [
+        "chaufför"
+      ]
+    },
+    {
+      "name": "Sandra Blomström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Thure Granqvist",
+      "alternateNames": [
+        "Ture Granqvist"
+      ],
+      "roles": [
+        "kommunalråd",
+        "folkskollärare"
+      ]
+    },
+    {
+      "name": "Meri Granqvist",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Gea Granqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Dotter till Thure och Meri."
+    },
+    {
+      "name": "Maj-Ingrid",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Dotterdotter till Thure och Meri Granqvist."
+    },
+    {
+      "name": "Folke Holmström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Visar en av nyckelringarna."
+    }
+  ],
   "places": [
     {
-      "name": "nykarleby vattentorn",
+      "name": "Alfred och Aina Sunds hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vitt hus som syns från vattentornet mot nordnordväst.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
+    },
+    {
+      "name": "Verner och Sandra Blomströms hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Skymtar bakom Sunds hus."
+    },
+    {
+      "name": "Thure och Meri Granqvists hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Vitt hus som syns från vattentornet mot nordnordväst.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ]
+    },
+    {
+      "name": "Vattentornet",
       "kind": "landmark",
       "alternateNames": [],
       "geo": {
-        "lat": 63.52427410771508,
-        "lng": 22.537208828429847,
+        "lat": 63.524336,
+        "lng": 22.5377093,
         "match": "name",
-        "gazetteerName": "nykarleby vattentorn",
+        "gazetteerName": "vattentornet",
         "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
-      "name": "storbron",
+      "name": "Udd ram & husgeråd",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
+    },
+    {
+      "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [
         "stora bron"
@@ -38,7 +135,7 @@
       }
     },
     {
-      "name": "holmströms gård",
+      "name": "Holmströms gård",
       "kind": "building",
       "alternateNames": [],
       "geo": {
@@ -53,8 +150,52 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Alfred Sund",
+      "place": "Alfred och Aina Sunds hus",
+      "relation": "built"
+    },
+    {
+      "person": "Aina Sund",
+      "place": "Alfred och Aina Sunds hus",
+      "relation": "built"
+    },
+    {
+      "person": "Alfred Sund",
+      "place": "Alfred och Aina Sunds hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Aina Sund",
+      "place": "Alfred och Aina Sunds hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Thure Granqvist",
+      "place": "Thure och Meri Granqvists hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Meri Granqvist",
+      "place": "Thure och Meri Granqvists hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Gea Granqvist",
+      "place": "Thure och Meri Granqvists hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Maj-Ingrid",
+      "place": "Thure och Meri Granqvists hus",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "debca78a74ae7c3cc91601130c0db9fbc22ba7e8a1a47896a5c8f8ed9a9d9c53",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

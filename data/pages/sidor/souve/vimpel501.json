@@ -1,17 +1,37 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/vimpel501.htm",
-  "title": "Vimpel från 1950-talet",
-  "summary": "En vimpel, troligen från 1950-talet, med kyrkan, Kuddnäs och Brostugan. Motiven är desamma som på vykorten.",
+  "title": "Vimpel, 1950-talet?",
+  "summary": "Vimpel, troligen från 1950-talet, med samma motiv som på vykorten: kyrkan, Kuddnäs och Brostugan. Den var en gåva från Ingrid Ringvall.",
   "topics": [
     "souvenirer",
-    "vimpel",
-    "kuddnäs"
+    "vimplar",
+    "1950-talet"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Ingrid Ringvall",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gav bort vimpeln."
+    }
+  ],
   "places": [
     {
-      "name": "kuddnäs",
-      "kind": "district",
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -21,12 +41,37 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Brostugan",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522469,
+        "lng": 22.5233788,
+        "match": "name",
+        "gazetteerName": "brostugan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkan",
+        "Kuddnäs",
+        "Brostugan"
+      ]
+    }
+  ],
   "contentHash": "a5cc9663ae5022db19cc9b33d6f782e4ed95497b061168d8e09e256442ef6a12",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

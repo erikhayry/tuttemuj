@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/souve/ekosked1881.html",
   "title": "Minne av skonerten Eko från 1881",
-  "summary": "Skonerten Eko byggdes 1881 på Långörns skeppsvarv i Nykarleby av skeppsbyggmästaren Johan Björnvik, som fick en sked vid sjösättningen. Skeden är märkt Eko 1881.",
+  "summary": "Byggmästaren Johan Björnvik fick en graverad sked när skonerten Eko sjösattes 1881. Den byggdes på Långörns skeppsvarv och var knappt 26 meter lång. Björnvik föddes i Larsmo 1816, växte upp i Socklot från tonåren och flyttade senare till Markby.",
   "topics": [
-    "skeppsbyggnad",
+    "skeppsbygge",
     "sjöfart",
-    "souvenirer"
+    "silver",
+    "1880-talet"
   ],
   "people": [
     {
@@ -13,17 +14,63 @@
       "alternateNames": [],
       "birthYear": 1816,
       "roles": [
+        "jordbrukare",
         "skeppsbyggmästare"
       ],
-      "description": "Skeppsbyggmästare för bland annat Kotka 1852, Ahti 1857 och Eko 1881."
+      "description": "Byggmästare för skeppen Kotka, Ahti och Eko."
+    },
+    {
+      "name": "Anna Sanna Eriksdotter Nybonde",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Johan Björnviks hustru."
+    },
+    {
+      "name": "Ann-Marie Blomqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ättling som visar skeden."
     }
   ],
   "places": [
     {
       "name": "Långörns skeppsvarv",
-      "kind": "other",
+      "kind": "landmark",
+      "alternateNames": [
+        "Långörns varv"
+      ],
+      "description": "Här byggdes skonerten Eko.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        }
+      ]
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
       "alternateNames": [],
-      "description": "Här byggdes skonerten Eko."
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Markby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4605731,
+        "lng": 22.8216389,
+        "match": "name",
+        "gazetteerName": "markby",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
@@ -31,20 +78,58 @@
       "title": "Skonerten Eko sjösätts",
       "date": {
         "year": 1881,
-        "circa": false
+        "circa": false,
+        "text": "1881"
       },
-      "description": "Skonerten Eko, 25,83 meter lång, byggdes på Långörns skeppsvarv i Nykarleby och fick en sked av Johan Björnvik vid sjösättningen.",
+      "description": "Skonerten Eko byggdes på Långörns skeppsvarv i Nykarleby 1881 med Johan Björnvik som byggmästare, och han fick en sked vid sjösättningen.",
       "people": [
         "Johan Björnvik"
       ],
       "places": [
         "Långörns skeppsvarv"
       ]
+    },
+    {
+      "title": "Familjen flyttar till Markby",
+      "date": {
+        "year": 1865,
+        "circa": true,
+        "text": "Omkring 1865"
+      },
+      "description": "Johan Björnvik flyttade omkring 1865 med sin familj från Socklot till Markby.",
+      "people": [
+        "Johan Björnvik"
+      ],
+      "places": [
+        "Socklot",
+        "Markby"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Johan Björnvik",
+      "place": "Socklot",
+      "relation": "lived"
+    },
+    {
+      "person": "Johan Björnvik",
+      "place": "Markby",
+      "relation": "lived"
+    },
+    {
+      "person": "Johan Björnvik",
+      "place": "Långörns skeppsvarv",
+      "relation": "worked",
+      "startYear": 1881,
+      "endYear": 1881
+    }
+  ],
+  "images": [],
   "contentHash": "56891448ffd5e4e65eab22d407b64acd34bbb5db326a0d95744d62fd2bcfd6c1",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:20:30.578Z"
 }

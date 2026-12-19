@@ -1,19 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/lucia/2019lucia.html",
-  "title": "Nykarlebys Lucia 2019",
-  "summary": "Nykarlebys Lucia 2019 var Elin Wik med tärnorna Alma Hedman och Theresa Nyman. Bilder och en utförlig tidningsartikel om luciafirandet. Lucian var Elin Wik.",
+  "title": "Nykarlebys Lucia 2019: Elin Wik",
+  "summary": "Elin Wik var Nykarlebys lucia 2019, med Alma Hedman och Theresa Nyman som tärnor. Ett foto visar vägen till torget, ett annat hörnlokalen i Grönhuset, som stått tom sedan Nykarleby elaffär flyttade ut hösten 2016.",
   "topics": [
-    "Lucia",
-    "jul",
-    "tradition"
+    "lucia",
+    "traditioner",
+    "affärer",
+    "2010-talet"
   ],
   "people": [
     {
       "name": "Elin Wik",
       "alternateNames": [],
       "roles": [
-        "Nykarlebys Lucia"
-      ]
+        "lucia"
+      ],
+      "description": "Nykarlebys lucia 2019."
     },
     {
       "name": "Alma Hedman",
@@ -30,23 +32,92 @@
       ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Grönhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hörnlokalen stod tom från hösten 2016 men hade nyss fått ny användare 2019.",
+      "uses": [
+        {
+          "use": "elaffär",
+          "endYear": 2016
+        }
+      ],
+      "geo": {
+        "lat": 63.52289328655638,
+        "lng": 22.531447179848815,
+        "match": "name",
+        "gazetteerName": "gröna huset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Nykarlebys Lucia kröns",
+      "title": "Luciafirande med Elin Wik",
       "date": {
         "year": 2019,
-        "circa": false
+        "circa": false,
+        "text": "2019"
       },
+      "description": "Elin Wik var Nykarlebys lucia 2019, med Alma Hedman och Theresa Nyman som tärnor.",
       "people": [
-        "Elin Wik"
+        "Elin Wik",
+        "Alma Hedman",
+        "Theresa Nyman"
       ],
-      "places": []
+      "places": [
+        "Torget"
+      ]
+    },
+    {
+      "title": "Nykarleby elaffär lämnar Grönhuset",
+      "date": {
+        "year": 2016,
+        "circa": false,
+        "text": "hösten 2016"
+      },
+      "description": "Nykarleby elaffär flyttade ut ur hörnlokalen i Grönhuset hösten 2016.",
+      "people": [],
+      "places": [
+        "Grönhuset"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 2019
+    },
+    {
+      "image": 2,
+      "places": [
+        "Grönhuset"
+      ],
+      "year": 2019
+    }
+  ],
   "contentHash": "2344a17d6521a2a8e8e5d62f927ffd15bddf6558f3db81cc5144b615dd561005",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:47.244Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

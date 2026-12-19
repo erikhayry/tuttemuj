@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/appelgrk/svosthis/skulpmal.htm",
-  "title": "Om den skulpterade och målade inredningen i svenska Österbottens kyrkor av Kari Appelgren",
-  "summary": "Kari Appelgren beskriver den skulpterade och målade inredningen i Svenska Österbottens kyrkor, ur Svenska Österbottens historia del V. Texten går igenom altaruppsatser, predikstolar och belysning i ett drygt trettiotal kyrkor, bland dem Nykarleby.",
+  "title": "Om den skulpterade och målade inredningen i svenska Österbottens kyrkor",
+  "summary": "Titta upp i Nykarleby kyrka: molnen och änglarna i taket målades av svensken Daniel Hjulström, som lämnade arbetet ofärdigt 1752. Den unge Johan Alm tog över 1757 och målade även predikstolen, som Abraham Eliasson hade snidat. Kari Appelgren berättar om bilderna och deras symboler.",
   "topics": [
     "kyrkokonst",
-    "kyrkoinredning",
-    "Österbotten"
+    "takmålningar",
+    "predikstolar",
+    "1700-talet",
+    "hantverk"
   ],
   "people": [
     {
@@ -13,44 +15,220 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev artikeln i Svenska Österbottens historia del V."
+    },
+    {
+      "name": "Daniel Hjulström",
+      "alternateNames": [],
+      "roles": [
+        "kyrkomålare"
+      ],
+      "description": "Från Sverige. Målade taket och läktarskranket i Nykarleby kyrka."
+    },
+    {
+      "name": "Johan Alm",
+      "alternateNames": [],
+      "birthYear": 1728,
+      "deathYear": 1810,
+      "roles": [
+        "målare"
+      ],
+      "description": "Slutförde Hjulströms arbete och målade predikstolen. Flyttade till Vasa 1761."
+    },
+    {
+      "name": "Abraham Eliasson",
+      "alternateNames": [
+        "Abraham Runström",
+        "Abraham Eliasson Runström"
+      ],
+      "roles": [
+        "snickare",
+        "bildsnidare"
+      ],
+      "description": "Snidade predikstolen och altartavlans inramning."
+    },
+    {
+      "name": "Emanuel Alm",
+      "alternateNames": [],
+      "birthYear": 1767,
+      "deathYear": 1809,
+      "roles": [
+        "målare"
+      ],
+      "description": "Johan Alms son, tog över hans verkstad i Vasa."
+    },
+    {
+      "name": "Fredrik I",
+      "alternateNames": [],
+      "roles": [
+        "kung"
+      ],
+      "description": "Hans monogram finns i kyrktaket."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby",
-      "kind": "village",
+      "name": "Nykarleby kyrka",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Träkyrka uppförd 1708–1710 med tunnvälvt, målat tak.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
+      ],
       "geo": {
-        "lat": 63.5217598,
-        "lng": 22.5303558,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "nykarleby",
-        "gazetteerKind": "village",
-        "source": "manual"
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Munsala kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här finns medeltida träskulpturer, bland dem Johannes döparen."
+    },
+    {
+      "name": "Jeppo kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Jeppo"
+      ],
+      "description": "Här finns en medeltida skulptur av Sankt Olof.",
+      "geo": {
+        "lat": 63.4079847,
+        "lng": 22.6471336,
+        "match": "name",
+        "gazetteerName": "jeppo",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Närpes kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hjulström målade orgelläktaren 1748–1749."
     }
   ],
   "events": [
     {
-      "title": "Nykarleby får stadsrättigheter",
+      "title": "Nykarleby kyrka byggs",
       "date": {
-        "year": 1620,
-        "circa": false
+        "year": 1708,
+        "endYear": 1710,
+        "circa": false,
+        "text": "1708—1710"
       },
-      "description": "Nykarleby grundades som stad 1620, samma år som Gamla Karleby, och fick en växande församling.",
+      "description": "Nykarleby kyrka uppfördes.",
       "people": [],
       "places": [
-        "Nykarleby"
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Daniel Hjulström målar kyrktaket",
+      "date": {
+        "year": 1749,
+        "endYear": 1752,
+        "circa": false,
+        "text": "1749—52"
+      },
+      "description": "Målaren Daniel Hjulström från Sverige arbetade med målningarna i Nykarleby kyrka men lämnade dem oavslutade.",
+      "people": [
+        "Daniel Hjulström"
+      ],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Predikstolen blir snidad",
+      "date": {
+        "year": 1753,
+        "circa": false,
+        "text": "År 1753"
+      },
+      "description": "Snickaren Abraham Eliasson fick slutbetalning för predikstolen i Nykarleby kyrka.",
+      "people": [
+        "Abraham Eliasson"
+      ],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Johan Alm får målaruppdraget",
+      "date": {
+        "year": 1757,
+        "month": 3,
+        "day": 20,
+        "circa": false,
+        "text": "20 mars 1757"
+      },
+      "description": "Kyrkorådet antog Johan Alm för att förgylla altartavlan och förgylla och måla predikstolen i Nykarleby kyrka.",
+      "people": [
+        "Johan Alm"
+      ],
+      "places": [
+        "Nykarleby kyrka"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
-  "images": [],
+  "relations": [
+    {
+      "person": "Daniel Hjulström",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1749,
+      "endYear": 1752
+    },
+    {
+      "person": "Johan Alm",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1757,
+      "endYear": 1759
+    },
+    {
+      "person": "Abraham Eliasson",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1751,
+      "endYear": 1753
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 2005
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "1bd82415e975cd02edfa141b6b64a33828ef4e912e5d9d7c2048a6bfff1cfd43",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T07:05:47.880Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:50:36.786Z"
 }

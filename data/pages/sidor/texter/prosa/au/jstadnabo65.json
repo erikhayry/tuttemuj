@@ -1,32 +1,61 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/au/jstadnabo65.html",
-  "title": "Notiser från Jakobstad 1865 med Nykarlebykopplingar",
-  "summary": "Jakobstadskorrespondens från 28 april 1865 om stadens brunn och rådhus och om sjömannen Johan Drakabacka från Nykarleby socken, som rymde för tjugo år sedan och nu återvänt från Sibirien under falskt namn. Sidan finns med för sina kopplingar till Nykarleby.",
+  "title": "Brunnen, sjömannen Drakabacka och Isotalon Antti, Åbo Underrättelser 1865",
+  "summary": "Sjömannen Johan Drakabacka från Nykarleby socken rymde från ett skepp och dök upp tjugo år senare som fånge från Sibirien. Våren 1865 stod han inför rätten i Nykarleby och nekade till allt, fast hans förra hustru kände igen honom. Brevet berättar också om den ökände Isotalon Antti i Härmä, som bjöd en rädd resenär på natthärbärge och morgonkaffe.",
   "topics": [
-    "Jakobstad",
-    "rymling",
-    "Sibirien",
-    "brunn"
+    "brott",
+    "sjömän",
+    "fångar",
+    "isotalon antti",
+    "jakobstad"
   ],
   "people": [
     {
       "name": "Johan Drakabacka",
-      "alternateNames": [],
+      "alternateNames": [
+        "Rask"
+      ],
       "roles": [
         "matros"
       ],
-      "description": "Hemma från Nykarleby socken; rymde för tjugo år sedan och greps i Tomsk."
+      "description": "Från Nykarleby socken. Rymde från skeppet Ocean och greps senare i Tomsk."
+    },
+    {
+      "name": "Isotalon Antti",
+      "alternateNames": [
+        "Isotalo"
+      ],
+      "roles": [],
+      "description": "Ökänd man i Härmä som trots sitt rykte var en gästfri värd."
+    },
+    {
+      "name": "Carl-Axel Setterberg",
+      "alternateNames": [],
+      "roles": [
+        "stadsarkitekt",
+        "länsarkitekt"
+      ],
+      "description": "Ritade 1856 en överbyggnad till brunnen på torget i Jakobstad."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Rådhustorget i Jakobstad",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Brunnen på torget skulle 1865 få pump och en överbyggnad som liknade en kinesisk pagod."
+    }
+  ],
   "events": [
     {
-      "title": "Rymd sjöman hämtas från Sibirien",
+      "title": "Drakabacka inför rätten i Nykarleby",
       "date": {
         "year": 1865,
-        "circa": false
+        "month": 4,
+        "circa": true,
+        "text": "för någon veka sedan (brev den 28 april 1865)"
       },
-      "description": "Matrosen Johan Drakabacka, som lämnade Jakobstad för tjugo år sedan, förhördes i Nykarleby och sändes till Jakobstad efter tre år i fängelse i Tomsk.",
+      "description": "Den förrymda matrosen Johan Drakabacka ställdes inför rådhusrätten i Nykarleby efter år i Sibirien men nekade till att vara den han var.",
       "people": [
         "Johan Drakabacka"
       ],
@@ -34,9 +63,9 @@
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "En matros från Nykarleby rymmer i en utländsk hamn och är glömd i tjugo år. Så dyker han upp, gripen i Sibirien, och påstår envist att han heter Rask och inte kan svenska, medan hans förra fru intygar vem han är.",
-    "reason": "Mysterium med en envis huvudperson och ett osannolikt äventyr.",
+    "potential": "high",
+    "pitch": "En nästan bortglömd sjöman skickas hem som fånge från Sibirien. Han säger att han heter Rask, låtsas bara kunna finska och ryska och påstår sig ha fått fyrtio par spö, men ryggen saknar ärr och hans förra hustru, nu omgift, känner igen honom. Vad är det han döljer?",
+    "reason": "Ett mysterium om identitet med stark konflikt och en öppen fråga i slutet.",
     "characters": [
       "Johan Drakabacka"
     ],
@@ -47,11 +76,14 @@
   "images": [
     {
       "image": 1,
-      "places": []
+      "places": [
+        "Rådhustorget i Jakobstad"
+      ],
+      "year": 1856
     }
   ],
   "contentHash": "e267669d4b22f576f0bb0d60948b7300dc671c7c63439071099818ebae60c5ac",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-25T10:26:38.239Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T12:12:44.114Z"
 }

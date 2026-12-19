@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/SV-01.HTM",
-  "title": "Stadsmodellen från sydväst",
-  "summary": "Huset vid Topeliusesplanaden och Sollefteågatan byggdes av handlanden G. M. Hedström på 1860-talet. År 1917 köpte Nykarleby Handelslag gården, och huset revs 1967.",
+  "title": "Stadsmodellen från sydväst: Hedströms hus vid Topeliusesplanaden",
+  "summary": "Handlande G. M. Hedström byggde på 1860-talet huset i hörnet av Topeliusesplanaden och Sollefteågatan. Där drevs hotell 1898–1907, och 1917 köptes det av Nykarleby Handelslag. Huset revs 1967 och ersattes av Andelsringens affärshus. Intill låg Granbergs bageri och kafé.",
   "topics": [
+    "stadsmodellen",
     "handel",
-    "stadsmodell",
-    "stadshistoria"
+    "hotell",
+    "rivna hus",
+    "bagerier"
   ],
   "people": [
     {
@@ -14,10 +16,47 @@
       "roles": [
         "handlande"
       ],
-      "description": "Byggde huset vid esplanaden."
+      "description": "Lät bygga huset vid esplanaden på 1860-talet."
+    },
+    {
+      "name": "Joel Nilsson",
+      "alternateNames": [],
+      "roles": [
+        "modellbyggare"
+      ]
     }
   ],
   "places": [
+    {
+      "name": "Hedströms hus vid Topeliusesplanaden",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Korsningen Topeliusesplanaden-Sollefteågatan",
+      "description": "Byggt på 1860-talet, köpt av Nykarleby Handelslag 1917, moderniserat 1959 och rivet 1967.",
+      "uses": [
+        {
+          "use": "hotell",
+          "startYear": 1898,
+          "endYear": 1907
+        },
+        {
+          "use": "affär",
+          "endYear": 1967
+        }
+      ]
+    },
+    {
+      "name": "Andelsringen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Enplans affärshus från 1967, utbyggt i slutet av 1980-talet.",
+      "uses": [
+        {
+          "use": "affär",
+          "startYear": 1967
+        }
+      ]
+    },
     {
       "name": "Topeliusesplanaden",
       "kind": "street",
@@ -45,57 +84,117 @@
       }
     },
     {
-      "name": "Granbergs bageri",
+      "name": "Poliskammaren",
       "kind": "building",
       "alternateNames": [],
-      "description": "Bageri och kafé i huset i mitten med det blå taket."
+      "uses": [
+        {
+          "use": "polisstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.5221649,
+        "lng": 22.5310114,
+        "match": "name",
+        "gazetteerName": "ämbetshuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Granbergs kafé",
+      "kind": "building",
+      "alternateNames": [
+        "Granbergs bageri"
+      ],
+      "description": "Huset med blått tak på modellen.",
+      "uses": [
+        {
+          "use": "bageri"
+        },
+        {
+          "use": "kafé"
+        }
+      ]
+    },
+    {
+      "name": "Blomströms gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg till höger om Granbergs."
     }
   ],
   "events": [
     {
-      "title": "Huset vid esplanaden byggs",
+      "title": "Hedström bygger vid esplanaden",
       "date": {
         "year": 1860,
         "endYear": 1869,
-        "circa": false
+        "circa": false,
+        "text": "på 1860-talet"
       },
-      "description": "Handlanden G. M. Hedström byggde gården vid korsningen Topeliusesplanaden–Sollefteågatan.",
+      "description": "Handlande G. M. Hedström byggde på 1860-talet huset i hörnet av Topeliusesplanaden och Sollefteågatan i Nykarleby.",
       "people": [
         "G. M. Hedström"
       ],
       "places": [
-        "Topeliusesplanaden",
-        "Sollefteågatan"
+        "Hedströms hus vid Topeliusesplanaden"
       ]
     },
     {
-      "title": "Nykarleby Handelslag köper gården",
+      "title": "Handelslaget köper gården",
       "date": {
         "year": 1917,
-        "circa": false
+        "circa": false,
+        "text": "År 1917"
       },
-      "description": "Nykarleby Handelslag köpte gården och moderniserade den 1959.",
+      "description": "Nykarleby Handelslag köpte 1917 Hedströms gård vid Topeliusesplanaden och moderniserade den 1959.",
       "people": [],
       "places": [
-        "Topeliusesplanaden"
+        "Hedströms hus vid Topeliusesplanaden"
       ]
     },
     {
-      "title": "Huset revs",
+      "title": "Gården rivs för Andelsringen",
       "date": {
         "year": 1967,
-        "circa": false
+        "circa": false,
+        "text": "1967"
       },
-      "description": "Affärsverksamheten i huset upphörde när det revs 1967, och Andelsringen byggde ett enplans affärshus.",
+      "description": "Den gamla affärsgården vid Topeliusesplanaden i Nykarleby revs 1967, och Andelsringen byggde ett enplans affärshus på platsen.",
       "people": [],
       "places": [
-        "Topeliusesplanaden"
+        "Hedströms hus vid Topeliusesplanaden",
+        "Andelsringen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "G. M. Hedström",
+      "place": "Hedströms hus vid Topeliusesplanaden",
+      "relation": "built",
+      "startYear": 1860,
+      "endYear": 1869
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Hedströms hus vid Topeliusesplanaden",
+        "Topeliusesplanaden",
+        "Sollefteågatan",
+        "Poliskammaren",
+        "Granbergs kafé",
+        "Blomströms gård"
+      ]
+    }
+  ],
   "contentHash": "f7cd52f33ef0bf9c832127f47fef2471f50ebe07e5c6f60a0c86d214db7e5834",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

@@ -1,28 +1,41 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/stjarn/anderssson_k3.html",
-  "title": "Nykarlebystjärnan, faktablad",
-  "summary": "Ett faktablad om Nykarlebystjärnan, som har sin bakgrund i sjöfarten och ursprungligen hade färgerna rött, gult och grönt. Stjärnorna tas traditionellt ned den 14 januari, Topelius födelsedag.",
+  "title": "Nykarlebystjärnkonstruktör Kalle Anderssons faktablad",
+  "summary": "När Zacharias Topelius kom hem till julen 1829 hängde sexuddiga stjärnor med levande ljus vid borgarhusens portar i Nykarleby. Seden kopplas till sjömännens lanternor. År 1936 fick en stjärna i kyrktornet plockas ned, sedan en isbrytare tagit den för Hällgrunds fyr.",
   "topics": [
     "nykarlebystjärnan",
+    "jul",
     "sjöfart",
-    "topelius"
+    "topelius",
+    "traditioner"
   ],
   "people": [
+    {
+      "name": "Karl Andersson",
+      "alternateNames": [
+        "Kalle Andersson"
+      ],
+      "roles": [
+        "stjärntillverkare"
+      ],
+      "description": "Författare till faktabladet."
+    },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
       "roles": [
-        "skald",
-        "författare"
+        "författare",
+        "skald"
       ],
-      "description": "Nykarlebys mest kände skald och författare, enligt sidan."
+      "description": "Kallade Nykarleby för sitt Betlehem."
     }
   ],
   "places": [
     {
-      "name": "topeliusesplanaden",
+      "name": "Topeliusesplanaden",
       "kind": "street",
       "alternateNames": [],
+      "description": "Stadens huvudgata, där tre julstjärnor hänger vid jul.",
       "geo": {
         "lat": 63.523653,
         "lng": 22.531456,
@@ -33,9 +46,47 @@
       }
     },
     {
-      "name": "kyrktornet",
+      "name": "Kyrkan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "En stjärna sattes upp i tornet 1936.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Hällgrunds fyr",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fyr"
+        }
+      ]
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gjorde det möjligt att elektrifiera stjärnorna från slutet av 1920-talet.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
@@ -46,29 +97,55 @@
         "circa": false,
         "text": "julen 1829"
       },
-      "description": "När Topelius kom hem till julen hängde borgarhusen sexuddiga stjärnor vid portarna.",
+      "description": "När Zacharias Topelius kom hem till Nykarleby julen 1829 pryddes portarna med granris och vid borgarhusen hängdes sexuddiga stjärnor med två ljus i.",
       "people": [
         "Zacharias Topelius"
       ],
       "places": []
     },
     {
-      "title": "Stjärna i kyrktornet tas ned",
+      "title": "Stjärnorna får elektriskt ljus",
+      "date": {
+        "year": 1929,
+        "circa": true,
+        "text": "från slutet av 1920-talet"
+      },
+      "description": "Kraftverket i Nykarleby gjorde att julstjärnorna kunde få elektriskt ljus från slutet av 1920-talet.",
+      "people": [],
+      "places": [
+        "Kraftverket"
+      ]
+    },
+    {
+      "title": "Stjärnan i kyrktornet vilseleder en isbrytare",
       "date": {
         "year": 1936,
         "circa": false,
         "text": "1936"
       },
-      "description": "En stjärna sattes upp i kyrktornet men måste tas ned, eftersom en isbrytare tog miste på den och Hällgrunds fyr.",
+      "description": "En julstjärna sattes 1936 upp i Nykarleby kyrktorn men fick tas ned då en isbrytare förväxlade den med Hällgrunds fyr och var nära att komma ur kurs.",
       "people": [],
       "places": [
-        "kyrktornet"
+        "Kyrkan",
+        "Hällgrunds fyr"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Julen 1936 lyser en stjärna från kyrktornet i Nykarleby. Ute i mörkret ser besättningen på en isbrytare ljuset, tror att det är Hällgrunds fyr och är på väg att komma ur kurs. Stjärnan måste ned.",
+    "reason": "En vacker gest får en farlig och lite komisk följd, med starka bilder av ljus, is och mörker.",
+    "characters": [],
+    "places": [
+      "Kyrkan",
+      "Hällgrunds fyr"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "959eb09c7827ffdb5f133b9e3098603db08554ca070f5f24e8913e88240b4a4a",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T18:16:21.933Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:27:33.522Z"
 }

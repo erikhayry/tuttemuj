@@ -1,32 +1,73 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/innemode.htm",
-  "title": "Modell över Nykarleby från 1910-talet",
-  "summary": "Stadsmodellen i skala 1:700 visar Nykarleby som den såg ut 1913 och stod färdig 1914, byggd av Joel Nilsson. Sedan 2015 står den i entrévåningen i Ämbetshuset.",
+  "title": "Stadsmodellen: Nykarleby i miniatyr från 1910-talet",
+  "summary": "Joel Nilssons modell visar Nykarleby som staden såg ut 1913, i den udda skalan 1:700. Den stod länge i Normalskolan och flyttades den 14 december 2015 till entrévåningen i Ämbetshuset. Hilding Haglund renoverade den, och då blev några tak blå. Staden betalade 200 mark för modellen.",
   "topics": [
-    "stadsmodell",
-    "stadshistoria",
-    "modell"
+    "stadsmodellen",
+    "modeller",
+    "stadsbild",
+    "1910-talet"
   ],
   "people": [
     {
       "name": "Joel Nilsson",
       "alternateNames": [],
-      "roles": [],
-      "description": "Byggde modellen av Nykarleby."
+      "roles": [
+        "modellbyggare"
+      ],
+      "description": "Byggde modellen över Nykarleby."
     },
     {
       "name": "Hilding Haglund",
       "alternateNames": [],
       "roles": [],
-      "description": "Renoverade modellen, gissningsvis i början av 1980-talet."
+      "description": "Renoverade modellen."
+    },
+    {
+      "name": "Henrik Henriksson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gjorde locket till modellen."
+    },
+    {
+      "name": "E. Sundell",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Levererade glas till lådan och fernissade bordet."
+    },
+    {
+      "name": "Birck",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Uppgav att modellen byggdes 1916, vilket sidan avvisar."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tog fram uppgifterna ur stadens räkenskaper."
+    },
+    {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Modellen stod här först, i trapphuset och senare i hallen.",
+      "alternateNames": [
+        "Normen"
+      ],
+      "description": "Här stod modellen, på 1970-talet i trapphuset på övre våningen och senare i hallen.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -40,7 +81,7 @@
       "name": "Ämbetshuset",
       "kind": "building",
       "alternateNames": [],
-      "description": "Modellen står i entrévåningen sedan 2015.",
+      "description": "Här står modellen på entrévåningen sedan den 14 december 2015.",
       "geo": {
         "lat": 63.5221649,
         "lng": 22.5310114,
@@ -53,35 +94,56 @@
   ],
   "events": [
     {
-      "title": "Stadsmodellen blir klar",
+      "title": "Stadsmodellen blir färdig",
       "date": {
         "year": 1914,
-        "circa": false
+        "circa": false,
+        "text": "1914"
       },
-      "description": "Joel Nilsson färdigställde modellen av Nykarleby som den såg ut 1913.",
+      "description": "Joel Nilssons modell av Nykarleby, som visar staden 1913, stod färdig 1914.",
       "people": [
         "Joel Nilsson"
       ],
       "places": []
     },
     {
-      "title": "Modellen flyttar till Ämbetshuset",
+      "title": "Staden betalar för modellen",
+      "date": {
+        "year": 1916,
+        "circa": false,
+        "text": "1916"
+      },
+      "description": "Nykarleby stads räkenskaper för 1916 tar upp 200 mark till Joel Nilsson för stadsmodellen och 20 mark till Henrik Henriksson för locket.",
+      "people": [
+        "Joel Nilsson",
+        "Henrik Henriksson",
+        "E. Sundell"
+      ],
+      "places": []
+    },
+    {
+      "title": "Modellen flyttas till Ämbetshuset",
       "date": {
         "year": 2015,
         "month": 12,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 december 2015"
       },
-      "description": "Stadsmodellen flyttades till entrévåningen i Ämbetshuset.",
+      "description": "Modellen av Nykarleby flyttades från Normalskolan till entrévåningen i Ämbetshuset.",
       "people": [],
       "places": [
+        "Normalskolan",
         "Ämbetshuset"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "97130e2131b67e6e239ed8cb38756c068f6e4336da44bfa709d9ee69a6d8cd94",
-  "extractionVersion": 1,
-  "model": "claude-haiku-5-5",
-  "extractedAt": "2026-11-23T17:53:28.821Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T11:06:55.960Z"
 }

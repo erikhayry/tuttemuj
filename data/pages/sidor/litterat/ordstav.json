@@ -1,21 +1,59 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/litterat/ordstav.htm",
   "title": "Ordstäv och talesätt",
-  "summary": "Samling av ordstäv och talesätt från Nykarleby, bland annat uttrycket \"skriv opp på Gyllenberg\" och dialektala talesätt. Besökarna uppmanas komplettera.",
+  "summary": "Varför sa man ”skriv opp på Gyllenberg” i Nykarleby? Uttrycket kommer från handlaren Alfred Gyllenberg, som hade minutaffär i sin gård på nuvarande Bankgatan 6. Sidan samlar ordstäv och talesätt på dialekt, både från besökare och ur Rolf Wichmanns uppteckningar, tryckta 1918.",
   "topics": [
+    "dialekt",
     "ordstäv",
-    "dialekt"
+    "talesätt",
+    "folkminnen"
   ],
   "people": [
     {
       "name": "Alfred Gyllenberg",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handlare"
+      ],
+      "description": "Hade minutaffär i sin gård och sedan nästan alla bisysslor som fanns i staden."
+    },
+    {
+      "name": "Herman Eriksson",
+      "alternateNames": [],
+      "birthYear": 1871,
+      "deathYear": 1938,
+      "roles": [
+        "bonde"
+      ],
+      "description": "Född i Oravais, bonde på Juthbacka hemman 1915–1938."
+    },
+    {
+      "name": "Rolf Wichmann",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Upptecknade ordstäv från Nykarleby som trycktes 1918."
+    },
+    {
+      "name": "Gertrud Wichmann",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev Där forsen sjunger, om barndomen 1893–1907; syster till Rolf Wichmann."
     },
     {
       "name": "Einar Hedström",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev Stadsbor, som förklarar uttrycket om Gyllenberg."
+    },
+    {
+      "name": "Käckos Hannes",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Har tillskrivits talesättet om järntråden."
     },
     {
       "name": "Cay Backlund",
@@ -23,12 +61,19 @@
       "roles": []
     },
     {
-      "name": "Herman Eriksson",
+      "name": "Ann-Sophie Sandström",
       "alternateNames": [],
-      "roles": [
-        "bonde"
-      ],
-      "description": "Bonde på Juthbacka hemman 1915–1938."
+      "roles": []
+    },
+    {
+      "name": "Stefan Fors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Heidi Nystrand",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Folke Sandberg",
@@ -38,10 +83,22 @@
   ],
   "places": [
     {
-      "name": "Bankgatan 6",
+      "name": "Gyllenbergs gård",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Dyhrs gård",
+        "Nordiska Föreningsbankens gård"
+      ],
       "address": "Bankgatan 6",
+      "description": "Här hade Alfred Gyllenberg sin minutaffär.",
+      "uses": [
+        {
+          "use": "minutaffär"
+        },
+        {
+          "use": "bank"
+        }
+      ],
       "geo": {
         "lat": 63.5228929,
         "lng": 22.5293227,
@@ -50,24 +107,94 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [
+        "Jutbacka",
+        "Juthbacka hemman"
+      ],
+      "description": "Hemman där Herman Eriksson var bonde, den första egentliga bonden där på cirka 300 år.",
+      "uses": [
+        {
+          "use": "jordbruk",
+          "startYear": 1915,
+          "endYear": 1938
+        }
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Herman Erikssons tid som bonde på Juthbacka",
+      "title": "Herman Eriksson bonde på Juthbacka",
       "date": {
         "year": 1915,
-        "circa": false
+        "endYear": 1938,
+        "circa": false,
+        "text": "1915–1938"
       },
+      "description": "Herman Eriksson var bonde på Juthbacka hemman 1915–1938, den första egentliga bonden där på omkring 300 år.",
       "people": [
         "Herman Eriksson"
+      ],
+      "places": [
+        "Juthbacka"
+      ]
+    },
+    {
+      "title": "Ordstäv från Nykarleby trycks",
+      "date": {
+        "year": 1918,
+        "circa": false,
+        "text": "1918"
+      },
+      "description": "Rolf Wichmanns uppteckningar av ordstäv och talesätt från Nykarleby trycktes i Hembygden 1918.",
+      "people": [
+        "Rolf Wichmann"
       ],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Alfred Gyllenberg",
+      "place": "Gyllenbergs gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Alfred Gyllenberg",
+      "place": "Gyllenbergs gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Herman Eriksson",
+      "place": "Juthbacka",
+      "relation": "owned",
+      "startYear": 1915,
+      "endYear": 1938
+    },
+    {
+      "person": "Herman Eriksson",
+      "place": "Juthbacka",
+      "relation": "died",
+      "startYear": 1938,
+      "endYear": 1938
+    }
+  ],
+  "images": [],
   "contentHash": "ac8fefb4a515411ad4910a779fd84270dbfb8adb36e93a8af0996a070be7fce0",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T14:34:27.041Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T10:52:35.917Z"
 }
