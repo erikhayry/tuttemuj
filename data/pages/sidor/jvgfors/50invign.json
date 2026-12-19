@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jvgfors/50invign.htm",
   "title": "Invigningen 1949 vid Nykarleby järnvägsstation",
-  "summary": "Ett foto från invigningen med girlang kring flaggstången och björkar på vagnen. Kampen är fortfarande Kampen och inget industriområde.",
+  "summary": "Invigning vid Nykarleby järnvägsstation 1949, med girland kring flaggstången och björkar på tågvagnen. Kampen runt om hade ännu inte blivit industriområde.",
   "topics": [
     "järnväg",
     "invigning"
@@ -10,17 +10,20 @@
     {
       "name": "Anders Fors",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotosamlare och järnvägsfantast som äger bilderna."
+      "roles": [
+        "samlare"
+      ]
     }
   ],
   "places": [
     {
       "name": "Nykarleby järnvägsstation",
       "kind": "building",
-      "alternateNames": [
-        "järnvägsstationen",
-        "stationshuset"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
       ],
       "geo": {
         "lat": 63.5264,
@@ -35,6 +38,12 @@
       "name": "Kampen",
       "kind": "district",
       "alternateNames": [],
+      "description": "Var ännu inte industriområde 1949.",
+      "uses": [
+        {
+          "use": "industriområde"
+        }
+      ],
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
@@ -47,20 +56,35 @@
   ],
   "events": [
     {
-      "title": "Invigning vid stationen",
+      "title": "Invigning vid järnvägsstationen",
       "date": {
         "year": 1949,
-        "circa": false
+        "circa": false,
+        "text": "1949"
       },
+      "description": "År 1949 hölls invigning vid Nykarleby järnvägsstation, med girland kring flaggstången och björkar på tågvagnen.",
       "people": [],
       "places": [
-        "Nykarleby järnvägsstation"
+        "Nykarleby järnvägsstation",
+        "Kampen"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby järnvägsstation",
+        "Kampen"
+      ],
+      "year": 1949
+    }
+  ],
   "contentHash": "a81fb25e33a12dc681a2186fb708d0399eafdc9d76913ad2e7cf7128a1b3f579",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

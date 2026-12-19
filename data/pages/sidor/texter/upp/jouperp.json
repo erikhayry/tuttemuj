@@ -1,67 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/jouperp.htm",
-  "title": "Utsikt över Joupers och Rajåkern ca 1952",
-  "summary": "Flygbild över Joupers och Rajåkern som troligen togs 1952, med Saarela närmast och Joupers fabrik och f.d. Kyrkoby skola på andra sidan älven.",
+  "title": "Joupers och Rajåkern ca 1952",
+  "summary": "Flygfotot, troligen från 1952, visar Saarela närmast och Joupers fabrik på andra sidan älven. Bortom fabriken syns Kyrkoby skola, senare Finska skolan, och Rajåkern.",
   "topics": [
-    "flygbilder",
-    "Rajåkern",
-    "Joupers"
+    "flygfoto",
+    "industri"
   ],
   "people": [
     {
       "name": "Saga Höglund",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": [
-        "digitaliserade"
-      ]
+      "roles": [],
+      "description": "Tillhandahöll bilden."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "daterade"
-      ]
+      "roles": [],
+      "description": "Daterade bilden."
     }
   ],
   "places": [
-    {
-      "name": "Saarela",
-      "kind": "farm",
-      "alternateNames": []
-    },
     {
       "name": "Joupers fabrik",
       "kind": "building",
       "alternateNames": [
         "Joupers"
       ],
+      "description": "Syns på andra sidan älven från Saarela.",
+      "uses": [
+        {
+          "use": "fabrik"
+        }
+      ],
       "geo": {
         "lat": 63.51762782406637,
         "lng": 22.522706368305755,
         "match": "name",
         "gazetteerName": "jouperfabriken",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kyrkoby skola",
-      "kind": "building",
-      "alternateNames": [
-        "Finska skolan"
-      ],
-      "geo": {
-        "lat": 63.51835179085641,
-        "lng": 22.527190709333077,
-        "match": "name",
-        "gazetteerName": "kyrkoby skola",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -78,12 +54,53 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Saarela",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Ligger närmast i bilden."
+    },
+    {
+      "name": "Kyrkoby skola",
+      "kind": "building",
+      "alternateNames": [
+        "Finska skolan",
+        "Kyrkoby folkskola"
+      ],
+      "description": "Syns bortom fabriken.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.51835179085641,
+        "lng": 22.527190709333077,
+        "match": "name",
+        "gazetteerName": "kyrkoby skola",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Joupers fabrik",
+        "Rajåkern",
+        "Saarela",
+        "Kyrkoby skola"
+      ]
+    }
+  ],
   "contentHash": "4913051badfe237a8d5c98fe329d50274a932500d5da713deea5c08fbd54a497",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

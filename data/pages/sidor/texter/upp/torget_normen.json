@@ -1,48 +1,56 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/torget_normen.html",
   "title": "Utsikt över torget från Normens torn 1961 och 1978",
-  "summary": "Jämförelse av foton över torget från Normens torn 1961 och 1978 med lista över vad som försvunnit eller flyttats, bland annat Pihlainens skoaffär, Rundkiosken och Sparbanken. Dessutom kommentarer av Kjell Övergaard och Elisabet Sund om torget och Grönhuset.",
+  "summary": "Från Normens torn kan du jämföra torget 1961 och 1978. Däremellan revs Pihlainens skoaffär för Grönhuset 1967, och rundkiosken flyttades när Kombi-Kiosken byggdes 1974. Kjell Övergaard minns på dialekt korvkiosken, Gurlis kiosk i esplanaden och skridskobanan på torget.",
   "topics": [
-    "torget",
-    "Normen",
-    "stadsförändring",
-    "1960-talet",
-    "1970-talet"
+    "foto",
+    "torg",
+    "handel",
+    "rivna hus",
+    "dialekt"
   ],
   "people": [
     {
       "name": "Kjell Övergaard",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "roles": [],
+      "description": "Tillhandahöll bilden från 1961 och kommenterade den på dialekt."
     },
     {
       "name": "Elisabet Sund",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "roles": [],
+      "description": "Tillhandahöll sommarbilderna från 1970-talet."
     },
     {
-      "name": "Jan Fors",
+      "name": "Stig-Göran",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hjälpte till när elaffären flyttade in i Grönhuset."
     },
     {
-      "name": "Claire Grön",
+      "name": "Bror Sandström",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Ahlström",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Låg bakom blomsterprakten vid triangeln."
     },
     {
       "name": "Lundqvist",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade korvkiosken vid torget."
+    },
+    {
+      "name": "Gurli",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade kiosken mitt i esplanaden."
+    },
+    {
+      "name": "Ahlström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sandade vägen till skridskobanan på torget."
     }
   ],
   "places": [
@@ -50,6 +58,15 @@
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Hade skridskobana på vintern och var omdanat 1978.",
+      "uses": [
+        {
+          "use": "skridskobana"
+        },
+        {
+          "use": "marknadsplats"
+        }
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -65,6 +82,7 @@
       "alternateNames": [
         "Normalskolan"
       ],
+      "description": "Bilderna är tagna från tornet.",
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -77,22 +95,27 @@
     {
       "name": "Pihlainens skoaffär",
       "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Rundkiosken",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Kombi-Kiosken",
-      "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Revs när Grönhuset byggdes 1967.",
+      "uses": [
+        {
+          "use": "skoaffär",
+          "endYear": 1967
+        }
+      ]
     },
     {
       "name": "Grönhuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gröna huset"
+      ],
+      "description": "Byggdes 1967. Elaffären flyttade hit omkring 1977–78.",
+      "uses": [
+        {
+          "use": "elaffär"
+        }
+      ],
       "geo": {
         "lat": 63.52289328655638,
         "lng": 22.531447179848815,
@@ -103,9 +126,49 @@
       }
     },
     {
+      "name": "Rundkiosken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Flyttades när Kombi-Kiosken byggdes 1974.",
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
+    },
+    {
+      "name": "Kombi-Kiosken",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggdes 1974.",
+      "uses": [
+        {
+          "use": "kiosk",
+          "startYear": 1974
+        }
+      ]
+    },
+    {
+      "name": "Gurlis kiosk",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg mitt i esplanaden 1961.",
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ]
+    },
+    {
       "name": "Herlers bokhandel",
       "kind": "building",
       "alternateNames": [],
+      "description": "Huset är rivet.",
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ],
       "geo": {
         "lat": 63.5234,
         "lng": 22.5306,
@@ -116,43 +179,61 @@
       }
     },
     {
-      "name": "Esplanaden",
-      "kind": "street",
+      "name": "Liljedahls garage",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Stod kvar 1978.",
+      "uses": [
+        {
+          "use": "garage"
+        }
+      ]
+    },
+    {
+      "name": "Ämbetshuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Grävningen var i full gång hösten 1979.",
       "geo": {
-        "lat": 63.5222646,
-        "lng": 22.5305322,
+        "lat": 63.5221649,
+        "lng": 22.5310114,
         "match": "name",
-        "gazetteerName": "esplanaden",
-        "gazetteerKind": "district",
+        "gazetteerName": "ämbetshuset",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
-      "name": "Skridskobanan",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Triangeln",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Plantering vid torget med stamrosor och tobaksblomma."
     }
   ],
   "events": [
     {
-      "title": "Pihlainens skoaffär rivs när Grönhuset byggs",
+      "title": "Grönhuset ersätter Pihlainens skoaffär",
       "date": {
         "year": 1967,
-        "circa": false
+        "circa": false,
+        "text": "1967"
       },
+      "description": "Pihlainens skoaffär vid torget i Nykarleby revs när Grönhuset byggdes 1967.",
       "people": [],
       "places": [
         "Pihlainens skoaffär",
-        "Grönhuset"
+        "Grönhuset",
+        "Torget"
       ]
     },
     {
-      "title": "Rundkiosken flyttas när Kombi-Kiosken byggs",
+      "title": "Kombi-Kiosken byggs",
       "date": {
         "year": 1974,
-        "circa": false
+        "circa": false,
+        "text": "1974"
       },
+      "description": "Rundkiosken vid torget i Nykarleby flyttades 1974 när Kombi-Kiosken byggdes.",
       "people": [],
       "places": [
         "Rundkiosken",
@@ -160,28 +241,44 @@
       ]
     },
     {
-      "title": "Fotot från Normens torn",
+      "title": "Ämbetshuset börjar byggas",
       "date": {
-        "year": 1961,
-        "circa": true,
-        "text": "troligtvis 1961"
+        "year": 1979,
+        "circa": false,
+        "text": "hösten 1979"
       },
+      "description": "Hösten 1979 pågick grävningsarbetena för ämbetshuset i Nykarleby.",
       "people": [],
-      "places": []
-    },
-    {
-      "title": "Nykarleby torg regisseras om",
-      "date": {
-        "year": 1968,
-        "circa": false
-      },
-      "people": [],
-      "places": []
+      "places": [
+        "Ämbetshuset"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Gurli",
+      "place": "Gurlis kiosk",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Triangeln"
+      ]
+    }
+  ],
   "contentHash": "8816a24edf4f5d9076af9fdf636ce88fd87cc43af10dad4a44199d2b56c5310f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

@@ -1,78 +1,122 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/filateli/fil_stre.htm",
   "title": "Ett lock till en dosa Strengbergs grovt snus",
-  "summary": "Ett snusdoslock från Strengbergs i Jakobstad, tillverkat av Nykarlebyföretaget Prevex. Kommentarerna följer släkttrådar från Strengberg till Labbartska gården i Nykarleby.",
+  "summary": "Nykarlebyföretaget Prevex gjorde de svarta dosorna till Strengbergs snus från Jakobstad, och locket dög fint som kapsylöppnare. Ett samtal om Philip Ulrik Strengberg leder vidare till kyrkans första orgel och till släkten Labbart, med villa på Långören.",
   "topics": [
+    "industri",
     "snus",
-    "Prevex",
     "släkt",
-    "industri"
+    "orgel"
   ],
   "people": [
     {
       "name": "Philip Ulrik Strengberg",
       "alternateNames": [
-        "Philip Ulric Strengberg"
+        "Philip Ulric Strengberg",
+        "Ph. U. Strengberg"
       ],
-      "roles": [
-        "tobaksfabrikant"
-      ]
+      "roles": [],
+      "description": "Född i Sievi; gift 1829 med Charlotta Thelin."
     },
     {
       "name": "Charlotta Thelin",
       "alternateNames": [],
       "roles": [],
-      "description": "Strengbergs hustru."
+      "description": "Gift med Philip Ulrik Strengberg."
     },
     {
       "name": "Anders Eliasson Thelin",
       "alternateNames": [],
       "birthYear": 1716,
       "deathYear": 1778,
-      "roles": [],
-      "description": "Byggde den första kyrkorgeln till Sankta Birgitta kyrka."
+      "roles": [
+        "orgelbyggare"
+      ],
+      "description": "Byggde Nykarleby kyrkas första orgel."
+    },
+    {
+      "name": "Elias Andrea Thelin",
+      "alternateNames": [],
+      "roles": [
+        "kaplan",
+        "prost",
+        "riksdagsman"
+      ],
+      "description": "Anders Eliasson Thelins far."
     },
     {
       "name": "Werner Labbart",
       "alternateNames": [],
       "roles": [],
-      "description": "Gift med Mimmi Heikel från Nykarleby."
+      "description": "Gift med Mimmi Heikel; hade en villa på Långören."
     },
     {
       "name": "Mimmi Heikel",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Från Nykarleby, gift med Werner Labbart."
+    },
+    {
+      "name": "Rolf Labbart",
+      "alternateNames": [
+        "Rolf Gustav Labbart"
+      ],
+      "roles": [
+        "skådespelare"
+      ]
+    },
+    {
+      "name": "Fritz Olson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade Labbarts villa en tid."
     },
     {
       "name": "Stefan Nyman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Berättar om Prevex tillverkning av snusdosor."
     },
     {
       "name": "Tapio Rautio",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skrev om Strengbergs släkt."
     }
   ],
   "places": [
     {
-      "name": "Labbartska gården",
+      "name": "Prevex",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tillverkade snusdosor åt Strengberg.",
+      "uses": [
+        {
+          "use": "fabrik"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [
-        "Labbarts gård"
+        "Sankta Birgitta kyrka"
       ],
-      "address": "korsningen Rådhusgatan–Storgatan, norr om torget",
-      "description": "Byggd av Philip Strengberg; senare ägare gav gården dess namn."
+      "description": "Fick sin första orgel av Anders Eliasson Thelin.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Rådhusgatan",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Storgatan",
-      "kind": "street",
-      "alternateNames": []
+      "name": "Labbarts villa",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Werner Labbarts villa på Långören."
     },
     {
       "name": "Långören",
@@ -86,19 +130,39 @@
         "gazetteerKind": "island",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Strengbergs fabrik",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tobaksfabrik i Jakobstad, 1762–1998.",
+      "uses": [
+        {
+          "use": "tobaksfabrik",
+          "startYear": 1762,
+          "endYear": 1998
+        }
+      ]
+    },
+    {
+      "name": "Labbartska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "I Jakobstad, i korsningen Rådhusgatan–Storgatan."
     }
   ],
   "events": [
     {
-      "title": "Strengbergs fabrik grundas i Jakobstad",
+      "title": "Strengbergs fabrik grundas",
       "date": {
         "year": 1762,
         "circa": false
       },
-      "people": [
-        "Philip Ulrik Strengberg"
-      ],
-      "places": []
+      "description": "År 1762 grundades Strengbergs tobaksfabrik i Jakobstad.",
+      "people": [],
+      "places": [
+        "Strengbergs fabrik"
+      ]
     },
     {
       "title": "Strengbergs fabrik stängs",
@@ -106,15 +170,19 @@
         "year": 1998,
         "circa": false
       },
+      "description": "År 1998 stängdes Strengbergs tobaksfabrik i Jakobstad.",
       "people": [],
-      "places": []
+      "places": [
+        "Strengbergs fabrik"
+      ]
     },
     {
-      "title": "Philip Strengberg gifter sig med Charlotta Thelin",
+      "title": "Strengberg gifter sig",
       "date": {
         "year": 1829,
         "circa": false
       },
+      "description": "År 1829 gifte sig Philip Ulrik Strengberg med Charlotta Thelin i Jakobstad.",
       "people": [
         "Philip Ulrik Strengberg",
         "Charlotta Thelin"
@@ -123,8 +191,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Philip Ulrik Strengberg",
+      "place": "Labbartska gården",
+      "relation": "built"
+    }
+  ],
+  "images": [],
   "contentHash": "83252740740f7c8ea3ca60addf22569dc9974388105516df42a2ec686aff5c84",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:32:54.023Z"
 }

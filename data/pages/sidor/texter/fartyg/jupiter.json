@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fartyg/jupiter.htm",
   "title": "Barkskeppet Jupiter av Nykarleby",
-  "summary": "Barkskeppet Jupiter byggdes 1829 på Nykarleby stads skeppsvarv och ägdes av tre råd- och handelsmän. Skeppet förliste 1851 utanför Malaga, och en målning av det finns på Nykarleby museum.",
+  "summary": "Barkskeppet Jupiter byggdes av furu på Nykarleby stads skeppsvarv 1829 och förliste utanför Malaga 1851. Det ägdes av handelsmännen Isak Lindqvist, Adolf Hammarin och Petter Lybeck. En tavla av skeppet finns på Nykarleby museum.",
   "topics": [
-    "barkskepp",
     "sjöfart",
-    "skeppsbyggeri"
+    "skeppsbygge",
+    "skeppsbrott"
   ],
   "people": [
     {
@@ -13,56 +13,40 @@
       "alternateNames": [],
       "roles": [
         "rådman",
-        "handelsman"
-      ]
+        "handlande"
+      ],
+      "description": "Delägare i barkskeppet Jupiter."
     },
     {
       "name": "Adolf Hammarin",
       "alternateNames": [],
       "roles": [
         "rådman",
-        "handelsman"
-      ]
+        "handlande"
+      ],
+      "description": "Delägare i barkskeppet Jupiter."
     },
     {
       "name": "Petter Lybeck",
       "alternateNames": [],
       "roles": [
         "rådman",
-        "handelsman"
-      ]
-    },
-    {
-      "name": "Leif Sjöholm",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+        "handlande"
+      ],
+      "description": "Delägare i barkskeppet Jupiter."
     }
   ],
   "places": [
     {
       "name": "Nykarleby stads skeppsvarv",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Nykarleby museum",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5272847,
-        "lng": 22.5333886,
-        "match": "name",
-        "gazetteerName": "tullhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Malaga",
       "kind": "other",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här byggdes barkskeppet Jupiter 1829.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        }
+      ]
     }
   ],
   "events": [
@@ -70,9 +54,15 @@
       "title": "Barkskeppet Jupiter byggs",
       "date": {
         "year": 1829,
-        "circa": false
+        "circa": false,
+        "text": "1829"
       },
-      "people": [],
+      "description": "Barkskeppet Jupiter byggdes 1829 på Nykarleby stads skeppsvarv för Isak Lindqvist, Adolf Hammarin och Petter Lybeck.",
+      "people": [
+        "Isak Lindqvist",
+        "Adolf Hammarin",
+        "Petter Lybeck"
+      ],
       "places": [
         "Nykarleby stads skeppsvarv"
       ]
@@ -81,17 +71,20 @@
       "title": "Jupiter förliser utanför Malaga",
       "date": {
         "year": 1851,
-        "circa": false
+        "circa": false,
+        "text": "1851"
       },
+      "description": "Barkskeppet Jupiter från Nykarleby förliste 1851 utanför Malaga.",
       "people": [],
-      "places": [
-        "Malaga"
-      ]
+      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "bbe86ed34be346a618793d286fb6b253eeadf953c4c18613f5bbbc9550882441",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

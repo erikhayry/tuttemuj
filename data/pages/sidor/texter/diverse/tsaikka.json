@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/tsaikka.html",
   "title": "Tsaikka 65 år 1957–2022",
-  "summary": "Om Timo Sarpanevas glas Tsaikka från 1957 och kopplingen till Nykarleby, där metallhållarna tillverkades av MT-tehdas Lindblom från 1965. Texten berättar hur dragkedjerester blev huvudprodukt, att fabriken brann 1970 och att företaget senare flyttade till gamla mejeriet.",
+  "summary": "De berömda metallhållarna till Timo Sarpanevas Tsaikka-glas tillverkades i Nykarleby, av dragkedsfabriken MT-tehdas Lindblom på Källbacken. Sarpaneva hade sett stansade metallremsor bli över på en dragkedsfabrik. Samarbetet började 1965 och överlevde fabriksbranden 1970.",
   "topics": [
-    "design",
-    "Tsaikka",
     "industri",
-    "Lindblom",
-    "glas"
+    "formgivning",
+    "glas",
+    "brand"
   ],
   "people": [
     {
@@ -22,18 +21,13 @@
     {
       "name": "Pentti Sarpaneva",
       "alternateNames": [],
-      "roles": [],
-      "description": "Timo Sarpanevas bror som använt dragkedjedelar i smycken."
+      "roles": [
+        "formgivare"
+      ],
+      "description": "Bror till Timo, använde dragkedsdelar i smycken."
     },
     {
       "name": "Ere Lindblom",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll material"
-      ]
-    },
-    {
-      "name": "Stig Haglund",
       "alternateNames": [],
       "roles": []
     },
@@ -43,14 +37,27 @@
       "roles": [
         "fotograf"
       ]
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Kareborg",
+      "name": "MT-Lindbloms fabrik",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Tidigare fabrikslokal på Källbacken."
+      "alternateNames": [
+        "MT-tehdas",
+        "Kareborg"
+      ],
+      "description": "Låg i f.d. Kareborg på Källbacken, brann 1970 och ersattes av en ny hall.",
+      "uses": [
+        {
+          "use": "metallfabrik"
+        }
+      ]
     },
     {
       "name": "Källbacken",
@@ -68,34 +75,48 @@
     {
       "name": "Gamla mejeriet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "mejeri"
+        },
+        {
+          "use": "metallfabrik"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Timo Sarpaneva designar Tsaikka-glaset",
+      "title": "Timo Sarpaneva formger Tsaikka-glaset",
       "date": {
         "year": 1957,
-        "circa": false
+        "circa": false,
+        "text": "År 1957"
       },
+      "description": "År 1957 formgav Timo Sarpaneva Tsaikka-glaset, som senare fick metallhållare från Nykarleby.",
       "people": [
         "Timo Sarpaneva"
       ],
       "places": []
     },
     {
-      "title": "Samarbetet mellan Sarpaneva och MT-tehdas Lindblom inleds",
+      "title": "Glashållarna börjar tillverkas i Nykarleby",
       "date": {
         "year": 1965,
-        "circa": false
+        "circa": false,
+        "text": "1965"
       },
+      "description": "År 1965 inleddes samarbetet mellan Timo Sarpaneva och MT-tehdas Lindblom i Nykarleby om hållare till Tsaikka-glaset.",
       "people": [
         "Timo Sarpaneva"
       ],
-      "places": []
+      "places": [
+        "MT-Lindbloms fabrik"
+      ]
     },
     {
-      "title": "MT-Lindbloms fabrik på Källbacken brinner",
+      "title": "MT-Lindbloms fabrik brinner",
       "date": {
         "year": 1970,
         "month": 4,
@@ -103,37 +124,20 @@
         "circa": false,
         "text": "den 8 april 1970"
       },
+      "description": "Den 8 april 1970 brann MT-Lindbloms fabrik på Källbacken i Nykarleby, och en ny hall byggdes på samma plats.",
       "people": [],
       "places": [
-        "Kareborg",
+        "MT-Lindbloms fabrik",
         "Källbacken"
       ]
-    },
-    {
-      "title": "Företaget köper gamla mejeriet",
-      "date": {
-        "year": 1975,
-        "circa": true,
-        "text": "i mitten på 1970-talet"
-      },
-      "people": [],
-      "places": [
-        "Gamla mejeriet"
-      ]
-    },
-    {
-      "title": "Hackman köper glasbruket",
-      "date": {
-        "year": 1991,
-        "circa": false
-      },
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "ee5794bc011c2b26bb76c7b46a709d01683b5c8a6eb6be7b497530ddbcd96f39",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

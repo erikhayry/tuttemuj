@@ -1,19 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kkort/predikst.htm",
   "title": "Predikstolen",
-  "summary": "Ett kort av predikstolen i Nykarleby kyrka, skulpterad av Abraham Eliasson och målad av Johan Alm.",
+  "summary": "Predikstolen i Nykarleby kyrka skulpterades av Abraham Eliasson och målades av Johan Alm. Eliasson fick sista betalningen för snickararbetet 1753.",
   "topics": [
-    "kartongkort",
-    "kyrkokonst",
-    "predikstolen"
+    "kyrkan",
+    "konst",
+    "kartongkort"
   ],
   "people": [
     {
       "name": "Abraham Eliasson",
       "alternateNames": [],
       "roles": [
-        "snickare",
-        "skulptör"
+        "skulptör",
+        "snickare"
       ]
     },
     {
@@ -26,16 +26,18 @@
     {
       "name": "Wald. Engblom",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": [],
+      "description": "Verksam i Nykarleby i början av 1900-talet."
     }
   ],
   "places": [
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "description": "Predikstolen skulpterades av Abraham Eliasson och målades av Johan Alm.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -48,11 +50,13 @@
   ],
   "events": [
     {
-      "title": "Abraham Eliasson får slutlikvid för snickararbetet på predikstolen",
+      "title": "Predikstolen betalas",
       "date": {
         "year": 1753,
-        "circa": false
+        "circa": false,
+        "text": "År 1753"
       },
+      "description": "År 1753 fick Abraham Eliasson slutbetalning för snickararbetet på predikstolen i Nykarleby kyrka.",
       "people": [
         "Abraham Eliasson"
       ],
@@ -62,8 +66,18 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    }
+  ],
   "contentHash": "56eb9cbc365a5705e6b9d2387253502aad0b0355a06ed0f750ec184e31853be1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

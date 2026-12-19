@@ -1,10 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/wesler.html",
-  "title": "Rättelse om Lars Wessler och Dominicus Bong av Tony Kronqvist",
-  "summary": "Släktforskaren Tony Kronqvist rättar uppgiften att Lars Wessler och Dominicus Bong kom från Högsjö efter stora ofreden. Bong kom enligt mantalslängden från Hässjö i Medelpad, medan Wesslers ursprung är oklart. Sidan listar de sidor på webbplatsen som innehåller det felaktiga Högsjö.",
+  "title": "Rättelse om Lars Wessler och Dominicus Bong",
+  "summary": "Borgaren Dominicus Bong kom till Nykarleby från Hässjö i Medelpad efter stora ofreden, inte från Högsjö som många källor säger. Släktforskaren Tony Kronqvist rättar uppgiften med stöd av mantalslängden. Var svärsonen Lars Wessler kom ifrån är fortfarande oklart, men han gick sannolikt i skola i Härnösand.",
   "topics": [
     "släktforskning",
-    "rättelse",
     "borgare",
     "stora ofreden"
   ],
@@ -12,41 +11,48 @@
     {
       "name": "Lars Wessler",
       "alternateNames": [
-        "Laurentius Wesler"
+        "Laurentius Wesler",
+        "Lars Wesler"
       ],
       "roles": [
         "borgare"
-      ]
+      ],
+      "description": "Gift med Cicilia Bong. Fick borgarrätt i Nykarleby samma datum som sin svärfar Dominicus Bong."
     },
     {
       "name": "Dominicus Bong",
       "alternateNames": [],
       "roles": [
         "borgare"
-      ]
+      ],
+      "description": "Kom från Hässjö i Medelpad till Nykarleby efter stora ofreden."
     },
     {
       "name": "Cicilia Bong",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Dotter till Dominicus Bong, gift med Lars Wessler."
     },
     {
       "name": "Augustinus Bong",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Son till Dominicus Bong."
     },
     {
-      "name": "Sara Bong",
+      "name": "Sara",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Troligen hustru till Dominicus Bong."
     },
     {
       "name": "Tony Kronqvist",
       "alternateNames": [],
       "roles": [
         "släktforskare",
-        "skribent"
-      ]
+        "redaktör"
+      ],
+      "description": "Skrev rättelsen. Styrelsemedlem i Helsingfors Släktforskare."
     }
   ],
   "places": [
@@ -54,19 +60,22 @@
       "name": "Hässjö",
       "kind": "village",
       "alternateNames": [],
-      "description": "I Medelpad."
-    },
-    {
-      "name": "Högsjö",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "Felaktig uppgift om ursprungsort."
+      "description": "Socken i Medelpad i Sverige, varifrån Dominicus Bong kom."
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Dominicus Bong",
+      "place": "Hässjö",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "f94a8c14ff9eeef43545c4e38457df98d2c2889974bd42c0e8052ff13d18771e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

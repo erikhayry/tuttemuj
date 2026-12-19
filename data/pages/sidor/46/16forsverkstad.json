@@ -1,8 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/46/16forsverkstad.html",
-  "title": "Fors verkstad",
-  "summary": "Bild av Fors verkstad, som grundades 1929 av Erik Fors.",
+  "title": "16. Fors verkstad",
+  "summary": "Fors verkstad i Nykarleby grundades 1929 av Erik Fors och är med i filmen om staden.",
   "topics": [
+    "film",
     "verkstad",
     "företag"
   ],
@@ -10,21 +11,21 @@
     {
       "name": "Erik Fors",
       "alternateNames": [],
-      "roles": [
-        "grundare"
-      ]
-    },
-    {
-      "name": "Stefan Fors",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Grundade Fors verkstad 1929."
     }
   ],
   "places": [
     {
       "name": "Fors verkstad",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "verkstad",
+          "startYear": 1929
+        }
+      ]
     }
   ],
   "events": [
@@ -32,17 +33,38 @@
       "title": "Fors verkstad grundas",
       "date": {
         "year": 1929,
-        "circa": false
+        "circa": false,
+        "text": "1929"
       },
+      "description": "Erik Fors grundade Fors verkstad i Nykarleby 1929.",
       "people": [
         "Erik Fors"
       ],
-      "places": []
+      "places": [
+        "Fors verkstad"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Erik Fors",
+      "place": "Fors verkstad",
+      "relation": "ran",
+      "startYear": 1929
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Fors verkstad"
+      ]
+    }
+  ],
   "contentHash": "02f86476041b5819e3e55e78115ad1586638e01979888f5cd4143c3b0a462d43",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

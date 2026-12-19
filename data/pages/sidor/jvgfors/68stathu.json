@@ -1,17 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jvgfors/68stathu.htm",
   "title": "Stationshuset 1968 vid Nykarleby järnvägsstation",
-  "summary": "Stationshuset 1968 med finskt namn överst på skylten. Jämförelsebild från 2014 visar att verandan rivits och huset gått från gult till rött.",
+  "summary": "Nykarlebys stationshus 1968, då gult och med veranda, och samma hus i juli 2014. På skylten stod det finska stationsnamnet överst. Sedan dess har verandan och granitperrongen försvunnit och huset blivit rött.",
   "topics": [
     "järnväg",
-    "stationshus"
+    "stationshus",
+    "då och nu"
   ],
   "people": [
     {
       "name": "Anders Fors",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotosamlare och järnvägsfantast som äger bilderna."
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
@@ -19,8 +21,13 @@
       "name": "Nykarleby järnvägsstation",
       "kind": "building",
       "alternateNames": [
-        "järnvägsstationen",
-        "stationshuset"
+        "Stationshuset"
+      ],
+      "description": "Huset var förr gult och hade veranda, numera är det rött och verandan riven.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
       ],
       "geo": {
         "lat": 63.5264,
@@ -34,30 +41,41 @@
   ],
   "events": [
     {
-      "title": "Foto av stationshuset",
+      "title": "Stationshuset fotograferas på nytt",
       "date": {
-        "year": 1968,
-        "circa": false
+        "year": 2014,
+        "month": 7,
+        "circa": false,
+        "text": "juli 2014"
       },
+      "description": "I juli 2014 fotograferades det gamla stationshuset i Nykarleby igen: verandan var riven, fönstren utbytta och huset rött.",
       "people": [],
       "places": [
         "Nykarleby järnvägsstation"
       ]
-    },
-    {
-      "title": "Jämförelsefoto",
-      "date": {
-        "year": 2014,
-        "month": 7,
-        "circa": false
-      },
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby järnvägsstation"
+      ],
+      "year": 1968
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby järnvägsstation"
+      ],
+      "year": 2014
+    }
+  ],
   "contentHash": "6b1360e40d3fdf49a9ce403b858648b4c271323cc29931518954c52fa36d8c92",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

@@ -1,43 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jvgfors/83rivna.htm",
   "title": "Rälsen riven 1983",
-  "summary": "Den sista biten av rälsen rivs 1983. Sidan beskriver vad som hänt vid platsen sedan dess, bland annat Järnvägsgatan på banvallen.",
+  "summary": "Den sista biten räls i Nykarleby togs bort i oktober 1983, och först låg bara sliprarna kvar. Vid den gamla järnvägsövergången börjar numera Järnvägsgatan, som följer banvallen, medan Bangatan minner om stadens första järnväg.",
   "topics": [
     "järnväg",
     "rivning",
-    "banvall"
+    "gator",
+    "då och nu"
   ],
   "people": [
     {
       "name": "Anders Fors",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotosamlare och järnvägsfantast som äger bilderna."
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
       "name": "Järnvägsgatan",
       "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Södra ringvägen",
-      "kind": "street",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5157136,
-        "lng": 22.540447,
-        "match": "name",
-        "gazetteerName": "södra ringvägen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "description": "Börjar vid den tidigare järnvägsövergången och går mot sydost på den gamla banvallen."
     },
     {
       "name": "Bangatan",
       "kind": "street",
       "alternateNames": [],
+      "nameOrigin": "Namnet är ett minne av den första järnvägen.",
       "geo": {
         "lat": 63.5196402,
         "lng": 22.5392551,
@@ -48,28 +39,94 @@
       }
     },
     {
+      "name": "Södra ringvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Omfartsväg som ansluter några hundra meter från den gamla järnvägsövergången.",
+      "geo": {
+        "lat": 63.5157136,
+        "lng": 22.540447,
+        "match": "name",
+        "gazetteerName": "södra ringvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Westerlunds snickeri",
       "kind": "building",
       "alternateNames": [
-        "Westwood"
+        "Westwood",
+        "Westerlunds"
+      ],
+      "uses": [
+        {
+          "use": "snickeri"
+        }
+      ]
+    },
+    {
+      "name": "Jakobstads byggnadstjänst",
+      "kind": "building",
+      "alternateNames": [
+        "Byggnadstjänst"
       ]
     }
   ],
   "events": [
     {
-      "title": "Rälsen rivs",
+      "title": "Den sista rälsen tas bort",
       "date": {
         "year": 1983,
         "month": 10,
-        "circa": false
+        "circa": false,
+        "text": "oktober 1983"
       },
+      "description": "I oktober 1983 revs den sista spårbiten vid järnvägsövergången i Nykarleby, där vanliga maskiner inte gick att använda eftersom spåret var överasfalterat.",
       "people": [],
-      "places": []
+      "places": [
+        "Järnvägsgatan"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1983
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1983
+    },
+    {
+      "image": 3,
+      "places": [
+        "Westerlunds snickeri",
+        "Jakobstads byggnadstjänst"
+      ],
+      "year": 1983
+    },
+    {
+      "image": 4,
+      "places": [
+        "Järnvägsgatan",
+        "Westerlunds snickeri",
+        "Jakobstads byggnadstjänst"
+      ]
+    },
+    {
+      "image": 5,
+      "places": [],
+      "year": 1983
+    }
+  ],
   "contentHash": "13fc82aaa2e33397b1f423dc4514c3a2efc631fc3492e7b4ed8d3a06fb041f42",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jvgfors/82magtag.htm",
-  "title": "Magasinet, lastbryggan och tåg 1982",
-  "summary": "Magasinet, lastbryggan och ett tåg vid stationen 1982, med en jämförelsebild från 2014.",
+  "title": "Magasinet, lastbryggan och tåg 1982 vid Nykarleby järnvägsstation",
+  "summary": "Ett tåg vid magasinet och lastbryggan på Nykarleby station 1982. Förr kunde man köra upp på lastbryggan även från den sida där loket står.",
   "topics": [
     "järnväg",
     "magasin"
@@ -10,17 +10,20 @@
     {
       "name": "Anders Fors",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotosamlare och järnvägsfantast som äger bilderna."
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
       "name": "Nykarleby järnvägsstation",
       "kind": "building",
-      "alternateNames": [
-        "järnvägsstationen",
-        "stationshuset"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
       ],
       "geo": {
         "lat": 63.5264,
@@ -30,12 +33,42 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Järnvägsmagasinet",
+      "kind": "building",
+      "alternateNames": [
+        "Magasinet"
+      ],
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby järnvägsstation",
+        "Järnvägsmagasinet"
+      ],
+      "year": 1982
+    },
+    {
+      "image": 2,
+      "places": [
+        "Järnvägsmagasinet"
+      ]
+    }
+  ],
   "contentHash": "588674cc3ca793c7a5b73df31341e400cbe828a810929b874aa8f92de4e3a803",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

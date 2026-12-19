@@ -1,30 +1,174 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/gastbok/2016gb.html",
   "title": "Gästbok år 2016",
-  "summary": "Gästbok med minnesanteckningar om J. W. Nessler som gav människor öknamn för att komma ihåg dem.",
+  "summary": "Kantor J. W. Nessler mindes aldrig namn, så han gav Nykarlebyborna öknamn som snart hela staden använde. Olin på cykel blev Trampolin och mannen som tjärade Storbron Tjäro-Jansson. Wilhelm Marklunds barndomsminnen berättar också om Nesslers järnspark och dubbla strumpor.",
   "topics": [
     "gästbok",
-    "minnen"
+    "öknamn",
+    "original",
+    "anekdoter"
   ],
   "people": [
     {
       "name": "J. W. Nessler",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nessler"
+      ],
       "roles": [
+        "kantor",
         "klockare"
-      ]
+      ],
+      "description": "Mångkunnig man som gav stadsborna öknamn. Först i staden med en järnspark."
     },
     {
       "name": "Wilhelm Marklund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skrev ner sina barndomsminnen av Nessler."
+    },
+    {
+      "name": "Anita Wikman",
+      "alternateNames": [
+        "Anita"
+      ],
+      "roles": [],
+      "description": "Återgav sin farbror Wilhelm Marklunds anteckningar."
+    },
+    {
+      "name": "Olin",
+      "alternateNames": [
+        "Trampolin"
+      ],
+      "roles": [],
+      "description": "Nesslers affärskompanjon som åkte omkring på cykel."
+    },
+    {
+      "name": "Blom",
+      "alternateNames": [
+        "Rödblommin"
+      ],
+      "roles": [],
+      "description": "Fick sitt öknamn av ett rött födelsemärke på kinden."
+    },
+    {
+      "name": "Byman",
+      "alternateNames": [
+        "Trasomålarn"
+      ],
+      "roles": [
+        "färgare"
+      ]
+    },
+    {
+      "name": "Tjäro-Jansson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade till uppgift att tjära Storbron."
+    },
+    {
+      "name": "Laka-Janni",
+      "alternateNames": [],
+      "roles": [
+        "fiskare"
+      ],
+      "description": "Gift med Laka-Fi."
+    },
+    {
+      "name": "Laka-Fi",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gift med Laka-Janni."
+    },
+    {
+      "name": "Bådafi",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bodde i en koja på Bådan."
+    },
+    {
+      "name": "Mattas-Ann",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gumman som frågade ut Nessler om järnsparken och strumporna."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Tjärades av Tjäro-Jansson.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bådan",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här bodde Bådafi i en koja.",
+      "geo": {
+        "lat": 63.6321026,
+        "lng": 22.37423,
+        "match": "name",
+        "gazetteerName": "bådan",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Kantor Nessler minns inga namn och döper därför om hela staden: Trampolin, Rödblommin, Trasomålarn. När Nessler susar fram på stadens första järnspark med olika strumpor på benen får gumman Mattas-Ann alltid sista frågan.",
+    "reason": "Ett äkta original med snabba repliker, synliga egenheter och ett galleri av figurer med talande öknamn.",
+    "characters": [
+      "J. W. Nessler",
+      "Mattas-Ann",
+      "Olin",
+      "Blom",
+      "Byman",
+      "Tjäro-Jansson"
+    ],
+    "places": [
+      "Storbron",
+      "Torget"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Bådafi",
+      "place": "Bådan",
+      "relation": "lived"
+    },
+    {
+      "person": "Tjäro-Jansson",
+      "place": "Storbron",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "af7163ca11ed2ac907ef32f118001fa11730b663a3207193c83cce13998e7880",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

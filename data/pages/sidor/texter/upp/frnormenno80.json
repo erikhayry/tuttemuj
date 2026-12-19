@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/frnormenno80.html",
   "title": "Från Normen mot nordost ca 1980",
-  "summary": "Foto från Normalskolan mot nordost, taget någon gång 1975–1982. Det visar Samskolan med sina uthus och taket på f.d. Föreningsbanken.",
+  "summary": "Från Normen ser man Samskolan med sitt uthus och i förgrunden taket på den tidigare Föreningsbanken. Holger Haglund tog bilden någon gång mellan 1975 och 1982.",
   "topics": [
-    "utsikt",
-    "Normen",
-    "Samskolan"
+    "foto",
+    "utsikt"
   ],
   "people": [
     {
@@ -13,23 +12,22 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ]
+      ],
+      "description": "Tog bilden."
     },
     {
       "name": "Elisabet Sund",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "roles": [],
+      "description": "Tillhandahöll bilden."
     }
   ],
   "places": [
     {
       "name": "Normen",
       "kind": "building",
-      "alternateNames": [
-        "Normalskolan"
-      ],
+      "alternateNames": [],
+      "description": "Bilden togs härifrån.",
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -43,6 +41,12 @@
       "name": "Samskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Syns mitt i bilden med sitt uthus.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52368880279052,
         "lng": 22.530872162678012,
@@ -56,6 +60,12 @@
       "name": "Föreningsbanken",
       "kind": "building",
       "alternateNames": [],
+      "description": "Taket på den tidigare banken syns i förgrunden.",
+      "uses": [
+        {
+          "use": "bank"
+        }
+      ],
       "geo": {
         "lat": 63.522965831833396,
         "lng": 22.529430187205104,
@@ -66,23 +76,21 @@
       }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Foto från Normen mot nordost",
-      "date": {
-        "year": 1980,
-        "circa": true,
-        "text": "ca 1980"
-      },
-      "people": [
-        "Holger Haglund"
-      ],
-      "places": []
+      "image": 1,
+      "places": [
+        "Samskolan",
+        "Föreningsbanken"
+      ]
     }
   ],
-  "comicCandidate": null,
   "contentHash": "4e88a4fdb379771f8077037120d5c73b61f5c61f85beafd2931936df57ae8fca",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

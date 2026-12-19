@@ -1,23 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/sjof1867_1.html",
   "title": "Dokument från Nykarleby stads sjöfartshistoria",
-  "summary": "Handlingar från 1867 om frakt av skeppet Alku och broavgift för mjölmattor, med kommentar om nödåret och Klockars gästgiveri.",
+  "summary": "I september 1867, mitt under nödåren, lossades 625 mattor mjöl vid ångfartygsbryggan för rådman C. W. Sundströms räkning. Sidan återger räkningen på broavgiften och ett hastigt brev från O. von Essen på Klockars gästgiveri om frakten med skeppet Alku.",
   "topics": [
     "sjöfart",
-    "handel",
-    "1867",
-    "nödår"
+    "nödåren",
+    "handel"
   ],
   "people": [
     {
       "name": "C. W. Sundström",
-      "alternateNames": [],
+      "alternateNames": [
+        "C: W: Sundström"
+      ],
       "roles": [
         "rådman"
       ]
     },
     {
+      "name": "O. von Essen",
+      "alternateNames": [
+        "O, v, Essen"
+      ],
+      "roles": [],
+      "description": "Skrev om befraktningen av skeppet Alku."
+    },
+    {
       "name": "Nils Malmberg",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Undertecknade räkningen på broavgiften."
+    },
+    {
+      "name": "Hedström",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Häggblom",
       "alternateNames": [],
       "roles": []
     },
@@ -29,14 +49,43 @@
   ],
   "places": [
     {
-      "name": "Klockars gästgiveri",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Ångfartygsbryggan",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [
+        "Ångbåtsbryggan"
+      ],
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ]
+    },
+    {
+      "name": "Klockars gästgiveri",
+      "kind": "building",
+      "alternateNames": [
+        "Klockars Gästg."
+      ],
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ]
+    },
+    {
+      "name": "Munkgrundet",
+      "kind": "other",
+      "alternateNames": [
+        "Mgrund"
+      ],
+      "geo": {
+        "lat": 63.4945965,
+        "lng": 22.4341026,
+        "match": "name",
+        "gazetteerName": "munkgrundet",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Andrasjön",
@@ -54,19 +103,45 @@
   ],
   "events": [
     {
-      "title": "625 mjölmattor lossas vid ångfartygsbryggan",
+      "title": "625 mattor mjöl lossas",
       "date": {
         "year": 1867,
         "month": 9,
-        "circa": false
+        "circa": false,
+        "text": "1867. Sept"
       },
-      "people": [],
-      "places": []
+      "description": "I september 1867 lossades 625 mattor mjöl vid ångfartygsbryggan i Nykarleby för rådman C. W. Sundströms räkning.",
+      "people": [
+        "C. W. Sundström"
+      ],
+      "places": [
+        "Ångfartygsbryggan"
+      ]
+    },
+    {
+      "title": "O. von Essen skriver om skeppet Alku",
+      "date": {
+        "year": 1867,
+        "month": 9,
+        "day": 23,
+        "circa": false,
+        "text": "23/9 67"
+      },
+      "description": "Den 23 september 1867 skrev O. von Essen från Klockars gästgiveri och bad om besked om befraktningen av skeppet Alku.",
+      "people": [
+        "O. von Essen"
+      ],
+      "places": [
+        "Klockars gästgiveri"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [],
   "contentHash": "8ad543f343791567e6ba8d5a131cd8a9e996e5e1ea455059f2ac2aada9888178",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

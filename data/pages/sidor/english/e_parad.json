@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/english/e_parad.htm",
-  "title": "Views from Nykarleby - Nykarlebyvyer",
-  "summary": "Engelsk välkomstsida till webbplatsen med ett citat av Zacharias Topelius beskrivning av utsikten från barndomshemmet Kuddnäs och en karta över Nykarlebys läge mellan Stockholm och Helsingfors.",
+  "title": "Views from Nykarleby – välkomstsida",
+  "summary": "Menysida och engelsk välkomst till Nykarlebyvyer, med Zacharias Topelius beskrivning av utsikten från barndomshemmet Kuddnäs strax norr om staden.",
   "topics": [
-    "välkomstsida",
     "Topelius",
-    "Kuddnäs"
+    "dikt",
+    "välkomstsida"
   ],
   "people": [
     {
@@ -13,21 +13,29 @@
       "alternateNames": [],
       "birthYear": 1818,
       "deathYear": 1898,
-      "roles": []
+      "roles": [
+        "författare"
+      ]
     },
     {
       "name": "Fredrik Liljeström",
       "alternateNames": [],
       "roles": [
-        "webbplatsägare"
+        "webbplatsens upphovsman"
       ]
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "district",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Zacharias Topelius barndomshem, strax norr om Nykarleby.",
+      "uses": [
+        {
+          "use": "bostad"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -40,8 +48,17 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "menu",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "f4a5102491e91e5e67d350224cd134b1e8386f7a01bb59c068012e4609b608ae",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:32:54.023Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/illustra/kyrkogaw.htm",
   "title": "Kyrkogatan 1893 av Anna Wengberg",
-  "summary": "En målning från 1893 där Eva Maria Topelius och maken J.A.G. Acke promenerar på Kyrkogatan. Sidan identifierar husen längs gatan.",
+  "summary": "Eva Maria Topelius och konstnären J. A. G. Acke promenerar på Kyrkogatan i juli 1893, på en tavla av Anna Wengberg. Till höger syns Gustaf Lundqvists gård, Apoteket och Lybeckska gården, till vänster trappan till Albert Dyhrs gård och staketet mot Fåfängan.",
   "topics": [
-    "Kyrkogatan",
     "konst",
-    "Topelius"
+    "målning",
+    "gatuvy",
+    "Önningebykolonin"
   ],
   "people": [
     {
@@ -13,24 +14,36 @@
       "alternateNames": [],
       "roles": [
         "konstnär"
-      ]
+      ],
+      "description": "Målade tavlan 1893."
     },
     {
       "name": "Eva Maria Topelius",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Promenerar på gatan med sin make."
     },
     {
-      "name": "J.A.G. Acke",
-      "alternateNames": [],
+      "name": "J. A. G. Acke",
+      "alternateNames": [
+        "Johan Axel Gustav Acke"
+      ],
       "roles": [
         "konstnär"
-      ]
+      ],
+      "description": "Gift med Eva Maria Topelius."
+    },
+    {
+      "name": "Kjell Ekström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Föreståndare för Önningebymuseet som gav tillstånd att visa bilden."
     },
     {
       "name": "Karl Åke Åström",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Bidrog med bilden."
     }
   ],
   "places": [
@@ -38,6 +51,7 @@
       "name": "Kyrkogatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Vy norrut från en bit söder om korsningen med Borgaregatan.",
       "geo": {
         "lat": 63.52292689999999,
         "lng": 22.5276398,
@@ -61,40 +75,66 @@
       }
     },
     {
+      "name": "Gustaf Lundqvists gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Kyrkogatan",
+      "description": "Närmast till höger på tavlan.",
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "address",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Apoteket",
       "kind": "building",
       "alternateNames": [],
+      "address": "Kyrkogatan",
+      "description": "Syns med sitt uthus till höger på tavlan.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
       "geo": {
-        "lat": 63.5241233,
-        "lng": 22.5285013,
-        "match": "name",
-        "gazetteerName": "apoteket",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "address",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
       "name": "Lybeckska gården",
       "kind": "building",
       "alternateNames": [],
+      "address": "Kyrkogatan",
+      "description": "Syns längst bort till höger med sitt uthus.",
       "geo": {
-        "lat": 63.524822180066515,
-        "lng": 22.529184560208723,
-        "match": "name",
-        "gazetteerName": "lybeckska gården",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "address",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
       "name": "Albert Dyhrs gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Trappan syns till vänster på tavlan."
     },
     {
       "name": "Fåfängan",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Porten och staketet syns till vänster på tavlan.",
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -107,16 +147,18 @@
   ],
   "events": [
     {
-      "title": "Målningen Kyrkogatan målas",
+      "title": "Anna Wengberg målar Kyrkogatan",
       "date": {
         "year": 1893,
         "month": 7,
-        "circa": false
+        "circa": false,
+        "text": "juli 1893"
       },
+      "description": "Anna Wengberg målade 1893 Kyrkogatan i Nykarleby med Eva Maria Topelius och J. A. G. Acke på promenad.",
       "people": [
         "Anna Wengberg",
         "Eva Maria Topelius",
-        "J.A.G. Acke"
+        "J. A. G. Acke"
       ],
       "places": [
         "Kyrkogatan"
@@ -124,8 +166,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkogatan",
+        "Gustaf Lundqvists gård",
+        "Apoteket",
+        "Lybeckska gården",
+        "Albert Dyhrs gård",
+        "Fåfängan"
+      ],
+      "year": 1893
+    }
+  ],
   "contentHash": "71943530b9aee49ed75eed4e089a09abea4fd0703ec900b9310af3c3287d7e5f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

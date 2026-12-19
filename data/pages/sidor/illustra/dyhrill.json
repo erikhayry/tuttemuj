@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/illustra/dyhrill.htm",
   "title": "Albert Dyhrs gård",
-  "summary": "Teckning av Albert Dyhrs gård på Bankgatan 6 och gårdens ägarkedja från 1862. Senare delar av sidan berättar om restauranger och pubar som funnits i huset, från von Döbeln till Pedros pub.",
+  "summary": "Rådman Albert Dyhrs gård på Bankgatan 6 byggdes 1862 och har varit bagarhem, bank, elaffär, restaurang och pub. Föreningsbanken köpte den 1914, Restaurang von Döbeln flyttade in 1993 och Pedro's Pub blev en folkkär samlingsplats. År 2017 öppnade FAF i lokalen.",
   "topics": [
-    "Bankgatan",
+    "hus",
     "restauranger",
-    "gårdshistoria",
-    "ägare"
+    "bank",
+    "handel",
+    "pub"
   ],
   "people": [
     {
@@ -15,21 +16,23 @@
       "roles": [
         "rådman"
       ],
-      "description": "Byggde huset 1862."
+      "description": "Ägde gården fram till 1882."
     },
     {
       "name": "A. M. Gyllenberg",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Köpte gården 1882 och gick i konkurs 1891."
     },
     {
       "name": "J. F. Barck",
       "alternateNames": [],
       "roles": [
         "häradshövding"
-      ]
+      ],
+      "description": "Ägde gården från 1891 till 1897."
     },
     {
       "name": "K. E. Ekroth",
@@ -37,20 +40,64 @@
       "roles": [
         "rådman",
         "bagare"
-      ]
+      ],
+      "description": "Ägde gården från 1897 till 1904."
     },
     {
       "name": "K. F. Spolander",
       "alternateNames": [],
       "roles": [
         "överlärare"
-      ]
+      ],
+      "description": "Tog över gården 1904."
+    },
+    {
+      "name": "N. Grahn",
+      "alternateNames": [],
+      "roles": [
+        "elhandlare"
+      ],
+      "description": "Firma N. Grahn annonserade om reparationer av elapparater 1947."
     },
     {
       "name": "Viking Bergvall",
       "alternateNames": [],
-      "roles": [],
-      "description": "Drev elaffär i byggnaden till 1961."
+      "roles": [
+        "elhandlare"
+      ],
+      "description": "Drev en elaffär i uthuset fram till 1961."
+    },
+    {
+      "name": "Mikael Enqvist",
+      "alternateNames": [],
+      "roles": [
+        "krögare"
+      ],
+      "description": "Öppnade puben Micke's Inn med Diana Enqvist."
+    },
+    {
+      "name": "Diana Enqvist",
+      "alternateNames": [],
+      "roles": [
+        "krögare"
+      ],
+      "description": "Öppnade puben Micke's Inn med Mikael Enqvist."
+    },
+    {
+      "name": "Susanne Kilponen",
+      "alternateNames": [],
+      "roles": [
+        "krögare"
+      ],
+      "description": "Drev Nykarleby Wärdshus med Hans-Erik Kilponen 2003–2009."
+    },
+    {
+      "name": "Hans-Erik Kilponen",
+      "alternateNames": [],
+      "roles": [
+        "krögare"
+      ],
+      "description": "Drev Nykarleby Wärdshus med Susanne Kilponen 2003–2009."
     },
     {
       "name": "Pedro Gonzalez",
@@ -58,32 +105,49 @@
       "roles": [
         "krögare"
       ],
-      "description": "Ägde Pedros pub."
+      "description": "Ägde Pedro's Pub, som såldes 2012."
     },
     {
-      "name": "Duman Cemal",
+      "name": "Cemal Duman",
       "alternateNames": [
-        "Cemal Duman"
+        "Duman Cemal"
       ],
       "roles": [
         "krögare"
-      ]
+      ],
+      "description": "Tog över Pedro's Pub 2012."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Bidrog med bilden och beskrev teckningen."
     }
   ],
   "places": [
     {
-      "name": "Bankgatan 6",
+      "name": "Albert Dyhrs gård",
       "kind": "building",
       "alternateNames": [
-        "Albert Dyhrs gård"
+        "Föreningsbanken",
+        "Nykarleby Wärdshus",
+        "Pedro's Pub"
       ],
       "address": "Bankgatan 6",
-      "description": "Tomt nr 41.",
+      "description": "Byggd 1862 på tomt nr 41 vid torget.",
+      "uses": [
+        {
+          "use": "bank",
+          "startYear": 1914
+        },
+        {
+          "use": "pub"
+        },
+        {
+          "use": "restaurang",
+          "startYear": 1993
+        }
+      ],
       "geo": {
         "lat": 63.5228929,
         "lng": 22.5293227,
@@ -94,43 +158,54 @@
       }
     },
     {
-      "name": "Stenhustomten",
-      "kind": "district",
-      "alternateNames": [],
-      "description": "Nuvarande normalskoletomten."
-    },
-    {
-      "name": "Normalskolan",
+      "name": "Dyhrs uthus",
       "kind": "building",
       "alternateNames": [],
+      "address": "Bankgatan 6",
+      "description": "Uthus på gården som har rymt många verksamheter.",
+      "uses": [
+        {
+          "use": "elaffär",
+          "endYear": 1961
+        },
+        {
+          "use": "resebyrå"
+        },
+        {
+          "use": "videouthyrning"
+        },
+        {
+          "use": "ungdomslokal"
+        }
+      ],
       "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
-        "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
+        "lat": 63.5228929,
+        "lng": 22.5293227,
+        "match": "address",
+        "gazetteerName": "bankgatan 6",
+        "gazetteerKind": "address",
         "source": "nkby-2018"
       }
     },
     {
-      "name": "Pedros pub",
+      "name": "Rådhuset",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här hänger den kolorerade teckningen av gården.",
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
-      "name": "Nykarleby Wärdshus",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Rävgrytan",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Micke's Inn",
-      "kind": "building",
-      "alternateNames": []
+      "name": "Stenhustomten",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Nuvarande normalskoletomten, syns till vänster på teckningen."
     }
   ],
   "events": [
@@ -138,59 +213,32 @@
       "title": "Albert Dyhrs gård byggs",
       "date": {
         "year": 1862,
-        "circa": false
+        "circa": false,
+        "text": "1862"
       },
+      "description": "Rådman Albert Dyhrs gård vid Bankgatan i Nykarleby byggdes 1862.",
       "people": [
         "Albert Dyhr"
       ],
       "places": [
-        "Bankgatan 6"
+        "Albert Dyhrs gård"
       ]
     },
     {
-      "title": "Gården säljs till A. M. Gyllenberg",
+      "title": "Gyllenberg köper gården",
       "date": {
         "year": 1882,
-        "circa": false
+        "circa": false,
+        "text": "1882"
       },
+      "description": "Albert Dyhr sålde 1882 sin gård vid Bankgatan till handlanden A. M. Gyllenberg.",
       "people": [
         "Albert Dyhr",
         "A. M. Gyllenberg"
       ],
-      "places": []
-    },
-    {
-      "title": "Gyllenberg går i konkurs",
-      "date": {
-        "year": 1891,
-        "circa": false
-      },
-      "people": [
-        "A. M. Gyllenberg"
-      ],
-      "places": []
-    },
-    {
-      "title": "Gården säljs till K. E. Ekroth",
-      "date": {
-        "year": 1897,
-        "circa": false
-      },
-      "people": [
-        "K. E. Ekroth"
-      ],
-      "places": []
-    },
-    {
-      "title": "Gården överlåts till K. F. Spolander",
-      "date": {
-        "year": 1904,
-        "circa": false
-      },
-      "people": [
-        "K. F. Spolander"
-      ],
-      "places": []
+      "places": [
+        "Albert Dyhrs gård"
+      ]
     },
     {
       "title": "Föreningsbanken köper gården",
@@ -198,62 +246,162 @@
         "year": 1914,
         "month": 12,
         "day": 16,
-        "circa": false
+        "circa": false,
+        "text": "Den 16 dec. 1914"
       },
+      "description": "Den 16 december 1914 köpte Föreningsbanken Dyhrs gård vid Bankgatan i Nykarleby.",
       "people": [],
       "places": [
-        "Bankgatan 6"
+        "Albert Dyhrs gård"
       ]
     },
     {
-      "title": "Restaurang von Döbeln flyttar till gården",
+      "title": "Restaurang von Döbeln flyttar in",
       "date": {
         "year": 1993,
-        "circa": false
+        "circa": false,
+        "text": "1993"
       },
+      "description": "Restaurang von Döbeln flyttade 1993 från Liljedahls hus till Dyhrs gård vid Bankgatan.",
       "people": [],
       "places": [
-        "Bankgatan 6"
+        "Albert Dyhrs gård"
       ]
     },
     {
-      "title": "Restaurang von Döbeln går i konkurs; stället blir Rävgrytan",
+      "title": "Restaurang von Döbeln går i konkurs",
       "date": {
         "year": 2003,
-        "circa": false
+        "circa": false,
+        "text": "Sommaren 2003"
       },
+      "description": "Sommaren 2003 gick Restaurang von Döbeln i konkurs och krogen i Dyhrs gård fick ett nytt namn.",
       "people": [],
       "places": [
-        "Rävgrytan"
+        "Albert Dyhrs gård"
       ]
     },
     {
-      "title": "Slagsmål på Pedros pub",
+      "title": "Pedro's Pub får ny ägare",
       "date": {
-        "year": 2011,
-        "month": 12,
-        "circa": false
+        "year": 2012,
+        "circa": false,
+        "text": "2012"
       },
-      "people": [],
+      "description": "Pedro Gonzalez sålde 2012 Pedro's Pub vid Bankgatan i Nykarleby, och Cemal Duman tog över.",
+      "people": [
+        "Pedro Gonzalez",
+        "Cemal Duman"
+      ],
       "places": [
-        "Pedros pub"
+        "Albert Dyhrs gård"
       ]
     },
     {
-      "title": "FAF öppnar i lokalen",
+      "title": "FAF öppnar",
       "date": {
         "year": 2017,
-        "circa": false
+        "circa": false,
+        "text": "Våren 2017"
       },
+      "description": "Våren 2017 öppnade FAF, First After the Fire, i Dyhrs gård vid Bankgatan, och en uteservering byggdes på gården samma sommar.",
       "people": [],
       "places": [
-        "Bankgatan 6"
+        "Albert Dyhrs gård"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Albert Dyhr",
+      "place": "Albert Dyhrs gård",
+      "relation": "owned",
+      "endYear": 1882
+    },
+    {
+      "person": "A. M. Gyllenberg",
+      "place": "Albert Dyhrs gård",
+      "relation": "owned",
+      "startYear": 1882,
+      "endYear": 1891
+    },
+    {
+      "person": "J. F. Barck",
+      "place": "Albert Dyhrs gård",
+      "relation": "owned",
+      "startYear": 1891,
+      "endYear": 1897
+    },
+    {
+      "person": "K. E. Ekroth",
+      "place": "Albert Dyhrs gård",
+      "relation": "owned",
+      "startYear": 1897,
+      "endYear": 1904
+    },
+    {
+      "person": "K. F. Spolander",
+      "place": "Albert Dyhrs gård",
+      "relation": "owned",
+      "startYear": 1904
+    },
+    {
+      "person": "Viking Bergvall",
+      "place": "Dyhrs uthus",
+      "relation": "ran",
+      "endYear": 1961
+    },
+    {
+      "person": "Mikael Enqvist",
+      "place": "Albert Dyhrs gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Diana Enqvist",
+      "place": "Albert Dyhrs gård",
+      "relation": "ran"
+    },
+    {
+      "person": "Susanne Kilponen",
+      "place": "Albert Dyhrs gård",
+      "relation": "ran",
+      "startYear": 2003,
+      "endYear": 2009
+    },
+    {
+      "person": "Hans-Erik Kilponen",
+      "place": "Albert Dyhrs gård",
+      "relation": "ran",
+      "startYear": 2003,
+      "endYear": 2009
+    },
+    {
+      "person": "Pedro Gonzalez",
+      "place": "Albert Dyhrs gård",
+      "relation": "ran",
+      "endYear": 2012
+    },
+    {
+      "person": "Cemal Duman",
+      "place": "Albert Dyhrs gård",
+      "relation": "ran",
+      "startYear": 2012
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Albert Dyhrs gård",
+        "Dyhrs uthus",
+        "Stenhustomten"
+      ]
+    }
+  ],
   "contentHash": "f55fd1601d14a2b6edccb407decef0b29f76d023d2b0a0597b59f83d39249853",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

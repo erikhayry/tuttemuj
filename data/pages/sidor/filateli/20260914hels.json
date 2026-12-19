@@ -1,52 +1,162 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/filateli/20260914hels.htm",
-  "title": "Helsingfors-stämpel på vykort postat i Nykarleby",
-  "summary": "Vykort postat i Nykarleby i september 2026 men stämplat i Helsingfors, skickat av Jorma Metso. Sidan beskriver hur poststämplingen flyttats från Nykarleby till Seinäjoki och sedan Helsingfors.",
+  "title": "Helsingforsstämpel på vykort postat i Nykarleby",
+  "summary": "Den 13 september 2026 lade Jorma Metso ett vykort i postlådan på esplanaden i Nykarleby, men stämpeln blev Helsingfors. Sidan förklarar varför: brevsorteringen samlades 2022 på tre orter. Metso berättar också om resan, kaffet på Lillkungs café och saknaden efter finskt rågbröd.",
   "topics": [
     "filateli",
-    "poststämpel",
-    "vykort"
+    "stämpel",
+    "vykort",
+    "post",
+    "kyrka"
   ],
   "people": [
     {
       "name": "Jorma Metso",
       "alternateNames": [],
+      "roles": [],
+      "description": "Skickade vykortet på väg mellan Jakobstad och Tammerfors."
+    },
+    {
+      "name": "Leif Sjöholm",
+      "alternateNames": [],
       "roles": [
-        "avsändare"
+        "vykortsutgivare"
       ]
+    },
+    {
+      "name": "Sanna Oikarinen",
+      "alternateNames": [],
+      "roles": [
+        "forskare"
+      ],
+      "description": "Svarade på frågor för Posti Groups samlingar."
     }
   ],
   "places": [
     {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Här fanns postlådan där kortet lades.",
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Lillkungs café",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Står på platsen där samskolan låg.",
+      "uses": [
+        {
+          "use": "café"
+        }
+      ]
+    },
+    {
+      "name": "Samskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg där Lillkungs café nu står.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52368880279052,
+        "lng": 22.530872162678012,
+        "match": "name",
+        "gazetteerName": "samskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Herlers bok & papper",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här köptes vykortet.",
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ]
+    },
+    {
+      "name": "Munsala kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Portens handtag syns på vykortet."
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kyrktuppen syns på vykortet.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Vykortet postas i Nykarleby",
+      "title": "Nykarlebykort får Helsingforsstämpel",
       "date": {
         "year": 2026,
         "month": 9,
         "day": 13,
-        "circa": false,
-        "text": "söndagen den 13 september"
+        "circa": false
       },
+      "description": "Söndagen den 13 september 2026 postade Jorma Metso ett vykort på esplanaden i Nykarleby som sedan stämplades i Helsingfors.",
       "people": [
         "Jorma Metso"
       ],
+      "places": [
+        "Esplanaden"
+      ]
+    },
+    {
+      "title": "Brevsorteringen centraliseras",
+      "date": {
+        "year": 2022,
+        "circa": false,
+        "text": "våren 2022"
+      },
+      "description": "Våren 2022 samlades Finlands brevsortering till Uleåborg, Kuopio och Helsingfors.",
+      "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Munsala kyrka",
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 2026
+    }
+  ],
   "contentHash": "548613ad713d998d5c92f950aa45a5b75a10f6a3de5be058033284cc97d9a405",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:32:54.023Z"
 }

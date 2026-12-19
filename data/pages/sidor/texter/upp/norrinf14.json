@@ -1,42 +1,48 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/norrinf14.html",
   "title": "Norra infarten 2014",
-  "summary": "Foto över norra infarten från en sälg på museitomten innan den avverkades. Sälgen planterades för ca 50 år sedan av Agnes Östman och Anders Fors d.ä.",
+  "summary": "När sälgen på museitomten fälldes den 20 februari 2014 passade Peter Gullback på att fotografera norra infarten från ovan. Agnes Östman och Anders Fors den äldre hade planterat trädet tillsammans ungefär 50 år tidigare.",
   "topics": [
+    "foto",
     "utsikt",
-    "norra infarten",
-    "museet",
     "träd"
   ],
   "people": [
     {
+      "name": "Peter Gullback",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ],
+      "description": "Tog bilden när sälgen fälldes."
+    },
+    {
       "name": "Agnes Östman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Planterade sälgen tillsammans med Anders Fors."
     },
     {
       "name": "Anders Fors d.ä.",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Peter Gullback",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "roles": [],
+      "description": "Planterade sälgen tillsammans med Agnes Östman. Hans garage flyttades från Olsons tomt."
     }
   ],
   "places": [
     {
-      "name": "Museitomten",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Museitomten",
+        "Museet"
+      ],
+      "description": "På tomten stod sälgen som fälldes 2014.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5272847,
         "lng": 22.5333886,
@@ -45,11 +51,27 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Norra infarten",
+      "kind": "street",
+      "alternateNames": []
+    },
+    {
+      "name": "Anders Fors garage",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Flyttat från Olsons tomt och utbyggt till dubbel storlek.",
+      "uses": [
+        {
+          "use": "garage"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Sälgen på museitomten avverkas",
+      "title": "Sälgen på museitomten fälls",
       "date": {
         "year": 2014,
         "month": 2,
@@ -57,15 +79,38 @@
         "circa": false,
         "text": "Den 20 februari 2014"
       },
-      "people": [],
+      "description": "Den 20 februari 2014 fälldes sälgen på museitomten i Nykarleby, planterad omkring 50 år tidigare av Agnes Östman och Anders Fors den äldre.",
+      "people": [
+        "Agnes Östman",
+        "Anders Fors d.ä.",
+        "Peter Gullback"
+      ],
       "places": [
-        "Museitomten"
+        "Nykarleby museum"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Anders Fors d.ä.",
+      "place": "Anders Fors garage",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Norra infarten",
+        "Anders Fors garage"
+      ],
+      "year": 2014
+    }
+  ],
   "contentHash": "0f22e7a87438f7e44f22684a97894a7654a29b1805ddfbbd4903066945d654ea",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

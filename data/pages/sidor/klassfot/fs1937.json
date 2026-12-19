@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/klassfot/fs1937.htm",
   "title": "Finska skolan 1937",
-  "summary": "Ett klassfoto från finska skolan 1937, taget vid Ylönens gård vid Sollefteågatan. Sidan berättar att skolan tidigare höll till på Gustav Häggbloms vind och senare flyttade till Brännon.",
+  "summary": "Finska skolan höll till på Ylönens gård vid Sollefteågatan när bilden togs 1937. Före det låg skolan på Gustav Häggbloms vind, och senare flyttade den till Brännon. Läraren Väinö Lipasti hade en syster som kastade spjut vid OS 1936.",
   "topics": [
-    "klassfoton",
-    "finska skolan"
+    "finska skolan",
+    "klassfoton"
   ],
   "people": [
     {
@@ -17,8 +17,26 @@
     {
       "name": "Irja Lipasti",
       "alternateNames": [],
+      "roles": [
+        "spjutkastare"
+      ],
+      "description": "Väinö Lipastis syster, kastade spjut vid OS 1936."
+    },
+    {
+      "name": "Gustav Häggblom",
+      "alternateNames": [],
       "roles": [],
-      "description": "Väinö Lipastis syster som kastade spjut vid OS 1936."
+      "description": "Finska skolan låg en tid på hans vind."
+    },
+    {
+      "name": "Ahti Immonen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Viljo Hauta-Aho",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "David Leskinen",
@@ -26,7 +44,72 @@
       "roles": []
     },
     {
-      "name": "Gustav Häggblom",
+      "name": "Margareta Haavisto",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Liisi Mantere",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Liisa Tarvonen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Taimi Markkula",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Lilian Haavisto",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Vappu Tarvonen",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Aarne Väliaho",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Kimmo Kniivilä",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ulla Haavisto",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Yrjö Markkula",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Frans Markkula",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Pentti Hauta-Aho",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Martti Hauta-Aho",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Birger Rinne",
       "alternateNames": [],
       "roles": []
     }
@@ -34,9 +117,15 @@
   "places": [
     {
       "name": "Ylönens gård",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
       "address": "Sollefteågatan",
+      "description": "Finska skolan höll till här en tid.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52178359999999,
         "lng": 22.5301266,
@@ -60,34 +149,48 @@
       }
     },
     {
-      "name": "Gustav Häggbloms vind",
+      "name": "Gustav Häggbloms gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Finska skolan låg på vinden innan den flyttade till Ylönens gård.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
       "name": "Brännon",
       "kind": "district",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Hit flyttade finska skolan efter Ylönens gård."
     }
   ],
   "events": [
     {
-      "title": "Klassfoto",
+      "title": "Klassfoto i finska skolan",
       "date": {
         "year": 1937,
-        "circa": false
+        "circa": false,
+        "text": "1937"
       },
-      "people": [],
+      "description": "Finska skolans elever fotograferades 1937 vid Ylönens gård vid Sollefteågatan i Nykarleby med läraren Väinö Lipasti.",
+      "people": [
+        "Väinö Lipasti"
+      ],
       "places": [
-        "Ylönens gård"
+        "Ylönens gård",
+        "Sollefteågatan"
       ]
     },
     {
       "title": "Irja Lipasti kastar spjut vid OS",
       "date": {
         "year": 1936,
-        "circa": false
+        "circa": false,
+        "text": "OS 1936"
       },
+      "description": "Irja Lipasti, syster till finska skolans lärare Väinö Lipasti, kastade spjut vid OS 1936.",
       "people": [
         "Irja Lipasti"
       ],
@@ -95,8 +198,20 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Ylönens gård",
+        "Sollefteågatan"
+      ],
+      "year": 1937
+    }
+  ],
   "contentHash": "b8afa48ffa1352e3e1275b957514d8f7e79936cca53d7b5a9f7d1b59cef2dbac",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:54:48.256Z"
 }

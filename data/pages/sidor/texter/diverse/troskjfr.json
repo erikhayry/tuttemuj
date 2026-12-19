@@ -1,19 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/troskjfr.htm",
   "title": "Seminariegatan 2005",
-  "summary": "Foto från januari 2005 av Seminariegatan vid infarten till folkhögskolan. Texten beskriver en välvd källare från grevskapstiden där Carl Grundfeldt förvarade varor, Hagnäs diversehandel i folkhögskolans grindstuga och var stadsgränsen gick före kommunsammanslagningen 1975.",
+  "summary": "Under trädgårdsmästarbostaden vid Seminariegatan finns en välvd källare från grevskapstiden, där Carl Grundfeldt lagrade varor. Mittemot, i folkhögskolans grindstuga, låg Hagnäs diversehandel till början av 1940-talet. Strax norr om huset gick stadsgränsen ända till 1975.",
   "topics": [
-    "Seminariegatan",
-    "folkhögskolan",
     "handel",
-    "stadsgräns"
+    "källare",
+    "gränser"
   ],
   "people": [
     {
       "name": "Carl Grundfeldt",
       "alternateNames": [],
+      "roles": [],
+      "description": "Hade en del av sitt varulager i källaren."
+    },
+    {
+      "name": "Hagnäs",
+      "alternateNames": [],
       "roles": [
-        "handlare"
+        "diversehandlare"
       ]
     },
     {
@@ -39,63 +44,82 @@
       }
     },
     {
-      "name": "Kristliga folkhögskolans grindstuga",
+      "name": "Folkhögskolan",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.527452,
+        "lng": 22.5269353,
+        "match": "name",
+        "gazetteerName": "kristliga folkhögskolan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Seminariets trädgårdsmästarbostad",
+      "name": "Trädgårdsmästarbostaden",
       "kind": "building",
-      "alternateNames": [
-        "seminarie-/stadsträdgårdsmästarbostaden"
+      "alternateNames": [],
+      "description": "Källaren härstammar från grevskapstiden.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "lager"
+        }
       ]
     },
     {
-      "name": "Hagnäs diversehandel",
+      "name": "Folkhögskolans grindstuga",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Kristliga folkhögskolans grindstuga"
+      ],
+      "uses": [
+        {
+          "use": "diversehandel"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Foto av Seminariegatan vid folkhögskolans infart",
+      "title": "Staden och landskommunen slås ihop",
       "date": {
-        "year": 2005,
-        "month": 1,
+        "year": 1975,
         "circa": false,
-        "text": "januari 2005"
+        "text": "kommunsammanslagningen 1975"
       },
+      "description": "År 1975 slogs Nykarleby stad och landskommunen ihop, och gränsen vid Seminariegatan försvann.",
       "people": [],
       "places": [
         "Seminariegatan"
       ]
-    },
-    {
-      "title": "Hagnäs diversehandel finns i grindstugan",
-      "date": {
-        "year": 1940,
-        "circa": true,
-        "text": "fram till början av 1940-talet"
-      },
-      "people": [],
-      "places": [
-        "Kristliga folkhögskolans grindstuga",
-        "Hagnäs diversehandel"
-      ]
-    },
-    {
-      "title": "Kommunsammanslagningen mellan staden och landskommunen",
-      "date": {
-        "year": 1975,
-        "circa": false
-      },
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Hagnäs",
+      "place": "Folkhögskolans grindstuga",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminariegatan",
+        "Trädgårdsmästarbostaden",
+        "Folkhögskolans grindstuga"
+      ],
+      "year": 2005
+    }
+  ],
   "contentHash": "cccc7561fb71daddcdd3aa7716904658e6fffc891605e70a9ad500ace9cb2beb",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

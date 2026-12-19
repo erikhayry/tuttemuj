@@ -1,17 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jvgfors/83stoppb.htm",
-  "title": "Stoppbocken 1983",
-  "summary": "Stoppbocken vid stationen 1983, som också var klätterställning för barnen i Källbacken.",
+  "title": "Stoppbocken 1983 vid Nykarleby järnvägsstation",
+  "summary": "Stoppbocken vid Nykarleby station var också klätterställning för barnen på Källbacken. Den bestod av bockade skenor och två väderbitna syllar, som kunde ge stickor i baken.",
   "topics": [
     "järnväg",
-    "barndomsminnen"
+    "barndomsminnen",
+    "lek"
   ],
   "people": [
     {
       "name": "Anders Fors",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotosamlare och järnvägsfantast som äger bilderna."
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
@@ -19,8 +21,12 @@
       "name": "Nykarleby järnvägsstation",
       "kind": "building",
       "alternateNames": [
-        "järnvägsstationen",
-        "stationshuset"
+        "Stationshuset"
+      ],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
       ],
       "geo": {
         "lat": 63.5264,
@@ -32,9 +38,22 @@
       }
     },
     {
+      "name": "Järnvägsmagasinet",
+      "kind": "building",
+      "alternateNames": [
+        "Magasinet"
+      ],
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
+    },
+    {
       "name": "Källbacken",
       "kind": "district",
       "alternateNames": [],
+      "description": "Barnen härifrån klättrade på stoppbocken.",
       "geo": {
         "lat": 63.52508289999999,
         "lng": 22.5386329,
@@ -45,20 +64,22 @@
       }
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Foto av stoppbocken",
-      "date": {
-        "year": 1983,
-        "circa": false
-      },
-      "people": [],
-      "places": []
+      "image": 1,
+      "places": [
+        "Nykarleby järnvägsstation",
+        "Järnvägsmagasinet"
+      ],
+      "year": 1983
     }
   ],
-  "comicCandidate": null,
   "contentHash": "aab508be29ac65b27b623d41adc620880c0848301b2dcd1a05f9661fbdad9979",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

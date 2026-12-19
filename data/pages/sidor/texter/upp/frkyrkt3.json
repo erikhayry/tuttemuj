@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/frkyrkt3.html",
   "title": "Från kyrktornet mot sydost",
-  "summary": "Foto av Gerda Mattsson från kyrktornet mot sydost, som visar kvarter med hus som senare försvunnit, bland annat Kisors fiskbutik och barnhemmet. Lars Pensars kommentar räknar upp gårdar som är borta.",
+  "summary": "Från kyrktornet mot sydost ser man ett kvarter där inget av de ursprungliga husen står kvar. På Gerda Mattssons foto finns Kisors med fiskbutiken, R. R. Eklunds hemgård, Laqvists och Nylunds, som blev Nordlings. Det sista gamla huset försvann när uthuset vid St 1 revs.",
   "topics": [
+    "foto",
     "utsikt",
-    "kyrktornet",
-    "försvunna hus"
+    "rivna hus"
   ],
   "people": [
     {
@@ -13,52 +13,125 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "kommenterade"
-      ]
+      ],
+      "description": "Tog bilden från kyrktornet."
     },
     {
       "name": "R. R. Eklund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hans hemgård syns på bilden."
     },
     {
       "name": "Carl Nylund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hans gård blev senare Nordlings."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll och kommenterade bilden."
     }
   ],
   "places": [
     {
-      "name": "Kyrktornet",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Kyrktornet"
+      ],
+      "description": "Bilden togs från tornet.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     },
     {
-      "name": "Kisors lillstuga",
+      "name": "Kisors",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Axelssonska gården"
+      ],
+      "description": "Tidigare Axelssonska gården. I lillstugan fanns en fiskbutik. Gården är borta.",
+      "uses": [
+        {
+          "use": "fiskbutik"
+        }
+      ]
+    },
+    {
+      "name": "R. R. Eklunds hemgård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gården är borta."
+    },
+    {
+      "name": "Laqvists",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gården är borta."
+    },
+    {
+      "name": "Nordlings",
+      "kind": "building",
+      "alternateNames": [
+        "Carl Nylunds"
+      ],
+      "description": "Carl Nylunds gård som blev Nordlings. Gården är borta."
     },
     {
       "name": "Barnhemmet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Låg i samma kvarter med egen bastu och är rivet.",
+      "uses": [
+        {
+          "use": "barnhem"
+        }
+      ]
     },
     {
       "name": "Nesslers",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Låg i samma kvarter och är rivet."
+    },
+    {
+      "name": "St 1",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uthuset här var kvarterets sista ursprungliga hus."
     }
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "R. R. Eklund",
+      "place": "R. R. Eklunds hemgård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kisors",
+        "R. R. Eklunds hemgård",
+        "Laqvists",
+        "Nordlings"
+      ]
+    }
+  ],
   "contentHash": "1dcced4cfdc67cf319c775581b57781273e240456c3757999c5974e2c32b78d5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

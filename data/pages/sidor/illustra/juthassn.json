@@ -1,75 +1,100 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/illustra/juthassn.htm",
-  "title": "Juthas slagfält – ett konstverk berättar",
-  "summary": "Funderingar om en Juthaslitografi från 1860-talet och dess likheter med J. Knutsons förlaga. En läsare berättar om en lada vid ån som fick skott i stockarna under slaget och revs 1919.",
+  "title": "Juthas slagfält – Ett konstverk berättar",
+  "summary": "Ladan vid Juthas bar spår av skott från slaget men revs 1919 av markägarna, som sedan timrade upp den igen av de stockar som dög. Lars Pensar granskar en gammal litografi av slagfältet och hittar en man med käpp, en båt på älven och en tjuvåkare bak på diligensen.",
   "topics": [
-    "Juthas",
+    "1808–09 års krig",
     "litografi",
-    "lokalhistoria"
+    "konst",
+    "minnesmärken"
   ],
   "people": [
     {
-      "name": "J. Knutson",
+      "name": "Lars Pensar",
       "alternateNames": [],
+      "roles": [],
+      "description": "Tolkade litografin i brev 2004."
+    },
+    {
+      "name": "J. Knutson",
+      "alternateNames": [
+        "Knutson"
+      ],
       "roles": [
-        "litograf"
-      ]
+        "konstnär"
+      ],
+      "description": "Hans bild av Juthas var förebild för litografin."
     },
     {
       "name": "Emilie Lindqvist",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": []
+      "roles": [
+        "tecknare"
+      ],
+      "description": "Kan ha gjort förlagan till Knutsons bild."
     }
   ],
   "places": [
     {
-      "name": "Juthas slagfält",
+      "name": "Juthas",
       "kind": "landmark",
-      "alternateNames": [
-        "Juthas"
+      "alternateNames": [],
+      "description": "Slagfältet på litografin.",
+      "uses": [
+        {
+          "use": "slagfält"
+        }
       ],
       "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
+        "lat": 63.4965492,
+        "lng": 22.523442,
         "match": "name",
-        "gazetteerName": "juthas slagfält",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Juthas lada",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Stocklada vid vägen och älven som träffades av skott under slaget. Revs 1919 och timrades upp igen. I dag står en enkel brädlada där.",
+      "uses": [
+        {
+          "use": "lada"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Slaget vid Juthas",
-      "date": {
-        "year": 1808,
-        "circa": false
-      },
-      "people": [],
-      "places": [
-        "Juthas slagfält"
-      ]
-    },
-    {
-      "title": "Ladan som fått skott i stockarna rivs",
+      "title": "Den sönderskjutna ladan vid Juthas rivs",
       "date": {
         "year": 1919,
-        "circa": false
+        "circa": false,
+        "text": "År 1919"
       },
+      "description": "År 1919 revs ladan vid Juthas, som hade skottskador från slaget, men markägarna timrade upp den igen av de stockar som gick att använda.",
       "people": [],
       "places": [
-        "Juthas slagfält"
+        "Juthas lada"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Juthas",
+        "Juthas lada"
+      ]
+    }
+  ],
   "contentHash": "5d00dab5e282e249ebab2003c8db7a338e3b9a616693a76dd54dbb7749f824c5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

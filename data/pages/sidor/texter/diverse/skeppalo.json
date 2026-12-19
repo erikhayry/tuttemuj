@@ -1,33 +1,32 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/skeppalo.htm",
   "title": "Ett Nykarlebyskepp utanför Alörn",
-  "summary": "Ett fotografi omkring 1890 av ett Nykarlebyskepp, en bark, på Alörsfjärden, med ett ögonvittnes minne av ett barkskepp som vände vid Lybeckska bryggan.",
+  "summary": "Omkring 1890 fotograferades en tremastad bark på Alörsfjärden, kanske det enda bevarade fotot av ett Nykarlebyskepp. Abraham Gästgivars mindes hur ett sådant skepp en sommarkväll kryssade så nära Lybeckska bryggan att han hörde kommandoorden.",
   "topics": [
     "sjöfart",
-    "skepp",
-    "Alörn"
+    "segelfartyg",
+    "fotografi"
   ],
   "people": [
     {
       "name": "Abraham Andersson Gästgivars",
+      "alternateNames": [
+        "Gästgivars"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Zacharias Topelius",
       "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
-    {
-      "name": "Alörsfjärden",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.58629777431156,
-        "lng": 22.447330826826224,
-        "match": "name",
-        "gazetteerName": "alörsfjärden",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
     {
       "name": "Alörn",
       "kind": "island",
@@ -42,37 +41,55 @@
       }
     },
     {
+      "name": "Alörsfjärden",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.58629777431156,
+        "lng": 22.447330826826224,
+        "match": "name",
+        "gazetteerName": "alörsfjärden",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Lybeckska bryggan",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Brygga vid Alörn."
     }
   ],
   "events": [
     {
-      "title": "Fotografi av barkskepp på Alörsfjärden",
+      "title": "Ett Nykarlebyskepp fotograferas på Alörsfjärden",
       "date": {
         "year": 1890,
         "circa": true,
         "text": "omkring 1890"
       },
+      "description": "Omkring 1890 fotograferades ett tremastat barkskepp från Nykarleby på Alörsfjärden.",
       "people": [],
-      "places": []
+      "places": [
+        "Alörsfjärden",
+        "Alörn"
+      ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "En vacker sommarafton står en man på bryggan vid Alörn och ser ett stort barkskepp kryssa in så nära att han hör kommandoropen.",
-    "reason": "En kort men vacker scen med fartyg, hav och rop.",
-    "characters": [
-      "Abraham Andersson Gästgivars"
-    ],
-    "places": [
-      "Lybeckska bryggan",
-      "Alörsfjärden"
-    ]
-  },
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Alörn",
+        "Alörsfjärden"
+      ]
+    }
+  ],
   "contentHash": "696153a52560d7d2f5a6860073b3aa06de6147484c2b43368c38e995b983b033",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

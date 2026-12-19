@@ -1,51 +1,65 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fartyg/alexande.htm",
   "title": "Barkskeppet Alexander II av Nykarleby",
-  "summary": "Barkskeppet Alexander II på 263 läster sjösattes 1856 vid Hammarinska varvet på Alörn och ägdes av rådmännen Hammarin och Berger samt kaptenen Jakob Kerrman. Sidan visar en oljemålning från 1860 av fartyget.",
+  "summary": "Barkskeppet Alexander II sjösattes 1856 på det Hammarinska varvet på Alörn utanför Nykarleby. Det ägdes av rådmännen Adolf Hammarin och C. J. Berger tillsammans med Jakob Kerrman, som själv var kapten ombord. En oljemålning från 1860 visar fartyget.",
   "topics": [
-    "barkskepp",
-    "skeppsbyggeri",
     "sjöfart",
-    "1800-talet"
+    "skeppsbygge",
+    "segelfartyg"
   ],
   "people": [
     {
-      "name": "Ad. Hammarin",
-      "alternateNames": [],
+      "name": "Adolf Hammarin",
+      "alternateNames": [
+        "Ad. Hammarin"
+      ],
       "roles": [
         "rådman",
-        "skeppsägare"
-      ]
+        "redare"
+      ],
+      "description": "Delägare i barkskeppet Alexander II."
     },
     {
       "name": "C. J. Berger",
       "alternateNames": [],
       "roles": [
         "rådman",
-        "skeppsägare"
-      ]
+        "redare"
+      ],
+      "description": "Delägare i barkskeppet Alexander II."
     },
     {
       "name": "Jakob Kerrman",
-      "alternateNames": [],
+      "alternateNames": [
+        "J. Kerrman"
+      ],
       "roles": [
         "handlande",
         "kofferdikapten"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll färgbilden"
-      ]
+      ],
+      "description": "Delägare i och kapten på Alexander II."
     }
   ],
   "places": [
     {
       "name": "Hammarinska varvet",
-      "kind": "building",
-      "alternateNames": []
+      "kind": "other",
+      "alternateNames": [],
+      "address": "Alörn",
+      "description": "Här byggdes barkskeppet Alexander II.",
+      "uses": [
+        {
+          "use": "skeppsvarv"
+        }
+      ],
+      "geo": {
+        "lat": 63.5748625,
+        "lng": 22.4329816,
+        "match": "address",
+        "gazetteerName": "alörn",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
     },
     {
       "name": "Alörn",
@@ -53,6 +67,7 @@
       "alternateNames": [
         "Alön"
       ],
+      "description": "Här låg det Hammarinska varvet.",
       "geo": {
         "lat": 63.5748625,
         "lng": 22.4329816,
@@ -65,35 +80,36 @@
   ],
   "events": [
     {
-      "title": "Barkskeppet Alexander II sjösätts vid Hammarinska varvet",
+      "title": "Alexander II går av stapeln",
       "date": {
         "year": 1856,
-        "circa": false
+        "circa": false,
+        "text": "1856"
       },
-      "people": [],
+      "description": "Barkskeppet Alexander II på 263 svåra läster gick 1856 av stapeln på det Hammarinska varvet på Alörn.",
+      "people": [
+        "Adolf Hammarin",
+        "C. J. Berger",
+        "Jakob Kerrman"
+      ],
       "places": [
         "Hammarinska varvet",
         "Alörn"
       ]
-    },
-    {
-      "title": "Oljemålning av Alexander II under kapten Kerrman",
-      "date": {
-        "year": 1860,
-        "month": 5,
-        "day": 18,
-        "circa": false,
-        "text": "18 maj 1860"
-      },
-      "people": [
-        "Jakob Kerrman"
-      ],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1860
+    }
+  ],
   "contentHash": "0bb1a00999edb96314058c2773f4801b67f040ee2e0a60ee07f2cbe3819cf937",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

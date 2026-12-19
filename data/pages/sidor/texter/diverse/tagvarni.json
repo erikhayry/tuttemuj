@@ -1,27 +1,26 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/tagvarni.htm",
   "title": "Tågvarning",
-  "summary": "Ett anslag från juni 1901 varnade stadsborna för att korsa den nya bron med häst samtidigt som lokomotivet, och för att binda hästar vid målar Sundells butik i Brostugan eftersom tåget kom för nära. Lars Pensar ser det som stadens första trafikproblem och ett tecken på en ny tid.",
+  "summary": "I juni 1901 varnade anslag på stan för att köra häst över Storbron samtidigt med lokomotivet. Man fick inte heller binda hästen vid målar Sundells butik i Brostugan, för där gick tåget så nära att djuren lätt skrämdes.",
   "topics": [
     "järnväg",
     "trafik",
-    "varning",
-    "1900-talet"
+    "hästar",
+    "broar"
   ],
   "people": [
     {
       "name": "Sundell",
       "alternateNames": [],
       "roles": [
-        "målare"
+        "målare",
+        "butiksinnehavare"
       ]
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll anslaget"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -29,8 +28,7 @@
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [
-        "nybron",
-        "järnvägsbron"
+        "nybron"
       ],
       "geo": {
         "lat": 63.522451,
@@ -45,7 +43,11 @@
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Där målar Sundells butik låg.",
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ],
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -58,13 +60,14 @@
   ],
   "events": [
     {
-      "title": "Anslag varnar allmänheten för lokomotivet vid nya bron",
+      "title": "Varning för lokomotivet på Storbron",
       "date": {
         "year": 1901,
         "month": 6,
         "circa": false,
         "text": "juni 1901"
       },
+      "description": "I juni 1901 sattes anslag upp i Nykarleby som varnade för att köra häst över Storbron samtidigt med tåget.",
       "people": [
         "Sundell"
       ],
@@ -74,9 +77,29 @@
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Tåget har kommit till stan och ska dela bro med hästarna. Lokomotivet visslar om och om igen, kusarna skenar av skräck utanför målar Sundells butik, och staden måste sätta upp sitt första trafikanslag.",
+    "reason": "Krocken mellan ny teknik och skrämda hästar är både rolig och mycket visuell.",
+    "characters": [
+      "Sundell"
+    ],
+    "places": [
+      "Storbron",
+      "Brostugan"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Sundell",
+      "place": "Brostugan",
+      "relation": "ran"
+    }
+  ],
+  "images": [],
   "contentHash": "ee724e05d14050217633a545067287449ac14b56cc1841eaf6218dd5ad7aed83",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T11:01:15.664Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

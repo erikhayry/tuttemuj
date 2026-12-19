@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/rvdbild.htm",
-  "title": "Georg Carl von Döbeln",
-  "summary": "Om ärloggan med von Döbeln till häst ovanför entrén till Restaurang von Döbeln, vem som gjorde den och minnen om dörren.",
+  "title": "Georg Carl von Döbeln – restaurangens logga",
+  "summary": "Ovanför entrén till Restaurang von Döbeln sitter loggan med Georg Carl von Döbeln kvar som ett minne av krogen. Den kom till när Stina Ahlstrand och Gösta Sandberg var krögare. Johan Wik ritade den och Per Hauta-aho tror att det var han som tejpade upp ryttaren.",
   "topics": [
     "restaurang",
-    "logga",
-    "von Döbeln"
+    "skyltar",
+    "konst"
   ],
   "people": [
     {
@@ -30,15 +30,17 @@
     {
       "name": "Per Hauta-aho",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Febe Mörk",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade firman Haper-Tarra och tror att han tejpade bilden."
     },
     {
       "name": "Johan Wik",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ritade loggan."
+    },
+    {
+      "name": "Febe Mörk",
       "alternateNames": [],
       "roles": []
     },
@@ -55,6 +57,11 @@
       "name": "Restaurang von Döbeln",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "restaurang"
+        }
+      ],
       "geo": {
         "lat": 63.522418769115106,
         "lng": 22.531700963103503,
@@ -67,8 +74,36 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Stina Ahlstrand",
+      "place": "Restaurang von Döbeln",
+      "relation": "ran"
+    },
+    {
+      "person": "Gösta Sandberg",
+      "place": "Restaurang von Döbeln",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Restaurang von Döbeln"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Restaurang von Döbeln"
+      ],
+      "year": 2009
+    }
+  ],
   "contentHash": "b368f8d46a24782789cb0334d809e7e7d4206bbb34dd8c4075503e7bf32c8680",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:42.278Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

@@ -1,33 +1,28 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/torgvy.html",
   "title": "Torget omkring 1910",
-  "summary": "Den äldsta bilden i Gerda Mattssons samling visar torget omkring 1910, med ett menageri och ett färgglatt våghus. Texten nämner också att Wasa Aktie Bank köpte gården 1898 och att banken senare gick upp i Landtmannabanken.",
+  "summary": "Torget i Nykarleby omkring 1910, med ett menageri på plats och ett färgglatt våghus. Bilden tycks vara tagen från trappan till den gård som Wasa Aktie Bank köpte 1898.",
   "topics": [
     "torget",
-    "foto",
     "marknad",
-    "banker"
+    "bank"
   ],
   "people": [
     {
       "name": "Gerda Mattsson",
       "alternateNames": [],
       "roles": [],
-      "description": "Bilden ingår i hennes samling."
+      "description": "Bilden kommer ur Gerda Mattssons samling."
     },
     {
       "name": "Henry Brunell",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll bilden"
-      ]
+      "roles": []
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "digitaliserade bilden"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -50,47 +45,61 @@
       "alternateNames": []
     },
     {
-      "name": "Laqvists trappa",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Laqvists gård",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bank",
+          "startYear": 1898
+        }
+      ]
+    },
+    {
+      "name": "Karleborgsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "karleborgsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Bild på torget med menageri",
-      "date": {
-        "year": 1910,
-        "circa": true,
-        "text": "omkring 1910"
-      },
-      "people": [],
-      "places": [
-        "Torget",
-        "Våghuset"
-      ]
-    },
-    {
-      "title": "Wasa Aktie Bank köper gården",
+      "title": "Wasa Aktie Bank köper gården vid torget",
       "date": {
         "year": 1898,
-        "circa": false
+        "circa": false,
+        "text": "1898"
       },
+      "description": "År 1898 köpte Wasa Aktie Bank gården vid torget i Nykarleby som senare blev känd som Laqvists.",
       "people": [],
-      "places": []
-    },
-    {
-      "title": "Wasa Aktie Bank fusioneras till Landtmannabanken",
-      "date": {
-        "year": 1921,
-        "circa": false
-      },
-      "people": [],
-      "places": []
+      "places": [
+        "Laqvists gård",
+        "Torget"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torget",
+        "Våghuset",
+        "Karleborgsgatan"
+      ]
+    }
+  ],
   "contentHash": "58a25d8ec85ad6b918d30c2dbcb31c9adc57cd6e3ca00d63287eb1b34ca1080d",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

@@ -1,50 +1,84 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/jouperf.htm",
   "title": "Utsikt över Joupers och Rajåkern ca 1952",
-  "summary": "Flygbild över Joupers och Rajåkern som troligen togs 1952, med en genomgång av gårdarna längs Rajåkersvägen och deras ägare. Kommentaren nämner kråkjakt, Joupers kraftstation och att området sedan dess byggts full.",
+  "summary": "Längs Rajåkersvägen låg i början av 1950-talet bara en handfull gårdar, och vid älven stod Joupers fabrik med egen kraftstation. Lars Pensar namnger husen ett för ett och minns en kråkjakt från ladan i skogsbrynet. I dag är fabriken borta och backen full av bostadshus.",
   "topics": [
-    "Rajåkern",
-    "Joupers",
+    "flygfoto",
+    "industri",
     "gårdar",
-    "flygbilder"
+    "minnen"
   ],
   "people": [
     {
       "name": "Boris Bränn",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hans far började mura familjens gård 1953. Innan dess bodde de i uthuset från 1949."
     },
     {
       "name": "Stig Sundqvist",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade gård på Rajåkersvägens västra sida. Ägde Esso tillsammans med Kvander."
     },
     {
-      "name": "Tage Granqvist",
+      "name": "Asplund",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "trädgårdsmästare"
+      ],
+      "description": "Hade gård på vägens östra sida."
     },
     {
       "name": "Hellstrand",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Sista beboaren i bostadshuset vid Joupers kraftstation."
     },
     {
-      "name": "Saga Höglund",
+      "name": "Tage Granqvist",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "roles": [],
+      "description": "Jagade kråkor från ladan tillsammans med Lars Pensar."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "kommenterade"
-      ]
+      "roles": [],
+      "description": "Kommenterade bilden."
+    },
+    {
+      "name": "Saga Höglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll bilden."
     }
   ],
   "places": [
+    {
+      "name": "Joupers fabrik",
+      "kind": "building",
+      "alternateNames": [
+        "Joupers"
+      ],
+      "description": "Fabrik vid älven med egen kraftstation. Riven och ersatt med bostadshus.",
+      "uses": [
+        {
+          "use": "fabrik"
+        },
+        {
+          "use": "kraftstation"
+        }
+      ],
+      "geo": {
+        "lat": 63.51762782406637,
+        "lng": 22.522706368305755,
+        "match": "name",
+        "gazetteerName": "jouperfabriken",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Rajåkern",
       "kind": "district",
@@ -59,24 +93,10 @@
       }
     },
     {
-      "name": "Joupers fabrik",
-      "kind": "building",
-      "alternateNames": [
-        "Joupers"
-      ],
-      "geo": {
-        "lat": 63.51762782406637,
-        "lng": 22.522706368305755,
-        "match": "name",
-        "gazetteerName": "jouperfabriken",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Rajåkersvägen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Gårdarna på båda sidor räknas upp på sidan.",
       "geo": {
         "lat": 63.5149339,
         "lng": 22.5313058,
@@ -89,35 +109,107 @@
     {
       "name": "Granqvists skola",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "Kyrkoby folkskola"
+      ],
+      "description": "Skola med uthus vid Rajåkersvägen.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
-      "name": "Joupers kraftstation",
+      "name": "Bränns gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Rajåkersvägen",
+      "description": "Murades av telltegel från 1953. Uthuset från 1949 byggdes först.",
+      "geo": {
+        "lat": 63.5149339,
+        "lng": 22.5313058,
+        "match": "address",
+        "gazetteerName": "rajåkersvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Saarela",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "På älvens västra sida mitt emot Joupers, där Anttilas gård låg."
     }
   ],
   "events": [
     {
-      "title": "Boris Bränns far börjar mura gården av telltegel",
+      "title": "Bränns uthus byggs",
       "date": {
-        "year": 1953,
-        "circa": false
+        "year": 1949,
+        "circa": false,
+        "text": "från 1949"
       },
+      "description": "Familjen Bränn byggde 1949 ett uthus vid Rajåkersvägen i Nykarleby och bodde där tills gården var klar.",
       "people": [
         "Boris Bränn"
       ],
-      "places": []
+      "places": [
+        "Bränns gård",
+        "Rajåkersvägen"
+      ]
+    },
+    {
+      "title": "Bränns gård börjar muras",
+      "date": {
+        "year": 1953,
+        "circa": false,
+        "text": "1953"
+      },
+      "description": "År 1953 började Boris Bränns far mura familjens gård av telltegel vid Rajåkersvägen i Nykarleby.",
+      "people": [
+        "Boris Bränn"
+      ],
+      "places": [
+        "Bränns gård"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Boris Bränn",
+      "place": "Bränns gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Stig Sundqvist",
+      "place": "Rajåkersvägen",
+      "relation": "lived"
+    },
+    {
+      "person": "Asplund",
+      "place": "Rajåkersvägen",
+      "relation": "lived"
+    },
+    {
+      "person": "Hellstrand",
+      "place": "Joupers fabrik",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Joupers fabrik",
+        "Rajåkern",
+        "Saarela"
+      ]
+    }
+  ],
   "contentHash": "7c7ad55e3814de950511e3a85ef28add9c6b7d99532d0efe0f7da35027c490d7",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

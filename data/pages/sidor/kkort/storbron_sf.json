@@ -1,24 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kkort/storbron_sf.html",
   "title": "Storbron och kyrkan på kartong",
-  "summary": "Ett kartongkort av Storbron och kyrkan från mellan 1889 och 1899, hittat i ett hus som renoverats. Sidan berättar också om husets historia och ägare.",
+  "summary": "Storbron från västra landfästet någon gång mellan 1889 och 1899, med stolpar kvar från tullbommen. Nina Granberg hittade fotot i Stefan Fors farmors gamla hem, ett hus från 1907 som hon renoverat och där det ännu finns gamla brev och anteckningar.",
   "topics": [
     "kartongkort",
-    "Storbron",
-    "kyrkan"
+    "broar",
+    "kyrkan",
+    "renovering"
   ],
   "people": [
-    {
-      "name": "Stefan Fors",
-      "alternateNames": [],
-      "roles": []
-    },
     {
       "name": "Nina Granberg",
       "alternateNames": [],
       "roles": [
         "bibliotekschef"
-      ]
+      ],
+      "description": "Hittade fotot i huset som hon renoverat."
     },
     {
       "name": "Erik Fors",
@@ -28,6 +25,18 @@
     {
       "name": "Heldine Fors",
       "alternateNames": [],
+      "roles": [],
+      "description": "Stefan Fors farmor, som antecknade flitigt under sitt liv."
+    },
+    {
+      "name": "Häggblom",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Byggde huset 1907 och bodde i granngården."
+    },
+    {
+      "name": "Stefan Fors",
+      "alternateNames": [],
       "roles": []
     }
   ],
@@ -36,6 +45,7 @@
       "name": "Storbron",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Stolparna på bilden är rester av tullbommen.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -48,7 +58,9 @@
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -57,6 +69,25 @@
         "gazetteerKind": "building",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Erik och Heldine Fors hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggt 1907 av Häggblom i granngården och senare grundligt renoverat enligt ritningarna från 1907."
     }
   ],
   "events": [
@@ -64,33 +95,86 @@
       "title": "Tornuret installeras",
       "date": {
         "year": 1889,
-        "circa": false
+        "circa": false,
+        "text": "1889"
       },
+      "description": "År 1889 installerades tornuret på Nykarleby kyrka.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby kyrka"
+      ]
     },
     {
       "title": "Järnvägen till Andrasjön byggs",
       "date": {
         "year": 1899,
-        "circa": false
+        "circa": false,
+        "text": "1899"
       },
+      "description": "År 1899 byggdes järnvägen till Andrasjön i Nykarleby.",
       "people": [],
-      "places": []
+      "places": [
+        "Andrasjön"
+      ]
     },
     {
-      "title": "Huset byggs av Häggblom",
+      "title": "Häggblom bygger huset",
       "date": {
         "year": 1907,
-        "circa": false
+        "circa": false,
+        "text": "Byggt 1907"
       },
-      "people": [],
-      "places": []
+      "description": "År 1907 byggde Häggblom det hus i Nykarleby som senare blev Erik och Heldine Fors hem.",
+      "people": [
+        "Häggblom"
+      ],
+      "places": [
+        "Erik och Heldine Fors hus"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Häggblom",
+      "place": "Erik och Heldine Fors hus",
+      "relation": "built",
+      "startYear": 1907,
+      "endYear": 1907
+    },
+    {
+      "person": "Erik Fors",
+      "place": "Erik och Heldine Fors hus",
+      "relation": "owned"
+    },
+    {
+      "person": "Heldine Fors",
+      "place": "Erik och Heldine Fors hus",
+      "relation": "owned"
+    },
+    {
+      "person": "Heldine Fors",
+      "place": "Erik och Heldine Fors hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Nina Granberg",
+      "place": "Erik och Heldine Fors hus",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Storbron",
+        "Nykarleby kyrka"
+      ]
+    }
+  ],
   "contentHash": "5a5cd1d1eed55763277de30b3e2bbcd0d3cee05b2e0f81251c9e91b1b4558c01",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

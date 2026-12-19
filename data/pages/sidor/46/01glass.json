@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/46/01glass.html",
-  "title": "Vy från Nybroforsen mot kyrkan",
-  "summary": "Scen ur 1946 års film där glass säljs vid torget, jämförd med samma vy 2009–2010. Sidan räknar upp vad som flyttats eller försvunnit sedan dess, bland annat våghuset, Laquists gård och Normalskolans vedlider.",
+  "title": "1. Glassförsäljning",
+  "summary": "Barn köar vid Åströms glasskärra vid torget i ett Nykarleby där nästan inget på bilden längre finns kvar. Våghuset flyttades 1953, Laquists gård revs 1959 för Esso och Normalskolans vedlider hamnade på Kampen. Näst i tur att få glass står Stig Prüss, vars far stupade i vinterkriget innan han föddes.",
   "topics": [
-    "torget",
-    "glass",
-    "stadsförändring",
-    "1946"
+    "film",
+    "barn",
+    "torg",
+    "rivna hus"
   ],
   "people": [
     {
@@ -14,63 +14,107 @@
       "alternateNames": [],
       "birthYear": 1940,
       "deathYear": 1988,
-      "roles": []
+      "roles": [],
+      "description": "Står näst i tur att få glass. Hans far stupade i vinterkriget drygt fem veckor före hans födelse."
     },
     {
       "name": "Karl Gustav Schauman",
       "alternateNames": [
-        "Mosse Schauman"
+        "Mosse"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Syns på en av bilderna."
+    },
+    {
+      "name": "Åström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sålde glass från en kärra."
+    },
+    {
+      "name": "R. R. Eklund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hans barndomshem revs 1959."
     },
     {
       "name": "Peter Gullback",
       "alternateNames": [],
-      "roles": [
-        "kolorerade"
-      ]
+      "roles": [],
+      "description": "Färglade bilderna."
     }
   ],
   "places": [
     {
-      "name": "Nybroforsen",
+      "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Fick träd 1999. Fotbollsmålet togs bort när sportplanen blev klar 1950.",
       "geo": {
-        "lat": 63.5263351,
-        "lng": 22.5294738,
+        "lat": 63.522438,
+        "lng": 22.528594,
         "match": "name",
-        "gazetteerName": "nybroforsen",
-        "gazetteerKind": "waterbody",
-        "source": "nkby-2018"
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
       }
-    },
-    {
-      "name": "Skogsvallen",
-      "kind": "landmark",
-      "alternateNames": []
     },
     {
       "name": "Våghuset",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Flyttades 1953 när busstationen skulle byggas.",
+      "uses": [
+        {
+          "use": "våghus"
+        }
+      ]
     },
     {
       "name": "Laquists gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [
+        "R. R. Eklunds barndomshem"
+      ],
+      "description": "Revs 1959 när Esso skulle byggas."
     },
     {
-      "name": "Normalskolans vedlider",
+      "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [
-        "Normens vedlider"
-      ]
+      "alternateNames": [],
+      "description": "Vedlidret flyttades till Kampen 1973.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kampen",
+      "kind": "district",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5313258,
+        "lng": 22.5384526,
+        "match": "name",
+        "gazetteerName": "kampen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Esplanaden",
       "kind": "street",
       "alternateNames": [],
+      "description": "Asfalterades 1967. Gångarna lades igen i mitten av 1970-talet.",
       "geo": {
         "lat": 63.5222646,
         "lng": 22.5305322,
@@ -81,39 +125,43 @@
       }
     },
     {
-      "name": "Rundkiosken",
-      "kind": "building",
-      "alternateNames": []
+      "name": "Skogsvallen",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här hölls FSI-mästerskapen den 16 och 17 juli.",
+      "uses": [
+        {
+          "use": "idrottsplats"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Våghuset flyttas när busstationen byggs",
+      "title": "Våghuset flyttas",
       "date": {
         "year": 1953,
-        "circa": false
+        "circa": false,
+        "text": "1953"
       },
+      "description": "Våghuset vid torget i Nykarleby flyttades 1953 för att ge plats åt busstationen.",
       "people": [],
       "places": [
-        "Våghuset"
+        "Våghuset",
+        "Torget"
       ]
     },
     {
-      "title": "Sportplanen färdig",
-      "date": {
-        "year": 1950,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Laquists gård rivs när Esso ska byggas",
+      "title": "Laquists gård rivs",
       "date": {
         "year": 1959,
-        "circa": false
+        "circa": false,
+        "text": "1959"
       },
-      "people": [],
+      "description": "Laquists gård vid torget i Nykarleby, R. R. Eklunds barndomshem, revs 1959 när Esso skulle byggas.",
+      "people": [
+        "R. R. Eklund"
+      ],
       "places": [
         "Laquists gård"
       ]
@@ -122,37 +170,64 @@
       "title": "Esplanaden asfalteras",
       "date": {
         "year": 1967,
-        "circa": false
+        "circa": false,
+        "text": "1967"
       },
+      "description": "När esplanaden i Nykarleby asfalterades 1967 togs kantstenarna bort.",
       "people": [],
       "places": [
         "Esplanaden"
       ]
     },
     {
-      "title": "Normalskolans vedlider flyttas till Kampen",
+      "title": "Normalskolans vedlider flyttas",
       "date": {
         "year": 1973,
-        "circa": false
+        "circa": false,
+        "text": "1973"
       },
+      "description": "Normalskolans vedlider i Nykarleby flyttades 1973 till Kampen.",
       "people": [],
       "places": [
-        "Normalskolans vedlider"
+        "Normalskolan",
+        "Kampen"
       ]
     },
     {
-      "title": "Torget trädplanteras",
+      "title": "Torget får träd",
       "date": {
         "year": 1999,
-        "circa": false
+        "circa": false,
+        "text": "1999"
       },
+      "description": "Torget i Nykarleby planterades med träd 1999.",
       "people": [],
-      "places": []
+      "places": [
+        "Torget"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "R. R. Eklund",
+      "place": "Laquists gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Våghuset",
+        "Laquists gård",
+        "Normalskolan"
+      ]
+    }
+  ],
   "contentHash": "500072cbbd655c9467991fc112ce6263392a54318e08cb798f7f1a28872fd94c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

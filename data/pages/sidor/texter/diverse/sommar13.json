@@ -1,17 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/sommar13.html",
   "title": "Sommaren 2013 i Nykarleby",
-  "summary": "Nyheter från sommaren 2013 med nya lekredskap, plantering i Topeliusparken och en ny toalett och ett nytt båthus vid Andrasjön, plus senare tillägg efter en brand 2014.",
+  "summary": "Sommaren 2013 fick Nykarleby bland annat nya lekredskap vid Normen, en ny plantering i Topeliusparken och nya båthus vid Andrasjön. Den nya toaletten vid stranden förstördes i en brand i oktober 2014 och byggdes upp igen våren 2015.",
   "topics": [
-    "stadsbild",
-    "Andrasjön",
-    "2013"
+    "nybyggen",
+    "brand",
+    "park",
+    "båthus"
   ],
   "people": [
     {
-      "name": "Gunder Levlin",
+      "name": "Ingrid",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skribentens dotter."
     },
     {
       "name": "Peter Gullback",
@@ -21,21 +23,50 @@
       ]
     },
     {
-      "name": "Stig Haglund",
+      "name": "Gunder Levlin",
       "alternateNames": [],
       "roles": []
     },
     {
       "name": "Leif Sjöholm",
+      "alternateNames": [
+        "Leif Sjöhom"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Eva Sundstén",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Jonas Andersson",
+      "alternateNames": [],
+      "roles": [
+        "biträdande byggnadsinspektör"
+      ]
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Stig Haglund",
       "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
     {
-      "name": "Normens gårdsplan",
-      "kind": "other",
+      "name": "Normen",
+      "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -70,24 +101,137 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Nykarleby bostäders hus på Skogsgatan",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Skogsgatan 4",
+      "description": "Nybygge ritat av AK-Plan Byggnadsplanering i Vasa.",
+      "geo": {
+        "lat": 63.52432400000001,
+        "lng": 22.5177611,
+        "match": "address",
+        "gazetteerName": "skogsgatan 4",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Skogsgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5239834,
+        "lng": 22.5165899,
+        "match": "name",
+        "gazetteerName": "skogsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Toaletten vid Andrasjön förstörs av brand",
+      "title": "Toaletten vid Andrasjön brinner",
       "date": {
         "year": 2014,
         "month": 10,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "Natten till måndagen den 13 oktober 2014"
       },
+      "description": "Natten till den 13 oktober 2014 förstördes den nya toaletten vid Andrasjön i en brand, troligen på grund av ett elfel.",
       "people": [],
-      "places": []
+      "places": [
+        "Andrasjön"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Normen"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 2,
+      "places": [
+        "Topeliusparken"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 3,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 4,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 5,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2014
+    },
+    {
+      "image": 6,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2014
+    },
+    {
+      "image": 7,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2015
+    },
+    {
+      "image": 8,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2015
+    },
+    {
+      "image": 10,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 13,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2013
+    },
+    {
+      "image": 15,
+      "places": [
+        "Nykarleby bostäders hus på Skogsgatan"
+      ],
+      "year": 2013
+    }
+  ],
   "contentHash": "acf4bfa0f761ac79d06827504061683d2a87d900b31009d06d131bf152d355fb",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

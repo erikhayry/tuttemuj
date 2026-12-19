@@ -1,14 +1,86 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/gastbok/2007gb.htm",
   "title": "Gästbok år 2007",
-  "summary": "Besökare minns Nykarleby: en barndomsresa med tåg från Bennäs, Tant Petterssons hus på Seminariegatan och banvaktens stuga vid Kovjoki.",
+  "summary": "Barndomsminnen dyker upp i gästboken 2007. Karin Nyström Sillanpää minns tågresorna från Bennäs, besöken i Kuddnäs och Brostugan och farbrodern Axel, banvakt vid Byttmossen. Eva Haglund berättar hur två sjuåringar smög till det förbjudna slakteriet på Smedsbacka.",
   "topics": [
     "gästbok",
     "minnen",
-    "järnväg"
+    "järnväg",
+    "barndom"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Karin Nyström Sillanpää",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Minns barndomens besök i Nykarleby. Fadern var järnvägare från Kovjoki."
+    },
+    {
+      "name": "Axel",
+      "alternateNames": [],
+      "roles": [
+        "banvakt"
+      ],
+      "description": "Farbror till Karin Nyström Sillanpää. Bodde vid Byttmosan."
+    },
+    {
+      "name": "Tant Pettersson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hade ett hus på Seminariegatan."
+    },
+    {
+      "name": "Elvi Haglund",
+      "alternateNames": [
+        "Elvi"
+      ],
+      "roles": [],
+      "description": "Farmor på Högbacka som förbjöd barnen att gå till slakteriet."
+    },
+    {
+      "name": "Stig Haglund",
+      "alternateNames": [
+        "Stig"
+      ],
+      "roles": [],
+      "description": "Smög till slakteriet som sjuåring tillsammans med en kusin."
+    },
+    {
+      "name": "Eva Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skrev ner minnet av besöket på slakteriet."
+    },
+    {
+      "name": "Bernhard Eng",
+      "alternateNames": [],
+      "roles": [
+        "slaktare"
+      ],
+      "description": "Hade slakteriet på Smedsbacka."
+    },
+    {
+      "name": "Bror Björkqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Senare ägare till huset där slakteriet fanns."
+    }
+  ],
   "places": [
+    {
+      "name": "Tant Petterssons hus",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Seminariegatan",
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "address",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Seminariegatan",
       "kind": "street",
@@ -24,7 +96,7 @@
     },
     {
       "name": "Kuddnäs",
-      "kind": "district",
+      "kind": "landmark",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -39,6 +111,7 @@
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här drack familjen saft och åt bulle.",
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -51,8 +124,10 @@
     {
       "name": "Byttmosan",
       "kind": "other",
-      "alternateNames": [],
-      "description": "Banvaktens bostad nära Kovjoki."
+      "alternateNames": [
+        "Byttmossen"
+      ],
+      "description": "Plats vid järnvägen i Kovjoki där banvakten Axel bodde."
     },
     {
       "name": "Kovjoki",
@@ -66,12 +141,111 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Engs slakteri",
+      "kind": "building",
+      "alternateNames": [
+        "Bernhard Engs slakteri"
+      ],
+      "description": "Litet slakteri på Smedsbacka.",
+      "uses": [
+        {
+          "use": "slakteri"
+        }
+      ]
+    },
+    {
+      "name": "Smedsbacka",
+      "kind": "district",
+      "alternateNames": [
+        "Smedsbacken"
+      ],
+      "geo": {
+        "lat": 63.52983378196397,
+        "lng": 22.523736715946278,
+        "match": "name",
+        "gazetteerName": "smedsbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Högbacka",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Här bodde Elvi Haglund.",
+      "geo": {
+        "lat": 63.5329078,
+        "lng": 22.5301899,
+        "match": "name",
+        "gazetteerName": "högbacka hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rundkiosken",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Esplanaden",
+      "description": "Här köpte skolelever godis medan de väntade på bussen.",
+      "uses": [
+        {
+          "use": "kiosk"
+        }
+      ],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "address",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Farmor Elvi har strängt förbjudit barnen att gå till slakteriet på Smedsbacka. Två sjuåringar smyger dit ändå och kommer hem med ögon stora som tefat. Det de berättar är så dråpligt att farmor inte kan bli arg.",
+    "reason": "Ett förbud, ett smygäventyr och en rolig slutreplik i barnens perspektiv.",
+    "characters": [
+      "Elvi Haglund",
+      "Stig Haglund"
+    ],
+    "places": [
+      "Engs slakteri",
+      "Smedsbacka",
+      "Högbacka"
+    ]
+  },
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Axel",
+      "place": "Byttmosan",
+      "relation": "lived"
+    },
+    {
+      "person": "Tant Pettersson",
+      "place": "Tant Petterssons hus",
+      "relation": "lived"
+    },
+    {
+      "person": "Bernhard Eng",
+      "place": "Engs slakteri",
+      "relation": "ran"
+    },
+    {
+      "person": "Elvi Haglund",
+      "place": "Högbacka",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "ca91f9cb71c88d6e61a483da2b0e7ed00d3432002c50a86e358b091feb2c8e22",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

@@ -1,29 +1,58 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/siegfrids.html",
   "title": "Mauritz Siegfrids barndomsminnen",
-  "summary": "Mauritz Siegfrids minnen från barndomshemmet i Liljeqvistska gården vid Rådhusboulevarden och familjens flytt till Döbelnsgården vid älven 1918.",
+  "summary": "Mauritz Siegfrids, född 1912, växte upp i Liljeqvistska gården i hörnet av Esplanadgatan och Bankgatan. Han förlorade båda föräldrarna som barn och flyttade med sina tre bröder först till Döbelnsgården vid älven och sedan till Seminariegatan, där mormor tog hand om dem.",
   "topics": [
     "barndomsminnen",
     "handel",
+    "familjeliv",
     "1910-talet"
   ],
   "people": [
     {
       "name": "Mauritz Siegfrids",
       "alternateNames": [],
-      "roles": []
+      "birthYear": 1912,
+      "roles": [
+        "målare"
+      ]
     },
     {
       "name": "Wilhelm Siegfrids",
       "alternateNames": [],
       "roles": [
-        "handelsman"
-      ]
+        "handlare"
+      ],
+      "description": "Mauritz far, hade tidigare lanthandel i Soklot."
     },
     {
       "name": "Alexandra Siegfrids",
       "alternateNames": [],
-      "roles": []
+      "deathYear": 1921,
+      "roles": [],
+      "description": "Mauritz mor, öppnade en mjölkbutik i Döbelnsgården."
+    },
+    {
+      "name": "Alvar Siegfrids",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Arne Siegfrids",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Bror Siegfrids",
+      "alternateNames": [],
+      "birthYear": 1914,
+      "roles": [
+        "lärare"
+      ]
     },
     {
       "name": "Simon Anders Liljeqvist",
@@ -31,74 +60,388 @@
       "roles": [
         "handelsman"
       ]
+    },
+    {
+      "name": "Segervall",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Man till Mauritz moster, från Soklot."
+    },
+    {
+      "name": "Josef Herler",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Rafael Sjöblom",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
     {
       "name": "Liljeqvistska gården",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "tomten N:o 39 i 14:de kvarteret, 4:de stadsdelen",
+      "description": "Låg i hörnet av Esplanadgatan och Bankgatan, där ett bankhus i tre våningar senare byggdes.",
+      "uses": [
+        {
+          "use": "butik",
+          "startYear": 1910
+        },
+        {
+          "use": "bank",
+          "startYear": 1917
+        }
+      ]
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Rådhusboulevarden"
+      ],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Döbelnsgården",
       "kind": "building",
       "alternateNames": [
+        "Södra tullhuset",
         "gamla tullhuset"
-      ]
-    },
-    {
-      "name": "Rådhusboulevarden",
-      "kind": "street",
-      "alternateNames": [
-        "Bankgatan"
+      ],
+      "address": "tomt N:o 16, kvarter 8, stadsdel I",
+      "description": "Mycket gammal gård vid älven med åsar i taken och en stor öppen spis.",
+      "uses": [
+        {
+          "use": "tullhus"
+        },
+        {
+          "use": "mjölkbutik"
+        }
       ],
       "geo": {
-        "lat": 63.52565330483864,
-        "lng": 22.532197318659374,
+        "lat": 63.5221167,
+        "lng": 22.5260132,
         "match": "name",
-        "gazetteerName": "rådhusboulevarden",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Döbelns gränd",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5220775087621,
+        "lng": 22.525682630490916,
+        "match": "name",
+        "gazetteerName": "döbelns gränd",
         "gazetteerKind": "street",
         "source": "manual"
       }
     },
     {
-      "name": "Esplanadgatan",
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariegatan",
       "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5261522,
+        "lng": 22.5248821,
+        "match": "name",
+        "gazetteerName": "seminariegatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Siegfrids gård vid Seminariegatan",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "N:o 129, vid Seminariegatan"
+    },
+    {
+      "name": "Klockars hemman i Juthas",
+      "kind": "farm",
       "alternateNames": []
+    },
+    {
+      "name": "Brunnsholmarna",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Här fanns en kägelbana.",
+      "uses": [
+        {
+          "use": "kägelbana"
+        }
+      ],
+      "geo": {
+        "lat": 63.5181215,
+        "lng": 22.5215525,
+        "match": "name",
+        "gazetteerName": "brunnsholmarna",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [
+        "Soklot"
+      ],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Familjen köper Liljeqvistska gården",
+      "title": "Familjen Siegfrids köper Liljeqvistska gården",
       "date": {
         "year": 1910,
-        "circa": false
+        "circa": false,
+        "text": "år 1910"
       },
-      "people": [],
-      "places": []
+      "description": "År 1910 köpte Wilhelm Siegfrids Liljeqvistska gården i Nykarleby av Simon Anders Liljeqvist och öppnade butik där.",
+      "people": [
+        "Wilhelm Siegfrids",
+        "Simon Anders Liljeqvist"
+      ],
+      "places": [
+        "Liljeqvistska gården"
+      ]
     },
     {
-      "title": "Gården säljs till AB Lantmannagården",
+      "title": "Liljeqvistska gården säljs",
       "date": {
         "year": 1917,
-        "circa": false
+        "circa": false,
+        "text": "1917"
       },
-      "people": [],
-      "places": []
+      "description": "År 1917 sålde Alexandra Siegfrids Liljeqvistska gården till AB Lantmannagården för 25 000 mark, och en bank öppnade i huset.",
+      "people": [
+        "Alexandra Siegfrids"
+      ],
+      "places": [
+        "Liljeqvistska gården"
+      ]
     },
     {
       "title": "Familjen flyttar till Döbelnsgården",
       "date": {
         "year": 1918,
-        "circa": false
+        "circa": false,
+        "text": "år 1918"
       },
+      "description": "År 1918 flyttade familjen Siegfrids till Döbelnsgården vid älven, där Alexandra öppnade en liten mjölkbutik.",
+      "people": [
+        "Alexandra Siegfrids",
+        "Mauritz Siegfrids"
+      ],
+      "places": [
+        "Döbelnsgården"
+      ]
+    },
+    {
+      "title": "Bröderna Siegfrids blir föräldralösa",
+      "date": {
+        "year": 1921,
+        "circa": false,
+        "text": "1921"
+      },
+      "description": "År 1921 dog Alexandra Siegfrids, och de fyra sönerna flyttade med sin mormor till en mindre gård vid Seminariegatan.",
+      "people": [
+        "Alexandra Siegfrids",
+        "Mauritz Siegfrids",
+        "Alvar Siegfrids",
+        "Arne Siegfrids",
+        "Bror Siegfrids"
+      ],
+      "places": [
+        "Siegfrids gård vid Seminariegatan"
+      ]
+    },
+    {
+      "title": "Tullkällaren rivs",
+      "date": {
+        "year": 1945,
+        "circa": false,
+        "text": "1945"
+      },
+      "description": "År 1945 revs tullkällaren vid Döbelnsgården.",
       "people": [],
-      "places": []
+      "places": [
+        "Döbelnsgården"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Fyra bröder förlorar först sin far och sedan sin mor, och flyttar från gård till gård tills mormor tar hand om dem på andra sidan älven. De sågar ved, bakar bröd och leker vid det farliga vattnet, där Mauritz nästan drunknar men dras upp i håret av en kamrat.",
+    "reason": "Syskonsammanhållning, sorg och en dramatisk räddning ur älven ger både värme och spänning.",
+    "characters": [
+      "Mauritz Siegfrids",
+      "Alvar Siegfrids",
+      "Arne Siegfrids",
+      "Bror Siegfrids",
+      "Alexandra Siegfrids"
+    ],
+    "places": [
+      "Döbelnsgården",
+      "Siegfrids gård vid Seminariegatan"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Simon Anders Liljeqvist",
+      "place": "Liljeqvistska gården",
+      "relation": "owned",
+      "endYear": 1910
+    },
+    {
+      "person": "Wilhelm Siegfrids",
+      "place": "Liljeqvistska gården",
+      "relation": "owned",
+      "startYear": 1910
+    },
+    {
+      "person": "Wilhelm Siegfrids",
+      "place": "Liljeqvistska gården",
+      "relation": "lived",
+      "startYear": 1910
+    },
+    {
+      "person": "Alexandra Siegfrids",
+      "place": "Liljeqvistska gården",
+      "relation": "owned",
+      "endYear": 1917
+    },
+    {
+      "person": "Mauritz Siegfrids",
+      "place": "Liljeqvistska gården",
+      "relation": "lived",
+      "startYear": 1912
+    },
+    {
+      "person": "Alexandra Siegfrids",
+      "place": "Döbelnsgården",
+      "relation": "lived",
+      "startYear": 1918,
+      "endYear": 1921
+    },
+    {
+      "person": "Alexandra Siegfrids",
+      "place": "Döbelnsgården",
+      "relation": "ran"
+    },
+    {
+      "person": "Mauritz Siegfrids",
+      "place": "Döbelnsgården",
+      "relation": "lived",
+      "startYear": 1918,
+      "endYear": 1921
+    },
+    {
+      "person": "Mauritz Siegfrids",
+      "place": "Siegfrids gård vid Seminariegatan",
+      "relation": "lived",
+      "startYear": 1921
+    },
+    {
+      "person": "Alvar Siegfrids",
+      "place": "Siegfrids gård vid Seminariegatan",
+      "relation": "lived",
+      "startYear": 1921
+    },
+    {
+      "person": "Arne Siegfrids",
+      "place": "Siegfrids gård vid Seminariegatan",
+      "relation": "lived",
+      "startYear": 1921
+    },
+    {
+      "person": "Bror Siegfrids",
+      "place": "Siegfrids gård vid Seminariegatan",
+      "relation": "lived",
+      "startYear": 1921
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Liljeqvistska gården"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Döbelnsgården"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Siegfrids gård vid Seminariegatan"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [],
+      "year": 1972
+    }
+  ],
   "contentHash": "4b94073abb3a9d32233119b5110e61a2ad1da1716c5df8d48e193a5eccb9992c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

@@ -1,57 +1,83 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/46/18hjon.html",
-  "title": "Gammal man med pipa",
-  "summary": "Bild av en gammal man med pipa utanför f.d. Gånge-Rolfs gård på Frill, som över tre år senare identifierades som Jepo-Joel. Nämner också Josef Herler och lektor Wichmann.",
+  "title": "18. Gammal man med pipa",
+  "summary": "Mannen med pipan är \"Jepo-Joel\", som står vid sin grind med Lina Winters hus i bakgrunden. Först efter drygt tre år kunde Anita Wikman säga vem han var. Hon minns också Linas får, som betade fritt, och bässen som stod bunden vid en björk upp mot Karleborg.",
   "topics": [
-    "identifiering",
-    "Frill"
+    "film",
+    "minnen",
+    "djur"
   ],
   "people": [
     {
-      "name": "Jepo-Joel",
-      "alternateNames": [],
-      "roles": []
+      "name": "Joel",
+      "alternateNames": [
+        "Jepo-Joel"
+      ],
+      "roles": [],
+      "description": "Mannen med pipan på bilden, bror till Jepo-Manda."
     },
     {
-      "name": "Jepo-Manda",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Josef Herler",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "V.K.E. Wichmann",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Gertrud Wichmann",
-      "alternateNames": [],
-      "roles": []
+      "name": "Manda",
+      "alternateNames": [
+        "Jepo-Manda"
+      ],
+      "roles": [],
+      "description": "Syster till Joel."
     },
     {
       "name": "Lina Winter",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade huset i bakgrunden och höll får."
+    },
+    {
+      "name": "Anita",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kände igen Joel och berättade om grannskapet 2013."
     }
   ],
   "places": [
     {
-      "name": "Gånge-Rolfs gård",
-      "kind": "farm",
-      "alternateNames": []
-    },
-    {
       "name": "Frillan",
       "kind": "district",
-      "alternateNames": [],
+      "alternateNames": [
+        "Frill"
+      ],
       "geo": {
         "lat": 63.52744458331194,
         "lng": 22.535213407320192,
         "match": "name",
+        "gazetteerName": "frillan",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Jepo-Joels gård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Joel står vid sin grind på bilden."
+    },
+    {
+      "name": "Lina Winters hus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Syns i bakgrunden på bilden."
+    },
+    {
+      "name": "Wichmanns hus",
+      "kind": "building",
+      "alternateNames": [
+        "Gånge-Rolfs gård",
+        "Wiks"
+      ],
+      "address": "Frillan",
+      "description": "Huset som bilden först troddes visa.",
+      "geo": {
+        "lat": 63.52744458331194,
+        "lng": 22.535213407320192,
+        "match": "address",
         "gazetteerName": "frillan",
         "gazetteerKind": "district",
         "source": "manual"
@@ -73,8 +99,30 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Joel",
+      "place": "Jepo-Joels gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Lina Winter",
+      "place": "Lina Winters hus",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Jepo-Joels gård",
+        "Lina Winters hus"
+      ]
+    }
+  ],
   "contentHash": "dd4ce34212161443f414a0e26a962f3af19022f806a49e50b373618322cd385f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

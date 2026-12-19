@@ -1,31 +1,103 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/filateli/fil_stmp.htm",
   "title": "Stämplar använda i Nykarleby",
-  "summary": "En omfattande genomgång av poststämplar som använts i Nykarleby, från enradsstämplar 1812 till rundstämplar på 2000-talet, med specialstämplar, censurstämplar och stämplar från byarna. Inledningen berättar att postkontoret grundades 1642 och lades ner 2001.",
+  "summary": "Nykarleby fick postkontor 1642 och det stängde för gott den 4 maj 2001. Däremellan ryms en rad stämplar: trespråkiga från ryska tiden där den ryska texten hackades bort 1918, campingens och Kuddnäs egna, och byarnas i Kovjoki, Markby, Soklot och Ytterjeppo.",
   "topics": [
     "filateli",
+    "stämpel",
     "post",
-    "stämplar",
-    "posthistoria"
+    "ryska tiden",
+    "tvåspråkighet",
+    "censur"
   ],
   "people": [
     {
       "name": "Antti Lehmus",
       "alternateNames": [],
-      "roles": [],
-      "description": "Tillhandahöll uppgifter om stämplarnas första och sista kända förekomst."
+      "roles": [
+        "filatelist"
+      ],
+      "description": "Bidrog med uppgifter om stämplarna."
     },
     {
-      "name": "Åke Berglund",
+      "name": "Reinhard Weber",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "filatelist"
+      ],
+      "description": "Förklarade figurstämplarna."
+    },
+    {
+      "name": "Frank Andersson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bidrog med fakta och material."
+    },
+    {
+      "name": "Carl-Johan Eriksson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bidrog med material."
+    },
+    {
+      "name": "E. N. Henelius",
+      "alternateNames": [],
+      "roles": [
+        "stationsinspektor",
+        "postföreståndare"
+      ],
+      "description": "Blev föreståndare för postexpeditionen i Kovjoki 1906."
+    },
+    {
+      "name": "C. J. Collander",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av brevet från 1836 med enradsstämpel."
+    },
+    {
+      "name": "Carl Nylund",
+      "alternateNames": [],
+      "roles": [
+        "köpman"
+      ]
+    },
+    {
+      "name": "Oskar Järnefelt",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av ett postkort 1889."
+    },
+    {
+      "name": "Margit Ahlblad",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Gav samlaren ett kuvert från postkontorets sista dag."
+    },
+    {
+      "name": "Rudolf Holmström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Mottagare av ett brev med fältpoststämpel."
+    },
+    {
+      "name": "Juhani Nyman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bidrog med kuriosa."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby postkontor",
+      "name": "postkontoret i Nykarleby",
       "kind": "building",
       "alternateNames": [],
+      "description": "Öppet för sista gången den 4 maj 2001.",
+      "uses": [
+        {
+          "use": "postkontor",
+          "endYear": 2001
+        }
+      ],
       "geo": {
         "lat": 63.52378507413313,
         "lng": 22.528341672141377,
@@ -36,9 +108,64 @@
       }
     },
     {
+      "name": "OstroCenter",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här tog ett ombud över postens sysslor.",
+      "uses": [
+        {
+          "use": "postombud"
+        }
+      ]
+    },
+    {
+      "name": "Juthbacka camping",
+      "kind": "landmark",
+      "alternateNames": [
+        "Nykarleby Camping"
+      ],
+      "description": "Hade egna poststämplar från 1964.",
+      "uses": [
+        {
+          "use": "camping"
+        }
+      ]
+    },
+    {
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Försändelser härifrån fick en egen stämpel med motiv ur Topelius saga Björken och stjärnan.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Postanhalt från 1894, poststation från 1896 och postexpedition från 1906.",
+      "uses": [
+        {
+          "use": "postanhalt",
+          "startYear": 1894,
+          "endYear": 1896
+        },
+        {
+          "use": "poststation",
+          "startYear": 1896,
+          "endYear": 1906
+        },
+        {
+          "use": "postexpedition",
+          "startYear": 1906
+        }
+      ],
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -52,6 +179,14 @@
       "name": "Markby",
       "kind": "village",
       "alternateNames": [],
+      "description": "Postkontor med radstämpel 1969–1978; en annan källa anger 1945–1981.",
+      "uses": [
+        {
+          "use": "postkontor",
+          "startYear": 1969,
+          "endYear": 1978
+        }
+      ],
       "geo": {
         "lat": 63.4605731,
         "lng": 22.8216389,
@@ -64,7 +199,10 @@
     {
       "name": "Soklot",
       "kind": "village",
-      "alternateNames": [],
+      "alternateNames": [
+        "Socklot"
+      ],
+      "description": "Radstämpeln började användas 1949 enligt en källa.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -78,6 +216,13 @@
       "name": "Ytterjeppo",
       "kind": "village",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "postkontor",
+          "startYear": 1969,
+          "endYear": 1978
+        }
+      ],
       "geo": {
         "lat": 63.44318990000001,
         "lng": 22.5643332,
@@ -86,30 +231,6 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Nykarleby Camping",
-      "kind": "other",
-      "alternateNames": []
-    },
-    {
-      "name": "Kuddnäs",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "OstroCenter",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Här sköter ett ombud postens tidigare sysslor."
     }
   ],
   "events": [
@@ -119,54 +240,294 @@
         "year": 1642,
         "circa": false
       },
+      "description": "År 1642 fick Nykarleby sitt postkontor.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Trespråkiga stämplar införs",
+      "date": {
+        "year": 1894,
+        "circa": false
+      },
+      "description": "År 1894 infördes poststämplar med Nykarlebys namn på svenska, finska och ryska.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Kovjoki får postanhalt",
+      "date": {
+        "year": 1894,
+        "month": 4,
+        "day": 1,
+        "circa": false
+      },
+      "description": "Den 1 april 1894 blev Kovjoki postanhalt.",
       "people": [],
       "places": [
-        "Nykarleby postkontor"
+        "Kovjoki"
       ]
     },
     {
-      "title": "Postkontoret läggs ner",
+      "title": "Kovjoki blir poststation",
+      "date": {
+        "year": 1896,
+        "month": 3,
+        "day": 1,
+        "circa": false
+      },
+      "description": "Den 1 mars 1896 blev Kovjoki poststation.",
+      "people": [],
+      "places": [
+        "Kovjoki"
+      ]
+    },
+    {
+      "title": "Kovjoki blir postexpedition",
+      "date": {
+        "year": 1906,
+        "month": 1,
+        "day": 1,
+        "circa": false
+      },
+      "description": "Den 1 januari 1906 blev Kovjoki postexpedition av andra klassen, med E. N. Henelius som föreståndare.",
+      "people": [
+        "E. N. Henelius"
+      ],
+      "places": [
+        "Kovjoki"
+      ]
+    },
+    {
+      "title": "Skyddskårister vill bort med ryskan",
+      "date": {
+        "year": 1918,
+        "month": 4,
+        "day": 26,
+        "circa": false
+      },
+      "description": "Den 26 april 1918 krävde skyddskårister i Österbottniska Posten att den ryska texten skulle bort från Nykarlebys poststämpel; den höggs bort samma år.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Soklot ska få posthållplats",
+      "date": {
+        "year": 1931,
+        "month": 6,
+        "day": 26,
+        "circa": false
+      },
+      "description": "Den 26 juni 1931 meddelade Österbottniska Posten att Socklot skulle få en posthållplats från nästa årsskifte.",
+      "people": [],
+      "places": [
+        "Soklot"
+      ]
+    },
+    {
+      "title": "Postkontoret får finskt namn",
+      "date": {
+        "year": 1937,
+        "circa": false
+      },
+      "description": "Vid årsskiftet till 1937 fick postkontoret i Nykarleby även ett finskt namn, och en tvåspråkig stämpel infördes.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Campingen får egen stämpel",
+      "date": {
+        "year": 1964,
+        "month": 6,
+        "day": 16,
+        "circa": false
+      },
+      "description": "Den 16 juni 1964 började Juthbacka camping använda en egen poststämpel.",
+      "people": [],
+      "places": [
+        "Juthbacka camping"
+      ]
+    },
+    {
+      "title": "Kuddnäs får egen stämpel",
+      "date": {
+        "year": 1966,
+        "month": 6,
+        "day": 16,
+        "circa": false
+      },
+      "description": "Den 16 juni 1966 togs en särskild poststämpel i bruk på Kuddnäs.",
+      "people": [],
+      "places": [
+        "Kuddnäs"
+      ]
+    },
+    {
+      "title": "Stämpel till postens 350 år",
+      "date": {
+        "year": 1992,
+        "month": 4,
+        "day": 27,
+        "circa": false
+      },
+      "description": "Den 27 april 1992 firades med en specialstämpel att Nykarleby haft postkontor i 350 år.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Postkontoret stänger",
       "date": {
         "year": 2001,
+        "month": 5,
+        "day": 4,
         "circa": false
       },
+      "description": "Den 4 maj 2001 hade postkontoret i Nykarleby öppet för sista gången.",
       "people": [],
       "places": [
-        "Nykarleby postkontor"
+        "postkontoret i Nykarleby"
       ]
-    },
-    {
-      "title": "Enradsstämpel 'Nio-Karlebio' tas i bruk",
-      "date": {
-        "year": 1812,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Låg fyrkantsstämpel 'Nycarleby' tas i bruk",
-      "date": {
-        "year": 1846,
-        "circa": false,
-        "text": "1846"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Finland-stämplar tas i bruk",
-      "date": {
-        "year": 1888,
-        "circa": false
-      },
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "E. N. Henelius",
+      "place": "Kovjoki",
+      "relation": "worked",
+      "startYear": 1906
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1926
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1924
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 1939
+    },
+    {
+      "image": 4,
+      "places": [],
+      "year": 1944
+    },
+    {
+      "image": 5,
+      "places": [],
+      "year": 1950
+    },
+    {
+      "image": 6,
+      "places": [],
+      "year": 1968
+    },
+    {
+      "image": 7,
+      "places": [],
+      "year": 1976
+    },
+    {
+      "image": 8,
+      "places": [],
+      "year": 1986
+    },
+    {
+      "image": 9,
+      "places": [],
+      "year": 2003
+    },
+    {
+      "image": 10,
+      "places": [],
+      "year": 2001
+    },
+    {
+      "image": 11,
+      "places": [],
+      "year": 2009
+    },
+    {
+      "image": 12,
+      "places": [],
+      "year": 1964
+    },
+    {
+      "image": 13,
+      "places": [],
+      "year": 1990
+    },
+    {
+      "image": 15,
+      "places": [],
+      "year": 2001
+    },
+    {
+      "image": 16,
+      "places": [],
+      "year": 1968
+    },
+    {
+      "image": 17,
+      "places": [],
+      "year": 1970
+    },
+    {
+      "image": 18,
+      "places": [],
+      "year": 1992
+    },
+    {
+      "image": 19,
+      "places": [],
+      "year": 1914
+    },
+    {
+      "image": 20,
+      "places": [],
+      "year": 1903
+    },
+    {
+      "image": 21,
+      "places": [],
+      "year": 1947
+    },
+    {
+      "image": 22,
+      "places": [],
+      "year": 1977
+    },
+    {
+      "image": 24,
+      "places": [],
+      "year": 1989
+    },
+    {
+      "image": 25,
+      "places": [],
+      "year": 1956
+    },
+    {
+      "image": 26,
+      "places": [],
+      "year": 1982
+    },
+    {
+      "image": 27,
+      "places": [],
+      "year": 1943
+    }
+  ],
   "contentHash": "f9cbfb102606599a3ee97c206268222ae8776ded09dc725e28796049f17403f5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:32:54.023Z"
 }

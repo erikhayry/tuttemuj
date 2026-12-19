@@ -1,45 +1,72 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jul/jhradio.html",
-  "title": "Josef Herler berättar om sin barndoms jular",
-  "summary": "Ett radioprogram från 1965 där Josef Herler berättar för Wava Stürmer om julen i sin barndom. Sidan har en tidsindelad innehållsförteckning och ljudfil.",
+  "title": "Josef Herler berättar om sin barndoms jular för Wava Stürmer",
+  "summary": "Josef Herler minns barndomens jular i Herlers gård i ett radioprogram som Wava Stürmer gjorde på 1960-talet. Han berättar om nejonögon, slakt, slädpartier och stjärngossar. Radions eget arkiv har inte kvar bandet, men en privat kopia räddade det drygt 20 minuter långa samtalet.",
   "topics": [
     "jul",
     "radio",
-    "minnen",
-    "Herler"
+    "barndom",
+    "traditioner"
   ],
   "people": [
     {
       "name": "Josef Herler",
       "alternateNames": [],
-      "roles": [
-        "museiman",
-        "skådespelare"
-      ]
+      "roles": [],
+      "description": "Berättar om sin barndoms jular."
     },
     {
       "name": "Wava Stürmer",
       "alternateNames": [],
-      "roles": [
-        "programledare"
-      ]
+      "roles": [],
+      "description": "Gjorde programmet på 1960-talet."
+    },
+    {
+      "name": "Karl Åke Åström",
+      "alternateNames": [
+        "Kalle"
+      ],
+      "roles": [],
+      "description": "Hade kvar magnetbandet och lät föra över det till cd 2014."
     },
     {
       "name": "Jorma Metso",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skrev ner samtalet."
+    },
+    {
+      "name": "Rafael Olin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bilden kommer från hans fotosamling."
     }
   ],
   "places": [
     {
       "name": "Herlers gård",
-      "kind": "farm",
-      "alternateNames": []
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gården där Josef Herler firade sin barndoms jular."
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Bilden från 1965 kan vara tagen här.",
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Intervjun spelas in",
+      "title": "Josef Herler och Wava Stürmer fotograferas",
       "date": {
         "year": 1965,
         "month": 9,
@@ -47,6 +74,7 @@
         "circa": false,
         "text": "25.09.1965"
       },
+      "description": "Josef Herler och Wava Stürmer fotograferades den 25 september 1965, kanske när radioprogrammet om gamla tiders jul spelades in.",
       "people": [
         "Josef Herler",
         "Wava Stürmer"
@@ -55,8 +83,23 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Josef Herler",
+      "place": "Herlers gård",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1965
+    }
+  ],
   "contentHash": "3c028d37432357a168ffae5b1735af6a532e58a46a544a0519abd5f7facba3db",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

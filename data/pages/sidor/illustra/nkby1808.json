@@ -1,26 +1,72 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/illustra/nkby1808.html",
-  "title": "Utsigt af NyCarleby, 22 juli 1808",
-  "summary": "Den äldsta kända avbildningen av staden, en skiss från 22 juli 1808 med anteckningar om bron, kyrkan och tullen. Av byggnaderna på bilden finns bara några kvar.",
+  "title": "Utsigt af NyCarleby July the 22: 1808",
+  "summary": "Den äldsta kända bilden av Nykarleby, kartor borträknade, tecknades av resenären John Fiott mitt under kriget 1808. Han noterade träbron som svenska armén byggt på två dagar och general Klerckers hus med skorstenarna. Sex av byggnaderna finns kvar, bland dem kyrkan, Rådhuset och Herlerska gården.",
   "topics": [
-    "Nykarleby 1808",
-    "konst",
-    "stadsbild"
+    "1808–09 års krig",
+    "teckning",
+    "stadsvy",
+    "resor"
   ],
   "people": [
+    {
+      "name": "John Fiott",
+      "alternateNames": [
+        "John Lee"
+      ],
+      "roles": [
+        "resenär",
+        "tecknare"
+      ],
+      "description": "Tecknade staden under sin resa 1807–1809. Senare Dr John Lee of Hartwell."
+    },
+    {
+      "name": "Klercker",
+      "alternateNames": [],
+      "roles": [
+        "general"
+      ],
+      "description": "Hade ett hus i staden, markerat på teckningen."
+    },
+    {
+      "name": "Georg Mathesius",
+      "alternateNames": [
+        "Georg Mattheuseus"
+      ],
+      "roles": [],
+      "description": "Fiott ska ha bott hos honom i Nykarleby."
+    },
+    {
+      "name": "William Mead",
+      "alternateNames": [],
+      "roles": [
+        "professor"
+      ],
+      "description": "Skrev artikeln om Fiotts resa."
+    },
+    {
+      "name": "Erkki Finni",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hittade teckningen, översatte texten och ordnade tillstånd."
+    },
     {
       "name": "Peter Gullback",
       "alternateNames": [],
       "roles": [],
-      "description": "Kolorerade teckningen."
+      "description": "Färglade teckningen."
     }
   ],
   "places": [
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [
-        "kyrkan"
+      "alternateNames": [],
+      "description": "Gul kyrka på teckningen, finns kvar.",
+      "uses": [
+        {
+          "use": "kyrka"
+        }
       ],
       "geo": {
         "lat": 63.5225543,
@@ -32,22 +78,10 @@
       }
     },
     {
-      "name": "Södra tullhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5221167,
-        "lng": 22.5260132,
-        "match": "name",
-        "gazetteerName": "södra tullhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Klockstapeln",
       "kind": "building",
       "alternateNames": [],
+      "description": "Finns kvar sedan 1808.",
       "geo": {
         "lat": 63.5228438,
         "lng": 22.527364,
@@ -58,9 +92,29 @@
       }
     },
     {
+      "name": "Södra tullhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Finns kvar sedan 1808. Tullporten var gul.",
+      "uses": [
+        {
+          "use": "tullhus"
+        }
+      ],
+      "geo": {
+        "lat": 63.5221167,
+        "lng": 22.5260132,
+        "match": "name",
+        "gazetteerName": "södra tullhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Heikelska gården",
       "kind": "building",
       "alternateNames": [],
+      "description": "Finns kvar sedan 1808.",
       "geo": {
         "lat": 63.52168176762176,
         "lng": 22.525897480773796,
@@ -74,6 +128,7 @@
       "name": "Rådhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Finns kvar sedan 1808.",
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -87,6 +142,7 @@
       "name": "Herlerska gården",
       "kind": "building",
       "alternateNames": [],
+      "description": "Finns kvar sedan 1808.",
       "geo": {
         "lat": 63.52093372972557,
         "lng": 22.525638386685962,
@@ -95,36 +151,108 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Stadskvarnen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Syns på teckningen, med gavel av trä och en del av gråsten.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
+      ],
+      "geo": {
+        "lat": 63.5209475,
+        "lng": 22.5250358,
+        "match": "name",
+        "gazetteerName": "stadskvarnen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Träbron från 1808",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Bro som svenska armén byggde på två dagar."
     }
   ],
   "events": [
     {
-      "title": "Skiss av Nykarleby",
+      "title": "Svenska armén bygger en bro",
+      "date": {
+        "year": 1808,
+        "circa": false,
+        "text": "i två dagar, på teckning daterad den 22 juli 1808"
+      },
+      "description": "Svenska armén byggde en träbro i Nykarleby på två dagar, enligt John Fiotts teckning från juli 1808.",
+      "people": [],
+      "places": [
+        "Träbron från 1808"
+      ]
+    },
+    {
+      "title": "John Fiott tecknar Nykarleby",
       "date": {
         "year": 1808,
         "month": 7,
         "day": 22,
-        "circa": false
-      },
-      "people": [],
-      "places": [
-        "Nykarleby kyrka"
-      ]
-    },
-    {
-      "title": "Bro byggs på två dagar av svenska armén",
-      "date": {
-        "year": 1808,
         "circa": false,
-        "text": "enligt skissens anteckning"
+        "text": "July the 22: 1808"
       },
-      "people": [],
-      "places": []
+      "description": "Resenären John Fiott tecknade den 22 juli 1808 Nykarleby med kyrkan, klockstapeln och tullporten, den äldsta kända vyn av staden.",
+      "people": [
+        "John Fiott"
+      ],
+      "places": [
+        "Nykarleby kyrka",
+        "Klockstapeln",
+        "Södra tullhuset"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Mitt i kriget sommaren 1808 reser John Fiott genom Österbotten med skissboken i hand. I Lappo är striden nyss över, och i Nykarleby sätter han sig och ritar staden, bron som soldaterna slog upp på två dagar och generalens hus.",
+    "reason": "En utomstående betraktare med skissblock ger en naturlig bildberättare mitt i krigets spår.",
+    "characters": [
+      "John Fiott",
+      "Klercker",
+      "Georg Mathesius"
+    ],
+    "places": [
+      "Nykarleby kyrka",
+      "Träbron från 1808"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka",
+        "Klockstapeln",
+        "Södra tullhuset",
+        "Heikelska gården",
+        "Rådhuset",
+        "Herlerska gården",
+        "Stadskvarnen",
+        "Träbron från 1808"
+      ],
+      "year": 1808
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 1808
+    }
+  ],
   "contentHash": "a1db87af983dde0148c5aaece159b7e267c2964809e2f00c671f95351db57e0f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

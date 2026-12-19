@@ -1,17 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jvgfors/69statom.htm",
   "title": "Stationsområdet 1969 vid Nykarleby järnvägsstation",
-  "summary": "Stationsområdet sett från nordväst 1969. Sidan beskriver vad som finns kvar och vad som rivits, bland annat en jordkällare som revs 1915.",
+  "summary": "Nykarleby stationsområde från nordväst 1969, med stationshus, uthus, magasin och snöskärmar. Magasinet hade flyttats hit från Kovjoki och står kvar, liksom stationshuset som blev lastbilscentral. Uthuset och passagerarnas utedass är rivna.",
   "topics": [
     "järnväg",
-    "stationsområde"
+    "stationshus",
+    "byggnader"
   ],
   "people": [
     {
       "name": "Anders Fors",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotosamlare och järnvägsfantast som äger bilderna."
+      "roles": [
+        "fotograf"
+      ]
     }
   ],
   "places": [
@@ -19,8 +21,15 @@
       "name": "Nykarleby järnvägsstation",
       "kind": "building",
       "alternateNames": [
-        "järnvägsstationen",
-        "stationshuset"
+        "Stationshuset"
+      ],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        },
+        {
+          "use": "lastbilscentral"
+        }
       ],
       "geo": {
         "lat": 63.5264,
@@ -32,33 +41,49 @@
       }
     },
     {
-      "name": "Kampen",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5313258,
-        "lng": 22.5384526,
-        "match": "name",
-        "gazetteerName": "kampen",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "name": "Järnvägsmagasinet",
+      "kind": "building",
+      "alternateNames": [
+        "Magasinet"
+      ],
+      "description": "Flyttat till Nykarleby station från Kovjoki.",
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Jordkällaren i kullen rivs",
+      "title": "Jordkällaren vid stationen rivs",
       "date": {
         "year": 1915,
-        "circa": false
+        "circa": false,
+        "text": "1915"
       },
+      "description": "En jordkällare med eldstad, som låg i kullen på stationsområdet i Nykarleby, revs 1915.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby järnvägsstation"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby järnvägsstation",
+        "Järnvägsmagasinet"
+      ],
+      "year": 1969
+    }
+  ],
   "contentHash": "67172994be0e1de738a116f7725f06f906e0f8da5c46f9002db0d96db02245a0",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

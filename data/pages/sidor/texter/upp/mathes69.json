@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/mathes69.html",
-  "title": "Mathesisusgatan 1964",
-  "summary": "Foto av Mathesiusgatan 1964 med en lista över förändringar fram till 2014, bland annat asfaltering, utbyggnad av sjukhuset och rivning av brandstationen. Fotot är taget av Carl-Erik Backlund.",
+  "title": "Mathesiusgatan 1964",
+  "summary": "Carl-Erik Backlunds foto visar Mathesiusgatan 1964, innan gatorna asfalterades. Sedan dess har sjukhuset byggts ut i etapper, medan brandstationen och de andra husen på det gamla stationsområdet har rivits.",
   "topics": [
+    "foto",
     "gator",
-    "Mathesiusgatan",
-    "stadsförändring"
+    "rivna hus"
   ],
   "people": [
     {
@@ -13,7 +13,8 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ]
+      ],
+      "description": "Tog bilden."
     }
   ],
   "places": [
@@ -36,6 +37,12 @@
       "name": "Sjukhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Har byggts ut med hälsovårdscentral och bäddavdelning.",
+      "uses": [
+        {
+          "use": "sjukhus"
+        }
+      ],
       "geo": {
         "lat": 63.52275674593732,
         "lng": 22.53856439306395,
@@ -46,14 +53,32 @@
       }
     },
     {
-      "name": "Barnträdgården",
+      "name": "Brandstationen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Låg på det tidigare stationsområdet och är riven.",
+      "uses": [
+        {
+          "use": "brandstation"
+        }
+      ]
+    },
+    {
+      "name": "Stationsområdet",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "De gamla byggnaderna är rivna."
     },
     {
       "name": "Rummelbacken",
-      "kind": "district",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Här låg barnträdgården innan den flyttades.",
+      "uses": [
+        {
+          "use": "barnträdgård"
+        }
+      ],
       "geo": {
         "lat": 63.526907,
         "lng": 22.52727,
@@ -62,31 +87,23 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Brandstationen",
-      "kind": "building",
-      "alternateNames": []
     }
   ],
-  "events": [
+  "events": [],
+  "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
     {
-      "title": "Foto av Mathesiusgatan",
-      "date": {
-        "year": 1964,
-        "circa": false
-      },
-      "people": [
-        "Carl-Erik Backlund"
-      ],
+      "image": 1,
       "places": [
         "Mathesiusgatan"
-      ]
+      ],
+      "year": 1964
     }
   ],
-  "comicCandidate": null,
   "contentHash": "332dd19757a308400de955370a4ce90812ac7b3e02121700df44748b0fc7ff65",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

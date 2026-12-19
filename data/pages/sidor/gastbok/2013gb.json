@@ -1,28 +1,57 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/gastbok/2013gb.html",
   "title": "Gästbok år 2013",
-  "summary": "En forskare tackar för en bild av Max Strömberg som hon använde i ett föredrag om spelmanstävlingen i Vörå 1883.",
+  "summary": "Gunnel Biskop hittade en bild av Max Strömberg, lektor vid seminariet i slutet av 1800-talet, som tog initiativ till den första spelmanstävlingen i Vörå 1883. Gästboken 2013 har två hälsningar.",
   "topics": [
     "gästbok",
-    "Nykarlebyvyer"
+    "seminariet",
+    "folkmusik"
   ],
   "people": [
     {
       "name": "Max Strömberg",
       "alternateNames": [],
       "roles": [
-        "lektor vid seminariet"
-      ]
+        "lektor"
+      ],
+      "description": "Lektor vid seminariet i slutet av 1800-talet. Tog initiativ till spelmanstävlingen i Vörå 1883."
+    },
+    {
+      "name": "Gunnel Biskop",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sökte bilden till ett föredrag i Vasa."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium"
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
       "title": "Första spelmanstävlingen i Vörå",
       "date": {
         "year": 1883,
-        "circa": false
+        "circa": false,
+        "text": "1883"
       },
+      "description": "Max Strömberg, lektor vid seminariet i Nykarleby, tog initiativ till den första spelmanstävlingen i Vörå 1883.",
       "people": [
         "Max Strömberg"
       ],
@@ -30,8 +59,17 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Max Strömberg",
+      "place": "Seminariet",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "ce23cd0f62dc66dd4971841f9dbb70a0c9dd70ef4adab7e5edf3908846e97643",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

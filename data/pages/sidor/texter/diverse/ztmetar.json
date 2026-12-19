@@ -1,13 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/ztmetar.htm",
-  "title": "Zacharias Topelius och Joel Nilsson",
-  "summary": "Joel Nilsson minns sommaren 1893, då han var fiskar- och roddargosse åt Zacharias Topelius under dennes besök hos svågern rådman Lybeck. Han berättar om metfärder i älven och skärgården, skaldens vänlighet och avskedet vid Kovjoki station.",
+  "title": "Topeliusminnen av fiskarpojken Joel Nilsson",
+  "summary": "Sommaren 1893 var Joel Nilsson fiskarpojke åt Zacharias Topelius, som metade längs älven och kring Alön utanför Nykarleby. De rodde tillsammans i jullen Preciosa, satt timmar i regn i Majniemiviken och vadade i land vid Rödklubben. När skalden reste hem fick pojken ett handslag och en blank minnespenning.",
   "topics": [
-    "Zacharias Topelius",
-    "minnen",
+    "Topelius",
     "fiske",
     "sommarliv",
-    "1890-talet"
+    "minnen"
   ],
   "people": [
     {
@@ -18,51 +17,55 @@
       "birthYear": 1877,
       "deathYear": 1940,
       "roles": [
-        "fiskargosse",
-        "roddare"
-      ]
+        "fiskarpojke"
+      ],
+      "description": "Rodde och fiskade med Topelius sommaren 1893 och skrev ner sina minnen 1918."
     },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
-        "Farbror T."
+        "Z. Topelius",
+        "farbror T."
       ],
       "roles": [
         "skald",
+        "professor",
         "statsråd"
-      ]
+      ],
+      "description": "Tillbringade sommaren 1893 på Alön och metade nästan varje dag."
     },
     {
-      "name": "J. A. Lybeck",
+      "name": "J.A. Lybeck",
       "alternateNames": [],
       "roles": [
         "rådman"
       ],
-      "description": "Topelius svåger."
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "description": "Svåger till Topelius och hans värd i Nykarleby."
     }
   ],
   "places": [
     {
-      "name": "Remalsbacken",
-      "kind": "district",
-      "alternateNames": []
+      "name": "Solvins grässena",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Rörvass vid Mellansand, ungefär mitt emot Åminne gård, där Topelius metade."
     },
     {
-      "name": "Prostens linda",
-      "kind": "landmark",
+      "name": "Mellansand",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Plats vid älven mitt emot Åminne gård."
+    },
+    {
+      "name": "Åminne gård",
+      "kind": "farm",
       "alternateNames": []
     },
     {
       "name": "Nybron",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Här låg jullen Preciosa förtöjd.",
       "geo": {
         "lat": 63.51643660255903,
         "lng": 22.526813782591933,
@@ -74,8 +77,9 @@
     },
     {
       "name": "Ragnörn",
-      "kind": "island",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Svår passage i älven som båten måste klara på väg ut.",
       "geo": {
         "lat": 63.51797704112232,
         "lng": 22.52131347383679,
@@ -86,21 +90,35 @@
       }
     },
     {
-      "name": "Mellansand",
-      "kind": "district",
-      "alternateNames": []
+      "name": "Kuddnäs",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Utanför låg undervattensstenar som roddarna fick väja för.",
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     },
     {
-      "name": "Åminne gård",
-      "kind": "farm",
-      "alternateNames": []
+      "name": "Gamla hamnen",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Härifrån gick ångslupen ut till Alön.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ]
     },
     {
       "name": "Alön",
       "kind": "island",
-      "alternateNames": [
-        "Lybecks Charlottenlund"
-      ],
+      "alternateNames": [],
+      "description": "Här låg Lybecks villa, där Topelius bodde sommaren 1893.",
       "geo": {
         "lat": 63.58288673778681,
         "lng": 22.426419952651553,
@@ -111,9 +129,44 @@
       }
     },
     {
-      "name": "Majniemi",
-      "kind": "district",
+      "name": "Charlottenlund",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Lybecks villa på Alön. Topelius föredrog att bo i badstugukammaren.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ],
+      "geo": {
+        "lat": 63.55951991698526,
+        "lng": 22.43378997179907,
+        "match": "name",
+        "gazetteerName": "charlottenlund",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Alöfjärden",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Alörsfjärden"
+      ],
+      "geo": {
+        "lat": 63.58629777431156,
+        "lng": 22.447330826826224,
+        "match": "name",
+        "gazetteerName": "alörsfjärden",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Majniemi",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Här hade Topelius tidigare haft sitt sommarhem, och han steg gärna i land för att äta ensam bland minnena.",
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -124,37 +177,65 @@
       }
     },
     {
+      "name": "Majniemiviken",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Majniemi-viken"
+      ],
+      "description": "Vanligaste målet för fiskefärderna 1893."
+    },
+    {
       "name": "Bådaviken",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Fiskeplats dit de flyttade när det inte nappade."
     },
     {
       "name": "Sandön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Brinken här var enligt Topelius en av de bästa gamla fiskeplatserna."
     },
     {
       "name": "Rödklubben",
-      "kind": "landmark",
-      "alternateNames": []
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Utflyktsmål dit Topelius och Joel vadade i land."
     },
     {
-      "name": "Gamla hamn",
-      "kind": "landmark",
+      "name": "S:t Helena",
+      "kind": "island",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.528147961516225,
-        "lng": 22.532372737074724,
-        "match": "name",
-        "gazetteerName": "gamla hamn",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
+      "description": "Här metade de före utflykten till Rödklubben."
+    },
+    {
+      "name": "Herrmansgrundet",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Syntes från Topelius kammare på Alön."
+    },
+    {
+      "name": "Lodön",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Syntes från Topelius kammare på Alön."
+    },
+    {
+      "name": "Remalsbacken",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Vid prostens linda här hölls en fest med Topelius 1887."
     },
     {
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
+      "description": "Dit åkte Topelius med trilla för att resa hem till Helsingfors.",
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
+      ],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
@@ -167,57 +248,44 @@
   ],
   "events": [
     {
-      "title": "Joel Nilsson ser Topelius första gången vid en fest vid prostens linda",
+      "title": "Fest vid Remalsbacken",
       "date": {
         "year": 1887,
         "month": 8,
         "day": 8,
         "circa": false,
-        "text": "Den 8 augusti 1887"
+        "text": "8 augusti 1887"
       },
-      "people": [
-        "Joel Nilsson",
-        "Zacharias Topelius"
-      ],
-      "places": [
-        "Prostens linda",
-        "Remalsbacken"
-      ]
-    },
-    {
-      "title": "Joel Nilsson är Topelius fiskargosse under en sommar",
-      "date": {
-        "year": 1893,
-        "circa": false,
-        "text": "Sommaren 1893"
-      },
-      "people": [
-        "Joel Nilsson",
-        "Zacharias Topelius"
-      ],
-      "places": [
-        "Alön",
-        "Majniemi",
-        "Bådaviken",
-        "Rödklubben"
-      ]
-    },
-    {
-      "title": "Topelius lämnar Nykarleby och tackar fiskarpojken vid Kovjoki station",
-      "date": {
-        "year": 1893,
-        "circa": false
-      },
+      "description": "Vid en fest på prostens linda vid Remalsbacken den 8 augusti 1887 bar Zacharias Topelius en krans av ljungblommor.",
       "people": [
         "Zacharias Topelius",
         "Joel Nilsson"
       ],
       "places": [
-        "Kovjoki station"
+        "Remalsbacken"
       ]
     },
     {
-      "title": "Minnena publiceras i Österbottniska Posten",
+      "title": "Topelius fiskesommar på Alön",
+      "date": {
+        "year": 1893,
+        "circa": false,
+        "text": "Sommaren 1893"
+      },
+      "description": "Sommaren 1893 bodde Zacharias Topelius på Lybecks villa på Alön och metade dagligen med Joel Nilsson som fiskarpojke.",
+      "people": [
+        "Zacharias Topelius",
+        "Joel Nilsson",
+        "J.A. Lybeck"
+      ],
+      "places": [
+        "Alön",
+        "Charlottenlund",
+        "Majniemiviken"
+      ]
+    },
+    {
+      "title": "Minnena trycks i Österbottniska Posten",
       "date": {
         "year": 1918,
         "month": 1,
@@ -225,27 +293,67 @@
         "circa": false,
         "text": "11 januari 1918"
       },
-      "people": [],
+      "description": "Joel Nilssons minnen av Zacharias Topelius publicerades i Österbottniska Posten den 11 januari 1918, inför skaldens hundraårsdag.",
+      "people": [
+        "Joel Nilsson",
+        "Zacharias Topelius"
+      ],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Sommaren 1893 ska en ung fiskargosse ro skalden Topelius på metfärder och är rädd för att välta båten i Ragnörn. Topelius visar sig vara vänlig, hjälper till vid årorna och vadar själv ut i grundet vid Rödklubben, och till avsked ger han pojken en blank minnespenning.",
-    "reason": "Berättelsen har en tydlig utvecklingsbåge, humor, scener på vattnet och ett känslosamt avsked.",
+    "pitch": "En nervös pojke får i uppdrag att ro den berömde Topelius och varnas för att dränka honom i forsen. Under en sommar av regn, tomma krokar och vadning på grunda vatten blir den gamle skalden hans vän. Vid avskedet ligger en blank peng i pojkens hand, och vagnen rullar bort.",
+    "reason": "Vänskapen mellan pojken och skalden har humor, dialog, vackra miljöer och ett rörande slut.",
     "characters": [
       "Joel Nilsson",
       "Zacharias Topelius"
     ],
     "places": [
-      "Ragnörn",
-      "Rödklubben",
-      "Majniemi",
-      "Kovjoki station"
+      "Solvins grässena",
+      "Alön",
+      "Majniemiviken",
+      "Rödklubben"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "J.A. Lybeck",
+      "place": "Charlottenlund",
+      "relation": "owned"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Charlottenlund",
+      "relation": "lived",
+      "startYear": 1893,
+      "endYear": 1893
+    },
+    {
+      "person": "Joel Nilsson",
+      "place": "Charlottenlund",
+      "relation": "lived",
+      "startYear": 1893,
+      "endYear": 1893
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Alöfjärden"
+      ],
+      "year": 1893
+    }
+  ],
   "contentHash": "af1bb0837135db8ddbe85323a9abb8773ce8043fc0c2a17d17b2c7c75158efa5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/stad0992.htm",
   "title": "Staden i september 1992",
-  "summary": "Helikopterbilder av Nykarleby från den 19 september 1992, tagna genom en dimmig ruta. Lars Pensar kommenterar bland annat Kampen, Nystaden, torget med marknadsstånd och kyrktornets nya koppartak.",
+  "summary": "Den 19 september 1992 fotograferade Lars Pensar Nykarleby från helikopter, genom en dimmig ruta. Torget är fullt av marknadsstånd, en fontän sprutar i älven och kyrktornets nya koppartak glänser. Vid Kvarnvägen på Kampen finns ännu bara några få industrihus.",
   "topics": [
-    "flygbilder",
-    "1992",
-    "stadsbild"
+    "flygfoto",
+    "marknad"
   ],
   "people": [
     {
@@ -13,7 +12,8 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ]
+      ],
+      "description": "Tog bilderna från helikopter."
     }
   ],
   "places": [
@@ -21,11 +21,43 @@
       "name": "Kampen",
       "kind": "district",
       "alternateNames": [],
+      "description": "Hade 1992 bara få industribyggnader.",
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
         "match": "name",
         "gazetteerName": "kampen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kvarnvägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5226926,
+        "lng": 22.5472926,
+        "match": "name",
+        "gazetteerName": "kvarnvägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Kraftverket",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -44,40 +76,22 @@
       }
     },
     {
-      "name": "Kraftverket",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5253938,
-        "lng": 22.528767,
-        "match": "name",
-        "gazetteerName": "kraftverket",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Prostas hagan",
-      "kind": "district",
-      "alternateNames": []
-    },
-    {
-      "name": "Kvarnvägen",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5226926,
-        "lng": 22.5472926,
-        "match": "name",
-        "gazetteerName": "kvarnvägen",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
+      "kind": "other",
+      "alternateNames": [
+        "Prostas haga"
+      ]
     },
     {
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Fullt av marknadsstånd den 19 september 1992.",
+      "uses": [
+        {
+          "use": "marknadsplats"
+        }
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -91,6 +105,7 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Tornet hade nylagt koppartak 1992.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -103,23 +118,78 @@
   ],
   "events": [
     {
-      "title": "Helikopterbilder av staden tas",
+      "title": "Staden fotograferas från helikopter",
       "date": {
         "year": 1992,
         "month": 9,
         "day": 19,
         "circa": false,
-        "text": "den 19 september 1992"
+        "text": "den 19 september"
       },
+      "description": "Den 19 september 1992 fotograferade Lars Pensar Nykarleby från helikopter medan det var marknad på torget.",
       "people": [
         "Lars Pensar"
       ],
-      "places": []
+      "places": [
+        "Torget",
+        "Nykarleby kyrka",
+        "Kampen"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kampen",
+        "Kvarnvägen"
+      ],
+      "year": 1992
+    },
+    {
+      "image": 2,
+      "places": [
+        "Nystaden",
+        "Kraftverket"
+      ],
+      "year": 1992
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 1992
+    },
+    {
+      "image": 4,
+      "places": [
+        "Prostas hagan"
+      ],
+      "year": 1992
+    },
+    {
+      "image": 5,
+      "places": [],
+      "year": 1992
+    },
+    {
+      "image": 6,
+      "places": [
+        "Torget",
+        "Nykarleby kyrka"
+      ],
+      "year": 1992
+    },
+    {
+      "image": 7,
+      "places": [],
+      "year": 1992
+    }
+  ],
   "contentHash": "176ce87e635829d453481bef6d3baf67ccf2c900d07cbb1ac43f38d16f4bb826",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

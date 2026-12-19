@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/efterlys/jaaskela.htm",
-  "title": "Efterlysning",
-  "summary": "Kirsti Jääskeläinen efterlyser namnen på flickorna på ett foto av seminariets kosthållspersonal 1938 och delar recept från seminarietiden. Hennes mor Elna och moster Sylvia arbetade i seminariets kök.",
+  "title": "Efterlysning: flickorna vid seminariets kosthåll",
+  "summary": "Systrarna Elna och Sylvia Jakobsson arbetade i seminariets kök, och 1938 fotograferades de med kosthållspersonalen. Elnas dotter Kirsti Jääskeläinen undrar vad flickorna med flätor på ett annat foto heter. Hon minns också kakorna de bakade hemma efter recept från seminarietiden.",
   "topics": [
-    "efterlysning",
     "seminariet",
-    "kosthåll",
-    "recept"
+    "mat",
+    "recept",
+    "efterlysning"
   ],
   "people": [
     {
@@ -15,19 +15,26 @@
         "Elna Jääskeläinen"
       ],
       "birthYear": 1914,
-      "roles": []
+      "roles": [
+        "kökspersonal"
+      ],
+      "description": "Född på Smedsbacka. Arbetade i seminariets kök."
     },
     {
       "name": "Sylvia Jakobsson",
       "alternateNames": [
         "Sylvia Nyman"
       ],
-      "roles": []
+      "roles": [
+        "kökspersonal"
+      ],
+      "description": "Syster till Elna. Arbetade i seminariets kök."
     },
     {
       "name": "Kirsti Jääskeläinen",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Dotter till Elna. Efterlyser namnen på flickorna på fotot."
     }
   ],
   "places": [
@@ -36,6 +43,15 @@
       "kind": "building",
       "alternateNames": [
         "Direktorsbostaden"
+      ],
+      "description": "Tidigare direktorsbostad som blev seminariets kosthåll.",
+      "uses": [
+        {
+          "use": "direktorsbostad"
+        },
+        {
+          "use": "kosthåll"
+        }
       ],
       "geo": {
         "lat": 63.526229379193424,
@@ -50,6 +66,7 @@
       "name": "Smedsbacka",
       "kind": "district",
       "alternateNames": [],
+      "description": "Här föddes Elna Jakobsson 1914.",
       "geo": {
         "lat": 63.52983378196397,
         "lng": 22.523736715946278,
@@ -62,18 +79,58 @@
   ],
   "events": [
     {
-      "title": "Foto av seminariets kosthållspersonal",
+      "title": "Kosthållspersonalen fotograferas",
       "date": {
         "year": 1938,
-        "circa": false
+        "circa": false,
+        "text": "1938"
       },
-      "people": [],
-      "places": []
+      "description": "År 1938 fotograferades personalen vid seminariets kosthåll i Nykarleby, med systrarna Elna och Sylvia Jakobsson.",
+      "people": [
+        "Elna Jakobsson",
+        "Sylvia Jakobsson"
+      ],
+      "places": [
+        "Seminariets kosthåll"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Elna Jakobsson",
+      "place": "Smedsbacka",
+      "relation": "born",
+      "startYear": 1914,
+      "endYear": 1914
+    },
+    {
+      "person": "Elna Jakobsson",
+      "place": "Seminariets kosthåll",
+      "relation": "worked"
+    },
+    {
+      "person": "Sylvia Jakobsson",
+      "place": "Seminariets kosthåll",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Seminariets kosthåll"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1938
+    }
+  ],
   "contentHash": "be90e8ec30764eafa425bbf579ce77f96fdf15167dbfedcc94345a136c836168",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

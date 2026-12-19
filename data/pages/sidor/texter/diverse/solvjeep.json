@@ -1,22 +1,23 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/solvjeep.html",
   "title": "Solvins jeep",
-  "summary": "Om en Austin Gipsy-jeep från 1960 som landskommunen använde för motorsprutan och som Solvin köpte 1973.",
+  "summary": "Solvins jeep är en sällsynt Austin Gipsy av årsmodell 1960 som först ägdes av Vasa Tvål. Eliel Eng köpte den till landskommunen för att dra motorsprutan, och 1973 tog Solvins över den. Bilderna visar den vid esplanaden och Borgaregatan.",
   "topics": [
-    "fordon",
-    "brandväsen",
-    "jeep"
+    "bilar",
+    "brandkår"
   ],
   "people": [
     {
-      "name": "Kurt Solvin",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Eliel Eng",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Köpte jeepen till landskommunen."
+    },
+    {
+      "name": "Kurt Solvin",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om jeepen."
     },
     {
       "name": "Lars Pensar",
@@ -27,6 +28,21 @@
     }
   ],
   "places": [
+    {
+      "name": "Topeliusesplanaden",
+      "kind": "street",
+      "alternateNames": [
+        "esplanaden"
+      ],
+      "geo": {
+        "lat": 63.523653,
+        "lng": 22.531456,
+        "match": "name",
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
     {
       "name": "Borgaregatan",
       "kind": "street",
@@ -43,18 +59,31 @@
   ],
   "events": [
     {
-      "title": "Jeepen köps av Solvin",
+      "title": "Solvins köper jeepen",
       "date": {
         "year": 1973,
-        "circa": false
+        "circa": false,
+        "text": "År 1973"
       },
+      "description": "År 1973 köpte Solvins landskommunens Austin Gipsy, som hade använts till att transportera motorsprutan.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topeliusesplanaden",
+        "Borgaregatan"
+      ]
+    }
+  ],
   "contentHash": "9198b2a6e22bdd6ebcbf41d2e2efb37d5e40ab3ae9dbc7342c4eae9e2c646070",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-22T20:55:51.507Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

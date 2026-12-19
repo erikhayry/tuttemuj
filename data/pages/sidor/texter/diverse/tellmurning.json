@@ -1,28 +1,32 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/tellmurning.html",
   "title": "Murarverktyg för Tellblock",
-  "summary": "Sidan visar specialverktyg som användes för att mura med Tellblock, betonghålstenar med vertikala luftkanaler som tillverkades av bröderna Eng. Verktygen, ett galler och en bottenlös skopa, hindrade murbruket från att fylla kanalerna, och fotona togs på ett loppis i Källbacken 2017.",
+  "summary": "År 1950 grundade bröderna Eng en fabrik för Tellblock, betonghålsten som krävde särskilda verktyg när man murade. Lars Backlunds galler och bottenlösa skopor såldes på ett loppis på Grev Tottgatan 7 i juli 2017.",
   "topics": [
-    "byggnadshistoria",
-    "tegelfabrik",
-    "murning",
+    "byggande",
     "verktyg",
-    "Tellblock"
+    "industri"
   ],
   "people": [
+    {
+      "name": "Bröderna Eng",
+      "alternateNames": [],
+      "roles": [
+        "fabrikörer"
+      ]
+    },
     {
       "name": "Lars Backlund",
       "alternateNames": [],
       "roles": [
         "murare"
-      ],
-      "description": "Hans murarverktyg såldes av sonen."
+      ]
     },
     {
       "name": "Kenneth Backlund",
       "alternateNames": [],
       "roles": [],
-      "description": "Sålde sin fars murarverktyg på loppisracet."
+      "description": "Son till Lars Backlund."
     }
   ],
   "places": [
@@ -40,29 +44,54 @@
       }
     },
     {
-      "name": "Grev Tottgatan 7",
-      "kind": "street",
+      "name": "Backlunds gård på Grev Tottgatan",
+      "kind": "building",
       "alternateNames": [],
       "address": "Grev Tottgatan 7"
     },
     {
-      "name": "Gulf-tillbyggnaden",
+      "name": "Grev Tottgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5260036,
+        "lng": 22.5362541,
+        "match": "name",
+        "gazetteerName": "grev tottgatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Tellblocksfabriken",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "fabrik",
+          "startYear": 1950
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Bröderna Eng grundar fabrik för tillverkning av Tellblock",
+      "title": "Bröderna Eng grundar Tellblocksfabriken",
       "date": {
         "year": 1950,
-        "circa": false
+        "circa": false,
+        "text": "1950"
       },
-      "people": [],
-      "places": []
+      "description": "År 1950 grundade bröderna Eng en fabrik som tillverkade Tellblock av betong.",
+      "people": [
+        "Bröderna Eng"
+      ],
+      "places": [
+        "Tellblocksfabriken"
+      ]
     },
     {
-      "title": "Loppisrace på Källbacken där murarverktygen var till salu",
+      "title": "Loppisrace på Källbacken",
       "date": {
         "year": 2017,
         "month": 7,
@@ -70,18 +99,30 @@
         "circa": false,
         "text": "Den 2 juli 2017"
       },
+      "description": "Den 2 juli 2017 hölls Loppisrace på Källbacken i Nykarleby, där Lars Backlunds murarverktyg var till salu.",
       "people": [
-        "Kenneth Backlund"
+        "Kenneth Backlund",
+        "Lars Backlund"
       ],
       "places": [
         "Källbacken",
-        "Grev Tottgatan 7"
+        "Backlunds gård på Grev Tottgatan"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Bröderna Eng",
+      "place": "Tellblocksfabriken",
+      "relation": "ran",
+      "startYear": 1950
+    }
+  ],
+  "images": [],
   "contentHash": "d11190b4c3b8b7c7a124dbccbf36807c04e8f41d67300fe5c5f5fbae7caf4ee7",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T11:01:15.664Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

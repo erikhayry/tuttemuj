@@ -1,28 +1,32 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/fordon/ralsbuss70.html",
   "title": "Rälsbuss vid Kovjoki station 1970",
-  "summary": "En rälsbuss vid Kovjoki station i augusti 1970 på tur mellan Seinäjoki och Karleby. Sidan förklarar också vad tågen kallades och hur de skilde sig från motorvagnar.",
+  "summary": "En rälsbuss på väg norrut står vid Kovjoki station i augusti 1970, på turen mellan Seinäjoki och Karleby. Folk kallade tågen ”Blå tågi” och ”Blåhattar”. Persontrafiken från Kovjoki upphörde den 29 maj 1985 och från Jeppo 1991.",
   "topics": [
     "järnväg",
-    "Kovjoki",
-    "rälsbuss"
+    "rälsbuss",
+    "tåg"
   ],
   "people": [
     {
       "name": "Reino Kalliomäki",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotograf."
+      "roles": [
+        "fotograf"
+      ],
+      "description": "Tog bilden och gav fakta om tåget."
     },
     {
       "name": "Anders Fors d.ä.",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Berättade om namnen på rälsbussarna."
     },
     {
       "name": "Kenneth Saarikoski",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Åkte 1979 från Seinäjoki till Jeppo med en rälsbuss."
     }
   ],
   "places": [
@@ -30,6 +34,13 @@
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
+      "description": "Järnvägsstation där persontrafiken upphörde 1985.",
+      "uses": [
+        {
+          "use": "järnvägsstation",
+          "endYear": 1985
+        }
+      ],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
@@ -42,18 +53,29 @@
     {
       "name": "Jeppo station",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Järnvägsstation där persontrafiken upphörde 1991.",
+      "uses": [
+        {
+          "use": "järnvägsstation",
+          "endYear": 1991
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Rälsbuss vid Kovjoki station",
+      "title": "Rälsbuss fotograferas vid Kovjoki station",
       "date": {
         "year": 1970,
         "month": 8,
-        "circa": false
+        "circa": false,
+        "text": "i augusti 1970"
       },
-      "people": [],
+      "description": "Reino Kalliomäki fotograferade i augusti 1970 en rälsbuss på väg norrut vid Kovjoki station.",
+      "people": [
+        "Reino Kalliomäki"
+      ],
       "places": [
         "Kovjoki station"
       ]
@@ -64,8 +86,10 @@
         "year": 1985,
         "month": 5,
         "day": 29,
-        "circa": false
+        "circa": false,
+        "text": "den 29 maj 1985"
       },
+      "description": "Den 29 maj 1985 upphörde persontrafiken från Kovjoki station.",
       "people": [],
       "places": [
         "Kovjoki station"
@@ -77,8 +101,10 @@
         "year": 1991,
         "month": 6,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 juni 1991"
       },
+      "description": "Den 2 juni 1991 upphörde persontrafiken från Jeppo station.",
       "people": [],
       "places": [
         "Jeppo station"
@@ -86,8 +112,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kovjoki station"
+      ],
+      "year": 1970
+    }
+  ],
   "contentHash": "b140f2aec41fef7195d52a19e04d35020892920d34bbabd8d8760a0e8a2d8b63",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

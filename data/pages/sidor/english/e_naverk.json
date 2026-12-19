@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/english/e_naverk.htm",
-  "title": "The church",
-  "summary": "Engelsk text om Nykarleby kyrka som byggdes 1708 och är en av Finlands äldsta träkyrkor i bruk. Beskriver socknens bildande 1607, Daniel Hjulströms takmålningar 1749–50, Johan Alms utsmyckning, restaureringen 1987–93 och klockstapeln från 1702.",
+  "title": "Nykarleby kyrka",
+  "summary": "Nykarleby kyrka från 1708 är en av Finlands äldsta träkyrkor som ännu används av sin församling. Daniel Hjulström målade innertaket 1749–50 med änglar, basuner och mörka moln, och Johan Alm smyckade altare och predikstol. Sidan visar också en tidig souvenir, en tavla i näverram märkt 1901.",
   "topics": [
-    "kyrkan",
-    "takmålningar",
-    "kyrkohistoria"
+    "kyrka",
+    "kyrkomålning",
+    "souvenir",
+    "restaurering"
   ],
   "people": [
     {
@@ -13,33 +14,40 @@
       "alternateNames": [],
       "roles": [
         "konstnär"
-      ]
+      ],
+      "description": "Från Östergötland; målade kyrkans innertak och altartriptyk."
     },
     {
       "name": "Johan Alm",
       "alternateNames": [],
       "roles": [
         "konstnär"
-      ]
+      ],
+      "description": "Bidrog till kyrkans utsmyckning, särskilt altaret och predikstolen."
     },
     {
       "name": "Lennart Segerstråle",
       "alternateNames": [],
       "roles": [
-        "professor"
-      ]
+        "professor",
+        "konstnär"
+      ],
+      "description": "Gjorde målningarna i korfönstren."
     },
     {
       "name": "August Ahlnäs",
       "alternateNames": [],
       "roles": [
         "lärare"
-      ]
+      ],
+      "description": "Skänkte korfönstrens målningar till kyrkan."
     },
     {
       "name": "Henry Byskata",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "skribent"
+      ]
     }
   ],
   "places": [
@@ -47,6 +55,13 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Träkyrka från 1708 med plats för 950 personer.",
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1708
+        }
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -60,6 +75,7 @@
       "name": "Klockstapeln",
       "kind": "building",
       "alternateNames": [],
+      "description": "Byggd 1702, med tre klockor.",
       "geo": {
         "lat": 63.5228438,
         "lng": 22.527364,
@@ -72,24 +88,14 @@
   ],
   "events": [
     {
-      "title": "Socknen utskiljs från Pedersöre",
+      "title": "Nykarleby församling bildas",
       "date": {
         "year": 1607,
         "circa": false
       },
+      "description": "År 1607 skildes Nykarleby församling från Pedersöre, och en mindre träkyrka byggdes.",
       "people": [],
       "places": []
-    },
-    {
-      "title": "Kyrkan byggs",
-      "date": {
-        "year": 1708,
-        "circa": false
-      },
-      "people": [],
-      "places": [
-        "Nykarleby kyrka"
-      ]
     },
     {
       "title": "Klockstapeln byggs",
@@ -97,23 +103,39 @@
         "year": 1702,
         "circa": false
       },
+      "description": "Klockstapeln vid Nykarleby kyrka byggdes 1702 och har tre klockor.",
       "people": [],
       "places": [
         "Klockstapeln"
       ]
     },
     {
-      "title": "Takmålningarna utförs",
+      "title": "Nykarleby kyrka byggs",
+      "date": {
+        "year": 1708,
+        "circa": false
+      },
+      "description": "Nykarleby kyrka byggdes 1708 och ersatte en mindre träkyrka som hade blivit för trång.",
+      "people": [],
+      "places": [
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Takmålningarna blir färdiga",
       "date": {
         "year": 1749,
         "endYear": 1750,
         "circa": false,
         "text": "1749—50"
       },
+      "description": "Åren 1749–50 fullbordade Daniel Hjulström målningarna i Nykarleby kyrkas innertak.",
       "people": [
         "Daniel Hjulström"
       ],
-      "places": []
+      "places": [
+        "Nykarleby kyrka"
+      ]
     },
     {
       "title": "Kyrkan restaureras",
@@ -123,15 +145,41 @@
         "circa": false,
         "text": "1987—1993"
       },
+      "description": "Nykarleby kyrka restaurerades 1987–1993; kyrkan och klockstapeln målades om och fick nytt koppartak.",
       "people": [],
       "places": [
-        "Nykarleby kyrka"
+        "Nykarleby kyrka",
+        "Klockstapeln"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Daniel Hjulström",
+      "place": "Nykarleby kyrka",
+      "relation": "worked",
+      "startYear": 1749,
+      "endYear": 1750
+    },
+    {
+      "person": "Johan Alm",
+      "place": "Nykarleby kyrka",
+      "relation": "worked"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby kyrka"
+      ],
+      "year": 1901
+    }
+  ],
   "contentHash": "8a635ca5d2923b667b28619e16079e0633da86058f035caa04f3267ebe0f5213",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:32:54.023Z"
 }

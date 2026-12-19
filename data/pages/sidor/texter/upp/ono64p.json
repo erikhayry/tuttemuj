@@ -1,42 +1,43 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/ono64p.htm",
   "title": "Utsikt över staden från ostnordost 1964",
-  "summary": "Flygbild från 1964 där Atto Marklunds bilskrot syns vid Grev Tottgatan. Kommentaren berättar att han byggde två gårdar där och att den södra köptes av stadsbyggmästare Nils Levlin.",
+  "summary": "Flygfotot från 1964 visar Alfons \"Atto\" Marklunds bilskrot vid Grev Tottgatan. Han byggde två gårdar där, först en liten nära bäcken och sedan en i kalksandsten. Den senare köptes av stadsbyggmästare Nils Levlin när Marklund flyttade till Köping.",
   "topics": [
-    "flygbilder",
-    "Grev Tottgatan",
+    "flygfoto",
     "gårdar"
   ],
   "people": [
     {
-      "name": "Atto Marklund",
+      "name": "Alfons Marklund",
       "alternateNames": [
-        "Alfons Marklund"
+        "Atto",
+        "Attu"
       ],
-      "roles": [
-        "bilskrotsägare"
-      ]
+      "roles": [],
+      "description": "Hade bilskrot och byggde två gårdar vid Grev Tottgatan. Flyttade till Köping."
     },
     {
       "name": "Nils Levlin",
       "alternateNames": [],
       "roles": [
         "stadsbyggmästare"
-      ]
+      ],
+      "description": "Köpte Marklunds kalksandstensgård."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "roles": [],
+      "description": "Tillhandahöll bilden ur stadens arkiv."
     }
   ],
   "places": [
     {
       "name": "Grev Tottgatan",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Grev Tott gatan"
+      ],
       "geo": {
         "lat": 63.5260036,
         "lng": 22.5362541,
@@ -48,29 +49,83 @@
     },
     {
       "name": "Marklunds bilskrot",
+      "kind": "other",
+      "alternateNames": [],
+      "address": "Grev Tott gatan",
+      "uses": [
+        {
+          "use": "bilskrot"
+        }
+      ],
+      "geo": {
+        "lat": 63.52572929999999,
+        "lng": 22.5390237,
+        "match": "address",
+        "gazetteerName": "grev tott gatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Marklunds gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Grev Tott gatan",
+      "description": "Gård med kalksandstensfasad på gatans södra sida.",
+      "geo": {
+        "lat": 63.52572929999999,
+        "lng": 22.5390237,
+        "match": "address",
+        "gazetteerName": "grev tott gatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Ahlströms bastu",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Syns på bilden men är riven.",
+      "uses": [
+        {
+          "use": "bastu"
+        }
+      ]
     }
   ],
-  "events": [
-    {
-      "title": "Utsikt över staden från ostnordost",
-      "date": {
-        "year": 1964,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Alfons Marklund",
+      "place": "Marklunds bilskrot",
+      "relation": "ran"
+    },
+    {
+      "person": "Alfons Marklund",
+      "place": "Marklunds gård",
+      "relation": "built"
+    },
+    {
+      "person": "Nils Levlin",
+      "place": "Marklunds gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Marklunds bilskrot",
+        "Grev Tottgatan",
+        "Ahlströms bastu"
+      ],
+      "year": 1964
+    }
+  ],
   "contentHash": "b2c58ec6f3c4021514d107fdcb97e104f1bfe65feb98e5e3581ed434c88b5810",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

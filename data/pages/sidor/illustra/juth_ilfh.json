@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/illustra/juth_ilfh.html",
-  "title": "Juthas slagfält, träsnitt ur Förr och nu",
-  "summary": "Ett träsnitt av slaget vid Juthas ur tidskriften Förr och nu, köpt via Tradera. Bildtexten berättar att en svensk styrka under von Döbeln besegrade en större rysk styrka 1808.",
+  "title": "Juthas slagfält ur Förr och nu",
+  "summary": "Slaget vid Juthas den 13 september 1808 på ett träsnitt ur den svenska tidskriften Förr och nu, som gavs ut 1870–1891. En svensk styrka under von Döbeln besegrade här en mycket större rysk styrka.",
   "topics": [
-    "Juthas",
-    "finska kriget",
-    "träsnitt"
+    "1808–09 års krig",
+    "träsnitt",
+    "konst"
   ],
   "people": [
     {
@@ -15,23 +15,32 @@
       ],
       "roles": [
         "befälhavare"
-      ]
+      ],
+      "description": "Ledde den svenska styrkan vid Juthas."
     }
   ],
   "places": [
     {
-      "name": "Juthas slagfält",
+      "name": "Juthas",
       "kind": "landmark",
       "alternateNames": [
-        "Juthas",
-        "Jutas"
+        "Jutas",
+        "Juutas"
+      ],
+      "description": "Slagfält utanför Nykarleby.",
+      "uses": [
+        {
+          "use": "slagfält",
+          "startYear": 1808,
+          "endYear": 1808
+        }
       ],
       "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
+        "lat": 63.4965492,
+        "lng": 22.523442,
         "match": "name",
-        "gazetteerName": "juthas slagfält",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     }
@@ -43,19 +52,31 @@
         "year": 1808,
         "month": 9,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 september 1808"
       },
+      "description": "Den 13 september 1808 besegrade en svensk styrka under von Döbeln en mycket större rysk styrka vid Juthas utanför Nykarleby.",
       "people": [
         "Georg Carl von Döbeln"
       ],
       "places": [
-        "Juthas slagfält"
+        "Juthas"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Juthas"
+      ]
+    }
+  ],
   "contentHash": "78a1a15f68cbbec4be3646369d5ff8a16a74e0bf6089974520e42f40f035daec",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

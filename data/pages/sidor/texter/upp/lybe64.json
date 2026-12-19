@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/lybe64.htm",
   "title": "Lybecksgatan 1964",
-  "summary": "Foton av Lybecksgatan från vattentornet och esplanaden 1964, med uppgifter om gårdar och om hur Topeliusgatan stängdes när vattentornet färdigställdes. Bilderna är tagna av Rafael Sjöblom.",
+  "summary": "När vattentornet stod klart 1964 lades en del av Topeliusgatan igen, mellan esplanaden och Mathesiusgatan. Rafael Sjöbloms bilder visar Lybecksgatan från tornet och från esplanaden, med gårdar som Karleborg, Winters och Bergstens längs gatan.",
   "topics": [
+    "foto",
     "gator",
-    "vattentornet",
-    "Lybecksgatan",
-    "stadsbild"
+    "vattentorn"
   ],
   "people": [
     {
@@ -14,44 +13,26 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      ],
+      "description": "Tog bilderna."
     },
     {
       "name": "Joel Hägglund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hans gård låg på tomten till vänster i bilden."
     },
     {
       "name": "Demeitrius Knutar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hans gård låg på gatans vänstra sida."
     },
     {
-      "name": "Järnefeldt",
+      "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Winter",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Semskar",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Bergsten",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Tillhandahöll bilderna."
     }
   ],
   "places": [
@@ -59,6 +40,7 @@
       "name": "Lybecksgatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Visas från vattentornet och från esplanaden 1964.",
       "geo": {
         "lat": 63.5242987,
         "lng": 22.536147,
@@ -72,6 +54,7 @@
       "name": "Topeliusgatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Delen mellan esplanaden och Mathesiusgatan lades igen 1964.",
       "geo": {
         "lat": 63.52467191532589,
         "lng": 22.53363920559916,
@@ -82,29 +65,37 @@
       }
     },
     {
-      "name": "Mathesiusgatan",
-      "kind": "street",
+      "name": "Vattentornet",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Blev färdigt 1964.",
+      "uses": [
+        {
+          "use": "vattentorn",
+          "startYear": 1964
+        }
+      ],
       "geo": {
-        "lat": 63.5230674,
-        "lng": 22.5377496,
+        "lat": 63.524336,
+        "lng": 22.5377093,
         "match": "name",
-        "gazetteerName": "mathesiusgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     },
     {
-      "name": "Gustav Adolfsgatan",
-      "kind": "street",
+      "name": "Karleborg",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Taket syns till höger på bilden från vattentornet.",
       "geo": {
-        "lat": 63.5234563,
-        "lng": 22.5335698,
+        "lat": 63.52419927115089,
+        "lng": 22.536381564668112,
         "match": "name",
-        "gazetteerName": "gustav adolfsgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
+        "gazetteerName": "karleborg",
+        "gazetteerKind": "building",
+        "source": "manual"
       }
     },
     {
@@ -121,52 +112,90 @@
       }
     },
     {
-      "name": "Karleborg",
+      "name": "Joel Hägglunds gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Demeitrius Knutars gård",
       "kind": "building",
       "alternateNames": [],
+      "address": "Lybecksgatan",
       "geo": {
-        "lat": 63.52419927115089,
-        "lng": 22.536381564668112,
-        "match": "name",
-        "gazetteerName": "karleborg",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "address",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
-      "name": "Vattentornet",
-      "kind": "landmark",
+      "name": "Järnefeldts",
+      "kind": "building",
       "alternateNames": [],
+      "address": "Lybecksgatan",
       "geo": {
-        "lat": 63.524336,
-        "lng": 22.5377093,
-        "match": "name",
-        "gazetteerName": "vattentornet",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "address",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
-      "name": "Esplanaden",
-      "kind": "street",
+      "name": "Winters",
+      "kind": "building",
       "alternateNames": [],
+      "address": "Lybecksgatan",
       "geo": {
-        "lat": 63.5222646,
-        "lng": 22.5305322,
-        "match": "name",
-        "gazetteerName": "esplanaden",
-        "gazetteerKind": "district",
-        "source": "manual"
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "address",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Semskars",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Lybecksgatan",
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "address",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bergstens",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Lybecksgatan",
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "address",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     }
   ],
   "events": [
     {
-      "title": "Vattentornet färdigställs och Topeliusgatan läggs igen",
+      "title": "Vattentornet blir färdigt och Topeliusgatan läggs igen",
       "date": {
         "year": 1964,
-        "circa": false
+        "circa": false,
+        "text": "1964"
       },
+      "description": "När vattentornet i Nykarleby färdigställdes 1964 lades Topeliusgatan igen mellan esplanaden och Mathesiusgatan.",
       "people": [],
       "places": [
         "Vattentornet",
@@ -175,8 +204,46 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Joel Hägglund",
+      "place": "Joel Hägglunds gård",
+      "relation": "owned"
+    },
+    {
+      "person": "Demeitrius Knutar",
+      "place": "Demeitrius Knutars gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Lybecksgatan",
+        "Karleborgsgatan",
+        "Joel Hägglunds gård",
+        "Karleborg"
+      ],
+      "year": 1964
+    },
+    {
+      "image": 2,
+      "places": [
+        "Lybecksgatan",
+        "Demeitrius Knutars gård",
+        "Järnefeldts",
+        "Winters",
+        "Karleborg",
+        "Semskars",
+        "Bergstens"
+      ],
+      "year": 1964
+    }
+  ],
   "contentHash": "896402f0c04a5e6eb88ad0dba1ed784fe27931f4efd34cf54d1dbdb8a51edec5",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

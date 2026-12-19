@@ -1,29 +1,119 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/gastbok/2004gb.htm",
   "title": "Gästbok 2004",
-  "summary": "Hälsningar från 2004 med tack för webbplatsen och minnen från bland annat nätingsfiske. En besökare hittade bilder till en bok hon skrev.",
+  "summary": "Utflyttade från Nykarleby skriver hem i gästboken 2004, från bland annat Åland, Shanghai, Vancouver och Texas. Många berättar om hemlängtan, släktband till Kovjoki och Sundby och dialekten som aldrig släpper taget.",
   "topics": [
     "gästbok",
-    "Nykarlebyvyer",
-    "nätingsfiske"
+    "utflyttade",
+    "minnen"
   ],
   "people": [
     {
-      "name": "Klara Mårtens Ekblad",
+      "name": "Karl-Johan Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handlande"
+      ],
+      "description": "Ägde en affär i Nykarleby som sonen Axel tog över."
     },
     {
-      "name": "Stig Haglund",
+      "name": "Axel Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "handlande"
+      ],
+      "description": "Tog över fadern Karl-Johan Pensars affär."
+    },
+    {
+      "name": "Rosa Nylund",
+      "alternateNames": [
+        "Rosa Mårtens"
+      ],
+      "roles": [],
+      "description": "Född Mårtens, gift med Hannes Nylund. Finns på foton om nejonögonfiske."
+    },
+    {
+      "name": "Hannes Nylund",
+      "alternateNames": [
+        "Hannes"
+      ],
+      "roles": [],
+      "description": "Gift med Rosa Nylund."
+    },
+    {
+      "name": "Edvard Berglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Från Kovjoki."
+    },
+    {
+      "name": "Herman Sundvik",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Från Sundby, gift med Alexandra Sundvik."
+    },
+    {
+      "name": "Alexandra Sundvik",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Från Sundby, gift med Herman Sundvik."
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Kovjoki",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.54094130000001,
+        "lng": 22.696428,
+        "match": "name",
+        "gazetteerName": "kovjoki",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sundby",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Pyysbacka",
+      "kind": "district",
+      "alternateNames": [
+        "Pysbacka"
+      ],
+      "description": "Plats i Sundby."
+    },
+    {
+      "name": "Högbacka",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Här var Stig Haglund och familjen Mårtens grannar.",
+      "geo": {
+        "lat": 63.5329078,
+        "lng": 22.5301899,
+        "match": "name",
+        "gazetteerName": "högbacka hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Edvard Berglund",
+      "place": "Kovjoki",
+      "relation": "lived"
+    }
+  ],
+  "images": [],
   "contentHash": "8e841086e475074936ae2ea1b976cfd28f5a1f04778543cfc09688a88f164b3e",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

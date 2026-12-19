@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/filateli/fil_frim.htm",
-  "title": "Frimärken med Nykarlebyanknytning",
-  "summary": "Sammanställning av frimärken med anknytning till Nykarleby: Topelius 1948 och 1968, von Döbeln 1955, stadens 350-årsfrimärke 1970, postvägskartan 1985, ladorna i Kovjoki 2016 och Topelius 2018. Sidan innehåller också en del om de rivna ladorna i Kovjoki.",
+  "title": "Frimärken med anknytning till Nykarleby",
+  "summary": "Nykarleby har satt få men fina spår på frimärken: Topelius, von Döbeln, Rådhuset till stadens 350-årsjubileum 1970 och de tre ladorna i Kovjoki 2016. Ladorna byggdes av Sten Backlund 1964–65 och revs i december 2020, så frimärket visar något som inte längre finns.",
   "topics": [
     "filateli",
     "frimärken",
+    "lador",
     "Topelius",
-    "Kovjoki",
-    "lador"
+    "stadsjubileum"
   ],
   "people": [
     {
@@ -18,69 +18,87 @@
       ]
     },
     {
-      "name": "Johan Ludvig Runeberg",
+      "name": "von Döbeln",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Fredrik Pacius",
+      "name": "Albert Edelfelt",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Antti Lehmus",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Filatelist vars intresse väcktes av postvägskartans minivärdearksark."
+      "roles": [
+        "konstnär"
+      ]
     },
     {
       "name": "Sten Backlund",
       "alternateNames": [],
       "roles": [],
-      "description": "Byggde ladorna på Tjyton 1964–65."
+      "description": "Byggde ladorna på Tjyton i Kovjoki."
+    },
+    {
+      "name": "Maria Sjöblom",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Barn till Sten Backlund; berättar om ladorna."
+    },
+    {
+      "name": "Irene Backlund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Maria Sjöbloms farmor på Högbacka."
+    },
+    {
+      "name": "Frans Backlund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Maria Sjöbloms farfar på Högbacka."
+    },
+    {
+      "name": "Risto Sihvola",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ],
+      "description": "Tog bilden av Kovjokiladorna."
+    },
+    {
+      "name": "Satu Lusa",
+      "alternateNames": [],
+      "roles": [
+        "grafiker"
+      ]
     },
     {
       "name": "Timo Berry",
       "alternateNames": [],
       "roles": [
         "formgivare"
+      ],
+      "description": "Formgav Topeliusmärket 2018."
+    },
+    {
+      "name": "Antti Lehmus",
+      "alternateNames": [],
+      "roles": [
+        "filatelist"
       ]
     }
   ],
   "places": [
     {
-      "name": "Rådhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Motiv på stadens 350-årsfrimärke 1970, på platsen där Trivialskolan verkade 1640–84.",
-      "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
-        "match": "name",
-        "gazetteerName": "rådhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Nykarleby kyrka",
+      "name": "ladorna på Tjyton",
       "kind": "building",
       "alternateNames": [
-        "kyrkan"
+        "ladorna i Kovjoki"
       ],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Holmströms/Sandqvists gård",
-      "kind": "farm",
-      "alternateNames": []
+      "description": "Tre lador väster om riksväg 8 mellan Kovjokivägen och Källmossvägen. Byggda 1964–65 på plintar, rivna i december 2020.",
+      "uses": [
+        {
+          "use": "lada",
+          "startYear": 1964,
+          "endYear": 2020
+        }
+      ]
     },
     {
       "name": "Kovjoki",
@@ -96,134 +114,279 @@
       }
     },
     {
-      "name": "Tjyton",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Plats för tre lador byggda 1964–65."
-    },
-    {
-      "name": "Nabbas hemman",
+      "name": "Nabbas",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Stockarna till ladorna höggs här i Kovjoki."
+      "description": "Hemman i Kovjoki där stockarna till ladorna höggs."
     },
     {
-      "name": "Kovjokivägen",
-      "kind": "street",
+      "name": "Högbacka",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Här stod Irene och Frans Backlunds gård, som revs 1961/62. Takteglet kom till nytta på ladorna.",
       "geo": {
-        "lat": 63.52817249999999,
-        "lng": 22.6088869,
+        "lat": 63.5329078,
+        "lng": 22.5301899,
         "match": "name",
-        "gazetteerName": "kovjokivägen",
-        "gazetteerKind": "street",
+        "gazetteerName": "högbacka hemman",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Motivet på jubileumsfrimärket 1970; står där Trivialskolan låg.",
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Trivialskolan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg på Rådhusets plats.",
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1640,
+          "endYear": 1684
+        }
+      ],
+      "geo": {
+        "lat": 63.521920603003906,
+        "lng": 22.52700863939408,
+        "match": "name",
+        "gazetteerName": "trivialskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Syns i bakgrunden på frimärket från 1970, då med grönmålat plåttak.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
         "source": "nkby-2018"
       }
     },
     {
-      "name": "Källmossvägen",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Idrotts-ungdomsgården",
+      "name": "Holmströms gård",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Plats för jubileumsfesten 23 augusti 1970."
+      "alternateNames": [
+        "Sandqvists gård"
+      ],
+      "description": "Skymtar längst till höger på frimärket från 1970.",
+      "geo": {
+        "lat": 63.52334137631144,
+        "lng": 22.526668366978203,
+        "match": "name",
+        "gazetteerName": "holmströms gård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
-      "name": "Stads-/kyrkbrunnen",
+      "name": "Kyrkbrunnen",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [
+        "Stadsbrunnen"
+      ],
+      "description": "Tidigare använd för vattning av hästar och som brandbrunn; sedan flyttad.",
+      "uses": [
+        {
+          "use": "brunn"
+        }
+      ],
+      "geo": {
+        "lat": 63.52281787172463,
+        "lng": 22.527306701582177,
+        "match": "name",
+        "gazetteerName": "kyrkbrunnen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Idrottsgården",
+      "kind": "building",
+      "alternateNames": [
+        "Idrotts- och ungdomsgården"
+      ],
+      "description": "Här hölls jubileumsfesten den 23 augusti 1970.",
+      "geo": {
+        "lat": 63.52068762498356,
+        "lng": 22.514781434637346,
+        "match": "name",
+        "gazetteerName": "idrotts- och ungdomsgården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Röda Korsserie med Zacharias Topelius utges",
+      "title": "Topelius på Röda Korsets frimärke",
       "date": {
         "year": 1948,
         "month": 5,
         "day": 10,
         "circa": false
       },
+      "description": "Den 10 maj 1948 gavs en Röda Korsserie ut med bland andra Zacharias Topelius.",
       "people": [
         "Zacharias Topelius"
       ],
       "places": []
     },
     {
-      "title": "Röda Korsserie med von Döbeln utges",
+      "title": "von Döbeln på frimärke",
       "date": {
         "year": 1955,
         "month": 11,
         "day": 24,
         "circa": false
       },
-      "people": [],
+      "description": "Den 24 november 1955 kom en Röda Korsserie med Albert Edelfelts bilder till Fänrik Ståls sägner, bland dem von Döbeln.",
+      "people": [
+        "von Döbeln",
+        "Albert Edelfelt"
+      ],
       "places": []
     },
     {
-      "title": "Topelius 150-årsfrimärke utges",
+      "title": "Backlunds gård på Högbacka rivs",
+      "date": {
+        "year": 1961,
+        "endYear": 1962,
+        "circa": false,
+        "text": "1961/62"
+      },
+      "description": "Irene och Frans Backlunds gård på Högbacka revs 1961 eller 1962.",
+      "people": [
+        "Irene Backlund",
+        "Frans Backlund"
+      ],
+      "places": [
+        "Högbacka"
+      ]
+    },
+    {
+      "title": "Ladorna på Tjyton byggs",
+      "date": {
+        "year": 1964,
+        "endYear": 1965,
+        "circa": false,
+        "text": "1964–65"
+      },
+      "description": "Åren 1964–65 byggde Sten Backlund tre lador på Tjyton i Kovjoki, med stockar från Nabbas hemman och takpannor från Högbacka.",
+      "people": [
+        "Sten Backlund"
+      ],
+      "places": [
+        "ladorna på Tjyton",
+        "Nabbas",
+        "Högbacka"
+      ]
+    },
+    {
+      "title": "Frimärke till Topelius 150-årsdag",
       "date": {
         "year": 1968,
         "month": 1,
         "day": 14,
         "circa": false
       },
+      "description": "Den 14 januari 1968 gavs ett frimärke ut när det var 150 år sedan Zacharias Topelius föddes.",
       "people": [
         "Zacharias Topelius"
       ],
       "places": []
     },
     {
-      "title": "Nykarlebyfrimärket utges till stadens 350-årsjubileum",
+      "title": "Nykarleby får ett eget frimärke",
       "date": {
         "year": 1970,
         "month": 8,
         "day": 21,
         "circa": false
       },
+      "description": "Den 21 augusti 1970 gavs ett frimärke med Rådhuset ut när Nykarleby stad fyllde 350 år.",
       "people": [],
       "places": [
-        "Rådhuset"
+        "Rådhuset",
+        "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Jubileumsfest i Idrotts-ungdomsgården",
+      "title": "Jubileumsfest i Idrottsgården",
       "date": {
         "year": 1970,
         "month": 8,
         "day": 23,
         "circa": false
       },
+      "description": "Söndagen den 23 augusti 1970 firades stadens 350 år med en fest i Idrottsgården i Nykarleby.",
       "people": [],
       "places": [
-        "Idrotts-ungdomsgården"
+        "Idrottsgården"
       ]
     },
     {
-      "title": "Miniatyrark med postvägskarta från 1698 utges",
+      "title": "Gammal postkarta på frimärke",
       "date": {
         "year": 1985,
         "month": 10,
         "day": 16,
         "circa": false
       },
+      "description": "Den 16 oktober 1985 gavs ett miniatyrark ut med en karta över postvägarna 1698, där Nykarleby finns med.",
       "people": [],
       "places": []
     },
     {
-      "title": "Frimärkshäfte med lador i Kovjoki utges",
+      "title": "Kovjokiladorna på frimärke",
       "date": {
         "year": 2016,
         "month": 5,
         "day": 6,
         "circa": false
       },
-      "people": [],
+      "description": "Den 6 maj 2016 gavs ett frimärke ut med Risto Sihvolas foto av ladorna i Kovjoki, valt bland över 4 300 tävlingsbilder.",
+      "people": [
+        "Risto Sihvola",
+        "Satu Lusa"
+      ],
       "places": [
-        "Kovjoki"
+        "ladorna på Tjyton"
       ]
+    },
+    {
+      "title": "Topelius jubileumsfrimärke",
+      "date": {
+        "year": 2018,
+        "month": 1,
+        "day": 24,
+        "circa": false
+      },
+      "description": "Den 24 januari 2018 gavs ett miniatyrark av Timo Berry ut, 200 år efter Zacharias Topelius födelse.",
+      "people": [
+        "Zacharias Topelius",
+        "Timo Berry"
+      ],
+      "places": []
     },
     {
       "title": "Ladorna i Kovjoki rivs",
@@ -232,41 +395,43 @@
         "month": 12,
         "circa": false
       },
+      "description": "I december 2020 revs de tre ladorna i Kovjoki som hade funnits på ett frimärke.",
       "people": [],
       "places": [
-        "Kovjoki"
-      ]
-    },
-    {
-      "title": "Topelius jubileumsfrimärke utges",
-      "date": {
-        "year": 2018,
-        "month": 1,
-        "day": 24,
-        "circa": false
-      },
-      "people": [
-        "Zacharias Topelius"
-      ],
-      "places": []
-    },
-    {
-      "title": "Ladorna på Tjyton byggs",
-      "date": {
-        "year": 1964,
-        "circa": false
-      },
-      "people": [
-        "Sten Backlund"
-      ],
-      "places": [
-        "Tjyton"
+        "ladorna på Tjyton"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Sten Backlund",
+      "place": "ladorna på Tjyton",
+      "relation": "built",
+      "startYear": 1964,
+      "endYear": 1965
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1985
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1986
+    },
+    {
+      "image": 4,
+      "places": [],
+      "year": 2018
+    }
+  ],
   "contentHash": "df3e3e32346585aac1a586063eccbb52b7fe973d96afb4feb784e4ca6a6ad987",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:32:54.023Z"
 }

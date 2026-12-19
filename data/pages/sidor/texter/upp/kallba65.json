@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/kallba65.htm",
   "title": "Källbacken från sydost 1965",
-  "summary": "Flygbild över Källbacken från sydost 1965 med elevhemmets gårdsbyggnad och flera gårdar som Lars Pensar pekar ut. Fotot är ett av Rafael Sjöbloms negativ som Stig Haglund skannat.",
+  "summary": "Rafael Sjöbloms foto från 1965 visar Källbacken med elevhemmets gårdsbyggnad och Hägglöfs gård. Vid Källbackgatan står också Björklunds gård, som senare fick ge plats för kalksandstenshuset.",
   "topics": [
-    "flygbilder",
-    "Källbacken",
-    "gårdar"
+    "foto",
+    "utsikt",
+    "rivna hus"
   ],
   "people": [
     {
@@ -13,42 +13,26 @@
       "alternateNames": [],
       "roles": [
         "fotograf"
-      ]
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": [
-        "digitaliserade"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll och kommenterade"
-      ]
+      ],
+      "description": "Tog bilden 1965."
     },
     {
       "name": "Reguel Lindén",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hans tidigare gård låg snett mot Hägglöfs."
     },
     {
       "name": "Sandelin",
       "alternateNames": [],
       "roles": [],
-      "description": "Ritade gården i tusch."
+      "description": "Ritade Lindéns gård i tusch."
     },
     {
-      "name": "Hägglöf",
+      "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Björklund",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Tillhandahöll och kommenterade bilden."
     }
   ],
   "places": [
@@ -66,11 +50,6 @@
       }
     },
     {
-      "name": "Elevhemmet",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Källbackgatan",
       "kind": "street",
       "alternateNames": [],
@@ -82,26 +61,68 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Flygfoto över Källbacken från sydost",
-      "date": {
-        "year": 1965,
-        "circa": false
-      },
-      "people": [
-        "Rafael Sjöblom"
-      ],
-      "places": [
-        "Källbacken"
+      "name": "Elevhemmet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gårdsbyggnaden syns på bilden.",
+      "uses": [
+        {
+          "use": "elevhem"
+        }
       ]
+    },
+    {
+      "name": "Hägglöfs gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Reguel Lindéns gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Björklunds gård",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Källbackgatan",
+      "description": "Ersattes av kalksandstenshuset.",
+      "geo": {
+        "lat": 63.52501299999999,
+        "lng": 22.5386757,
+        "match": "address",
+        "gazetteerName": "källbackgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Reguel Lindén",
+      "place": "Reguel Lindéns gård",
+      "relation": "owned"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Källbacken",
+        "Elevhemmet",
+        "Hägglöfs gård",
+        "Björklunds gård"
+      ],
+      "year": 1965
+    }
+  ],
   "contentHash": "37c7d006d53363fd9fa8174ab0740a6a66456c59329555998a445b8b60a644ba",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

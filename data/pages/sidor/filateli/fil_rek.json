@@ -1,18 +1,35 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/filateli/fil_rek.html",
   "title": "WÄRDE-stämplar och rekommenderingsetiketter använda i Nykarleby",
-  "summary": "Om hur rekommenderade brev märktes i Nykarleby, med många etikettvarianter från 1896 till 1988 och en typologi över dem. Sidan har också en etikett från Kovjoki.",
+  "summary": "Från den 1 november 1882 skulle rekommenderade brev märkas med ett R, och året därpå kom etiketterna. Sidan visar Nykarlebys etiketter från 1896 till 1988, en från Kovjoki 1977, och en tabell över hur typsnitt, ramar och språk har växlat.",
   "topics": [
     "filateli",
     "post",
-    "rekommenderade brev"
+    "rekommenderade brev",
+    "typologi"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Soile Siltala",
+      "alternateNames": [],
+      "roles": [
+        "bibliotekarie"
+      ],
+      "description": "Gav uppgifter från Postmuseets bibliotek."
+    },
+    {
+      "name": "Paul Lindholm",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Avsändare av ett brev från Rajåker 1982."
+    }
+  ],
   "places": [
     {
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Hade egna rekommenderingsetiketter; en är känd från 1977.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -21,17 +38,33 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Rajåker",
+      "kind": "district",
+      "alternateNames": [],
+      "address": "Rajåker, 66900 Nykarleby",
+      "description": "Avsändaradress på ett rekommenderat brev 1982.",
+      "geo": {
+        "lat": 63.51610819236524,
+        "lng": 22.535090149581507,
+        "match": "name",
+        "gazetteerName": "rajåkern",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "R-stämpel införs för rekommenderade brev",
+      "title": "R-stämpel på rekommenderade brev",
       "date": {
         "year": 1882,
         "month": 11,
         "day": 1,
         "circa": false
       },
+      "description": "Från den 1 november 1882 skulle rekommenderade brev i Finland få en R-stämpel i stället för stämpeln WÄRDE.",
       "people": [],
       "places": []
     },
@@ -43,39 +76,19 @@
         "day": 1,
         "circa": false
       },
+      "description": "Den 1 januari 1883 infördes R-etiketter för rekommenderade brev.",
       "people": [],
       "places": []
     },
     {
-      "title": "Rekommenderingsetikett används i Nykarleby",
-      "date": {
-        "year": 1896,
-        "month": 6,
-        "day": 25,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Brev från Nykarleby Andelsbank med snedtryckt etikett",
-      "date": {
-        "year": 1974,
-        "month": 6,
-        "day": 11,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Rekommenderingsetikett från Kovjoki",
+      "title": "Rekommenderat brev från Kovjoki",
       "date": {
         "year": 1977,
         "month": 11,
         "day": 22,
         "circa": false
       },
+      "description": "Den 22 november 1977 skickades ett rekommenderat brev med Kovjokis egen etikett.",
       "people": [],
       "places": [
         "Kovjoki"
@@ -83,8 +96,19 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Paul Lindholm",
+      "place": "Rajåker",
+      "relation": "lived",
+      "startYear": 1982,
+      "endYear": 1982
+    }
+  ],
+  "images": [],
   "contentHash": "39357c0cbde3b3f7bf04c7c11e7554786ab171d30a796554fc8be66ed46ad743",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:17:31.281Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:32:54.023Z"
 }

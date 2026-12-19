@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/trosknin.htm",
   "title": "Tröskning på Smedsbacka",
-  "summary": "En sällsynt arbetsbild från sekelskiftet visar tröskning med lokomobil och tröskverk vid Smedsbacka. Sidan berättar hur personerna på bilden identifierades 2005 och 2006, visar en kolorerad version och återger en rapport om tröskverk från Munsala i Österbottniska Posten 1938.",
+  "summary": "Vid sekelskiftet tröskades säden på Smedsbacka med Axel Lunds ångdrivna lokomobil. Alla på den sällsynta arbetsbilden var länge okända, tills Per-Erik Villman 2005 kände igen flera, bland dem lille Emil Forsells framför halmen. En notis från 1938 berättar om tröskandet i Munsala.",
   "topics": [
+    "jordbruk",
     "tröskning",
-    "lantbruk",
     "arbetsbilder",
     "lokomobil"
   ],
@@ -12,21 +12,38 @@
     {
       "name": "Axel Lund",
       "alternateNames": [],
-      "roles": [
-        "ägare av lokomobilen"
-      ]
+      "roles": [],
+      "description": "Ägde lokomobilen tillsammans med sin bror."
+    },
+    {
+      "name": "Teodor Lund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Son till Axel Lund."
+    },
+    {
+      "name": "Andersson",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Matade in säden i tröskverket, far till Tor Andersson."
     },
     {
       "name": "Emil Forsells",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Den lille gossen på bilden."
+    },
+    {
+      "name": "Yvonne Isaksson Forsells",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Sondotter till Emil Forsells."
     },
     {
       "name": "Per-Erik Villman",
       "alternateNames": [],
-      "roles": [
-        "identifierade personer på bilden"
-      ]
+      "roles": [],
+      "description": "Identifierade personerna på bilden."
     },
     {
       "name": "Stig Haglund",
@@ -34,23 +51,12 @@
       "roles": []
     },
     {
-      "name": "Yvonne Isaksson Forsells",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Bekräftade att pojken är hennes farfar."
-    },
-    {
-      "name": "Peter Gullback",
+      "name": "Sjöholm",
       "alternateNames": [],
       "roles": [
-        "kolorerade bilden"
-      ]
-    },
-    {
-      "name": "J. W. Nessler",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Hade också en lokomobil."
+        "bonde"
+      ],
+      "description": "Bonde i Storsved med eget tröskverk."
     }
   ],
   "places": [
@@ -71,23 +77,34 @@
       "name": "Seminariets kosthållsbyggnad",
       "kind": "building",
       "alternateNames": []
+    },
+    {
+      "name": "Trädgårdsmästarbostaden",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Storsved",
+      "kind": "village",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Tröskning på Smedsbacka fotograferas",
-      "date": {
-        "year": 1900,
-        "circa": true,
-        "text": "vid sekelskiftet"
-      },
-      "people": [],
-      "places": [
-        "Smedsbacka"
-      ]
-    },
-    {
-      "title": "Personerna på bilden börjar identifieras",
+      "title": "Personerna på tröskningsbilden identifieras",
       "date": {
         "year": 2005,
         "month": 2,
@@ -95,41 +112,31 @@
         "circa": false,
         "text": "den 3 februari 2005"
       },
+      "description": "Den 3 februari 2005 började Per-Erik Villman sätta namn på personerna på den gamla bilden av tröskning på Smedsbacka i Nykarleby.",
       "people": [
-        "Stig Haglund",
-        "Per-Erik Villman"
+        "Per-Erik Villman",
+        "Stig Haglund"
       ],
-      "places": []
-    },
-    {
-      "title": "Yvonne Isaksson Forsells bekräftar identifieringen av Emil Forsells",
-      "date": {
-        "year": 2006,
-        "month": 10,
-        "day": 12,
-        "circa": false,
-        "text": "den 12 oktober 2006"
-      },
-      "people": [
-        "Yvonne Isaksson Forsells",
-        "Emil Forsells"
-      ],
-      "places": []
-    },
-    {
-      "title": "Rapport om tröskverk i Munsala i Österbottniska Posten",
-      "date": {
-        "year": 1938,
-        "circa": false,
-        "text": "Österbottniska Posten nr 39/1938"
-      },
-      "people": [],
-      "places": []
+      "places": [
+        "Smedsbacka"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Smedsbacka",
+        "Seminariets kosthållsbyggnad",
+        "Trädgårdsmästarbostaden"
+      ]
+    }
+  ],
   "contentHash": "9eb8d11d6e7401aaa55ed49eb05fd1ad5a3a38692709e32297077a097c988ac7",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

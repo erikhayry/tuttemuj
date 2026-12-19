@@ -1,53 +1,107 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/filateli/19900723.htm",
   "title": "Nykarleby Camping från år 1990",
-  "summary": "Vykort från Nykarleby Camping 1990 där Margit skriver att fyra generationer besöker platserna där farfar växte upp, och att de besökt Topelius museum.",
+  "summary": "Fyra generationer reste i juli 1990 till platserna där farfar växte upp, berättar ett vykort stämplat på Nykarleby Camping. Sällskapet hade just besökt Topelius tidigare bostad, som blivit museum, medan regnet följde dem.",
   "topics": [
-    "filateli",
     "vykort",
     "camping",
+    "släktresa",
     "Topelius"
   ],
   "people": [
     {
       "name": "Margit",
       "alternateNames": [],
-      "roles": [
-        "avsändare"
-      ]
+      "roles": [],
+      "description": "Avsändaren."
     },
     {
       "name": "Alfhild Leander",
       "alternateNames": [],
+      "roles": [],
+      "description": "Mottagaren i Norberg."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Topelius"
+      ],
       "roles": [
-        "mottagare"
+        "författare"
       ]
     }
   ],
   "places": [
     {
+      "name": "Topelius bostad",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Huset på vykortet, då museum.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "museum"
+        }
+      ],
+      "geo": {
+        "lat": 63.5303,
+        "lng": 22.5337,
+        "match": "name",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Nykarleby Camping",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "camping"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Vykortet skrivs",
+      "title": "Fyra generationer på släktresa",
       "date": {
         "year": 1990,
         "month": 7,
         "day": 21,
-        "circa": false,
-        "text": "21/7 - 1990"
+        "circa": false
       },
-      "people": [],
-      "places": []
+      "description": "Lördagen den 21 juli 1990 berättade Margit på ett vykort att fyra generationer besökte trakten där farfar vuxit upp, och att de sett Topelius bostad.",
+      "people": [
+        "Margit",
+        "Alfhild Leander"
+      ],
+      "places": [
+        "Topelius bostad"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Topelius bostad",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [],
+      "year": 1990
+    }
+  ],
   "contentHash": "c49764c4f3780b0224dc02bd3299dde9fa2c766726f2a983c806e95ed71dc241",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:32:54.023Z"
 }

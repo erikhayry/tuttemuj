@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/illustra/olsonh/aminnega.htm",
   "title": "Åminne gård",
-  "summary": "En oljemålning av Hilda Olson föreställande Åminne gård, som ursprungligen byggdes som disponentbostad vid Sandnäs glasbruk i Vexala. Det fanns planer på att placera Kristliga folkhögskolan där.",
+  "summary": "Åminne gård på en oljemålning av Hilda Olson. Huset byggdes först som disponentsbostad vid Sandnäs glasbruk i Vexala, och en gång fanns det planer på att Kristliga folkhögskolan skulle flytta in på gården.",
   "topics": [
-    "gård",
     "konst",
-    "Åminne"
+    "målning",
+    "gårdar",
+    "glasbruk"
   ],
   "people": [
     {
@@ -13,12 +14,16 @@
       "alternateNames": [],
       "roles": [
         "konstnär"
-      ]
+      ],
+      "description": "Målade tavlan."
     },
     {
       "name": "Ulla Ågholm",
-      "alternateNames": [],
-      "roles": []
+      "alternateNames": [
+        "Ulla Olson"
+      ],
+      "roles": [],
+      "description": "Född Olson. Äger tavlan och är släkt med konstnären."
     }
   ],
   "places": [
@@ -28,6 +33,7 @@
       "alternateNames": [
         "Åminne"
       ],
+      "description": "Byggdes ursprungligen som disponentsbostad vid Sandnäs glasbruk.",
       "geo": {
         "lat": 63.55428336823829,
         "lng": 22.522567420169104,
@@ -40,7 +46,13 @@
     {
       "name": "Sandnäs glasbruk",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Glasbruk i Vexala.",
+      "uses": [
+        {
+          "use": "glasbruk"
+        }
+      ]
     },
     {
       "name": "Vexala",
@@ -58,8 +70,18 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Åminne gård"
+      ]
+    }
+  ],
   "contentHash": "e4b0e942de8c3014149af7bec325aba2a725399ea36059c4d3effe7afb936e9b",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

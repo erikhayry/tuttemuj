@@ -1,31 +1,25 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/46/19kraftverk.html",
-  "title": "Kyrkogatan och kraftverket",
-  "summary": "Bild av Kyrkogatan med vattenkraftverket, jämförd med 1972 och 2010. Texten beskriver vad som rivits, byggts och fyllts ut, och att dammen höjdes 1962 och byggdes in i den nya dammen 1984.",
+  "title": "19. Kyrkogatan och kraftverket",
+  "summary": "Vyn längs Kyrkogatan mot kraftverket har förändrats mycket sedan filmen spelades in. De tre närmaste husen är rivna, stockrännan är borta och det som var vatten i förgrunden är i dag fast mark. Dammen höjdes 1962 och byggdes in i den nya dammen 1984.",
   "topics": [
+    "film",
     "kraftverk",
-    "Kyrkogatan",
-    "stadsförändring"
+    "älven",
+    "rivna hus"
   ],
   "people": [],
   "places": [
     {
-      "name": "Kyrkogatan",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52292689999999,
-        "lng": 22.5276398,
-        "match": "name",
-        "gazetteerName": "kyrkogatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
       "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
+      "description": "Vattenkraftverk. Dammen höjdes 1962 och byggdes in i en ny damm 1984.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        }
+      ],
       "geo": {
         "lat": 63.5253938,
         "lng": 22.528767,
@@ -36,14 +30,28 @@
       }
     },
     {
-      "name": "Stockrännan",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Kyrkogatan",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "De tre närmaste husen på bilden är rivna.",
+      "geo": {
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
+        "match": "name",
+        "gazetteerName": "kyrkogatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "De gamlas hem",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "åldringshem"
+        }
+      ],
       "geo": {
         "lat": 63.5250366,
         "lng": 22.5294727,
@@ -54,47 +62,96 @@
       }
     },
     {
+      "name": "Apoteket",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Uthusets nordvästra hörn syns på bilden.",
+      "uses": [
+        {
+          "use": "apotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.5241233,
+        "lng": 22.5285013,
+        "match": "name",
+        "gazetteerName": "apoteket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Bad- och tvättinrättningen",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Byggdes senare strax intill kraftverket.",
+      "uses": [
+        {
+          "use": "badhus"
+        },
+        {
+          "use": "tvättinrättning"
+        }
+      ]
+    },
+    {
+      "name": "Seminariets uthus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Syns i högerkanten men är rivet."
     }
   ],
   "events": [
     {
-      "title": "Dammen höjs",
+      "title": "Kraftverksdammen höjs",
       "date": {
         "year": 1962,
-        "circa": false
+        "circa": false,
+        "text": "1962"
       },
+      "description": "Dammen vid kraftverket i Nykarleby höjdes 1962.",
       "people": [],
       "places": [
         "Kraftverket"
       ]
     },
     {
-      "title": "Dammen byggs in i den nya dammen",
+      "title": "Dammen byggs in i den nya",
       "date": {
         "year": 1984,
-        "circa": false
+        "circa": false,
+        "text": "1984"
       },
+      "description": "Den gamla kraftverksdammen i Nykarleby byggdes 1984 in i den nya dammen.",
       "people": [],
       "places": [
         "Kraftverket"
       ]
-    },
-    {
-      "title": "Skorstenen tillkommer",
-      "date": {
-        "year": 2008,
-        "circa": false
-      },
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kyrkogatan",
+        "Kraftverket",
+        "De gamlas hem",
+        "Apoteket"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Kraftverket",
+        "Seminariets uthus"
+      ]
+    }
+  ],
   "contentHash": "66f701f7772162d669003161e081c6c16d17b0015d32da6ea7c41f24629109de",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

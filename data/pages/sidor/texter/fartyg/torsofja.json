@@ -1,55 +1,49 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fartyg/torsofja.htm",
   "title": "Lastning på Torsöfjärden",
-  "summary": "Fotografier av fartyg som lastar props på Torsöfjärden, där skribenten identifierat ett fartyg som Marienburg. Sidan innehåller också en tidningsnotis från 1931 om ångare som kom till fjärden för att lasta props.",
+  "summary": "På Torsöfjärden lastade stora ångare gruvprops ute på redden, medan arbetarna stod på en flotte intill fartyget. I juni 1931 kom båtar från Norge, England och Grekland inom en vecka. Bilderna visar bland annat ett tyskt fartyg omringat av flytande virke.",
   "topics": [
     "sjöfart",
-    "props",
-    "lastning",
-    "Torsö"
+    "virke",
+    "ångbåtar",
+    "hamn"
   ],
   "people": [
-    {
-      "name": "Peter Gullback",
-      "alternateNames": [],
-      "roles": [
-        "kolorerade bilder"
-      ]
-    },
-    {
-      "name": "Barbro Granvik-Nordling",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
-    },
-    {
-      "name": "Stig Haglund",
-      "alternateNames": [],
-      "roles": [
-        "förmedlade bilderna"
-      ]
-    },
     {
       "name": "O. E. Mörner",
       "alternateNames": [],
       "roles": [
-        "kapten"
-      ]
+        "sjökapten"
+      ],
+      "description": "Kapten på den norska ångaren Vardvik 1931."
     },
     {
       "name": "J. Brown",
       "alternateNames": [],
       "roles": [
-        "kapten"
-      ]
+        "sjökapten"
+      ],
+      "description": "Kapten på den engelska ångaren Steelville 1931."
     },
     {
       "name": "John Lambriadis",
       "alternateNames": [],
       "roles": [
-        "kapten"
-      ]
+        "sjökapten"
+      ],
+      "description": "Kapten på den grekiska ångaren Maroylio V. Polemi 1931."
+    },
+    {
+      "name": "Wilkman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägare till båtar av vilka en troligen syns på bilden."
+    },
+    {
+      "name": "Barbro Granvik-Nordling",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Tillhandahöll bilderna."
     }
   ],
   "places": [
@@ -57,6 +51,12 @@
       "name": "Torsöfjärden",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Här lastades utländska ångare med props från flottar.",
+      "uses": [
+        {
+          "use": "lastplats"
+        }
+      ],
       "geo": {
         "lat": 63.5953832,
         "lng": 22.4123875,
@@ -69,31 +69,72 @@
   ],
   "events": [
     {
-      "title": "Ångare lastar props på Torsöfjärden",
+      "title": "Vardvik lastar props",
       "date": {
         "year": 1931,
         "month": 6,
+        "day": 12,
         "circa": false,
-        "text": "juni 1931"
+        "text": "Den 12 juni"
       },
-      "people": [],
+      "description": "Den norska ångaren Vardvik kom den 12 juni 1931 till fjärden vid Nykarleby från Rouen, lastade props och gick nästa dag till Jakobstad.",
+      "people": [
+        "O. E. Mörner"
+      ],
       "places": [
         "Torsöfjärden"
       ]
     },
     {
-      "title": "Marienburg torpederas och sänks",
+      "title": "Två ångare kommer samma dag",
       "date": {
-        "year": 1943,
-        "circa": false
+        "year": 1931,
+        "month": 6,
+        "day": 17,
+        "circa": false,
+        "text": "Den 17 juni"
       },
-      "people": [],
-      "places": []
+      "description": "Den 17 juni 1931 kom den engelska ångaren Steelville och den grekiska Maroylio V. Polemi till Nykarleby för att lasta props.",
+      "people": [
+        "J. Brown",
+        "John Lambriadis"
+      ],
+      "places": [
+        "Torsöfjärden"
+      ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Torsöfjärden"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Torsöfjärden"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Torsöfjärden"
+      ]
+    },
+    {
+      "image": 4,
+      "places": [
+        "Torsöfjärden"
+      ]
+    }
+  ],
   "contentHash": "22b90699c94df6aa1eae418cd8c8a92ee10345592447ebd56603cec89aec54ea",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

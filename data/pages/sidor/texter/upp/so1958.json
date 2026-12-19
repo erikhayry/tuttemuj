@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/so1958.htm",
   "title": "Rajåkern och staden från sydost 1958",
-  "summary": "Vykort från 1958 över Rajåkern och staden. Rajåkersvägen var infarten till staden tills Prästvägen byggdes, och 2006 presenterades en stadsplan för området närmast älven.",
+  "summary": "På vykortet från 1958 följer Rajåkersvägen älven in mot Nykarleby. Den var infart till staden tills Prästvägen byggdes genom \"Prostas haga\". Närmast älven ligger Runar Asplunds trädgårdsmästeri.",
   "topics": [
     "vykort",
-    "Rajåkern",
-    "stadsplan"
+    "flygfoto",
+    "gator"
   ],
   "people": [
     {
@@ -13,7 +13,8 @@
       "alternateNames": [],
       "roles": [
         "trädgårdsmästare"
-      ]
+      ],
+      "description": "Hade trädgårdsmästeri närmast älven på Rajåkern."
     }
   ],
   "places": [
@@ -34,6 +35,7 @@
       "name": "Rajåkersvägen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Infart till staden tills Prästvägen byggdes.",
       "geo": {
         "lat": 63.5149339,
         "lng": 22.5313058,
@@ -46,42 +48,60 @@
     {
       "name": "Prästvägen",
       "kind": "street",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Byggdes genom Prostas haga och ersatte Rajåkersvägen som infart."
     },
     {
       "name": "Prostas haga",
-      "kind": "district",
-      "alternateNames": []
+      "kind": "other",
+      "alternateNames": [
+        "Prostas hagan"
+      ],
+      "description": "Här drogs Prästvägen fram."
     },
     {
       "name": "Asplunds trädgårdsmästeri",
-      "kind": "farm",
-      "alternateNames": []
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Rajåkern",
+      "uses": [
+        {
+          "use": "trädgårdsmästeri"
+        }
+      ],
+      "geo": {
+        "lat": 63.51610819236524,
+        "lng": 22.535090149581507,
+        "match": "address",
+        "gazetteerName": "rajåkern",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
-  "events": [
-    {
-      "title": "Vykort över Rajåkern och staden",
-      "date": {
-        "year": 1958,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Stadsplan för området närmast älven presenteras",
-      "date": {
-        "year": 2006,
-        "circa": false
-      },
-      "people": [],
-      "places": []
-    }
-  ],
+  "events": [],
   "comicCandidate": null,
+  "pageType": "postcard",
+  "relations": [
+    {
+      "person": "Runar Asplund",
+      "place": "Asplunds trädgårdsmästeri",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Rajåkern",
+        "Rajåkersvägen",
+        "Asplunds trädgårdsmästeri"
+      ],
+      "year": 1958
+    }
+  ],
   "contentHash": "33c434d0131de6b8e7baf8682feef78c55d16641f80c5ac6846f6d34251c9f8c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

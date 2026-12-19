@@ -1,65 +1,67 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/wichmann_usa.html",
   "title": "Omnämnande från Amerikaturné",
-  "summary": "Utdrag ur ett brev från Hildur Blomqvist i Ironwood, Michigan, till Vexala 1929, där hon nämner att lektor Wichmann hållit föredrag i deras kyrka under sin Amerikaturné. Texten beskriver också familjen, Ironwoods svenskfinländska emigranter och staden som populärt mål för arbete i gruvor och skog.",
+  "summary": "Våren 1929 berättade Hildur Blomqvist i ett brev från Ironwood i Michigan till Vexala att lektor Wichmann hållit föredrag i deras kyrka. Hennes man John gick och lyssnade medan hon stannade hemma. John arbetade i skogen, eftersom gruvarbete i Sydafrika hade förstört hans lungor.",
   "topics": [
     "emigration",
     "Amerika",
-    "brev",
-    "Ironwood",
-    "Wichmann"
+    "brev"
   ],
   "people": [
     {
       "name": "Hildur Blomqvist",
       "alternateNames": [],
-      "roles": [
-        "brevskrivare"
-      ]
+      "roles": [],
+      "description": "Skrev brevet från Ironwood den 8 maj 1929. Gift med John Blomqvist sedan tre år."
     },
     {
       "name": "John Blomqvist",
       "alternateNames": [],
       "roles": [
-        "skogsarbetare"
-      ]
+        "skogsarbetare",
+        "gruvarbetare"
+      ],
+      "description": "Arbetade som ung i gruvor i Sydafrika och senare i skogen vid Ironwood."
     },
     {
       "name": "Wichmann",
       "alternateNames": [],
       "roles": [
         "lektor"
-      ]
+      ],
+      "description": "Höll föredrag i kyrkan i Ironwood våren 1929."
     },
     {
       "name": "Victor Jakobsson",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Gift med Lydia. Wichmann bodde hos dem i Ironwood."
     },
     {
       "name": "Lydia Jakobsson",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hustru till Victor Jakobsson, kallas moster i brevet."
+    },
+    {
+      "name": "Bertil Nyström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Möjlig ägare till båten på bilden från Andrasjöfjärden."
     },
     {
       "name": "Mats Blomqvist",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "roles": [],
+      "description": "Tillhandahöll brevcitatet."
     }
   ],
   "places": [
     {
-      "name": "Ironwood",
-      "kind": "other",
-      "alternateNames": [],
-      "description": "Stad i Michigan."
-    },
-    {
       "name": "Vexala",
       "kind": "village",
       "alternateNames": [],
+      "description": "Dit skickades brevet från Ironwood 1929.",
       "geo": {
         "lat": 63.4826,
         "lng": 22.3829,
@@ -68,11 +70,31 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
+    },
+    {
+      "name": "Andrasjöfjärden",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Visas på bilden, från tiden med två pontonbryggor och utan vågbrytare.",
+      "geo": {
+        "lat": 63.53014539999999,
+        "lng": 22.4622755,
+        "match": "name",
+        "gazetteerName": "andrasjöfjärden",
+        "gazetteerKind": "waterbody",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Ironwood",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Stad i Michigan, USA, dit många finlandssvenskar emigrerade för arbete i järngruvor och skog."
     }
   ],
   "events": [
     {
-      "title": "Hildur Blomqvist skriver brevet från Ironwood",
+      "title": "Brev från Ironwood till Vexala",
       "date": {
         "year": 1929,
         "month": 5,
@@ -80,18 +102,41 @@
         "circa": false,
         "text": "8 maj 1929"
       },
+      "description": "Den 8 maj 1929 skrev Hildur Blomqvist från Ironwood i Michigan till Vexala och berättade om lektor Wichmanns föredrag i kyrkan där.",
       "people": [
-        "Hildur Blomqvist"
+        "Hildur Blomqvist",
+        "Wichmann"
       ],
       "places": [
-        "Ironwood",
-        "Vexala"
+        "Vexala",
+        "Ironwood"
       ]
     }
   ],
   "comicCandidate": null,
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Hildur Blomqvist",
+      "place": "Ironwood",
+      "relation": "lived"
+    },
+    {
+      "person": "John Blomqvist",
+      "place": "Ironwood",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Andrasjöfjärden"
+      ]
+    }
+  ],
   "contentHash": "a0e28475f2fdfcbd715682249117fd1a733317d7b8cf709bda1cd0f4fe3ff13c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

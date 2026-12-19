@@ -1,30 +1,50 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/illustra/kvarneps.htm",
   "title": "Stadskvarnen",
-  "summary": "Algot Nyman minns stadskvarnen där hans far var den sista egentliga mjölnaren och arbetade under hela andra världskriget. Sidan visar också en teckning av kvarnen från 1961.",
+  "summary": "I den iskalla stadskvarnen av gråsten malde Algot Nymans far mjöl åt Nykarleby genom hela andra världskriget. Folk skrev på listor för att han skulle få komma hem från fronten. Sonen minns mjölsäckar från golv till tak och det mjuka brödet som blev belöningen.",
   "topics": [
     "kvarn",
     "andra världskriget",
-    "minnen"
+    "barndom",
+    "bröd"
   ],
   "people": [
     {
       "name": "Algot Nyman",
       "alternateNames": [],
       "birthYear": 1932,
-      "roles": []
+      "roles": [],
+      "description": "Son till den sista mjölnaren. Var ofta med i kvarnen som barn."
+    },
+    {
+      "name": "Nyman",
+      "alternateNames": [],
+      "roles": [
+        "mjölnare"
+      ],
+      "description": "Algot Nymans far, den sista egentliga mjölnaren i stadskvarnen."
+    },
+    {
+      "name": "Markkula",
+      "alternateNames": [],
+      "roles": [
+        "hjälparbetare"
+      ],
+      "description": "En av Markkulas pojkar som hjälpte till i kvarnen."
     },
     {
       "name": "Paul Sandelin",
       "alternateNames": [],
       "roles": [
         "tecknare"
-      ]
+      ],
+      "description": "Tecknade kvarnen 1961."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Förde vidare berättelsen och bidrog med teckningen."
     }
   ],
   "places": [
@@ -33,8 +53,13 @@
       "kind": "building",
       "alternateNames": [
         "Gråstenskvarnen",
-        "Ebba Brahes kvarn",
-        "Nykarleby kvarn"
+        "Ebba Brahes kvarn"
+      ],
+      "description": "Kvarn av gråsten utan värme, i drift under hela andra världskriget.",
+      "uses": [
+        {
+          "use": "kvarn"
+        }
       ],
       "geo": {
         "lat": 63.5209475,
@@ -46,43 +71,66 @@
       }
     },
     {
-      "name": "Juthbackakroken",
-      "kind": "street",
-      "alternateNames": []
+      "name": "Nymans barndomshem",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Låg strax före Juthbackakroken."
     }
   ],
   "events": [
     {
-      "title": "Algot Nymans far arbetar i stadskvarnen",
-      "date": {
-        "year": 1939,
-        "circa": false,
-        "text": "under hela andra världskriget"
-      },
+      "title": "Mjölnaren får komma hem från kriget",
+      "description": "Under andra världskriget skrev Nykarlebybor på listor så att mjölnaren Nyman fick komma hem från fronten och arbeta i stadskvarnen.",
       "people": [
-        "Algot Nyman"
-      ],
-      "places": [
-        "Stadskvarnen"
-      ]
-    },
-    {
-      "title": "Teckning av stadskvarnen",
-      "date": {
-        "year": 1961,
-        "circa": false
-      },
-      "people": [
-        "Paul Sandelin"
+        "Nyman"
       ],
       "places": [
         "Stadskvarnen"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "Mitt under kriget skriver stadsborna på listor för att få hem sin mjölnare från fronten. I ett ouppvärmt stenhus lyfter han säckar vinter efter vinter medan sonen ser på, och belöningen är mjukt bröd i stället för knäcke så hårt att det krävs hovtång.",
+    "reason": "En vardagshjälte, en hel stad som sluter upp och ett barns roliga detaljer mot en mörk krigsbakgrund.",
+    "characters": [
+      "Nyman",
+      "Algot Nyman",
+      "Markkula"
+    ],
+    "places": [
+      "Stadskvarnen"
+    ]
+  },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Nyman",
+      "place": "Stadskvarnen",
+      "relation": "worked"
+    },
+    {
+      "person": "Markkula",
+      "place": "Stadskvarnen",
+      "relation": "worked"
+    },
+    {
+      "person": "Algot Nyman",
+      "place": "Nymans barndomshem",
+      "relation": "lived"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Stadskvarnen"
+      ],
+      "year": 1961
+    }
+  ],
   "contentHash": "6a0f92091ab9cc6d4e97ea7148c2fe5992c20b41207064a7828a651e7afadbd1",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:42:24.651Z"
 }

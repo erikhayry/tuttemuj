@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/tjopenhamn.html",
   "title": "Ett sjömansbrev från Tjöpenhamn",
-  "summary": "Brev från en ung sjöman till föräldrarna, skrivet i Köpenhamn 1887 efter att barkskeppet Ellen kolliderat med en brigg i stormen över Östersjön. Fartyget drogs in i docka för reparation och brevskrivaren hoppas att resan till Amerika ännu blir av.",
+  "summary": "I augusti 1887 skrev sjömannen Jakobsson hem till sina föräldrar om en nattlig kollision på Östersjön. Barkskeppet Ellen seglade ihop med en brigg från Raumo och klarade sig tack vare sin höga däckslast. Brevet hittades i systrarna Forsells gård.",
   "topics": [
-    "sjömansbrev",
     "sjöfart",
-    "förlisning",
-    "1800-talet"
+    "brev",
+    "kollision"
   ],
   "people": [
     {
@@ -14,45 +13,83 @@
       "alternateNames": [],
       "roles": [
         "sjöman"
-      ]
+      ],
+      "description": "Brevskrivaren; förnamnets initial är osäker."
     },
     {
       "name": "E. Dalström",
       "alternateNames": [],
       "roles": [
-        "kapten"
+        "sjökapten"
+      ],
+      "description": "Kapten på barkskeppet Ellen."
+    },
+    {
+      "name": "Julius Skärbeck",
+      "alternateNames": [],
+      "roles": [
+        "skeppshandlare"
       ]
+    },
+    {
+      "name": "Systrarna Forsell",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Stig Haglund",
       "alternateNames": [],
-      "roles": [
-        "digitaliserade och tillhandahöll brevet"
-      ]
+      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Tjöpenhamn",
+      "name": "Systrarna Forsells gård",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Köpenhamn",
       "kind": "other",
       "alternateNames": [
-        "Köpenhamn"
+        "Tjöpenhamn"
       ]
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Barkskeppet Ellen kolliderar med en brigg på Östersjön",
+      "title": "Barkskeppet Ellen kolliderar på Östersjön",
       "date": {
         "year": 1887,
+        "month": 8,
+        "day": 14,
         "circa": false,
         "text": "natten mellan den 14 och 15"
       },
-      "people": [],
-      "places": []
+      "description": "Natten mellan den 14 och 15 augusti 1887 kolliderade barkskeppet Ellen med en brigg från Raumo på Östersjön och fick bogseras till Köpenhamn.",
+      "people": [
+        "A. Jakobsson",
+        "E. Dalström"
+      ],
+      "places": [
+        "Köpenhamn"
+      ]
     },
     {
-      "title": "Brevet skrivs i Tjöpenhamn",
+      "title": "Sjömannen skriver hem",
       "date": {
         "year": 1887,
         "month": 8,
@@ -60,28 +97,32 @@
         "circa": false,
         "text": "den 21 augusti 1887"
       },
+      "description": "Den 21 augusti 1887 skrev sjömannen A. Jakobsson från Köpenhamn till sina föräldrar om kollisionen.",
       "people": [
         "A. Jakobsson"
       ],
       "places": [
-        "Tjöpenhamn"
+        "Köpenhamn"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En ung sjöman på barkskeppet Ellen vaknar mitt i natten till rop på däck när en brigg kommer rakt mot fartyget i stormen. Efter kraschen ligger skutan i dockan i Köpenhamn och han skriver hem till föräldrarna för att berätta att han klarat sig.",
-    "reason": "Brevet innehåller en hel scen med storm, kollision och efterspel i första person.",
+    "pitch": "Mitt i natten, för fulla segel, ser den unge sjömannen plötsligt en brigg rakt om styrbord. Ingen hinner göra något, rår och relingar krossas och bara den höga däckslasten räddar skeppet. Hem till föräldrarna skriver han lugnt att han mår bra och att kaptenens elakhet ännu inte synts till.",
+    "reason": "En dramatisk krock berättad med en sjömans torra ord ger både action och värme.",
     "characters": [
       "A. Jakobsson",
       "E. Dalström"
     ],
     "places": [
-      "Tjöpenhamn"
+      "Köpenhamn"
     ]
   },
+  "pageType": "story",
+  "relations": [],
+  "images": [],
   "contentHash": "9e0f65a11aa04339a3d78f06ce6b9fc6d5a7242680923ae4d0e841dd6ec16ec2",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

@@ -1,18 +1,20 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jvgfors/50ralsbu.htm",
   "title": "Rälsbuss 1950 vid Nykarleby järnvägsstation",
-  "summary": "Rälsbussen på sträckan Nykarleby–Kovjoki–Bennäs–Jakobstad presenteras med en tidningsartikel från 1949 som beskriver bussen och dess komfort. Lars Pensar tillför minnen.",
+  "summary": "Från juli 1949 till juni 1956 gick en rälsbuss mellan Nykarleby och Jakobstad via Kovjoki och Bennäs. Den tog 46 passagerare, kom upp i 80 km i timmen och hyllades i tidningen som ren lyx. Två harjägare kunde till och med hejda den längs banan och åka med tillbaka, stövaren också.",
   "topics": [
     "järnväg",
     "rälsbuss",
-    "Österbottniska Posten"
+    "trafik",
+    "jakt"
   ],
   "people": [
     {
-      "name": "Anders Fors",
+      "name": "Smeds",
       "alternateNames": [],
-      "roles": [],
-      "description": "Fotosamlare och järnvägsfantast som äger bilderna."
+      "roles": [
+        "rälsbussförare"
+      ]
     },
     {
       "name": "Hugo Nybäck",
@@ -22,25 +24,41 @@
       ]
     },
     {
-      "name": "Smeds",
+      "name": "John Fors",
       "alternateNames": [],
       "roles": [
-        "förare"
+        "fotograf"
       ]
+    },
+    {
+      "name": "Anders Fors",
+      "alternateNames": [],
+      "roles": [
+        "samlare"
+      ]
+    },
+    {
+      "name": "Åbonde",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hejdade rälsbussen på väg hem från harjakten."
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Berättar om hur hans far och Åbonde hejdade rälsbussen."
     }
   ],
   "places": [
     {
       "name": "Nykarleby järnvägsstation",
       "kind": "building",
-      "alternateNames": [
-        "järnvägsstationen",
-        "stationshuset"
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        }
       ],
       "geo": {
         "lat": 63.5264,
@@ -55,6 +73,7 @@
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Rälsbussen gick härigenom på väg till Jakobstad.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -63,25 +82,83 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Visten",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Hit kom två harjägare innan de hejdade rälsbussen."
+    },
+    {
+      "name": "Frihemsområdet",
+      "kind": "district",
+      "alternateNames": [],
+      "description": "Här hade harjägarna lämnat sina cyklar."
+    },
+    {
+      "name": "Matapall",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Hit åkte harjägarna med rälsbussen."
     }
   ],
   "events": [
     {
-      "title": "Rälsbussen tas i bruk på Nykarlebybanan",
+      "title": "Rälsbussen trafikerar Nykarleby",
       "date": {
         "year": 1949,
-        "circa": false
+        "month": 7,
+        "day": 18,
+        "endYear": 1956,
+        "circa": false,
+        "text": "18 juli 1949 till 3 juni 1956"
       },
-      "description": "Artikel i Österbottniska Posten nr 29/1949.",
+      "description": "Den 18 juli 1949 började en rälsbuss från Hilding Carlssons verkstad gå mellan Nykarleby och Jakobstad, och den trafikerade banan till den 3 juni 1956.",
       "people": [],
       "places": [
-        "Nykarleby järnvägsstation"
+        "Nykarleby järnvägsstation",
+        "Kovjoki"
       ]
+    },
+    {
+      "title": "Rälsbussen byggs",
+      "date": {
+        "year": 1938,
+        "endYear": 1939,
+        "circa": false,
+        "text": "1938–39"
+      },
+      "description": "Rälsbussen som senare gick till Nykarleby byggdes 1938–39 vid Hilding Carlssons Mekaniska Verkstad i Sverige.",
+      "people": [],
+      "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Två harjägare har hamnat i Visten med fem kilometer kvar att gå till cyklarna. De ställer sig vid rälsen, hejdar rälsbussen och åker med, stövaren också.",
+    "reason": "En kort, rolig scen med jägare, hund och ett tåg som stannar på vinkning.",
+    "characters": [
+      "Åbonde"
+    ],
+    "places": [
+      "Visten",
+      "Frihemsområdet",
+      "Matapall"
+    ]
+  },
+  "pageType": "article",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Nykarleby järnvägsstation"
+      ],
+      "year": 1950
+    }
+  ],
   "contentHash": "ac58eb286feb3338284fd67320a5fe7b4ce06eb26aa9fa5414c9099a5d2ac84c",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

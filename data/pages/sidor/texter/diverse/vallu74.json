@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/vallu74.htm",
   "title": "1 maj 1974",
-  "summary": "Ett foto från första maj 1974 av formannen Valfrid \"Vallu\" Kling med en majvippeprydd kärra vid korsningen Esplanaden–Bankgatan. Sidan jämför med läget 2007 och 2020 och listar vad som försvunnit eller förändrats, bland annat butiker, banken, Samskolan och flera personer.",
+  "summary": "Första maj 1974 körde formannen Valfrid ”Vallu” Kling genom korsningen Esplanaden–Bankgatan med majvippor på kärran. Bilden fångar mycket som sedan försvunnit, som Slottes skoaffär och samskolan. Skribenten har gått igenom förändringarna både 2007 och 2020.",
   "topics": [
     "första maj",
+    "hästar",
     "stadsbild",
-    "förändringar",
-    "foto"
+    "butiker"
   ],
   "people": [
     {
@@ -17,6 +17,19 @@
       "roles": [
         "forman"
       ]
+    },
+    {
+      "name": "Sten-Erik Back",
+      "alternateNames": [
+        "Keni",
+        "Stide"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Frej Strang",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Holger Haglund",
@@ -38,17 +51,10 @@
       ]
     },
     {
-      "name": "Sten-Erik Back",
-      "alternateNames": [
-        "Keni",
-        "Stide"
-      ],
-      "roles": []
-    },
-    {
-      "name": "Frej Strang",
+      "name": "Ida Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Mor till Lars Pensar."
     },
     {
       "name": "Lars Pensar",
@@ -60,16 +66,18 @@
   ],
   "places": [
     {
-      "name": "Esplanaden",
+      "name": "Topeliusesplanaden",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Esplanaden"
+      ],
       "geo": {
-        "lat": 63.5222646,
-        "lng": 22.5305322,
+        "lat": 63.523653,
+        "lng": 22.531456,
         "match": "name",
-        "gazetteerName": "esplanaden",
-        "gazetteerKind": "district",
-        "source": "manual"
+        "gazetteerName": "topeliusesplanaden",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
       }
     },
     {
@@ -88,12 +96,38 @@
     {
       "name": "Bankhuset",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "I hörnet av Esplanaden och Bankgatan.",
+      "uses": [
+        {
+          "use": "bank"
+        },
+        {
+          "use": "inredningsbutik"
+        }
+      ]
+    },
+    {
+      "name": "Slottes skoaffär",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Huset är rivet och har ersatts av stadens bibliotek.",
+      "uses": [
+        {
+          "use": "skoaffär"
+        }
+      ]
     },
     {
       "name": "Samskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Riven.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ],
       "geo": {
         "lat": 63.52368880279052,
         "lng": 22.530872162678012,
@@ -102,6 +136,16 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Asta",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "butik"
+        }
+      ]
     },
     {
       "name": "Stadsbiblioteket",
@@ -119,7 +163,7 @@
   ],
   "events": [
     {
-      "title": "Valfrid Kling med majvippeprydd kärra vid Esplanaden–Bankgatan",
+      "title": "Vallu Kling kör första maj",
       "date": {
         "year": 1974,
         "month": 5,
@@ -127,42 +171,35 @@
         "circa": false,
         "text": "1 maj 1974"
       },
+      "description": "Den 1 maj 1974 körde formannen Valfrid ”Vallu” Kling med majprydd kärra vid korsningen Esplanaden–Bankgatan i Nykarleby.",
       "people": [
-        "Valfrid Kling"
+        "Valfrid Kling",
+        "Sten-Erik Back",
+        "Frej Strang"
       ],
       "places": [
-        "Esplanaden",
+        "Topeliusesplanaden",
         "Bankgatan"
       ]
-    },
-    {
-      "title": "Första uppföljningen av vyn",
-      "date": {
-        "year": 2007,
-        "month": 4,
-        "day": 29,
-        "circa": false,
-        "text": "2007-04-29"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Andra uppföljningen av vyn",
-      "date": {
-        "year": 2020,
-        "month": 9,
-        "day": 4,
-        "circa": false,
-        "text": "2020-09-04"
-      },
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Topeliusesplanaden",
+        "Bankgatan",
+        "Bankhuset",
+        "Slottes skoaffär"
+      ],
+      "year": 1974
+    }
+  ],
   "contentHash": "3c8dbb2a9ee3c0d35b1f4aae6f362c030e79dcaf128305c700eb4318dbd68e6a",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:13:42.919Z"
 }

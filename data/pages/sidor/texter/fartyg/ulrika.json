@@ -1,37 +1,40 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fartyg/ulrika.htm",
   "title": "Ulrika",
-  "summary": "Om flytetyget Ulrika, flaggskeppet i rederiet Ny-Line i Nykarleby på 1990-talet. Sidan följer båtens öden från upplagd vid Andrasjön till landbacken i Övermalax och beskriver rederiets ägare och upplösning.",
+  "summary": "Passagerarbåten Ulrika var flaggskepp i rederiet Ny-Line, som startades i Nykarleby senast 1996. Bakom satsningen stod krögarparet Stina och Gösta Sandberg med flera. År 2004 låg båten upplagd vid Andrasjön, och senare hamnade den på land i Övermalax.",
   "topics": [
-    "fartyg",
-    "Ny-Line",
-    "rederi",
-    "restaurang von Döbeln"
+    "sjöfart",
+    "båtar",
+    "företag"
   ],
   "people": [
-    {
-      "name": "Göran Ahlstrand",
-      "alternateNames": [],
-      "roles": [
-        "kapten"
-      ]
-    },
     {
       "name": "Stina Sandberg",
       "alternateNames": [
         "Stina Ahlstrand"
       ],
       "roles": [
+        "redare",
         "krögare"
-      ]
+      ],
+      "description": "Född Ahlstrand. Redare i Ny-Line och krögare på Restaurang von Döbeln."
     },
     {
       "name": "Gösta Sandberg",
       "alternateNames": [],
       "roles": [
-        "krögare",
-        "redare"
-      ]
+        "redare",
+        "krögare"
+      ],
+      "description": "Redare i Ny-Line och krögare på Restaurang von Döbeln."
+    },
+    {
+      "name": "Göran Ahlstrand",
+      "alternateNames": [],
+      "roles": [
+        "kapten"
+      ],
+      "description": "Kapten på Ulrika."
     },
     {
       "name": "Sten Bertula",
@@ -55,23 +58,22 @@
       ]
     },
     {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
-    },
-    {
       "name": "Leif Söderlund",
       "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
+      "roles": [],
+      "description": "Tillhandahöll bild och berättade om rederiet."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Fotograferade Ulrika 2004."
     },
     {
       "name": "Leif Jansson",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Rapporterade om Ulrika i Övermalax 2015 och 2017."
     }
   ],
   "places": [
@@ -79,6 +81,7 @@
       "name": "Andrasjön",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Här låg Ulrika upplagd i april 2004.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -89,14 +92,17 @@
       }
     },
     {
-      "name": "Stubbens fyr",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Restaurang von Döbeln",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Döbeln"
+      ],
+      "description": "Drevs av paret Sandberg, de sista under det namnet.",
+      "uses": [
+        {
+          "use": "restaurang"
+        }
+      ],
       "geo": {
         "lat": 63.522418769115106,
         "lng": 22.531700963103503,
@@ -107,59 +113,61 @@
       }
     },
     {
-      "name": "Vasklot",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Övermalax",
-      "kind": "village",
-      "alternateNames": []
+      "name": "Stubbens fyr",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Utflyktsmål för de anställda på Döbeln med Ulrika."
     }
   ],
   "events": [
     {
-      "title": "Ny-Line inleder verksamheten senast",
-      "date": {
-        "year": 1996,
-        "circa": false,
-        "text": "senast 1996"
-      },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Ulrika upplagd vid Andrasjön fotograferas",
+      "title": "Ulrika upplagd vid Andrasjön",
       "date": {
         "year": 2004,
         "month": 4,
         "day": 12,
         "circa": false,
-        "text": "12 april 2004"
+        "text": "den 12 april 2004"
       },
+      "description": "Den 12 april 2004 låg båten Ulrika från rederiet Ny-Line upplagd vid Andrasjön i Nykarleby.",
       "people": [
         "Lars Pensar"
       ],
       "places": [
         "Andrasjön"
       ]
-    },
-    {
-      "title": "Ny-Line Nykarleby Ab Oy under avregistrering",
-      "date": {
-        "year": 2006,
-        "month": 2,
-        "day": 28,
-        "circa": false,
-        "text": "28.2.2006"
-      },
-      "people": [],
-      "places": []
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Stina Sandberg",
+      "place": "Restaurang von Döbeln",
+      "relation": "ran"
+    },
+    {
+      "person": "Gösta Sandberg",
+      "place": "Restaurang von Döbeln",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Andrasjön"
+      ],
+      "year": 2004
+    },
+    {
+      "image": 3,
+      "places": [],
+      "year": 2017
+    }
+  ],
   "contentHash": "9db35a48f6e9c6a83ab363a8ed5b649d991232396ff088248ae837790e419a1f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

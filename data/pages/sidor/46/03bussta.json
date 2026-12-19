@@ -1,27 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/46/03bussta.html",
-  "title": "Busstationen",
-  "summary": "Bilder från 1946 av busstationen vid korsningen Esplanaden–Borgaregatan, där bussen på rutten Vasa–Gamlakarleby ankommer. Texten beskriver perronger, gengasaggregat och husen runt omkring.",
+  "title": "3. Busstationen",
+  "summary": "När bussen kom samlades folk vid busstationen i korsningen mellan esplanaden och Borgaregatan. Arvid Stoor-Ehrola och Alarik Vilhelm Engberg skötte stationen, som hade perronger av trä bredvid ett djupt dike. Bussen mellan Vasa och Gamlakarleby drevs med gengas.",
   "topics": [
-    "busstation",
-    "kommunikationer",
-    "gengas",
-    "1946"
+    "film",
+    "bussar",
+    "trafik",
+    "gengas"
   ],
   "people": [
     {
       "name": "Arvid Stoor-Ehrola",
       "alternateNames": [],
       "roles": [
-        "förestod busstationen"
-      ]
+        "stationsföreståndare"
+      ],
+      "description": "Förestod busstationen."
     },
     {
       "name": "Alarik Vilhelm Engberg",
       "alternateNames": [],
       "roles": [
-        "förestod busstationen"
-      ]
+        "stationsföreståndare"
+      ],
+      "description": "Förestod busstationen."
     }
   ],
   "places": [
@@ -29,25 +31,19 @@
       "name": "Busstationen",
       "kind": "building",
       "alternateNames": [],
+      "address": "korsningen esplanaden-Borgaregatan",
+      "description": "Hade perronger av trä och ett djupt dike intill.",
+      "uses": [
+        {
+          "use": "busstation"
+        }
+      ],
       "geo": {
         "lat": 63.52222387418698,
         "lng": 22.53014916884063,
         "match": "name",
         "gazetteerName": "busstationen",
         "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Esplanaden",
-      "kind": "street",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5222646,
-        "lng": 22.5305322,
-        "match": "name",
-        "gazetteerName": "esplanaden",
-        "gazetteerKind": "district",
         "source": "manual"
       }
     },
@@ -65,14 +61,31 @@
       }
     },
     {
+      "name": "Esplanaden",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222646,
+        "lng": 22.5305322,
+        "match": "name",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Souranders gård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Syns i bakgrunden när bussen kommer."
     },
     {
       "name": "Bergfeldtska gården",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Bergfeldts gård"
+      ],
+      "description": "Fick senare skyltfönster och dörr mot esplanaden.",
       "geo": {
         "lat": 63.52078640189076,
         "lng": 22.530357843479386,
@@ -90,8 +103,50 @@
   ],
   "events": [],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [
+    {
+      "person": "Arvid Stoor-Ehrola",
+      "place": "Busstationen",
+      "relation": "ran"
+    },
+    {
+      "person": "Alarik Vilhelm Engberg",
+      "place": "Busstationen",
+      "relation": "ran"
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Busstationen",
+        "Esplanaden"
+      ]
+    },
+    {
+      "image": 2,
+      "places": [
+        "Busstationen",
+        "Souranders gård"
+      ]
+    },
+    {
+      "image": 8,
+      "places": [
+        "Bergfeldtska gården",
+        "Hagfors gård"
+      ]
+    },
+    {
+      "image": 9,
+      "places": [
+        "Bergfeldtska gården"
+      ]
+    }
+  ],
   "contentHash": "f62e53d8d175e75fb8c2c427516d483b4520336b43ea3735f22b432dacf826ae",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:08:14.901Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

@@ -1,54 +1,42 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/upp/sv1926.htm",
   "title": "Staden från sydväst 1926 eller -27",
-  "summary": "Flygbild av staden från sydväst som Lars Pensar och en annan skribent dateras till 1926 eller 1927 utifrån kraftverksdammen, Bircks bastu, Normens vedlider och andra byggnader. Texten pekar också ut banvallen, sockenmagasinet och källare i förgrunden.",
+  "summary": "Flygfotot visar Nykarleby från sydväst 1926 eller 1927, troligen taget av Finlands unga flygvapen. Det dateras som ett pussel: kraftverksdammen finns, men varken Bircks bastu eller Normens vedlider. Här syns också banvallen mot Andrasjön och ladorna på Kampen.",
   "topics": [
-    "flygbilder",
+    "flygfoto",
     "datering",
-    "stadsbild"
+    "järnväg"
   ],
   "people": [
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "kommenterade"
-      ]
-    },
-    {
-      "name": "Holger Haglund",
-      "alternateNames": [],
-      "roles": [
-        "ägare av samlingen"
-      ]
-    },
-    {
-      "name": "Helena Haglund",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll"
-      ]
-    },
-    {
-      "name": "Leif Sjöholm",
-      "alternateNames": [],
-      "roles": [
-        "negativskanning"
-      ]
+      "roles": [],
+      "description": "Resonerar om när bilden togs."
     },
     {
       "name": "Björklund",
       "alternateNames": [],
       "roles": [
         "byggmästare"
-      ]
+      ],
+      "description": "Rev senare sockenmagasinet vid Värnamo och bebyggde tomten söder om Floraparken."
+    },
+    {
+      "name": "Holger Haglund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Bilden kommer ur hans samlingar."
     }
   ],
   "places": [
     {
       "name": "Kraftverksdammen",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Kraftverket"
+      ],
+      "description": "Fanns tidigast sommaren 1926.",
       "geo": {
         "lat": 63.5255386,
         "lng": 22.5281527,
@@ -61,11 +49,26 @@
     {
       "name": "Bircks bastu",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Tullstranden",
+      "description": "Fanns ännu inte när bilden togs.",
+      "uses": [
+        {
+          "use": "bastu"
+        }
+      ],
+      "geo": {
+        "lat": 63.5278562,
+        "lng": 22.5319114,
+        "match": "address",
+        "gazetteerName": "tullstranden",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
     },
     {
       "name": "Tullstranden",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
       "geo": {
         "lat": 63.5278562,
@@ -80,6 +83,7 @@
       "name": "Juthasvägen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Slingrar sig i bildens förgrund.",
       "geo": {
         "lat": 63.5058416,
         "lng": 22.5287879,
@@ -90,21 +94,61 @@
       }
     },
     {
-      "name": "Banvallen",
-      "kind": "landmark",
-      "alternateNames": []
+      "name": "Järnvägen till Andrasjön",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Banvallen syns på bilden.",
+      "geo": {
+        "lat": 63.52536667468017,
+        "lng": 22.54687224014678,
+        "match": "name",
+        "gazetteerName": "nykarleby järnväg",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
     },
     {
       "name": "Sockenmagasinet",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "address": "Värnamo",
+      "description": "Revs senare av byggmästare Björklund.",
+      "uses": [
+        {
+          "use": "magasin"
+        }
+      ],
+      "geo": {
+        "lat": 63.51745045615829,
+        "lng": 22.514660378336742,
+        "match": "address",
+        "gazetteerName": "värnamogården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Värnamo",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.51745045615829,
+        "lng": 22.514660378336742,
+        "match": "name",
+        "gazetteerName": "värnamogården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Normen",
       "kind": "building",
-      "alternateNames": [
-        "Normalskolan",
-        "övningsskolan"
+      "alternateNames": [],
+      "description": "Övningsskola. Maskinistens bostad byggdes till 1926 och vedlidret kom 1927.",
+      "uses": [
+        {
+          "use": "skola"
+        }
       ],
       "geo": {
         "lat": 63.52274980000001,
@@ -119,6 +163,12 @@
       "name": "Floraparken",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Tomten söder om parken vid Kyrkogatan var ännu obebyggd.",
+      "uses": [
+        {
+          "use": "park"
+        }
+      ],
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -129,9 +179,23 @@
       }
     },
     {
+      "name": "Apotekets källare",
+      "kind": "building",
+      "alternateNames": [
+        "Turdins källare"
+      ],
+      "description": "Järndörren flyttades senare till museets bod.",
+      "uses": [
+        {
+          "use": "källare"
+        }
+      ]
+    },
+    {
       "name": "Kampen",
       "kind": "district",
       "alternateNames": [],
+      "description": "Här fanns många lador och gärdesgårdar.",
       "geo": {
         "lat": 63.5313258,
         "lng": 22.5384526,
@@ -144,22 +208,13 @@
   ],
   "events": [
     {
-      "title": "Flygbilden tas (tidigast sommaren 1926, senast hösten 1929)",
+      "title": "Maskinistens bostad vid Normen byggs till",
       "date": {
         "year": 1926,
-        "endYear": 1929,
-        "circa": true,
-        "text": "tidigast sommaren 1926, senast hösten 1929"
+        "circa": false,
+        "text": "1926"
       },
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Tillbyggnad av maskinistens bostad vid övningsskolan",
-      "date": {
-        "year": 1926,
-        "circa": false
-      },
+      "description": "År 1926 byggdes maskinistens bostad vid övningsskolan Normen i Nykarleby till.",
       "people": [],
       "places": [
         "Normen"
@@ -169,8 +224,10 @@
       "title": "Normens vedlider byggs",
       "date": {
         "year": 1927,
-        "circa": false
+        "circa": false,
+        "text": "År 1927"
       },
+      "description": "År 1927 fick övningsskolan Normen i Nykarleby sitt vedlider.",
       "people": [],
       "places": [
         "Normen"
@@ -178,8 +235,24 @@
     }
   ],
   "comicCandidate": null,
+  "pageType": "photo",
+  "relations": [],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Kraftverksdammen",
+        "Juthasvägen",
+        "Järnvägen till Andrasjön",
+        "Sockenmagasinet",
+        "Normen",
+        "Apotekets källare",
+        "Kampen"
+      ]
+    }
+  ],
   "contentHash": "59d45adf890ca8d4202543a9563a2affa35710ca57d8a61842fafd53a4cc162f",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }

@@ -1,13 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jul/jhradiotxt.html",
-  "title": "Josef Herler berättar om sin barndoms jular – utskrift",
-  "summary": "Utskrift av Josef Herlers radiointervju om julen i Nykarleby på 1890-talet: julförberedelser, mat, julgran, stjärngossar och julstjärnor. Han berättar också hur hans far, bryggmästare från Bayern, kom till staden i en öppen båt.",
+  "title": "Josef Herler berättar om sin barndoms jular för Wava Stürmer",
+  "summary": "Josef Herler minns 1890-talets jular på gården vid älven, där familjen både drev jordbruk och bryggeri. I intervjun med Wava Stürmer från början av 1960-talet berättar han om julslakt, nejonögon, stjärngossar och lanternor, och om hur hans far från Bayern kom till Nykarleby som bryggmästare 1862.",
   "topics": [
     "jul",
-    "minnen",
-    "1890-talet",
     "bryggeri",
-    "Herler"
+    "barndomsminnen",
+    "stjärngossar",
+    "nykarlebystjärnan",
+    "matseder"
   ],
   "people": [
     {
@@ -15,13 +16,17 @@
       "alternateNames": [],
       "roles": [
         "museiman",
-        "skådespelare"
-      ]
+        "skådespelare",
+        "bokhandlare"
+      ],
+      "description": "Växte upp med tio syskon på gården vid älven på 1890-talet."
     },
     {
       "name": "Wava Stürmer",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "intervjuare"
+      ]
     },
     {
       "name": "Karolina Herler",
@@ -29,37 +34,90 @@
         "Karolina Silfverberg"
       ],
       "roles": [],
-      "description": "Josefs mor, från Jakobstad."
+      "description": "Josef Herlers mor, född i Jakobstad. Styrde julförberedelserna på gården och blev hundra år."
     },
     {
-      "name": "Jorma Metso",
+      "name": "Nyman",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "kapten"
+      ],
+      "description": "Förde fartyget Eko, som hade med sig äpplen från Lübeck på höstens sista resa."
     },
     {
-      "name": "V. K. E. Wichmann",
+      "name": "Wichmann",
       "alternateNames": [],
       "roles": [
         "lektor"
       ],
-      "description": "Övade stjärngossarna."
+      "description": "Övade in stjärngossarna."
+    },
+    {
+      "name": "Jorma Metso",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Digitaliserade texten och minns Josef Herler och hans bokhandel."
+    },
+    {
+      "name": "Tyne Lasell",
+      "alternateNames": [],
+      "roles": [
+        "bokhandelsbiträde"
+      ]
+    },
+    {
+      "name": "Gerda Thors",
+      "alternateNames": [],
+      "roles": [
+        "bokhandelsbiträde"
+      ]
+    },
+    {
+      "name": "Ernst Jouper",
+      "alternateNames": [],
+      "roles": [
+        "timlärare"
+      ]
     }
   ],
   "places": [
     {
       "name": "Herlers gård",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Gården vid älven, precis på gränsen mellan stad och land, där Josef Herler växte upp.",
+      "uses": [
+        {
+          "use": "bondgård"
+        },
+        {
+          "use": "bryggeri"
+        }
+      ]
     },
     {
-      "name": "Tottesund",
-      "kind": "village",
-      "alternateNames": []
+      "name": "Herlers bokhandel",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bokhandel"
+        }
+      ],
+      "geo": {
+        "lat": 63.5234,
+        "lng": 22.5306,
+        "match": "name",
+        "gazetteerName": "herlers bokhandel",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [],
+      "description": "Här fiskades nejonögon på hösten.",
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -68,35 +126,121 @@
         "gazetteerKind": "waterbody",
         "source": "manual"
       }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "kyrkan"
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Tottesund",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Hit styrde bryggmästarens båt i mörkret."
+    },
+    {
+      "name": "Hanséns café",
+      "kind": "building",
+      "alternateNames": [
+        "Hanséns cafe"
+      ],
+      "uses": [
+        {
+          "use": "café"
+        }
+      ],
+      "geo": {
+        "lat": 63.522137983947204,
+        "lng": 22.534487562964966,
+        "match": "name",
+        "gazetteerName": "hanséns café",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Josef Herlers far kommer till Finland som bryggmästare",
+      "title": "Bryggmästare Herler kommer till Nykarleby",
       "date": {
         "year": 1862,
-        "circa": false
+        "circa": false,
+        "text": "1862"
       },
+      "description": "Josef Herlers far, född i Bayern, svarade 1862 på en tidningsannons i Stockholm och reste i öppen skötbåt till Nykarleby för att bli bryggmästare.",
       "people": [],
       "places": [
         "Tottesund"
+      ]
+    },
+    {
+      "title": "Jularna på Herlers gård",
+      "date": {
+        "year": 1890,
+        "endYear": 1899,
+        "circa": false,
+        "text": "på 1890-talet"
+      },
+      "description": "På 1890-talet firade den stora familjen Herler jul på gården vid älven i Nykarleby med julslakt, hemgjorda korvar, gran ur egen skog och kalas i mellandagarna.",
+      "people": [
+        "Josef Herler",
+        "Karolina Herler"
+      ],
+      "places": [
+        "Herlers gård"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En tysk bryggmästare svarar på en tidningsannons och seglar i mörker i en öppen båt mot ett avlägset ljus, som visar sig vara Tottesund, på väg mot ett nytt liv i Nykarleby. Josef Herler berättar också om barnens julbestyr på bondgården med stjärngossar och slädpartier.",
-    "reason": "Ett tydligt ankomstögonblick med stämning och en rik julmiljö i personliga minnen.",
-    "characters": [
-      "Josef Herler"
-    ],
+    "pitch": "En ung bryggmästare från Bayern ser en annons i Stockholm och ger sig av mot det okända Nykarleby i öppen skötbåt med sin kista ombord. I kolmörkret vet ingen var de ska landa, tills ett ljus syns långt borta.",
+    "reason": "Resan har spänning, en tydlig bild av ljuset i mörkret och slutar med starten på ett nytt liv.",
+    "characters": [],
     "places": [
-      "Tottesund",
-      "Herlers gård"
+      "Tottesund"
     ]
   },
+  "pageType": "story",
+  "relations": [
+    {
+      "person": "Josef Herler",
+      "place": "Herlers gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Karolina Herler",
+      "place": "Herlers gård",
+      "relation": "lived"
+    },
+    {
+      "person": "Josef Herler",
+      "place": "Herlers bokhandel",
+      "relation": "ran"
+    },
+    {
+      "person": "Tyne Lasell",
+      "place": "Herlers bokhandel",
+      "relation": "worked"
+    },
+    {
+      "person": "Gerda Thors",
+      "place": "Herlers bokhandel",
+      "relation": "worked"
+    }
+  ],
+  "images": [],
   "contentHash": "f3be1e1665e1b45f02bed031ec68d9dc4f0dcf1bffb4a80206d38899f2735379",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T13:40:23.371Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:50:03.011Z"
 }

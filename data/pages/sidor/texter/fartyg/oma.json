@@ -1,85 +1,113 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fartyg/oma.htm",
   "title": "Skutan Oma",
-  "summary": "Om den lilla kravellbyggda skutan Oma som sjönk i Markusviken (Långörsviken) och blev ett omtyckt metställe. Minnen från flera berättare om hur skutan ankrades, varför den sjönk, hur virket revs bort på 1940-talet och hur vraket länge syntes under ytan.",
+  "summary": "Skutan Oma ankrades för vintern i Markusviken vid Långörn, frös sönder och sjönk när isen släppte. Affärsmannen Gustaf Höglund hade köpt den, och 1919 fanns den i Nykarleby. I årtionden metade och badade villabarnen från vraket, och dess virke blev både hus och båtratt.",
   "topics": [
-    "skuta",
+    "sjöfart",
     "vrak",
-    "Långören",
     "fiske",
-    "minnen"
+    "skärgård"
   ],
   "people": [
-    {
-      "name": "Lars Östman",
-      "alternateNames": [],
-      "roles": [
-        "berättade"
-      ]
-    },
-    {
-      "name": "Lars Pensar",
-      "alternateNames": [],
-      "roles": [
-        "berättade"
-      ]
-    },
     {
       "name": "Gustaf Höglund",
       "alternateNames": [],
       "roles": [
         "affärsman",
         "sågverksägare"
-      ]
+      ],
+      "description": "Köpte Oma till Nykarleby. Bodde på Värnamo och hade villa på Långörn. Dog under senare delen av 1920-talet."
     },
     {
       "name": "Otto Andersson",
       "alternateNames": [],
-      "roles": [
-        "gästgivare"
-      ]
+      "roles": [],
+      "description": "Köpte bärgningsrätten till vraket, som låg utanför hans villa på Markusholmen."
     },
     {
       "name": "Anders Nyman",
       "alternateNames": [],
       "roles": [
         "mjölnare"
-      ]
+      ],
+      "description": "Mjölnare i stadskvarnen som köpte Anderssons villa på Markusholmen."
     },
     {
       "name": "Karl Ossian Östman",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Metade från kajuttaket som ung och rev på 1940-talet det som stack upp ur vattnet."
     },
     {
       "name": "Uno Rinne",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Karl Wenelius",
-      "alternateNames": [],
-      "roles": [
-        "tillhandahöll bild"
-      ]
+      "roles": [],
+      "description": "Använde virke från Oma till sitt hus vid Munsalavägen."
     },
     {
       "name": "Sigurd Wenelius",
       "alternateNames": [],
       "roles": [
-        "poliskommissarie",
-        "fotograf"
-      ]
+        "poliskommissarie"
+      ],
+      "description": "Flyttade till Nykarleby 1927, byggde villa vid Andrasjön 1928 och fotograferade Oma."
     },
     {
       "name": "Håkan Wenelius",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Pojken på ankarspelet på bilden."
+    },
+    {
+      "name": "Karl Wenelius",
+      "alternateNames": [],
+      "birthYear": 1928,
+      "roles": [],
+      "description": "Metade som tonåring vid vraket och skickade in bilden."
     },
     {
       "name": "Erik Renlund",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Bärgade en del av ekspanten på 1960-talet."
+    },
+    {
+      "name": "Ingmar Nylund",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Svarvade ett rattnav av virke från vraket."
+    },
+    {
+      "name": "Øivind Øvergaard",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ägde motorbåten som fick rattnavet av Omas virke."
+    },
+    {
+      "name": "J. Karlsson",
+      "alternateNames": [],
+      "roles": [
+        "sjökapten"
+      ],
+      "description": "Kapten på Oma 1919."
+    },
+    {
+      "name": "Lars Östman",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om skutan 2006."
+    },
+    {
+      "name": "Lars Pensar",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Berättade om skutan."
+    },
+    {
+      "name": "Markus Ahlvik",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Utredde vrakets läge och historia 2022."
     }
   ],
   "places": [
@@ -87,28 +115,21 @@
       "name": "Markusviken",
       "kind": "waterbody",
       "alternateNames": [
-        "Långörsviken"
-      ]
-    },
-    {
-      "name": "Långören",
-      "kind": "island",
-      "alternateNames": [
-        "Långörn"
+        "Långörsviken",
+        "Markussviken"
       ],
-      "geo": {
-        "lat": 63.5372586,
-        "lng": 22.4354097,
-        "match": "name",
-        "gazetteerName": "långörn",
-        "gazetteerKind": "island",
-        "source": "nkby-2018"
-      }
+      "description": "Vik där Oma ankrades och sjönk."
     },
     {
       "name": "Markusholmen",
       "kind": "island",
       "alternateNames": [],
+      "description": "Här hade Otto Andersson och senare Anders Nyman villa, med vraket utanför.",
+      "uses": [
+        {
+          "use": "sommarvilla"
+        }
+      ],
       "geo": {
         "lat": 63.5303554,
         "lng": 22.4512775,
@@ -119,22 +140,46 @@
       }
     },
     {
-      "name": "Andrasjön",
-      "kind": "waterbody",
-      "alternateNames": [],
+      "name": "Långörn",
+      "kind": "island",
+      "alternateNames": [
+        "Långören"
+      ],
+      "description": "Här hade Gustaf Höglund villa.",
       "geo": {
-        "lat": 63.5202693,
-        "lng": 22.4689706,
+        "lat": 63.5372586,
+        "lng": 22.4354097,
         "match": "name",
-        "gazetteerName": "andra sjön",
-        "gazetteerKind": "district",
+        "gazetteerName": "långörn",
+        "gazetteerKind": "island",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Värnamo",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Här bodde Gustaf Höglund.",
+      "geo": {
+        "lat": 63.51745045615829,
+        "lng": 22.514660378336742,
+        "match": "name",
+        "gazetteerName": "värnamogården",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Kiloholmen",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Här fotograferades Øvergaards båt i en svår storm 1958."
     },
     {
       "name": "Munsalavägen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Här byggde Uno Rinne ett hus av virke från Oma.",
       "geo": {
         "lat": 63.514881,
         "lng": 22.5096763,
@@ -143,54 +188,177 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Andrasjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Här lät Sigurd Wenelius bygga sin villa 1928.",
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Foto på Oma med Håkan Wenelius på ankarspelet",
+      "title": "Oma finns i Nykarleby",
       "date": {
-        "year": 1930,
-        "endYear": 1931,
+        "year": 1919,
+        "month": 10,
         "circa": false,
-        "text": "vintern 1930 eller 1931"
+        "text": "Senast oktober 1919"
       },
+      "description": "Senast i oktober 1919 fanns galeasen Oma i Nykarleby, varifrån den seglat med brännved till Jakobstad under kapten J. Karlsson.",
       "people": [
-        "Sigurd Wenelius",
-        "Håkan Wenelius"
+        "J. Karlsson"
       ],
       "places": []
     },
     {
-      "title": "Karl Östman och Uno Rinne river bort delar ovan vattenlinjen",
+      "title": "Håkan Wenelius fotograferas på Oma",
+      "date": {
+        "year": 1930,
+        "circa": true,
+        "text": "vintern 1930 eller 1931"
+      },
+      "description": "Vintern 1930 eller 1931 fotograferade poliskommissarie Sigurd Wenelius sin son Håkan på fördäcket till skutan Oma i Markusviken.",
+      "people": [
+        "Sigurd Wenelius",
+        "Håkan Wenelius"
+      ],
+      "places": [
+        "Markusviken"
+      ]
+    },
+    {
+      "title": "Wenelius bygger villa vid Andrasjön",
+      "date": {
+        "year": 1928,
+        "circa": false,
+        "text": "1928"
+      },
+      "description": "Poliskommissarie Sigurd Wenelius lät 1928 bygga en villa vid Andrasjön i Nykarleby.",
+      "people": [
+        "Sigurd Wenelius"
+      ],
+      "places": [
+        "Andrasjön"
+      ]
+    },
+    {
+      "title": "Omas övre delar rivs",
       "date": {
         "year": 1940,
         "endYear": 1949,
         "circa": false,
         "text": "på fyrtiotalet"
       },
+      "description": "På 1940-talet rev Karl Ossian Östman och Uno Rinne det som stack upp ur vattnet av skutan Oma, och virket blev ett hus vid Munsalavägen.",
       "people": [
         "Karl Ossian Östman",
         "Uno Rinne"
       ],
-      "places": []
-    },
-    {
-      "title": "Erik Renlund bärgar spanter",
-      "date": {
-        "year": 1960,
-        "endYear": 1969,
-        "circa": false,
-        "text": "på 1960-talet"
-      },
-      "people": [
-        "Erik Renlund"
-      ],
-      "places": []
+      "places": [
+        "Markusviken",
+        "Munsalavägen"
+      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En gammal skuta sjunker i en vik när isen släpper. I stället för att glömmas blir den barnens dykplattform, abborrarnas gömställe och till sist timmer i ett hus och nav i en ratt. Sjuttio år senare letar vuxna män efter den med sonar.",
+    "reason": "Vrakets långa efterliv knyter ihop flera generationers somrar i en och samma vik.",
+    "characters": [
+      "Gustaf Höglund",
+      "Karl Ossian Östman",
+      "Håkan Wenelius"
+    ],
+    "places": [
+      "Markusviken",
+      "Markusholmen"
+    ]
+  },
+  "pageType": "article",
+  "relations": [
+    {
+      "person": "Gustaf Höglund",
+      "place": "Värnamo",
+      "relation": "lived"
+    },
+    {
+      "person": "Gustaf Höglund",
+      "place": "Långörn",
+      "relation": "owned"
+    },
+    {
+      "person": "Otto Andersson",
+      "place": "Markusholmen",
+      "relation": "owned"
+    },
+    {
+      "person": "Anders Nyman",
+      "place": "Markusholmen",
+      "relation": "owned"
+    },
+    {
+      "person": "Uno Rinne",
+      "place": "Munsalavägen",
+      "relation": "built"
+    },
+    {
+      "person": "Sigurd Wenelius",
+      "place": "Andrasjön",
+      "relation": "built",
+      "startYear": 1928,
+      "endYear": 1928
+    }
+  ],
+  "images": [
+    {
+      "image": 1,
+      "places": [
+        "Markusviken"
+      ]
+    },
+    {
+      "image": 3,
+      "places": [
+        "Kiloholmen"
+      ],
+      "year": 1958
+    },
+    {
+      "image": 4,
+      "places": [
+        "Markusviken"
+      ],
+      "year": 1943
+    },
+    {
+      "image": 5,
+      "places": [
+        "Markusviken"
+      ],
+      "year": 1945
+    },
+    {
+      "image": 6,
+      "places": [],
+      "year": 1943
+    },
+    {
+      "image": 7,
+      "places": [],
+      "year": 1945
+    }
+  ],
   "contentHash": "b8e77e8a219c832e79de3412c6e13fb3f860a302c55b8a2bf280bd1c95144697",
-  "extractionVersion": 1,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-23T12:03:56.654Z"
+  "extractionVersion": 2,
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-19T03:25:44.119Z"
 }
