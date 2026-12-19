@@ -1,10 +1,12 @@
-import { createClient } from "@supabase/supabase-js";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { embed } from "@tuttemuj/embeddings";
 import { EMBEDDING_MODEL } from "@tuttemuj/schema";
 import type { EmbedItem } from "./embed-items.ts";
 import { readAll } from "./sync.ts";
 
 const BATCH = 64;
+/** Rows per database write. Smaller than BATCH: each vector row updates the vector index, and big writes hit Supabase's statement timeout. */
+const WRITE = 16;
 const keyOf = (kind: string, ref: string) => `${kind}\n${ref}`;
 
 /** What is already embedded with the current model and text, and what is not. */
@@ -21,6 +23,28 @@ export const plan = (
 };
 
 /** Embed what is new or changed, drop what is gone. Resumable: each batch is saved as it finishes. */
+type EmbeddingRow = {
+  kind: string;
+  ref: string;
+  page_url: string;
+  text_hash: string;
+  model: string;
+  embedding: string;
+};
+
+/** Write rows; on a statement timeout, split the write in half and try again, down to one row. */
+async function writeRows(db: SupabaseClient, rows: EmbeddingRow[]): Promise<void> {
+  const { error } = await db.from("embeddings").upsert(rows, { onConflict: "kind,ref" });
+  if (!error) return;
+  if (rows.length > 1 && error.message.includes("statement timeout")) {
+    const half = Math.ceil(rows.length / 2);
+    await writeRows(db, rows.slice(0, half));
+    await writeRows(db, rows.slice(half));
+    return;
+  }
+  throw new Error(`upsert embeddings: ${error.message}`);
+}
+
 export async function embedMissing(
   supabaseUrl: string,
   supabaseKey: string,
@@ -51,19 +75,16 @@ export async function embedMissing(
       "document",
     );
     tokens += result.tokens;
-    const { error } = await db.from("embeddings").upsert(
-      part.map((p, n) => ({
-        kind: p.kind,
-        ref: p.ref,
-        page_url: p.pageUrl,
-        text_hash: p.hash,
-        model: EMBEDDING_MODEL,
-        // pgvector reads "[1,2,3]" text.
-        embedding: JSON.stringify(result.vectors[n]),
-      })),
-      { onConflict: "kind,ref" },
-    );
-    if (error) throw new Error(`upsert embeddings: ${error.message}`);
+    const rows: EmbeddingRow[] = part.map((p, n) => ({
+      kind: p.kind,
+      ref: p.ref,
+      page_url: p.pageUrl,
+      text_hash: p.hash,
+      model: EMBEDDING_MODEL,
+      // pgvector reads "[1,2,3]" text.
+      embedding: JSON.stringify(result.vectors[n]),
+    }));
+    for (let w = 0; w < rows.length; w += WRITE) await writeRows(db, rows.slice(w, w + WRITE));
     console.log(`Embedded ${Math.min(i + BATCH, batch.length)}/${batch.length} (${tokens} tokens)`);
   }
   return {
