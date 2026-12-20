@@ -1,13 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/socklots.htm",
-  "title": "Socklot av Thure Sandvik",
-  "summary": "Thure Sandvik skildrar 1943 byn Socklot mellan Nykarleby och Jakobstad: Stor- och Lillsocklot, markerna och skärgården, fisket från Grisselön, hemslöjden, byoriginalen, kyrkfärderna och julseder, och hur nyskiftet förändrade bygemenskapen.",
+  "title": "Socklot i Den österbottniska byn",
+  "summary": "Thure Sandvik minns 1943 ett Socklot som höll på att försvinna när nyskiftet flyttade gårdarna ut ur byn. Pojkarna från Stor- och Lillsocklot slogs i skolan, fiskarna seglade ut från Grisselören och i Karviken sades ett helt brudfölje ha drunknat. På julmorgonen kappkörde alla hem från kyrkan.",
   "topics": [
-    "Socklot",
     "byliv",
     "fiske",
+    "jordbruk",
     "nyskifte",
-    "seder"
+    "sägner",
+    "jultraditioner",
+    "original"
   ],
   "people": [
     {
@@ -15,13 +17,6 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
-    },
-    {
-      "name": "Nessler",
-      "alternateNames": [],
-      "roles": [
-        "kantor"
       ]
     },
     {
@@ -36,14 +31,26 @@
       "alternateNames": [],
       "roles": [
         "slädmakare"
-      ]
+      ],
+      "description": "Känd för sina kyrkslädar."
+    },
+    {
+      "name": "Nessler",
+      "alternateNames": [],
+      "roles": [
+        "kantor"
+      ],
+      "description": "Ägde sågen vid Rivi."
     },
     {
       "name": "Olin",
-      "alternateNames": [],
+      "alternateNames": [
+        "Skolmästar Olin"
+      ],
       "roles": [
         "skolmästare"
-      ]
+      ],
+      "description": "Byns andlige ledare i många år."
     },
     {
       "name": "Rivas-Eirik",
@@ -57,7 +64,8 @@
     {
       "name": "Sytninjin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Bybo som lämnade sitt hemman vid 30 års ålder."
     },
     {
       "name": "Selim Segerstam",
@@ -91,34 +99,43 @@
     {
       "name": "Storsocklot",
       "kind": "village",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Den del av Socklot som ligger närmast kusten, en typisk radby."
     },
     {
       "name": "Lillsocklot",
       "kind": "village",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Den del av Socklot som ligger vid landsvägen."
     },
     {
-      "name": "Pasken",
-      "kind": "waterbody",
-      "alternateNames": []
+      "name": "Bygatan i Socklot",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Gata genom hela Storsocklot."
     },
     {
-      "name": "Socklot-ån",
+      "name": "Socklotån",
       "kind": "waterbody",
-      "alternateNames": []
+      "alternateNames": [
+        "Socklot-ån",
+        "Pasken"
+      ],
+      "description": "Vattendrag mellan Stor- och Lillsocklot."
     },
     {
       "name": "Socklotviken",
       "kind": "waterbody",
       "alternateNames": [],
-      "description": "Utdikad vik som tidigare mynnade genom forsen Rivi."
+      "description": "Vik genom byn som dikades ut omkring 30 år före 1943."
     },
     {
       "name": "Rivi",
       "kind": "waterbody",
-      "alternateNames": [],
-      "description": "Fors med en liten såg.",
+      "alternateNames": [
+        "Rivi i Socklot"
+      ],
+      "description": "Fors där Socklotviken rann ut, med en liten såg.",
       "uses": [
         {
           "use": "såg"
@@ -126,16 +143,33 @@
       ]
     },
     {
+      "name": "Hästbådafjärden",
+      "kind": "waterbody",
+      "alternateNames": []
+    },
+    {
       "name": "Byönsbacken",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "skidbacke"
+        }
+      ]
+    },
+    {
+      "name": "Backasbacken",
+      "kind": "landmark",
+      "alternateNames": [
+        "Backasbacken i Socklot"
+      ],
+      "description": "Backe i Lillsocklot."
     },
     {
       "name": "Hinsasbacken",
       "kind": "landmark",
-      "alternateNames": [
-        "Backasbacken"
-      ]
+      "alternateNames": [],
+      "description": "Backe i Lillsocklot."
     },
     {
       "name": "Dyrasberget",
@@ -145,12 +179,14 @@
     {
       "name": "Kackurdunten",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Brant backe för modiga skidåkare."
     },
     {
       "name": "Storsläte",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
+      "description": "Stor slätt där byns kor betade.",
       "uses": [
         {
           "use": "betesmark"
@@ -159,41 +195,46 @@
     },
     {
       "name": "Gråsön",
-      "kind": "landmark",
+      "kind": "island",
       "alternateNames": []
     },
     {
-      "name": "Grisselön",
+      "name": "Grisselören",
       "kind": "island",
       "alternateNames": [
-        "Grisselören"
+        "Grisselön"
       ],
+      "description": "Båthamn och fiskeläge med stugor.",
       "uses": [
         {
-          "use": "fiskehamn"
+          "use": "fiskeläge"
         },
         {
-          "use": "fiskeläge"
+          "use": "hamn"
         }
       ],
       "geo": {
-        "lat": 63.61206729765105,
-        "lng": 22.492223954581956,
+        "lat": 63.61204689999999,
+        "lng": 22.4921221,
         "match": "name",
-        "gazetteerName": "griselön",
-        "gazetteerKind": "island",
-        "source": "manual"
+        "gazetteerName": "grisselören",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
       }
     },
     {
-      "name": "Socklot-Hällan",
+      "name": "Hällgrund",
       "kind": "island",
       "alternateNames": [
-        "Hällgrund"
+        "Socklot-Hällan"
       ],
+      "description": "Lotsplats med fiskarstugor.",
       "uses": [
         {
-          "use": "lotsplats"
+          "use": "lotsstation"
+        },
+        {
+          "use": "fiskeläge"
         }
       ],
       "geo": {
@@ -211,14 +252,15 @@
       "alternateNames": [],
       "uses": [
         {
-          "use": "fiskehamn"
+          "use": "hamn"
         }
       ]
     },
     {
       "name": "Sandön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Ö i byns skärgård med Larshäll och Sveaborg."
     },
     {
       "name": "Torsön",
@@ -249,64 +291,99 @@
       "alternateNames": []
     },
     {
-      "name": "Karviken",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Tidigare sumpmark, senare uppodlad."
-    },
-    {
-      "name": "Lillby Plottret",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Tidigare sumpmark."
-    },
-    {
-      "name": "Myron",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Storskog."
-    },
-    {
-      "name": "Heidi",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Skogsområde för tjärbränning och kolning."
-    },
-    {
-      "name": "Boxalskogen",
-      "kind": "landmark",
-      "alternateNames": [
-        "Boxalmåsan"
-      ],
-      "description": "Byns utskog nära Markby."
-    },
-    {
-      "name": "Vestanträsk",
-      "kind": "landmark",
+      "name": "Tjuvhällan",
+      "kind": "island",
       "alternateNames": []
     },
     {
-      "name": "Fattigårdsrian",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Ria vid Kuddnäs där kyrkfolket tog på sig skorna."
+      "name": "Karviken",
+      "kind": "other",
+      "alternateNames": [
+        "Karviken i Socklot"
+      ],
+      "description": "Tidigare bottenlös sumpmark, senare odlad och bebyggd."
     },
     {
-      "name": "Markby",
-      "kind": "village",
+      "name": "Brudängen",
+      "kind": "other",
+      "alternateNames": [
+        "Brudängen i Karviken"
+      ],
+      "description": "Sumpäng i Karviken.",
+      "nameOrigin": "Enligt sägnen gick ett helt brudfölje under i ängens djup."
+    },
+    {
+      "name": "Träsket i Socklot",
+      "kind": "waterbody",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.4605731,
-        "lng": 22.8216389,
-        "match": "name",
-        "gazetteerName": "markby",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
+      "description": "Torrlades ungefär samtidigt som Socklotviken."
+    },
+    {
+      "name": "Heidi",
+      "kind": "other",
+      "alternateNames": [
+        "Heidi i Socklot"
+      ],
+      "description": "Stor skog där det brändes tjära och kol.",
+      "uses": [
+        {
+          "use": "tjärbränning"
+        },
+        {
+          "use": "kolning"
+        }
+      ]
+    },
+    {
+      "name": "Myron",
+      "kind": "other",
+      "alternateNames": [
+        "Myron i Socklot"
+      ],
+      "description": "Storskog med vilt och bär."
+    },
+    {
+      "name": "Boxalskogen",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Byns utskog nära Markby."
+    },
+    {
+      "name": "Valln",
+      "kind": "district",
+      "alternateNames": [
+        "Valln i Socklot"
+      ],
+      "description": "Här bodde de flesta obesuttna."
     }
   ],
-  "events": [],
-  "comicCandidate": null,
+  "events": [
+    {
+      "title": "Jerusalemkören på utfärd",
+      "date": {
+        "year": 1928,
+        "month": 6,
+        "day": 24,
+        "circa": false,
+        "text": "den 24 juni 1928"
+      },
+      "description": "Jerusalemkören från Socklot for den 24 juni 1928 med båt från Grisselören till Tjuvhällan.",
+      "people": [],
+      "places": [
+        "Grisselören",
+        "Tjuvhällan"
+      ]
+    }
+  ],
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Julmorgon i Socklot: lanternor i flaggstängerna, ljus i varje fönster och bjällror hela vägen till kyrkan. Men när ottan är slut bryter kappkörningen loss, för den som är först hemma får sin skörd först i hus. Den som går till fots får hoppa för livet.",
+    "reason": "Festlig, snabb och typisk för bygden, med ett tydligt mål för alla inblandade.",
+    "characters": [],
+    "places": [
+      "Socklot"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
@@ -319,31 +396,39 @@
     {
       "image": 1,
       "places": [
-        "Grisselön"
+        "Grisselören"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Grisselön"
+        "Grisselören"
+      ],
+      "year": 1928
+    },
+    {
+      "image": 3,
+      "places": [
+        "Grisselören"
       ],
       "year": 1928
     },
     {
       "image": 4,
       "places": [
-        "Grisselön"
+        "Grisselören"
       ]
     },
     {
       "image": 5,
       "places": [
-        "Socklot"
+        "Bygatan i Socklot",
+        "Storsocklot"
       ]
     }
   ],
   "contentHash": "7ea30c952883096d797ef3fcd8cf0a0c8c706ec86684636be27d0b76ff8222d5",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

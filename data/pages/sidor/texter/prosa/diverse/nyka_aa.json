@@ -1,39 +1,42 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nyka_aa.html",
-  "title": "En åbolännings intryck av Nykarleby",
-  "summary": "Amos Andersson berättar om sitt besök i Nykarleby 1946, på en resa genom svenska Österbotten. Han hänförs av Kuddnäs, kyrkans takmålningar och Döbelns gränd och beskriver staden som vacker men sovande.",
+  "title": "Nykarleby i En åbolännings intryck av svenska Österbotten",
+  "summary": "Amos Anderson besökte Nykarleby i juli 1946 och tyckte att staden sov samma törnrosasömn som femtio år tidigare. Kuddnäs gjorde starkast intryck: gården hade hunnit vara fattiggård innan den räddades som museum. Han ser också en bröllopsfest i kyrkan och räknar upp stadens många diktare.",
   "topics": [
-    "reseskildring",
-    "Kuddnäs",
-    "kyrka",
+    "resebeskrivning",
+    "stadsbeskrivning",
     "författare",
-    "slagfält"
+    "1940-talet",
+    "museum"
   ],
   "people": [
     {
-      "name": "Amos Andersson",
+      "name": "Amos Anderson",
       "alternateNames": [
-        "Amos Anderson"
+        "Amos Andersson"
       ],
       "roles": [
         "författare"
       ]
     },
     {
-      "name": "Z. Topelius d. ä.",
-      "alternateNames": [],
+      "name": "Zacharias Topelius d.ä.",
+      "alternateNames": [
+        "Z Topelius d. ä."
+      ],
       "roles": [
         "provinsialläkare",
         "runosamlare"
-      ]
+      ],
+      "description": "Uppförde och inredde Kuddnäs."
     },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
-        "Z. Topelius"
+        "Z Topelius"
       ],
       "roles": [
-        "skald"
+        "författare"
       ]
     },
     {
@@ -41,24 +44,37 @@
       "alternateNames": [],
       "roles": [
         "konsulent"
-      ]
+      ],
+      "description": "Vädjade i pressen om att rädda Kuddnäs."
     },
     {
       "name": "Elias Brenner",
       "alternateNames": [],
       "roles": [
         "numismatiker"
+      ],
+      "description": "Skänkte enligt texten kyrkan till sin skolstad."
+    },
+    {
+      "name": "Segerstråle",
+      "alternateNames": [],
+      "roles": [
+        "konstnär"
+      ]
+    },
+    {
+      "name": "Gustav II Adolf",
+      "alternateNames": [],
+      "roles": [
+        "kung"
       ]
     },
     {
       "name": "Klingspor",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Carl-Johan Eriksson",
-      "alternateNames": [],
-      "roles": []
+      "roles": [
+        "militär"
+      ]
     }
   ],
   "places": [
@@ -66,8 +82,11 @@
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
-      "description": "Topelius barndomshem, byggt av hans far och räddat av Kuddnässtiftelsen.",
+      "description": "Topelius barndomshem, senare fattiggård och därefter museum.",
       "uses": [
+        {
+          "use": "bostad"
+        },
         {
           "use": "fattiggård"
         },
@@ -88,7 +107,7 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kyrka med barocka takmålningar och Segerstråles fönster, enligt texten en gåva av Elias Brenner.",
+      "description": "Kyrka med barocka takmålningar och Segerstråles fönstermålningar.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -102,7 +121,7 @@
       "name": "Döbelns gränd",
       "kind": "street",
       "alternateNames": [],
-      "description": "Kort led mellan kyrkan och bryggeriet, som pekar mot Jutas slagfält.",
+      "description": "Kort gränd mellan kyrkan och bryggeriet.",
       "geo": {
         "lat": 63.5220775087621,
         "lng": 22.525682630490916,
@@ -116,6 +135,11 @@
       "name": "Bryggeriet",
       "kind": "building",
       "alternateNames": [],
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ],
       "geo": {
         "lat": 63.52100957579514,
         "lng": 22.525061657401842,
@@ -126,35 +150,40 @@
       }
     },
     {
-      "name": "Jutas slagfält",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Jutas",
+      "kind": "village",
+      "alternateNames": [
+        "Jutas slagfält"
+      ],
+      "description": "Slagfält 4 km söder om staden.",
       "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
+        "lat": 63.4965492,
+        "lng": 22.523442,
         "match": "name",
-        "gazetteerName": "juthas slagfält",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
     {
       "name": "Munsala prästgård",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här brände Klingspor sina papper under striden vid Jutas."
     }
   ],
   "events": [
     {
-      "title": "Resan genom Österbotten",
+      "title": "Amos Anderson besöker Nykarleby",
       "date": {
         "year": 1946,
         "month": 7,
-        "circa": false
+        "circa": false,
+        "text": "I juli 1946"
       },
-      "description": "Amos Andersson besökte i juli 1946 Nykarleby, Kuddnäs och kyrkan.",
+      "description": "Amos Anderson reste i juli 1946 genom svenska Österbotten och besökte bland annat Kuddnäs och kyrkan i Nykarleby.",
       "people": [
-        "Amos Andersson"
+        "Amos Anderson"
       ],
       "places": [
         "Kuddnäs",
@@ -162,38 +191,45 @@
       ]
     },
     {
-      "title": "Skolan flyttar till Vasa",
+      "title": "Skolan flyttas till Vasa",
       "date": {
         "year": 1683,
-        "circa": false
+        "circa": false,
+        "text": "1683"
       },
-      "description": "Nykarleby avstod 1683 Österbottens första lärda skola till Vasa.",
+      "description": "Nykarleby miste 1683 Österbottens första lärda skola till Vasa.",
       "people": [],
       "places": []
     },
     {
-      "title": "Järnvägen tillbaka",
+      "title": "Nykarleby får ny järnväg",
       "date": {
         "year": 1947,
-        "circa": false
+        "circa": false,
+        "text": "Under år 1947"
       },
-      "description": "År 1947 fick Nykarleby järnväg igen, nu normalspårig och statlig.",
+      "description": "Nykarleby fick 1947 åter en järnväg, denna gång normalspårig och statlig.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
-  "pageType": "story",
+  "pageType": "article",
   "relations": [
     {
-      "person": "Z. Topelius d. ä.",
+      "person": "Zacharias Topelius d.ä.",
       "place": "Kuddnäs",
       "relation": "built"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "11c3a2e680d1757b9d7ce6f71d5cbbf816e9d75531deb0b6b20988a442a151a5",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

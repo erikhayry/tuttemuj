@@ -1,30 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/utfljstad27.html",
-  "title": "En utflykt till Jakobstad",
-  "summary": "K. T. Oljemark berättar 1927 om bilutflykter med gäster från Nykarleby, till Jutas slagfält och mot Jakobstad. Färden norrut går förbi Kuddnäs, begravningsplatsen med hjältegraven, gamla hamnen och Socklot by.",
+  "title": "En utflykt till Jakobstad av K. T. Oljemark i Västra Nyland 1927",
+  "summary": "Jakobstadsborna ville en gång att kungen skulle utrota Nykarleby, men 1927 for man dit på nöjestur. K. T. Oljemark visar nyländska gäster trakten från bil: monumentet vid Jutas, Kuddnäs, hjältegraven, gamla hamnen och strömmingsbyn Soklot, tills Pedersöre kyrkas spira dyker upp.",
   "topics": [
     "utflykt",
     "bilresa",
-    "1920-talet",
-    "grannstäder"
+    "grannstäder",
+    "1920-talet"
   ],
   "people": [
     {
-      "name": "Karl Teodor Oljemark",
+      "name": "K. T. Oljemark",
       "alternateNames": [
-        "K. T. Oljemark",
-        "K.T.O."
+        "Karl Teodor Oljemark"
       ],
       "roles": [
-        "författare"
+        "skribent"
       ]
-    },
-    {
-      "name": "Zacharias Topelius",
-      "alternateNames": [
-        "Topelius"
-      ],
-      "roles": []
     },
     {
       "name": "Jakob Smeds",
@@ -32,19 +24,22 @@
       "roles": [
         "bonde",
         "fiskare"
-      ]
+      ],
+      "description": "Bodde i Soklot och var känd för sin strömming."
     }
   ],
   "places": [
     {
-      "name": "Jutas slagfält",
+      "name": "Juthasmonumentet",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Monumentet vid Jutas"
+      ],
       "geo": {
         "lat": 63.4877989,
         "lng": 22.5227033,
         "match": "name",
-        "gazetteerName": "juthas slagfält",
+        "gazetteerName": "monumentet vid juthas",
         "gazetteerKind": "landmark",
         "source": "manual"
       }
@@ -53,6 +48,7 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Topelius barndomshem med minnessten.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -63,19 +59,22 @@
       }
     },
     {
-      "name": "Begravningsplatsen",
+      "name": "Nykarleby begravningsplats",
       "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "begravningsplats"
-        }
-      ]
+      "alternateNames": []
     },
     {
-      "name": "Gamla hamnen",
+      "name": "Hjältegraven",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": []
+    },
+    {
+      "name": "Gamla hamn",
+      "kind": "landmark",
+      "alternateNames": [
+        "Gamla hamnen"
+      ],
+      "description": "Nära älvens utlopp, där det förr fanns ett beckbruk.",
       "uses": [
         {
           "use": "hamn"
@@ -83,7 +82,15 @@
         {
           "use": "beckbruk"
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.528147961516225,
+        "lng": 22.532372737074724,
+        "match": "name",
+        "gazetteerName": "gamla hamn",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     },
     {
       "name": "Socklot",
@@ -101,17 +108,27 @@
       }
     },
     {
-      "name": "Karby",
-      "kind": "village",
-      "alternateNames": []
-    },
-    {
       "name": "Sundby",
       "kind": "village",
       "alternateNames": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Biltur till Jakobstad",
+      "date": {
+        "year": 1927,
+        "month": 8,
+        "circa": false,
+        "text": "d. 15 aug. 1927"
+      },
+      "description": "K. T. Oljemark skildrade i augusti 1927 en biltur från Nykarleby till Jakobstad med gäster från Nyland.",
+      "people": [
+        "K. T. Oljemark"
+      ],
+      "places": []
+    }
+  ],
   "comicCandidate": null,
   "pageType": "story",
   "relations": [
@@ -119,16 +136,11 @@
       "person": "Jakob Smeds",
       "place": "Socklot",
       "relation": "lived"
-    },
-    {
-      "person": "Zacharias Topelius",
-      "place": "Kuddnäs",
-      "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "dbd68284cd7476bfadb133c4e54eddad6b3344ee7613b3b74706808479d0506f",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

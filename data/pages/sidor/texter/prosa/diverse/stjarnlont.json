@@ -1,21 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/stjarnlont.html",
   "title": "Stjärnmakaren av Ingegerd Ekstrand",
-  "summary": "Ingegerd Ekstrand porträtterar Ann-Maj Smedman, som bygger Nykarlebystjärnor i en verkstad ett stenkast från Kuddnäs. Reportaget från 2005 beskriver tillverkningen och stjärnans färger och ursprung som ledstjärna för sjömän.",
+  "summary": "Ann-Maj Smedman byggde omkring hundra Nykarlebystjärnor om året i en verkstad ett stenkast från Kuddnäs. Tidningen Löntagaren besökte henne 2005, när hon skar ut rundlar av furu och limmade tyg på stommarna. Färgerna minner om både kärlek, hopp och ljus och om fartygens lanternor.",
   "topics": [
-    "Nykarlebystjärnan",
+    "nykarlebystjärnan",
+    "jul",
     "hantverk",
-    "träslöjd",
-    "jul"
+    "2000-talet"
   ],
   "people": [
-    {
-      "name": "Ingegerd Ekstrand",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
     {
       "name": "Ann-Maj Smedman",
       "alternateNames": [],
@@ -28,14 +21,15 @@
       "name": "Runar Renvall",
       "alternateNames": [],
       "roles": [
-        "stjärntillverkare"
-      ]
+        "stjärnmakare"
+      ],
+      "description": "Lärde Ann-Maj Smedman hantverket."
     },
     {
-      "name": "Zacharias Topelius",
+      "name": "Ingegerd Ekstrand",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "journalist"
       ]
     },
     {
@@ -44,14 +38,21 @@
       "roles": [
         "fotograf"
       ]
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": [
+        "diktare"
+      ]
     }
   ],
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Topelius barndomshem.",
+      "description": "Topelius barndomshem, där han hissade lanternor i flaggstången.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -60,15 +61,37 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Träslöjdsverkstaden nära Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Verkstad som församlingen lånade ut till arbetssökande.",
+      "uses": [
+        {
+          "use": "snickeri"
+        }
+      ]
     }
   ],
   "events": [],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Ann-Maj Smedman",
+      "place": "Träslöjdsverkstaden nära Kuddnäs",
+      "relation": "worked"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
   "images": [],
   "contentHash": "e39a0973d5d5772ffd5b6c9673af695af986d420028d9bd6db5a7c55abdcefef",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:58:29.803Z"
 }

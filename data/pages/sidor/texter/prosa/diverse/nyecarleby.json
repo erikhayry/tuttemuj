@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nyecarleby.html",
   "title": "NyeCarleby",
-  "summary": "Ett utdrag ur tingsprotokollet i Nykarleby den 17 februari 1698. Handelsmannen Niels Brask lade fram en skrift där organisten Johan Matlien anvisade sin lön som betalning för förskotterade pengar.",
+  "summary": "I februari 1698 krävde Nykarlebyhandlaren Niels Brask på tinget att få ut organisten Johan Matlins lön. Organisten hade överlåtit sin lön för åren 1695–1697 till handelsmannen mot pengar i förskott. Protokollet skriver stadens namn som NyeCarleby.",
   "topics": [
-    "tingsprotokoll",
+    "ting",
     "1600-talet",
-    "skuld",
-    "organist"
+    "organist",
+    "stadens namn"
   ],
   "people": [
     {
@@ -17,32 +17,52 @@
       ]
     },
     {
-      "name": "Johan Matlien",
+      "name": "Johan Matlin",
       "alternateNames": [
+        "Johan Matilainen",
         "Johan Matlinen",
-        "Johan Matilainen"
+        "Matlien"
       ],
       "roles": [
         "organist"
       ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby",
+      "kind": "other",
+      "alternateNames": [
+        "NyeCarleby"
+      ],
+      "geo": {
+        "lat": 63.5217598,
+        "lng": 22.5303558,
+        "match": "name",
+        "gazetteerName": "nykarleby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    }
+  ],
   "events": [
     {
-      "title": "Brask vid tinget",
+      "title": "Organistens lön på tinget",
       "date": {
         "year": 1698,
         "month": 2,
         "day": 17,
-        "circa": false
+        "circa": false,
+        "text": "17.2.1698"
       },
-      "description": "Vid tinget den 17 februari 1698 lade handelsmannen Niels Brask i Nykarleby fram organisten Johan Matliens skrift om lön som betalning för en skuld.",
+      "description": "Handelsmannen Niels Brask visade den 17 februari 1698 upp en skrift för tinget i Nykarleby där organisten Johan Matlin överlät sin lön till Brask mot förskott.",
       "people": [
         "Niels Brask",
-        "Johan Matlien"
+        "Johan Matlin"
       ],
-      "places": []
+      "places": [
+        "Nykarleby"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -51,6 +71,6 @@
   "images": [],
   "contentHash": "d2a00d61ffeace405b84f9be632e95c7708791851e74be38a70e3b0aa89c7388",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/petajufi.htm",
-  "title": "Slaget vid Jutas i Finska kriget (på finska)",
-  "summary": "C-B. J. Petander skildrar på finska slaget vid Jutas den 13 september 1808. Von Döbelns trötta brigad grupperade sig norr om Jutas åkrar, slog tillbaka ryssarna under Kosatschovskij och räddade huvudarméns reträttväg. Ett minnesmärke restes 1885.",
+  "title": "Juuttaan taistelu Suomen sodassa 1808–09",
+  "summary": "Vid Jutas räddade von Döbeln den 13 september 1808 den svensk-finska arméns väg norrut, fast han var svag till kroppen. Ryssarna släpptes ända fram till skotthåll innan kanonerna fick eld, och sedan gick björneborgarna till anfall över åkrarna. Texten är på finska och har kartskisser över striden timme för timme.",
   "topics": [
     "1808–09 års krig",
     "slaget vid Jutas",
-    "finska språket"
+    "militärhistoria",
+    "minnesmärke"
   ],
   "people": [
     {
@@ -16,26 +17,20 @@
       ]
     },
     {
-      "name": "G. C. von Döbeln",
+      "name": "von Döbeln",
       "alternateNames": [
-        "v. Döbeln",
-        "von Döbeln"
+        "v. Döbeln"
       ],
       "roles": [
-        "överste",
-        "generalmajor"
-      ]
+        "brigadchef"
+      ],
+      "description": "Ledde striden och blev sedan generalmajor."
     },
     {
       "name": "Reuterskjöld",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Gyllenbögel",
-      "alternateNames": [],
       "roles": [
-        "major"
+        "officer"
       ]
     },
     {
@@ -46,11 +41,12 @@
       ]
     },
     {
-      "name": "Kamenski",
+      "name": "Gyllenbögel",
       "alternateNames": [],
       "roles": [
-        "rysk befälhavare"
-      ]
+        "major"
+      ],
+      "description": "Ledde en frikår på högra flygeln."
     },
     {
       "name": "Eek",
@@ -72,35 +68,16 @@
       "roles": [
         "kapten"
       ]
-    },
-    {
-      "name": "Brakel",
-      "alternateNames": [],
-      "roles": []
     }
   ],
   "places": [
     {
-      "name": "Jutas slagfält",
-      "kind": "landmark",
-      "alternateNames": [
-        "Juuttaan taistelukenttä"
-      ],
-      "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
-        "match": "name",
-        "gazetteerName": "juthas slagfält",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Jutas",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [
-        "Juutas"
+        "Juuttaa"
       ],
+      "description": "Slagfält där vägarna från Vasa och Jeppo möttes.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -111,10 +88,17 @@
       }
     },
     {
-      "name": "Haralds",
+      "name": "Harald",
       "kind": "farm",
-      "alternateNames": [],
-      "description": "Platsen för det dåvarande brännvinsbränneriet söder om försvarsställningen.",
+      "alternateNames": [
+        "Haralds"
+      ],
+      "description": "Här låg 1808 ett bränneri som finska trupper stormade.",
+      "uses": [
+        {
+          "use": "bränneri"
+        }
+      ],
       "geo": {
         "lat": 63.4766530878393,
         "lng": 22.537315932150378,
@@ -125,9 +109,26 @@
       }
     },
     {
+      "name": "Jutasmonumentet",
+      "kind": "landmark",
+      "alternateNames": [
+        "Monumentet vid Jutas"
+      ],
+      "description": "Minnessten från 1885 där kanonerna stod när striden började.",
+      "geo": {
+        "lat": 63.4877989,
+        "lng": 22.5227033,
+        "match": "name",
+        "gazetteerName": "monumentet vid juthas",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Munsala",
       "kind": "village",
       "alternateNames": [],
+      "description": "Här låg arméns högkvarter.",
       "geo": {
         "lat": 63.45255479999999,
         "lng": 22.4371037,
@@ -140,58 +141,53 @@
   ],
   "events": [
     {
-      "title": "Segern vid Nykarleby",
-      "date": {
-        "year": 1808,
-        "month": 6,
-        "day": 23,
-        "circa": false
-      },
-      "description": "Finska armén vann i juni 1808 en seger i Nykarleby.",
-      "people": [],
-      "places": []
-    },
-    {
       "title": "Slaget vid Jutas",
       "date": {
         "year": 1808,
         "month": 9,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "13. 9. 1808"
       },
-      "description": "Den 13 september 1808 slog von Döbelns brigad tillbaka Kosatschovskijs ryska trupper vid Jutas och säkrade arméns reträttväg.",
+      "description": "Von Döbelns brigad slog den 13 september 1808 tillbaka ryssarna vid Jutas och räddade arméns reträttväg.",
       "people": [
-        "G. C. von Döbeln",
+        "von Döbeln",
         "Kosatschovskij",
-        "Gyllenbögel"
+        "Gyllenbögel",
+        "Gripenberg",
+        "Eek",
+        "Furuhjelm"
       ],
       "places": [
-        "Jutas slagfält"
+        "Jutas",
+        "Harald"
       ]
     },
     {
-      "title": "Minnesmärke på slagfältet",
+      "title": "Monumentet vid Jutas reses",
       "date": {
         "year": 1885,
-        "circa": false
+        "circa": false,
+        "text": "Vuonna 1885"
       },
-      "description": "År 1885 restes ett minnesmärke på Jutas slagfält, där kanonerna stod när slaget började.",
+      "description": "Ett minnesmärke restes 1885 på Jutas slagfält där kanonerna stått.",
       "people": [],
       "places": [
-        "Jutas slagfält"
+        "Jutasmonumentet",
+        "Jutas"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Den sjuke von Döbeln jagar sin utmattade brigad till Jutas, står själv vid kanonerna och väntar tills fienden är nära innan han ropar eld och leder anfallet över åkern.",
-    "reason": "Tydlig hjälte, tidspress och en avgörande strid på en plats man kan besöka.",
+    "pitch": "En utmattad och sjuk von Döbeln får ilbud: ryssarna är på väg att stänga fällan vid Jutas. Han tvingar sina trötta män vidare, står själv vid kanonerna och väntar tills fienden är bara hundra meter bort innan han ropar ”Eld!”",
+    "reason": "Klassisk upptrappning med en sjuk ledare, kort tid och ett nervpirrande väntande.",
     "characters": [
-      "G. C. von Döbeln",
+      "von Döbeln",
       "Kosatschovskij"
     ],
     "places": [
-      "Jutas slagfält"
+      "Jutas"
     ]
   },
   "pageType": "article",
@@ -200,20 +196,18 @@
     {
       "image": 3,
       "places": [
-        "Jutas slagfält"
-      ],
-      "year": 1808
+        "Jutas"
+      ]
     },
     {
       "image": 4,
       "places": [
-        "Jutas slagfält"
-      ],
-      "year": 1808
+        "Jutas"
+      ]
     }
   ],
   "contentHash": "42aa5bf70742ba30f8b8f6adf1817a25dfae30229a85072e93a7504cdefe7835",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/toponyk.html",
   "title": "Zacharias Topelius och Nykarlebybygden",
-  "summary": "Domprosten Olav D. Schalin berättar om hur hemtrakten kring Kuddnäs präglade Zacharias Topelius diktning. Kåseriet från skaldens 150-årsminne tar upp vindskammaren, kyrktuppen, fisket, kusinen Mathilda och stugan Majniemi på Alörn.",
+  "summary": "Från vindskammaren på Kuddnäs såg Topelius kyrktuppen, som han gjorde till en högfärdig sagofigur. Hans ättling Olav D. Schalin berättar vilka platser som hamnade i dikterna: kyrktornen, forsarna, Fjäderholmarna och Majniemi på Alön. Här skymtar också stadens original, från en rödperukad borgmästare till en svärande postmästare.",
   "topics": [
-    "Topelius",
-    "Kuddnäs",
-    "Alörn",
+    "zacharias topelius",
+    "diktning",
+    "skärgård",
     "fiske",
-    "hembygd"
+    "original"
   ],
   "people": [
     {
@@ -16,7 +16,8 @@
         "Zachris Topelius"
       ],
       "roles": [
-        "skald"
+        "skald",
+        "professor"
       ]
     },
     {
@@ -24,8 +25,9 @@
       "alternateNames": [],
       "roles": [
         "domprost",
-        "författare"
-      ]
+        "skribent"
+      ],
+      "description": "Ättling till skalden."
     },
     {
       "name": "Blanck",
@@ -36,10 +38,9 @@
     },
     {
       "name": "Mathilda Lithén",
-      "alternateNames": [
-        "Mathilda"
-      ],
-      "roles": []
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kusin som den unge Topelius var förälskad i."
     },
     {
       "name": "Johanna Svahn",
@@ -48,25 +49,33 @@
     },
     {
       "name": "Hemming Hammarin",
-      "alternateNames": [
-        "Hemming"
-      ],
+      "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Emelie Topelius",
+      "name": "Herpman",
+      "alternateNames": [],
+      "roles": [
+        "landsfiskal"
+      ],
+      "description": "Byggde en fönsterlös sommarstuga på en klippa av rädsla för brännvinsbrännare."
+    },
+    {
+      "name": "Emilie Topelius",
       "alternateNames": [
         "Emelie"
       ],
-      "roles": []
+      "roles": [],
+      "description": "Skaldens hustru, köpte Majniemi utan hans vetskap."
     },
     {
       "name": "Dahlsten",
       "alternateNames": [],
       "roles": [
-        "fiskare",
-        "roddargosse"
-      ]
+        "roddare",
+        "fiskare"
+      ],
+      "description": "Från Frillan, rodde Topelius som pojke."
     }
   ],
   "places": [
@@ -84,14 +93,63 @@
       }
     },
     {
-      "name": "Alörn",
-      "kind": "island",
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Kyrktuppen och de två tornen gav Topelius stoff till berättelser.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Ragnörn",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Här fiskade Topelius id om våren.",
+      "geo": {
+        "lat": 63.51797704112232,
+        "lng": 22.52131347383679,
+        "match": "name",
+        "gazetteerName": "ragnörn",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lötet",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Vatten före Djupsten med en grävd kanal till skydd mot vinden."
+    },
+    {
+      "name": "Djupsten",
+      "kind": "landmark",
       "alternateNames": [],
       "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
+        "lat": 63.5677881,
+        "lng": 22.4825295,
         "match": "name",
-        "gazetteerName": "alörn",
+        "gazetteerName": "djupsten",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Alön",
+      "kind": "island",
+      "alternateNames": [
+        "Alörn"
+      ],
+      "geo": {
+        "lat": 63.58288673778681,
+        "lng": 22.426419952651553,
+        "match": "name",
+        "gazetteerName": "alön",
         "gazetteerKind": "island",
         "source": "manual"
       }
@@ -110,55 +168,32 @@
       }
     },
     {
-      "name": "Ragnörn",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "description": "Plats i älven där Topelius brukade fiska id.",
-      "geo": {
-        "lat": 63.51797704112232,
-        "lng": 22.52131347383679,
-        "match": "name",
-        "gazetteerName": "ragnörn",
-        "gazetteerKind": "other",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Djupsten",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5677881,
-        "lng": 22.4825295,
-        "match": "name",
-        "gazetteerName": "djupsten",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Fjäderholmarna",
       "kind": "island",
-      "alternateNames": []
-    },
-    {
-      "name": "Skorvgrynnan",
-      "kind": "island",
-      "alternateNames": []
-    },
-    {
-      "name": "Tistronskär",
-      "kind": "island",
       "alternateNames": [
-        "Pehr Matts sten"
-      ]
+        "Skorvgrynnan"
+      ],
+      "description": "Det ursprungliga namnet var Skorvgrynnan."
     },
     {
-      "name": "Herpmansgrundet",
-      "kind": "island",
+      "name": "Pehr Matts sten",
+      "kind": "landmark",
       "alternateNames": [
-        "Herpman och Herpmans-grundet"
-      ]
+        "Tistronskär"
+      ],
+      "description": "Sten i fjärden som syntes bara om man stod upp i båten."
+    },
+    {
+      "name": "Namnberget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Utflyktsmål på Alön."
+    },
+    {
+      "name": "Gamla stugan",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Utflyktsmål på Alön 1835."
     },
     {
       "name": "Charlottenlund",
@@ -176,14 +211,14 @@
     {
       "name": "Majniemi",
       "kind": "building",
-      "alternateNames": [
-        "Majniemistugan"
-      ],
+      "alternateNames": [],
+      "description": "Familjens sommarstuga på Alön.",
       "uses": [
         {
-          "use": "sommarstuga"
+          "use": "sommarbostad"
         }
       ],
+      "nameOrigin": "Stugan fick namnet efter slottet i Topelius roman Fältskärns berättelser.",
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -196,64 +231,69 @@
     {
       "name": "Lodörn",
       "kind": "island",
+      "alternateNames": [],
+      "description": "Ligger mitt emot Alön."
+    },
+    {
+      "name": "Herpmansgrundet",
+      "kind": "island",
+      "alternateNames": [
+        "Herpmans-grundet"
+      ],
+      "nameOrigin": "Grundet fick namn efter landsfiskalen Herpman, som byggde en stuga där."
+    },
+    {
+      "name": "Frill",
+      "kind": "farm",
+      "alternateNames": [
+        "Frillan"
+      ],
+      "geo": {
+        "lat": 63.52744458331194,
+        "lng": 22.535213407320192,
+        "match": "name",
+        "gazetteerName": "frillan",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sundby",
+      "kind": "village",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Sommarliv på Alörn",
+      "title": "Ung sommar på Alön",
       "date": {
         "year": 1835,
         "month": 8,
-        "circa": false
+        "circa": false,
+        "text": "I augusti 1835"
       },
-      "description": "Den unge Zachris Topelius vistades hos vänner på Alörn och berättade sagor för kusinen Mathilda Lithén och Johanna Svahn.",
+      "description": "I augusti 1835 bodde den sjuttonårige Topelius hos vänner på Alön, där ungdomarna vandrade, dansade och sjöng i månskenet.",
       "people": [
         "Zacharias Topelius",
         "Mathilda Lithén",
         "Johanna Svahn"
       ],
       "places": [
-        "Alörn",
-        "Charlottenlund"
-      ]
-    },
-    {
-      "title": "Topelius mor dör",
-      "date": {
-        "year": 1868,
-        "circa": false
-      },
-      "description": "Topelius mor dog i tyfus under hungeråret, varefter man blev tvungen att sälja Kuddnäs.",
-      "people": [],
-      "places": [
-        "Kuddnäs"
-      ]
-    },
-    {
-      "title": "Återbesök",
-      "date": {
-        "year": 1883,
-        "circa": false
-      },
-      "description": "Topelius besökte Nykarleby och skrev om saknaden efter det sålda Kuddnäs.",
-      "people": [
-        "Zacharias Topelius"
-      ],
-      "places": [
-        "Kuddnäs"
+        "Alön",
+        "Charlottenlund",
+        "Gamla stugan"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Den gamle professorn ror drag, griper en gädda om ögonen, tappar balansen och ramlar överbord. Han dyker upp med glasögonen kvar på näsan, slänger först gäddan i båten och kravlar sedan upp själv.",
-    "reason": "En kort och komisk fiskescen med tydlig slutpoäng.",
+    "potential": "medium",
+    "pitch": "Landsfiskalen Herpman jagar olagliga brännvinspannor men är livrädd för hämnd. Därför bygger han en sommarstuga utan fönster på en klippa ute i havet.",
+    "reason": "En absurd idé som går att rita i ett enda svep, med mycket plats för humor.",
     "characters": [
-      "Zacharias Topelius"
+      "Herpman"
     ],
     "places": [
-      "Alörn"
+      "Herpmansgrundet"
     ]
   },
   "pageType": "article",
@@ -264,15 +304,29 @@
       "relation": "lived"
     },
     {
-      "person": "Emelie Topelius",
-      "place": "Majniemi",
-      "relation": "owned"
+      "person": "Blanck",
+      "place": "Kuddnäs",
+      "relation": "lived"
     },
     {
       "person": "Zacharias Topelius",
       "place": "Majniemi",
-      "relation": "lived",
-      "endYear": 1868
+      "relation": "lived"
+    },
+    {
+      "person": "Emilie Topelius",
+      "place": "Majniemi",
+      "relation": "owned"
+    },
+    {
+      "person": "Dahlsten",
+      "place": "Frill",
+      "relation": "lived"
+    },
+    {
+      "person": "Herpman",
+      "place": "Herpmansgrundet",
+      "relation": "built"
     }
   ],
   "images": [
@@ -285,6 +339,6 @@
   ],
   "contentHash": "1e08bbde7077713fe721d4fdd63f2b9743a4d36663f3617a8cc614b79f219e8a",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

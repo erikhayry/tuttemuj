@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/stikavagen.html",
-  "title": "Stikavägen",
-  "summary": "William Neuman berättar om isvägen över sjöarna mellan Monäs och Nykarleby, utmärkt med gran- och tallruskor. Färden kunde bli farlig i snöstorm, och en kvinna kallad Skatas-Gret blev känd för sina brännvinsresor till staden.",
+  "title": "Stikavägen av William Neuman",
+  "summary": "På vintern gick Monäsbornas genväg till Nykarleby rakt över isen, utmärkt med gran- och tallruskor. I snöstorm kunde det gå illa: \"Mårtis-Janni\" gick vilse och frös ihjäl vid Andra sjön. William Neuman berättar också om Skatas-Gret, som körde till stan varje lördag efter brännvin åt halva byn.",
   "topics": [
     "isväg",
-    "stadsresor",
-    "vintervägar",
-    "folkliv",
-    "brännvin"
+    "vinter",
+    "resor",
+    "brännvin",
+    "folkminnen"
   ],
   "people": [
     {
@@ -18,25 +18,29 @@
       ]
     },
     {
-      "name": "Ida Neuman",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "Mårtis-Janni",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Ida Neumans morfar, som frös ihjäl på väg hem från Nykarleby."
     },
     {
-      "name": "Skatas-Jepp",
+      "name": "Ida Neuman",
       "alternateNames": [],
       "roles": []
     },
     {
       "name": "Skatas-Gret",
       "alternateNames": [
-        "Skaton",
-        "Gret"
+        "Gret",
+        "Skaton"
+      ],
+      "roles": [],
+      "description": "Körde till staden nästan varje lördag efter brännvin."
+    },
+    {
+      "name": "Skatas-Jepp",
+      "alternateNames": [
+        "Jepp"
       ],
       "roles": []
     }
@@ -44,12 +48,12 @@
   "places": [
     {
       "name": "Stikavägen",
-      "kind": "other",
+      "kind": "street",
       "alternateNames": [
-        "stikaväjin"
+        "Stikaväjin"
       ],
-      "description": "Utmärkt isväg från Monäs till Nykarleby.",
-      "nameOrigin": "Namnet kommer av att isvägen stikades, det vill säga märktes ut med gran- och tallruskor."
+      "description": "Vinterväg över isen mellan Monäs och Nykarleby; den gick i land vid Berget mellan Andra sjön och Bonäs.",
+      "nameOrigin": "Vägen fick sitt namn av att den stikades, alltså märktes ut med gran- och tallruskor i isen."
     },
     {
       "name": "Monäs",
@@ -90,12 +94,6 @@
       }
     },
     {
-      "name": "Berget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Här kom isvägen upp på stranden, mellan Andrasjön och Bonäs."
-    },
-    {
       "name": "Bonäs",
       "kind": "village",
       "alternateNames": [],
@@ -112,17 +110,17 @@
   "events": [],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Skatas-Gret ror varje lördag till staden efter brännvin, med en häst som själv kliver i båten, och grannarna köar för att skicka med sina kaggar. När hon blir gammal och sängliggande slutar alla komma.",
-    "reason": "Rolig huvudfigur, en egensinnig häst och ett vemodigt slut.",
+    "pitch": "Skatas-Gret kör till stan varje lördag med en häst som själv kliver i båten, och hela byn skickar med sina brännvinskaggar. När hon blir gammal och sängliggande slutar vännerna komma, och hon muttrar en vers om tunnan som slutat rinna.",
+    "reason": "En minnesvärd figur med både komik och vemod, mitt i ett farligt vinterlandskap.",
     "characters": [
       "Skatas-Gret",
       "Skatas-Jepp",
       "Mårtis-Janni"
     ],
     "places": [
-      "Stikavägen",
       "Monäs",
-      "Vexala"
+      "Stikavägen",
+      "Andra sjön"
     ]
   },
   "pageType": "story",
@@ -136,6 +134,6 @@
   "images": [],
   "contentHash": "76048b7c63d594c5abd7ed5ab2fcb6f2e8ae0ddb2d0e3560cf46dfc41dfece63",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:58:29.803Z"
 }

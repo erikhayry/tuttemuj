@@ -1,32 +1,101 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/vagarviaoster.html",
   "title": "Vägar via Nykarleby",
-  "summary": "Sidan berättar hur vägen från Nykarleby mot Ruovesi byggdes på Per Brahes tid för handel, förvaltning och militära behov. Länge var den en dålig stig, och staden tappade senare sin ledande ställning i handeln.",
+  "summary": "På 1600-talet lät Per Brahe bygga väg från Nykarleby mot Ruovesi för att locka hit bönderna och binda ihop landet militärt. Först på 1660-talet dög den för kärror, och många for hellre längs ån eller på isen till marknaderna. Sedan tog andra handelsplatser över. Två gamla vägkartor visas.",
   "topics": [
     "vägar",
     "handel",
-    "1600-talet",
-    "post",
-    "gästgiverier"
+    "marknader",
+    "gästgiverier",
+    "kartor"
   ],
   "people": [
     {
       "name": "Per Brahe",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Satte igång vägbygget mellan Nykarleby och Ruovesi."
     },
     {
       "name": "Carl Bergqvist",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Gjorde vägkartan över Finland och Norrland 1757."
     },
     {
       "name": "Georg Biurman",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "utgivare"
+      ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Lappo å"
+      ],
+      "description": "Marknadstrafiken gick längs ån, på vintern med släde på isen.",
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [
+        "Soklåt"
+      ],
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ],
+      "geo": {
+        "lat": 63.5756575,
+        "lng": 22.5491757,
+        "match": "name",
+        "gazetteerName": "socklot",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Sundby",
+      "kind": "village",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "gästgiveri"
+        }
+      ]
+    }
+  ],
   "events": [
     {
       "title": "Vägen blir farbar med kärra",
@@ -36,7 +105,7 @@
         "circa": false,
         "text": "på 1660-talet"
       },
-      "description": "Vägen från Nykarleby mot inlandet blev så bra att man kunde börja köra kärra på den.",
+      "description": "Först på 1660-talet var vägen från Nykarleby mot Ruovesi så bra att man kunde börja köra med kärra.",
       "people": [],
       "places": []
     }
@@ -53,6 +122,6 @@
   ],
   "contentHash": "c60a199a08e416e01ccd79653346cdcc79db364e9ff47044b7bbd3b19d0cd9c3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/petaslag.htm",
   "title": "Slaget vid Nykarleby under kriget 1808–09",
-  "summary": "C-B. J. Petander skildrar anfallet mot ryssarna i Nykarleby i juni 1808. Adlercreutz stormade in för tidigt, ryssarna drog sig över älven och tände eld på bron, och von Döbeln höll på att drunkna när han försökte följa efter. Fienden slapp undan.",
+  "summary": "Planen att fånga ryssarna i Nykarleby i juni 1808 sprack när general Adlercreutz inte orkade vänta på von Döbeln. Ryssarna brände bron och kom undan till Vasa. C-B. J. Petander förklarar vad som gick fel och varför Döbelns stuga vid kyrkan visas för turister på felaktiga grunder.",
   "topics": [
     "1808–09 års krig",
-    "slaget vid Nykarleby",
-    "von Döbeln"
+    "strid",
+    "militärhistoria",
+    "Döbelns stuga"
   ],
   "people": [
     {
@@ -19,7 +20,21 @@
       "name": "Klingspor",
       "alternateNames": [],
       "roles": [
-        "fältmarskalk"
+        "marskalk"
+      ]
+    },
+    {
+      "name": "Adlercreutz",
+      "alternateNames": [],
+      "roles": [
+        "general"
+      ]
+    },
+    {
+      "name": "von Döbeln",
+      "alternateNames": [],
+      "roles": [
+        "överste"
       ]
     },
     {
@@ -30,31 +45,21 @@
       ]
     },
     {
-      "name": "G. C. von Döbeln",
+      "name": "Langenskjöld",
       "alternateNames": [
-        "von Döbeln"
+        "Langenskiöld"
       ],
       "roles": [
-        "överste"
+        "befälhavare"
       ]
-    },
-    {
-      "name": "Langenskjöld",
-      "alternateNames": [],
-      "roles": []
     },
     {
       "name": "Jankowitz",
-      "alternateNames": [],
+      "alternateNames": [
+        "Jankovits"
+      ],
       "roles": [
         "rysk befälhavare"
-      ]
-    },
-    {
-      "name": "Adlercreutz",
-      "alternateNames": [],
-      "roles": [
-        "general"
       ]
     },
     {
@@ -77,7 +82,8 @@
       "roles": [
         "kapten",
         "adjutant"
-      ]
+      ],
+      "description": "Red över älven och hämtade båtar."
     },
     {
       "name": "Brakel",
@@ -89,10 +95,10 @@
   ],
   "places": [
     {
-      "name": "Älvbron",
+      "name": "Stora bron",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Bron över älven i staden, som ryssarna satte i brand.",
+      "description": "Bron över älven, bränd av ryssarna.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -103,35 +109,17 @@
       }
     },
     {
-      "name": "Jutas",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kronobränneriet",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Låg på älvens västra strand söder om staden, där Haralds gård ligger enligt texten.",
+      "name": "Harald",
+      "kind": "farm",
+      "alternateNames": [
+        "Haralds gård",
+        "Kronobränneriet"
+      ],
+      "description": "Kronobränneriets plats, cirka 5 km söder om staden på västra stranden.",
       "uses": [
         {
           "use": "bränneri"
         }
-      ]
-    },
-    {
-      "name": "Haralds",
-      "kind": "farm",
-      "alternateNames": [
-        "Haralds gård",
-        "Haralds gårdsgrupp"
       ],
       "geo": {
         "lat": 63.4766530878393,
@@ -143,9 +131,23 @@
       }
     },
     {
-      "name": "Åminne",
-      "kind": "landmark",
+      "name": "Jutas",
+      "kind": "village",
       "alternateNames": [],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Åminne",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Här gick Langenskjölds avdelning över ån.",
       "geo": {
         "lat": 63.55428336823829,
         "lng": 22.522567420169104,
@@ -154,56 +156,69 @@
         "gazetteerKind": "other",
         "source": "manual"
       }
+    },
+    {
+      "name": "Döbelns stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Hus där von Döbeln enligt sägnen låg sjuk före slaget vid Jutas, troligen hans stabskvarter."
     }
   ],
   "events": [
     {
-      "title": "Anfallet mot Nykarleby",
+      "title": "Striden vid Nykarleby",
       "date": {
         "year": 1808,
         "month": 6,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "redan följande dag (efter 23. 6. 1808)"
       },
-      "description": "I juni 1808 intog finska armén Nykarleby, men ryssarna drog sig över älven och satte eld på bron.",
+      "description": "Den svensk-finska armén tog Nykarleby den 24 juni 1808, men ryssarna brände bron och slapp undan inringningen.",
       "people": [
+        "Klingspor",
         "Adlercreutz",
-        "Jankowitz",
-        "G. C. von Döbeln"
+        "von Döbeln",
+        "von Otter",
+        "Jankowitz"
       ],
       "places": [
-        "Älvbron"
+        "Stora bron"
       ]
     },
     {
-      "title": "Von Döbeln nära att drunkna",
+      "title": "Döbeln hoppar i älven",
       "date": {
         "year": 1808,
         "month": 6,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "1808"
       },
-      "description": "Under striden i Nykarleby 1808 kastade sig von Döbeln i älven för att nå fienden och var nära att drunkna innan han drogs upp.",
+      "description": "Von Döbeln hoppade i juni 1808 i älven vid den brinnande bron i Nykarleby och drogs upp i rockskörtet.",
       "people": [
-        "G. C. von Döbeln",
+        "von Döbeln",
         "Björnstjerna"
       ],
       "places": [
-        "Älvbron"
+        "Stora bron"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Ryssarna rusar genom lågorna över den brinnande bron, och en rasande von Döbeln hoppar först i älven efter dem, sveps med av strömmen och räddas i sista stund i rockskörten.",
-    "reason": "Eld, strid och en dramatisk räddning mitt i staden.",
+    "pitch": "Fyra trupper ska slå till samtidigt klockan fyra, men bara en man är i tid. Adlercreutz tröttnar på att vänta och stormar staden. Döbeln kommer fram precis när bron brinner, hoppar rasande i älven och fiskas upp i rockskörtet.",
+    "reason": "En perfekt plan som faller ihop bit för bit, med slapstick mitt i allvaret.",
     "characters": [
-      "G. C. von Döbeln",
       "Adlercreutz",
+      "von Döbeln",
+      "Klingspor",
+      "von Otter",
       "Björnstjerna"
     ],
     "places": [
-      "Älvbron"
+      "Stora bron",
+      "Harald"
     ]
   },
   "pageType": "article",
@@ -217,6 +232,6 @@
   ],
   "contentHash": "655343440606db7a1d7601c4fa2f1fe05ecfdccd970a1a7498b5712a57df1b99",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

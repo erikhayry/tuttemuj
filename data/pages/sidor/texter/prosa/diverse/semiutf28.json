@@ -1,22 +1,31 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/semiutf28.html",
   "title": "Seminariets höstutfärd 1928",
-  "summary": "Lektor K. T. Oljemark berättar om hur Nykarleby seminarium i augusti 1928 for med motorbåtar från Nålö hamn ut till Laxö i skärgården. Färden går förbi Alörn med Topelius sommarstuga, och på stranden bjuds det på kaffe, sång och halstrad sik.",
+  "summary": "I augusti 1928 åkte seminaristerna i motorbåtar från Nålö gamla hamn ut till Laxön vid öppna havet. Lektor K. T. Oljemark beskriver färden förbi Topelius Majniemi, en lastande ångare vid Torsön och kaffet på sandstranden. Laxö Anders, som bodde på ön med sin familj, bjöd på halstrad sik.",
   "topics": [
     "seminariet",
-    "skärgården",
     "utfärd",
-    "Topelius",
-    "1928"
+    "skärgård",
+    "sommarliv",
+    "1920-talet"
   ],
   "people": [
     {
       "name": "K. T. Oljemark",
+      "alternateNames": [
+        "K. T. O."
+      ],
+      "roles": [
+        "lektor"
+      ]
+    },
+    {
+      "name": "Laxö Anders",
       "alternateNames": [],
       "roles": [
-        "lektor",
-        "skribent"
-      ]
+        "fiskare"
+      ],
+      "description": "Bodde på Laxön med sin familj och sålde fisk i Nykarleby och Jakobstad."
     },
     {
       "name": "Zacharias Topelius",
@@ -26,60 +35,26 @@
       "roles": [
         "skald"
       ]
-    },
-    {
-      "name": "A. H. Bååth",
-      "alternateNames": [],
-      "roles": [
-        "skald",
-        "lärare"
-      ]
-    },
-    {
-      "name": "Anders Nordström",
-      "alternateNames": [],
-      "roles": [
-        "lantbrukare"
-      ]
-    },
-    {
-      "name": "Hans Emil Larsson",
-      "alternateNames": [],
-      "roles": [
-        "museiintendent",
-        "skald"
-      ]
-    },
-    {
-      "name": "Anna Nordström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Laxö Anders",
-      "alternateNames": [],
-      "roles": [
-        "fiskare"
-      ]
     }
   ],
   "places": [
     {
-      "name": "Gamla hamnen vid Nålö",
+      "name": "Nålö hamn",
       "kind": "landmark",
       "alternateNames": [
-        "Nålö"
+        "Gamla hamnen vid Nålö",
+        "Nålön"
       ],
-      "description": "Hamn nära älvens utlopp."
+      "description": "Gammal hamn nära älvens mynning."
     },
     {
       "name": "Djupsten",
-      "kind": "landmark",
+      "kind": "island",
       "alternateNames": [
-        "Djupholm",
+        "Alliansholmen",
         "Allianceholmen"
       ],
-      "description": "Tidigare en ö med stadsbornas sommarbostäder.",
+      "description": "Tidigare en ö där stadsborna hade sommarbostäder.",
       "geo": {
         "lat": 63.5677881,
         "lng": 22.4825295,
@@ -90,30 +65,26 @@
       }
     },
     {
-      "name": "Alörn",
+      "name": "Alören",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Topelius sommarstuga och Majniemi.",
+      "alternateNames": [
+        "Alörn",
+        "Alön"
+      ],
       "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
+        "lat": 63.58255571909249,
+        "lng": 22.428276413635153,
         "match": "name",
-        "gazetteerName": "alörn",
+        "gazetteerName": "alören",
         "gazetteerKind": "island",
         "source": "manual"
       }
     },
     {
-      "name": "Topelius sommarstuga",
+      "name": "Majniemi",
       "kind": "building",
-      "alternateNames": [
-        "Majniemi"
-      ],
-      "uses": [
-        {
-          "use": "sommarstuga"
-        }
-      ],
+      "alternateNames": [],
+      "description": "Topelius sommarstuga, återköpt och uppförd på nytt av seminariets elever.",
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -126,27 +97,36 @@
     {
       "name": "Lybeckska villan",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Rödmålad villa på Alörn."
+      "alternateNames": [
+        "Lybecks villa på Alören"
+      ],
+      "description": "Rödmålad villa på Alören."
     },
     {
-      "name": "Charlottenlund",
-      "kind": "building",
-      "alternateNames": [],
+      "name": "Torsön",
+      "kind": "island",
+      "alternateNames": [
+        "Torsö"
+      ],
+      "uses": [
+        {
+          "use": "lastplats"
+        }
+      ],
       "geo": {
-        "lat": 63.55951991698526,
-        "lng": 22.43378997179907,
+        "lat": 63.6093081,
+        "lng": 22.3860427,
         "match": "name",
-        "gazetteerName": "charlottenlund",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "gazetteerName": "torsön",
+        "gazetteerKind": "island",
+        "source": "nkby-2018"
       }
     },
     {
-      "name": "Torsö fjärden",
+      "name": "Torsöfjärden",
       "kind": "waterbody",
       "alternateNames": [
-        "Torsöfjärden"
+        "Torsö fjärden"
       ],
       "geo": {
         "lat": 63.5953832,
@@ -158,16 +138,24 @@
       }
     },
     {
-      "name": "Torsö",
+      "name": "Hällgrund",
       "kind": "island",
-      "alternateNames": []
-    },
-    {
-      "name": "Hellgrunds fyr",
-      "kind": "landmark",
       "alternateNames": [
-        "Hällgrunds fyr"
-      ]
+        "Hellgrund"
+      ],
+      "uses": [
+        {
+          "use": "fyr"
+        }
+      ],
+      "geo": {
+        "lat": 63.641935178752654,
+        "lng": 22.417153909643126,
+        "match": "name",
+        "gazetteerName": "soklothällan",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
     },
     {
       "name": "Aspskär",
@@ -188,32 +176,62 @@
       "alternateNames": []
     },
     {
-      "name": "Laxö",
+      "name": "Laxön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [
+        "Laxö"
+      ],
+      "description": "Ö vid öppna havet med sandstrand och dyner."
     },
     {
-      "name": "Frösö",
+      "name": "Frösön",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [
+        "Frösö"
+      ],
+      "description": "Tidigare ö, numera hopvuxen med Vexala."
+    },
+    {
+      "name": "Monäs",
+      "kind": "village",
+      "alternateNames": [
+        "Monäs udde"
+      ],
+      "description": "Härifrån tog sig unga män över havet under krigstiden."
+    },
+    {
+      "name": "Charlottenlund",
+      "kind": "building",
+      "alternateNames": [
+        "Charlottenlund på Alören"
+      ],
+      "geo": {
+        "lat": 63.55951991698526,
+        "lng": 22.43378997179907,
+        "match": "name",
+        "gazetteerName": "charlottenlund",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Höstutfärd till Laxö",
+      "title": "Seminariets utfärd till Laxön",
       "date": {
         "year": 1928,
         "month": 8,
         "circa": false,
-        "text": "28 aug. 1928 (brevets datum)"
+        "text": "Nykarleby, den 28 aug. 1928"
       },
-      "description": "Seminaristerna i Nykarleby gjorde sin höstutfärd 1928 med motorbåtar från gamla hamnen vid Nålö till Laxö i havsbandet.",
+      "description": "Seminariets elever och lektorer gjorde i augusti 1928 en utfärd med motorbåtar från Nålö till Laxön.",
       "people": [
-        "K. T. Oljemark"
+        "K. T. Oljemark",
+        "Laxö Anders"
       ],
       "places": [
-        "Gamla hamnen vid Nålö",
-        "Laxö"
+        "Laxön",
+        "Nålö hamn"
       ]
     }
   ],
@@ -221,19 +239,19 @@
   "pageType": "story",
   "relations": [
     {
-      "person": "Zacharias Topelius",
-      "place": "Topelius sommarstuga",
+      "person": "Laxö Anders",
+      "place": "Laxön",
       "relation": "lived"
     },
     {
-      "person": "Laxö Anders",
-      "place": "Laxö",
+      "person": "Zacharias Topelius",
+      "place": "Majniemi",
       "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "493c0d5a3945a76fd99a7fa48cf45dc9828e4455dadf7be16cc6d5703256bad8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:25:03.076Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

@@ -1,25 +1,25 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/trivi_va.htm",
   "title": "Nykarleby trivialskola 1641–1683",
-  "summary": "Victor Ahlskog skrev 1913 om Nykarleby trivialskola, Österbottens högsta läroanstalt, som invigdes 1641 på Per Brahes initiativ. Skolan led av dålig ekonomi och flyttades efter 43 år till Vasa.",
+  "summary": "I 43 år hade Nykarleby Österbottens högsta skola, invigd den 3 februari 1641 efter greve Per Brahes initiativ. Victor Ahlskog berättar om lärarnas låga löner, två ödehemman i Socklot som de fick bruka, och om hästarna som sägs ha övertygat landshövdingen att flytta skolan till Vasa.",
   "topics": [
-    "trivialskola",
-    "skolhistoria",
+    "skola",
+    "trivialskolan",
     "1600-talet",
-    "Per Brahe"
+    "lärarlöner"
   ],
   "people": [
     {
       "name": "Victor Ahlskog",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "skribent"
       ]
     },
     {
-      "name": "Pehr Brahe",
+      "name": "Per Brahe",
       "alternateNames": [
-        "greve Brahe"
+        "Pehr Brahe"
       ],
       "roles": [
         "greve"
@@ -43,17 +43,19 @@
     {
       "name": "Anders Mattson Hinds",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade ett hemman i Socklot som blev öde."
     },
     {
       "name": "Hans Olovsson Frost",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hade ett hemman i Socklot som blev öde."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby trivialskola",
+      "name": "Trivialskolan",
       "kind": "building",
       "alternateNames": [],
       "uses": [
@@ -62,12 +64,21 @@
           "startYear": 1641,
           "endYear": 1683
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.521920603003906,
+        "lng": 22.52700863939408,
+        "match": "name",
+        "gazetteerName": "trivialskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Socklot",
       "kind": "village",
       "alternateNames": [],
+      "description": "Skolans rektor och konrektor fick bruka två ödehemman här.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -85,57 +96,37 @@
         "year": 1641,
         "month": 2,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "den 3 februari 1641"
       },
-      "description": "En trivialskola med anställda lärare invigdes i Nykarleby och gjorde staden till bildningscentrum för Österbotten.",
+      "description": "Nykarleby trivialskola, Österbottens högsta läroanstalt på 1600-talet, invigdes den 3 februari 1641.",
       "people": [
-        "Pehr Brahe"
+        "Per Brahe"
       ],
       "places": [
-        "Nykarleby trivialskola"
+        "Trivialskolan"
       ]
     },
     {
-      "title": "Rätt till ödehemman",
+      "title": "Lärarna får ödehemman",
       "date": {
         "year": 1647,
-        "circa": false
+        "circa": false,
+        "text": "1647"
       },
-      "description": "Drottning Kristina gav skolans rektor och konrektor rätt att tills vidare bruka två ödehemman i Socklot by.",
+      "description": "Drottning Kristina gav 1647 skolans rektor och konrektor rätt att bruka två ödehemman i Socklot.",
       "people": [],
       "places": [
         "Socklot"
       ]
-    },
-    {
-      "title": "Fråga om flyttning",
-      "date": {
-        "year": 1680,
-        "circa": false
-      },
-      "description": "Det blev fråga om att flytta Nykarleby trivialskola, men saken förföll tills vidare.",
-      "people": [],
-      "places": [
-        "Nykarleby trivialskola"
-      ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Vasaborna skänker landshövding Wrangel två svarta hästar, som enligt sägnen är så starka att de drar Österbottens enda högre skola tio mil söderut från Nykarleby.",
-    "reason": "En kärnfull sägen om mutor och städers rivalitet med en tydlig visuell bild.",
-    "characters": [
-      "Didrik Wrangel"
-    ],
-    "places": [
-      "Nykarleby trivialskola"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "ddf67cf7bbba1b3c8efd057dcf813dd279c8d7f8a42c65a767396f889fb4f487",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

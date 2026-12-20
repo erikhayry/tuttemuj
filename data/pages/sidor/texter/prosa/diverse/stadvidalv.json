@@ -1,30 +1,54 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/stadvidalv.html",
-  "title": "Staden vid älven (Vecko-Spegeln 1954)",
-  "summary": "Rolf Tilijander porträtterade 1954 Nykarleby som landets minsta stad, idyllisk men konservativ och i behov av industrier. Reportaget tar upp vattenledningsbygget, kraftverket, sjukhuset, brandväsendet och en sägen om munkars förbannelse.",
+  "title": "Staden vid älven i Vecko-Spegeln 1954",
+  "summary": "Nykarleby sover som Törnrosa och behöver industrier, skrev Vecko-Spegeln i maj 1954 om landets minsta stad. Den nya stadsdirektören Anders Nordström kämpade för vatten och avlopp mot stadsbornas gamla vanor. Enligt en legend har avvisade munkar lagt en förbannelse över staden, så att ingen industri kan blomstra där.",
   "topics": [
     "stadsbeskrivning",
-    "1950-talet",
     "industri",
     "vatten och avlopp",
-    "sägen"
+    "legend",
+    "1950-talet"
   ],
   "people": [
+    {
+      "name": "Anders Nordström",
+      "alternateNames": [],
+      "roles": [
+        "stadsdirektör"
+      ]
+    },
     {
       "name": "Rolf Tilijander",
       "alternateNames": [
         "R. T."
       ],
       "roles": [
-        "journalist",
-        "huvudredaktör"
+        "redaktör"
+      ],
+      "description": "Huvudredaktör för Vecko-Spegeln."
+    },
+    {
+      "name": "Ernst Viktor Knape",
+      "alternateNames": [
+        "Ernst V. Knape"
+      ],
+      "roles": [
+        "diktare"
       ]
     },
     {
-      "name": "Anders Nordström",
+      "name": "Elias Brenner",
       "alternateNames": [],
+      "roles": [],
+      "description": "Ritade Nykarleby kyrka enligt artikeln."
+    },
+    {
+      "name": "Zachris Topelius",
+      "alternateNames": [
+        "Topelius"
+      ],
       "roles": [
-        "stadsdirektör"
+        "diktare"
       ]
     },
     {
@@ -37,47 +61,42 @@
       ]
     },
     {
-      "name": "Elias Brenner",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
       "name": "von Döbeln",
-      "alternateNames": [
-        "Döbeln"
-      ],
-      "roles": []
-    },
-    {
-      "name": "Topelius",
       "alternateNames": [],
       "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "Ernst Viktor Knape",
-      "alternateNames": [
-        "Ernst v. Knape"
-      ],
-      "roles": [
-        "diktare"
+        "militär"
       ]
     }
   ],
   "places": [
+    {
+      "name": "Storbron",
+      "kind": "landmark",
+      "alternateNames": [
+        "Bron"
+      ],
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "storbron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
     {
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [
         "Café Brostugan"
       ],
+      "description": "Här togs tidigare bropengar upp; 1954 var det kafé.",
       "uses": [
         {
-          "use": "brotull"
+          "use": "brostuga"
         },
         {
-          "use": "café"
+          "use": "kafé"
         }
       ],
       "geo": {
@@ -90,19 +109,45 @@
       }
     },
     {
-      "name": "Bron",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Sankta Birgitta kyrka",
+      "name": "Kraftverket",
       "kind": "building",
       "alternateNames": [],
+      "description": "Skulle få ett andra turbinaggregat 1954.",
       "uses": [
         {
-          "use": "kyrka"
+          "use": "kraftverk"
         }
       ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bad- och tvättinrättningen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Modern tvättinrättning med bastu.",
+      "uses": [
+        {
+          "use": "tvättinrättning"
+        },
+        {
+          "use": "bastu"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Sankta Birgitta kyrka"
+      ],
+      "description": "Uppförd 1708–1710.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -114,9 +159,9 @@
     },
     {
       "name": "Kuddnäs",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Topelius barndomshem.",
+      "description": "Topelius barndomshem på älvbranten i norr.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -150,7 +195,7 @@
       "alternateNames": [],
       "uses": [
         {
-          "use": "seminarium"
+          "use": "lärarseminarium"
         }
       ],
       "geo": {
@@ -163,46 +208,28 @@
       }
     },
     {
-      "name": "Kraftverket",
+      "name": "Busstationen",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "kraftverk"
-        }
-      ],
-      "geo": {
-        "lat": 63.5253938,
-        "lng": 22.528767,
-        "match": "name",
-        "gazetteerName": "kraftverket",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Bad- och tvättinrättningen",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "tvättinrättning"
-        },
-        {
-          "use": "bastu"
-        }
-      ]
-    },
-    {
-      "name": "Torget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Här fanns Haldin & Roses nybyggda busstation.",
+      "description": "Haldin & Roses nybyggda busstation på torget.",
       "uses": [
         {
           "use": "busstation"
         }
       ],
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -213,27 +240,10 @@
       }
     },
     {
-      "name": "Döbelnhuset",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Juthas",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Sjukhuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Hade 15 vårdplatser och var ständigt överbelagt 1954.",
       "uses": [
         {
           "use": "sjukhus"
@@ -249,9 +259,37 @@
       }
     },
     {
-      "name": "Gamla kanalen",
-      "kind": "waterbody",
+      "name": "Huset där Döbeln låg sjuk",
+      "kind": "building",
       "alternateNames": []
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Älven"
+      ],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthas",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     },
     {
       "name": "Kovjoki",
@@ -269,57 +307,56 @@
   ],
   "events": [
     {
-      "title": "Kyrkan uppförs",
+      "title": "Kyrkan byggs",
       "date": {
         "year": 1708,
         "endYear": 1710,
-        "circa": false
+        "circa": false,
+        "text": "1708—1710"
       },
-      "description": "Sankta Birgitta kyrka i Nykarleby uppfördes 1708–1710 efter ritningar av Elias Brenner.",
+      "description": "Nykarleby kyrka uppfördes 1708–1710 efter ritningar av Elias Brenner.",
       "people": [
         "Elias Brenner"
       ],
       "places": [
-        "Sankta Birgitta kyrka"
+        "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Vattenfrågan diskuteras",
+      "title": "Vatten och avlopp börjar byggas",
       "date": {
-        "year": 1920,
-        "circa": false
+        "year": 1953,
+        "circa": true,
+        "text": "Första etappen inleddes senaste höst"
       },
-      "description": "Ett vatten- och avloppssystem för Nykarleby diskuterades på allvar första gången 1920.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Brandstation",
-      "date": {
-        "year": 1959,
-        "circa": false
-      },
-      "description": "Nykarleby fick en brandstation 1959.",
-      "people": [],
+      "description": "Hösten före maj 1954 började Nykarleby bygga vatten- och kloaksystem för sju kvarter i centrum, en plan som hade diskuterats sedan 1920.",
+      "people": [
+        "Anders Nordström"
+      ],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Flyende munkar bankar på i Nykarleby efter lutherdomens intåg men nekas mat och husrum, och kastar en förbannelse: ingen industri ska någonsin blomstra här. Århundraden senare kliar en ny stadsdirektör sig i huvudet.",
-    "reason": "Sägnen ger en tydlig dramatisk kärna med en komisk koppling till nutiden.",
-    "characters": [
-      "Anders Nordström"
-    ],
+    "pitch": "Några munkar på flykt knackar på i Nykarleby och ber om mat och husrum men blir avvisade. De kallar inte ner eld över staden, utan förbannar den: ingen industri ska någonsin lyckas här.",
+    "reason": "En mörk legend med en tydlig förbannelse som går att följa genom seklerna.",
+    "characters": [],
     "places": []
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zachris Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
   "images": [
     {
       "image": 3,
       "places": [
-        "Brostugan"
+        "Brostugan",
+        "Storbron"
       ]
     },
     {
@@ -332,12 +369,12 @@
     {
       "image": 5,
       "places": [
-        "Sankta Birgitta kyrka"
+        "Nykarleby kyrka"
       ]
     }
   ],
   "contentHash": "ee768457b7d3d42aa751b8c5dc37cbc4372a3db0fc2424adf73d9f2ef1e87374",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:58:29.803Z"
 }

@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nyka1984.htm",
   "title": "Nykarleby i Med bil till Finland",
-  "summary": "En reseguide från 1984 presenterar Nykarleby för bilturister: Juthbacka semestercentrum, Sankta Birgitta kyrka, Café Brostugan, Jutas slagfält och Kuddnäs. Färden går vidare till pälsfarmerna i Socklot.",
+  "summary": "En svensk bilguide från 1984 lotsar resenären till Kuddnäs, kyrkan, Brostugan och utsikten från vattentornets Café Panorama i Nykarleby. Juthbacka rekommenderas för några dagars vila med sommarteater. I Socklot varnas besökaren för att skrämma honorna på pälsfarmerna, där luften är full av djurens lukt.",
   "topics": [
-    "reseguide",
     "turism",
-    "sevärdheter",
-    "pälsfarmning",
-    "Topelius"
+    "stadsbeskrivning",
+    "1980-talet",
+    "pälsdjursnäring",
+    "sommarteater"
   ],
   "people": [
     {
@@ -25,12 +25,15 @@
       "roles": [
         "författare",
         "professor",
-        "journalist"
+        "rektor",
+        "tidningsman"
       ]
     },
     {
       "name": "von Döbeln",
-      "alternateNames": [],
+      "alternateNames": [
+        "v. Döbeln"
+      ],
       "roles": [
         "befälhavare"
       ]
@@ -38,17 +41,17 @@
     {
       "name": "Gustav II Adolf",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "kung"
+      ]
     }
   ],
   "places": [
     {
       "name": "Juthbacka",
-      "kind": "building",
-      "alternateNames": [
-        "Juthbacka semestercentrum"
-      ],
-      "description": "Semestercentrum i gammal herrgårdsmiljö med sommarteater, en kilometer söder om staden.",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Gammal herrgårdsmiljö söder om staden, 1984 semestercentrum med sommarteater.",
       "uses": [
         {
           "use": "semestercentrum"
@@ -67,10 +70,12 @@
       }
     },
     {
-      "name": "Sancta Birgitta kyrkan",
+      "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Kyrka från 1708 med fönster- och takmålningar.",
+      "alternateNames": [
+        "Sancta Birgitta kyrkan"
+      ],
+      "description": "Kyrka från 1708 med intressanta fönster- och takmålningar.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -81,10 +86,12 @@
       }
     },
     {
-      "name": "Café Brostugan",
+      "name": "Brostugan",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Kafé mitt för bron med väggmålningar ur Döbelns liv.",
+      "alternateNames": [
+        "Café Brostugan"
+      ],
+      "description": "Kafé vid bron med väggmålningar om von Döbeln.",
       "uses": [
         {
           "use": "kafé"
@@ -100,26 +107,30 @@
       }
     },
     {
-      "name": "Jutas slagfält",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Slagfält med minnessten söder om Juthbacka.",
+      "name": "Jutas",
+      "kind": "village",
+      "alternateNames": [
+        "Jutas slagfält"
+      ],
+      "description": "Slagfält med minnessten vid väg 7276.",
       "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
+        "lat": 63.4965492,
+        "lng": 22.523442,
         "match": "name",
-        "gazetteerName": "juthas slagfält",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
     {
       "name": "Vattentornet",
       "kind": "landmark",
-      "alternateNames": [
-        "Café Panorama"
-      ],
+      "alternateNames": [],
+      "description": "Vattentorn med Café Panorama och vid utsikt.",
       "uses": [
+        {
+          "use": "vattentorn"
+        },
         {
           "use": "kafé"
         }
@@ -137,7 +148,12 @@
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
-      "description": "Topelius barndomshem, återställt till hans tids skick.",
+      "description": "Topelius barndomshem, stadens största sevärdhet.",
+      "uses": [
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -148,28 +164,10 @@
       }
     },
     {
-      "name": "Ämbetshuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "turistinformation"
-        }
-      ],
-      "geo": {
-        "lat": 63.5221649,
-        "lng": 22.5310114,
-        "match": "name",
-        "gazetteerName": "ämbetshuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Socklot",
       "kind": "village",
       "alternateNames": [],
-      "description": "Centrum för pälsfarmare med ett stort pälsdjursfoderkök.",
+      "description": "Centrum för pälsdjursfarmning med ett mycket stort foderkök.",
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
@@ -182,12 +180,26 @@
   ],
   "events": [
     {
-      "title": "Ryssarna plundrar staden",
+      "title": "Nykarleby får stadsrättigheter",
+      "date": {
+        "year": 1620,
+        "circa": false,
+        "text": "år 1620"
+      },
+      "description": "Nykarleby grundades 1620 och fick stadsrättigheter samma dag som Karleby.",
+      "people": [
+        "Gustav II Adolf"
+      ],
+      "places": []
+    },
+    {
+      "title": "Nykarleby plundras",
       "date": {
         "year": 1714,
-        "circa": false
+        "circa": false,
+        "text": "år 1714"
       },
-      "description": "År 1714 plundrades Nykarleby av ryssarna.",
+      "description": "Ryssarna plundrade Nykarleby 1714.",
       "people": [],
       "places": []
     },
@@ -195,16 +207,23 @@
       "title": "Stadsbranden",
       "date": {
         "year": 1858,
-        "circa": false
+        "circa": false,
+        "text": "år 1858"
       },
-      "description": "En häftig brand 1858 förstörde nästan hela Nykarleby.",
+      "description": "En häftig brand förstörde nästan hela Nykarleby 1858.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -215,6 +234,6 @@
   ],
   "contentHash": "578d00b87a7c71e70b12801bef3247341397bce29886778417d7ca50ac474eae",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

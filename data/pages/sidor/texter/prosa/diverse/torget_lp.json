@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/torget_lp.html",
   "title": "Torget i Nykarleby – det öppna rummet",
-  "summary": "Lars Pensar berättar om Nykarleby torg, som planerades på nytt efter branden 1858. Här handlade man fisk, bröd och kött, höll stökiga marknader, vägde hö i våghuset och samlades till mobilisering, Luciakröning och torgdans.",
+  "summary": "Efter branden 1858 fick Nykarleby ett torg på hundra gånger hundra meter, ritat av Carl Albert Edelfeldt. Fisken såldes på södra sidan, brödet på norra, och på marknaderna flödade brännvinet. Lars Pensar berättar om våghuset, kioskerna, fotbollsmatcherna och mobiliseringen 1939 på samma plats.",
   "topics": [
     "torget",
-    "handel",
     "marknad",
-    "stadsplan",
+    "handel",
+    "stadsbranden 1858",
     "kiosker"
   ],
   "people": [
@@ -14,8 +14,7 @@
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "författare",
-        "fotograf"
+        "skribent"
       ]
     },
     {
@@ -23,26 +22,29 @@
       "alternateNames": [],
       "roles": [
         "arkitekt"
-      ]
+      ],
+      "description": "Ritade stadsplanen efter branden 1858."
     },
     {
-      "name": "Gustav II Adolf",
+      "name": "Sundell",
       "alternateNames": [],
       "roles": [
-        "stadens grundare"
+        "bagare"
+      ],
+      "description": "Sålde bröd från vagn på torget."
+    },
+    {
+      "name": "Forsberg",
+      "alternateNames": [],
+      "roles": [
+        "kioskägare"
       ]
     },
     {
       "name": "Jorma Metso",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Elna Holm",
-      "alternateNames": [],
-      "roles": [
-        "lärare"
-      ]
+      "roles": [],
+      "description": "Minns busringningar från telefonkiosken."
     },
     {
       "name": "John Fors",
@@ -57,12 +59,16 @@
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Kvadratiskt torg på cirka 100 x 100 meter, omplanerat på 1980-talet.",
       "uses": [
         {
-          "use": "salutorg"
+          "use": "torghandel"
         },
         {
           "use": "marknadsplats"
+        },
+        {
+          "use": "fotbollsplan"
         }
       ],
       "geo": {
@@ -78,12 +84,7 @@
       "name": "Kyrktorget",
       "kind": "landmark",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "torg",
-          "endYear": 1858
-        }
-      ],
+      "description": "Försvann vid branden 1858.",
       "geo": {
         "lat": 63.52235437065672,
         "lng": 22.526422516825875,
@@ -97,9 +98,10 @@
       "name": "Rådhustorget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Stadens salutorg före branden 1858.",
       "uses": [
         {
-          "use": "salutorg",
+          "use": "torghandel",
           "endYear": 1858
         }
       ]
@@ -150,14 +152,15 @@
       }
     },
     {
-      "name": "Normen",
+      "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [
-        "Normalskolan"
+        "Normen"
       ],
+      "description": "Seminariets övningsskola väster om torget.",
       "uses": [
         {
-          "use": "övningsskola"
+          "use": "skola"
         }
       ],
       "geo": {
@@ -173,6 +176,7 @@
       "name": "Våghuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Stod på torgets östra sida, där busstationen nu ligger.",
       "uses": [
         {
           "use": "våghus",
@@ -180,45 +184,6 @@
           "endYear": 1953
         }
       ]
-    },
-    {
-      "name": "Andra sjön",
-      "kind": "other",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "stapelplats"
-        }
-      ],
-      "geo": {
-        "lat": 63.5202693,
-        "lng": 22.4689706,
-        "match": "name",
-        "gazetteerName": "andra sjön",
-        "gazetteerKind": "district",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Restaurant von Döbeln",
-      "kind": "building",
-      "alternateNames": [
-        "Restaurant v Döbeln"
-      ],
-      "uses": [
-        {
-          "use": "restaurang",
-          "startYear": 1958
-        }
-      ],
-      "geo": {
-        "lat": 63.522418769115106,
-        "lng": 22.531700963103503,
-        "match": "name",
-        "gazetteerName": "restaurang von döbeln",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     },
     {
       "name": "Busstationen",
@@ -239,22 +204,38 @@
       }
     },
     {
-      "name": "Asian Garden",
+      "name": "Restaurang von Döbeln",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Restaurant v Döbeln"
+      ],
+      "description": "Uppförd på den gamla begravningsplatsen.",
       "uses": [
         {
-          "use": "kiosk"
-        },
-        {
-          "use": "restaurang"
+          "use": "restaurang",
+          "startYear": 1958
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.522418769115106,
+        "lng": 22.531700963103503,
+        "match": "name",
+        "gazetteerName": "restaurang von döbeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Wiks hotell",
       "kind": "building",
       "alternateNames": [],
+      "description": "Byggnaden köptes av Landtmannabanken 1917.",
+      "uses": [
+        {
+          "use": "bank",
+          "startYear": 1913
+        }
+      ],
       "geo": {
         "lat": 63.5227237,
         "lng": 22.5318378,
@@ -265,29 +246,52 @@
       }
     },
     {
-      "name": "Liljedahls affärshus",
+      "name": "Asian Garden",
       "kind": "building",
       "alternateNames": [],
+      "description": "I torgets sydöstra hörn, byggd som kiosk på 1990-talet.",
+      "uses": [
+        {
+          "use": "kiosk"
+        },
+        {
+          "use": "restaurang"
+        }
+      ]
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
       "geo": {
-        "lat": 63.522441186534955,
-        "lng": 22.531521938766957,
+        "lat": 63.5202693,
+        "lng": 22.4689706,
         "match": "name",
-        "gazetteerName": "liljedahls affärshus",
-        "gazetteerKind": "building",
-        "source": "manual"
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Liljedahls magasin",
+      "kind": "building",
+      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Stadsbranden",
+      "title": "Nytt torg efter branden",
       "date": {
         "year": 1858,
-        "circa": false
+        "circa": false,
+        "text": "Vid branden 1858"
       },
-      "description": "Stadsbranden förstörde Nykarlebys två torg, Kyrktorget och Rådhustorget.",
-      "people": [],
+      "description": "Nykarleby förlorade sina två torg i branden 1858, och Carl Albert Edelfeldt ritade ett nytt, hundra meter i fyrkant.",
+      "people": [
+        "Carl Albert Edelfeldt"
+      ],
       "places": [
+        "Torget",
         "Kyrktorget",
         "Rådhustorget"
       ]
@@ -296,9 +300,10 @@
       "title": "Våghuset byggs",
       "date": {
         "year": 1894,
-        "circa": false
+        "circa": false,
+        "text": "1894"
       },
-      "description": "Ett våghus uppfördes på torgets östra sida för att väga böndernas hölass och andra produkter.",
+      "description": "Våghuset uppfördes 1894 på torgets östra sida för att väga böndernas hölass och andra varor; det försvann 1953.",
       "people": [],
       "places": [
         "Våghuset",
@@ -306,51 +311,65 @@
       ]
     },
     {
-      "title": "Mobilisering",
+      "title": "Revolutionen firas på torget",
+      "date": {
+        "year": 1917,
+        "circa": false,
+        "text": "marsrevolutionen bröt ut 1917"
+      },
+      "description": "Ryska soldater jublade på torget i Nykarleby när revolutionen bröt ut 1917.",
+      "people": [],
+      "places": [
+        "Torget"
+      ]
+    },
+    {
+      "title": "Mobilisering på torget",
       "date": {
         "year": 1939,
-        "circa": false
+        "circa": false,
+        "text": "Mobilisering 1939"
       },
-      "description": "Mobiliseringen vid vinterkrigets utbrott samlade folk på Nykarleby torg.",
+      "description": "Torget i Nykarleby var samlingsplats för mobiliseringen när vinterkriget bröt ut 1939.",
       "people": [],
       "places": [
         "Torget"
       ]
     },
     {
-      "title": "Våghuset försvinner",
-      "date": {
-        "year": 1953,
-        "circa": false
-      },
-      "description": "Våghuset försvann från torget.",
-      "people": [],
-      "places": [
-        "Våghuset",
-        "Torget"
-      ]
-    },
-    {
-      "title": "Nya torget invigs",
+      "title": "Det ombyggda torget invigs",
       "date": {
         "year": 1989,
-        "circa": false
+        "circa": false,
+        "text": "Invigning 1989"
       },
-      "description": "Det omplanerade torget i Nykarleby invigdes.",
+      "description": "Det omplanerade torget i Nykarleby, med scen, träd och busstation, invigdes 1989.",
       "people": [],
       "places": [
         "Torget"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Pojkarna upptäcker att man kan ringa gratis från stadens första telefonkiosk: de hör den som svarar, men hörs inte själva. Offret blir den argsinta finskläraren i Jakobstad.",
+    "reason": "Ett klassiskt pojkstreck med en tacksam skurk och mycket ljudkomik.",
+    "characters": [
+      "Jorma Metso"
+    ],
+    "places": [
+      "Torget",
+      "Busstationen"
+    ]
+  },
   "pageType": "article",
   "relations": [],
   "images": [
     {
       "image": 1,
       "places": [
-        "Torget"
+        "Torget",
+        "Wiks hotell"
       ]
     },
     {
@@ -363,12 +382,13 @@
     {
       "image": 3,
       "places": [
-        "Torget"
+        "Torget",
+        "Liljedahls magasin"
       ]
     }
   ],
   "contentHash": "8ff41d49abaf260df26898dd4898faf224f9e32fcf7e742ef78351a32542c3eb",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

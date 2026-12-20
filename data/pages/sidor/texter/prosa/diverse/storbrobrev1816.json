@@ -1,39 +1,38 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/storbrobrev1816.html",
-  "title": "Brev från Nykarleby 1816 om brobygget och kejsarens namnsdag",
-  "summary": "I september 1816 firade Nykarleby kejsarens namnsdag vid den halvfärdiga bron med fyrverkeri, upplysta fönster och dans. Löjtnant von Rosenkampff ordnade fyrverkeriet och sällskapet samlades först i rådman Hammarins hus.",
+  "title": "Utdrag af ett bref ifrån NyCarleby den 21 September 1816",
+  "summary": "Den 11 september 1816 firade Nykarleby kejsarens namnsdag med hundraett kanonskott och fyrverkeri vid den halvfärdiga bron. Sällskapet hade samlats hos rådman Hammarin och dansade sedan långt in på natten i den upplysta staden.",
   "topics": [
-    "Storbron",
-    "kejsarens namnsdag",
+    "bro",
     "fest",
-    "1816"
+    "fyrverkeri",
+    "1810-talet"
   ],
   "people": [
-    {
-      "name": "von Rosenkampff",
-      "alternateNames": [],
-      "roles": [
-        "ingenjörlöjtnant"
-      ]
-    },
     {
       "name": "Hammarin",
       "alternateNames": [],
       "roles": [
         "rådman"
       ]
+    },
+    {
+      "name": "von Rosenkampff",
+      "alternateNames": [],
+      "roles": [
+        "ingenjörslöjtnant"
+      ],
+      "description": "Ordnade fyrverkeriet."
     }
   ],
   "places": [
     {
       "name": "Storbron",
       "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bro"
-        }
+      "alternateNames": [
+        "Bron"
       ],
+      "description": "Bron var halvfärdig 1816 och bekostades med kejserligt stöd.",
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -46,13 +45,14 @@
     {
       "name": "Rådman Hammarins hus",
       "kind": "building",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här samlades festsällskapet på eftermiddagen."
     },
     {
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [
-        "Nykarleby elf"
+        "NyCarleby Elf"
       ],
       "geo": {
         "lat": 63.52143194693046,
@@ -66,17 +66,18 @@
   ],
   "events": [
     {
-      "title": "Namnsdagsfest vid brobygget",
+      "title": "Fyrverkeri vid den nya bron",
       "date": {
         "year": 1816,
         "month": 9,
         "day": 11,
-        "circa": false
+        "circa": false,
+        "text": "den 11 dennes"
       },
-      "description": "Nykarlebyborna firade kejsarens namnsdag med salut, fyrverkeri vid den halvfärdiga bron, illumination och dans.",
+      "description": "Kejsarens namnsdag firades den 11 september 1816 med fyrverkeri och salut vid Nykarlebys halvfärdiga bro.",
       "people": [
-        "von Rosenkampff",
-        "Hammarin"
+        "Hammarin",
+        "von Rosenkampff"
       ],
       "places": [
         "Storbron",
@@ -86,7 +87,13 @@
   ],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Hammarin",
+      "place": "Rådman Hammarins hus",
+      "relation": "owned"
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -98,6 +105,6 @@
   ],
   "contentHash": "3d2bf2bba5e9fb6c17c6224d124f433057d2454486a28cd98357f6eba8d4edee",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:58:29.803Z"
 }

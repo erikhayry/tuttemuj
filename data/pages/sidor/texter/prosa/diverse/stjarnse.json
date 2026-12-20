@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/stjarnse.htm",
-  "title": "Det strålar en stjärna förunderligt blid",
-  "summary": "Sixten Ekstrand skriver om Nykarlebystjärnans anor, bland annat seden att tända stjärnor vid infarten till Kuddnäs på julkvällen. Pensionären Runar Renvall berättar om hur han tillverkar sjuuddiga stjärnor, medan Herlers museum har en äldre femuddig.",
+  "title": "Det strålar en stjärna förunderligt blid av Sixten Ekstrand",
+  "summary": "Ända till 1970-talet väntade Nykarlebyborna med sina julstjärnor tills stjärnan vid Kuddnäs hade tänts. Seden ska ha börjat med att den unge Topelius och gårdens drängar satte upp lanternor vid infarten. Pensionären Runar Renvall berättar i Kyrkpressen år 2000 hur han bygger sjuuddiga stjärnor som hamnat i bland annat Japan och Australien.",
   "topics": [
-    "Nykarlebystjärnan",
+    "nykarlebystjärnan",
     "jul",
-    "tradition",
+    "traditioner",
     "hantverk"
   ],
   "people": [
@@ -13,23 +13,24 @@
       "name": "Sixten Ekstrand",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
-    },
-    {
-      "name": "Zacharias Topelius",
-      "alternateNames": [],
-      "roles": [
-        "författare"
+        "journalist"
       ]
     },
     {
       "name": "Runar Renvall",
       "alternateNames": [],
       "roles": [
-        "pensionär",
-        "stjärntillverkare"
-      ]
+        "stjärnmakare"
+      ],
+      "description": "Pensionär som byggt Nykarlebystjärnor i nästan femton år."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": [
+        "diktare"
+      ],
+      "description": "Tände enligt traditionen lanternor vid infarten till Kuddnäs som pojke."
     },
     {
       "name": "Lars Pensar",
@@ -40,9 +41,9 @@
   "places": [
     {
       "name": "Kuddnäs",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
-      "description": "Topelius barndomshem.",
+      "description": "Stadens julstjärnor tändes förr först här.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -56,6 +57,7 @@
       "name": "Topeliusesplanaden",
       "kind": "street",
       "alternateNames": [],
+      "description": "Här hänger stadens stora stjärna.",
       "geo": {
         "lat": 63.523653,
         "lng": 22.531456,
@@ -69,6 +71,7 @@
       "name": "Herlers museum",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här tänds en äldre femuddig stjärna.",
       "uses": [
         {
           "use": "museum"
@@ -99,26 +102,44 @@
   ],
   "events": [
     {
-      "title": "Stjärnorna tänds",
+      "title": "Stjärnorna tänds tidigt",
       "date": {
         "year": 2005,
         "month": 11,
         "day": 21,
-        "circa": false
+        "circa": false,
+        "text": "redan den 21 november"
       },
-      "description": "År 2005 tändes de stora Nykarlebystjärnorna i esplanaden och den lilla i silvergranen vid torget redan den 21 november.",
+      "description": "År 2005 tändes stjärnorna i esplanaden och vid torget i Nykarleby redan den 21 november.",
       "people": [],
       "places": [
+        "Topeliusesplanaden",
         "Torget"
       ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "En julkväll hjälper lille Zacharias Topelius drängarna att tända lanternor vid infarten till Kuddnäs. Först när de lyser tänder borgarna sina egna, och ljusen vandrar från gård till gård genom staden.",
+    "reason": "En stämningsfull bild av hur en tradition sprids ljus för ljus.",
+    "characters": [
+      "Zacharias Topelius"
+    ],
+    "places": [
+      "Kuddnäs"
+    ]
+  },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    }
+  ],
   "images": [],
   "contentHash": "b27281a26b2e096d850cc77c8396dccb8c0243cb85668374b683eaf84f8ca86f",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:58:29.803Z"
 }

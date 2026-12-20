@@ -1,17 +1,31 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/rese1890.htm",
-  "title": "Nykarleby i Reseruter i Finland 1890",
-  "summary": "En reseguide från 1890 leder resenären genom Nykarleby: vägen förbi slagfältet i Jutas, stadens 1 100 invånare, bron mellan forsarna, kyrkan från 1708, seminariet, Kuddnäs, hamnen vid Andra sjön och skärgårdens sommarvillor.",
+  "title": "Nykarleby i Reseruter i Finland, 1890",
+  "summary": "En turisthandbok från 1890 visar vägen till Nykarleby och blandar restips med sägner. Här finns badinrättningen Karlsberg, sommarvärdshuset på Brunnsholmarna och Marielund vid hamnen. Längs vägen berättas om en vild greve som red in i kyrkan i Munsala och om över hundra sälfångare som krossades av ett isberg 1680.",
   "topics": [
-    "reseguide",
-    "stadsbeskrivning",
-    "historia",
-    "1808–09 års krig"
+    "turism",
+    "resehandbok",
+    "sägner",
+    "stadshistoria",
+    "hamn",
+    "industri"
   ],
   "people": [
     {
-      "name": "Zachris Topelius",
-      "alternateNames": [],
+      "name": "Freitag",
+      "alternateNames": [
+        "Freytag"
+      ],
+      "roles": [
+        "präst"
+      ],
+      "description": "Stark Munsalapräst som enligt sägnen reste stenen från 1777."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
       "birthYear": 1818,
       "roles": [
         "skald"
@@ -39,120 +53,66 @@
       ]
     },
     {
-      "name": "G. C. von Döbeln",
+      "name": "von Döbeln",
       "alternateNames": [
-        "Döbeln",
-        "von Döbeln"
+        "Döbeln"
       ],
-      "roles": []
-    },
-    {
-      "name": "Freitag",
-      "alternateNames": [],
       "roles": [
-        "präst"
+        "befälhavare"
       ]
     },
     {
       "name": "Adlercreutz",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "befälhavare"
+      ]
     },
     {
       "name": "Jankovitsch",
-      "alternateNames": [],
+      "alternateNames": [
+        "Jankovits"
+      ],
       "roles": [
-        "rysk general"
+        "general"
       ]
+    },
+    {
+      "name": "Svedlin",
+      "alternateNames": [
+        "Svendelin"
+      ],
+      "roles": [],
+      "description": "Hade kontor med telefon på Bankgatan 4."
     }
   ],
   "places": [
     {
-      "name": "Jutas",
-      "kind": "district",
-      "alternateNames": [],
-      "nameOrigin": "Namnet antas komma från släktnamnet Juthe i Nykarleby.",
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Jutas slagfält",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
-        "match": "name",
-        "gazetteerName": "juthas slagfält",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Jutasmonumentet",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Stenkummel med bautasten och von Döbelns porträtt i brons.",
-      "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
-        "match": "name",
-        "gazetteerName": "monumentet vid juthas",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Freitags sten",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Stenobelisk med årtalet 1777 nära vägskälet i Jutas."
-    },
-    {
-      "name": "Juthbacka",
-      "kind": "farm",
+      "name": "Gästgiveriet",
+      "kind": "building",
       "alternateNames": [
-        "Jutbacka"
+        "Gästgifveriet i Nykarleby"
       ],
-      "geo": {
-        "lat": 63.5157,
-        "lng": 22.5246,
-        "match": "name",
-        "gazetteerName": "juthbacka",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Stora bron",
-      "kind": "landmark",
-      "alternateNames": [
-        "stadsbron"
-      ],
-      "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
-        "match": "name",
-        "gazetteerName": "stora bron",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
+      "uses": [
+        {
+          "use": "hotell"
+        },
+        {
+          "use": "restaurang"
+        }
+      ]
     },
     {
       "name": "Brunnsholmarna",
       "kind": "island",
-      "alternateNames": [
-        "Brunnsholmarne"
-      ],
+      "alternateNames": [],
+      "description": "Lummiga holmar med sommarvärdshus och en förfallen surbrunn.",
       "uses": [
         {
-          "use": "sommarvärdshus"
+          "use": "värdshus"
+        },
+        {
+          "use": "surbrunn"
         }
       ],
       "geo": {
@@ -165,11 +125,21 @@
       }
     },
     {
-      "name": "Andrasjön",
-      "kind": "district",
-      "alternateNames": [
-        "Andra sjön"
-      ],
+      "name": "Marielund",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Sommarvärdshus vid Andra sjön.",
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ]
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Stadens hamn, 4 km från staden.",
       "uses": [
         {
           "use": "hamn"
@@ -185,30 +155,38 @@
       }
     },
     {
-      "name": "Marielund",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "restaurang"
-        }
-      ]
-    },
-    {
       "name": "Karlsbergs badinrättning",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Karlsberg"
+      ],
+      "description": "Badinrättning i östra delen av staden.",
       "uses": [
         {
-          "use": "bad"
+          "use": "badinrättning"
         }
       ]
     },
     {
-      "name": "Svendelins kontor",
+      "name": "Svedlins kontor",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Därifrån fanns telefon till Marielund; låg enligt en anmärkning på Bankgatan 4."
+      "alternateNames": [
+        "Svendelins kontor"
+      ],
+      "address": "Bankgatan 4",
+      "uses": [
+        {
+          "use": "kontor"
+        }
+      ],
+      "geo": {
+        "lat": 63.5229781,
+        "lng": 22.5281705,
+        "match": "address",
+        "gazetteerName": "bankgatan 4",
+        "gazetteerKind": "address",
+        "source": "nkby-2018"
+      }
     },
     {
       "name": "Nykarleby kyrka",
@@ -216,6 +194,7 @@
       "alternateNames": [
         "Sancta Brigitta"
       ],
+      "description": "Träkyrka från 1708.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -226,12 +205,13 @@
       }
     },
     {
-      "name": "Parken",
+      "name": "Topeliusparken",
       "kind": "landmark",
       "alternateNames": [
+        "Parken",
         "Promenaden"
       ],
-      "description": "Torg vid norra tullen.",
+      "description": "Park vid norra tullen.",
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -244,12 +224,21 @@
     {
       "name": "Ebba Brahes ruddamm",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [
+        "Ebba Brahes brunn"
+      ],
+      "description": "Damm vid sockenmagasinet söder om staden.",
+      "uses": [
+        {
+          "use": "ruddamm"
+        }
+      ]
     },
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
+      "description": "Topelius födelsegård strax norr om staden.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -263,12 +252,7 @@
       "name": "Majniemi",
       "kind": "building",
       "alternateNames": [],
-      "description": "Topelius sommarställe på Alön.",
-      "uses": [
-        {
-          "use": "sommarbostad"
-        }
-      ],
+      "description": "Topelius sommarställe på Alören, som då inte längre fanns kvar.",
       "geo": {
         "lat": 63.5733301,
         "lng": 22.4538428,
@@ -279,27 +263,34 @@
       }
     },
     {
-      "name": "Alön",
+      "name": "Alören",
       "kind": "island",
       "alternateNames": [
-        "Alö holme"
+        "Alö holme",
+        "Alön"
       ],
       "geo": {
-        "lat": 63.58288673778681,
-        "lng": 22.426419952651553,
+        "lat": 63.58255571909249,
+        "lng": 22.428276413635153,
         "match": "name",
-        "gazetteerName": "alön",
+        "gazetteerName": "alören",
         "gazetteerKind": "island",
         "source": "manual"
       }
     },
     {
-      "name": "Residenstomten",
-      "kind": "landmark",
+      "name": "Karleborg",
+      "kind": "building",
       "alternateNames": [
-        "Karleborg"
+        "Residenset Karleborg"
       ],
-      "description": "Platsen för greve Totts residens väster om älven, där seminariet senare byggdes.",
+      "description": "Greve Totts residens på västra stranden, troligen uppfört 1648.",
+      "uses": [
+        {
+          "use": "residens",
+          "startYear": 1648
+        }
+      ],
       "geo": {
         "lat": 63.52419927115089,
         "lng": 22.536381564668112,
@@ -310,22 +301,11 @@
       }
     },
     {
-      "name": "Högbacka",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5329078,
-        "lng": 22.5301899,
-        "match": "name",
-        "gazetteerName": "högbacka hemman",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Folkskollärareseminariet"
+      ],
       "uses": [
         {
           "use": "seminarium",
@@ -342,45 +322,11 @@
       }
     },
     {
-      "name": "Normalskolan",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "skola"
-        }
-      ],
-      "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
-        "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Åminne",
-      "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "hamn"
-        }
-      ],
-      "geo": {
-        "lat": 63.55428336823829,
-        "lng": 22.522567420169104,
-        "match": "name",
-        "gazetteerName": "åminne",
-        "gazetteerKind": "other",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Nygårds ölbryggeri",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nygårds bryggeri"
+      ],
       "uses": [
         {
           "use": "bryggeri"
@@ -391,6 +337,7 @@
       "name": "Stadskvarnen",
       "kind": "building",
       "alternateNames": [],
+      "description": "Kvarn vid övre forsen.",
       "uses": [
         {
           "use": "kvarn"
@@ -406,9 +353,136 @@
       }
     },
     {
-      "name": "Långörn",
+      "name": "Haraldsholmen",
       "kind": "island",
       "alternateNames": [],
+      "description": "Här fanns ett kronobränneri.",
+      "uses": [
+        {
+          "use": "bränneri"
+        }
+      ]
+    },
+    {
+      "name": "Åminne",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Tidigare hamn, nu uppgrundad.",
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ],
+      "geo": {
+        "lat": 63.55428336823829,
+        "lng": 22.522567420169104,
+        "match": "name",
+        "gazetteerName": "åminne",
+        "gazetteerKind": "other",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Jutas",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Slagfält med monument från 1885.",
+      "nameOrigin": "Namnet sägs komma från släktnamnet Juthe i Nykarleby.",
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [
+        "Jutbacka egendom"
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Jutasobelisken",
+      "kind": "landmark",
+      "alternateNames": [
+        "Freytags sten"
+      ],
+      "description": "Hög stenobelisk med årtalet 1777 nära vägskälet i Jutas."
+    },
+    {
+      "name": "Bonäs",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Lastageplats vid kusten.",
+      "geo": {
+        "lat": 63.42140101603979,
+        "lng": 22.262697788821946,
+        "match": "name",
+        "gazetteerName": "bonäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Damskata",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Hemman norr om Munsala kyrka där en våldsam greve enligt sägnen bodde."
+    },
+    {
+      "name": "Munsala kyrka",
+      "kind": "building",
+      "alternateNames": []
+    },
+    {
+      "name": "Sandnäs glasbruk",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "glasbruk"
+        }
+      ]
+    },
+    {
+      "name": "Domarbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Tingsställe, tidigare Vexala ladugård, domarsäte efter 1674.",
+      "uses": [
+        {
+          "use": "tingsställe"
+        }
+      ]
+    },
+    {
+      "name": "Helsingkallan",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Klippa 20–30 km utanför Munsala kust där sälfångarna omkom 1680."
+    },
+    {
+      "name": "Långören",
+      "kind": "island",
+      "alternateNames": [
+        "Långörn"
+      ],
+      "uses": [
+        {
+          "use": "sommarvillor"
+        }
+      ],
       "geo": {
         "lat": 63.5372586,
         "lng": 22.4354097,
@@ -419,34 +493,39 @@
       }
     },
     {
-      "name": "Djupörn",
+      "name": "Djupören",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [
+        "Djupörn"
+      ],
+      "uses": [
+        {
+          "use": "sommarvillor"
+        }
+      ]
     },
     {
-      "name": "Skadörn",
+      "name": "Skadören",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [
+        "Skadörn"
+      ],
+      "uses": [
+        {
+          "use": "sommarvillor"
+        }
+      ]
     },
     {
-      "name": "Beckbruket",
+      "name": "Kungsstenen",
       "kind": "landmark",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "beckbruk"
-        }
-      ]
+      "description": "Sten vid Tattarbacken där resande brukade dricka kungens skål."
     },
     {
-      "name": "Haraldsholmen",
-      "kind": "island",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bränneri"
-        }
-      ]
+      "name": "Tattarbacken",
+      "kind": "other",
+      "alternateNames": []
     },
     {
       "name": "Socklot",
@@ -462,16 +541,6 @@
       }
     },
     {
-      "name": "Tattarbacken",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
-      "name": "Kungsstenen",
-      "kind": "landmark",
-      "alternateNames": []
-    },
-    {
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [],
@@ -483,96 +552,20 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Munsala kyrka",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
-      "name": "Damskata",
-      "kind": "farm",
-      "alternateNames": []
-    },
-    {
-      "name": "Domarbacka",
-      "kind": "landmark",
-      "alternateNames": [
-        "Wexala ladugård"
-      ],
-      "uses": [
-        {
-          "use": "tingsställe"
-        }
-      ]
-    },
-    {
-      "name": "Sandnäs glasbruk",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "glasbruk"
-        }
-      ]
-    },
-    {
-      "name": "Bonäs",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.42140101603979,
-        "lng": 22.262697788821946,
-        "match": "name",
-        "gazetteerName": "bonäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Helsingkallan",
-      "kind": "island",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Isras dödar säljägare",
+      "title": "Sälfångare krossas av isberg",
       "date": {
         "year": 1680,
         "circa": false,
-        "text": "på vårvintern 1680"
+        "text": "På vårvintern 1680"
       },
-      "description": "Vårvintern 1680 krossades en stor mängd säljägare från Munsala, Vörå och Nykarleby när ett isberg rasade vid Helsingkallan.",
+      "description": "Över hundra sälfångare från Munsala, Vörå och Nykarleby krossades eller drunknade vårvintern 1680 när ett isberg rasade vid Helsingkallan.",
       "people": [],
       "places": [
         "Helsingkallan"
-      ]
-    },
-    {
-      "title": "Stadsprivilegier",
-      "date": {
-        "year": 1620,
-        "month": 9,
-        "day": 7,
-        "circa": false
-      },
-      "description": "Nykarleby fick stadsprivilegier i september 1620.",
-      "people": [],
-      "places": []
-    },
-    {
-      "title": "Obelisken vid vägskälet",
-      "date": {
-        "year": 1777,
-        "circa": false
-      },
-      "description": "En stenobelisk med årtalet 1777 står vid vägskälet i Jutas och restes enligt sägnen av prästen Freitag.",
-      "people": [
-        "Freitag"
-      ],
-      "places": [
-        "Freitags sten"
       ]
     },
     {
@@ -581,31 +574,29 @@
         "year": 1808,
         "month": 9,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "den 13 sept."
       },
-      "description": "I september 1808 slog Döbeln vid Jutas tillbaka de ryska trupper som försökte skära av finska arméns reträtt.",
+      "description": "Döbeln slog tillbaka ryssarna vid Jutas den 13 september 1808.",
       "people": [
-        "G. C. von Döbeln"
+        "von Döbeln"
       ],
       "places": [
-        "Jutas slagfält"
+        "Jutas"
       ]
     },
     {
-      "title": "Topelius föds på Kuddnäs",
+      "title": "Nykarleby får stadsprivilegier",
       "date": {
-        "year": 1818,
-        "month": 1,
-        "day": 14,
-        "circa": false
+        "year": 1620,
+        "month": 9,
+        "day": 7,
+        "circa": false,
+        "text": "1620 den 7 sept."
       },
-      "description": "Zachris Topelius föddes på Kuddnäs i januari 1818.",
-      "people": [
-        "Zachris Topelius"
-      ],
-      "places": [
-        "Kuddnäs"
-      ]
+      "description": "Nykarleby fick stadsprivilegier den 7 september 1620, några timmar före Gamlakarleby.",
+      "people": [],
+      "places": []
     },
     {
       "title": "Stadsbranden",
@@ -613,46 +604,34 @@
         "year": 1858,
         "month": 1,
         "day": 12,
-        "circa": false
+        "circa": false,
+        "text": "Den 12 jan. 1858"
       },
-      "description": "I januari 1858 förstörde en brand Nykarleby stad, utom kyrkan och några små stugor.",
+      "description": "En brand bröt ut den 12 januari 1858 och förstörde Nykarleby utom kyrkan och några stugor.",
       "people": [],
       "places": [
         "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Seminariet grundas",
+      "title": "Seminariet grundläggs",
       "date": {
         "year": 1873,
-        "circa": false
+        "circa": false,
+        "text": "1873"
       },
-      "description": "Folkskollärarseminariet grundades 1873 på platsen för det gamla residenset.",
+      "description": "Folkskollärarseminariet grundlades 1873 på residenstomten i Nykarleby, och de sista resterna av Karleborg förstördes.",
       "people": [],
       "places": [
         "Nykarleby seminarium",
-        "Residenstomten"
-      ]
-    },
-    {
-      "title": "Jutasmonumentet restes",
-      "date": {
-        "year": 1885,
-        "circa": false
-      },
-      "description": "År 1885 fick Jutas slagfält ett monument med von Döbelns porträtt.",
-      "people": [
-        "G. C. von Döbeln"
-      ],
-      "places": [
-        "Jutasmonumentet"
+        "Karleborg"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Över hundra säljägare lägger sig att vila i lä av ett isberg vid Helsingkallan; ett enda båtlag anar oråd och ger sig av innan isen rasar.",
-    "reason": "En dramatisk katastrof med en tydlig vändpunkt, om än kort berättad.",
+    "potential": "high",
+    "pitch": "Över hundra sälfångare lägger sig att sova i lä av ett isberg långt ute vid Helsingkallan. Ett enda båtlag anar oråd och ger sig av. Bakom dem rasar berget, och i byarna väntar minst femtio kvinnor förgäves.",
+    "reason": "En kort, storslagen katastrof där en magkänsla skiljer de levande från de döda.",
     "characters": [],
     "places": [
       "Helsingkallan"
@@ -661,31 +640,36 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "born",
       "startYear": 1818,
       "endYear": 1818
     },
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Majniemi",
       "relation": "lived"
     },
     {
       "person": "Peter Johansson Wärn",
-      "place": "Residenstomten",
+      "place": "Karleborg",
       "relation": "lived"
     },
     {
       "person": "Johan Forsman",
-      "place": "Residenstomten",
+      "place": "Karleborg",
       "relation": "lived"
+    },
+    {
+      "person": "Svedlin",
+      "place": "Svedlins kontor",
+      "relation": "ran"
     }
   ],
   "images": [],
   "contentHash": "64ebef0512718e74252ac34dd4369579ec76f939757885d3b760204efa17dd63",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:14:13.725Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/ondbrad.html",
   "title": "Bråd död och tillbud",
-  "summary": "Gamla tidningsnotiser om bråd död och olyckstillbud i Nykarlebytrakten. Här finns bland annat ett mord i Socklot 1839, ett dråp bland propsarbetare i Markby 1906, en dödsolycka vid kraftverksbygget 1926 och en lastbil som sjönk genom isen 1937.",
+  "summary": "Mord, olyckor och tillbud i Nykarlebytrakten från 1658 till 1980 samlas här i en lista med tidningsnotiser. Bland dem finns en räfjägare som hittades mördad i skogen vid Socklot 1839, ett yxdråp i Markby 1906 och en fjortonåring som dog vid kraftverksbygget 1926. En lastbil sjönk också genom isen vid Socklotsand.",
   "topics": [
     "olyckor",
+    "mord",
     "brott",
-    "tidningsnotiser"
+    "tidningsklipp"
   ],
   "people": [
     {
@@ -13,44 +14,57 @@
       "alternateNames": [],
       "roles": [
         "sytningsman"
-      ]
+      ],
+      "description": "Hittades mördad i skogen vid Socklot 1839, sjuttiotre år gammal."
     },
     {
       "name": "Isak Simonsson Sigfrids",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Fjortonåring från Socklot som dog av ett vådaskott 1901."
     },
     {
       "name": "A. G. Silén",
       "alternateNames": [],
       "roles": [
-        "garvare",
-        "skomakare"
-      ]
+        "garvare"
+      ],
+      "description": "Från Munsala, dog efter en krock vid Forsbacka 1904."
     },
     {
       "name": "Johan Ekola",
       "alternateNames": [],
       "roles": [
         "propsarbetare"
-      ]
+      ],
+      "description": "Dräpt i Markby 1906."
     },
     {
       "name": "Juho Palolampi",
       "alternateNames": [],
       "roles": [
         "propsarbetare"
-      ]
+      ],
+      "description": "Dräpte Johan Ekola."
     },
     {
       "name": "Verner Liljeqvist",
       "alternateNames": [],
       "roles": [
         "skolelev"
-      ]
+      ],
+      "description": "Föll från trappskranket i normalskolan 1909."
     },
     {
       "name": "Toivo Wilhelm Wuorisalo",
+      "alternateNames": [],
+      "roles": [
+        "arbetare"
+      ],
+      "description": "Fjortonåring som dog vid kraftverksbygget 1926."
+    },
+    {
+      "name": "Wassholm",
       "alternateNames": [],
       "roles": [
         "arbetare"
@@ -62,8 +76,8 @@
       "name": "Socklot",
       "kind": "village",
       "alternateNames": [
-        "Soklot",
-        "Socklott"
+        "Socklott",
+        "Soklot"
       ],
       "geo": {
         "lat": 63.5756575,
@@ -76,7 +90,7 @@
     },
     {
       "name": "Forsbacka",
-      "kind": "landmark",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.51043758248433,
@@ -102,11 +116,11 @@
     },
     {
       "name": "Långholmen",
-      "kind": "other",
+      "kind": "farm",
       "alternateNames": [
-        "långholmen i markby"
+        "Långholmen i Markby"
       ],
-      "description": "Plats i Markby där propsarbetare vistades."
+      "description": "Gård i Markby där propsarbetarna bodde."
     },
     {
       "name": "Normalskolan",
@@ -153,13 +167,15 @@
       }
     },
     {
-      "name": "Soklot-sand",
-      "kind": "waterbody",
-      "alternateNames": []
+      "name": "Socklotsand",
+      "kind": "other",
+      "alternateNames": [
+        "Soklot-sand"
+      ]
     },
     {
       "name": "Djupsten",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
       "geo": {
         "lat": 63.5677881,
@@ -173,14 +189,15 @@
   ],
   "events": [
     {
-      "title": "Mord i Socklotskogen",
+      "title": "Räfjägare mördad vid Socklot",
       "date": {
         "year": 1839,
         "month": 3,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "den 2 i denne månad"
       },
-      "description": "Den 73-årige sytningsmannen Jacob Mattsson Manfors från Socklot by hittades i mars 1839 mördad i skogen, där han skulle lägga ut rävsaxar.",
+      "description": "Den sjuttiotreårige sytningsmannen Jacob Mattsson Manfors hittades mördad i skogen vid Socklot den 2 mars 1839, dit han gått för att lägga ut räfsaxar.",
       "people": [
         "Jacob Mattsson Manfors"
       ],
@@ -189,14 +206,15 @@
       ]
     },
     {
-      "title": "Vådaskott i Soklot",
+      "title": "Vådaskott i Socklot",
       "date": {
         "year": 1901,
         "month": 4,
         "day": 18,
-        "circa": false
+        "circa": false,
+        "text": "den 18 april"
       },
-      "description": "Den 14-årige Isak Simonsson Sigfrids i Soklot dödades 1901 av ett vådaskott från sin egen bössa under en morgonpromenad.",
+      "description": "Fjortonårige Isak Simonsson Sigfrids från Socklot dog den 18 april 1901 när hans bössa brann av på en morgonpromenad.",
       "people": [
         "Isak Simonsson Sigfrids"
       ],
@@ -205,12 +223,14 @@
       ]
     },
     {
-      "title": "Dödsolycka vid Forsbacka",
+      "title": "Garvare dör i krock vid Forsbacka",
       "date": {
         "year": 1904,
-        "circa": false
+        "month": 8,
+        "circa": false,
+        "text": "Österbottniska Posten 12.08.1904"
       },
-      "description": "Garvaren A. G. Silén från Munsala avled 1904 sedan hans åkdon stjälpt i en sammanstötning vid Forsbacka på väg hem från Nykarleby.",
+      "description": "Garvaren A. G. Silén från Munsala dog 1904 efter att hans hästskjuts krockat och vält vid Forsbacka.",
       "people": [
         "A. G. Silén"
       ],
@@ -222,25 +242,29 @@
       "title": "Dråp i Markby",
       "date": {
         "year": 1906,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "Österbottniska Posten 28.12.1906"
       },
-      "description": "Propsarbetaren Johan Ekola dödades 1906 med ett yxhugg av Juho Palolampi efter ett gräl bland arbetarna på Långholmen i Markby.",
+      "description": "Propsarbetaren Juho Palolampi högg i december 1906 ihjäl Johan Ekola med yxa på Långholmen i Markby, kanske på grund av en flicka.",
       "people": [
-        "Johan Ekola",
-        "Juho Palolampi"
+        "Juho Palolampi",
+        "Johan Ekola"
       ],
       "places": [
-        "Markby",
-        "Långholmen"
+        "Långholmen",
+        "Markby"
       ]
     },
     {
       "title": "Fall i normalskolans trappa",
       "date": {
         "year": 1909,
-        "circa": false
+        "month": 10,
+        "circa": false,
+        "text": "Österbottniska Posten 29.10.1909"
       },
-      "description": "Förstaklassisten Verner Liljeqvist skadades svårt 1909 när han föll från räcket i normalskolans trappuppgång i Nykarleby.",
+      "description": "Förstaklassisten Verner Liljeqvist föll i oktober 1909 från trappskranket i normalskolan i Nykarleby och skadades livsfarligt.",
       "people": [
         "Verner Liljeqvist"
       ],
@@ -249,48 +273,74 @@
       ]
     },
     {
-      "title": "Dödsolycka vid kraftverket",
+      "title": "Dödsolycka vid kraftverksbygget",
       "date": {
         "year": 1926,
-        "circa": false
+        "month": 4,
+        "circa": false,
+        "text": "Österbottniska Posten 9 april 1926"
       },
-      "description": "Den 14-årige Toivo Wilhelm Wuorisalo omkom 1926 när hans arm drogs in i en vajertrumma vid arbetena på kraftverket i Nykarleby.",
+      "description": "Fjortonårige Toivo Wilhelm Wuorisalo dog i april 1926 sedan han dragits in i en vajertrumma vid bygget av kraftverket i Nykarleby.",
       "people": [
-        "Toivo Wilhelm Wuorisalo"
+        "Toivo Wilhelm Wuorisalo",
+        "Wassholm"
       ],
       "places": [
         "Kraftverket"
       ]
     },
     {
-      "title": "Lastbil genom isen",
+      "title": "Lastbil går genom isen",
       "date": {
         "year": 1937,
-        "circa": false
+        "month": 12,
+        "circa": false,
+        "text": "Österbottniska Posten 31 december 1937"
       },
-      "description": "Nykarleby handelslags lastbil sjönk 1937 genom isen vid Soklot-sand på väg efter ved från Djupsten.",
+      "description": "Handelslagets lastbil sjönk i december 1937 genom isen vid Socklotsand på väg efter ved från Djupsten, men ingen skadades.",
       "people": [],
       "places": [
-        "Soklot-sand",
+        "Socklotsand",
         "Djupsten"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Efter ett fylleslagsmål i Markby gömmer sig propsarbetaren Palolampi i en hölada över natten. På morgonen kommer Ekola för att söka upp honom och rusar uppför trappan, där Palolampi väntar med en yxa.",
-    "reason": "En tät dramatisk händelsekedja med hot, gömställe och en ödesdiger sammandrabbning.",
+    "pitch": "Två unga propsarbetare i Markby älskar samma flicka. Efter en brännvinskväll hotar Ekola att döda Palolampi, som gömmer sig i en hölada över natten. På söndagsmorgonen kommer Ekola för att hämta honom, och i dörren står den fredlige Palolampi med en yxa.",
+    "reason": "Ett komplett drama med rivalitet, en natt av rädsla och ett ödesdigert möte.",
     "characters": [
-      "Juho Palolampi",
-      "Johan Ekola"
+      "Johan Ekola",
+      "Juho Palolampi"
     ],
     "places": [
-      "Markby",
-      "Långholmen"
+      "Långholmen",
+      "Markby"
     ]
   },
-  "pageType": "article",
-  "relations": [],
+  "pageType": "list",
+  "relations": [
+    {
+      "person": "Jacob Mattsson Manfors",
+      "place": "Socklot",
+      "relation": "lived"
+    },
+    {
+      "person": "Isak Simonsson Sigfrids",
+      "place": "Socklot",
+      "relation": "lived"
+    },
+    {
+      "person": "Toivo Wilhelm Wuorisalo",
+      "place": "Kraftverket",
+      "relation": "worked"
+    },
+    {
+      "person": "Johan Ekola",
+      "place": "Långholmen",
+      "relation": "died"
+    }
+  ],
   "images": [
     {
       "image": 2,
@@ -301,6 +351,6 @@
   ],
   "contentHash": "e361f6448ef6dfc5098b7a252eaf039ec586e719e60a37c0c70404973970b0b7",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

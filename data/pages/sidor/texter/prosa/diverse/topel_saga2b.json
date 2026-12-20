@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/topel_saga2b.html",
-  "title": "Zacharias Topelius i Barnbiblioteket Saga 1918",
-  "summary": "En levnadsteckning från 1918 för barn om Zacharias Topelius, född på Kuddnäs 1818. Den berättar om skolgången i Uleåborg, studierna i Helsingfors och hur han blev älskad för Fältskärns berättelser och sina barnsagor.",
+  "title": "Zacharias Topelius, ur Barnbiblioteket Saga 1918",
+  "summary": "Zacharias Topelius föddes på Kuddnäs den 14 januari 1818 och blev Finlands och Sveriges älskade sagoberättare. Barnboken från 1918 berättar hur den sjuke fadern undervisade honom från sin länstol, och hur skolpojken i Uleåborg flydde grammatiken med romaner om ädla rövare.",
   "topics": [
-    "Topelius",
-    "biografi",
+    "zacharias topelius",
     "barnlitteratur",
-    "Kuddnäs"
+    "biografi"
   ],
   "people": [
     {
@@ -16,19 +15,35 @@
       ],
       "birthYear": 1818,
       "roles": [
+        "författare",
         "skald",
-        "professor",
-        "rektor"
+        "professor"
       ]
     },
     {
-      "name": "Johan Ludvig Runeberg",
+      "name": "Zacharias Topelius d.ä.",
       "alternateNames": [
-        "Runeberg"
+        "Zachris Topelius"
       ],
+      "roles": [
+        "läkare"
+      ],
+      "description": "Skaldens far, sjuk och bunden vid sin länstol."
+    },
+    {
+      "name": "Johan Ludvig Runeberg",
+      "alternateNames": [],
       "roles": [
         "skald",
         "magister"
+      ],
+      "description": "Undervisade Topelius inför studentexamen."
+    },
+    {
+      "name": "E. T. A.",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
       ]
     }
   ],
@@ -37,6 +52,7 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Topelius fädernegård.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -47,11 +63,10 @@
       }
     },
     {
-      "name": "Lappälv",
+      "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [
-        "Lappo älv",
-        "Nykarlebyälv"
+        "Lappälv"
       ],
       "geo": {
         "lat": 63.52143194693046,
@@ -65,14 +80,15 @@
   ],
   "events": [
     {
-      "title": "Topelius föds",
+      "title": "Zacharias Topelius föds",
       "date": {
         "year": 1818,
         "month": 1,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "den 14 januari 1818"
       },
-      "description": "Zacharias Topelius föddes på Kuddnäs gård vid älven i Nykarleby.",
+      "description": "Zacharias Topelius föddes på Kuddnäs gård vid älven den 14 januari 1818.",
       "people": [
         "Zacharias Topelius"
       ],
@@ -90,6 +106,16 @@
       "relation": "born",
       "startYear": 1818,
       "endYear": 1818
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius d.ä.",
+      "place": "Kuddnäs",
+      "relation": "lived"
     }
   ],
   "images": [
@@ -102,6 +128,6 @@
   ],
   "contentHash": "b8d30ec8e0500db12b75f489714bd650a79ad2c1fb07535c3ef99f26271330c4",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

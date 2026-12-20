@@ -1,13 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/tidningar1862.html",
   "title": "Nykarleby i diverse tidningar 1862",
-  "summary": "Tidningsklipp 1862 om Nykarleby: dödsfall, ett dödligt slagsmål vid staden, en skeppsgosses fall i hamnen och klagomål på att ångbåtarna förbigick staden. Dessutom en bondes minne av Gustaf IV Adolfs resa 1802.",
+  "summary": "Ett slagsmål på landsvägen vid Nykarleby natten mot den 2 maj 1862 slutade med att drängen Erik Yrjas dog. Årets tidningsnotiser berättar också om en skeppsgosse som föll från masten i hamnen och om städer som ångbåtarna glömde. Sist minns en bonde kungabesöket 1802 och en avrättning 1804.",
   "topics": [
     "tidningsnotiser",
-    "dödsfall",
-    "ångbåtstrafik",
-    "kungabesök",
-    "1862"
+    "brott",
+    "olyckor",
+    "ångbåtar",
+    "avrättning",
+    "kungabesök"
   ],
   "people": [
     {
@@ -16,44 +17,35 @@
       "deathYear": 1862,
       "roles": [
         "sjötullsuppsyningsman"
-      ]
+      ],
+      "description": "Dog på Smedsbacka, 85 år gammal."
     },
     {
       "name": "Johan Adolf Lybeck",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Krävde 1862 in en skuld av torparen Nils Skrifvars."
     },
     {
-      "name": "Nils Skrifvars",
+      "name": "Nils Isaksson Skrifvars",
       "alternateNames": [
-        "Nils Isaksson Skrifvars"
+        "Nils Skrifvars"
       ],
       "roles": [
         "torpare"
-      ]
+      ],
+      "description": "Från Vexala, hade lämnat hemorten på okänd ort."
     },
     {
       "name": "Chatarina Friborg",
-      "alternateNames": [],
+      "alternateNames": [
+        "Chatarina Dahmsten"
+      ],
       "deathYear": 1862,
       "roles": [
         "kopparslagaränka"
-      ]
-    },
-    {
-      "name": "A. G. Cajanus",
-      "alternateNames": [],
-      "roles": [
-        "vicepastor"
-      ]
-    },
-    {
-      "name": "H. Casén",
-      "alternateNames": [],
-      "roles": [
-        "skeppare"
       ]
     },
     {
@@ -61,7 +53,8 @@
       "alternateNames": [],
       "roles": [
         "häradsdomare"
-      ]
+      ],
+      "description": "Bondeståndets fullmäktig för Österbottens medledels nedre domsaga vid Borgå lantdag."
     },
     {
       "name": "Erik Yrjas",
@@ -69,7 +62,8 @@
       "deathYear": 1862,
       "roles": [
         "dräng"
-      ]
+      ],
+      "description": "Från Kyrkoby, dog efter ett slagsmål."
     },
     {
       "name": "Matts Alexander Wikman",
@@ -84,6 +78,14 @@
       "deathYear": 1862,
       "roles": [
         "skeppsgosse"
+      ],
+      "description": "Föll från märsrån på skonerten Concordia."
+    },
+    {
+      "name": "A. G. Cajanus",
+      "alternateNames": [],
+      "roles": [
+        "kapellan"
       ]
     },
     {
@@ -92,6 +94,14 @@
       "roles": [
         "kung"
       ]
+    },
+    {
+      "name": "Anders Svedberg",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ],
+      "description": "Tecknade upp bondens berättelser."
     }
   ],
   "places": [
@@ -135,18 +145,6 @@
       }
     },
     {
-      "name": "Nykarleby bryggeri",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "bryggeri",
-          "startYear": 1862,
-          "endYear": 1862
-        }
-      ]
-    },
-    {
       "name": "Nykarleby hamn",
       "kind": "landmark",
       "alternateNames": [
@@ -157,18 +155,72 @@
           "use": "hamn"
         }
       ]
+    },
+    {
+      "name": "Nykarleby bryggeri",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "bryggeri"
+        }
+      ]
+    },
+    {
+      "name": "Nykarleby sockens avrättsplats",
+      "kind": "landmark",
+      "alternateNames": [
+        "Avrättsplatsen"
+      ],
+      "description": "En piga halshöggs och brändes här 1805.",
+      "uses": [
+        {
+          "use": "avrättsplats"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Högdahl avlider",
+      "title": "Kungen reser genom bygden",
+      "date": {
+        "year": 1802,
+        "month": 7,
+        "day": 18,
+        "circa": false,
+        "text": "den 18:de juli, en söndag år 1802"
+      },
+      "description": "Gustaf IV Adolf och drottningen bytte hästar i bygden den 18 juli 1802 inför en stor folkmassa, troligen i Vörå.",
+      "people": [
+        "Gustaf IV Adolf"
+      ],
+      "places": []
+    },
+    {
+      "title": "Avrättning i Nykarleby socken",
+      "date": {
+        "year": 1805,
+        "month": 3,
+        "day": 30,
+        "circa": false,
+        "text": "1805 den 30 mars"
+      },
+      "description": "En piga halshöggs och brändes på Nykarleby sockens avrättsplats den 30 mars 1805 för att ha dödat sitt foster.",
+      "people": [],
+      "places": [
+        "Nykarleby sockens avrättsplats"
+      ]
+    },
+    {
+      "title": "Petter Högdahl dör",
       "date": {
         "year": 1862,
         "month": 1,
         "day": 21,
-        "circa": false
+        "circa": false,
+        "text": "den 21 Januari 1862"
       },
-      "description": "Sjötullsuppsyningsman Petter Högdahl avled på Smedsbacka hemman, 85 år gammal.",
+      "description": "Sjötullsuppsyningsmannen Petter Högdahl dog på Smedsbacka den 21 januari 1862, 85 år gammal.",
       "people": [
         "Petter Högdahl"
       ],
@@ -177,13 +229,15 @@
       ]
     },
     {
-      "title": "Dödligt slagsmål",
+      "title": "Dödligt slagsmål på landsvägen",
       "date": {
         "year": 1862,
         "month": 5,
-        "circa": false
+        "day": 2,
+        "circa": false,
+        "text": "natten emot den 2 maj"
       },
-      "description": "Drängen Erik Yrjas från Kyrkoby slogs ihjäl i ett slagsmål på landsvägen vid Nykarleby stad.",
+      "description": "Drängen Erik Yrjas från Kyrkoby misshandlades till döds i ett slagsmål på landsvägen vid Nykarleby natten mot den 2 maj 1862.",
       "people": [
         "Erik Yrjas"
       ],
@@ -192,33 +246,30 @@
       ]
     },
     {
-      "title": "Fall från masten",
+      "title": "Skeppsgosse faller från masten",
       "date": {
         "year": 1862,
-        "circa": false
+        "circa": false,
+        "text": "den 12"
       },
-      "description": "Skeppsgossen Henrik Detlot Meijer föll från riggen på en lybsk skonare i Nykarleby hamn och dog samma dag.",
+      "description": "Skeppsgossen Henrik Detlot Meijer dog 1862 efter ett fall från märsrån på skonerten Concordia i Nykarleby hamn.",
       "people": [
         "Henrik Detlot Meijer"
       ],
       "places": [
         "Nykarleby hamn"
       ]
-    },
-    {
-      "title": "Avrättning på sockenplatsen",
-      "date": {
-        "year": 1805,
-        "month": 3,
-        "day": 30,
-        "circa": false
-      },
-      "description": "En piga som dödat sitt foster halshöggs och bålbrändes på Nykarleby sockens avrättsplats.",
-      "people": [],
-      "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "high",
+    "pitch": "En tolvårig bondpojke vaknar tidigt för att få se kungen 1802. När en myndig herre med båtformad hatt och värja kommer i full fart är han säker på sin sak, men det är bara länsmannen. Först när dammolnet stiger över kullen kommer kungen i sjunde vagnen.",
+    "reason": "Barnets förväntan och missförstånd ger en rolig och levande scen.",
+    "characters": [
+      "Gustaf IV Adolf"
+    ],
+    "places": []
+  },
   "pageType": "article",
   "relations": [
     {
@@ -227,11 +278,18 @@
       "relation": "died",
       "startYear": 1862,
       "endYear": 1862
+    },
+    {
+      "person": "Henrik Detlot Meijer",
+      "place": "Nykarleby hamn",
+      "relation": "died",
+      "startYear": 1862,
+      "endYear": 1862
     }
   ],
   "images": [],
   "contentHash": "ea4ca52857e91a12ed20631aa8cd6417de1806725e83a2ba6c4bbf009d11666e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

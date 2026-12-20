@@ -1,27 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/turist59.htm",
-  "title": "Nykarleby i Turistliv i Finland 1959",
-  "summary": "Bengt Pihlström presenterar 1959 Nykarleby som Finlands minsta stad med seminariet, det stora torget och älven. Han besöker museet, Kuddnäs park och Liljedahls nya affärshus vid torget, stadens första höghus.",
+  "title": "Nykarleby av Bengt Pihlström i Turistliv i Finland",
+  "summary": "Stadens första höghus, med tre våningar, håller på att resa sig vid torget när Bengt Pihlström kommer på besök 1959. Han går genom museets rum från 1600-talets tullgård, vilar i parken på Kuddnäs och noterar klockan på polisstationens vägg, som varnade för flyganfall i början av kriget.",
   "topics": [
-    "stadsbeskrivning",
+    "turism",
     "museum",
-    "torget",
-    "Kuddnäs",
-    "1950-talet"
+    "höghus",
+    "stadsbeskrivning"
   ],
   "people": [
     {
       "name": "Bengt Pihlström",
       "alternateNames": [],
       "roles": [
-        "författare",
+        "skribent",
         "fotograf"
       ]
     },
     {
-      "name": "Mathilda Lithén",
+      "name": "Ingolf Friman",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "författare"
+      ],
+      "description": "Jakobstadsförfattare som visade Pihlström Kuddnäs park."
     },
     {
       "name": "Greta Lillbroända",
@@ -29,18 +31,18 @@
       "roles": []
     },
     {
-      "name": "Ingolf Friman",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
-    {
       "name": "Liljedahl",
       "alternateNames": [],
       "roles": [
         "handlande"
-      ]
+      ],
+      "description": "Lät uppföra trevåningshuset vid torget."
+    },
+    {
+      "name": "Mathilda Lithén",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Hennes dräkter visas på museet."
     },
     {
       "name": "Holländer",
@@ -55,7 +57,11 @@
       "name": "Nykarleby museum",
       "kind": "building",
       "alternateNames": [],
+      "description": "Första rummet kommer från en tullgård från 1600-talet, och huset klarade den stora branden.",
       "uses": [
+        {
+          "use": "tullgård"
+        },
         {
           "use": "museum"
         }
@@ -73,22 +79,52 @@
       "name": "Polisstationen",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "polisstation"
-        }
-      ]
+      "description": "Klockan på väggen användes för flyglarm i början av kriget."
     },
     {
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Familjen Topelius gård med park och lusthus vid älven.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
         "match": "name",
         "gazetteerName": "kuddnäs",
         "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Höghuset",
+      "kind": "building",
+      "alternateNames": [
+        "Höghuset vid torget"
+      ],
+      "description": "Stadens första höghus, tre våningar vid torget.",
+      "uses": [
+        {
+          "use": "butik"
+        },
+        {
+          "use": "post"
+        },
+        {
+          "use": "restaurang"
+        },
+        {
+          "use": "hotell"
+        },
+        {
+          "use": "telefoncentral"
+        }
+      ],
+      "geo": {
+        "lat": 63.522441186534955,
+        "lng": 22.531521938766957,
+        "match": "name",
+        "gazetteerName": "liljedahls affärshus",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
@@ -106,30 +142,15 @@
       }
     },
     {
-      "name": "Liljedahls affärshus",
+      "name": "Kraftverket",
       "kind": "building",
-      "alternateNames": [
-        "Höghuset"
-      ],
-      "uses": [
-        {
-          "use": "butik"
-        },
-        {
-          "use": "postkontor"
-        },
-        {
-          "use": "restaurang"
-        },
-        {
-          "use": "hotell"
-        }
-      ],
+      "alternateNames": [],
+      "description": "Sirenen på taket monterades 1944.",
       "geo": {
-        "lat": 63.522441186534955,
-        "lng": 22.531521938766957,
+        "lat": 63.5253938,
+        "lng": 22.528767,
         "match": "name",
-        "gazetteerName": "liljedahls affärshus",
+        "gazetteerName": "kraftverket",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -137,16 +158,32 @@
   ],
   "events": [
     {
-      "title": "Stadstrumman avskaffas",
+      "title": "Stadstrumman tystnar",
       "date": {
         "year": 1875,
         "month": 4,
         "day": 25,
-        "circa": false
+        "circa": false,
+        "text": "År 1875, den 25 april"
       },
-      "description": "Allmänna rådhusstämman i Nykarleby beslöt att kungörelser skulle tillkännages med ringning i en klocka i stället för med trumslag.",
-      "people": [],
+      "description": "Rådhusstämman i Nykarleby beslöt den 25 april 1875 att kungörelser skulle ropas ut med auktionsklocka i stället för trumma, vilket stadsbetjänten Holländer protesterade mot.",
+      "people": [
+        "Holländer"
+      ],
       "places": []
+    },
+    {
+      "title": "Siren på kraftverket",
+      "date": {
+        "year": 1944,
+        "circa": false,
+        "text": "1944"
+      },
+      "description": "En siren monterades 1944 på kraftverkets tak i Nykarleby.",
+      "people": [],
+      "places": [
+        "Kraftverket"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -154,38 +191,20 @@
   "relations": [
     {
       "person": "Liljedahl",
-      "place": "Liljedahls affärshus",
+      "place": "Höghuset",
       "relation": "built"
     }
   ],
   "images": [
     {
-      "image": 1,
-      "places": [
-        "Nykarleby museum"
-      ]
-    },
-    {
-      "image": 2,
-      "places": [
-        "Polisstationen"
-      ]
-    },
-    {
-      "image": 4,
-      "places": [
-        "Liljedahls affärshus"
-      ]
-    },
-    {
       "image": 5,
       "places": [
-        "Liljedahls affärshus"
+        "Höghuset"
       ]
     }
   ],
   "contentHash": "351c0868fb926967061d6daa14035915bb17aed790826e410438d97980067bb8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

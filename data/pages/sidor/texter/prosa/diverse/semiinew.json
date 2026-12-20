@@ -1,28 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/semiinew.htm",
-  "title": "Seminarieinvigningen i romanen Den dansande prästen",
-  "summary": "Erik Wahlström skildrar i sin roman hur Nykarleby seminarium invigdes 1873, sett med Uno Cygnaeus ögon. I utdraget gnabbas Cygnaeus i tankarna med Topelius, och den unge eleven Johan Hagman får höra flerstämmig sång för första gången.",
+  "title": "Seminarieinvigningen i Den dansande prästen",
+  "summary": "I Erik Wahlströms roman från 2004 reser Uno Cygnaeus motvilligt till invigningen av seminariet i Nykarleby den 1 september 1873. Där väntar Topelius, som gärna hade sålt Kuddnäs till skolan. Deras artiga samtal är fullt av dolda gliringar, medan den unge eleven Johan Hagman hör stämsång för första gången.",
   "topics": [
-    "seminarium",
+    "seminariet",
     "skönlitteratur",
-    "folkskolan",
-    "invigning"
+    "invigning",
+    "folkskolan"
   ],
   "people": [
     {
       "name": "Uno Cygnaeus",
       "alternateNames": [
-        "Uno Cygnæus"
+        "Uno Cygnæus",
+        "Uno"
       ],
       "roles": [
-        "överinspektör",
-        "präst"
+        "överinspektör"
       ]
     },
     {
-      "name": "Zachris Topelius",
+      "name": "Zacharias Topelius",
       "alternateNames": [
-        "Topelius"
+        "Zachris Topelius",
+        "Zachris"
       ],
       "roles": [
         "författare"
@@ -32,13 +33,8 @@
       "name": "Johan Hagman",
       "alternateNames": [],
       "roles": [
-        "seminarieelev"
+        "seminarist"
       ]
-    },
-    {
-      "name": "Minna Rancken",
-      "alternateNames": [],
-      "roles": []
     },
     {
       "name": "Conradi",
@@ -46,6 +42,14 @@
       "roles": [
         "direktor"
       ]
+    },
+    {
+      "name": "Synnerberg",
+      "alternateNames": [],
+      "roles": [
+        "överinspektör"
+      ],
+      "description": "Ivrade för Nykarleby som plats för seminariet."
     },
     {
       "name": "Erik Wahlström",
@@ -59,7 +63,10 @@
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Seminariet"
+      ],
+      "description": "Invigningen hölls i den norra av de två nya byggnaderna.",
       "uses": [
         {
           "use": "seminarium",
@@ -77,9 +84,9 @@
     },
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
-      "description": "Topelius barndomshem strax utanför Nykarleby.",
+      "description": "Topelius barndomshem strax utanför staden.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -92,16 +99,19 @@
   ],
   "events": [
     {
-      "title": "Seminariet i Nykarleby invigs",
+      "title": "Seminariet invigs",
       "date": {
         "year": 1873,
         "month": 9,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "18 1/9 73"
       },
-      "description": "Det manliga seminariet i Nykarleby invigdes den 1 september 1873 med tal av Uno Cygnaeus.",
+      "description": "Det manliga folkskollärarseminariet i Nykarleby invigdes den 1 september 1873 av Uno Cygnaeus med Topelius på plats.",
       "people": [
         "Uno Cygnaeus",
+        "Zacharias Topelius",
+        "Johan Hagman",
         "Conradi"
       ],
       "places": [
@@ -111,11 +121,11 @@
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "På invigningsdagen utbyter Cygnaeus artiga fraser med Topelius medan han i tankarna fräser av irritation, och en blyg bondpojke överväldigas av sina första sångstämmor.",
-    "reason": "Dialogen med dolda tankar ger komik i färdiga scener.",
+    "pitch": "Cygnaeus hoppas in i det sista att Topelius ska bryta benet på vägen till invigningen. I stället möts de båda storheterna med breda leenden, och tankarna bakom orden är allt annat än vänliga. Längst bak sitter bondsonen Johan och får hela sitt liv förändrat.",
+    "reason": "Roliga tankebubblor mot artiga pratbubblor, perfekt för serieformen.",
     "characters": [
       "Uno Cygnaeus",
-      "Zachris Topelius",
+      "Zacharias Topelius",
       "Johan Hagman"
     ],
     "places": [
@@ -123,10 +133,17 @@
     ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Conradi",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1873
+    }
+  ],
   "images": [],
   "contentHash": "e468a6ee2ca4c17a8542966127025073727828b3f1b6551d378a3fafaf39292f",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:17:55.913Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

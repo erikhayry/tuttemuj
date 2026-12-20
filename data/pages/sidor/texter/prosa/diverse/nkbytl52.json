@@ -1,14 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbytl52.htm",
   "title": "Nykarleby – idyllen vid älven (Turistliv i Finland 1952)",
-  "summary": "En turisttext från 1952 tar läsaren på rundtur i Nykarleby: Sankta Birgitta kyrka, Jutas slagfält, vandrarhemmet på Juthbacka, Brostugan, parkerna längs älven och Kuddnäs. På vägen möter sällskapet museieldsjälen Josef Herler.",
+  "summary": "En turisttidning tog 1952 med läsarna på en sommartur genom Nykarleby, då Finlands minsta stad. Färden går från kyrkan till Jutas slagfält, det nya vandrarhemmet på Juthbacka, kaféet Brostugan med Gunnar Cléments väggmålningar, parken Fåfängan och Kuddnäs. På vägen träffar sällskapet Josef Herler, som drömmer om att öppna ett museum.",
   "topics": [
     "turism",
-    "rundtur",
-    "kyrka",
-    "Juthbacka",
-    "Kuddnäs",
-    "museum"
+    "stadsbeskrivning",
+    "1950-talet",
+    "sevärdheter",
+    "kafé"
   ],
   "people": [
     {
@@ -17,26 +16,42 @@
       "roles": [
         "direktör",
         "affärsman"
-      ]
+      ],
+      "description": "Lät restaurera bilderna på kyrkans läktarskrank."
     },
     {
       "name": "Lennart Segerstråle",
       "alternateNames": [],
       "roles": [
         "konstnär"
+      ],
+      "description": "Gjorde kyrkans korfönster."
+    },
+    {
+      "name": "von Döbeln",
+      "alternateNames": [
+        "v. Döbeln"
+      ],
+      "roles": [
+        "militär"
       ]
     },
     {
       "name": "Gunnar Clément",
       "alternateNames": [],
       "roles": [
-        "konstnär"
-      ]
+        "artist"
+      ],
+      "description": "Målade Brostugans väggar när han var stationerad i Nykarleby under vinterkriget."
     },
     {
-      "name": "von Döbeln",
+      "name": "Josef Herler",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "skådespelare",
+        "bokhandlare"
+      ],
+      "description": "Främsta drivkraft bakom idén om ett museum i Nykarleby."
     },
     {
       "name": "Mikael Lybeck",
@@ -48,36 +63,43 @@
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
-        "Zachris Topelius"
+        "Zachris Topelius",
+        "Z. T."
       ],
-      "roles": []
-    },
-    {
-      "name": "Knape",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Josef Herler",
-      "alternateNames": [],
       "roles": [
-        "skådespelare",
-        "bokhandlare"
-      ]
-    },
-    {
-      "name": "Rafael Sjöblom",
-      "alternateNames": [],
-      "roles": [
-        "fotograf"
+        "författare"
       ]
     }
   ],
   "places": [
     {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Sankta Birgitta kyrka",
+        "Sancta Birgitta kyrkan"
+      ],
+      "description": "Kyrka från 1708 med målat valv, predikstol och orgelläktare.",
+      "uses": [
+        {
+          "use": "kyrka",
+          "startYear": 1708
+        }
+      ],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Bryggeriet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Ligger vid älven intill den gamla kvarnen.",
       "uses": [
         {
           "use": "bryggeri"
@@ -93,93 +115,31 @@
       }
     },
     {
-      "name": "Gamla kvarnen",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "kvarn"
-        }
-      ]
-    },
-    {
-      "name": "Sankta Birgitta kyrka",
-      "kind": "building",
+      "name": "Jutas",
+      "kind": "village",
       "alternateNames": [
-        "Sancta Birgitta"
+        "Jutas slagfält"
       ],
-      "description": "Kyrka från 1708 med målningar och Segerstråles korfönster.",
-      "uses": [
-        {
-          "use": "kyrka"
-        }
-      ],
+      "description": "Slagfält med gråstensmonument över von Döbeln.",
       "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
+        "lat": 63.4965492,
+        "lng": 22.523442,
         "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Rådhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
-        "match": "name",
-        "gazetteerName": "rådhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Torget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Stadens kommersiella centrum med banker och butiker.",
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
+        "gazetteerName": "juthas",
         "gazetteerKind": "district",
         "source": "manual"
       }
     },
     {
-      "name": "Döbelnmonumentet",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Gråstensmonument med Döbelns reliefbild vid Jutas.",
-      "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
-        "match": "name",
-        "gazetteerName": "döbelnmonumentet vid juthas",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Gamla Munsalavägen",
-      "kind": "street",
-      "alternateNames": []
-    },
-    {
       "name": "Juthbacka",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [
-        "Juthas Vandrarhem",
-        "Juthbacka Semester- och Vandrarhem"
+        "Juthbacka gård"
       ],
-      "description": "Gammalt herresäte med vandrarhem inrett i ett magasin.",
+      "description": "Herresäte känt redan under 1600-talet, 1952 semester- och vandrarhem.",
       "uses": [
         {
-          "use": "semesterhem"
+          "use": "herrgård"
         },
         {
           "use": "vandrarhem"
@@ -195,12 +155,12 @@
       }
     },
     {
-      "name": "Café Brostugan",
+      "name": "Brostugan",
       "kind": "building",
       "alternateNames": [
-        "Brostugan"
+        "Café Brostugan"
       ],
-      "description": "Kafé med Gunnar Cléments målningar ur stadens historia.",
+      "description": "Kafé med väggmålningar ur stadens historia.",
       "uses": [
         {
           "use": "kafé"
@@ -216,29 +176,24 @@
       }
     },
     {
-      "name": "Kuddnäs",
-      "kind": "building",
+      "name": "Ebba Brahes brunn",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Topelius barndomshem, nu museum.",
+      "description": "Den tidigare ruddammen, 1952 en brunn där stadsborna hämtade dricksvatten.",
       "uses": [
         {
-          "use": "museum"
+          "use": "ruddamm"
+        },
+        {
+          "use": "brunn"
         }
-      ],
-      "geo": {
-        "lat": 63.5303,
-        "lng": 22.5337,
-        "match": "name",
-        "gazetteerName": "kuddnäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
+      ]
     },
     {
       "name": "Fåfängan",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Liten park vid älven.",
+      "description": "Liten park som vetter mot älven.",
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -252,6 +207,7 @@
       "name": "Bastu- och tvättinrättningen",
       "kind": "building",
       "alternateNames": [],
+      "description": "Stadens moderna bastu- och tvättinrättning, bredvid elkraftstationen.",
       "uses": [
         {
           "use": "bastu"
@@ -262,39 +218,41 @@
       ]
     },
     {
-      "name": "Elkraftstationen",
-      "kind": "building",
-      "alternateNames": []
-    },
-    {
       "name": "Mikael Lybecks barndomshem",
       "kind": "building",
       "alternateNames": [],
+      "description": "1952 pensionathem för stadens äldre damer.",
       "uses": [
         {
-          "use": "pensionärshem"
+          "use": "bostad"
+        },
+        {
+          "use": "pensionathem"
         }
       ]
     },
     {
-      "name": "Östra Parkgatan",
+      "name": "Östra Esplanadgatan",
       "kind": "street",
       "alternateNames": [
+        "Ö. Parkgatan",
         "Esplanaden"
       ],
       "geo": {
-        "lat": 63.5222646,
-        "lng": 22.5305322,
+        "lat": 63.52383125976564,
+        "lng": 22.531867828384666,
         "match": "name",
-        "gazetteerName": "esplanaden",
-        "gazetteerKind": "district",
+        "gazetteerName": "östra esplanaden",
+        "gazetteerKind": "street",
         "source": "manual"
       }
     },
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Seminariet"
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -305,44 +263,52 @@
       }
     },
     {
-      "name": "Kristliga folkhögskolan",
+      "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius barndomshem, numera museum.",
+      "uses": [
+        {
+          "use": "bostad"
+        },
+        {
+          "use": "museum"
+        }
+      ],
       "geo": {
-        "lat": 63.5275083,
-        "lng": 22.5269437,
+        "lat": 63.5303,
+        "lng": 22.5337,
         "match": "name",
-        "gazetteerName": "kristliga folkhögskolan i nykarleby",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
+        "gazetteerName": "kuddnäs",
+        "gazetteerKind": "farm",
         "source": "manual"
       }
     }
   ],
   "events": [
     {
-      "title": "Kyrkan",
+      "title": "Kyrkan byggs",
       "date": {
         "year": 1708,
-        "circa": false
+        "circa": false,
+        "text": "från år 1708"
       },
-      "description": "Sankta Birgitta kyrka i Nykarleby härstammar från 1708.",
+      "description": "Nykarleby kyrka, Sankta Birgitta, är från 1708.",
       "people": [],
       "places": [
-        "Sankta Birgitta kyrka"
+        "Nykarleby kyrka"
       ]
+    },
+    {
+      "title": "Nykarleby får stadsrättigheter",
+      "date": {
+        "year": 1620,
+        "circa": false,
+        "text": "år 1620"
+      },
+      "description": "Gustaf II Adolf gav Nykarleby stadsrättigheter 1620.",
+      "people": [],
+      "places": []
     }
   ],
   "comicCandidate": null,
@@ -352,21 +318,24 @@
       "person": "Mikael Lybeck",
       "place": "Mikael Lybecks barndomshem",
       "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Bryggeriet",
-        "Gamla kvarnen"
+        "Bryggeriet"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Sankta Birgitta kyrka",
-        "Nykarleby älv"
+        "Nykarleby kyrka"
       ]
     },
     {
@@ -378,7 +347,7 @@
     {
       "image": 4,
       "places": [
-        "Café Brostugan"
+        "Brostugan"
       ]
     },
     {
@@ -390,6 +359,6 @@
   ],
   "contentHash": "2602e771cf910bf918e3f5615616006fdd17608b5f24b1b1a41f3b9bd412d8aa",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

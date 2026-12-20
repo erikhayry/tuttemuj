@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nyka1901.htm",
   "title": "Nykarleby i Finland i ord och bild",
-  "summary": "O. M. Reuter beskriver omkring 1901 det naturskönt belägna Nykarleby vid två forsar i älven. Texten går igenom stadens privilegier, grevskapet, beckbruket, branden 1858, seminariet och Topelius.",
+  "summary": "O. M. Reuter beskrev i början av 1900-talet Nykarleby som en vacker stad mellan två forsar, vars storhetstid som handelsstad var förbi. På 1700-talet skeppades här ut 15 000–20 000 tunnor tjära om året. Landhöjningen, branden 1858 och järnvägen förbi staden tog handeln, men seminariet gav orten ny betydelse.",
   "topics": [
     "stadsbeskrivning",
-    "historia",
-    "stadsbranden 1858",
-    "tjära",
-    "Topelius"
+    "tjärhandel",
+    "hamn",
+    "stadshistoria",
+    "1808–09 års krig"
   ],
   "people": [
     {
@@ -20,12 +20,9 @@
     {
       "name": "Gustaf II Adolf",
       "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Karl IX",
-      "alternateNames": [],
-      "roles": []
+      "roles": [
+        "kung"
+      ]
     },
     {
       "name": "Klas Tott",
@@ -38,14 +35,17 @@
       "name": "Dolgoruki",
       "alternateNames": [],
       "roles": [
-        "furste"
+        "furste",
+        "krigsfånge"
       ],
-      "description": "Rysk krigsfånge i staden under stora ofreden."
+      "description": "Rysk krigsfånge i staden, väl behandlad av stadsborna."
     },
     {
       "name": "Adlercreutz",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "befälhavare"
+      ]
     },
     {
       "name": "Jankovitz",
@@ -55,8 +55,10 @@
       ]
     },
     {
-      "name": "Zachris Topelius",
-      "alternateNames": [],
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
       "roles": [
         "skald"
       ]
@@ -64,49 +66,32 @@
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Kommenterar uppgifterna om striden vid bron."
     }
   ],
   "places": [
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Lappo å"
-      ],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Landsvägsbron",
+      "name": "Stora bron",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Bro mellan forsarna, där striden 1808 stod."
-    },
-    {
-      "name": "Andra sjön",
-      "kind": "other",
-      "alternateNames": [],
+      "alternateNames": [
+        "Landsvägsbron"
+      ],
+      "description": "Bron över älven, där en strid stod midsommardagen 1808.",
       "geo": {
-        "lat": 63.5202693,
-        "lng": 22.4689706,
+        "lat": 63.522451,
+        "lng": 22.524766,
         "match": "name",
-        "gazetteerName": "andra sjön",
-        "gazetteerKind": "district",
-        "source": "nkby-2018"
+        "gazetteerName": "stora bron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
       }
     },
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
-      "description": "Träkyrka från 1708–1710 med bibliska bilder.",
+      "description": "Träkyrka uppförd 1708–1710.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -117,10 +102,28 @@
       }
     },
     {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "hamn"
+        }
+      ],
+      "geo": {
+        "lat": 63.5202693,
+        "lng": 22.4689706,
+        "match": "name",
+        "gazetteerName": "andra sjön",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Beckbruket",
       "kind": "building",
       "alternateNames": [],
-      "description": "Anlades utanför norra tullen.",
+      "description": "Beckbruk anlagt utanför norra tullen.",
       "uses": [
         {
           "use": "beckbruk",
@@ -137,7 +140,11 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "description": "Folkskollärarseminarium på platsen för residenset.",
       "uses": [
+        {
+          "use": "residens"
+        },
         {
           "use": "seminarium",
           "startYear": 1873
@@ -153,30 +160,10 @@
       }
     },
     {
-      "name": "Fruntimmersskolan",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "flickskola"
-        }
-      ]
-    },
-    {
-      "name": "Hantverksskolan",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "hantverksskola"
-        }
-      ]
-    },
-    {
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
-      "description": "Topelius födelsegård strax utanför staden.",
+      "description": "Topelius födelsegård.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -187,15 +174,17 @@
       }
     },
     {
-      "name": "Alön",
+      "name": "Alören",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Topelius sommarbostad.",
+      "alternateNames": [
+        "Alön"
+      ],
+      "description": "Topelius sommarbostad låg här.",
       "geo": {
-        "lat": 63.58288673778681,
-        "lng": 22.426419952651553,
+        "lat": 63.58255571909249,
+        "lng": 22.428276413635153,
         "match": "name",
-        "gazetteerName": "alön",
+        "gazetteerName": "alören",
         "gazetteerKind": "island",
         "source": "manual"
       }
@@ -203,22 +192,30 @@
   ],
   "events": [
     {
-      "title": "Trivialskolan flyttas",
+      "title": "Striden vid bron",
       "date": {
-        "year": 1684,
-        "circa": false
+        "year": 1808,
+        "month": 6,
+        "circa": false,
+        "text": "midsommardagen 1808"
       },
-      "description": "Södra Österbottens första trivialskola flyttades 1684 från Nykarleby till Vasa.",
-      "people": [],
-      "places": []
+      "description": "Midsommardagen 1808 drev Adlercreutz bort den ryska styrkan vid bron i Nykarleby, och ryssarna brände bron.",
+      "people": [
+        "Adlercreutz",
+        "Jankovitz"
+      ],
+      "places": [
+        "Stora bron"
+      ]
     },
     {
-      "title": "Beckbruket anläggs",
+      "title": "Beckbruk och tjärhov anläggs",
       "date": {
         "year": 1784,
-        "circa": false
+        "circa": false,
+        "text": "år 1784"
       },
-      "description": "År 1784 anlades ett beckbruk och en tjärhov utanför norra tullen, varifrån tjära exporterades årligen.",
+      "description": "Ett beckbruk och ett tjärhov anlades 1784 i Nykarleby, som årligen exporterade 15 000–20 000 tunnor tjära.",
       "people": [],
       "places": [
         "Beckbruket",
@@ -226,44 +223,31 @@
       ]
     },
     {
-      "title": "Elementarskolan i Nykarleby",
-      "date": {
-        "year": 1852,
-        "endYear": 1856,
-        "circa": false
-      },
-      "description": "Efter Vasa brand var högre elementarskolan förlagd till Nykarleby 1852–1856.",
-      "people": [],
-      "places": []
-    },
-    {
       "title": "Stadsbranden",
       "date": {
         "year": 1858,
         "month": 1,
         "day": 12,
-        "circa": false
+        "circa": false,
+        "text": "Den 12 januari 1858"
       },
-      "description": "En brand som bröt ut den 12 januari 1858 förstörde staden utom kyrkan och några små kojor.",
+      "description": "En brand bröt ut den 12 januari 1858 och förstörde Nykarleby utom kyrkan och några mindre stugor.",
       "people": [],
       "places": [
         "Nykarleby kyrka"
       ]
     },
     {
-      "title": "Striden vid bron",
+      "title": "Seminariet förläggs till Nykarleby",
       "date": {
-        "year": 1808,
-        "month": 6,
-        "circa": false
+        "year": 1873,
+        "circa": false,
+        "text": "år 1873"
       },
-      "description": "Midsommardagen 1808 stred Adlercreutz vid älvbron och fördrev ryssarna under general Jankovitz.",
-      "people": [
-        "Adlercreutz",
-        "Jankovitz"
-      ],
+      "description": "Ett svenskt folkskollärarseminarium förlades 1873 till Nykarleby på platsen för det gamla residenset.",
+      "people": [],
       "places": [
-        "Landsvägsbron"
+        "Nykarleby seminarium"
       ]
     }
   ],
@@ -271,13 +255,18 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "born"
     },
     {
-      "person": "Zachris Topelius",
-      "place": "Alön",
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
+      "place": "Alören",
       "relation": "lived"
     }
   ],
@@ -297,6 +286,6 @@
   ],
   "contentHash": "d56e94ccae640bbeeb2447ba905b0945da2ed2109563fb35d03e897cb8c8e100",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

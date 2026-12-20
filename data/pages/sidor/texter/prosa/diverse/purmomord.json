@@ -1,11 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/purmomord.html",
   "title": "Ett grymt mord i Purmo",
-  "summary": "Svenolof Karlsson skildrar mordet på Karl Kauhajärvi 1896, som hittades yxhuggen på Draka hemmans mark i dåvarande Nykarleby socken. Under rättegången i Nykarleby skyllde far och son på varandra, tills fotspåren fällde både Elias och Viktor 1897.",
+  "summary": "Karl Kauhajärvi var på väg till marknaden i Nykarleby för att sälja kött när han mördades med yxa i november 1896. Den rike grannen Elias och hans son Viktor skyllde på varandra inför rätten i staden. Ett nattligt samtal i brandkårshusets häkte, som en stadstjänare avlyssnade i mörkret, hjälpte till att avslöja dem.",
   "topics": [
     "mord",
     "rättegång",
-    "brott"
+    "brott",
+    "1890-talet",
+    "häkte"
   ],
   "people": [
     {
@@ -16,34 +18,28 @@
       "deathYear": 1896,
       "roles": [
         "bonde"
-      ]
+      ],
+      "description": "Mördad på väg till marknaden i Nykarleby."
     },
     {
       "name": "Elias Kauhajärvi",
       "alternateNames": [],
       "roles": [
         "bonde"
-      ]
+      ],
+      "description": "Byns rikaste bonde, dömd till livstids tukthus."
     },
     {
       "name": "Viktor Kauhajärvi",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Elias sjuttonårige son, dömd till tio års tukthus plus ett år."
     },
     {
       "name": "Matts Hansson Slip",
-      "alternateNames": [
-        "Mats Hansson"
-      ],
-      "roles": [
-        "backstugukarl"
-      ]
-    },
-    {
-      "name": "Silfverberg",
       "alternateNames": [],
       "roles": [
-        "länsman"
+        "backstugukarl"
       ]
     },
     {
@@ -54,11 +50,33 @@
       ]
     },
     {
+      "name": "Silfverberg",
+      "alternateNames": [],
+      "roles": [
+        "länsman"
+      ]
+    },
+    {
       "name": "Olson",
       "alternateNames": [],
       "roles": [
         "stadsfiskal"
       ]
+    },
+    {
+      "name": "Björkman",
+      "alternateNames": [],
+      "roles": [
+        "landspolis"
+      ]
+    },
+    {
+      "name": "Birck",
+      "alternateNames": [],
+      "roles": [
+        "stadstjänare"
+      ],
+      "description": "Avlyssnade far och son i häktet."
     },
     {
       "name": "Jakob Kasakbacka",
@@ -80,49 +98,54 @@
       "roles": [
         "vittne"
       ]
-    },
-    {
-      "name": "Birck",
-      "alternateNames": [],
-      "roles": [
-        "stadstjänare"
-      ]
-    },
-    {
-      "name": "Björkman",
-      "alternateNames": [],
-      "roles": [
-        "landspolis"
-      ]
-    },
-    {
-      "name": "Svenolof Karlsson",
-      "alternateNames": [],
-      "roles": [
-        "skribent"
-      ]
-    },
-    {
-      "name": "Terese Bast",
-      "alternateNames": [],
-      "roles": [
-        "illustratör"
-      ]
     }
   ],
   "places": [
     {
-      "name": "Draka",
-      "kind": "farm",
+      "name": "Brandkårshuset",
+      "kind": "building",
       "alternateNames": [
-        "Draka hemman"
-      ]
+        "Nykarleby brandkårshus"
+      ],
+      "description": "Här fanns stadens häkte 1897.",
+      "uses": [
+        {
+          "use": "brandstation"
+        },
+        {
+          "use": "häkte"
+        }
+      ],
+      "geo": {
+        "lat": 63.52168882172475,
+        "lng": 22.532311417528305,
+        "match": "name",
+        "gazetteerName": "brandkårshuset asgård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Kasakbacka",
       "kind": "farm",
       "alternateNames": [
-        "Kasakbacka torp"
+        "Kasackbacka"
+      ],
+      "description": "Torp vid Draka hemmans mark nära mordplatsen.",
+      "geo": {
+        "lat": 63.3897129,
+        "lng": 22.9461467,
+        "match": "name",
+        "gazetteerName": "kasackbacka",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Draka",
+      "kind": "farm",
+      "alternateNames": [
+        "Draka hemman"
       ]
     },
     {
@@ -137,33 +160,6 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Brandkårshuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "häkte"
-        },
-        {
-          "use": "brandstation"
-        }
-      ],
-      "geo": {
-        "lat": 63.52168882172475,
-        "lng": 22.532311417528305,
-        "match": "name",
-        "gazetteerName": "brandkårshuset asgård",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kauhajärvi",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "By i Purmo."
     }
   ],
   "events": [
@@ -173,81 +169,63 @@
         "year": 1896,
         "month": 11,
         "circa": false,
-        "text": "i november 1896"
+        "text": "November 1896"
       },
-      "description": "Karl Kauhajärvi mördades med yxa i november 1896 på väg till marknaden i Nykarleby och hittades på Draka hemmans mark.",
+      "description": "Karl Kauhajärvi från Purmo mördades i november 1896 med yxa nära Kasakbacka torp på väg till marknaden i Nykarleby.",
       "people": [
         "Karl Johansson Kauhajärvi",
         "Elias Kauhajärvi",
         "Viktor Kauhajärvi"
       ],
       "places": [
-        "Draka",
-        "Kasakbacka"
+        "Kasakbacka",
+        "Draka"
       ]
     },
     {
-      "title": "Rättegången fortsätter i Nykarleby",
-      "date": {
-        "year": 1896,
-        "month": 12,
-        "day": 19,
-        "circa": false
-      },
-      "description": "I december 1896 fördes Elias och Viktor Kauhajärvi tillbaka till Nykarleby för fortsatt rättegång, och på vägen från Kovjoki station försökte Elias muta länsmannen Söderström.",
-      "people": [
-        "Elias Kauhajärvi",
-        "Viktor Kauhajärvi",
-        "Elis Oskar Söderström"
-      ],
-      "places": [
-        "Kovjoki station"
-      ]
-    },
-    {
-      "title": "Far och son döms",
+      "title": "Far och son döms för mord",
       "date": {
         "year": 1897,
         "month": 3,
+        "day": 17,
         "circa": false,
-        "text": "efter förhandlingen den 17 mars 1897"
+        "text": "den 17 mars 1897"
       },
-      "description": "Våren 1897 dömde rätten i Nykarleby Elias Kauhajärvi till livstids tukthus och sonen Viktor till elva år för mordet på Karl Kauhajärvi.",
+      "description": "Rätten i Nykarleby dömde den 17 mars 1897 Elias Kauhajärvi till livstids tukthus och sonen Viktor till tio år plus ett för mordet på Karl Kauhajärvi.",
       "people": [
         "Elias Kauhajärvi",
-        "Viktor Kauhajärvi",
-        "Karl Johansson Kauhajärvi"
+        "Viktor Kauhajärvi"
       ],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En skrämd granne ser i månskenet hur Elias med yxan på axeln skyndar efter Karls kärra. I häktet i brandkårshuset viskar fadern sedan åt sin son hur han ska ta på sig skulden, utan att veta att någon lyssnar i mörkret.",
-    "reason": "Mordgåta med spänning, svek och en avslöjande tjuvlyssning.",
+    "pitch": "I månskenet kör Karl mot marknaden, och bakom honom smyger grannen med yxan på axeln. I rätten skyller far och son på varandra och ändrar sig gång på gång. Sedan, i det mörka häktet i Nykarleby, viskar fadern instruktioner till sonen utan att veta att stadstjänaren sitter tyst och lyssnar.",
+    "reason": "Ett riktigt kriminaldrama med järtecken, vändningar i rätten och ett avslöjande i mörkret.",
     "characters": [
       "Elias Kauhajärvi",
       "Viktor Kauhajärvi",
       "Karl Johansson Kauhajärvi",
-      "Matts Hansson Slip",
-      "Birck"
+      "Birck",
+      "Matts Hansson Slip"
     ],
     "places": [
-      "Draka",
-      "Brandkårshuset"
+      "Brandkårshuset",
+      "Kasakbacka"
     ]
   },
   "pageType": "story",
-  "relations": [],
-  "images": [
+  "relations": [
     {
-      "image": 2,
-      "places": [],
-      "year": 1897
+      "person": "Birck",
+      "place": "Brandkårshuset",
+      "relation": "worked"
     }
   ],
+  "images": [],
   "contentHash": "a8505faf419a3effa3906182a078cf0257150bd6345f975b8f7808765d4ca645",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:14:13.725Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

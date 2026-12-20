@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/prastgfors.html",
   "title": "Nykarleby församlings prästgård",
-  "summary": "Utdrag ur Harry Sanfrid Backströms avhandling om hur Nykarleby församlings prästgård Jeansborg blev ifrågasatt på 1980-talet. Museiverket ansåg miljön värdefull, medan kyrkorådet fann huset onödigt, och efter en misslyckad affär 1987 såldes det 1990.",
+  "summary": "Prästgården Jeansborg i Nykarleby kunde ha rivits på 1980-talet, men såldes i stället till en familj 1990. Kyrkorådet tyckte att huset saknade värde, medan Museiverket ville skydda hela gårdsmiljön. En första försäljning 1987 föll eftersom Kyrkostyrelsen inte godkände köpet.",
   "topics": [
     "prästgård",
-    "församlingen",
-    "kulturarv"
+    "kyrka",
+    "kulturarv",
+    "1980-talet"
   ],
   "people": [
     {
@@ -39,36 +40,41 @@
       "name": "Göran Olson",
       "alternateNames": [],
       "roles": [],
-      "description": "Den första köparen av prästgården."
+      "description": "Första köparen, vars köp aldrig fastställdes."
     }
   ],
   "places": [
     {
-      "name": "Prästgården",
+      "name": "Jeansborg",
       "kind": "building",
       "alternateNames": [
-        "Jeansborg",
-        "Nykarleby kyrkoherdeboställe"
+        "Nykarleby prästgård",
+        "Prästgården"
       ],
+      "description": "Kyrkoherdens prästgård med drängstuga och uthus, såld 1990.",
       "uses": [
         {
           "use": "prästgård",
           "endYear": 1990
+        },
+        {
+          "use": "bostad"
         }
       ],
       "geo": {
-        "lat": 63.51948831716835,
-        "lng": 22.5306269771368,
+        "lat": 63.5179146,
+        "lng": 22.5329914,
         "match": "name",
-        "gazetteerName": "prästgården",
-        "gazetteerKind": "farm",
-        "source": "manual"
+        "gazetteerName": "jeansborg",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
       }
     },
     {
       "name": "Församlingshemmet",
       "kind": "building",
       "alternateNames": [],
+      "description": "Hit flyttades kansli och ämbetsrum.",
       "geo": {
         "lat": 63.520578859366424,
         "lng": 22.53289007604204,
@@ -81,40 +87,32 @@
   ],
   "events": [
     {
-      "title": "Kyrkoherden befrias från boendeplikt",
-      "date": {
-        "year": 1985,
-        "circa": false
-      },
-      "description": "År 1985 befriades kyrkoherden i Nykarleby från plikten att bo i prästgården.",
-      "people": [],
-      "places": [
-        "Prästgården"
-      ]
-    },
-    {
-      "title": "Prästgårdens framtid prövas",
+      "title": "Visitationen vill riva prästgården",
       "date": {
         "year": 1986,
         "month": 11,
-        "circa": false
+        "circa": false,
+        "text": "november 1986"
       },
-      "description": "I november 1986 behandlade kyrkorådet renoveringskostnaderna för prästgården Jeansborg, som Museiverket ansåg kulturhistoriskt betydelsefull.",
+      "description": "Vid biskopsvisitationen i november 1986 sades att Nykarleby prästgård borde rivas om Museiverket gav lov.",
       "people": [],
       "places": [
-        "Prästgården"
+        "Jeansborg"
       ]
     },
     {
       "title": "Prästgården säljs",
       "date": {
         "year": 1990,
-        "circa": false
+        "circa": false,
+        "text": "1990"
       },
-      "description": "Nykarleby prästgård såldes 1990 till en familj efter att en tidigare försäljning 1987 hade förfallit.",
-      "people": [],
+      "description": "Prästgården Jeansborg i Nykarleby såldes 1990 till en familj efter en lång process.",
+      "people": [
+        "Krister Johansson"
+      ],
       "places": [
-        "Prästgården"
+        "Jeansborg"
       ]
     }
   ],
@@ -123,26 +121,20 @@
   "relations": [
     {
       "person": "Krister Johansson",
-      "place": "Prästgården",
-      "relation": "owned",
-      "startYear": 1990
-    },
-    {
-      "person": "Göran Olson",
-      "place": "Prästgården",
-      "relation": "lived"
+      "place": "Jeansborg",
+      "relation": "owned"
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Prästgården"
+        "Jeansborg"
       ]
     }
   ],
   "contentHash": "eb48a47712ecb572ed36cab794b539469476066469413b24f0ca31284c663dc8",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:14:13.725Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

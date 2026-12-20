@@ -1,32 +1,59 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/rese1961.htm",
   "title": "Nykarleby i Resehandbok Finland 1961",
-  "summary": "En resehandbok från 1961 presenterar Nykarleby som Finlands minsta stad med 1 200 invånare. Sevärdheter är bland annat Topelius Kuddnäs, stadsmuseet, Brostugan med målningar, träkyrkan och Jutas slagfält med Döbelns minnesmärke.",
+  "summary": "En resehandbok från 1961 presenterar Nykarleby som Finlands minsta stad, med 1 200 invånare och ett känt seminarium. Den tipsar om Kuddnäs, rådhuset, stadsmuseet, Brostugan och Jutas slagfält. Sidan rättar också flera fel i texten, till exempel vilket hus som var trivialskola.",
   "topics": [
-    "reseguide",
-    "stadsbeskrivning",
+    "turism",
+    "resehandbok",
+    "1960-talet",
     "sevärdheter"
   ],
   "people": [
     {
-      "name": "Zachris Topelius",
-      "alternateNames": [],
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
       "roles": [
-        "skald",
-        "sagoboksförfattare"
+        "författare"
       ]
     },
     {
-      "name": "G. C. von Döbeln",
-      "alternateNames": [
-        "von Döbeln"
-      ],
+      "name": "von Döbeln",
+      "alternateNames": [],
       "roles": [
         "general"
       ]
     }
   ],
   "places": [
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [
+        "Lägre elementarskolan"
+      ],
+      "description": "Skolhus från 1729, 1961 rådhus och stadsbibliotek.",
+      "uses": [
+        {
+          "use": "skola"
+        },
+        {
+          "use": "rådhus"
+        },
+        {
+          "use": "bibliotek"
+        }
+      ],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
@@ -46,30 +73,22 @@
       }
     },
     {
-      "name": "Rådhuset",
+      "name": "Normalskolan",
       "kind": "building",
       "alternateNames": [],
-      "description": "Kallas i boken trivialskolans hus; enligt en anmärkning lägre elementarskolan från 1729.",
-      "uses": [
-        {
-          "use": "rådhus"
-        },
-        {
-          "use": "bibliotek"
-        }
-      ],
+      "description": "Stadens nästan enda stenbyggnad.",
       "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
         "match": "name",
-        "gazetteerName": "rådhuset",
+        "gazetteerName": "normen",
         "gazetteerKind": "building",
-        "source": "manual"
+        "source": "nkby-2018"
       }
     },
     {
       "name": "Kuddnäs",
-      "kind": "farm",
+      "kind": "building",
       "alternateNames": [],
       "uses": [
         {
@@ -89,7 +108,8 @@
       "name": "Nykarleby museum",
       "kind": "building",
       "alternateNames": [
-        "Stadsmuseet"
+        "Stadsmuseet",
+        "Herlers museum"
       ],
       "uses": [
         {
@@ -106,11 +126,10 @@
       }
     },
     {
-      "name": "Café Brostugan",
+      "name": "Brostugan",
       "kind": "building",
-      "alternateNames": [
-        "Brostugan"
-      ],
+      "alternateNames": [],
+      "description": "Kaffestuga med originella målningar.",
       "uses": [
         {
           "use": "kafé"
@@ -139,28 +158,34 @@
       }
     },
     {
-      "name": "Jutas slagfält",
-      "kind": "landmark",
-      "alternateNames": [],
+      "name": "Jutas",
+      "kind": "village",
+      "alternateNames": [
+        "Jutas slagfält"
+      ],
       "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
+        "lat": 63.4965492,
+        "lng": 22.523442,
         "match": "name",
-        "gazetteerName": "juthas slagfält",
-        "gazetteerKind": "landmark",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
     {
       "name": "Klockars",
       "kind": "farm",
-      "alternateNames": [],
-      "description": "Gård på vägen mot Jutas slagfält."
+      "alternateNames": [
+        "Klockars gård"
+      ],
+      "description": "Gård på vägen till Jutas."
     },
     {
       "name": "Juthbacka",
-      "kind": "building",
-      "alternateNames": [],
+      "kind": "farm",
+      "alternateNames": [
+        "Juthbacka semesterhem"
+      ],
       "uses": [
         {
           "use": "semesterhem"
@@ -179,7 +204,25 @@
       }
     },
     {
-      "name": "Hotel Döbeln",
+      "name": "Restaurang von Döbeln",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "restaurang"
+        }
+      ],
+      "geo": {
+        "lat": 63.522418769115106,
+        "lng": 22.531700963103503,
+        "match": "name",
+        "gazetteerName": "restaurang von döbeln",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Hotel Eden",
       "kind": "building",
       "alternateNames": [],
       "uses": [
@@ -192,10 +235,16 @@
   "events": [],
   "comicCandidate": null,
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "born"
+    }
+  ],
   "images": [],
   "contentHash": "aa014af21d2df89505441e7b10099c94bbd92bfb004fb0a4c21d7c13dedc0106",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:14:13.725Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

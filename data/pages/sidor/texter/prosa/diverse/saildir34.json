@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/saildir34.html",
   "title": "Sailing Directions for the Baltic 1934",
-  "summary": "Ett utdrag ur en amerikansk seglingsbeskrivning från 1934 med inloppet till Nykarleby. Här beskrivs farleder och djup, lotsstationen och fyren på Soklothällan, ankarplatsen vid Torsön och staden med omkring 1 400 invånare.",
+  "summary": "Den amerikanska flottan beskrev 1934 hur ett fartyg hittar in till Nykarleby. Sjömännen skulle leta efter tornet på Hällgrund och skogen på Torsön och ta lots vid det röda huset med gula pelare. Större fartyg lastade på redden öster om Torsön. Texten är på engelska.",
   "topics": [
     "sjöfart",
-    "lotsar",
+    "navigation",
     "fyrar",
+    "lotsar",
     "skärgård"
   ],
   "people": [],
@@ -15,9 +16,17 @@
       "kind": "island",
       "alternateNames": [
         "Soklothällan",
-        "Hällgrund Islet"
+        "Socklothällan"
       ],
       "description": "Holme med fyr, båk och lotsstation.",
+      "uses": [
+        {
+          "use": "fyr"
+        },
+        {
+          "use": "lotsstation"
+        }
+      ],
       "geo": {
         "lat": 63.641935178752654,
         "lng": 22.417153909643126,
@@ -33,6 +42,7 @@
       "alternateNames": [
         "Torsö"
       ],
+      "description": "Den största ön utanför Nykarleby, med redd på östra sidan.",
       "geo": {
         "lat": 63.6093081,
         "lng": 22.3860427,
@@ -43,10 +53,18 @@
       }
     },
     {
+      "name": "Torsö redd",
+      "kind": "waterbody",
+      "alternateNames": [
+        "Torsö Road"
+      ],
+      "description": "Lastplats för stora fartyg öster om Torsön."
+    },
+    {
       "name": "Långören",
       "kind": "island",
       "alternateNames": [
-        "Långörn"
+        "Långörn Island"
       ],
       "geo": {
         "lat": 63.5372586,
@@ -61,27 +79,63 @@
       "name": "Stubben",
       "kind": "island",
       "alternateNames": [
-        "Stubben Islet"
+        "Stubben Islet",
+        "Stubben Tower"
       ],
-      "description": "Holme med båk och lotsstation."
-    },
-    {
-      "name": "Torsö redd",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Torsö Road"
-      ],
+      "description": "Holme med rött sexkantigt torn och lotsstation.",
       "uses": [
         {
-          "use": "lastageplats",
-          "startYear": 1934
+          "use": "lotsstation"
+        }
+      ]
+    },
+    {
+      "name": "Helsingkallan",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Två grund långt ute till havs, utmärkta med prickar."
+    },
+    {
+      "name": "Kantlax",
+      "kind": "village",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "lastplats"
+        }
+      ]
+    },
+    {
+      "name": "Monäs",
+      "kind": "village",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "lastplats"
         }
       ]
     },
     {
       "name": "Mässkär",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "lotsstation"
+        }
+      ]
+    },
+    {
+      "name": "Västra Storgrund",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Grund väster om Hällgrund."
+    },
+    {
+      "name": "Västra Lillgrund",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Grund sydväst om Västra Storgrund."
     }
   ],
   "events": [],
@@ -91,6 +145,6 @@
   "images": [],
   "contentHash": "c3ad0ceb69b7af8d095603846b76b9a07d24f396b3150061bc40382e3ea0ff08",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:19:31.911Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

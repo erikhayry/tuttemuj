@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/offerstenar.html",
   "title": "Offerstenar i Nykarleby",
-  "summary": "Heimer Dahlskog berättar om Nykarlebys offerstenar, bland dem Gapastein mellan Jutas och Bonäs och Fatigubbin i Ytterjeppo. Vallbarn skulle kasta en sten eller kotte på Fatigubbin för att blidka skogsrået. Dahlskog kopplar stenarna till forntida kult.",
+  "summary": "Barn som vallade kor i Ytterjeppo kastade en sten eller kotte på ”Fatigubbin” för att blidka skogsrået. Heimer Dahlskog berättar om stenar vid vägarna i Nykarleby där man förr offrade, som Gapastein, Gapamummo och Meitanstein. Seden levde ännu på 1930-talet, och kvistarna låg kvar på stenens hylla när texten skrevs.",
   "topics": [
     "offerstenar",
     "folktro",
     "fornlämningar",
-    "sägner"
+    "sägner",
+    "skogsrå"
   ],
   "people": [
     {
@@ -20,7 +21,21 @@
       "name": "Viktor Broman",
       "alternateNames": [],
       "roles": [],
-      "description": "Ytterjeppobo som 1985 berättade om seden vid Fatigubbin."
+      "description": "Berättade 1985 om Fatigubbin i Ytterjeppo."
+    },
+    {
+      "name": "Matti Sarmela",
+      "alternateNames": [],
+      "roles": [
+        "professor i kulturantropologi"
+      ]
+    },
+    {
+      "name": "Jakob Tegengren",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
     }
   ],
   "places": [
@@ -28,71 +43,44 @@
       "name": "Gapastein",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Offersten vid gamla landsvägen mellan Jutas och Bonäs gårdsgrupper."
+      "description": "Offersten vid gamla landsvägen mellan gårdsgrupperna Jutas och Bonäs."
     },
     {
       "name": "Gapamummo",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Offersten vid Haralds ägoväg, förstörd vid en vägförbättring i slutet av 1960-talet."
+      "description": "Offersten vid Haralds ägoväg till Haraldskyton, förstörd vid vägarbete i slutet av 1960-talet."
     },
     {
       "name": "Fatigubbin",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Offersten i Lamsbacken i Ytterjeppo, väster om riksvägen."
+      "description": "Offersten med hylla i Lamsbacken i Ytterjeppo, väster om riksvägen."
     },
     {
       "name": "Meitanstein",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Offersten bredvid vägen ner till Andrasjön."
+      "description": "Offersten som funnits vid vägen ner till Andra sjön."
     },
     {
       "name": "Lamsbacken",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [
         "Lamsbackan"
-      ]
-    },
-    {
-      "name": "Jutas",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4965492,
-        "lng": 22.523442,
-        "match": "name",
-        "gazetteerName": "juthas",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Bonäs",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.42140101603979,
-        "lng": 22.262697788821946,
-        "match": "name",
-        "gazetteerName": "bonäs",
-        "gazetteerKind": "farm",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Andrasjön",
-      "kind": "district",
-      "alternateNames": [
-        "Andra Sjön"
       ],
+      "description": "Backe i Ytterjeppo."
+    },
+    {
+      "name": "Ytterjeppo",
+      "kind": "village",
+      "alternateNames": [],
       "geo": {
-        "lat": 63.5202693,
-        "lng": 22.4689706,
+        "lat": 63.44318990000001,
+        "lng": 22.5643332,
         "match": "name",
-        "gazetteerName": "andra sjön",
-        "gazetteerKind": "district",
+        "gazetteerName": "ytterjeppo",
+        "gazetteerKind": "village",
         "source": "nkby-2018"
       }
     },
@@ -110,28 +98,68 @@
       }
     },
     {
-      "name": "Ytterjeppo",
+      "name": "Kyrkoby",
       "kind": "village",
       "alternateNames": [],
       "geo": {
-        "lat": 63.44318990000001,
-        "lng": 22.5643332,
+        "lat": 63.52242678353371,
+        "lng": 22.529290896854878,
         "match": "name",
-        "gazetteerName": "ytterjeppo",
+        "gazetteerName": "kyrkoby",
         "gazetteerKind": "village",
-        "source": "nkby-2018"
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Haraldskyton",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Jutas",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bonäs",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.42140101603979,
+        "lng": 22.262697788821946,
+        "match": "name",
+        "gazetteerName": "bonäs",
+        "gazetteerKind": "farm",
+        "source": "manual"
       }
     },
     {
       "name": "Råbacka",
-      "kind": "landmark",
+      "kind": "other",
+      "alternateNames": [
+        "Råbacken"
+      ],
+      "description": "Plats med en stor utgrävd rösgrav klädd med röda sandstensplattor."
+    },
+    {
+      "name": "Roparsand",
+      "kind": "other",
       "alternateNames": [],
-      "description": "Plats för en utgrävd rösgrav klädd med röda sandstensplattor."
+      "description": "Plats i Vexala som sägs ha samband med Gapastein."
     },
     {
       "name": "Kovjoki",
       "kind": "village",
       "alternateNames": [],
+      "description": "Byn har ett tiotal skålgropar.",
       "geo": {
         "lat": 63.54094130000001,
         "lng": 22.696428,
@@ -140,19 +168,35 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Mickelsbacka",
+      "kind": "other",
+      "alternateNames": [
+        "Köurus"
+      ],
+      "description": "Plats i Pensala med gravrösen byggda mot en stor sten.",
+      "geo": {
+        "lat": 63.5069048,
+        "lng": 22.5419179,
+        "match": "name",
+        "gazetteerName": "mickelsbacka",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Vallbarnen i Ytterjeppo smyger förbi Fatigubbin och kastar en kotte på stenens hylla för att skogsrået ska låta dem och korna gå i fred.",
-    "reason": "Sägnen ger en stämningsfull scen med barn, skog och ett osynligt väsen.",
+    "potential": "high",
+    "pitch": "Små vallbarn måste förbi den ruskiga stenen ”Fatigubbin” för att hämta korna i skogen. De lägger en kotte på hans hylla så att skogsrået ska låta dem gå i fred, och skyndar vidare utan att se sig om.",
+    "reason": "Barns rädsla, en enkel ritual och en sten som går att besöka än i dag.",
     "characters": [
       "Viktor Broman"
     ],
     "places": [
       "Fatigubbin",
-      "Ytterjeppo"
+      "Lamsbacken"
     ]
   },
   "pageType": "article",
@@ -167,6 +211,6 @@
   ],
   "contentHash": "3acbd4e11b15214257a613bc7bcb8056cddacdccad172a4eea98eb6c297b6418",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

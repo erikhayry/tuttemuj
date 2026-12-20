@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/paretur.html",
   "title": "På retur",
-  "summary": "Signaturen Ambrosius skriver 1916 i Kaskö Tidning med vemod och ironi om att Nykarlebys järnväg, ”bässin”, ska säljas. Han minns seminaristerna som sprang ikapp med tåget, skalderna i staden och driftige Nessler. Bakom signaturen tros J. A. Brommels stå.",
+  "summary": "När Nykarlebys lilla tåg, ”bässin”, såldes 1916 skrev signaturen Ambrosius ett skämtsamt avsked i Kaskö Tidning. Seminaristerna sprang ikapp med tåget, och ibland fick passagerarna kliva av och skjuta på. Skribenten retas med en stad som hellre ville ha poesi och nejonögon i forsen än fabriker.",
   "topics": [
     "järnväg",
-    "Nykarlebybanan",
-    "kåseri",
-    "seminarium"
+    "humor",
+    "tidningsklipp",
+    "stadsliv",
+    "nejonögon"
   ],
   "people": [
     {
@@ -22,58 +23,52 @@
         "journalist",
         "riksdagsman"
       ],
-      "description": "Tros vara skribenten bakom signaturen Ambrosius."
+      "description": "Troligen mannen bakom signaturen Ambrosius, gick ut Nykarleby seminarium 1914."
     },
     {
-      "name": "Zachris Topelius",
+      "name": "J. W. Nessler",
       "alternateNames": [
-        "Topelius"
+        "Gamla Nessler"
       ],
-      "roles": []
+      "roles": [
+        "företagare"
+      ],
+      "description": "Gav staden tidning, tryckeri, filhuggeri och elverk."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ]
     },
     {
       "name": "Z. Schalin",
       "alternateNames": [],
       "roles": [
-        "teologie kandidat"
-      ],
-      "description": "Topelius systerson och i unga år poet."
-    },
-    {
-      "name": "Gånge Rolf",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Mikael Lybeck",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Ernst V. Knape",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Nessler",
-      "alternateNames": [],
-      "roles": [],
-      "description": "Företagare som gav staden tidning, tryckeri, filhuggeri och elverk."
-    },
-    {
-      "name": "Seppo Kuusinen",
-      "alternateNames": [],
-      "roles": [
-        "journalist"
+        "teologie kandidat",
+        "poet"
       ]
+    },
+    {
+      "name": "Aleko Lilius",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Nykarleby järnväg",
-      "kind": "other",
+      "kind": "landmark",
       "alternateNames": [
-        "Nykarleby bässin"
+        "Bässin"
+      ],
+      "description": "Smalspårig järnväg som såldes 1916.",
+      "uses": [
+        {
+          "use": "järnväg",
+          "endYear": 1916
+        }
       ],
       "geo": {
         "lat": 63.52536667468017,
@@ -101,6 +96,12 @@
       "name": "Brunnsholmarna",
       "kind": "island",
       "alternateNames": [],
+      "description": "Holmar med ett litet utvärdshus.",
+      "uses": [
+        {
+          "use": "värdshus"
+        }
+      ],
       "geo": {
         "lat": 63.5181215,
         "lng": 22.5215525,
@@ -129,9 +130,10 @@
       "title": "Nykarleby järnväg säljs",
       "date": {
         "year": 1916,
-        "circa": false
+        "circa": false,
+        "text": "Kaskö Tidning, 23 augusti 1916"
       },
-      "description": "År 1916 skulle Nykarleby järnväg säljas, vilket en skribent i Kaskö Tidning beklagade.",
+      "description": "Nykarlebys smalspåriga järnväg, i folkmun ”bässin”, såldes 1916.",
       "people": [],
       "places": [
         "Nykarleby järnväg"
@@ -139,10 +141,12 @@
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Det lilla tåget till Nykarleby pustar fram med seminarister på släp; ibland får de stiga av och hjälpa till, ibland springer de ikapp och vinner.",
-    "reason": "Det långsamma tåget och de lekfulla seminaristerna ger en humoristisk scen.",
-    "characters": [],
+    "potential": "high",
+    "pitch": "Det lilla tåget pustar mot Nykarleby med för många vagnar och en hel kör seminarister. När orken tar slut hoppar alla av och skjuter på, och några springer i förväg och vinner. En dag tystnar visslan för gott och hela staden står och lyssnar.",
+    "reason": "Fysisk komik med ett vemodigt slut kring ett tåg som nästan är en person.",
+    "characters": [
+      "Johan Albert Brommels"
+    ],
     "places": [
       "Nykarleby järnväg"
     ]
@@ -150,7 +154,7 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "born"
     }
@@ -158,6 +162,6 @@
   "images": [],
   "contentHash": "250c2579c34c003eb6a5cf3b90de07af46da0a876803764b8abd74521fc382f3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:14:13.725Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

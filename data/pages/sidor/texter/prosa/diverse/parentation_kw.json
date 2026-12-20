@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/parentation_kw.html",
   "title": "Parentation över ett fiskevatten",
-  "summary": "Karl Wenelius sörjer i en artikel från 1976 hur skärgårdsvattnet utanför Nykarleby försämrats. På väg hem utan fångst minns han klart vatten, rika fiskafängen vid Saltgrundet och parande örnar, och pekar på utdikning, minkfarmer och gifter.",
+  "summary": "Sportfiskaren Karl Wenelius sörjde 1976 det klara vattnet i Nykarlebys skärgård, där storabborren, harren och örnarna hade försvunnit. Han jämför sin lyxiga fiskeutrustning med det bruna, igenvuxna vattnet och minns hur fisken förr stod tät vid Saltgrundet. Ett brev på sidan berättar också om K. J. Joupers verkstad i Nystaden.",
   "topics": [
-    "skärgården",
     "fiske",
     "miljöförstöring",
-    "natur"
+    "skärgård",
+    "minnen",
+    "verkstad"
   ],
   "people": [
     {
@@ -15,8 +16,8 @@
         "Kalle"
       ],
       "roles": [
-        "författare",
-        "sportfiskare"
+        "sportfiskare",
+        "författare"
       ]
     },
     {
@@ -24,8 +25,14 @@
       "alternateNames": [],
       "deathYear": 1954,
       "roles": [
-        "företagare"
-      ]
+        "verkstadsägare"
+      ],
+      "description": "Tillverkade bland annat snökedjor för bilar, far till John Jouper."
+    },
+    {
+      "name": "John Jouper",
+      "alternateNames": [],
+      "roles": []
     },
     {
       "name": "Gunnar Brusewitz",
@@ -38,8 +45,21 @@
   "places": [
     {
       "name": "Saltgrundet",
-      "kind": "waterbody",
-      "alternateNames": []
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Fiskeplats där gäddan och abborren förr var säkra."
+    },
+    {
+      "name": "Mixtra",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "K. J. Joupers verkstad i Nystaden, i drift till 1954.",
+      "uses": [
+        {
+          "use": "verkstad",
+          "endYear": 1954
+        }
+      ]
     },
     {
       "name": "Nystaden",
@@ -53,50 +73,17 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Mixtra",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "K. J. Joupers verkstad i Nystaden, där man bland annat tillverkade snökättingar.",
-      "uses": [
-        {
-          "use": "verkstad",
-          "endYear": 1954
-        }
-      ]
-    },
-    {
-      "name": "Joupers fjäderfabrik",
-      "kind": "building",
-      "alternateNames": [
-        "Jouper-fabriken",
-        "fjäderfabriken"
-      ],
-      "uses": [
-        {
-          "use": "fabrik"
-        }
-      ],
-      "geo": {
-        "lat": 63.51762782406637,
-        "lng": 22.522706368305755,
-        "match": "name",
-        "gazetteerName": "jouperfabriken",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Rik abborrfångst från stranden",
+      "title": "Tjugoåtta abborrar i vassviken",
       "date": {
         "year": 1963,
         "circa": false,
-        "text": "en solig middag sommaren 1963"
+        "text": "sommaren 1963"
       },
-      "description": "Sommaren 1963 drog Karl Wenelius upp tjugoåtta abborrar från vassviken vid sitt hem i skärgården.",
+      "description": "Karl Wenelius drog sommaren 1963 upp tjugoåtta abborrar i vassviken hemma, något som några år senare var omöjligt.",
       "people": [
         "Karl Wenelius"
       ],
@@ -105,8 +92,8 @@
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "En fiskare åker hem tomhänt över igenvuxna fjärdar och ser för sitt inre ungdomens klara vatten, där fisken alltid fanns där den skulle och ynglen kilade kring fötterna.",
-    "reason": "Kontrasten mellan då och nu ger starka bilder, även om handlingen är stillsam.",
+    "pitch": "En fiskare med rymdålderns bästa spö kör hem genom brunt vatten utan en enda fisk. I minnet sitter han i en gammal träbåt över kristallklar botten, med full korg.",
+    "reason": "Då och nu sida vid sida säger allt om vad som gått förlorat.",
     "characters": [
       "Karl Wenelius"
     ],
@@ -126,6 +113,6 @@
   "images": [],
   "contentHash": "43d74b130b02d7956f35156ee5aba155d644b9fa74d5daad6e5389bcb79c7f08",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

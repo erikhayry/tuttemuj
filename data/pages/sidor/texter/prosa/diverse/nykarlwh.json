@@ -1,13 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nykarlwh.htm",
   "title": "Nykarleby av William Hägg",
-  "summary": "William Hägg tecknar 1965 Nykarlebys historia från grundandet och tjärhandeln till kriget, branden och de många hamnflyttningarna. Han beskriver också museet, skalderna, skolorna, kraftverket och de nya industrierna.",
+  "summary": "Hamnen i Nykarleby har tvingats flytta fyra gånger när landet höjt sig, från Skeppsgården till Åminne, Djupsten, Alörn och Andra sjön. William Hägg berättar 1965 om tjärhandeln, kriget 1808 och branden 1858, då man övervägde att flytta hela staden till Oravais. Han beskriver också 1960-talets nya vattentorn, kraftverk och plastfabriker.",
   "topics": [
-    "historia",
+    "stadshistoria",
     "hamn",
-    "tjärhandel",
-    "skalder",
-    "industri"
+    "sjöfart",
+    "industri",
+    "stadsbranden 1858",
+    "1960-talet"
   ],
   "people": [
     {
@@ -20,13 +21,13 @@
     {
       "name": "Gustav II Adolf",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "kung"
+      ]
     },
     {
-      "name": "Klas Totts",
-      "alternateNames": [
-        "Klas Tott"
-      ],
+      "name": "Klas Tott",
+      "alternateNames": [],
       "roles": [
         "greve"
       ]
@@ -36,39 +37,41 @@
       "alternateNames": [],
       "roles": [
         "furste"
-      ]
+      ],
+      "description": "Fick tio tusen daler silvermynt mot löfte att skona staden."
     },
     {
       "name": "Georg Karl von Döbeln",
-      "alternateNames": [
-        "von Döbeln"
-      ],
+      "alternateNames": [],
       "roles": [
         "överste"
-      ]
+      ],
+      "description": "Höll på att drunkna i älven 1808."
     },
     {
       "name": "Wolff",
       "alternateNames": [],
       "roles": [
         "konsul",
-        "köpman",
         "skeppsredare"
-      ]
+      ],
+      "description": "Lovade flytta sin rörelse till Nykarleby om staden flyttades till Oravais."
     },
     {
       "name": "Edelfelt",
       "alternateNames": [],
       "roles": [
         "arkitekt"
-      ]
+      ],
+      "description": "Gjorde stadsplanen efter branden, far till Albert Edelfelt."
     },
     {
       "name": "Aleko Lilius",
       "alternateNames": [],
       "roles": [
         "affärsman"
-      ]
+      ],
+      "description": "Köpte järnvägen och sålde den till ryska staten."
     },
     {
       "name": "Josef Herler",
@@ -76,24 +79,11 @@
       "roles": [
         "skådespelare",
         "bokhandlare"
-      ]
+      ],
+      "description": "Skapade Nykarleby museum."
     },
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "Paul Verner Lybeck",
-      "alternateNames": [],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "Mikael Lybeck",
       "alternateNames": [],
       "roles": [
         "skald"
@@ -107,21 +97,6 @@
       ]
     },
     {
-      "name": "Ernst V. Knape",
-      "alternateNames": [],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "V. K. E. Wichmann",
-      "alternateNames": [],
-      "roles": [
-        "skald",
-        "seminariedirektor"
-      ]
-    },
-    {
       "name": "Wiktor Malmberg",
       "alternateNames": [],
       "roles": [
@@ -129,17 +104,54 @@
       ]
     },
     {
-      "name": "Stig Haglund",
+      "name": "V. K. E. Wichmann",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "seminariedirektor",
+        "skald"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Skeppsgården",
-      "kind": "other",
+      "name": "Stora bron",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Den gamla hamnplatsen bortom Nålörn nedanför norra tullporten.",
+      "description": "Bron mellan östra och västra stadsdelen, bränd av ryssarna 1808.",
+      "geo": {
+        "lat": 63.522451,
+        "lng": 22.524766,
+        "match": "name",
+        "gazetteerName": "stora bron",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sundströmska gården",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Gård nära östra brofästet där von Döbeln enligt en omtvistad uppgift vårdades 1808."
+    },
+    {
+      "name": "Jutas",
+      "kind": "village",
+      "alternateNames": [],
+      "description": "Slagfält med monument fem kilometer söder om staden.",
+      "geo": {
+        "lat": 63.4965492,
+        "lng": 22.523442,
+        "match": "name",
+        "gazetteerName": "juthas",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Skeppsgården",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Hamnplats nedanför norra tullporten i över hundra år.",
       "uses": [
         {
           "use": "hamn"
@@ -150,7 +162,7 @@
       "name": "Åminne",
       "kind": "other",
       "alternateNames": [],
-      "description": "Hamn med beckbruk och skeppsvarv.",
+      "description": "Hit flyttade hamnen första gången.",
       "uses": [
         {
           "use": "hamn"
@@ -175,7 +187,7 @@
       "name": "Djupsten",
       "kind": "other",
       "alternateNames": [],
-      "description": "Uthamn och skeppsvarv efter stora ofreden.",
+      "description": "Hamn och skeppsvarv efter stora ofreden.",
       "uses": [
         {
           "use": "hamn"
@@ -194,30 +206,36 @@
       }
     },
     {
-      "name": "Alörn",
+      "name": "Alören",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Plats för skeppsbyggerier och hamnanläggningar.",
+      "alternateNames": [
+        "Alörn"
+      ],
+      "description": "Plats för skeppsbygge och hamn från 1859.",
       "uses": [
+        {
+          "use": "hamn",
+          "startYear": 1859
+        },
         {
           "use": "skeppsvarv",
           "startYear": 1859
         }
       ],
       "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
+        "lat": 63.58255571909249,
+        "lng": 22.428276413635153,
         "match": "name",
-        "gazetteerName": "alörn",
+        "gazetteerName": "alören",
         "gazetteerKind": "island",
         "source": "manual"
       }
     },
     {
       "name": "Andra sjön",
-      "kind": "other",
+      "kind": "waterbody",
       "alternateNames": [],
-      "description": "Sista hamnen med en lång ångbåtsbrygga.",
+      "description": "Stadens sista hamn med ångbåtsbrygga.",
       "uses": [
         {
           "use": "hamn"
@@ -233,29 +251,12 @@
       }
     },
     {
-      "name": "Sundströmska gården",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Gård nära östra brofästet där Döbeln enligt texten vårdades."
-    },
-    {
-      "name": "Döbelnmonumentet",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Enkelt monument vid Jutas.",
-      "geo": {
-        "lat": 63.4877989,
-        "lng": 22.5227033,
-        "match": "name",
-        "gazetteerName": "döbelnmonumentet vid juthas",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Herlers museum"
+      ],
+      "description": "Museum med dockor i tidstrogna dräkter, skapat av Josef Herler.",
       "uses": [
         {
           "use": "museum"
@@ -274,7 +275,7 @@
       "name": "Topeliusparken",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Här står minnesstenar över Topelius och Eklund.",
+      "description": "Park med minnesstenar över Topelius och R. R. Eklund.",
       "geo": {
         "lat": 63.5251781,
         "lng": 22.5308346,
@@ -288,6 +289,7 @@
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius barndomshem norr om parken.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -303,6 +305,7 @@
       "alternateNames": [
         "Sancta Birgitta"
       ],
+      "description": "Kyrka byggd 1708.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -315,7 +318,9 @@
     {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Folkskoleseminariet"
+      ],
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
@@ -329,6 +334,7 @@
       "name": "Kristliga folkhögskolan",
       "kind": "building",
       "alternateNames": [],
+      "description": "Folkhögskola intill seminariet.",
       "geo": {
         "lat": 63.5275083,
         "lng": 22.5269437,
@@ -339,8 +345,22 @@
       }
     },
     {
+      "name": "Vattentornet",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Vattentorn på Källbacken.",
+      "geo": {
+        "lat": 63.524336,
+        "lng": 22.5377093,
+        "match": "name",
+        "gazetteerName": "vattentornet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Källbacken",
-      "kind": "district",
+      "kind": "other",
       "alternateNames": [],
       "geo": {
         "lat": 63.52508289999999,
@@ -352,35 +372,32 @@
       }
     },
     {
-      "name": "Vattentornet",
-      "kind": "landmark",
-      "alternateNames": [],
-      "description": "Står på Källbacken.",
-      "geo": {
-        "lat": 63.524336,
-        "lng": 22.5377093,
-        "match": "name",
-        "gazetteerName": "vattentornet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Vattenkraftverket",
+      "name": "Kraftverket",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby kraftverk"
+      ],
+      "description": "Vattenkraftverk anlagt 1926, utbyggt 1957.",
       "uses": [
         {
           "use": "kraftverk",
           "startYear": 1926
         }
-      ]
+      ],
+      "geo": {
+        "lat": 63.5253938,
+        "lng": 22.528767,
+        "match": "name",
+        "gazetteerName": "kraftverket",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     },
     {
       "name": "Fåfängan",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Park vid älven med Malmbergs Florastaty.",
+      "description": "Park vid älven med Wiktor Malmbergs Florastaty.",
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -391,52 +408,10 @@
       }
     },
     {
-      "name": "Stora bron",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.522451,
-        "lng": 22.524766,
-        "match": "name",
-        "gazetteerName": "stora bron",
-        "gazetteerKind": "landmark",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Vattenreningsverket",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "vattenverk",
-          "startYear": 1959
-        }
-      ]
-    },
-    {
-      "name": "Oy Jouper Ab",
-      "kind": "building",
-      "alternateNames": [],
-      "description": "Fabrik söder om staden som tillverkar kippar och resårer.",
-      "uses": [
-        {
-          "use": "fabrik"
-        }
-      ],
-      "geo": {
-        "lat": 63.51762782406637,
-        "lng": 22.522706368305755,
-        "match": "name",
-        "gazetteerName": "jouperfabriken",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Kovjokivägen",
       "kind": "street",
       "alternateNames": [],
+      "description": "Här låg ett industriområde med snickeri, såg och gjuteri.",
       "geo": {
         "lat": 63.52817249999999,
         "lng": 22.6088869,
@@ -445,12 +420,6 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Karvat",
-      "kind": "village",
-      "alternateNames": [],
-      "description": "By i Oravais dit staden föreslogs flytta efter branden."
     }
   ],
   "events": [
@@ -459,72 +428,87 @@
       "date": {
         "year": 1808,
         "month": 6,
-        "circa": false
+        "circa": false,
+        "text": "Midsommardagen 1808"
       },
-      "description": "Midsommardagen 1808 drabbade härarna samman väster om älven, och ryssarna brände bron när de retirerade.",
+      "description": "Ryssarna drog sig undan norrut midsommardagen 1808 och brände träbron, och von Döbeln höll på att drunkna när han försökte ta sig över älven.",
       "people": [
         "Georg Karl von Döbeln"
       ],
-      "places": []
+      "places": [
+        "Stora bron"
+      ]
     },
     {
       "title": "Stadsbranden",
       "date": {
         "year": 1858,
-        "circa": false
+        "circa": false,
+        "text": "år 1858"
       },
-      "description": "En brand 1858 lade på några timmar nästan hela Nykarleby i aska, och flytt till Karvat i Oravais diskuterades.",
-      "people": [
-        "Wolff",
-        "Edelfelt"
-      ],
-      "places": [
-        "Karvat",
-        "Nykarleby kyrka"
-      ]
+      "description": "En häftig brand lade 1858 nästan hela Nykarleby i aska på några timmar.",
+      "people": [],
+      "places": []
     },
     {
-      "title": "Hamnen till Alörn",
+      "title": "Hamnen flyttas till Alören",
       "date": {
         "year": 1859,
-        "circa": false
+        "circa": false,
+        "text": "år 1859"
       },
-      "description": "År 1859 blev Alörn plats för stadens skeppsbygge och hamn.",
+      "description": "Nykarlebys skeppsbygge och hamn flyttade 1859 till Alören.",
       "people": [],
       "places": [
-        "Alörn"
+        "Alören"
       ]
     },
     {
-      "title": "Vattenkraftverket",
+      "title": "Kraftverket anläggs",
       "date": {
         "year": 1926,
-        "circa": false
+        "circa": false,
+        "text": "1926"
       },
-      "description": "Stadens vattenkraftverk anlades 1926 och byggdes ut till dubbel effekt 1957.",
+      "description": "Nykarleby stads vattenkraftverk anlades 1926 och byggdes ut till dubbel effekt 1957.",
       "people": [],
       "places": [
-        "Vattenkraftverket"
+        "Kraftverket"
       ]
     },
     {
-      "title": "Ny järnväg",
+      "title": "Ny järnväg till Nykarleby",
       "date": {
         "year": 1958,
-        "circa": false
+        "circa": false,
+        "text": "År 1958"
       },
-      "description": "År 1958 drogs en normalspårig järnväg från Kovjoki till Nykarleby.",
+      "description": "En normalspårig järnväg drogs 1958 från Kovjoki till Nykarleby.",
       "people": [],
       "places": []
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Staden ligger i aska efter branden 1858, och Vasas rikaste redare lovar flytta hela sin rörelse hit om Nykarleby byggs upp vid en djuphamn i Oravais. Borgarna grälar om framtiden, men de som vill stanna vid älven vinner.",
+    "reason": "En stad som måste välja mellan rikedom och hemplats är en tydlig konflikt.",
+    "characters": [
+      "Wolff",
+      "Edelfelt"
+    ],
+    "places": []
+  },
   "pageType": "article",
   "relations": [
     {
       "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "lived"
+    },
+    {
+      "person": "Josef Herler",
+      "place": "Nykarleby museum",
+      "relation": "ran"
     }
   ],
   "images": [
@@ -544,6 +528,6 @@
   ],
   "contentHash": "d0cf126851b0c4f76c40d9587f207fc01660bb34e5bd99630905959d9d588255",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

@@ -1,39 +1,65 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/sjotjocka_kw.html",
   "title": "Sjötjocka",
-  "summary": "Karl Wenelius berättar om en dimmig sensommarmorgon vid den gamla ångbåtsbryggan i en österbottnisk kuststad. Medan han väntar på kamraten Rudolf kokar vattnet av yngel och storabborre, och han drar upp en oförglömlig fångst från bryggändan.",
+  "summary": "En tidig morgon stod dimman så tät vid den gamla ångbåtsbryggan att fisketuren fick vänta. Karl Wenelius gick ut till det förfallna simhuset och fann vattnet kokande av storabborrar, som gick att lyfta rakt upp på bryggan. Kamraten Rudolf vägrade tro det. Berättelsen trycktes 1969.",
   "topics": [
     "fiske",
-    "abborre",
     "skärgård",
-    "dimma"
+    "dimma",
+    "minnen"
   ],
   "people": [
     {
       "name": "Karl Wenelius",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "författare",
+        "fiskare"
       ]
     },
     {
       "name": "Rudolf",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Fiskekamrat."
+    },
+    {
+      "name": "Sigurd Wenelius",
+      "alternateNames": [
+        "Wrakström"
+      ],
+      "roles": [
+        "konstnär"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Gamla ångbåtsbryggan",
+      "name": "Ångbåtsbryggan",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Tidigare lastageplats med ballastsand, senare tilläggsplats för sommarstugebor och vågbrytare för småbåtshamnen.",
+      "alternateNames": [
+        "Gamla ångbåtsbryggan"
+      ],
+      "description": "Brygga av jord, sten och timmer där stranden är täckt av främmande ballastsand.",
       "uses": [
         {
-          "use": "lastageplats"
+          "use": "hamn"
         },
         {
-          "use": "brygga"
+          "use": "småbåtshamn"
+        }
+      ]
+    },
+    {
+      "name": "Simhuset vid ångbåtsbryggan",
+      "kind": "building",
+      "alternateNames": [
+        "Simhuset"
+      ],
+      "description": "Stort, fallfärdigt simhus längst ut på bryggan.",
+      "uses": [
+        {
+          "use": "simhus"
         }
       ]
     }
@@ -41,14 +67,15 @@
   "events": [],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "I tjock sjödimma står en fiskare ensam på den gamla ångbåtsbryggan när vattnet plötsligt kokar av storabborre. Han drar upp fisk efter fisk, och kamraten vägrar tro sina ögon när han äntligen dyker upp.",
-    "reason": "Stämningsfull dimma, en rasande fiskescen och en rolig slutpoäng.",
+    "pitch": "Två kamrater fastnar i tät dimma innan fisketuren ens har börjat. Medan Rudolf skriker sig fram i jollen hör den andre ett konstigt fräsande under bryggan. Där kokar vattnet av abborre, och en stund av vansinnigt fiske tar vid som ingen kommer att tro på.",
+    "reason": "Dimman, ljuden och den tvärt avbrutna feberdrömmen ger starka bilder och en rolig slutpoäng.",
     "characters": [
       "Karl Wenelius",
       "Rudolf"
     ],
     "places": [
-      "Gamla ångbåtsbryggan"
+      "Ångbåtsbryggan",
+      "Simhuset vid ångbåtsbryggan"
     ]
   },
   "pageType": "story",
@@ -56,6 +83,6 @@
   "images": [],
   "contentHash": "18a35f01feae182bcd45f2c25697fd67fd917c85c3ce492ce0d7e3714874e0bf",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

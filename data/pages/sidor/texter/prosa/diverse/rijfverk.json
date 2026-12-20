@@ -1,18 +1,29 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/rijfverk.htm",
   "title": "Några verk av kyrkbyggarsläkten Rijf",
-  "summary": "En förteckning över kyrkor, klockstaplar och andra byggen av släkten Rijf i Finland och Sverige, ur en utställning 1977. I Nykarleby kyrka satte de in nya fönster och dörrar 1803–1804.",
+  "summary": "Kyrkbyggarna Rijf satte in nya fönster och dörrar i Nykarleby kyrka 1803–1804. Det är ett av över trettio arbeten i en lista från en utställning 1977, där kyrkor, klockstaplar, ett residens och en fyr räknas upp, från Luleå i norr till Stockholm i söder.",
   "topics": [
-    "släkten Rijf",
     "kyrkbyggare",
-    "byggnadsverk"
+    "kyrkor",
+    "lista"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Rijf",
+      "alternateNames": [
+        "Släkten Rijf"
+      ],
+      "roles": [
+        "kyrkbyggare"
+      ]
+    }
+  ],
   "places": [
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Fick nya fönster och dörrar 1803–1804.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -26,6 +37,24 @@
       "name": "Munsala kyrka",
       "kind": "building",
       "alternateNames": []
+    },
+    {
+      "name": "Stubbens fyr",
+      "kind": "landmark",
+      "alternateNames": [
+        "Stubben"
+      ],
+      "uses": [
+        {
+          "use": "fyr"
+        }
+      ]
+    },
+    {
+      "name": "Oravais kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggd 1795–1797."
     }
   ],
   "events": [
@@ -34,21 +63,58 @@
       "date": {
         "year": 1803,
         "endYear": 1804,
-        "circa": false
+        "circa": false,
+        "text": "1803–04"
       },
-      "description": "Släkten Rijf satte 1803–1804 in nya fönster och dörrar i Nykarleby kyrka.",
-      "people": [],
+      "description": "Kyrkbyggarna Rijf satte 1803–1804 in nya fönster och dörrar i Nykarleby kyrka.",
+      "people": [
+        "Rijf"
+      ],
       "places": [
         "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Oravais kyrka byggs",
+      "date": {
+        "year": 1795,
+        "endYear": 1797,
+        "circa": false,
+        "text": "1795–97"
+      },
+      "description": "Kyrkbyggarna Rijf byggde Oravais kyrka 1795–1797.",
+      "people": [
+        "Rijf"
+      ],
+      "places": [
+        "Oravais kyrka"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "list",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Rijf",
+      "place": "Oravais kyrka",
+      "relation": "built",
+      "startYear": 1795,
+      "endYear": 1797
+    },
+    {
+      "person": "Rijf",
+      "place": "Munsala kyrka",
+      "relation": "built"
+    },
+    {
+      "person": "Rijf",
+      "place": "Stubbens fyr",
+      "relation": "built"
+    }
+  ],
   "images": [],
   "contentHash": "a60808c4e650abe21640e2a6785dff9a8aebbfe1c2bcfb883ab1948dc8d32a06",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:17:55.913Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

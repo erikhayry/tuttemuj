@@ -1,43 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/osterbotten75.html",
   "title": "Nykarleby i Österbotten 1975",
-  "summary": "Bildsidor från 1975 om skalde- och skolstaden Nykarleby med vattentornet, kyrkan, torget, museet, Apotekshuset och Topelius barndomshem Kuddnäs. Bildtexterna nämner att seminariet, grundat 1873, upphörde 1972.",
+  "summary": "Bilder av Nykarleby från en bok 1975 visar bland annat skridskobana på torget och seminariets allra sista lärarklass. Här syns också vattentornet, Herlers museum, Apotekshuset med sin frontespis i hörnet och gymnaster som tågar över älvbron på 1950-talet. På Kuddnäs står Julia Wilkman, som länge vårdade museet.",
   "topics": [
-    "stadsbild",
     "fotografier",
-    "seminarium",
-    "museum"
+    "stadsbeskrivning",
+    "1970-talet",
+    "museum",
+    "seminariet"
   ],
   "people": [
-    {
-      "name": "Zacharias Topelius",
-      "alternateNames": [
-        "Zachris Topelius"
-      ],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "Lybeck",
-      "alternateNames": [],
-      "roles": [
-        "skald"
-      ]
-    },
-    {
-      "name": "R. R. Eklund",
-      "alternateNames": [],
-      "roles": [
-        "skald"
-      ]
-    },
     {
       "name": "Kurt Lobbas",
       "alternateNames": [],
       "roles": [
         "rektor"
-      ]
+      ],
+      "description": "Ledde seminariets sista lärarklass."
     },
     {
       "name": "Josef Herler",
@@ -45,16 +24,53 @@
       "roles": [
         "bokhandlare"
       ],
-      "description": "Grundade Nykarlebys museum."
+      "description": "Grundade Nykarleby museum."
+    },
+    {
+      "name": "Zacharias Topelius",
+      "alternateNames": [],
+      "roles": [
+        "skald"
+      ]
     },
     {
       "name": "Julia Wilkman",
       "alternateNames": [],
-      "roles": [],
-      "description": "Vårdade länge Kuddnäs."
+      "roles": [
+        "museivårdarinna"
+      ],
+      "description": "Vårdade länge museet på Kuddnäs."
     },
     {
       "name": "Hugo Sundström",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Gunnar Mattsson",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Bruno Byfält",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Bert Carpelan",
+      "alternateNames": [],
+      "roles": [
+        "fotograf"
+      ]
+    },
+    {
+      "name": "Hans Fagerlund",
       "alternateNames": [],
       "roles": [
         "fotograf"
@@ -64,8 +80,9 @@
   "places": [
     {
       "name": "Vattentornet",
-      "kind": "building",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Vattentorn från 1964.",
       "geo": {
         "lat": 63.524336,
         "lng": 22.5377093,
@@ -79,6 +96,7 @@
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Kyrka med naivistiska takmålningar.",
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -95,8 +113,7 @@
       "uses": [
         {
           "use": "seminarium",
-          "startYear": 1873,
-          "endYear": 1972
+          "startYear": 1873
         }
       ],
       "geo": {
@@ -112,6 +129,12 @@
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [],
+      "description": "Vintertid fanns skridskobana här.",
+      "uses": [
+        {
+          "use": "skridskobana"
+        }
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -124,7 +147,10 @@
     {
       "name": "Dyhrs gård",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "F.d. Dyhrs gård"
+      ],
+      "description": "Här verkade Föreningsbanken.",
       "uses": [
         {
           "use": "bank"
@@ -134,7 +160,9 @@
     {
       "name": "Nykarleby museum",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Herlers museum"
+      ],
       "uses": [
         {
           "use": "museum"
@@ -153,6 +181,7 @@
       "name": "Apotekshuset",
       "kind": "building",
       "alternateNames": [],
+      "description": "Hus med frontespis i hörnet.",
       "geo": {
         "lat": 63.5241233,
         "lng": 22.5285013,
@@ -163,9 +192,11 @@
       }
     },
     {
-      "name": "Älvbron",
+      "name": "Stora bron",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Älvbron"
+      ],
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -179,7 +210,11 @@
       "name": "Kuddnäs",
       "kind": "building",
       "alternateNames": [],
+      "description": "Topelius barndomshem, museum.",
       "uses": [
+        {
+          "use": "bostad"
+        },
         {
           "use": "museum"
         }
@@ -199,24 +234,11 @@
       "title": "Seminariet grundas",
       "date": {
         "year": 1873,
-        "circa": false
+        "circa": false,
+        "text": "1873"
       },
       "description": "Seminariet i Nykarleby grundades 1873.",
       "people": [],
-      "places": [
-        "Nykarleby seminarium"
-      ]
-    },
-    {
-      "title": "Seminariet upphör",
-      "date": {
-        "year": 1972,
-        "circa": false
-      },
-      "description": "Verksamheten vid seminariet i Nykarleby upphörde 1972; sista lärarklassen leddes av rektor Kurt Lobbas.",
-      "people": [
-        "Kurt Lobbas"
-      ],
       "places": [
         "Nykarleby seminarium"
       ]
@@ -234,6 +256,11 @@
       "person": "Julia Wilkman",
       "place": "Kuddnäs",
       "relation": "worked"
+    },
+    {
+      "person": "Kurt Lobbas",
+      "place": "Nykarleby seminarium",
+      "relation": "worked"
     }
   ],
   "images": [
@@ -247,12 +274,14 @@
       "image": 2,
       "places": [
         "Nykarleby seminarium"
-      ]
+      ],
+      "year": 1970
     },
     {
       "image": 3,
       "places": [
-        "Torget"
+        "Torget",
+        "Dyhrs gård"
       ]
     },
     {
@@ -270,7 +299,7 @@
     {
       "image": 6,
       "places": [
-        "Älvbron"
+        "Stora bron"
       ]
     },
     {
@@ -288,6 +317,6 @@
   ],
   "contentHash": "971380f32bcef858e3b27d1bef822d945553e90dfba5f4cd9bbc8b5686fec4a6",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/trastaden_85.html",
   "title": "Nykarleby i Trästaden i Finland",
-  "summary": "Henrik Lilius beskriver 1985 Nykarleby, återuppbyggt efter branden 1858, som en av Finlands finaste trästäder. Bilderna visar esplanaderna, Kyrkogatan, Sollefteågatan och borgarhusen vid Bankgatan.",
+  "summary": "Efter branden 1858 växte Nykarleby upp på nytt som en av landets finaste trästäder, efter Edelfelts plan. Henrik Lilius visar husen i bild: de små praktbostäderna vid Bankgatan, borgarhuset på Kyrkogatan 9 och det gamla apoteket på Kyrkogatan 11, som stått och förfallit sedan 1979.",
   "topics": [
-    "trästad",
     "arkitektur",
+    "trähus",
     "stadsplan",
-    "stadsbranden"
+    "gator"
   ],
   "people": [
     {
@@ -21,32 +21,23 @@
       "alternateNames": [
         "Edelfelt"
       ],
-      "roles": [
-        "arkitekt"
-      ]
-    },
-    {
-      "name": "Nils Ahlberg",
-      "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Gjorde stadsplanen efter branden 1858."
     }
   ],
   "places": [
     {
-      "name": "Västra Esplanaden",
+      "name": "Esplanaden",
       "kind": "street",
-      "alternateNames": []
-    },
-    {
-      "name": "Östra Esplanaden",
-      "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Västra och Östra Esplanaden"
+      ],
       "geo": {
-        "lat": 63.52383125976564,
-        "lng": 22.531867828384666,
+        "lat": 63.5222646,
+        "lng": 22.5305322,
         "match": "name",
-        "gazetteerName": "östra esplanaden",
-        "gazetteerKind": "street",
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
@@ -83,6 +74,7 @@
         "Södra Torggatan",
         "Köpmansgatan"
       ],
+      "description": "Hette Köpmansgatan från 1911 och fick sitt nuvarande namn 1948.",
       "geo": {
         "lat": 63.52178359999999,
         "lng": 22.5301266,
@@ -93,22 +85,10 @@
       }
     },
     {
-      "name": "Rummelbacken",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
-        "match": "name",
-        "gazetteerName": "rummelbacken",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Bankgatan",
       "kind": "street",
       "alternateNames": [],
+      "description": "Här byggde stadens förmögna borgare små praktfulla bostäder norr om torget.",
       "geo": {
         "lat": 63.5222074,
         "lng": 22.5351597,
@@ -138,6 +118,11 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Bankgatan 4",
+      "uses": [
+        {
+          "use": "skoaffär"
+        }
+      ],
       "geo": {
         "lat": 63.5229781,
         "lng": 22.5281705,
@@ -152,7 +137,7 @@
       "kind": "building",
       "alternateNames": [],
       "address": "Kyrkogatan 9",
-      "description": "Borgarhus från 1800-talets andra hälft.",
+      "description": "Borgarhus från andra hälften av 1800-talet med gårdsfarstu.",
       "geo": {
         "lat": 63.5241757,
         "lng": 22.5284505,
@@ -165,9 +150,17 @@
     {
       "name": "Kyrkogatan 11",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Gamla apoteket"
+      ],
       "address": "Kyrkogatan 11",
-      "description": "Rappat trähus.",
+      "description": "Rappat trähus med farstu i schweizerstil.",
+      "uses": [
+        {
+          "use": "apotek",
+          "endYear": 1979
+        }
+      ],
       "geo": {
         "lat": 63.5245433,
         "lng": 22.528622,
@@ -176,41 +169,77 @@
         "gazetteerKind": "address",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Rummelbacken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.526907,
+        "lng": 22.52727,
+        "match": "name",
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bröderna Sjöholms affärshus",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggdes sommaren 1983."
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Staden byggs upp igen",
-      "date": {
-        "year": 1858,
-        "circa": false
-      },
-      "description": "Efter branden 1858 återuppbyggdes Nykarleby enligt arkitekten A. Edelfelts stadsplan.",
-      "people": [
-        "A. Edelfelt"
-      ],
-      "places": []
-    },
-    {
-      "title": "Apoteket flyttar",
+      "title": "Apoteket flyttar till torget",
       "date": {
         "year": 1979,
-        "circa": false
+        "circa": false,
+        "text": "sen 1979"
       },
-      "description": "Apoteket flyttade till torget, och det gamla apotekshuset blev stående att förfalla.",
+      "description": "Apoteket i Nykarleby flyttade 1979 från Kyrkogatan 11 till torget.",
       "people": [],
-      "places": []
+      "places": [
+        "Kyrkogatan 11",
+        "Torget"
+      ]
+    },
+    {
+      "title": "Sollefteågatan får sitt namn",
+      "date": {
+        "year": 1948,
+        "circa": false,
+        "text": "1948"
+      },
+      "description": "Köpmansgatan i Nykarleby, tidigare Södra Torggatan, fick 1948 namnet Sollefteågatan.",
+      "people": [],
+      "places": [
+        "Sollefteågatan"
+      ]
     }
   ],
   "comicCandidate": null,
-  "pageType": "article",
+  "pageType": "photo",
   "relations": [],
   "images": [
     {
       "image": 2,
       "places": [
-        "Västra Esplanaden",
-        "Östra Esplanaden"
+        "Esplanaden"
       ]
     },
     {
@@ -223,8 +252,7 @@
     {
       "image": 4,
       "places": [
-        "Sollefteågatan",
-        "Rummelbacken"
+        "Sollefteågatan"
       ]
     },
     {
@@ -236,7 +264,8 @@
     {
       "image": 6,
       "places": [
-        "Bankgatan 10"
+        "Bankgatan 10",
+        "Bröderna Sjöholms affärshus"
       ],
       "year": 1983
     },
@@ -248,12 +277,6 @@
     },
     {
       "image": 9,
-      "places": [
-        "Kyrkogatan 9"
-      ]
-    },
-    {
-      "image": 10,
       "places": [
         "Kyrkogatan 9"
       ]
@@ -279,6 +302,6 @@
   ],
   "contentHash": "19808e29d38540726a6ea1d585a0400cdaef103fc9e4e76b5661fcaeebac0f9d",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

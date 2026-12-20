@@ -1,29 +1,30 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/sobnyklk.htm",
   "title": "Nykarleby landskommun i Svenska Österbottens bebyggelse",
-  "summary": "En skildring från 1965 av Nykarleby landskommun: Kuddnäs, Jutas slagfält och Juthbacka gårds ägare, grevskapet Karleborg, kyrkan, fisket vid Grisselön i Socklot, jordbruket och minknäringen samt bygdens skalder och musiker.",
+  "summary": "Kuddnäs, Jutas och Juthbacka ligger alla i det som var Nykarleby landskommun. En bok från 1965 följer Juthbacka från hopman Forsman 1654 till löjtnant Backmans nya huvudbyggnad 1821 och semesterhemmet 1951. Den beskriver också fisket vid Grisselören och minkfarmerna i Socklot.",
   "topics": [
     "landskommunen",
-    "Juthbacka",
-    "Grisselön",
-    "grevskapet",
-    "1960-talet"
+    "jordbruk",
+    "fiske",
+    "minkfarmning",
+    "1960-talet",
+    "herrgårdar"
   ],
   "people": [
     {
-      "name": "Rune Lessing",
-      "alternateNames": [],
-      "roles": [
-        "redaktör"
-      ]
-    },
-    {
-      "name": "Zachris Topelius",
+      "name": "Zacharias Topelius",
       "alternateNames": [
-        "Topelius"
+        "Zachris Topelius"
       ],
       "roles": [
         "skald"
+      ]
+    },
+    {
+      "name": "von Döbeln",
+      "alternateNames": [],
+      "roles": [
+        "general"
       ]
     },
     {
@@ -31,7 +32,8 @@
       "alternateNames": [],
       "roles": [
         "hopman"
-      ]
+      ],
+      "description": "Köpte Juthbacka 1654, stamfar till släkterna Forsman, Koskimies och Yrjö-Koskinen."
     },
     {
       "name": "Daniel Kempe",
@@ -70,9 +72,7 @@
     },
     {
       "name": "Drottning Kristina",
-      "alternateNames": [
-        "Kristina"
-      ],
+      "alternateNames": [],
       "roles": [
         "drottning"
       ]
@@ -81,30 +81,25 @@
       "name": "Joel Rundt",
       "alternateNames": [],
       "roles": [
-        "lyriker",
-        "psalmdiktare"
-      ]
+        "diktare"
+      ],
+      "description": "Född i Kovjoki."
     },
     {
       "name": "Leo Ågren",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     },
     {
       "name": "Gösta Ågren",
       "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      "roles": []
     },
     {
       "name": "Selim Segerstam",
       "alternateNames": [],
       "roles": [
-        "tonsättare",
-        "musiker"
+        "tonsättare"
       ]
     },
     {
@@ -113,16 +108,32 @@
       "roles": [
         "violinist"
       ]
-    },
-    {
-      "name": "Georg Carl von Döbeln",
-      "alternateNames": [
-        "von Döbeln"
-      ],
-      "roles": []
     }
   ],
   "places": [
+    {
+      "name": "Juthbacka",
+      "kind": "farm",
+      "alternateNames": [],
+      "description": "Gård känd sedan 1600-talet, med huvudbyggnad från 1821.",
+      "uses": [
+        {
+          "use": "herrgård"
+        },
+        {
+          "use": "semesterhem",
+          "startYear": 1951
+        }
+      ],
+      "geo": {
+        "lat": 63.5157,
+        "lng": 22.5246,
+        "match": "name",
+        "gazetteerName": "juthbacka",
+        "gazetteerKind": "farm",
+        "source": "manual"
+      }
+    },
     {
       "name": "Kuddnäs",
       "kind": "building",
@@ -143,10 +154,8 @@
     },
     {
       "name": "Jutas",
-      "kind": "landmark",
-      "alternateNames": [
-        "Jutas slagfält"
-      ],
+      "kind": "village",
+      "alternateNames": [],
       "description": "Slagfält med monument över von Döbeln.",
       "geo": {
         "lat": 63.4965492,
@@ -158,50 +167,56 @@
       }
     },
     {
-      "name": "Juthbacka",
-      "kind": "farm",
+      "name": "Residenstomten",
+      "kind": "landmark",
       "alternateNames": [
-        "Juthbacka gård",
-        "Juthbacka semesterhem"
+        "Seminarieområdet"
       ],
-      "uses": [
-        {
-          "use": "gård"
-        },
-        {
-          "use": "semesterhem",
-          "startYear": 1951
-        }
-      ],
+      "description": "Plats väster om älven som minner om grevskapet Karleborg.",
       "geo": {
-        "lat": 63.5157,
-        "lng": 22.5246,
+        "lat": 63.52644342970428,
+        "lng": 22.52616251450928,
         "match": "name",
-        "gazetteerName": "juthbacka",
-        "gazetteerKind": "farm",
+        "gazetteerName": "seminarieområdet",
+        "gazetteerKind": "district",
         "source": "manual"
       }
     },
     {
-      "name": "Grisselön",
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Sancta Birgitta kyrka"
+      ],
+      "description": "Invigd 1708, gemensam för staden och landskommunen.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Grisselören",
       "kind": "island",
-      "alternateNames": [],
-      "description": "Fiskeläge i Socklot och sommarfestplats.",
+      "alternateNames": [
+        "Grisselön"
+      ],
+      "description": "Fiskeläge i Socklot och omtyckt festplats på sommaren.",
       "uses": [
         {
           "use": "fiskeläge"
-        },
-        {
-          "use": "festplats"
         }
       ],
       "geo": {
-        "lat": 63.61206729765105,
-        "lng": 22.492223954581956,
+        "lat": 63.61204689999999,
+        "lng": 22.4921221,
         "match": "name",
-        "gazetteerName": "griselön",
-        "gazetteerKind": "island",
-        "source": "manual"
+        "gazetteerName": "grisselören",
+        "gazetteerKind": "district",
+        "source": "nkby-2018"
       }
     },
     {
@@ -216,16 +231,6 @@
         "gazetteerKind": "village",
         "source": "manual"
       }
-    },
-    {
-      "name": "Keppo gård",
-      "kind": "farm",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "minkfarm"
-        }
-      ]
     },
     {
       "name": "Forsby",
@@ -293,37 +298,24 @@
       }
     },
     {
-      "name": "Sancta Birgitta kyrka",
-      "kind": "building",
-      "alternateNames": [],
+      "name": "Keppo",
+      "kind": "farm",
+      "alternateNames": [
+        "Keppo gård"
+      ],
+      "description": "Gård i Jeppo med stor minkfarm.",
       "uses": [
         {
-          "use": "kyrka"
+          "use": "pälsfarm"
         }
       ],
       "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
+        "lat": 63.3736529,
+        "lng": 22.6816164,
         "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Seminarieområdet",
-      "kind": "district",
-      "alternateNames": [
-        "Residenstomten"
-      ],
-      "description": "Kallades residenstomten efter grevskapstiden.",
-      "geo": {
-        "lat": 63.52644342970428,
-        "lng": 22.52616251450928,
-        "match": "name",
-        "gazetteerName": "seminarieområdet",
+        "gazetteerName": "keppo",
         "gazetteerKind": "district",
-        "source": "manual"
+        "source": "nkby-2018"
       }
     },
     {
@@ -332,7 +324,7 @@
       "alternateNames": [],
       "uses": [
         {
-          "use": "folkhögskola"
+          "use": "skola"
         }
       ],
       "geo": {
@@ -347,47 +339,41 @@
   ],
   "events": [
     {
-      "title": "Församlingen bildas",
+      "title": "Nykarleby blir egen församling",
       "date": {
         "year": 1607,
-        "circa": false
+        "circa": false,
+        "text": "år 1607"
       },
-      "description": "Nykarleby avskildes 1607 tillsammans med Munsala och Jeppo till en självständig församling och fick sin första kyrka.",
+      "description": "Nykarleby, Munsala och Jeppo blev en egen församling 1607.",
       "people": [],
       "places": []
     },
     {
-      "title": "Grevskapet Karleborg",
+      "title": "Grevskapet Karleborg grundas",
       "date": {
         "year": 1652,
-        "circa": false
+        "endYear": 1684,
+        "circa": false,
+        "text": "år 1652"
       },
-      "description": "Drottning Kristina grundade 1652 grevskapet Karleborg av Nykarleby stad och 20 byar och gav det åt greve Claes Tott; förläningen drogs in 1684.",
+      "description": "Drottning Kristina grundade 1652 grevskapet Karleborg åt Claes Tott, och det drogs in 1684.",
       "people": [
         "Drottning Kristina",
         "Claes Tott"
       ],
-      "places": []
-    },
-    {
-      "title": "Kyrkan invigs",
-      "date": {
-        "year": 1708,
-        "circa": false
-      },
-      "description": "Sancta Birgitta kyrka i Nykarleby invigdes 1708.",
-      "people": [],
       "places": [
-        "Sancta Birgitta kyrka"
+        "Residenstomten"
       ]
     },
     {
-      "title": "Ny karaktärsbyggnad på Juthbacka",
+      "title": "Juthbackas huvudbyggnad blir klar",
       "date": {
         "year": 1821,
-        "circa": false
+        "circa": false,
+        "text": "år 1821"
       },
-      "description": "Löjtnant Carl Backman lät uppföra karaktärsbyggnaden på Juthbacka, färdig 1821.",
+      "description": "Löjtnant Carl Backman lät uppföra huvudbyggnaden på Juthbacka, som stod färdig 1821.",
       "people": [
         "Carl Backman"
       ],
@@ -396,15 +382,16 @@
       ]
     },
     {
-      "title": "Kyrkan restaureras",
+      "title": "Juthbacka blir semesterhem",
       "date": {
-        "year": 1963,
-        "circa": false
+        "year": 1951,
+        "circa": false,
+        "text": "1951"
       },
-      "description": "Nykarleby kyrka restaurerades 1963 och fick så långt möjligt tillbaka sina ursprungliga färger.",
+      "description": "Juthbacka öppnade som semesterhem 1951.",
       "people": [],
       "places": [
-        "Sancta Birgitta kyrka"
+        "Juthbacka"
       ]
     }
   ],
@@ -412,7 +399,7 @@
   "pageType": "article",
   "relations": [
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Kuddnäs",
       "relation": "born"
     },
@@ -462,7 +449,7 @@
     {
       "image": 1,
       "places": [
-        "Grisselön"
+        "Grisselören"
       ]
     },
     {
@@ -474,6 +461,6 @@
   ],
   "contentHash": "318b64a6ba4435b73d33d7b07bd139d97204103183bf1273dfdaaf4a9e56e3ca",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

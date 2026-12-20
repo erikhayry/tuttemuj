@@ -1,11 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/temapiroraid.html",
   "title": "Tema Piratos och Raid",
-  "summary": "Tidningsklipp från 1976–77 om Nykarlebybanden Piratos och Raid, vars medlemmar började spela redan i tolvårsåldern. De uppträdde på konserter i Idrottsgården, på Storsandrock och vid grisselöfesten i Socklot.",
+  "summary": "Fem tolvåringar från Nykarleby startade bandet Piratos 1976 och övade varje dag på högstadiet. På lördagarna hjälpte de dansbanden att bära in grejor på Idrottsgården för att få fråga om ackord och förstärkare. Tidningsklippen följer dem till Storsandrock, där efterföljaren Raid var yngst av alla.",
   "topics": [
     "musik",
-    "popband",
-    "Storsandrock",
+    "rockband",
+    "ungdomar",
+    "dans",
     "1970-talet"
   ],
   "people": [
@@ -15,7 +16,8 @@
       "roles": [
         "gitarrist",
         "sångare"
-      ]
+      ],
+      "description": "Medlem i Piratos och Raid."
     },
     {
       "name": "Anders Fors",
@@ -37,7 +39,7 @@
       "name": "Peter Forsgård",
       "alternateNames": [],
       "roles": [
-        "trumslagare"
+        "trummis"
       ]
     },
     {
@@ -45,14 +47,14 @@
       "alternateNames": [],
       "roles": [
         "basist"
-      ]
+      ],
+      "description": "Medlem i Piratos och Raid; tillhandahöll tidningsklippen."
     },
     {
       "name": "Peter Sund",
       "alternateNames": [],
-      "roles": [
-        "musiker"
-      ]
+      "roles": [],
+      "description": "Medlem i Raid."
     },
     {
       "name": "Margareta Smeds",
@@ -60,43 +62,37 @@
         "Teta"
       ],
       "roles": [
-        "journalist"
+        "skribent"
       ]
     },
     {
       "name": "Håkan Westermark",
       "alternateNames": [],
       "roles": [
-        "instruktör"
+        "ungdomsinstruktör"
       ]
     },
     {
       "name": "Kjell Helsing",
       "alternateNames": [],
-      "roles": [
-        "musiker"
-      ]
-    },
-    {
-      "name": "Sten Sandvik",
-      "alternateNames": [],
-      "roles": [
-        "musiker"
-      ]
+      "roles": [],
+      "description": "Medlem i Black Magic från Jeppo."
     }
   ],
   "places": [
     {
-      "name": "Idrottsgården",
+      "name": "Idrotts- och ungdomsgården",
       "kind": "building",
       "alternateNames": [
-        "Idrotts- och ungdomsgården"
+        "Idrottsgården"
       ],
+      "description": "Här hölls popkonserter, danser och tonårsforum 1976.",
       "uses": [
         {
-          "use": "konsertlokal",
-          "startYear": 1976,
-          "endYear": 1976
+          "use": "danslokal"
+        },
+        {
+          "use": "ungdomsgård"
         }
       ],
       "geo": {
@@ -109,9 +105,37 @@
       }
     },
     {
+      "name": "Högstadiet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Piratos övade här varje dag.",
+      "uses": [
+        {
+          "use": "skola"
+        }
+      ]
+    },
+    {
       "name": "Storsand",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Här hölls Storsandrock 1976."
+    },
+    {
+      "name": "Grisselön",
+      "kind": "island",
+      "alternateNames": [
+        "Grisselö"
+      ],
+      "description": "Socklot ungdomsförening höll Grisselöfest 1976.",
+      "geo": {
+        "lat": 63.61206729765105,
+        "lng": 22.492223954581956,
+        "match": "name",
+        "gazetteerName": "griselön",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
     },
     {
       "name": "Socklot",
@@ -129,17 +153,42 @@
   ],
   "events": [
     {
-      "title": "Popkonsert i Idrottsgården",
+      "title": "Popkonsert med Piratos",
       "date": {
         "year": 1976,
         "month": 3,
         "day": 26,
-        "circa": false
+        "circa": false,
+        "text": "fredagen den 26 mars 1976"
       },
-      "description": "Piratos och tre andra band spelade på en popkonsert i Idrotts- och ungdomsgården i Nykarleby.",
-      "people": [],
+      "description": "Tolvåringarna i Piratos gjorde sin första riktiga spelning i Idrotts- och ungdomsgården i Nykarleby.",
+      "people": [
+        "Anders Engström",
+        "Anders Fors",
+        "Stefan Sandås",
+        "Peter Forsgård",
+        "Ulf Solvin"
+      ],
       "places": [
-        "Idrottsgården"
+        "Idrotts- och ungdomsgården"
+      ]
+    },
+    {
+      "title": "Storsandrock",
+      "date": {
+        "year": 1976,
+        "month": 7,
+        "circa": false,
+        "text": "Storsand-rock /7"
+      },
+      "description": "Omkring tusen personer kom till Storsandrock sommaren 1976, där tolv orkestrar spelade och Raid från Nykarleby var yngst.",
+      "people": [
+        "Ulf Solvin",
+        "Anders Engström",
+        "Peter Sund"
+      ],
+      "places": [
+        "Storsand"
       ]
     },
     {
@@ -148,19 +197,20 @@
         "year": 1976,
         "month": 12,
         "day": 17,
-        "circa": false
+        "circa": false,
+        "text": "den 17.12.76"
       },
-      "description": "Fem nybörjarorkestrar, bland dem Piratos, spelade på ett tonårsforum i Idrotts- och ungdomsgården i Nykarleby.",
+      "description": "Fem nybörjarband spelade på ett tonårsforum i Idrotts- och ungdomsgården, men publiken blev mindre än väntat.",
       "people": [],
       "places": [
-        "Idrottsgården"
+        "Idrotts- och ungdomsgården"
       ]
     }
   ],
   "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Fem tolvåringar bildar ett rockband, övar samma låt tills de är trötta på den och hänger vid Idrottsgården på lördagarna för att bära grejor och fråga de stora grabbarna om ackord.",
-    "reason": "Charmig berättelse om unga entusiaster med stora drömmar.",
+    "potential": "high",
+    "pitch": "Fem tolvåringar har spelat ihop i en och en halv månad och drömmer om att bli som Hurriganes. Varje lördag bär de förstärkare åt de stora killarna på Idrottsgården och frågar ut dem om ackord. Snart står de själva på scenen.",
+    "reason": "Humor, entusiasm och ett tydligt mål ger en varm ungdomshistoria.",
     "characters": [
       "Anders Engström",
       "Anders Fors",
@@ -169,21 +219,45 @@
       "Ulf Solvin"
     ],
     "places": [
-      "Idrottsgården"
+      "Idrotts- och ungdomsgården",
+      "Högstadiet"
     ]
   },
   "pageType": "article",
   "relations": [],
   "images": [
     {
+      "image": 1,
+      "places": [],
+      "year": 1976
+    },
+    {
+      "image": 2,
+      "places": [],
+      "year": 1976
+    },
+    {
       "image": 3,
       "places": [
         "Storsand"
-      ]
+      ],
+      "year": 1976
+    },
+    {
+      "image": 4,
+      "places": [],
+      "year": 1976
+    },
+    {
+      "image": 5,
+      "places": [
+        "Idrotts- och ungdomsgården"
+      ],
+      "year": 1976
     }
   ],
   "contentHash": "f2616a3a1c89c659245b9a0b8635402eed8b077be4b03a45372eee2da8a5eb6e",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

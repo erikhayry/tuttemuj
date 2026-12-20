@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/stadtmusikante.html",
-  "title": "Organister och kantorer i Nykarleby fram till 1800-talet",
-  "summary": "Fabian Dahlströms förteckning över organister i Nykarleby från 1650-talet till 1897 och över sånglärare vid trivialskolan 1641–1684. Uppgifterna, på tyska, nämner bland andra Isacus Falander, som senare blev borgmästare.",
+  "title": "Stadtmusikanten, Organisten und Kantoren im Ostseeraum bis ca. 1850 av Fabian Dahlström",
+  "summary": "Nykarlebys organister från 1652 till 1897 räknas upp i ett tyskspråkigt uppslagsverk av Fabian Dahlström. En av dem, Isacus Falander, blev också stadens borgmästare och dog som flykting i Luleå 1715. Längst satt Anders Gästrin, som spelade från 1840 till 1897. Även trivialskolans sånglärare 1641–1684 finns med.",
   "topics": [
+    "musik",
     "organister",
-    "kyrkomusik",
-    "trivialskolan",
-    "förteckning"
+    "kyrka",
+    "trivialskolan"
   ],
   "people": [
     {
@@ -34,7 +34,8 @@
         "organist",
         "stadsskrivare",
         "borgmästare"
-      ]
+      ],
+      "description": "Organist från 1697 och borgmästare 1701–1715; dog på flykt i Luleå."
     },
     {
       "name": "Christiern Werander",
@@ -68,8 +69,10 @@
       "birthYear": 1733,
       "deathYear": 1798,
       "roles": [
-        "organist"
-      ]
+        "organist",
+        "hautboist"
+      ],
+      "description": "Född i Anklam, organist i Nykarleby 1769–1798."
     },
     {
       "name": "Jonas Molander",
@@ -123,21 +126,22 @@
       "deathYear": 1904,
       "roles": [
         "organist"
-      ]
+      ],
+      "description": "Född i Munsala, organist i Nykarleby 1840–1897."
     },
     {
       "name": "Paul Bohm",
       "alternateNames": [],
       "roles": [
-        "rector cantus"
+        "rector cantus",
+        "kyrkoherde"
       ]
     },
     {
       "name": "Simon Caroli Anglenius",
       "alternateNames": [],
       "roles": [
-        "rector cantus",
-        "rektor"
+        "rector cantus"
       ]
     },
     {
@@ -161,10 +165,15 @@
     {
       "name": "Trivialskolan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby trivialskola"
+      ],
+      "description": "Hade egna sånglärare (rectores cantus) 1641–1684.",
       "uses": [
         {
-          "use": "skola"
+          "use": "skola",
+          "startYear": 1641,
+          "endYear": 1684
         }
       ],
       "geo": {
@@ -175,32 +184,20 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
-    },
-    {
-      "name": "Munsala",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.45255479999999,
-        "lng": 22.4371037,
-        "match": "name",
-        "gazetteerName": "munsala",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
     }
   ],
   "events": [
     {
-      "title": "Falander blir borgmästare",
+      "title": "Anders Gästrin organist",
       "date": {
-        "year": 1701,
-        "endYear": 1715,
-        "circa": false
+        "year": 1840,
+        "endYear": 1897,
+        "circa": false,
+        "text": "1840–1897"
       },
-      "description": "Organisten Isacus Falander var borgmästare i Nykarleby 1701–1715 och dog som flykting i Luleå under stora ofreden.",
+      "description": "Anders Gästrin var organist i Nykarleby från 1840 till 1897.",
       "people": [
-        "Isacus Falander"
+        "Anders Gästrin"
       ],
       "places": []
     }
@@ -209,16 +206,34 @@
   "pageType": "list",
   "relations": [
     {
-      "person": "Anders Gästrin",
-      "place": "Munsala",
-      "relation": "born",
-      "startYear": 1820,
-      "endYear": 1820
+      "person": "Simon Caroli Anglenius",
+      "place": "Trivialskolan",
+      "relation": "worked",
+      "startYear": 1649
+    },
+    {
+      "person": "Andreas Carlinus",
+      "place": "Trivialskolan",
+      "relation": "worked",
+      "startYear": 1654,
+      "endYear": 1656
+    },
+    {
+      "person": "Johannes Grandell",
+      "place": "Trivialskolan",
+      "relation": "worked",
+      "startYear": 1657
+    },
+    {
+      "person": "Paul Bohm",
+      "place": "Trivialskolan",
+      "relation": "worked",
+      "endYear": 1648
     }
   ],
   "images": [],
   "contentHash": "df6554f4dcb9ce0253b7df84f5c6925d4a48d48ccf7b910219ebcb3467870a14",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:58:29.803Z"
 }

@@ -1,45 +1,57 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/ryskaabk.htm",
-  "title": "Från militärläger till fångläger – Nykarlebys ryska år 1915–1918",
-  "summary": "Bengt Kummel skildrar Nykarlebys ryska år 1915–1918, då garnisonen växte till över tusen man i den lilla staden. Efter avväpningen i januari 1918 blev seminariet Österbottens största läger för ryska fångar, med trängsel, hunger och avrättningar.",
+  "title": "Från militärläger till fångläger. Nykarlebys ryska år 1915–1918",
+  "summary": "Hösten 1916 fanns fler ryska soldater än invånare i Nykarleby. Bengt Kummel berättar hur grannsämjan sprack, och hur seminariet våren 1918 blev Österbottens största fångläger med upp till 1 500 fångar bakom taggtråd. Fångarnas kommitté på 17 personer bad om mer mat och dömdes till döden.",
   "topics": [
-    "ryska tiden",
+    "första världskriget",
     "fångläger",
+    "ryska soldater",
     "inbördeskriget",
-    "1918",
-    "garnison"
+    "avrättningar",
+    "1910-talet"
   ],
   "people": [
-    {
-      "name": "Bengt Kummel",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
-    },
     {
       "name": "S. R. Jernström",
       "alternateNames": [],
       "roles": [
         "häradsskrivare"
-      ]
+      ],
+      "description": "Talade till de ryska soldaterna i mars 1917."
     },
     {
       "name": "Thure Svedlin",
       "alternateNames": [],
       "roles": [
-        "magister",
-        "redaktör"
+        "redaktör",
+        "magister"
       ],
       "description": "Född i Nykarleby, en av jägarrörelsens grundare."
     },
     {
-      "name": "Gustaf Mannerheim",
+      "name": "Robert von Kraemer",
       "alternateNames": [
-        "Mannerheim"
+        "Rob. von Kraemer"
       ],
       "roles": [
-        "generallöjtnant"
+        "militärbefälhavare"
+      ]
+    },
+    {
+      "name": "L. Wegelius",
+      "alternateNames": [],
+      "roles": [
+        "lägerchef"
+      ],
+      "description": "Befälhavare för fånglägret."
+    },
+    {
+      "name": "Gustaf Mannerheim",
+      "alternateNames": [
+        "G. Mannerheim"
+      ],
+      "roles": [
+        "general"
       ]
     },
     {
@@ -50,21 +62,10 @@
       ]
     },
     {
-      "name": "Robert von Kraemer",
-      "alternateNames": [
-        "Rob. von Kraemer"
-      ],
-      "roles": [
-        "skyddskårskommendant",
-        "militärbefälhavare"
-      ]
-    },
-    {
-      "name": "L. Wegelius",
+      "name": "Bengt Kummel",
       "alternateNames": [],
       "roles": [
-        "lägerbefälhavare",
-        "stadskommendant"
+        "författare"
       ]
     }
   ],
@@ -73,7 +74,11 @@
       "name": "Nykarleby seminarium",
       "kind": "building",
       "alternateNames": [],
+      "description": "Omgärdat av taggtråd när ungefär 1 500 fångar hölls här 1918.",
       "uses": [
+        {
+          "use": "seminarium"
+        },
         {
           "use": "fångläger",
           "startYear": 1918,
@@ -92,8 +97,14 @@
     {
       "name": "Normalskolan",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Seminariets normalskola"
+      ],
+      "description": "Skola vid torget som användes som kasern till augusti 1917.",
       "uses": [
+        {
+          "use": "skola"
+        },
         {
           "use": "kasern",
           "endYear": 1917
@@ -105,6 +116,147 @@
         "match": "name",
         "gazetteerName": "normen",
         "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Rådhuset",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "kasern",
+          "startYear": 1917,
+          "endYear": 1918
+        },
+        {
+          "use": "fångläger",
+          "startYear": 1918,
+          "endYear": 1918
+        }
+      ],
+      "geo": {
+        "lat": 63.5220214,
+        "lng": 22.5268777,
+        "match": "name",
+        "gazetteerName": "rådhuset",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rings kasern",
+      "kind": "building",
+      "alternateNames": [
+        "Ringska kasernen"
+      ],
+      "uses": [
+        {
+          "use": "kasern"
+        },
+        {
+          "use": "fångläger",
+          "startYear": 1918,
+          "endYear": 1918
+        }
+      ]
+    },
+    {
+      "name": "Missionshuset",
+      "kind": "building",
+      "alternateNames": [
+        "Missionshuset i Nykarleby"
+      ],
+      "uses": [
+        {
+          "use": "missionshus"
+        },
+        {
+          "use": "fångläger",
+          "startYear": 1918,
+          "endYear": 1918
+        }
+      ],
+      "geo": {
+        "lat": 63.52168882172475,
+        "lng": 22.532311417528305,
+        "match": "name",
+        "gazetteerName": "brandkårshuset asgård",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Arbetarföreningens hus",
+      "kind": "building",
+      "alternateNames": [
+        "Arbetarföreningens hus i Nykarleby"
+      ],
+      "uses": [
+        {
+          "use": "föreningshus"
+        },
+        {
+          "use": "fångläger",
+          "startYear": 1918,
+          "endYear": 1918
+        }
+      ]
+    },
+    {
+      "name": "Stationshuset",
+      "kind": "building",
+      "alternateNames": [
+        "Gamla stationshuset"
+      ],
+      "uses": [
+        {
+          "use": "järnvägsstation"
+        },
+        {
+          "use": "kasern"
+        }
+      ],
+      "geo": {
+        "lat": 63.5264,
+        "lng": 22.5446,
+        "match": "name",
+        "gazetteerName": "nykarleby järnvägsstation",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby kyrka",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Ryska vakter spanade från tornet.",
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Bankgatan 4",
+      "kind": "building",
+      "alternateNames": [],
+      "address": "Bankgatan 4",
+      "description": "Hit flyttade stadens myndigheter när rådhuset blev kasern.",
+      "uses": [
+        {
+          "use": "stadskansli"
+        }
+      ],
+      "geo": {
+        "lat": 63.5229781,
+        "lng": 22.5281705,
+        "match": "address",
+        "gazetteerName": "bankgatan 4",
+        "gazetteerKind": "address",
         "source": "nkby-2018"
       }
     },
@@ -122,131 +274,10 @@
       }
     },
     {
-      "name": "Nykarleby kyrka",
-      "kind": "building",
+      "name": "Andra sjön",
+      "kind": "waterbody",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "utkiksplats"
-        }
-      ],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Rådhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "kasern",
-          "startYear": 1917,
-          "endYear": 1918
-        }
-      ],
-      "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
-        "match": "name",
-        "gazetteerName": "rådhuset",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Gamla stationshuset",
-      "kind": "building",
-      "alternateNames": [
-        "stationshuset"
-      ],
-      "uses": [
-        {
-          "use": "kasern"
-        }
-      ],
-      "geo": {
-        "lat": 63.5264,
-        "lng": 22.5446,
-        "match": "name",
-        "gazetteerName": "nykarleby järnvägsstation",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Bankgatan 4",
-      "kind": "building",
-      "alternateNames": [],
-      "address": "Bankgatan 4",
-      "uses": [
-        {
-          "use": "stadskansli",
-          "startYear": 1917
-        }
-      ],
-      "geo": {
-        "lat": 63.5229781,
-        "lng": 22.5281705,
-        "match": "address",
-        "gazetteerName": "bankgatan 4",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Ringska kasernen",
-      "kind": "building",
-      "alternateNames": [
-        "Rings kasern"
-      ],
-      "uses": [
-        {
-          "use": "kasern"
-        }
-      ]
-    },
-    {
-      "name": "Missionshuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "fångförläggning",
-          "startYear": 1918
-        }
-      ],
-      "geo": {
-        "lat": 63.52168882172475,
-        "lng": 22.532311417528305,
-        "match": "name",
-        "gazetteerName": "brandkårshuset asgård",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Arbetarföreningens hus",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "fångförläggning",
-          "startYear": 1918
-        }
-      ]
-    },
-    {
-      "name": "Andrasjön",
-      "kind": "district",
-      "alternateNames": [
-        "Andra sjön"
-      ],
+      "description": "Här fanns ryska vakter och kanoner.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -257,11 +288,43 @@
       }
     },
     {
+      "name": "Gravgården",
+      "kind": "landmark",
+      "alternateNames": [
+        "Gravgården i Nykarleby"
+      ],
+      "description": "Fjorton fångar avrättades här 1918.",
+      "uses": [
+        {
+          "use": "gravgård"
+        }
+      ],
+      "geo": {
+        "lat": 63.5222949,
+        "lng": 22.5316629,
+        "match": "name",
+        "gazetteerName": "gamla begravningsplatsen",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
+        "match": "name",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
+        "source": "manual"
+      }
+    },
+    {
       "name": "Kovjoki station",
       "kind": "building",
-      "alternateNames": [
-        "järnvägsstationen i Kovjoki"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.5240598,
         "lng": 22.6970429,
@@ -274,25 +337,27 @@
   ],
   "events": [
     {
-      "title": "Ryska soldater kommer",
+      "title": "De första ryska soldaterna kommer",
       "date": {
         "year": 1915,
         "month": 3,
-        "circa": false
+        "circa": false,
+        "text": "i mars 1915"
       },
-      "description": "I mars 1915 kom de första ryska soldaterna, 15 man och två hästar, till Nykarleby.",
+      "description": "De första ryska soldaterna, 15 man och två hästar, kom till Nykarleby i mars 1915.",
       "people": [],
       "places": []
     },
     {
-      "title": "Revolutionen firas",
+      "title": "Revolutionen firas på gatorna",
       "date": {
         "year": 1917,
         "month": 3,
         "day": 19,
-        "circa": false
+        "circa": false,
+        "text": "den 19 mars 1917"
       },
-      "description": "I mars 1917 firade soldater och stadsbor i Nykarleby revolutionen, och häradsskrivare S. R. Jernström talade till de ryska soldaterna.",
+      "description": "Soldater och stadsbor firade den ryska revolutionen tillsammans i Nykarleby den 19 mars 1917, och häradsskrivare Jernström höll tal.",
       "people": [
         "S. R. Jernström"
       ],
@@ -302,82 +367,73 @@
       ]
     },
     {
-      "title": "De ryska soldaterna avväpnas",
+      "title": "Ryssarna avväpnas",
       "date": {
         "year": 1918,
         "month": 1,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "På morgonen den 28 januari"
       },
-      "description": "Skyddskåren avväpnade de ryska soldaterna i Nykarleby med omnejd den 28 januari 1918 utan strid.",
+      "description": "Skyddskåren i Nykarleby avväpnade de ryska soldaterna utan strid på morgonen den 28 januari 1918.",
       "people": [],
       "places": [
-        "Ringska kasernen",
-        "Andrasjön"
+        "Rings kasern",
+        "Andra sjön"
       ]
     },
     {
-      "title": "Fånglägret inrättas",
-      "date": {
-        "year": 1918,
-        "month": 2,
-        "circa": false
-      },
-      "description": "Från februari 1918 hölls ryska fångar i Nykarleby, som mest omkring 2000, de flesta i seminariets byggnader.",
-      "people": [
-        "L. Wegelius"
-      ],
-      "places": [
-        "Nykarleby seminarium",
-        "Rådhuset",
-        "Ringska kasernen",
-        "Missionshuset",
-        "Arbetarföreningens hus"
-      ]
-    },
-    {
-      "title": "Soldatkommittén arkebuseras",
+      "title": "Fångkommittén avrättas",
       "date": {
         "year": 1918,
         "circa": false,
-        "text": "månadsskiftet februari–mars 1918"
+        "text": "i månadsskiftet februari—mars"
       },
-      "description": "Fånglägrets soldatkommitté på 17 personer dömdes av en krigsrätt och arkebuserades en bit utanför Nykarleby 1918.",
+      "description": "Sjutton ryska fångar som bett om mer mat dömdes till döden och sköts utanför Nykarleby i månadsskiftet februari–mars 1918.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby seminarium"
+      ]
     },
     {
-      "title": "Fånglägret avvecklas",
+      "title": "Fånglägret töms",
       "date": {
         "year": 1918,
         "month": 5,
         "day": 28,
-        "circa": false
+        "circa": false,
+        "text": "Redan följande dag"
       },
-      "description": "I slutet av maj 1918 började fånglägret tömmas när 900 ryska fångar fördes till järnvägsstationen i Kovjoki.",
+      "description": "Omkring 900 ryska fångar lämnade Nykarleby den 28 maj 1918 för järnvägsstationen i Kovjoki, och de sista gick den 4 juni.",
       "people": [],
       "places": [
-        "Kovjoki station",
-        "Nykarleby seminarium"
+        "Nykarleby seminarium",
+        "Kovjoki station"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "En liten stad vänjer sig vid sjungande ”hemmaryssar”, jublar med dem vid revolutionen och finner sig ett år senare vakta tusentals svältande fångar bakom taggtråd i seminariet.",
-    "reason": "En stark dramatisk båge från gemytlig samvaro till tragedi med många konkreta scener.",
+    "pitch": "I mars 1917 dansar soldater och stadsbor på samma bal i seminariet. Ett år senare är salarna fulla av hungriga fångar bakom taggtråd, och sjutton av dem som bett om mat förs ut ur staden. När kulsprutan smattrar förstår alla hemma vad som händer, och ingen vågar säga något.",
+    "reason": "Ett mörkt förlopp där samma byggnad och samma människor förvandlas på ett enda år.",
     "characters": [
-      "S. R. Jernström",
-      "Robert von Kraemer",
-      "L. Wegelius"
+      "L. Wegelius",
+      "Robert von Kraemer"
     ],
     "places": [
-      "Nykarleby seminarium",
-      "Torget"
+      "Nykarleby seminarium"
     ]
   },
   "pageType": "article",
-  "relations": [],
+  "relations": [
+    {
+      "person": "L. Wegelius",
+      "place": "Nykarleby seminarium",
+      "relation": "worked",
+      "startYear": 1918,
+      "endYear": 1918
+    }
+  ],
   "images": [
     {
       "image": 1,
@@ -387,6 +443,6 @@
   ],
   "contentHash": "32890b24bef9ffcdd1fa36b58606a3f8e8ead3187a7b3b7c7bb00e7c74ac52d3",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:19:31.911Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

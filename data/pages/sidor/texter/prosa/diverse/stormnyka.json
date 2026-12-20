@@ -1,13 +1,14 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/stormnyka.html",
-  "title": "Tema storm och Nykarleby",
-  "summary": "En samling tidningsnotiser 1873–1927 om stormar och annat i Nykarleby, bland dem snöstormen 1912 som rev tak i Soklot och fällde träd. Här finns också seminariebygget, islossningen 1913, elektricitetsstriden 1924 och mötet om folkdräkt 1926.",
+  "title": "Tema storm + nykarleby",
+  "summary": "I oktober 1912 fällde en snöstorm björkarna i Nykarlebys esplanad, och i Socklot flög ett tak in genom fönstret hos bonden Johan Vik. Sidan samlar tidningsartiklar 1873–1927 om stormar och mycket annat: en våt höstmarknad, islossningen 1913, en folkdräkt för bygden och stadens långa gräl om elektriciteten.",
   "topics": [
     "storm",
-    "tidningsnotiser",
-    "islossning",
+    "marknad",
     "elektricitet",
-    "folkdräkt"
+    "islossning",
+    "folkdräkt",
+    "tidningsartiklar"
   ],
   "people": [
     {
@@ -16,13 +17,14 @@
       "deathYear": 1872,
       "roles": [
         "styrman"
-      ]
+      ],
+      "description": "Från Nykarleby, dog i Limerick på Irland den 18 december 1872."
     },
     {
       "name": "Conradi",
       "alternateNames": [],
       "roles": [
-        "direktor"
+        "seminariedirektor"
       ]
     },
     {
@@ -36,8 +38,7 @@
       "name": "F. V. Heikel",
       "alternateNames": [],
       "roles": [
-        "lektor",
-        "gymnastiklärare"
+        "lektor"
       ]
     },
     {
@@ -52,36 +53,31 @@
       "alternateNames": [],
       "roles": [
         "gårdsägare"
-      ]
+      ],
+      "description": "Hyrde ut rum till seminariets övningsskola från 1900."
     },
     {
       "name": "E. O. Söderström",
       "alternateNames": [],
       "roles": [
         "kvarnägare"
-      ]
+      ],
+      "description": "Ägde Värnamo kvarn och halva vattenkraften i Juthbacka fors."
     },
     {
       "name": "Johan Vik",
       "alternateNames": [],
       "roles": [
         "bonde"
-      ]
+      ],
+      "description": "Fick ett vedlidertak in genom fönstret i stormen 1912."
     },
     {
       "name": "Oscar Calamnius",
       "alternateNames": [],
       "roles": [
         "borgmästare",
-        "brandchef"
-      ]
-    },
-    {
-      "name": "A. M. Gyllenberg",
-      "alternateNames": [],
-      "roles": [
-        "stadsfiskal",
-        "brandmästare"
+        "brandkårschef"
       ]
     },
     {
@@ -92,24 +88,11 @@
       ]
     },
     {
-      "name": "K. V. Petrell",
-      "alternateNames": [],
-      "roles": [
-        "kyrkoherde"
-      ]
-    },
-    {
-      "name": "K. F. Spolander",
-      "alternateNames": [],
-      "roles": [
-        "stadsfullmäktiges ordförande"
-      ]
-    },
-    {
       "name": "Axel Kisor",
       "alternateNames": [],
       "roles": [
-        "hamnkapten"
+        "hamnkapten",
+        "drätselkammarens ordförande"
       ]
     },
     {
@@ -120,27 +103,29 @@
       ]
     },
     {
-      "name": "Einar Hedström",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Erik Knape",
+      "name": "K. V. Petrell",
       "alternateNames": [],
       "roles": [
-        "diktare"
+        "kyrkoherde"
       ]
+    },
+    {
+      "name": "Einar Hedström",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Kallade till folkdräktsmöte 1926."
     }
   ],
   "places": [
     {
       "name": "Seminariet",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Nykarleby seminarium"
+      ],
       "uses": [
         {
-          "use": "seminarium",
-          "startYear": 1873
+          "use": "lärarseminarium"
         }
       ],
       "geo": {
@@ -155,10 +140,13 @@
     {
       "name": "Smedsbacka gård",
       "kind": "farm",
-      "alternateNames": [],
+      "alternateNames": [
+        "Smedsbacka"
+      ],
+      "description": "Seminariets övningsskola hyrde en sal och två kamrar här från den 1 juni 1900.",
       "uses": [
         {
-          "use": "övningsskola",
+          "use": "skola",
           "startYear": 1900
         }
       ],
@@ -172,9 +160,11 @@
       }
     },
     {
-      "name": "Vernamo kvarn",
+      "name": "Värnamo kvarn",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Vernamo kvarn"
+      ],
       "uses": [
         {
           "use": "kvarn"
@@ -184,45 +174,18 @@
     {
       "name": "Juthbacka fors",
       "kind": "waterbody",
-      "alternateNames": []
-    },
-    {
-      "name": "Kyrkoby",
-      "kind": "village",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.52242678353371,
-        "lng": 22.529290896854878,
-        "match": "name",
-        "gazetteerName": "kyrkoby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [
-        "Lappo älf"
-      ],
-      "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
-        "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
-        "source": "manual"
-      }
+      "description": "Fors i Lappo å i Kyrkoby."
     },
     {
       "name": "Andra kampen",
       "kind": "landmark",
       "alternateNames": [],
-      "description": "Plan mitt emot Kuddnäs där hästhandel skulle ske under marknaden."
+      "description": "Plan mittemot Kuddnäs där marknadens hästhandel skulle hållas."
     },
     {
       "name": "Kuddnäs",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.5303,
@@ -239,9 +202,13 @@
       "alternateNames": [
         "Talon"
       ],
+      "description": "Här blev det slagsmål under höstmarknaden 1912.",
       "uses": [
         {
-          "use": "föreningslokal"
+          "use": "föreningshus"
+        },
+        {
+          "use": "danslokal"
         }
       ]
     },
@@ -249,6 +216,7 @@
       "name": "Esplanaden",
       "kind": "street",
       "alternateNames": [],
+      "description": "Flera björkar blåste omkull här i oktober 1912.",
       "geo": {
         "lat": 63.5222646,
         "lng": 22.5305322,
@@ -259,14 +227,22 @@
       }
     },
     {
-      "name": "Soklot",
-      "kind": "village",
+      "name": "Udden",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Ett femtiotal träd blåste omkull här i oktober 1912."
+    },
+    {
+      "name": "Socklot",
+      "kind": "village",
+      "alternateNames": [
+        "Soklot"
+      ],
       "geo": {
         "lat": 63.5756575,
         "lng": 22.5491757,
         "match": "name",
-        "gazetteerName": "soklot",
+        "gazetteerName": "socklot",
         "gazetteerKind": "village",
         "source": "manual"
       }
@@ -285,21 +261,17 @@
       }
     },
     {
-      "name": "Udden",
-      "kind": "other",
-      "alternateNames": [
-        "Udden i Nykarleby"
-      ]
-    },
-    {
-      "name": "Jåfs",
-      "kind": "farm",
-      "alternateNames": []
-    },
-    {
-      "name": "Holmas",
-      "kind": "farm",
-      "alternateNames": []
+      "name": "Forsby",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.49979843502178,
+        "lng": 22.54475819706958,
+        "match": "name",
+        "gazetteerName": "forsby",
+        "gazetteerKind": "village",
+        "source": "manual"
+      }
     },
     {
       "name": "Vexala",
@@ -315,68 +287,10 @@
       }
     },
     {
-      "name": "Forsby",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.49979843502178,
-        "lng": 22.54475819706958,
-        "match": "name",
-        "gazetteerName": "forsby",
-        "gazetteerKind": "village",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Jeppo",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.4079847,
-        "lng": 22.6471336,
-        "match": "name",
-        "gazetteerName": "jeppo",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Stadshotellet",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "gästgiveri"
-        }
-      ]
-    },
-    {
-      "name": "Barnbördshuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "barnbördshus"
-        }
-      ]
-    },
-    {
-      "name": "Brunnsholmarna",
-      "kind": "island",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5181215,
-        "lng": 22.5215525,
-        "match": "name",
-        "gazetteerName": "brunnsholmarna",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Ragnörn",
-      "kind": "other",
+      "kind": "landmark",
       "alternateNames": [],
+      "description": "Här steg vattnet omkring två och en halv meter vid islossningen 1913.",
       "geo": {
         "lat": 63.51797704112232,
         "lng": 22.52131347383679,
@@ -387,132 +301,101 @@
       }
     },
     {
-      "name": "Haraldsfors",
-      "kind": "other",
+      "name": "Nykarleby älv",
+      "kind": "waterbody",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "kraftstation"
-        }
-      ]
-    },
-    {
-      "name": "Rådhuset",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "ungdomsföreningslokal",
-          "startYear": 1926,
-          "endYear": 1926
-        }
-      ],
       "geo": {
-        "lat": 63.5220214,
-        "lng": 22.5268777,
+        "lat": 63.52143194693046,
+        "lng": 22.524165959807195,
         "match": "name",
-        "gazetteerName": "rådhuset",
-        "gazetteerKind": "building",
+        "gazetteerName": "nykarleby älv",
+        "gazetteerKind": "waterbody",
         "source": "manual"
       }
     },
     {
-      "name": "Normalskolan",
+      "name": "Nykarleby ungdomsförenings lokal",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.52274980000001,
-        "lng": 22.528589,
-        "match": "name",
-        "gazetteerName": "normen",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
+      "description": "Hörnrummet mot normalskolan i rådhuset.",
+      "uses": [
+        {
+          "use": "föreningslokal"
+        }
+      ]
+    },
+    {
+      "name": "Haraldsfors",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Kraftstationen gav el till delar av Munsala och Nykarleby landskommun.",
+      "uses": [
+        {
+          "use": "kraftverk"
+        },
+        {
+          "use": "såg"
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Styrman dör i Irland",
-      "date": {
-        "year": 1872,
-        "month": 12,
-        "day": 18,
-        "circa": false
-      },
-      "description": "Styrmannen Anders Vilhelm Grenman från Nykarleby avled i Limerick på Irland.",
-      "people": [
-        "Anders Vilhelm Grenman"
-      ],
-      "places": []
-    },
-    {
-      "title": "Seminariet tar form",
-      "date": {
-        "year": 1873,
-        "circa": false
-      },
-      "description": "Lärare utnämndes till folkskollärarseminariet i Nykarleby och grundningsarbetet på seminarietomten hade börjat.",
-      "people": [
-        "J. Lindskog",
-        "F. V. Heikel",
-        "F. V. Illberg"
-      ],
-      "places": [
-        "Seminariet"
-      ]
-    },
-    {
-      "title": "Junistormen",
+      "title": "Storm i juni",
       "date": {
         "year": 1885,
-        "circa": false
+        "month": 6,
+        "circa": false,
+        "text": "Österbottniska Posten, 18 juni 1885"
       },
-      "description": "En av de svåraste sommarstormarna man upplevt fällde skog, förde bort tak och vållade störningar i stadens hamn.",
+      "description": "En våldsam junistorm 1885 gjorde störningar i Nykarlebys hamn och drev ett fartyg i land i Oravaisfjärden.",
       "people": [],
       "places": []
     },
     {
-      "title": "Övningsskolan hyr Smedsbacka",
-      "date": {
-        "year": 1900,
-        "month": 6,
-        "day": 1,
-        "circa": false
-      },
-      "description": "Seminariets övningsskola hyrde sal och kamrar för två år i Smedsbacka gård av August Andersson Smedsbacka.",
-      "people": [
-        "August Andersson Smedsbacka"
-      ],
-      "places": [
-        "Smedsbacka gård"
-      ]
-    },
-    {
-      "title": "Snöstormen",
+      "title": "Snöstormen 1912",
       "date": {
         "year": 1912,
-        "circa": false
+        "month": 10,
+        "circa": false,
+        "text": "de två senaste dagarna"
       },
-      "description": "En ovanligt häftig höststorm med snö fällde träd i staden och rev tak i Soklot och Munsala.",
+      "description": "En snöstorm i början av oktober 1912 fällde träd i Nykarleby, slet tak av hus i Socklot och rev telefonstolpar i Munsala.",
       "people": [
         "Johan Vik"
       ],
       "places": [
-        "Soklot",
-        "Munsala",
+        "Esplanaden",
         "Seminariet",
+        "Socklot",
+        "Munsala",
         "Udden"
       ]
     },
     {
-      "title": "Islossningen",
+      "title": "Slagsmål på höstmarknaden",
+      "date": {
+        "year": 1912,
+        "circa": false,
+        "text": "Österbottniska Posten, 4 oktober 1912"
+      },
+      "description": "Efter slagsmål under höstmarknaden i Nykarleby 1912 satt 22 personer i stadens häkte på fredagen.",
+      "people": [],
+      "places": [
+        "Finska arbetarföreningens hus",
+        "Andra kampen"
+      ]
+    },
+    {
+      "title": "Islossning i älven",
       "date": {
         "year": 1913,
         "month": 4,
         "day": 23,
-        "circa": false
+        "circa": false,
+        "text": "23 april"
       },
-      "description": "Islossningen höjde Nykarleby älv kraftigt vid Ragnörn och översvämmade vägen i Forsbytrakten.",
+      "description": "Isen gick i Nykarleby älv den 23 april 1913 och vattnet steg så att landsvägen i Forsby svämmade över.",
       "people": [],
       "places": [
         "Nykarleby älv",
@@ -521,77 +404,58 @@
       ]
     },
     {
-      "title": "Elektricitetsfrågan",
-      "date": {
-        "year": 1924,
-        "circa": false
-      },
-      "description": "En skribent i Wasa-Posten kritiserade stadens ledning för att forsen inte byggts ut och landsbygden fått el från Haraldsfors.",
-      "people": [],
-      "places": [
-        "Haraldsfors"
-      ]
-    },
-    {
       "title": "Möte om folkdräkt",
       "date": {
         "year": 1926,
         "month": 2,
         "day": 9,
-        "circa": false
+        "circa": false,
+        "text": "tisdag den 9 febr."
       },
-      "description": "Föreningar i Nykarleby socken kallades till möte i rådhuset om en enhetlig hembygdsdräkt.",
+      "description": "Einar Hedström kallade till möte i rådhuset den 9 februari 1926 om en gemensam folkdräkt för Nykarleby socken.",
       "people": [
         "Einar Hedström"
       ],
       "places": [
-        "Rådhuset"
+        "Nykarleby ungdomsförenings lokal"
       ]
     },
     {
-      "title": "Oktoberstormen",
+      "title": "Storm släcker ljuset",
       "date": {
         "year": 1927,
         "month": 10,
         "day": 2,
-        "circa": false
+        "circa": false,
+        "text": "söndagen den 2 dns"
       },
-      "description": "En våldsam storm höjde havet, fällde träd, skadade tak och släckte det elektriska ljuset.",
+      "description": "En storm den 2 oktober 1927 fällde träd i Nykarleby och slog ut det elektriska ljuset.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Höststormen 1912 blir till vinter på en natt: i Soklot far ett vedlidertak genom fönstret hos bonden Johan Vik, krossar en säng och slår hörnet av spisen medan familjen darrar i andra ändan av huset.",
-    "reason": "En dramatisk och visuell naturkatastrof med en nära ögat-scen.",
+    "pitch": "Oktober 1912: ett helt vedlidertak slungas genom fönstret i bonden Johan Viks stuga, krossar en säng och river spishörnet. Familjen sitter i rummet längst bort och klarar sig, medan fåren huttrar ute på holmarna.",
+    "reason": "Snöstormen ger stor dramatik i bild, men texten har bara några rader om varje händelse.",
     "characters": [
       "Johan Vik"
     ],
     "places": [
-      "Soklot"
+      "Socklot"
     ]
   },
   "pageType": "article",
   "relations": [
     {
+      "person": "E. O. Söderström",
+      "place": "Värnamo kvarn",
+      "relation": "owned"
+    },
+    {
       "person": "August Andersson Smedsbacka",
       "place": "Smedsbacka gård",
-      "relation": "owned",
-      "startYear": 1900,
-      "endYear": 1900
-    },
-    {
-      "person": "E. O. Söderström",
-      "place": "Vernamo kvarn",
-      "relation": "owned",
-      "startYear": 1912,
-      "endYear": 1912
-    },
-    {
-      "person": "G. Ahlström",
-      "place": "Barnbördshuset",
-      "relation": "ran"
+      "relation": "owned"
     }
   ],
   "images": [
@@ -612,6 +476,6 @@
   ],
   "contentHash": "4b0099467cc9049047e57b290af1e1ad915f083dc936654c1f820b9f345675f6",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:58:29.803Z"
 }

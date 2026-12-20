@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/tjarbrnv.htm",
   "title": "Tjärbrännaren i Nedervetil ur Furu-Jutte",
-  "summary": "I Petrus Nordmanns Furu-Jutte från 1912 möter en magister och pojken Janne en gammal tjärbrännare i Nedervetil. Gubben förklarar hur tallarna barkas i tre somrar och hur tjärdalen radas, täcks och bränns.",
+  "summary": "Den gamle tjärbrännaren Matts Barkskägg i Nedervetil lär en pojke och hans lärare hur man lockar fram skogens svarta märg. Petrus Nordmanns resebok från 1912 följer arbetet från den första barkningen till att tjäran rinner i tunnorna, och visar ett porträtt av tjärbrännaren Anders Palm.",
   "topics": [
-    "tjärbränning",
-    "Nedervetil",
-    "Furu-Jutte",
-    "hantverk"
+    "tjära",
+    "hantverk",
+    "resor",
+    "skog"
   ],
   "people": [
     {
@@ -15,6 +15,23 @@
       "roles": [
         "författare"
       ]
+    },
+    {
+      "name": "Johan Jakob Furu",
+      "alternateNames": [
+        "Furu-Jutte",
+        "Janne"
+      ],
+      "roles": [],
+      "description": "Pojken som följde med på resan genom de svenska landskapen."
+    },
+    {
+      "name": "Matts Barkskägg",
+      "alternateNames": [],
+      "roles": [
+        "tjärbrännare"
+      ],
+      "description": "Öknamn som pojken gav den gamle tjärbrännaren."
     },
     {
       "name": "Anders Palm",
@@ -28,7 +45,7 @@
       "alternateNames": [],
       "roles": [
         "talman",
-        "bondehövding"
+        "bonde"
       ]
     },
     {
@@ -37,25 +54,54 @@
       "birthYear": 1864,
       "deathYear": 1932,
       "roles": [
-        "tecknare",
-        "illustratör"
+        "tecknare"
       ]
     }
   ],
-  "places": [],
+  "places": [
+    {
+      "name": "Nedervetil",
+      "kind": "village",
+      "alternateNames": []
+    },
+    {
+      "name": "Slotte",
+      "kind": "farm",
+      "alternateNames": [
+        "Slotte i Nedervetil"
+      ],
+      "description": "Hemman i Nedervetil."
+    }
+  ],
   "events": [],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Den nyfikne pojken Janne hittar en gubbe han kallar Matts Barkskägg på gräsbacken, och med papyrossen i mun förklarar gubben hur man tvingar fram skogens svarta märg ur en tjärdal.",
-    "reason": "En färgstark gubbe, en frågvis pojke och en tydlig process att illustrera.",
-    "characters": [],
-    "places": []
+    "pitch": "Janne har sprungit runt i Nedervetil med våta byxor på jakt efter spökhus och kyrkklockor när han hittar en gammal tjärbrännare. På gräslindan får han höra hur man tvingar tallen att släppa sin tjära.",
+    "reason": "Livlig dialog mellan pojken och gubben, och ett spännande hantverk att rita.",
+    "characters": [
+      "Johan Jakob Furu",
+      "Matts Barkskägg"
+    ],
+    "places": [
+      "Nedervetil"
+    ]
   },
   "pageType": "story",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Carl Johan Slotte",
+      "place": "Slotte",
+      "relation": "lived"
+    },
+    {
+      "person": "Anders Palm",
+      "place": "Nedervetil",
+      "relation": "worked"
+    }
+  ],
   "images": [],
   "contentHash": "c776a8364de659901a91ac87661979049052072258bb53dc7e4d7261cfe79e24",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

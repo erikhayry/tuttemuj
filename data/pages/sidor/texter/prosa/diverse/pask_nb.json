@@ -1,21 +1,15 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/pask_nb.html",
-  "title": "Påsk i Nykarleby",
-  "summary": "Två gamla påsknotiser från Nykarleby: vid en brand på Isakas hemman långfredagen 1906 dog fyra får. En KFUM-resenär från Helsingfors berättar i en tidning 1902 om välbesökta möten i seminariets festsal och en kvällssamvaro för unga män.",
+  "title": "Nykarleby påsk i Nationalbibliotekets tidskrifter",
+  "summary": "Påsken 1902 fylldes seminariets festsal i Nykarleby när två gäster från KFUM i Helsingfors höll föredrag. Omkring hundra personer, mest unga män, stannade på samkvämet efteråt. En annan notis berättar att uthusen på Isakas hemman brann på långfredagen 1906 och att fyra får dog.",
   "topics": [
     "påsk",
-    "brand",
     "KFUM",
-    "tidningsnotiser"
+    "bränder",
+    "seminariet",
+    "tidningsklipp"
   ],
   "people": [
-    {
-      "name": "Schalin",
-      "alternateNames": [],
-      "roles": [
-        "seminariedirektor"
-      ]
-    },
     {
       "name": "Sucksdorff",
       "alternateNames": [],
@@ -24,29 +18,56 @@
       ]
     },
     {
+      "name": "Schalin",
+      "alternateNames": [],
+      "roles": [
+        "seminariedirektor"
+      ],
+      "description": "Lät gästerna bo hos sig."
+    },
+    {
       "name": "Bengts",
       "alternateNames": [],
       "roles": [
         "pastor",
-        "föreningsordförande"
+        "ordförande"
       ]
     }
   ],
   "places": [
     {
-      "name": "Isakas",
-      "kind": "farm",
-      "alternateNames": []
-    },
-    {
       "name": "Nykarleby seminarium",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Seminariet"
+      ],
+      "description": "Mötena hölls i festsalen.",
       "geo": {
         "lat": 63.5263663,
         "lng": 22.5260457,
         "match": "name",
         "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Isakas hemman",
+      "kind": "farm",
+      "alternateNames": [
+        "Isakas"
+      ],
+      "description": "Hemman nära Nykarleby där uthusen brann 1906."
+    },
+    {
+      "name": "Nykarleby station",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5264,
+        "lng": 22.5446,
+        "match": "name",
+        "gazetteerName": "nykarleby järnvägsstation",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -60,12 +81,29 @@
         "month": 4,
         "day": 13,
         "circa": false,
-        "text": "långfredagsmorgonen"
+        "text": "Långfredagsmorgonen [13 april]"
       },
-      "description": "Långfredagsmorgonen 1906 brann uthus på Isakas hemman nära Nykarleby, och fyra får omkom.",
+      "description": "Uthusen på Isakas hemman nära Nykarleby brann ner på långfredagen den 13 april 1906 och fyra får omkom.",
       "people": [],
       "places": [
-        "Isakas"
+        "Isakas hemman"
+      ]
+    },
+    {
+      "title": "KFUM på påskbesök",
+      "date": {
+        "year": 1902,
+        "circa": false,
+        "text": "Månadsblad, 1 april 1902"
+      },
+      "description": "Två företrädare för KFUM i Helsingfors höll påskmöten i seminariets festsal i Nykarleby 1902.",
+      "people": [
+        "Sucksdorff",
+        "Schalin",
+        "Bengts"
+      ],
+      "places": [
+        "Nykarleby seminarium"
       ]
     }
   ],
@@ -81,6 +119,6 @@
   "images": [],
   "contentHash": "eee654e9d6af6da9b5d1b1b436ea80d67f367da32a61528c878effad3e013fbf",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

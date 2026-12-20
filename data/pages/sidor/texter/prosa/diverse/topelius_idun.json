@@ -1,20 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/topelius_idun.html",
   "title": "I Zacharias Topelius hembygd",
-  "summary": "K. J. Hagfors beskrev 1899 i tidningen Idun Topelius hembygd: barndomshemmet Kuddnäs norr om staden och sommarstugan Majniemi på Alön. Seminarister köpte stugan 1897 och byggde upp den på den gamla platsen.",
+  "summary": "I vindsrummet åt söder på Kuddnäs läste Zacharias Topelius sina läxor och skrev sina första dikter. K. J. Hagfors visar runt i skaldens hembygd 1899: till gården med asparna, gravarna vid landsvägen och den lilla röda stugan Majniemi på Alön, som seminaristerna köpte och byggde upp igen 1897.",
   "topics": [
-    "Topelius",
-    "Kuddnäs",
-    "Majniemi",
-    "Alön",
-    "barndomshem"
+    "zacharias topelius",
+    "kuddnäs",
+    "majniemi",
+    "diktning"
   ],
   "people": [
     {
       "name": "K. J. Hagfors",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "skribent"
       ]
     },
     {
@@ -30,7 +29,16 @@
       "name": "Mikael Topelius",
       "alternateNames": [],
       "deathYear": 1850,
-      "roles": []
+      "roles": [],
+      "description": "Ett litet barn, begravt i Nykarleby."
+    },
+    {
+      "name": "Aina Topelius",
+      "alternateNames": [
+        "Aina"
+      ],
+      "roles": [],
+      "description": "Skaldens dotter som minns Kuddnäs i dikten Den eviga sommaren."
     }
   ],
   "places": [
@@ -38,6 +46,7 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Vitrappad gård mellan älven och landsvägen, ett par stenkast norr om staden.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -48,42 +57,17 @@
       }
     },
     {
-      "name": "Majniemi",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "sommarstuga"
-        }
+      "name": "Nykarleby begravningsplats",
+      "kind": "landmark",
+      "alternateNames": [
+        "Begravningsplatsen"
       ],
-      "geo": {
-        "lat": 63.5733301,
-        "lng": 22.4538428,
-        "match": "name",
-        "gazetteerName": "majniemi",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Alön",
-      "kind": "island",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.58288673778681,
-        "lng": 22.426419952651553,
-        "match": "name",
-        "gazetteerName": "alön",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
+      "description": "Här vilar skaldens mor och den lille Mikael Topelius."
     },
     {
       "name": "Nykarleby älv",
       "kind": "waterbody",
-      "alternateNames": [
-        "Nykarleby älf"
-      ],
+      "alternateNames": [],
       "geo": {
         "lat": 63.52143194693046,
         "lng": 22.524165959807195,
@@ -94,24 +78,78 @@
       }
     },
     {
-      "name": "Begravningsplatsen",
-      "kind": "landmark",
+      "name": "Nykarleby kyrka",
+      "kind": "building",
       "alternateNames": [],
+      "geo": {
+        "lat": 63.5225543,
+        "lng": 22.5261296,
+        "match": "name",
+        "gazetteerName": "kyrkan",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Alön",
+      "kind": "island",
+      "alternateNames": [],
+      "description": "Här metade skalden sommaren 1897.",
+      "geo": {
+        "lat": 63.58288673778681,
+        "lng": 22.426419952651553,
+        "match": "name",
+        "gazetteerName": "alön",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Majniemi",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Liten röd stuga med veranda på Alön, flyttad bort och återuppbyggd på sin gamla plats.",
       "uses": [
         {
-          "use": "begravningsplats"
+          "use": "sommarbostad"
         }
-      ]
+      ],
+      "nameOrigin": "Stugan fick namn efter skaldens maka.",
+      "geo": {
+        "lat": 63.5733301,
+        "lng": 22.4538428,
+        "match": "name",
+        "gazetteerName": "majniemi",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Majniemi återuppbyggs",
+      "title": "Topelius får sommarbostad på Alön",
+      "date": {
+        "year": 1855,
+        "circa": true,
+        "text": "I midten af 1850-talet"
+      },
+      "description": "I mitten av 1850-talet fick Zacharias Topelius sommarstugan Majniemi på Alön, där familjen bodde många somrar.",
+      "people": [
+        "Zacharias Topelius"
+      ],
+      "places": [
+        "Majniemi",
+        "Alön"
+      ]
+    },
+    {
+      "title": "Seminaristerna köper Majniemi",
       "date": {
         "year": 1897,
-        "circa": false
+        "circa": false,
+        "text": "År 1897"
       },
-      "description": "Nykarleby seminarister köpte Topelius sommarstuga Majniemi och byggde upp den på dess forna plats på Alön.",
+      "description": "Seminaristerna i Nykarleby köpte Majniemi 1897, flyttade stugan tillbaka till Alön och byggde upp den till skaldens minne.",
       "people": [],
       "places": [
         "Majniemi",
@@ -119,17 +157,18 @@
       ]
     },
     {
-      "title": "Topelius sista sommar på Alön",
+      "title": "Fest för Topelius på Majniemi",
       "date": {
         "year": 1897,
-        "circa": false
+        "month": 8,
+        "circa": false,
+        "text": "I början af augusti"
       },
-      "description": "Topelius bodde en tid på Alön och uppvaktades av Nykarlebybor på Majniemi.",
+      "description": "Nykarlebyborna höll en enkel fest för Zacharias Topelius på Majniemi i augusti 1897, hans sista sommar i hembygden.",
       "people": [
         "Zacharias Topelius"
       ],
       "places": [
-        "Alön",
         "Majniemi"
       ]
     }
@@ -144,6 +183,11 @@
     },
     {
       "person": "Zacharias Topelius",
+      "place": "Kuddnäs",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
       "place": "Majniemi",
       "relation": "lived"
     }
@@ -152,7 +196,8 @@
     {
       "image": 1,
       "places": [
-        "Kuddnäs"
+        "Kuddnäs",
+        "Nykarleby älv"
       ]
     },
     {
@@ -171,7 +216,8 @@
       "image": 4,
       "places": [
         "Majniemi"
-      ]
+      ],
+      "year": 1897
     },
     {
       "image": 5,
@@ -182,6 +228,6 @@
   ],
   "contentHash": "f7c0f657edd92b9e68a302b112aedeaca89fa2e0b2f4b29c212a7abf3e0df71b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

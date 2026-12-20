@@ -1,19 +1,22 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/rijf_kusmark.htm",
   "title": "Rijfska gården i Kusmark",
-  "summary": "Elisabeth Ek och Marita Brodin berättar om Rijfska gården i Kusmark i Skellefteå, byggd 1793 enligt traditionen efter Jacob Rijfs ritningar. Brodins anfader, urmakaren Jonas Lundmark, byggde 1807 om uret i Skellefteå landskyrka.",
+  "summary": "I byn Kusmark utanför Skellefteå står en tegelgård som den österbottniske byggmästaren Jacob Rijf ritade. Enligt traditionen byggde bonden Olof Persson den själv 1793. Sidan berättar också om urmakaren Jonas Olofsson Lundmark, som blind fortsatte att dra upp kyrkklockan i Skellefteå tills han föll ihjäl 1836.",
   "topics": [
-    "släkten Rijf",
+    "arkitektur",
+    "kyrkbyggare",
     "byggnadsminne",
-    "urmakare",
-    "Skellefteå"
+    "urmakare"
   ],
   "people": [
     {
       "name": "Jacob Rijf",
-      "alternateNames": [],
+      "alternateNames": [
+        "Rijf"
+      ],
       "roles": [
-        "arkitekt"
+        "arkitekt",
+        "byggmästare"
       ]
     },
     {
@@ -34,32 +37,35 @@
       ]
     },
     {
-      "name": "Marita Brodin",
-      "alternateNames": [],
-      "roles": []
-    },
-    {
-      "name": "Elisabeth Ek",
-      "alternateNames": [],
-      "roles": [
-        "skribent",
-        "fotograf"
-      ]
-    },
-    {
       "name": "Rolf Bergh",
       "alternateNames": [],
       "roles": [
         "arkitekt"
       ]
+    },
+    {
+      "name": "Marita Brodin",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Rijfska gården",
+      "name": "Rijfska gården i Kusmark",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Byggnadsminne i byn Kusmark i Skellefteå."
+      "alternateNames": [
+        "Rijfska gården"
+      ],
+      "description": "Tegelgård och byggnadsminne i Kusmark i Skellefteå."
+    },
+    {
+      "name": "Skellefteå landskyrka",
+      "kind": "building",
+      "alternateNames": [
+        "Landskyrkan"
+      ]
     }
   ],
   "events": [
@@ -70,43 +76,63 @@
         "circa": false,
         "text": "enligt muntlig tradition 1793"
       },
-      "description": "Enligt traditionen byggdes Rijfska gården i Kusmark 1793 av Olof Persson efter ritningar av Jacob Rijf.",
+      "description": "Bonden Olof Persson byggde enligt traditionen Rijfska gården i Kusmark 1793 efter Jacob Rijfs ritningar.",
       "people": [
         "Olof Persson",
         "Jacob Rijf"
       ],
       "places": [
-        "Rijfska gården"
+        "Rijfska gården i Kusmark"
+      ]
+    },
+    {
+      "title": "Urmakaren faller ihjäl",
+      "date": {
+        "year": 1836,
+        "month": 10,
+        "circa": false,
+        "text": "i oktober 1836"
+      },
+      "description": "Den blinde urmakaren Jonas Olofsson Lundmark föll ihjäl i oktober 1836 när han skulle dra upp kyrkuret i Skellefteå.",
+      "people": [
+        "Jonas Olofsson Lundmark"
+      ],
+      "places": [
+        "Skellefteå landskyrka"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Urmakaren Jonas, blind på gamla dagar, fortsätter att klättra upp i kyrktornet för att dra upp uret han byggt om, tills han en oktoberdag faller och dör på sin post.",
-    "reason": "Ett kort men gripande livsöde med tydlig dramatik.",
+    "pitch": "Var åttonde dag klättrar urmakaren Jonas upp i kyrktornet för att dra upp uret han själv byggt om. När han blir blind fortsätter han ändå, på känn, tills den oktoberdag då han tar ett steg fel.",
+    "reason": "Plikt, ålder och höjd i en stilla tragedi.",
     "characters": [
       "Jonas Olofsson Lundmark"
     ],
-    "places": []
+    "places": [
+      "Skellefteå landskyrka"
+    ]
   },
   "pageType": "article",
   "relations": [
     {
       "person": "Olof Persson",
-      "place": "Rijfska gården",
-      "relation": "built"
+      "place": "Rijfska gården i Kusmark",
+      "relation": "built",
+      "startYear": 1793,
+      "endYear": 1793
     }
   ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Rijfska gården"
+        "Rijfska gården i Kusmark"
       ]
     }
   ],
   "contentHash": "0240fdf0920fd9e1114bcc1a73d034d49be9b1a894d8f1f0fa129350ff33919b",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:17:55.913Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

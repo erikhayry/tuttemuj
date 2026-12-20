@@ -1,24 +1,27 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/reseminne_vl_98.html",
-  "title": "Ett litet reseminne 1898",
-  "summary": "Signaturen Vespertinus berättar 1898 om en resa till Nykarleby och en segeltur från Andra sjön till Topelius sommarstuga Majniemi på Alön. Resenären ser skaldens arbetsrum i vindskupan, skriver sitt namn i gästboken och kryssar hem i kvällen.",
+  "title": "Ett litet reseminne",
+  "summary": "En regnig sommar 1898 seglade signaturen Vespertinus från Andra sjön till Topelius sommarstuga Majniemi på Alören. Stugan hade sålts, men seminaristerna köpte tillbaka den och ställde den i ordning som förr. Resenären fick låna nyckeln, satt en stund i skaldens vindskupa och kryssade hem i kvällningen.",
   "topics": [
-    "reseminne",
+    "resor",
     "Topelius",
-    "skärgården",
-    "segling"
+    "segling",
+    "sommarliv",
+    "dikter"
   ],
   "people": [
     {
       "name": "Vespertinus",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "skribent"
       ]
     },
     {
-      "name": "Zachris Topelius",
-      "alternateNames": [],
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
       "roles": [
         "skald"
       ]
@@ -28,16 +31,64 @@
       "alternateNames": [],
       "roles": [
         "rådman"
+      ],
+      "description": "Topelius svåger, hade villa på Alören."
+    },
+    {
+      "name": "Mikael Lybeck",
+      "alternateNames": [
+        "Mikael"
+      ],
+      "roles": [
+        "diktare"
       ]
     }
   ],
   "places": [
     {
-      "name": "Andrasjön",
-      "kind": "district",
+      "name": "Majniemi",
+      "kind": "building",
       "alternateNames": [
-        "Andra sjön"
+        "Mainiemi"
       ],
+      "description": "Topelius sommarstuga på Alören, återköpt av seminaristerna.",
+      "uses": [
+        {
+          "use": "sommarstuga"
+        },
+        {
+          "use": "museum"
+        }
+      ],
+      "geo": {
+        "lat": 63.5733301,
+        "lng": 22.4538428,
+        "match": "name",
+        "gazetteerName": "majniemi",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Alören",
+      "kind": "island",
+      "alternateNames": [
+        "Alön"
+      ],
+      "geo": {
+        "lat": 63.58255571909249,
+        "lng": 22.428276413635153,
+        "match": "name",
+        "gazetteerName": "alören",
+        "gazetteerKind": "island",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Stadens lugna hamn med sommarvillor.",
       "uses": [
         {
           "use": "hamn"
@@ -53,42 +104,20 @@
       }
     },
     {
-      "name": "Majniemi",
-      "kind": "building",
-      "alternateNames": [
-        "Mainiemi"
-      ],
-      "uses": [
-        {
-          "use": "sommarbostad"
-        }
-      ],
-      "geo": {
-        "lat": 63.5733301,
-        "lng": 22.4538428,
-        "match": "name",
-        "gazetteerName": "majniemi",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Alön",
-      "kind": "island",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.58288673778681,
-        "lng": 22.426419952651553,
-        "match": "name",
-        "gazetteerName": "alön",
-        "gazetteerKind": "island",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Lybeckska bryggan",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [
+        "Lybeck'ska bryggan"
+      ],
+      "description": "Brygga på Alören nära det gamla skeppsvarvet."
+    },
+    {
+      "name": "Lybecks villa",
+      "kind": "building",
+      "alternateNames": [
+        "Lybecks villa på Alören"
+      ],
+      "description": "Rådman Lybecks villa på Alören."
     },
     {
       "name": "Stora bron",
@@ -101,19 +130,6 @@
         "gazetteerName": "stora bron",
         "gazetteerKind": "landmark",
         "source": "manual"
-      }
-    },
-    {
-      "name": "Nykarleby kyrka",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
       }
     },
     {
@@ -141,61 +157,44 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
-    },
-    {
-      "name": "Kovjoki station",
-      "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5240598,
-        "lng": 22.6970429,
-        "match": "name",
-        "gazetteerName": "kovjoki station",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
     }
   ],
   "events": [
     {
-      "title": "Smalspårsbanan under bygge",
+      "title": "Utflykt till Majniemi",
       "date": {
         "year": 1898,
-        "circa": false
+        "circa": false,
+        "text": "Vårt Land den 27 september 1898"
       },
-      "description": "År 1898 byggde Nykarleby en smalspårig järnväg från Kovjoki station till Andra sjön.",
-      "people": [],
+      "description": "Signaturen Vespertinus seglade sommaren 1898 från Andra sjön till Topelius sommarstuga Majniemi på Alören.",
+      "people": [
+        "Vespertinus"
+      ],
       "places": [
-        "Kovjoki station",
-        "Andrasjön"
+        "Majniemi",
+        "Alören",
+        "Andra sjön"
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Några vänner seglar i frisk bris till Alön, skruvar upp fönsterluckorna till Topelius stuga i solnedgången och känner skaldens ande i den trånga vindskupan innan de kryssar hem.",
-    "reason": "En stämningsfull utflykt med tydlig början, höjdpunkt och hemfärd.",
-    "characters": [
-      "Vespertinus",
-      "Zachris Topelius"
-    ],
-    "places": [
-      "Andrasjön",
-      "Alön",
-      "Majniemi"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "story",
   "relations": [
     {
-      "person": "Zachris Topelius",
+      "person": "Zacharias Topelius",
       "place": "Majniemi",
       "relation": "lived"
+    },
+    {
+      "person": "Lybeck",
+      "place": "Lybecks villa",
+      "relation": "owned"
     }
   ],
   "images": [],
   "contentHash": "f33bd4b6fd8920c559884056f2ed09f816d3211cae42baabec2725f03f5a668d",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:14:13.725Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

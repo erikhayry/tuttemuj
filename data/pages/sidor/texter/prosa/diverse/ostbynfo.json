@@ -1,25 +1,39 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/ostbynfo.htm",
-  "title": "Den österbottniska byn – förord och historisk kalender",
-  "summary": "Utdrag ur boken Den österbottniska byn med förord, innehåll och K. V. Åkerbloms kalender över Svenska Österbotten 1303–1897. Där noteras bland annat att Nykarleby fick stadsrättigheter 1620, trivialskolan invigdes 1641 och staden till största delen brann 1858.",
+  "title": "Den österbottniska byn",
+  "summary": "Mitt under kriget samlades minnen från de gamla österbottniska byarna i en bok, innan skiftena hunnit utplåna dem helt. Sidan har bokens förord, innehåll och K. V. Åkerbloms kalendarium från 1303 till 1897. Där finns bland annat Nykarlebys stadsprivilegier 1620, trivialskolans invigning 1641 och stadsbranden 1858.",
   "topics": [
+    "byar",
+    "kalendarium",
     "Österbotten",
-    "historisk kalender",
-    "byar"
+    "böcker",
+    "hembygd"
   ],
   "people": [
     {
       "name": "K. V. Åkerblom",
-      "alternateNames": [],
+      "alternateNames": [
+        "K.V. Åkerblom"
+      ],
       "roles": [
         "författare"
       ]
     },
     {
-      "name": "Thure Sandvik",
+      "name": "Helmer Smeds",
       "alternateNames": [],
       "roles": [
-        "författare"
+        "professor",
+        "redaktör"
+      ]
+    },
+    {
+      "name": "Tor Karsten",
+      "alternateNames": [],
+      "deathYear": 1942,
+      "roles": [
+        "professor",
+        "ordförande"
       ]
     },
     {
@@ -27,26 +41,42 @@
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
+      ],
+      "description": "Skrev om Kovjoki."
+    },
+    {
+      "name": "Thure Sandvik",
+      "alternateNames": [],
+      "roles": [
+        "författare"
+      ],
+      "description": "Skrev om Socklot."
     },
     {
       "name": "Klas Åkesson Tott",
       "alternateNames": [],
-      "roles": []
+      "roles": [
+        "greve"
+      ]
     },
     {
       "name": "Petter Klockars",
       "alternateNames": [],
       "deathYear": 1814,
       "roles": [
-        "talman för bondeståndet"
-      ]
+        "bondeståndets talman"
+      ],
+      "description": "Från Nykarleby, talman vid Borgå lantdag 1809."
     },
     {
-      "name": "Zachris Topelius",
-      "alternateNames": [],
+      "name": "Zacharias Topelius",
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
       "birthYear": 1818,
-      "roles": []
+      "roles": [
+        "författare"
+      ]
     },
     {
       "name": "Johan Jakob Bäck",
@@ -54,10 +84,66 @@
       "deathYear": 1879,
       "roles": [
         "folkkirurg"
-      ]
+      ],
+      "description": "Från Nykarleby socken."
+    },
+    {
+      "name": "Anders Svedberg",
+      "alternateNames": [],
+      "deathYear": 1889,
+      "roles": []
+    },
+    {
+      "name": "Jakob Knutsson Puss",
+      "alternateNames": [],
+      "roles": [
+        "nämndeman",
+        "riksdagsman"
+      ],
+      "description": "Från Munsala, valdes till riksdagsman 1686."
     }
   ],
   "places": [
+    {
+      "name": "Nykarleby trivialskola",
+      "kind": "building",
+      "alternateNames": [
+        "Trivialskolan"
+      ],
+      "uses": [
+        {
+          "use": "skola",
+          "startYear": 1641
+        }
+      ],
+      "geo": {
+        "lat": 63.521920603003906,
+        "lng": 22.52700863939408,
+        "match": "name",
+        "gazetteerName": "trivialskolan",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Nykarleby seminarium",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "seminarium",
+          "startYear": 1873
+        }
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "nykarleby seminarium",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
     {
       "name": "Socklot",
       "kind": "village",
@@ -85,23 +171,8 @@
       }
     },
     {
-      "name": "Nykarleby seminarium",
-      "kind": "building",
-      "alternateNames": [
-        "Nykarleby folkskollärarseminarium"
-      ],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "nykarleby seminarium",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
       "name": "Jutas",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [],
       "geo": {
         "lat": 63.4965492,
@@ -111,6 +182,19 @@
         "gazetteerKind": "district",
         "source": "manual"
       }
+    },
+    {
+      "name": "Munsala",
+      "kind": "village",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.45255479999999,
+        "lng": 22.4371037,
+        "match": "name",
+        "gazetteerName": "munsala",
+        "gazetteerKind": "village",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
@@ -118,7 +202,8 @@
       "title": "Nykarleby socken bildas",
       "date": {
         "year": 1607,
-        "circa": false
+        "circa": false,
+        "text": "1607"
       },
       "description": "Nykarleby socken bildades 1607.",
       "people": [],
@@ -130,9 +215,10 @@
         "year": 1620,
         "month": 9,
         "day": 7,
-        "circa": false
+        "circa": false,
+        "text": "1620, 7 sept."
       },
-      "description": "Nykarleby fick, liksom Gamlakarleby, stadsprivilegier i september 1620.",
+      "description": "Nykarleby och Gamlakarleby fick stadsprivilegier den 7 september 1620.",
       "people": [],
       "places": []
     },
@@ -142,37 +228,44 @@
         "year": 1641,
         "month": 2,
         "day": 3,
-        "circa": false
+        "circa": false,
+        "text": "1641, 3 febr."
       },
-      "description": "Trivialskolan i Nykarleby invigdes i februari 1641.",
+      "description": "Trivialskolan i Nykarleby invigdes den 3 februari 1641.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby trivialskola"
+      ]
     },
     {
-      "title": "Klas Tott får Nykarleby i förläning",
+      "title": "Grevskapet Carleborg",
       "date": {
         "year": 1652,
         "month": 3,
         "day": 20,
-        "circa": false
+        "circa": false,
+        "text": "1652, 20 mars"
       },
-      "description": "Klas Åkesson Tott fick 1652 Nykarleby med flera socknar i förläning, vilka bildade grevskapet Carleborg.",
+      "description": "Klas Åkesson Tott fick den 20 mars 1652 Nykarleby, Lappo, Ilmola och norra Vörå som grevskapet Carleborg.",
       "people": [
         "Klas Åkesson Tott"
       ],
       "places": []
     },
     {
-      "title": "Trivialskolan ska flyttas",
+      "title": "Trivialskolan ska flyttas till Vasa",
       "date": {
         "year": 1683,
         "month": 1,
         "day": 11,
-        "circa": false
+        "circa": false,
+        "text": "1683, 11 jan."
       },
-      "description": "Karl XI bestämde 1683 att trivialskolan i Nykarleby skulle flyttas till Vasa.",
+      "description": "Karl XI bestämde den 11 januari 1683 att trivialskolan i Nykarleby skulle flyttas till Vasa.",
       "people": [],
-      "places": []
+      "places": [
+        "Nykarleby trivialskola"
+      ]
     },
     {
       "title": "Slaget vid Jutas",
@@ -180,25 +273,27 @@
         "year": 1808,
         "month": 9,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "1808, 13 sept."
       },
-      "description": "Slaget vid Jutas utkämpades i september 1808.",
+      "description": "Slaget vid Jutas söder om Nykarleby stod den 13 september 1808.",
       "people": [],
       "places": [
         "Jutas"
       ]
     },
     {
-      "title": "Topelius föds",
+      "title": "Zacharias Topelius föds",
       "date": {
         "year": 1818,
         "month": 1,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "1818, 14 jan."
       },
-      "description": "Zachris Topelius föddes i Nykarleby i januari 1818.",
+      "description": "Zacharias Topelius föddes i Nykarleby den 14 januari 1818.",
       "people": [
-        "Zachris Topelius"
+        "Zacharias Topelius"
       ],
       "places": []
     },
@@ -208,21 +303,23 @@
         "year": 1858,
         "month": 1,
         "day": 13,
-        "circa": false
+        "circa": false,
+        "text": "1858, 13 jan."
       },
-      "description": "Större delen av Nykarleby stad brann ned i januari 1858.",
+      "description": "Större delen av Nykarleby stad brann ner den 13 januari 1858.",
       "people": [],
       "places": []
     },
     {
-      "title": "Seminariet öppnas",
+      "title": "Seminariet öppnar",
       "date": {
         "year": 1873,
         "month": 9,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "1873 1 sept."
       },
-      "description": "Folkskollärarseminariet i Nykarleby öppnades i september 1873.",
+      "description": "Nykarleby folkskollärarseminarium öppnade den 1 september 1873.",
       "people": [],
       "places": [
         "Nykarleby seminarium"
@@ -235,6 +332,6 @@
   "images": [],
   "contentHash": "8e2aff2aa94fd0fb207458d87de58471a56b6d87b39371d3c68d420e90815b4f",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

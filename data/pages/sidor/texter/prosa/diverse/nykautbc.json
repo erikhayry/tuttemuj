@@ -1,19 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nykautbc.htm",
   "title": "Nykarleby utbildningscentral",
-  "summary": "Nils-Erik Nykvist minns sin rekrytutbildning i Nykarleby, där skolområdet väster om älven blev kaserner. Man övade vid Andrasjön och Jutas, svor faneden i Nykarleby kyrka, for hem till julen utan permission och marscherade sedan till Kovjoki.",
+  "summary": "Under kriget blev skolområdet väster om älven i Nykarleby en utbildningscentral där unga rekryter övades. Nils-Erik Nykvist minns manövrar vid Andra sjön och Jutas, straffmarscher till Munsala kyrka och hur nästan alla smet hem till jul utan permission. Efter eden i Nykarleby kyrka väntade fronten.",
   "topics": [
-    "andra världskriget",
+    "fortsättningskriget",
     "rekrytutbildning",
-    "militär"
+    "militär",
+    "jul",
+    "minnen"
   ],
   "people": [
     {
       "name": "Nils-Erik Nykvist",
       "alternateNames": [],
       "roles": [
-        "författare",
-        "soldat"
+        "rekryt",
+        "författare"
       ]
     },
     {
@@ -26,35 +28,40 @@
   ],
   "places": [
     {
-      "name": "Nykarleby kyrka",
+      "name": "Nykarleby utbildningscentral",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5225543,
-        "lng": 22.5261296,
-        "match": "name",
-        "gazetteerName": "kyrkan",
-        "gazetteerKind": "building",
-        "source": "nkby-2018"
-      }
+      "description": "Militär utbildningscentral på skolområdet väster om älven.",
+      "uses": [
+        {
+          "use": "militärutbildning"
+        },
+        {
+          "use": "skola"
+        }
+      ]
     },
     {
-      "name": "Nykarleby älv",
-      "kind": "waterbody",
-      "alternateNames": [],
+      "name": "Kristliga folkhögskolan",
+      "kind": "building",
+      "alternateNames": [
+        "Kristliga Folkhögskolans huvudbyggnad"
+      ],
+      "description": "Soldater fotograferades framför huvudbyggnaden.",
       "geo": {
-        "lat": 63.52143194693046,
-        "lng": 22.524165959807195,
+        "lat": 63.5275083,
+        "lng": 22.5269437,
         "match": "name",
-        "gazetteerName": "nykarleby älv",
-        "gazetteerKind": "waterbody",
+        "gazetteerName": "kristliga folkhögskolan i nykarleby",
+        "gazetteerKind": "building",
         "source": "manual"
       }
     },
     {
-      "name": "Andrasjön",
-      "kind": "district",
+      "name": "Andra sjön",
+      "kind": "waterbody",
       "alternateNames": [],
+      "description": "Övningsområde för rekryterna.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -66,13 +73,9 @@
     },
     {
       "name": "Jutas",
-      "kind": "district",
+      "kind": "village",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "övningsfält"
-        }
-      ],
+      "description": "Här hölls en större manöver med övernattning i ungdomslokalen och i tält.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -83,28 +86,16 @@
       }
     },
     {
-      "name": "Kristliga Folkhögskolan",
+      "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
+      "description": "Här svor rekryterna faneden.",
       "geo": {
-        "lat": 63.5275083,
-        "lng": 22.5269437,
+        "lat": 63.5225543,
+        "lng": 22.5261296,
         "match": "name",
-        "gazetteerName": "kristliga folkhögskolan i nykarleby",
+        "gazetteerName": "kyrkan",
         "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Kovjoki",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.54094130000001,
-        "lng": 22.696428,
-        "match": "name",
-        "gazetteerName": "kovjoki",
-        "gazetteerKind": "village",
         "source": "nkby-2018"
       }
     }
@@ -112,15 +103,15 @@
   "events": [],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Unga rekryter byter civila kläder mot uniform i Nykarleby, smyger förbi vakterna under en manöver i Jutas och far till slut hem till julen utan permission, medan befälet tiger.",
-    "reason": "Vardag, busstreck och allvar inför fronten ger en tydlig berättelse med scener.",
+    "pitch": "Unga rekryter övar krig i skogarna runt Nykarleby, smiter till flickvänner under manövern vid Jutas och marscherar till Munsala kyrka som straff. När julen kommer åker nästan hela garnisonen hem utan lov, och officerarna tiger. Sedan marscherar de till tåget i Kovjoki och fronten.",
+    "reason": "Pojkstreck och värme får tyngd av att läsaren vet vart tåget går.",
     "characters": [
       "Nils-Erik Nykvist"
     ],
     "places": [
       "Jutas",
-      "Nykarleby kyrka",
-      "Kovjoki"
+      "Andra sjön",
+      "Nykarleby kyrka"
     ]
   },
   "pageType": "story",
@@ -129,18 +120,18 @@
     {
       "image": 1,
       "places": [
-        "Kristliga Folkhögskolan"
+        "Kristliga folkhögskolan"
       ]
     },
     {
       "image": 2,
       "places": [
-        "Kristliga Folkhögskolan"
+        "Kristliga folkhögskolan"
       ]
     }
   ],
   "contentHash": "da13e86461e40c8cd3001ac4b5ce55ec7431caad0b645f631e1a12e7cf353803",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:11:56.190Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

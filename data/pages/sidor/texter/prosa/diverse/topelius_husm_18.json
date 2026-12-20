@@ -1,15 +1,21 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/topelius_husm_18.html",
-  "title": "Zacharias Topelius och 100-årsminnet",
-  "summary": "Nadine Topelius skrev 1918 i Husmodern om Zacharias Topelius, född på Kuddnäs invid Nykarleby 1818. Texten följer författarbanan till hemmet Björkudden i Sibbo och sommarstugan Majniemi vid Nykarleby.",
+  "title": "Zacharias Topelius och 100-årsminnet i Husmodern 1918",
+  "summary": "Sommaren 1897 fick Zacharias Topelius tillbaka sin gamla sommarstuga Majniemi som en överraskning. Seminariets lärare och elever hade samlat in pengar, köpt stugan och inrett den som förr, och skalden gick runt och hälsade på varje möbel. Nadine Topelius berättar om hans liv till hundraårsminnet.",
   "topics": [
-    "Topelius",
-    "100-årsminne",
+    "zacharias topelius",
+    "majniemi",
     "biografi",
-    "Kuddnäs",
-    "Majniemi"
+    "minnesfest"
   ],
   "people": [
+    {
+      "name": "Nadine Topelius",
+      "alternateNames": [],
+      "roles": [
+        "skribent"
+      ]
+    },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [
@@ -19,25 +25,24 @@
       "birthYear": 1818,
       "deathYear": 1898,
       "roles": [
-        "skald",
+        "författare",
         "professor",
         "rektor"
       ]
     },
     {
-      "name": "Zacharias Topelius d. ä.",
+      "name": "Zacharias Topelius d.ä.",
       "alternateNames": [],
       "roles": [
-        "medicine doktor",
+        "läkare",
         "runosamlare"
       ]
     },
     {
       "name": "Sophie Topelius",
-      "alternateNames": [
-        "Sophie Schalin"
-      ],
-      "roles": []
+      "alternateNames": [],
+      "roles": [],
+      "description": "Skaldens syster, gift med prosten Schalin."
     },
     {
       "name": "Johan Ludvig Runeberg",
@@ -49,21 +54,16 @@
     {
       "name": "Eva Topelius",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Skaldens yngsta dotter, värdinna på Björkudden."
     },
     {
       "name": "Toini Topelius",
       "alternateNames": [],
       "roles": [
         "författare"
-      ]
-    },
-    {
-      "name": "Nadine Topelius",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Skaldens dotter."
     },
     {
       "name": "Selma Lagerlöf",
@@ -90,12 +90,11 @@
     {
       "name": "Majniemi",
       "kind": "building",
-      "alternateNames": [
-        "Mainiemi"
-      ],
+      "alternateNames": [],
+      "description": "Topelius sommarställe, återköpt och återinrett av seminariets lärare och elever.",
       "uses": [
         {
-          "use": "sommarställe"
+          "use": "sommarbostad"
         }
       ],
       "geo": {
@@ -111,19 +110,33 @@
       "name": "Björkudden",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Topelius hem i Sibbo."
+      "description": "Topelius hem i Sibbo från 1879."
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
     }
   ],
   "events": [
     {
-      "title": "Topelius föds",
+      "title": "Zacharias Topelius föds",
       "date": {
         "year": 1818,
         "month": 1,
         "day": 14,
-        "circa": false
+        "circa": false,
+        "text": "d. 14 januari 1818"
       },
-      "description": "Zacharias Topelius föddes på Kuddnäs gård invid Nykarleby.",
+      "description": "Zacharias Topelius föddes på Kuddnäs invid Nykarleby den 14 januari 1818.",
       "people": [
         "Zacharias Topelius"
       ],
@@ -132,39 +145,34 @@
       ]
     },
     {
-      "title": "Majniemi återlämnas till Topelius",
+      "title": "Topelius får Majniemi tillbaka",
       "date": {
-        "year": 1895,
+        "year": 1897,
         "month": 7,
         "day": 15,
-        "circa": false
+        "circa": false,
+        "text": "den 15 juli 1897"
       },
-      "description": "Nykarleby seminariums lärare och elever överlämnade nycklarna till den återinredda stugan Majniemi åt Topelius.",
+      "description": "Under sitt sista besök i Nykarleby fick Zacharias Topelius nycklarna till sitt forna sommarhem Majniemi, som seminariets lärare och elever hade köpt tillbaka.",
       "people": [
         "Zacharias Topelius"
       ],
       "places": [
         "Majniemi"
       ]
-    },
-    {
-      "title": "Topelius avlider",
-      "date": {
-        "year": 1898,
-        "month": 3,
-        "day": 12,
-        "circa": false
-      },
-      "description": "Zacharias Topelius dog i sitt hem Björkudden i Sibbo.",
-      "people": [
-        "Zacharias Topelius"
-      ],
-      "places": [
-        "Björkudden"
-      ]
     }
   ],
-  "comicCandidate": null,
+  "comicCandidate": {
+    "potential": "medium",
+    "pitch": "Den gamle skalden återvänder till Nykarleby en sista gång. Seminaristerna räcker honom nycklarna till sommarstugan han sålt för länge sedan, och han går leende från möbel till möbel och stryker dem med handen.",
+    "reason": "En varm återkomst med en stark överraskning och få men tydliga scener.",
+    "characters": [
+      "Zacharias Topelius"
+    ],
+    "places": [
+      "Majniemi"
+    ]
+  },
   "pageType": "article",
   "relations": [
     {
@@ -176,15 +184,25 @@
     },
     {
       "person": "Zacharias Topelius",
+      "place": "Majniemi",
+      "relation": "lived"
+    },
+    {
+      "person": "Zacharias Topelius",
       "place": "Björkudden",
       "relation": "lived",
       "startYear": 1879,
       "endYear": 1898
+    },
+    {
+      "person": "Eva Topelius",
+      "place": "Björkudden",
+      "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "f8d5f7b70dcbadc5faa069c0d1694935043b0f42075dc54fc946bdfe365ec20d",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T01:10:53.391Z"
 }

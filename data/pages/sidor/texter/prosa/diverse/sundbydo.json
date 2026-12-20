@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/sundbydo.htm",
-  "title": "Gästgivars och Sammols-Ros i Sundby",
-  "summary": "Vilhelm Sandnäs berättar om det stora vita Gästgivars hus i Sundby, byggt på 1700-talet av virke ämnat för Larsmo kyrka och senare livlig gästgivargård. Han tecknar också Rosa Hålländer, Sammols-Ros, byns levande uppslagsbok.",
+  "title": "Gästgivars och Sammols-Ros i Sundby av Vilhelm Sandnäs",
+  "summary": "Den stora vita gården Gästgivars i Sundby byggdes på 1700-talet av timmer som var tänkt för Larsmo kyrka. Här väntade hållkarlar på skjuts, och ryska ämbetsmän slängde slantar i leran åt småpojkar. I en röd stuga vid skogen bodde Rosa Hålländer, \"Sammols-Ros\", som visste allt om alla.",
   "topics": [
-    "Sundby",
     "gästgiveri",
     "byggnader",
-    "byoriginal"
+    "bymiljö",
+    "original"
   ],
   "people": [
     {
@@ -19,31 +19,32 @@
     {
       "name": "Rosa Hålländer",
       "alternateNames": [
-        "Sammols-Ros",
-        "Ros"
+        "Ros",
+        "Sammols-Ros"
       ],
+      "roles": [],
+      "description": "Bodde ensam i en röd stuga och kallas byns levande lexikon."
+    },
+    {
+      "name": "Doris Liljeström",
+      "alternateNames": [],
       "roles": []
     },
     {
       "name": "Zacharias Topelius",
       "alternateNames": [],
       "roles": [
-        "författare"
-      ]
+        "diktare"
+      ],
+      "description": "Åkte på utflykt till Sundby den 5 augusti 1837."
     },
     {
       "name": "Jacob Rijf",
       "alternateNames": [],
       "roles": [
         "byggmästare"
-      ]
-    },
-    {
-      "name": "Doris Liljeström",
-      "alternateNames": [],
-      "roles": [
-        "författare"
-      ]
+      ],
+      "description": "Byggmästare för Larsmo kyrka."
     }
   ],
   "places": [
@@ -51,9 +52,10 @@
       "name": "Gästgivars",
       "kind": "building",
       "alternateNames": [
-        "Gästgivars i Sundby"
+        "Gästgivars i Sundby",
+        "Sundby gästgiveri"
       ],
-      "description": "Stor vit tvåvåningsgård i Sundby.",
+      "description": "Stor vit tvåvåningsgård från mitten av 1700-talet, byggd för fyra familjer. Brann ner 1981 men byggdes upp igen.",
       "uses": [
         {
           "use": "gästgiveri"
@@ -61,33 +63,28 @@
       ]
     },
     {
+      "name": "Sammols-Ros stuga",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Liten röd stuga vid berget och tallskogen på vägen till Kristoffers i Sundby."
+    },
+    {
       "name": "Sundby",
       "kind": "village",
-      "alternateNames": []
-    },
-    {
-      "name": "Kristoffers",
-      "kind": "farm",
-      "alternateNames": [
-        "Kristoffers i Sundby"
-      ]
-    },
-    {
-      "name": "Larsmo kyrka",
-      "kind": "building",
       "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Topelius besöker Sundby",
+      "title": "Topelius far till Sundby",
       "date": {
         "year": 1837,
         "month": 8,
         "day": 5,
-        "circa": false
+        "circa": false,
+        "text": "Den 5 augusti 1837"
       },
-      "description": "Zacharias Topelius gjorde en utflykt med chäs till Sundby.",
+      "description": "Zacharias Topelius gjorde en utflykt med häst och vagn till Sundby den 5 augusti 1837.",
       "people": [
         "Zacharias Topelius"
       ],
@@ -96,40 +93,39 @@
       ]
     },
     {
-      "title": "Gästgiveriet brinner",
+      "title": "Gästgivars brinner",
       "date": {
         "year": 1981,
-        "circa": false
+        "circa": false,
+        "text": "1981"
       },
-      "description": "Gästgiveriet i Sundby brann ner och byggdes sedan upp igen.",
+      "description": "Det gamla gästgiveriet i Sundby brann ner 1981 men byggdes upp på nytt.",
       "people": [],
       "places": [
-        "Gästgivars",
-        "Sundby"
+        "Gästgivars"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "På den leriga gästgivargården blåser postbudet i hornet medan höga ryska herrar roar sig med att kasta kopparslantar i höstgyttjan, och byns småpojkar dyker huvudstupa efter dem.",
-    "reason": "En livlig och visuell scen med tydliga klasskontraster.",
+    "pitch": "Postbudet blåser i sitt horn vid Gästgivars i Sundby. Medan hästarna byts roar sig höga ryska herrar med att kasta kopparslantar i höstgyttjan och se byns småpojkar kasta sig efter dem.",
+    "reason": "En kort men mycket bildstark scen om makt, skratt och lera.",
     "characters": [],
     "places": [
-      "Gästgivars",
-      "Sundby"
+      "Gästgivars"
     ]
   },
-  "pageType": "story",
+  "pageType": "article",
   "relations": [
     {
       "person": "Rosa Hålländer",
-      "place": "Sundby",
+      "place": "Sammols-Ros stuga",
       "relation": "lived"
     }
   ],
   "images": [],
   "contentHash": "17eb5bf8c89ed03b813566fb4032d085fae06ecd58977da17eaa92f8c236fd97",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:58:29.803Z"
 }

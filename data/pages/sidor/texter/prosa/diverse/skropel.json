@@ -1,17 +1,19 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/skropel.htm",
   "title": "Skropel-Jobb och Pretty Maj",
-  "summary": "J. R. Backlund berättar om gårdfarihandlaren Skropel Jobb, som i fyllan förfrös och brände sina händer och måste amputera dem. Tillsammans med den driftiga Pretty Maj fortsatte han handeln, gifte sig med henne och slutade på Topeliushemmet.",
+  "summary": "Gårdfarihandlaren Skropel Jobb förlorade båda händerna när han somnade berusad med dem i glöden på en bondes spis. På vägen mötte han Pretty Maj, som drog hans kärra och blev hans hjälp i allt. De fick till slut gifta sig på Topeliushemmet, trots frågor om vad som passade sig för fattighjon.",
   "topics": [
     "original",
     "gårdfarihandel",
-    "brännvin",
-    "ålderdomshem"
+    "kärlek",
+    "fattigdom",
+    "berättelser"
   ],
   "people": [
     {
       "name": "Skropel Jobb",
       "alternateNames": [
+        "Skropel-Jobb",
         "Jobb"
       ],
       "roles": [
@@ -25,7 +27,7 @@
         "Maj"
       ],
       "roles": [
-        "handlande"
+        "gårdfarihandlare"
       ]
     },
     {
@@ -38,12 +40,14 @@
   ],
   "places": [
     {
-      "name": "Topeli-Åldrings-Hem",
+      "name": "Topeliushemmet",
       "kind": "building",
       "alternateNames": [
-        "Topelihem",
-        "Topelihemmet"
+        "Topeli-Åldrings-Hem",
+        "Topelihemmet",
+        "Topelihem"
       ],
+      "description": "Åldringshem där Jobb och Maj bodde.",
       "uses": [
         {
           "use": "ålderdomshem"
@@ -51,12 +55,14 @@
       ]
     },
     {
-      "name": "Herlers liköraffär",
+      "name": "Herlers spritaffär",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Herlers liköraffär"
+      ],
       "uses": [
         {
-          "use": "liköraffär"
+          "use": "butik"
         }
       ]
     },
@@ -77,15 +83,14 @@
   "events": [],
   "comicCandidate": {
     "potential": "high",
-    "pitch": "Gårdfarihandlaren Jobb somnar full med händerna i glöden och förlorar båda. Den lilla Pretty Maj slår sig ihop med honom, åker i hans kärra och lockar honom hem med brännvinskaggen.",
-    "reason": "Två udda original, en dramatisk olycka och varm, komisk kärlek.",
+    "pitch": "En frusen och full handelsman sover med händerna i glöden och vaknar utan dem. Längs landsvägen möter han en liten kvinna som lägger sina strumpeband på hans kärra och tar tag i skalmarna. I uppförsbackarna skjuter han på, i nedförsbackarna får han åka, ända in i äktenskapet på ålderdomshemmet.",
+    "reason": "Mörk humor, värme och två oförglömliga figurer på väg genom bygden.",
     "characters": [
       "Skropel Jobb",
       "Pretty Maj"
     ],
     "places": [
-      "Topeli-Åldrings-Hem",
-      "Herlers liköraffär",
+      "Topeliushemmet",
       "Torget"
     ]
   },
@@ -93,23 +98,18 @@
   "relations": [
     {
       "person": "Skropel Jobb",
-      "place": "Topeli-Åldrings-Hem",
+      "place": "Topeliushemmet",
       "relation": "lived"
     },
     {
       "person": "Pretty Maj",
-      "place": "Topeli-Åldrings-Hem",
+      "place": "Topeliushemmet",
       "relation": "lived"
-    },
-    {
-      "person": "Skropel Jobb",
-      "place": "Topeli-Åldrings-Hem",
-      "relation": "died"
     }
   ],
   "images": [],
   "contentHash": "61f3caf338e39c320835d9735952c56ad7bee787a3a86a473fcdbfa199402854",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-30T03:24:56.844Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

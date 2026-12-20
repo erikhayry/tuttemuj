@@ -1,12 +1,13 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nodar1867.html",
   "title": "Nödåret 1867 i svenska dagstidningar",
-  "summary": "Nya Dagligt Allehanda rapporterar 1867 om hungersnöden i Österbotten, där bönder bytte tjära mot mjöl och kött blev osålt på torget i Nykarleby. I september berättas om en oväntat god skörd.",
+  "summary": "Sommaren 1867 rapporterade svenska tidningar om hungersnöden i Österbotten, där bönder bytte tjära mot mjöl i kuststäderna. På torget i Nykarleby bjöds nötkött ut utan att någon köpte. I slutet av augusti kom bättre nyheter: de åkrar som var väl skötta gav en oväntat god skörd, men många låg osådda och allmogen var djupt skuldsatt.",
   "topics": [
     "nödåren",
     "hungersnöd",
+    "jordbruk",
     "skörd",
-    "tidningsnotiser"
+    "tidningsklipp"
   ],
   "people": [],
   "places": [
@@ -14,9 +15,14 @@
       "name": "Torget",
       "kind": "landmark",
       "alternateNames": [
-        "Nykarleby torg"
+        "Torget i Nykarleby"
       ],
-      "description": "Här utbjöds nötkött utan att finna köpare.",
+      "description": "Här bjöds nötkött ut till salu under nödåret 1867.",
+      "uses": [
+        {
+          "use": "torghandel"
+        }
+      ],
       "geo": {
         "lat": 63.522438,
         "lng": 22.528594,
@@ -29,43 +35,46 @@
   ],
   "events": [
     {
-      "title": "Hungersnöden",
+      "title": "Nötkött utan köpare på torget",
       "date": {
         "year": 1867,
-        "month": 8,
-        "circa": false
+        "circa": false,
+        "text": "Nya Dagligt Allehanda 10 augusti 1867"
       },
-      "description": "Sommaren 1867 rådde hungersnöd i Österbotten och bönder försökte byta tjära mot mjöl i kuststäderna, däribland Nykarleby.",
+      "description": "Under hungersnöden 1867 bjöds gott nötkött ut på torget i Nykarleby utan att finna köpare.",
       "people": [],
       "places": [
         "Torget"
       ]
     },
     {
-      "title": "God skörd",
+      "title": "Oväntat god skörd i Nykarleby",
       "date": {
         "year": 1867,
         "month": 8,
         "day": 24,
-        "circa": false
+        "circa": false,
+        "text": "den 24 augusti"
       },
-      "description": "Den 24 augusti 1867 meddelades från Nykarleby att skörden gav ett bättre resultat än väntat, även om nöden inte var förbi.",
+      "description": "I augusti 1867 rapporterades från Nykarleby att de väl brukade åkrarna gav en oväntat god skörd efter en vinter då många ätit halm och mossa.",
       "people": [],
       "places": []
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Efter en vinter på halm och mossa smakar folk åter rent bröd av den nya skörden och gråter av glädje.",
-    "reason": "En stark vändning från nöd till lättnad, men bara antydd.",
+    "pitch": "Efter en vinter på halm och mossa smakar folk i Nykarlebytrakten rent bröd igen och gråter av glädje. Samtidigt står andra åkrar osådda och skulderna växer.",
+    "reason": "Det första riktiga brödet efter svälten är en stark och enkel scen.",
     "characters": [],
-    "places": []
+    "places": [
+      "Torget"
+    ]
   },
   "pageType": "article",
   "relations": [],
   "images": [],
   "contentHash": "a53f071517e82f3ff3bd6cf146aa6f843fd95f44fc005f73b4d99c80b0e64971",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:07:01.346Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

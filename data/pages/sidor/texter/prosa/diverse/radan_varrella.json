@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/radan_varrella.html",
-  "title": "Radan varrella – järnvägsstationerna i Kovjoki och Nykarleby (på finska)",
-  "summary": "Jussi Iltanen berättar på finska om stationerna i Kovjoki och Nykarleby. Staden byggde 1899 en smalspårig bana till Kovjoki och Andrasjön och sålde den 1916. Statens nya bana öppnade 1949, men persontrafiken upphörde 1956 och spåret revs 1983.",
+  "title": "Radan varrella",
+  "summary": "Nykarleby har haft två järnvägar till Kovjoki, och ingen av dem blev lönsam. Den smalspåriga från 1899 gick genom staden ända till Andra sjön och såldes 1916. Den bredspåriga öppnade 1949, men persontågen slutade gå redan 1956 och rälsen revs 1983. Texten är på finska och berättar också om stationshusen och museijärnvägen.",
   "topics": [
     "järnväg",
-    "Nykarlebybanan",
     "stationer",
-    "finska språket"
+    "arkitektur",
+    "transport"
   ],
   "people": [
     {
@@ -23,33 +23,31 @@
       "deathYear": 1886,
       "roles": [
         "byggnadsplanerare"
-      ]
+      ],
+      "description": "Ritade troligen typritningarna bakom Kovjoki stationshus."
     }
   ],
   "places": [
-    {
-      "name": "Kovjoki",
-      "kind": "village",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.54094130000001,
-        "lng": 22.696428,
-        "match": "name",
-        "gazetteerName": "kovjoki",
-        "gazetteerKind": "village",
-        "source": "nkby-2018"
-      }
-    },
     {
       "name": "Kovjoki station",
       "kind": "building",
       "alternateNames": [
         "Kovjoen asema"
       ],
+      "description": "Station från 1886 vid Uleåborgsbanan, byggd efter samma ritning som Bennäs.",
       "uses": [
         {
-          "use": "station",
-          "startYear": 1886
+          "use": "järnvägsstation",
+          "startYear": 1886,
+          "endYear": 1983
+        },
+        {
+          "use": "postkontor",
+          "endYear": 1999
+        },
+        {
+          "use": "kafé",
+          "endYear": 1999
         }
       ],
       "geo": {
@@ -64,8 +62,17 @@
     {
       "name": "Nykarleby station",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Smalspårsbanans station i stadens sydöstra hörn.",
+      "alternateNames": [
+        "Uudenkaarlepyyn asema"
+      ],
+      "description": "Station från 1948 nordost om centrum, senare privatägd. Den smalspåriga banans station låg i stadens sydöstra hörn.",
+      "uses": [
+        {
+          "use": "järnvägsstation",
+          "startYear": 1949,
+          "endYear": 1982
+        }
+      ],
       "geo": {
         "lat": 63.5264,
         "lng": 22.5446,
@@ -76,21 +83,21 @@
       }
     },
     {
-      "name": "Nykarleby statsbanestation",
-      "kind": "building",
+      "name": "Nykarleby järnväg",
+      "kind": "landmark",
       "alternateNames": [],
-      "description": "Statsjärnvägens station nordost om staden, byggd 1948.",
+      "description": "Smalspårig bana 1899–1916 från Kovjoki till Andra sjön, senare bredspårig 1949–1982.",
       "uses": [
         {
-          "use": "station"
+          "use": "järnväg",
+          "startYear": 1899,
+          "endYear": 1916
+        },
+        {
+          "use": "järnväg",
+          "startYear": 1949,
+          "endYear": 1982
         }
-      ]
-    },
-    {
-      "name": "Nykarleby järnväg",
-      "kind": "other",
-      "alternateNames": [
-        "Uudenkaarlepyyn rata"
       ],
       "geo": {
         "lat": 63.52536667468017,
@@ -102,11 +109,24 @@
       }
     },
     {
-      "name": "Andrasjön",
-      "kind": "district",
+      "name": "Nykarleby museijärnväg",
+      "kind": "landmark",
       "alternateNames": [
-        "Andra sjön"
+        "Uudenkaarlepyyn museorautatie"
       ],
+      "description": "Ett par kilometer smalspårig museibana på den gamla banvallen vid Kovjoki.",
+      "uses": [
+        {
+          "use": "museijärnväg",
+          "startYear": 1989
+        }
+      ]
+    },
+    {
+      "name": "Andra sjön",
+      "kind": "waterbody",
+      "alternateNames": [],
+      "description": "Banans slutpunkt vid hamnen.",
       "geo": {
         "lat": 63.5202693,
         "lng": 22.4689706,
@@ -115,93 +135,91 @@
         "gazetteerKind": "district",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Uudenkaarlepyyn museorautatie",
-      "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "museijärnväg",
-          "startYear": 1989
-        }
-      ]
     }
   ],
   "events": [
     {
-      "title": "Kovjoki station öppnas",
+      "title": "Kovjoki station öppnar",
       "date": {
         "year": 1886,
         "month": 11,
         "day": 1,
-        "circa": false
+        "circa": false,
+        "text": "1.11.1886"
       },
-      "description": "Kovjoki station på Österbottensbanan togs i bruk i november 1886.",
+      "description": "Kovjoki station öppnade den 1 november 1886 som närmaste station till Nykarleby.",
       "people": [],
       "places": [
         "Kovjoki station"
       ]
     },
     {
-      "title": "Smalspårsbanan byggs",
+      "title": "Smalspårig järnväg till Andra sjön",
       "date": {
         "year": 1899,
-        "circa": false
+        "month": 10,
+        "circa": false,
+        "text": "lokakuussa 1899"
       },
-      "description": "Nykarleby stad byggde 1899 en smalspårig järnväg från Kovjoki till staden och vidare till Andrasjön.",
+      "description": "Nykarleby stads egen smalspåriga järnväg från Kovjoki genom staden till Andra sjön blev klar i oktober 1899.",
       "people": [],
       "places": [
-        "Kovjoki",
-        "Nykarleby station",
-        "Andrasjön"
+        "Nykarleby järnväg",
+        "Andra sjön",
+        "Kovjoki station"
       ]
     },
     {
-      "title": "Banan säljs",
+      "title": "Järnvägen säljs",
       "date": {
         "year": 1916,
-        "circa": false
+        "circa": false,
+        "text": "1916"
       },
-      "description": "Nykarleby stad sålde sin smalspårsbana 1916 och skenorna fördes till ett befästningsbygge i Hangö.",
+      "description": "Nykarleby stad sålde 1916 sin smalspåriga järnväg, och rälsen hamnade vid befästningsarbeten i Hangö.",
       "people": [],
       "places": [
         "Nykarleby järnväg"
       ]
     },
     {
-      "title": "Statsbanan öppnas",
+      "title": "Nya järnvägen öppnar",
       "date": {
         "year": 1949,
         "month": 4,
-        "circa": false
+        "day": 10,
+        "circa": false,
+        "text": "10.4.1949"
       },
-      "description": "Statsjärnvägens bredspåriga bana till Nykarleby öppnades i april 1949.",
+      "description": "Den bredspåriga järnvägen till Nykarleby öppnade den 10 april 1949.",
       "people": [],
       "places": [
-        "Nykarleby statsbanestation"
+        "Nykarleby station"
       ]
     },
     {
-      "title": "Persontrafiken till staden upphör",
+      "title": "Persontågen slutar gå",
       "date": {
         "year": 1956,
-        "circa": false
+        "month": 6,
+        "day": 3,
+        "circa": false,
+        "text": "3.6.1956"
       },
-      "description": "Persontrafiken på statsbanan till Nykarleby lades ned som olönsam 1956.",
+      "description": "Persontrafiken på järnvägen till Nykarleby upphörde den 3 juni 1956.",
       "people": [],
       "places": [
-        "Nykarleby statsbanestation"
+        "Nykarleby station"
       ]
     },
     {
-      "title": "Banan rivs",
+      "title": "Rälsen rivs",
       "date": {
         "year": 1983,
         "circa": false,
-        "text": "hösten 1983"
+        "text": "syksyllä 1983"
       },
-      "description": "Statsbanan mellan Kovjoki och Nykarleby revs hösten 1983.",
+      "description": "Järnvägen till Nykarleby revs hösten 1983.",
       "people": [],
       "places": [
         "Nykarleby järnväg"
@@ -215,20 +233,20 @@
     {
       "image": 2,
       "places": [
-        "Kovjoki station",
-        "Nykarleby station"
+        "Nykarleby station",
+        "Kovjoki station"
       ]
     },
     {
       "image": 3,
       "places": [
-        "Kovjoki"
+        "Kovjoki station"
       ]
     },
     {
       "image": 4,
       "places": [
-        "Kovjoki"
+        "Kovjoki station"
       ],
       "year": 1984
     },
@@ -240,23 +258,35 @@
       "year": 1947
     },
     {
+      "image": 6,
+      "places": [
+        "Kovjoki station"
+      ]
+    },
+    {
       "image": 7,
-      "places": [],
+      "places": [
+        "Nykarleby järnväg"
+      ],
       "year": 1910
     },
     {
       "image": 8,
-      "places": [],
+      "places": [
+        "Nykarleby järnväg"
+      ],
       "year": 1947
     },
     {
       "image": 9,
-      "places": [],
+      "places": [
+        "Nykarleby station"
+      ],
       "year": 1971
     }
   ],
   "contentHash": "146be0299a39eb01fa5e94ad29562f7d1063d193097991a54d9d1dcdf8c4810d",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:14:13.725Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }

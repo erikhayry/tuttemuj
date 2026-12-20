@@ -1,10 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/samsko59.htm",
-  "title": "Årsberättelse för Nykarleby samskola 1958–59",
-  "summary": "Rektor Erik Åhman redogör för Nykarleby samskolas fyrtionde läsår 1958–59. Skolan började 1919 i rådhuset, flyttade året därpå till en egen gård och byggdes ut 1937; berättelsen listar också elever, tävlingar, direktion och lärare.",
+  "title": "Nykarleby samskola. Redogörelse för läsåret 1958–59",
+  "summary": "Nykarleby samskola började 1919 i ett par rum i rådhuset och flyttade året därpå till en gammal privatgård. Rektor Erik Åhman blickar tillbaka på de fyrtio första åren, då eleverna från staden blev färre och barnen från byarna allt fler. Huset byggdes ut 1937 men var redan för trångt igen.",
   "topics": [
-    "samskola",
     "skola",
+    "samskolan",
     "årsberättelse",
     "lärare"
   ],
@@ -13,8 +13,7 @@
       "name": "Erik Åhman",
       "alternateNames": [],
       "roles": [
-        "rektor",
-        "filosofie magister"
+        "rektor"
       ]
     },
     {
@@ -48,40 +47,19 @@
       ]
     },
     {
-      "name": "Else Almqvist",
-      "alternateNames": [],
-      "roles": [
-        "ordförande för föräldrarådet"
-      ]
-    },
-    {
-      "name": "Sven Almqvist",
-      "alternateNames": [],
-      "roles": [
-        "doktor"
-      ]
-    },
-    {
       "name": "Ture Granqvist",
       "alternateNames": [],
       "roles": [
-        "skolföreståndare",
-        "ordförande för direktionen"
-      ]
+        "skolföreståndare"
+      ],
+      "description": "Ordförande i direktionen."
     },
     {
-      "name": "Thor Nordqvist",
+      "name": "Helmi Nylund",
       "alternateNames": [],
       "roles": [
         "lärare",
-        "kurator"
-      ]
-    },
-    {
-      "name": "Gunvor Knuts",
-      "alternateNames": [],
-      "roles": [
-        "elev"
+        "elevhemsföreståndare"
       ]
     },
     {
@@ -93,26 +71,47 @@
       ]
     },
     {
-      "name": "John Witting",
+      "name": "Thor Nordqvist",
       "alternateNames": [],
       "roles": [
-        "kantor-organist",
-        "lärare"
+        "folkskollärare"
       ]
     },
     {
-      "name": "Helmi Nylund",
+      "name": "Elna Sigfrids",
       "alternateNames": [],
       "roles": [
-        "lärare",
-        "föreståndarinna för elevhemmet"
+        "lärare"
       ]
     },
     {
       "name": "Runar Still",
       "alternateNames": [],
       "roles": [
-        "kaplan"
+        "kaplan",
+        "lärare"
+      ]
+    },
+    {
+      "name": "John Witting",
+      "alternateNames": [],
+      "roles": [
+        "kantor",
+        "lärare"
+      ]
+    },
+    {
+      "name": "Elna Holm",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
+      ]
+    },
+    {
+      "name": "Verna Häll",
+      "alternateNames": [],
+      "roles": [
+        "lärare"
       ]
     },
     {
@@ -121,26 +120,51 @@
       "roles": [
         "vaktmästare"
       ]
+    },
+    {
+      "name": "Judith Hill",
+      "alternateNames": [],
+      "roles": [
+        "skolstäderska"
+      ]
+    },
+    {
+      "name": "Else Almqvist",
+      "alternateNames": [],
+      "roles": [],
+      "description": "Ordförande i föräldrarådet."
+    },
+    {
+      "name": "Sven Almqvist",
+      "alternateNames": [],
+      "roles": [
+        "läkare"
+      ]
     }
   ],
   "places": [
     {
-      "name": "Samskolan",
+      "name": "Nykarleby samskola",
       "kind": "building",
       "alternateNames": [
-        "Nykarleby samskola"
+        "Samskolan"
       ],
+      "description": "Skola i en tidigare privatgård, utbyggd 1937.",
       "uses": [
+        {
+          "use": "bostad",
+          "endYear": 1920
+        },
         {
           "use": "skola",
           "startYear": 1920
         }
       ],
       "geo": {
-        "lat": 63.52368880279052,
-        "lng": 22.530872162678012,
+        "lat": 63.5236294,
+        "lng": 22.5307873,
         "match": "name",
-        "gazetteerName": "samskolan",
+        "gazetteerName": "nykarleby samskola",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -148,7 +172,10 @@
     {
       "name": "Rådhuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Rådhusbyggnaden"
+      ],
+      "description": "Samskolans första lokal.",
       "uses": [
         {
           "use": "skola",
@@ -164,45 +191,61 @@
         "gazetteerKind": "building",
         "source": "manual"
       }
+    },
+    {
+      "name": "Samskolans elevhem",
+      "kind": "building",
+      "alternateNames": [],
+      "uses": [
+        {
+          "use": "elevhem",
+          "startYear": 1933
+        }
+      ]
     }
   ],
   "events": [
     {
-      "title": "Samskolan börjar sitt arbete",
+      "title": "Nykarleby samskola grundas",
       "date": {
         "year": 1919,
+        "month": 9,
+        "day": 25,
         "circa": false,
-        "text": "hösten 1919"
+        "text": "den 25 sept. samma år"
       },
-      "description": "Nykarleby samskola inledde hösten 1919 sin verksamhet i ett par rum i rådhuset.",
-      "people": [],
+      "description": "Nykarleby samskola fick tillstånd den 25 september 1919 och började i ett par rum i rådhuset.",
+      "people": [
+        "Vald. Westerberg"
+      ],
       "places": [
-        "Samskolan",
         "Rådhuset"
       ]
     },
     {
-      "title": "Egen skolgård",
+      "title": "Samskolan flyttar till egen gård",
       "date": {
         "year": 1920,
-        "circa": false
+        "circa": false,
+        "text": "Redan följande år"
       },
-      "description": "År 1920 flyttade Nykarleby samskola in i en egen fastighet, en gammal privatgård.",
+      "description": "Nykarleby samskola flyttade 1920 in i en gammal privatgård som skolan köpt.",
       "people": [],
       "places": [
-        "Samskolan"
+        "Nykarleby samskola"
       ]
     },
     {
-      "title": "Tillbyggnad av samskolan",
+      "title": "Samskolan byggs ut",
       "date": {
         "year": 1937,
-        "circa": false
+        "circa": false,
+        "text": "år 1937"
       },
-      "description": "Nykarleby samskola fick 1937 mer utrymme genom en betydande tillbyggnad.",
+      "description": "Nykarleby samskola fick en stor tillbyggnad 1937.",
       "people": [],
       "places": [
-        "Samskolan"
+        "Nykarleby samskola"
       ]
     }
   ],
@@ -211,14 +254,60 @@
   "relations": [
     {
       "person": "Erik Åhman",
-      "place": "Samskolan",
+      "place": "Nykarleby samskola",
       "relation": "worked",
       "startYear": 1946
+    },
+    {
+      "person": "Vald. Westerberg",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Gustaf A. Yrjas",
+      "place": "Nykarleby samskola",
+      "relation": "worked",
+      "startYear": 1922,
+      "endYear": 1933
+    },
+    {
+      "person": "Holger Wikström",
+      "place": "Nykarleby samskola",
+      "relation": "worked",
+      "startYear": 1933,
+      "endYear": 1934
+    },
+    {
+      "person": "Åke Åström",
+      "place": "Nykarleby samskola",
+      "relation": "worked",
+      "startYear": 1944,
+      "endYear": 1946
+    },
+    {
+      "person": "Margareta Storå",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Helmi Nylund",
+      "place": "Samskolans elevhem",
+      "relation": "worked"
+    },
+    {
+      "person": "Uno A. Hill",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
+    },
+    {
+      "person": "Judith Hill",
+      "place": "Nykarleby samskola",
+      "relation": "worked"
     }
   ],
   "images": [],
   "contentHash": "39cd4025c0baa3217322c8ea1eb141d8c5e1353b00eda70fefeb97ba4823ae54",
   "extractionVersion": 2,
-  "model": "claude-sonnet-5-5",
-  "extractedAt": "2026-11-29T15:17:55.913Z"
+  "model": "claude-opus-5-5",
+  "extractedAt": "2026-12-20T00:48:31.327Z"
 }
