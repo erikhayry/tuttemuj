@@ -15,6 +15,7 @@ export * from "./names.ts";
 export * from "./nearby.ts";
 export * from "./no-content.ts";
 export * from "./page-group.ts";
+export * from "./person-entity.ts";
 export * from "./place-entity.ts";
 export * from "./place-kind.ts";
 export * from "./source.ts";
