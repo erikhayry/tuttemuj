@@ -1,4 +1,5 @@
 ---
+
 name: coords-propose
 version: 1
 description: Propose coordinates for the most-mentioned unlocated places from OpenStreetMap and from located places the pages put them next to, with the evidence for each. The user confirms every point in the coords tool. Use when the user asks to propose, suggest or find coordinates, e.g. "/coords-propose 20".
@@ -11,12 +12,12 @@ Find a point for each of the next unlocated places (default 20, most mentioned f
 ## Rules
 
 - **A point comes from exactly two sources**:
-  - `osm`: an OpenStreetMap hit from the commands below, with its `osmUrl`.
-  - `pages`: the coordinates of a **located** place in the context (`neighbours`, or a gazetteer entry for the page's address), when the pages say this place *is at* or *right next to* it ("the shop in the Lassfolk house", an address). Being mentioned on the same page is not enough.
+  - `osm`: an OpenStreetMap hit from the commands below, with its `osmUrl`: an object with one of the place's names, or a building at the exact address the pages give (a street without a house number is not enough).
+  - `pages`: the coordinates of a **located** place in the context (`neighbours`, or a gazetteer entry for the page's address), when the pages say this place _is at_ or _right next to_ it ("the shop in the Lassfolk house", an address). Being mentioned on the same page is not enough.
 - **Never use coordinates from memory**, from a web search, or by guessing a spot between places. If neither source gives a point, save the place without one.
 - An OSM hit must fit: the name matches one of the place's names, its type fits the kind (hamlet or village for `village`, a building or amenity for `building`, and so on), and nothing in the facts or snippets contradicts it (wrong village, a namesake). With two plausible hits that the pages can't tell apart, propose none and name both in the evidence.
 - `evidence`: at most 400 characters, in your own words. Say which hit or place and why it fits ("OSM hamlet Monäs in Munsala; the pages call it a village in Munsala"). **Never quote page text**: the snippets are only for reading.
-- No point is a result too. Write why ("several farms with this name in different villages", "no OSM hit; the pages only say 'by the river'"). If the place looks like another name for a located place (`ån` for `nykarleby älv`), say so in the evidence and list it in the report: the fix is an alternate name in the gazetteer, not a point.
+- No point is a result too. Write why ("several farms with this name in different villages", "no OSM hit; the pages only say 'by the river'"). If the place is another name for a located place (`torsö` for `torsön`), use that place's point with source `pages` and say so. If it looks like another name for a place that has no point either (`bio scala` for `scala`), or names a river or area rather than a spot (`ån` for `nykarleby älv`), say so in the evidence and list it in the report: the fix is an alternate name in the gazetteer, not a point.
 
 ## Steps
 
