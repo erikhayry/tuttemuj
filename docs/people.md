@@ -32,7 +32,10 @@ Add an entry to `data/sources/person-merges.json` and run `pnpm data:rebuild`:
 ```json
 [
   { "names": ["A. W. Stenfors", "Alfred Wilhelm Stenfors"] },
-  { "names": ["Zacharias Topelius (utan år)", "Zacharias Topelius (f. 1818)"], "note": "Undated mentions are the writer." }
+  {
+    "names": ["Zacharias Topelius (utan år)", "Zacharias Topelius (f. 1818)"],
+    "note": "Undated mentions are the writer."
+  }
 ]
 ```
 

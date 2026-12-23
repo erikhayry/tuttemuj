@@ -22,9 +22,16 @@ const advance = (model: Model, skipped: Model["skipped"]) => ({
 
 export const update = (model: Model, message: Message) =>
   Message.match<Update.Return<Model, Message>>(message, {
-    SucceededLoadNext: ({ response }) => ({
-      model: modifyFields(model, { next: () => NextData.Success({ data: response }) }),
-    }),
+    SucceededLoadNext: ({ response }) => {
+      // A proposed point goes in the field, so confirming it is one press of Enter.
+      const point = response.place?.proposal?.location;
+      return {
+        model: modifyFields(model, {
+          next: () => NextData.Success({ data: response }),
+          input: () => (point ? `${point.lat}, ${point.lng}` : ""),
+        }),
+      };
+    },
 
     FailedLoadNext: () => ({
       model: modifyFields(model, { next: () => NextData.Failure({ error: "api" }) }),

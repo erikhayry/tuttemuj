@@ -1,4 +1,5 @@
-import { GeoPoint, normalizeName, safeDecode } from "@tuttemuj/schema";
+import { proposalsByName, readProposals } from "@tuttemuj/crawler/gazetteer/proposals";
+import { type CoordsProposal, GeoPoint, normalizeName, safeDecode } from "@tuttemuj/schema";
 import { Effect } from "effect";
 import { HttpApiBuilder } from "effect/http-api";
 import { CoordsApi } from "./api.ts";
@@ -13,6 +14,9 @@ const locatedByHand = async (dataDir: string) =>
   new Set(
     (await readManualPlaces(dataDir)).flatMap((p) => (p.location ? [normalizeName(p.name)] : [])),
   );
+
+/** The proposal without its bookkeeping fields. */
+const draftOf = ({ skillVersion: _v, proposedAt: _at, ...draft }: CoordsProposal) => draft;
 
 const rejected = (reason: "unreadable" | "outside-area" | "already-located") => ({
   result: "rejected" as const,
@@ -30,14 +34,25 @@ export const CoordsHandlers = HttpApiBuilder.group(
         // "defect", which the server answers with a 500.
         Effect.promise(async () => {
           // Both files may have changed since the gazetteer was last built.
-          const [located, ignored] = await Promise.all([
+          const [located, ignored, proposals] = await Promise.all([
             locatedByHand(data.dataDir),
             readIgnoredNames(data.dataDir),
+            readProposals(data.dataDir).then(proposalsByName),
           ]);
           const open = data.ranked.filter((p) => !located.has(p.name) && !ignored.has(p.name));
           const skipped = new Set(payload.skipped);
-          const next = open.find((p) => !skipped.has(p.name));
-          return { place: next ? describePlace(data, next) : null, remaining: open.length };
+          const candidates = open.filter((p) => !skipped.has(p.name));
+          // Places with a proposed point first, so a batch from /coords-propose is quick to confirm.
+          const next = candidates.find((p) => proposals.get(p.name)?.location) ?? candidates[0];
+          if (!next) return { place: null, remaining: open.length };
+          const proposal = proposals.get(next.name);
+          return {
+            place: {
+              ...describePlace(data, next),
+              ...(proposal ? { proposal: draftOf(proposal) } : {}),
+            },
+            remaining: open.length,
+          };
         }),
       )
       .handle("save", ({ payload }) =>
