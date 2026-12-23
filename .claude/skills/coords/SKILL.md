@@ -8,6 +8,8 @@ description: Add coordinates to unlocated places, most-mentioned first, in a loc
 
 Locate the places that still have no coordinates, most-mentioned first. The user works in a local web page (`apps/coords`) and supplies every coordinate. **Never guess or invent coordinates**, and don't use outside knowledge to fill them in.
 
+Places with a proposal from `/coords-propose` (`data/sources/coord-proposals.json`) come first, with the proposed point already in the field and links to check it on a map. The user still confirms each one: Enter saves it, Skip leaves it.
+
 ## Steps
 
 1. Be on `main` and up to date: `git switch main && git pull --ff-only`. If that fails, say why and stop.

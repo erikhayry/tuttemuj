@@ -3,6 +3,7 @@ import type { Html } from "foldkit/html";
 import type { Model } from "../model.ts";
 import { coordsForm } from "./form.ts";
 import { imagesView } from "./images.ts";
+import { proposalView } from "./proposal.ts";
 import { externalLink, type H } from "./shared.ts";
 
 const mapsSearch = (query: string) =>
@@ -28,6 +29,7 @@ export const placeView = (model: Model, h: H, place: CoordsPlace): Html => {
               externalLink(h, mapsSearch(query), `Search Maps: ${query}`),
             ),
           ),
+          ...(place.proposal ? [proposalView(h, place.proposal)] : []),
           coordsForm(model, h),
         ],
       ),

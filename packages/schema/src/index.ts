@@ -1,6 +1,7 @@
 export * from "./ask.ts";
 export * from "./buttons.ts";
 export * from "./coords.ts";
+export * from "./coords-proposal.ts";
 export * from "./decode.ts";
 export * from "./defaults.ts";
 export * from "./embedding.ts";

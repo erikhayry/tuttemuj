@@ -38,6 +38,8 @@
     --color-accent: #7c2d12;
     --color-on-accent: #ffffff;
     --color-error: #b91c1c;
+    --color-proposal: #fef3c7;
+    --color-proposal-border: #d97706;
 
     --space-1: 0.25rem;
     --space-2: 0.5rem;
@@ -116,6 +118,24 @@
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-4);
+  }
+
+  .proposal {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding: var(--space-3);
+    background: var(--color-proposal);
+    border-inline-start: 4px solid var(--color-proposal-border);
+    border-radius: var(--radius-s);
+
+    &.proposal-none {
+      background: var(--color-bg);
+      border-color: var(--color-border);
+    }
+  }
+  .proposal-title {
+    font-weight: 600;
   }
 
   .coords-form {

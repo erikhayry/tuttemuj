@@ -58,3 +58,7 @@ Bump `ENRICH_VERSION` and the skill's `version` together when the instructions o
 ### enrich 1 (current)
 
 The first add-on pass, per page: `pageType` (always), `relations`, `images` (only images the page says something about) and, on places that have them, `uses` and `nameOrigin`. Only facts the page states. People and places are never added: names must match the ones already on the page.
+
+## Other versioned skills
+
+- `/coords-propose`: its `version` must equal `COORDS_PROPOSE_VERSION` in `packages/schema/src/coords-proposal.ts`. Each proposal records it in `skillVersion`. A version bump does not redo old proposals; delete the entries you want proposed again from `data/sources/coord-proposals.json`.

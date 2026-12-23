@@ -1,5 +1,6 @@
 // The messages between the coords tool's page and its local server (apps/coords).
 import { Schema } from "effect";
+import { CoordsProposalDraft } from "./coords-proposal.ts";
 import { GazetteerKind, GeoPoint } from "./gazetteer.ts";
 import { SourceUrl } from "./source.ts";
 
@@ -34,6 +35,8 @@ export const CoordsPlace = Schema.Struct({
   pageCount: Schema.Int,
   context: Schema.Array(CoordsContext),
   images: Schema.Array(CoordsImage),
+  /** What `/coords-propose` suggests. A point is put in the field; the user still saves it. */
+  proposal: Schema.optionalKey(CoordsProposalDraft),
 });
 export type CoordsPlace = typeof CoordsPlace.Type;
 
