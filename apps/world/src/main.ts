@@ -4,6 +4,7 @@ import { createView } from "./camera.ts";
 import { attachControls } from "./controls.ts";
 import { loadGrid } from "./grid.ts";
 import { groundMesh } from "./ground.ts";
+import { attachHistory } from "./history/mode.ts";
 import { markerMesh, showPlace } from "./markers.ts";
 import { loadModels } from "./models.ts";
 
@@ -22,14 +23,15 @@ const markers = markerMesh(grid.markers);
 const buildings = buildingMesh(grid);
 scene.add(groundMesh(grid), buildings.mesh, markers, ...lights());
 
+const history = attachHistory(buildings.hide);
+
 // Voxel models load in the background; their buildings' boxes show until then.
 const t0 = performance.now();
 loadModels(grid.models).then((models) => {
-  if (!models) return;
-  scene.add(models.mesh);
-  buildings.hide(models.replaced);
+  for (const { mesh } of models.meshes) scene.add(mesh);
+  history.setModels(models.meshes); // shows/hides models and their boxes for the slider's year
   const ms = Math.round(performance.now() - t0);
-  console.info(`voxel models: ${grid.models.length}, ${models.triangles} triangles, ${ms} ms`);
+  console.info(`voxel models: ${models.meshes.length}, ${models.triangles} triangles, ${ms} ms`);
 });
 
 // Start over the middle of the located places (roughly the town square).

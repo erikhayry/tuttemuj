@@ -96,6 +96,13 @@ export const ModelSource = Schema.Struct({
 });
 export type ModelSource = typeof ModelSource.Type;
 
+/** Years the pages give for a model: when it was built and when it was lost (burned, torn down). */
+export const ModelYears = Schema.Struct({
+  built: Schema.optionalKey(Schema.Int),
+  gone: Schema.optionalKey(Schema.Int),
+});
+export type ModelYears = typeof ModelYears.Type;
+
 export const VoxelModelSpec = Schema.Struct({
   slug: Schema.NonEmptyString,
   name: Schema.NonEmptyString,
@@ -121,9 +128,7 @@ export const VoxelModelSpec = Schema.Struct({
   /** True when the building is gone; the world can show it as a "then" model. */
   historic: Schema.optionalKey(Schema.Boolean),
   /** Years the pages give: when it was built and when it was lost (burned, torn down). */
-  years: Schema.optionalKey(
-    Schema.Struct({ built: Schema.optionalKey(Schema.Int), gone: Schema.optionalKey(Schema.Int) }),
-  ),
+  years: Schema.optionalKey(ModelYears),
   floors: Schema.Int.check(Schema.isBetween({ minimum: 1, maximum: 6 })),
   /** Metres per floor (wall height = floors × floorHeight). */
   floorHeight: Schema.Number,
@@ -148,6 +153,9 @@ export const VoxelModelIndexEntry = Schema.Struct({
   file: Schema.NonEmptyString,
   /** The OSM way the footprint came from; the world hides this building's box. */
   osmWay: Schema.Int,
+  /** Copied from the spec: a gone building, shown only in its years (#171). */
+  historic: Schema.optionalKey(Schema.Boolean),
+  years: Schema.optionalKey(ModelYears),
   voxelSize: Schema.Number,
   /** [x, y, z] in voxels; z is up. */
   size: Schema.Tuple([Schema.Int, Schema.Int, Schema.Int]),

@@ -39,10 +39,17 @@ export const buildingMesh = (grid: Grid) => {
       n++;
     }
 
-  /** Squash the boxes of these buildings to nothing (a voxel model stands there now). */
+  /** Each box's own matrix, so a hidden box can come back (historic mode, #171). */
+  const shown = new Float32Array(mesh.instanceMatrix.array);
+  /**
+   * Squash the boxes of these buildings to nothing (a voxel model stands there, or the building
+   * isn't built yet in the chosen year) and give every other box its own matrix back.
+   */
   const hide = (buildings: ReadonlySet<number>) => {
     const zero = new THREE.Matrix4().makeScale(0, 0, 0);
-    for (let i = 0; i < count; i++) if (buildings.has(owner[i] ?? 0)) mesh.setMatrixAt(i, zero);
+    for (let i = 0; i < count; i++)
+      if (buildings.has(owner[i] ?? 0)) mesh.setMatrixAt(i, zero);
+      else mesh.setMatrixAt(i, m.fromArray(shown, i * 16));
     mesh.instanceMatrix.needsUpdate = true; // re-upload the matrices to the GPU
     mesh.computeBoundingSphere();
   };

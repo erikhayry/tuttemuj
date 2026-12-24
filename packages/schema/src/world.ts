@@ -1,5 +1,6 @@
 import { Schema } from "effect";
 import { SourceUrl } from "./source.ts";
+import { ModelYears } from "./voxel-model.ts";
 
 /**
  * Types for the retro block world prototype (apps/world, #105).
@@ -74,6 +75,11 @@ export const WorldModel = Schema.Struct({
   originCell: Schema.Tuple([Schema.Number, Schema.Number]),
   /** Building numbers (as in `building`) whose boxes the model replaces. */
   buildings: Schema.Array(Schema.Number),
+  /** OSM way of the footprint, so historic mode can join the place's building years (#171). */
+  osmWay: Schema.optionalKey(Schema.Int),
+  /** A gone building: drawn only within `years`, and its footprint's box only after `years.gone`. */
+  historic: Schema.optionalKey(Schema.Boolean),
+  years: Schema.optionalKey(ModelYears),
 });
 export type WorldModel = typeof WorldModel.Type;
 

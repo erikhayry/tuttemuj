@@ -18,6 +18,7 @@
     --radius: 0.25rem;
     --font-size-s: 0.75rem;
     --font: ui-monospace, monospace;
+    --history-width: 16rem;
   }
 }
 
@@ -61,6 +62,32 @@
     &[hidden] {
       display: none;
     }
+  }
+
+  /* Year slider for historic mode (#171), top right so it doesn't cover the place panel. */
+  .history {
+    position: fixed;
+    top: var(--space-m);
+    right: var(--space-m);
+    display: grid;
+    gap: var(--space-s);
+    width: var(--history-width);
+    padding: var(--space-m);
+    font-size: var(--font-size-s);
+    background: var(--color-panel);
+    border-radius: var(--radius);
+  }
+  .history__head {
+    display: flex;
+    justify-content: space-between;
+  }
+  .history__label {
+    color: var(--color-link);
+    font-weight: bold;
+  }
+  .history__year {
+    width: 100%;
+    accent-color: var(--color-link);
   }
 
   .help,

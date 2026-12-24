@@ -28,5 +28,9 @@ export const worldModels = (
       voxelSize: m.voxelSize,
       originCell: m.originCell,
       buildings: n === undefined ? [] : [n],
+      osmWay: m.osmWay,
+      // Only models that have them get these keys (spreading `{}` adds nothing).
+      ...(m.historic ? { historic: true } : {}),
+      ...(m.years ? { years: m.years } : {}),
     };
   });

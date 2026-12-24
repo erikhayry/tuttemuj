@@ -27,3 +27,4 @@ export * from "./source.ts";
 export * from "./top-places.ts";
 export * from "./voxel-model.ts";
 export * from "./world.ts";
+export * from "./world-history.ts";

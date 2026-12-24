@@ -1,7 +1,6 @@
 import type { WorldModel } from "@tuttemuj/schema";
 import * as THREE from "three";
 import { buildMesh, VOXLoader } from "three/examples/jsm/loaders/VOXLoader.js";
-import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { heightScale } from "./palette.ts";
 
 /**
@@ -31,24 +30,23 @@ const loadModel = async (m: WorldModel) => {
 };
 
 /**
- * All models merged into one mesh: one draw call however many buildings get a model.
- * Resolves with the mesh and the building numbers whose boxes it replaces. A model that fails
- * to load is skipped, so its plain box stays.
+ * One mesh per model, so historic mode (#171) can show or hide each one: about 20 draw calls,
+ * still cheap. Resolves with a mesh per model that loaded; a model that fails to load is
+ * skipped, so its plain box stays.
  */
 export const loadModels = async (models: ReadonlyArray<WorldModel>) => {
   const loaded = await Promise.allSettled(models.map(loadModel));
-  const geometries: THREE.BufferGeometry[] = [];
-  const replaced = new Set<number>();
+  const material = new THREE.MeshLambertMaterial({ vertexColors: true });
+  const meshes: Array<{ model: WorldModel; mesh: THREE.Mesh }> = [];
+  let triangles = 0;
   loaded.forEach((r, i) => {
-    if (r.status === "rejected") {
-      console.warn(r.reason);
+    const model = models[i];
+    if (r.status === "rejected" || !model) {
+      if (r.status === "rejected") console.warn(r.reason);
       return;
     }
-    geometries.push(r.value);
-    for (const b of models[i]?.buildings ?? []) replaced.add(b);
+    meshes.push({ model, mesh: new THREE.Mesh(r.value, material) });
+    triangles += (r.value.index?.count ?? 0) / 3;
   });
-  const merged = mergeGeometries(geometries);
-  if (!merged) return undefined;
-  const mesh = new THREE.Mesh(merged, new THREE.MeshLambertMaterial({ vertexColors: true }));
-  return { mesh, replaced, triangles: (merged.index?.count ?? 0) / 3 };
+  return { meshes, triangles };
 };
