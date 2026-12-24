@@ -5,7 +5,7 @@ import { attachControls } from "./controls.ts";
 import { loadGrid } from "./grid.ts";
 import { groundMesh } from "./ground.ts";
 import { attachHistory } from "./history/mode.ts";
-import { markerMesh, showPlace } from "./markers.ts";
+import { markerLayer, showPlace } from "./markers.ts";
 import { loadModels } from "./models.ts";
 
 /** Draw at 1/PIXEL of screen size; CSS scales it up with `image-rendering: pixelated`. */
@@ -19,9 +19,9 @@ const renderer = new THREE.WebGLRenderer({ canvas, antialias: false });
 renderer.setPixelRatio(1);
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x1c1c24);
-const markers = markerMesh(grid.markers);
+const markers = markerLayer(grid.markers);
 const buildings = buildingMesh(grid);
-scene.add(groundMesh(grid), buildings.mesh, markers, ...lights());
+scene.add(groundMesh(grid), buildings.mesh, markers.mesh, ...lights());
 
 const history = attachHistory(buildings.hide);
 
@@ -54,7 +54,7 @@ const step = attachControls(canvas, view, (e) => {
     -((e.clientY - r.top) / r.height) * 2 + 1,
   );
   raycaster.setFromCamera(ndc, view.camera);
-  const hit = raycaster.intersectObject(markers)[0];
+  const hit = raycaster.intersectObject(markers.mesh)[0];
   showPlace(hit?.instanceId === undefined ? undefined : grid.markers[hit.instanceId]);
 });
 
@@ -68,5 +68,6 @@ renderer.setAnimationLoop((now) => {
   step((now - last) / 1000);
   last = now;
   view.update(innerWidth / innerHeight);
+  markers.update(view.state.viewWidth);
   renderer.render(scene, view.camera);
 });

@@ -22,6 +22,11 @@ export const PlaceEntity = Schema.Struct({
   pages: Schema.Array(SourceUrl).check(Schema.isMinLength(1)),
   /** Built and demolished years gathered from those pages (#142). Missing: no page states one. */
   buildingYears: Schema.optionalKey(PlaceBuildingYears),
+  /**
+   * The one page most about this place (title names it, most facts, not a map or list page).
+   * What a marker or card links to. Set by `entities:build`; one of `pages`.
+   */
+  mainPage: Schema.optionalKey(SourceUrl),
 });
 export type PlaceEntity = typeof PlaceEntity.Type;
 

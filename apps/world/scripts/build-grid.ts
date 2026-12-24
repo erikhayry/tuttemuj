@@ -77,11 +77,20 @@ extraBlocks.forEach((b, i) => {
 
 const markers: WorldMarker[] = places.flatMap((p) => {
   const loc = p.location;
-  const url = p.pages[0];
+  const url = p.mainPage ?? p.pages[0];
   if (!loc || !url) return [];
   const [x, y] = proj.toXY(loc.lat, loc.lng);
   if (x < 0 || y < 0 || x > proj.widthM || y > proj.heightM) return [];
-  return [{ id: p.id, name: p.name, x: Math.round(x), y: Math.round(y), sourceUrl: url }];
+  return [
+    {
+      id: p.id,
+      name: p.name,
+      x: Math.round(x),
+      y: Math.round(y),
+      sourceUrl: url,
+      pages: p.pages.length,
+    },
+  ];
 });
 
 const grid = WorldGrid.make({
