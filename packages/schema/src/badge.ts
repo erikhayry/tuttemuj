@@ -2,6 +2,8 @@
 // `badges:build` and only read by the app, which checks each rule against local progress.
 import { Schema } from "effect";
 import { ButtonId } from "./buttons.ts";
+import { Theme, ThemeTags } from "./game-themes.ts";
+import { GemKind } from "./gem.ts";
 import { SourceUrl } from "./source.ts";
 
 export const GAMIFICATION_DATA_VERSION = 1;
@@ -41,19 +43,6 @@ export const BadgeId = Schema.Literals([
 ]);
 export type BadgeId = typeof BadgeId.Type;
 
-export const BadgeTheme = Schema.Literals([
-  "1808",
-  "fires",
-  "topelius",
-  "seminary",
-  "sea",
-  "railway",
-]);
-export type BadgeTheme = typeof BadgeTheme.Type;
-
-export const GemKind = Schema.Literals(["story", "photo", "fact"]);
-export type GemKind = typeof GemKind.Type;
-
 const PlaceId = Schema.NonEmptyString;
 const Count = Schema.Int.check(Schema.isGreaterThan(0));
 
@@ -68,7 +57,7 @@ export const BadgeRule = Schema.Union([
     count: Count,
   }),
   /** Open `count` of the pages in `Badge.sourceUrls`. */
-  Schema.Struct({ type: Schema.Literal("theme"), theme: BadgeTheme, count: Count }),
+  Schema.Struct({ type: Schema.Literal("theme"), theme: Theme, count: Count }),
   /** Use `count` different buttons of this list. */
   Schema.Struct({
     type: Schema.Literal("buttons"),
@@ -110,6 +99,6 @@ export type Badge = typeof Badge.Type;
 
 /** The part of data/game/themes.json that badges need: which themes each page has. */
 export const BadgeThemesFile = Schema.Struct({
-  pages: Schema.Record(Schema.String, Schema.Array(BadgeTheme)),
+  pages: ThemeTags.fields.pages,
 });
 export type BadgeThemesFile = typeof BadgeThemesFile.Type;

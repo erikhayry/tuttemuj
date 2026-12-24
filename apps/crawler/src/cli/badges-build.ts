@@ -7,11 +7,11 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
   Badge,
-  type BadgeTheme,
   BadgeThemesFile,
   GeoPoint,
   PageExtraction,
   PlaceEntity,
+  type Theme,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
@@ -41,7 +41,7 @@ const readThemes = async (): Promise<Inputs["themes"]> => {
   const text = await readOptional(join(DATA_DIR, "game", "themes.json"));
   if (text === undefined) return undefined;
   const file = Schema.decodeUnknownSync(BadgeThemesFile)(JSON.parse(text));
-  const byTheme = new Map<BadgeTheme, string[]>();
+  const byTheme = new Map<Theme, string[]>();
   for (const [url, themes] of Object.entries(file.pages).sort(([a], [b]) => a.localeCompare(b)))
     for (const theme of themes) byTheme.set(theme, [...(byTheme.get(theme) ?? []), url]);
   return byTheme;

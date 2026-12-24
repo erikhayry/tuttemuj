@@ -1,5 +1,5 @@
 // Turn a hand-written badge into the catalogue entry, and count what can earn it.
-import { Badge, type BadgeRule, type BadgeTheme } from "@tuttemuj/schema";
+import { Badge, type BadgeRule, type Theme } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import type { BadgeSpec, Selector } from "./badge-list.ts";
 import type { Facts } from "./facts.ts";
@@ -7,7 +7,7 @@ import type { Facts } from "./facts.ts";
 export type Inputs = {
   facts: Facts;
   /** theme → pages, or undefined while data/game/themes.json does not exist. */
-  themes: Map<BadgeTheme, string[]> | undefined;
+  themes: Map<Theme, string[]> | undefined;
   /** Images with a camera point, or undefined while there is no image scene file. */
   cameraSpots: number | undefined;
 };

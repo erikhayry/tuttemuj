@@ -60,17 +60,17 @@ A badge is a rule over the local progress object (see Data model). Rules are che
 
 ### Themes (open answers or source pages tagged with a theme)
 
-| Id           | Name (sv)       | Rule                                         | Have it?                             |
-| ------------ | --------------- | -------------------------------------------- | ------------------------------------ |
-| `t-1808`     | 1808            | open 5 pages about the war of 1808–09        | keyword guess: 252 pages, 174 places |
-| `t-fires`    | Stadsbränderna  | open 5 pages about the town fires            | keyword guess: 418 pages             |
-| `t-topelius` | Topelius stad   | open 5 pages naming Topelius                 | keyword guess: 716 pages             |
-| `t-seminar`  | Seminaristen    | open 5 pages about the seminary              | keyword guess: 646 pages             |
-| `t-sea`      | Sjöfarare       | open 5 pages about ships and shipping        | keyword guess: 411 pages             |
-| `t-railway`  | Banvakten       | open 5 pages about the railway               | keyword guess: 504 pages             |
-| `trail-*`    | (one per trail) | visit every place of a reviewed trail (#110) | 3 draft trails on PR #153            |
+| Id           | Name (sv)       | Rule                                         | Have it?                            |
+| ------------ | --------------- | -------------------------------------------- | ----------------------------------- |
+| `t-1808`     | 1808            | open 5 pages about the war of 1808–09        | `themes.json`: 195 pages, 27 places |
+| `t-fires`    | Stadsbränderna  | open 5 pages about the town fires            | `themes.json`: 156 pages, 26 places |
+| `t-topelius` | Topelius stad   | open 5 pages naming Topelius                 | `themes.json`: 485 pages, 4 places  |
+| `t-seminar`  | Seminaristen    | open 5 pages about the seminary              | `themes.json`: 395 pages, 7 places  |
+| `t-sea`      | Sjöfarare       | open 5 pages about ships and shipping        | `themes.json`: 247 pages, 2 places  |
+| `t-railway`  | Banvakten       | open 5 pages about the railway               | `themes.json`: 144 pages, 3 places  |
+| `trail-*`    | (one per trail) | visit every place of a reviewed trail (#110) | 3 draft trails on PR #153           |
 
-Theme counts are loose keyword matches; a theme tag file is needed first (Follow-up 3).
+Theme tags come from `themes:build` (#199): keyword rules on our own titles, topics, summaries and event years, scored so a passing mention does not count. Reviewed precision on 15 random pages per theme is about 70–90%.
 
 ### Buttons, time and the site
 
@@ -93,7 +93,7 @@ Theme counts are loose keyword matches; a theme tag file is needed first (Follow
 | `gem-kinds`    | Allt i ett        | find a story, a photo and a fact gem                   | after Follow-up 1                 |
 | `photographer` | Fotografens plats | stand within 20 m of a camera point and open the photo | 66 camera points; grows with #100 |
 
-**36 badges** (each level and each of the 3 trails counted). 24 can be built from today's data; the 6 themes wait on tags, the 3 trails on review (#153), the 3 gem badges on the gem builder.
+**36 badges** (each level and each of the 3 trails counted). 30 are in `badges.json`; the 3 trails wait on review (#153), the 3 gem badges are not in the catalogue yet.
 
 ## Gems (pärlor)
 
