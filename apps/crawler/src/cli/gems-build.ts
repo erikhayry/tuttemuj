@@ -14,6 +14,7 @@ import {
   PageGroup,
   PersonEntity,
   PlaceEntity,
+  Viewpoints,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
@@ -56,6 +57,7 @@ const ctx = buildContext({
   // Image scenes from #131 (camera points, decades); a missing file means none yet.
   scenes: await readJsonl(join(data, "derived", "image-scenes.jsonl"), ImageScene),
   imageReviews: await json("sources/image-reviews.json", ImageReviews),
+  viewpoints: await json("sources/viewpoints.json", Viewpoints),
 });
 const reviews = await json("sources/gem-reviews.json", GemReviews);
 

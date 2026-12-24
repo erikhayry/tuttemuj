@@ -27,3 +27,4 @@ export * from "./place-kind.ts";
 export * from "./place-osm.ts";
 export * from "./sensitive.ts";
 export * from "./source.ts";
+export * from "./viewpoint.ts";

@@ -9,6 +9,7 @@
  */
 import type { GemCandidate, GemScorePart, ImageFact, PageExtraction } from "@tuttemuj/schema";
 import type { GemContext } from "./context.ts";
+import { viewpointOf } from "./viewpoint.ts";
 
 const FIRST_PHOTO_YEAR = 1840;
 /** Scene kinds that can be an old photo of a place. Drawings, maps and documents are not. */
@@ -55,7 +56,9 @@ function candidate(
     building = c.buildingVisible > 0.7;
   }
 
-  const camera = scene?.camera?.location;
+  // A camera at a named viewpoint stands on the spot itself, not on a guessed distance (#219).
+  const viewpoint = scene?.camera ? viewpointOf(ctx.viewpoints, scene.camera) : undefined;
+  const camera = viewpoint?.location ?? scene?.camera?.location;
   const parts: GemScorePart[] = [];
   if (year !== undefined && year < 1900) parts.push({ label: "bild före 1900", points: 4 });
   else if (year !== undefined && year < 1950) parts.push({ label: "bild före 1950", points: 2 });
@@ -68,6 +71,7 @@ function candidate(
     kind: "photo",
     placeId: place.id,
     point: camera ?? place.location,
+    ...(viewpoint ? { viewpointId: viewpoint.id } : {}),
     sourceUrl: page.sourceUrl,
     imageUrl,
     why: review?.gemReason ?? "",

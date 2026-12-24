@@ -13,6 +13,7 @@ import {
   type PageGroup,
   type PersonEntity,
   type PlaceEntity,
+  type Viewpoint,
 } from "@tuttemuj/schema";
 import type { SensitiveFilter } from "../game/sensitive.ts";
 
@@ -29,6 +30,8 @@ export type GemInput = {
   imageReviews: readonly ImageReview[];
   /** What must never become a gem (#210). */
   sensitive: SensitiveFilter;
+  /** Named photo spots (#219). */
+  viewpoints: readonly Viewpoint[];
 };
 
 export type GemContext = ReturnType<typeof buildContext>;
@@ -113,5 +116,6 @@ export function buildContext(input: GemInput) {
     reviewOf,
     pagesPerPerson,
     sensitive: input.sensitive,
+    viewpoints: input.viewpoints,
   };
 }

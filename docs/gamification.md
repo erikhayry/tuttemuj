@@ -27,7 +27,7 @@ Counted from `data/pages/**`, `data/entities/places.json`, `data/images.jsonl`, 
 | Events at a located place by century               | 1600s 222, 1700s 367, 1800s 2,140, 1900s 4,136     |
 | Story pitches (`comicCandidate`) high / medium     | 873 / 1,107 (772 high at a located place)          |
 | Jev-scored images / photo > 0.5 and building > 0.7 | 15,348 / 7,132                                     |
-| Image scenes / with a camera point                 | 330 / **66** (#100, #131)                          |
+| Image scenes / with a camera point                 | 1,431 / **234** (#100, #131 … #217)                |
 | Located districts + villages / islands             | 35 / 16                                            |
 
 Located places per button: who-lived 235, what-was-here 260, old images 321, what-happened 330, on-this-day 275, why-the-name 130, stories 264, who-worked 192, old maps 136.
@@ -223,14 +223,21 @@ export const Progress = Schema.Struct({
 });
 ```
 
+**Round 3 (#219):**
+
+- **All image scenes so far** (1,431 images, 234 camera points, #217) and the sensitive-event filter (#210): a photo gem is skipped when its page is sensitive, like stories and facts.
+- **Named viewpoints.** `data/sources/viewpoints.json` (`Viewpoints`) holds 4 standard church-and-bridge spots: `storbron-sydvast` (17 cameras), `storbron-nordvast` (10), `alvstranden-soder-om-storbron` (6) and `storbron-vastra-brofastet` (9). Each sits at the middle of the camera points that cluster there (within 45 m and 25° of the view's bearing). A photo gem whose camera matches a viewpoint takes the viewpoint's point and gets `viewpointId`, so the player stands on the known spot, not on a guessed distance. Photo hunts can group images by `viewpointId`.
+- **Result (2026-12-24):** 200 gems on 161 places (round 2: 193 on 164): story 155 (160), photo 25 (14), fact 20 (19). Rarity: 73 vanlig (62), 120 sällsynt (122), 7 legendarisk (9). 10 of the 25 photo gems have a camera point; 1 stands on a named viewpoint. Two legendary stories left with the sensitive filter.
+
 ### Files
 
-| File                    | Built by                         | Contents                                |
-| ----------------------- | -------------------------------- | --------------------------------------- |
-| `data/game/gems.json`   | `gems:build` (offline)           | `Gem[]`, sorted by id                   |
-| `data/game/badges.json` | `badges:build` from a hand list  | `Badge[]`, with `placeIds` resolved     |
-| `data/game/themes.json` | theme tagger (offline, reviewed) | `sourceUrl → Theme[]`                   |
-| `data/game/cards.json`  | exists (PR #164)                 | one card per located place, for Platser |
+| File                           | Built by                                     | Contents                                |
+| ------------------------------ | -------------------------------------------- | --------------------------------------- |
+| `data/game/gems.json`          | `gems:build` (offline)                       | `Gem[]`, sorted by id                   |
+| `data/game/badges.json`        | `badges:build` from a hand list              | `Badge[]`, with `placeIds` resolved     |
+| `data/game/themes.json`        | theme tagger (offline, reviewed)             | `sourceUrl → Theme[]`                   |
+| `data/game/cards.json`         | exists (PR #164)                             | one card per located place, for Platser |
+| `data/sources/viewpoints.json` | by hand, from clustered camera points (#219) | `Viewpoint[]`: named photo spots        |
 
 Builds run in `pnpm data:rebuild`, are deterministic and fail if a gem lacks a `sourceUrl` or a located place, or if a badge cannot be earned (fewer places than its count).
 

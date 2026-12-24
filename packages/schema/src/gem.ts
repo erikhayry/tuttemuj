@@ -35,6 +35,8 @@ const GemFields = {
   sourceUrl: SourceUrl,
   /** Loaded from the site, never rehosted. Photo gems only. */
   imageUrl: Schema.optionalKey(SourceUrl),
+  /** Photo gems taken from a named viewpoint (data/sources/viewpoints.json, #219). */
+  viewpointId: Schema.optionalKey(PlaceId),
   /** Our own short Swedish: a template or the pitch/summary we wrote. Never page text. */
   why: Schema.NonEmptyString,
   score: GemScore,
