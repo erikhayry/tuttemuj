@@ -21,6 +21,21 @@ export const isRedoModel = (model: string): boolean =>
 export const needsModelRedo = (page: Pick<PageExtraction, "model">): boolean =>
   isRedoModel(page.model);
 
+/**
+ * Long pages are analysed in parts (#108): text over `CHUNK_THRESHOLD_CHARS` is cut into parts of
+ * about `CHUNK_SIZE_CHARS`, each starting `CHUNK_OVERLAP_CHARS` before the previous part ended.
+ */
+export const CHUNK_THRESHOLD_CHARS = 30_000;
+export const CHUNK_SIZE_CHARS = 20_000;
+export const CHUNK_OVERLAP_CHARS = 1_000;
+
+/**
+ * Pages saved with this extraction version or later are redone for a version bump only when their
+ * text is long enough to be cut into parts: version 3/4 changed how long pages are analysed, and
+ * the other change in 4 (`built`/`demolished`) is added to short pages by `/enrich-pages`.
+ */
+export const LONG_PAGES_ONLY_SINCE_VERSION = 2;
+
 /** People, places, events and relations on a page: what the redo guard compares. */
 export const factCount = (
   page: Pick<PageExtraction, "people" | "places" | "events"> & {

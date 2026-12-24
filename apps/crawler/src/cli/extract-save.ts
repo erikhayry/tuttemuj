@@ -1,6 +1,6 @@
 import { loadConfig } from "../config.ts";
-import { saveDrafts } from "../extract/extract.ts";
 import { extractionPaths } from "../extract/paths.ts";
+import { saveDrafts } from "../extract/save.ts";
 import { loadGazetteer } from "../gazetteer/load.ts";
 
 const config = loadConfig();
