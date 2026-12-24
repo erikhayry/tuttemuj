@@ -103,11 +103,11 @@ Theme counts are loose keyword matches; a theme tag file is needed first (Follow
 
 Each candidate gets a score from 0 to 10. Inputs are all offline data we already have.
 
-| Kind    | Must have                                                            | Adds to the score                                                                                                     | Candidates today                  |
-| ------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| `story` | story pitch, page about a located place, `pageType` story or article | pitch high +4 (medium +1); `pageType` story +2; place has ≤ 10 pages +2 (hidden); people named +1; ≥ 2 pages agree +1 | 749 pages (high), 248 places      |
-| `photo` | image fact with one located place, a year, Jev `photo > 0.5`         | year < 1950 +2, < 1900 +4; on only 1 page +2; `buildingVisible > 0.7` +1; camera point +2; #85 gem score +3           | 208 (pre-1950, 1 page), 78 places |
-| `fact`  | located place                                                        | name origin +3; oldest dated event at the place +2; exact day before 1900 +2; owners over ≥ 100 years +2              | 130 name origins                  |
+| Kind    | Must have                                                                                  | Adds to the score                                                                                                     | Candidates today                  |
+| ------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| `story` | story pitch, page about a located place, `pageType` story or article                       | pitch high +4 (medium +1); `pageType` story +2; place has ≤ 10 pages +2 (hidden); people named +1; ≥ 2 pages agree +1 | 749 pages (high), 248 places      |
+| `photo` | one located place, a year (page or scene decade), a photo (review, else Jev `photo > 0.5`) | year < 1950 +2, < 1900 +4; on only 1 page +2; building visible +1; camera point +2; review gem flag +3                | 208 (pre-1950, 1 page), 78 places |
+| `fact`  | located place                                                                              | name origin +3; oldest dated event at the place +2; exact day before 1900 +2; owners over ≥ 100 years +2              | 130 name origins                  |
 
 Selection: drop scores below 6; keep the best per kind per place and at most 2 per place; sort by score. Rarity by score: 6–7 `vanlig`, 8–9 `sällsynt`, 10 `legendarisk`. Target: about 250–400 gems over the ~280 places that have a candidate today (284 of 411). The top 50 are reviewed by the owner before they ship (`reviewed: true`).
 
@@ -119,7 +119,15 @@ The "why" line is our own words: a template ("Den äldsta bilden härifrån, 189
 - Photo years before 1840 are skipped: they are the year the image shows (a church built 1708) or a drawing.
 - Name origins that say the origin is unknown ("okänt", "oklart") score nothing.
 - A fact gem's why-line only uses facts from its own `sourceUrl`; the score may count facts from other pages.
-- Camera points are read from `data/derived/image-scenes.jsonl` (#131) when it exists; the #85 image gem score (+3) has no data yet. Without them photo gems are few (8 on 2026-12-24).
+- Camera points are read from `data/derived/image-scenes.jsonl` (#131) when it exists. Without them photo gems are few (8 on 2026-12-24).
+
+**Round 2 (#203):**
+
+- **Image scenes.** A photo gem's point is the camera point when the scene has one (+2). When the page's image fact gives no year or no single place, the scene's decade ("ca 1930-talet") and the places the page ties it to (`via: "page"`) are used. Scenes of kind drawing, map or document are no photo gems.
+- **Image reviews.** A review (`data/sources/image-reviews.json`, #117) wins over Jev's scores. An image the review flagged as a gem gets **+3** and needs no year: Claude looked at the image itself and judged it a striking, good-quality old picture, a stronger signal than any score we compute from text. +3 is the weight planned for the #85 image gem score, which this flag replaces. Its why-line adds the review's `gemReason` (our words, never the caption).
+- **Owner verdicts.** `data/sources/gem-reviews.json` (`GemReviews`): `{ id, verdict: "keep" | "drop" }` or `{ id, verdict: "edit", why }`. `drop` removes the candidate before selection, so the next best takes its slot; `keep` and `edit` set `reviewed: true` (`edit` also replaces the why-line). The build warns about verdicts whose gem is no longer built.
+- **Owner spans per page.** "Owners over ≥ 100 years" is now the longest span on one page, and an owner relation matches a place by its own name first (its other names only if that matches nothing). harald showed 382 years: 1549 from one page, 1931 from another, plus the mill's owners via the mill's other name "Harald". Now 377 (1549–1926, all on `olsonr/hemkyfo/harald.htm`).
+- **Result (2026-12-24):** 193 gems on 164 places (round 1: 189 on 163): story 160 (160), photo 14 (8), fact 19 (21). Rarity: 62 vanlig (59), 122 sällsynt (121), 9 legendarisk (9). Only 7 of the 17 review gems tie to exactly one located place; the rest wait on coordinates or name one place too many. Two fact gems fell below 6 when spans stopped crossing pages (aminne, herlers-museum).
 
 ### How you find one
 
