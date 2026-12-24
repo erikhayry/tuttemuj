@@ -1,13 +1,20 @@
 import { join } from "node:path";
+import { parseArgs } from "node:util";
 import { PageCache } from "../cache.ts";
 import { loadConfig } from "../config.ts";
 import { prepareBatch } from "../extract/extract.ts";
 import { extractionPaths } from "../extract/paths.ts";
 import { Frontier } from "../frontier.ts";
 
-const limit = Number(process.argv[2] ?? 10);
-if (!Number.isInteger(limit) || limit <= 0) {
-  console.error("Usage: extract:next [count]");
+const { values, positionals } = parseArgs({
+  options: { "max-parts": { type: "string" } },
+  allowPositionals: true,
+});
+const limit = Number(positionals[0] ?? 10);
+const maxParts = values["max-parts"] === undefined ? undefined : Number(values["max-parts"]);
+const isCount = (n: number) => Number.isInteger(n) && n > 0;
+if (!isCount(limit) || (maxParts !== undefined && !isCount(maxParts))) {
+  console.error("Usage: extract:next [count] [--max-parts N]");
   process.exit(1);
 }
 
@@ -18,9 +25,11 @@ const tasks = await prepareBatch({
   cache: new PageCache(config.CACHE_DIR),
   paths,
   limit,
+  ...(maxParts === undefined ? {} : { maxParts }),
 });
 
-console.log(`Batch: ${tasks.length} page(s) -> ${paths.batch}`);
+const pages = new Set(tasks.map((t) => t.sourceUrl)).size;
+console.log(`Batch: ${pages} page(s), ${tasks.length} task(s) -> ${paths.batch}`);
 console.log(`Draft schema: ${paths.schema}`);
 for (const t of tasks)
   console.log(`- ${t.sourceUrl}\n  text:  ${t.textPath}\n  draft: ${t.draftPath}`);
