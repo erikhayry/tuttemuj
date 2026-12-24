@@ -1,0 +1,68 @@
+/**
+ * Build data/game/gems.json (gamification gems, docs/gamification.md) from the offline files in
+ * data/. Deterministic. With `--report`, also write docs/gems-top50.md for the owner to review.
+ */
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import { join } from "node:path";
+import {
+  FrontierEntry,
+  ImageClassification,
+  PageExtraction,
+  PageGroup,
+  PersonEntity,
+  PlaceEntity,
+  SceneCameraPoint,
+} from "@tuttemuj/schema";
+import { Schema } from "effect";
+import { loadConfig } from "../config.ts";
+import { buildContext } from "../gems/context.ts";
+import { factCandidates } from "../gems/fact.ts";
+import { photoCandidates } from "../gems/photo.ts";
+import { topReport } from "../gems/report.ts";
+import { selectCandidates, toGems } from "../gems/select.ts";
+import { storyCandidates } from "../gems/story.ts";
+import { readJsonl } from "../jsonl.ts";
+
+const config = loadConfig();
+const data = config.DATA_DIR;
+// Read a JSON file and check it against a schema (throws on a bad file, like Zod's .parse).
+const json = async <S extends Schema.Decoder<unknown>>(path: string, schema: S) =>
+  Schema.decodeUnknownSync(schema)(JSON.parse(await readFile(join(data, path), "utf8")));
+
+const pageDir = join(data, "pages");
+const files = (await readdir(pageDir, { recursive: true })).filter((f) => f.endsWith(".json"));
+const pages = await Promise.all(
+  files
+    .sort()
+    .map(async (f) =>
+      Schema.decodeUnknownSync(PageExtraction)(
+        JSON.parse(await readFile(join(pageDir, f), "utf8")),
+      ),
+    ),
+);
+
+const ctx = buildContext({
+  pages,
+  places: await json("entities/places.json", Schema.Array(PlaceEntity)),
+  people: await json("entities/people.json", Schema.Array(PersonEntity)),
+  groups: await json("entities/page-groups.json", Schema.Array(PageGroup)),
+  frontier: await readJsonl(join(data, "frontier.jsonl"), FrontierEntry),
+  imageClasses: await readJsonl(join(data, "images.jsonl"), ImageClassification),
+  // Camera points from #131; a missing file means none yet.
+  scenes: await readJsonl(join(data, "derived", "image-scenes.jsonl"), SceneCameraPoint),
+});
+
+const candidates = [...storyCandidates(ctx), ...photoCandidates(ctx), ...factCandidates(ctx)];
+const chosen = selectCandidates(candidates);
+const gems = toGems(chosen);
+
+await mkdir(join(data, "game"), { recursive: true });
+await writeFile(join(data, "game", "gems.json"), `${JSON.stringify(gems, null, 2)}\n`);
+if (process.argv.includes("--report"))
+  await writeFile(join(data, "..", "docs", "gems-top50.md"), topReport(chosen, ctx));
+
+const byKind = (k: string) => gems.filter((g) => g.kind === k).length;
+console.log(
+  `${candidates.length} candidates -> ${gems.length} gems on ${new Set(gems.map((g) => g.placeId)).size} places ` +
+    `(story ${byKind("story")}, photo ${byKind("photo")}, fact ${byKind("fact")}).`,
+);
