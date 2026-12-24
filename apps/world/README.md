@@ -7,8 +7,12 @@ Research: `docs/3d-world.md`.
 - `pnpm --filter @tuttemuj/world fetch-osm` fetches OSM once (one Overpass request; run rarely).
 - `pnpm --filter @tuttemuj/world build-grid` rasterises it to a 4 m grid with place markers.
 - `pnpm --filter @tuttemuj/world build-tiles` draws our own 16×16 tile set from code
-  (palette `src/tiles/palette.ts`, 29 colours) into `public/tiles/atlas.png`. Add a path and
+  (palette `src/tiles/palette.ts`, 31 colours; edge, winter and roof tiles) into `public/tiles/atlas.png`. Add a path and
   scale (`… build-tiles /tmp/atlas.png 8`) for an enlarged preview.
+
+Tiles (#165): kerbs, path verges and shorelines are edge tiles the ground shader lays along
+borders between cell kinds (`src/tiles/edges.ts`). L/T houses are split into rectangular
+wings, each with its own ridge (`src/tiles/wings.ts`). Press V (or open `?winter`) for snow.
 
 Heights: OSM has no levels in the centre, so storeys come from the building type (house 1,
 default 2, apartments 3, church 6).

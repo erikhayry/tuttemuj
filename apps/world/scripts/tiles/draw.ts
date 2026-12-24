@@ -1,18 +1,21 @@
 import { TILE } from "../../src/tiles/atlas.ts";
 import type { Colour } from "../../src/tiles/palette.ts";
 
-/** A tile is 16×16 palette colour names, top row first. Only palette colours can be drawn. */
-export type Tile = Colour[];
+/**
+ * A tile is 16×16 palette colour names, top row first. Only palette colours can be drawn;
+ * "clear" is a see-through pixel (edge tiles use it so the base tile shows through).
+ */
+export type Pixel = Colour | "clear";
+export type Tile = Pixel[];
 
-export const blank = (c: Colour): Tile => Array.from({ length: TILE * TILE }, () => c);
+export const blank = (c: Pixel): Tile => Array.from({ length: TILE * TILE }, () => c);
 
 /** Wraps, so everything drawn across an edge comes back on the other side: tiles stay seamless. */
 const wrap = (v: number) => ((v % TILE) + TILE) % TILE;
-export const set = (t: Tile, x: number, y: number, c: Colour) => {
+export const set = (t: Tile, x: number, y: number, c: Pixel) => {
   t[wrap(y) * TILE + wrap(x)] = c;
 };
-export const get = (t: Tile, x: number, y: number): Colour =>
-  t[wrap(y) * TILE + wrap(x)] ?? "black";
+export const get = (t: Tile, x: number, y: number): Pixel => t[wrap(y) * TILE + wrap(x)] ?? "black";
 
 /** Deterministic random numbers (mulberry32): the same seed always gives the same tile. */
 export const rng = (seed: number) => {

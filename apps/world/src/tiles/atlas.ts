@@ -26,6 +26,23 @@ export const tileNames = [
   "wallOchre",
   "wallWhite",
   "wallGrey",
+  // Edge tiles (#165): row = distance from the border, see scripts/tiles/edges.ts.
+  "edgeCurb",
+  "edgeVerge",
+  "edgeShoreLand",
+  "edgeShoreWater0",
+  "edgeShoreWater1",
+  "edgeSnowbank",
+  "edgeIceRim",
+  // Winter (#165).
+  "snow",
+  "snowForest",
+  "snowRoad",
+  "snowPath",
+  "ice",
+  "roofSnowGableNs",
+  "roofSnowGableEw",
+  "roofSnowFlat",
 ] as const;
 export type TileName = (typeof tileNames)[number];
 
@@ -41,6 +58,17 @@ export const groundTile: Record<GroundType, TileName> = {
   building: "pavement",
   sand: "sand",
   forest: "forest",
+};
+
+/** The same ground in winter. Ice does not move, so it has one frame. */
+export const winterGroundTile: Record<GroundType, TileName> = {
+  grass: "snow",
+  road: "snowRoad",
+  path: "snowPath",
+  water: "ice",
+  building: "snowPath",
+  sand: "snow",
+  forest: "snowForest",
 };
 
 /** Served by Vite from `public/`; written by `pnpm --filter @tuttemuj/world build-tiles`. */

@@ -4,8 +4,19 @@ import { COLS, ROWS, TILE, type TileName, tileNames } from "../src/tiles/atlas.t
 import { palette } from "../src/tiles/palette.ts";
 import { flat, gableEw, gableNs, roofShades, wall, wallShades } from "./tiles/buildings.ts";
 import type { Tile } from "./tiles/draw.ts";
+import { curb, iceRim, shoreLand, shoreWater, snowbank, verge } from "./tiles/edges.ts";
 import { asphalt, forest, grass, gravel, pavement, sand, water } from "./tiles/ground.ts";
 import { encodePng } from "./tiles/png.ts";
+import {
+  ice,
+  snow,
+  snowFlat,
+  snowForest,
+  snowGableEw,
+  snowGableNs,
+  snowPath,
+  snowRoad,
+} from "./tiles/winter.ts";
 
 /**
  * Draws every tile from code (no source images) and writes one atlas PNG.
@@ -33,6 +44,21 @@ const tiles: Record<TileName, () => Tile> = {
   wallOchre: () => wall(wallShades.ochre),
   wallWhite: () => wall(wallShades.white),
   wallGrey: () => wall(wallShades.grey),
+  edgeCurb: curb,
+  edgeVerge: verge,
+  edgeShoreLand: shoreLand,
+  edgeShoreWater0: () => shoreWater(0),
+  edgeShoreWater1: () => shoreWater(1),
+  edgeSnowbank: snowbank,
+  edgeIceRim: iceRim,
+  snow,
+  snowForest,
+  snowRoad,
+  snowPath,
+  ice,
+  roofSnowGableNs: snowGableNs,
+  roofSnowGableEw: snowGableEw,
+  roofSnowFlat: snowFlat,
 };
 
 const render = (scale: number) => {
@@ -44,6 +70,7 @@ const render = (scale: number) => {
     const ox = (i % COLS) * TILE;
     const oy = Math.floor(i / COLS) * TILE;
     tile.forEach((colour, p) => {
+      if (colour === "clear") return; // stays transparent
       const hex = palette[colour];
       for (let sy = 0; sy < scale; sy++)
         for (let sx = 0; sx < scale; sx++) {
@@ -62,7 +89,7 @@ const write = (path: string, png: Buffer) => {
   console.log(`wrote ${path} (${png.length} bytes)`);
 };
 
-const used = new Set(tileNames.flatMap((n) => tiles[n]()));
+const used = new Set(tileNames.flatMap((n) => tiles[n]()).filter((c) => c !== "clear"));
 console.log(
   `${tileNames.length} tiles, ${used.size}/${Object.keys(palette).length} palette colours used`,
 );
