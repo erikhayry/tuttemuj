@@ -1,12 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/vandring/lratext.htm",
   "title": "En vandring i staden",
-  "summary": "En fantasipromenad genom Nykarleby kring 1900 med gamla fotografier: från Storbron och kyrkan via Nybroforsen, klockstapeln och det myllrande torget till Rummelbacken, seminariet och Kuddnäs, som då var fattiggård, och vidare ut till Alören där Majniemistugan ska överlämnas till Topelius.",
+  "summary": "En tänkt promenad genom Nykarleby kring sekelskiftet 1900, byggd på foton från 1870 och framåt. Vandringen går från Storbron och kyrkan via Nybroforsen, klockstapeln, torget och Rummelbacken till seminariet och Kuddnäs.",
   "topics": [
     "vandring",
-    "sekelskiftet",
-    "topelius",
-    "stadsbild"
+    "stadsbild",
+    "sekelskiftet"
   ],
   "people": [
     {
@@ -18,7 +17,9 @@
     },
     {
       "name": "Zacharias Topelius",
-      "alternateNames": [],
+      "alternateNames": [
+        "Zacharias Topelii"
+      ],
       "roles": [
         "skald"
       ]
@@ -39,9 +40,11 @@
       }
     },
     {
-      "name": "Kyrkan",
+      "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "träkyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -55,11 +58,7 @@
       "name": "Brostugan",
       "kind": "building",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "tåghållplats"
-        }
-      ],
+      "description": "Tågets hållplats.",
       "geo": {
         "lat": 63.522469,
         "lng": 22.5233788,
@@ -97,13 +96,9 @@
     },
     {
       "name": "Fåfängan",
-      "kind": "landmark",
+      "kind": "other",
       "alternateNames": [],
-      "uses": [
-        {
-          "use": "trädgård"
-        }
-      ],
+      "description": "Trädgård på älvens östra strand.",
       "geo": {
         "lat": 63.5242424,
         "lng": 22.527701,
@@ -115,7 +110,7 @@
     },
     {
       "name": "Lybeckska gården",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
       "geo": {
         "lat": 63.524822180066515,
@@ -127,8 +122,34 @@
       }
     },
     {
+      "name": "Topeliusgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.52467191532589,
+        "lng": 22.53363920559916,
+        "match": "name",
+        "gazetteerName": "topeliusgatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Lybecksgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "name",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
       "name": "Klockstapeln",
-      "kind": "landmark",
+      "kind": "building",
       "alternateNames": [],
       "geo": {
         "lat": 63.5228438,
@@ -140,153 +161,16 @@
       }
     },
     {
-      "name": "Torget",
-      "kind": "landmark",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "torghandel"
-        }
-      ],
-      "geo": {
-        "lat": 63.522438,
-        "lng": 22.528594,
-        "match": "name",
-        "gazetteerName": "torget",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Bankgatan",
-      "kind": "street",
-      "alternateNames": [
-        "Norra Torggatan"
-      ],
-      "geo": {
-        "lat": 63.5222074,
-        "lng": 22.5351597,
-        "match": "name",
-        "gazetteerName": "bankgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Sollefteågatan",
-      "kind": "street",
-      "alternateNames": [
-        "Södra Torggatan"
-      ],
-      "geo": {
-        "lat": 63.52178359999999,
-        "lng": 22.5301266,
-        "match": "name",
-        "gazetteerName": "sollefteågatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Rummelbacken",
-      "kind": "district",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.526907,
-        "lng": 22.52727,
-        "match": "name",
-        "gazetteerName": "rummelbacken",
-        "gazetteerKind": "district",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Karleborgsgatan",
-      "kind": "street",
-      "alternateNames": [
-        "Östra Långgatan"
-      ],
-      "geo": {
-        "lat": 63.5232479,
-        "lng": 22.5356973,
-        "match": "name",
-        "gazetteerName": "karleborgsgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Borgaregatan",
-      "kind": "street",
-      "alternateNames": [
-        "Norra Tvärgatan"
-      ],
-      "geo": {
-        "lat": 63.5232479,
-        "lng": 22.5356973,
-        "match": "name",
-        "gazetteerName": "borgaregatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Gustav Adolfsgatan",
-      "kind": "street",
-      "alternateNames": [
-        "Skolgatan"
-      ],
-      "geo": {
-        "lat": 63.5234563,
-        "lng": 22.5335698,
-        "match": "name",
-        "gazetteerName": "gustav adolfsgatan",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
-      }
-    },
-    {
-      "name": "Rådhusboulevarden",
+      "name": "Kyrkogatan",
       "kind": "street",
       "alternateNames": [],
       "geo": {
-        "lat": 63.52565330483864,
-        "lng": 22.532197318659374,
+        "lat": 63.52292689999999,
+        "lng": 22.5276398,
         "match": "name",
-        "gazetteerName": "rådhusboulevarden",
+        "gazetteerName": "kyrkogatan",
         "gazetteerKind": "street",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Seminariet",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "folklärarseminarium"
-        }
-      ],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
-    },
-    {
-      "name": "Tullstranden",
-      "kind": "landmark",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5278562,
-        "lng": 22.5319114,
-        "match": "name",
-        "gazetteerName": "tullstranden",
-        "gazetteerKind": "landmark",
-        "source": "manual"
+        "source": "nkby-2018"
       }
     },
     {
@@ -308,37 +192,173 @@
       }
     },
     {
-      "name": "Alörn",
-      "kind": "island",
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra Torggatan",
+      "kind": "street",
       "alternateNames": [
-        "Alören"
+        "Bankgatan"
       ],
       "geo": {
-        "lat": 63.5748625,
-        "lng": 22.4329816,
+        "lat": 63.52270006915547,
+        "lng": 22.530149332227236,
         "match": "name",
-        "gazetteerName": "alörn",
+        "gazetteerName": "norra torggatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Södra Torggatan",
+      "kind": "street",
+      "alternateNames": [
+        "Sollefteågatan"
+      ],
+      "geo": {
+        "lat": 63.521850546282025,
+        "lng": 22.53077032844419,
+        "match": "name",
+        "gazetteerName": "södra torggatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Rummelbacken",
+      "kind": "landmark",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.526907,
+        "lng": 22.52727,
+        "match": "name",
+        "gazetteerName": "rummelbacken",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Östra Långgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Karleborgsgatan"
+      ],
+      "geo": {
+        "lat": 63.52146055959843,
+        "lng": 22.53473479533369,
+        "match": "name",
+        "gazetteerName": "östra långgatan",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Norra Tvärgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Borgaregatan"
+      ],
+      "geo": {
+        "lat": 63.5232479,
+        "lng": 22.5356973,
+        "match": "name",
+        "gazetteerName": "borgaregatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Skolgatan",
+      "kind": "street",
+      "alternateNames": [
+        "Gustav Adolfsgatan",
+        "Gustaf Adolfsgatan"
+      ],
+      "geo": {
+        "lat": 63.5234563,
+        "lng": 22.5335698,
+        "match": "name",
+        "gazetteerName": "gustav adolfsgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
+    },
+    {
+      "name": "Rådhusboulevarden",
+      "kind": "street",
+      "alternateNames": [],
+      "description": "Med björkar planterade som brandskydd.",
+      "geo": {
+        "lat": 63.52565330483864,
+        "lng": 22.532197318659374,
+        "match": "name",
+        "gazetteerName": "rådhusboulevarden",
+        "gazetteerKind": "street",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Seminariet",
+      "kind": "building",
+      "alternateNames": [
+        "folklärarseminariet"
+      ],
+      "geo": {
+        "lat": 63.5263663,
+        "lng": 22.5260457,
+        "match": "name",
+        "gazetteerName": "seminariet",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Tullstranden",
+      "kind": "other",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5278562,
+        "lng": 22.5319114,
+        "match": "name",
+        "gazetteerName": "tullstranden",
+        "gazetteerKind": "landmark",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Alören",
+      "kind": "island",
+      "alternateNames": [
+        "Alörn"
+      ],
+      "geo": {
+        "lat": 63.58255571909249,
+        "lng": 22.428276413635153,
+        "match": "name",
+        "gazetteerName": "alören",
         "gazetteerKind": "island",
         "source": "manual"
       }
     },
     {
-      "name": "Majniemi",
+      "name": "Majniemistugan",
       "kind": "building",
-      "alternateNames": [],
-      "geo": {
-        "lat": 63.5733301,
-        "lng": 22.4538428,
-        "match": "name",
-        "gazetteerName": "majniemi",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "alternateNames": []
     }
   ],
   "events": [],
   "comicCandidate": null,
-  "pageType": "story",
+  "pageType": "article",
   "relations": [
     {
       "person": "Zacharias Topelius",
@@ -347,16 +367,8 @@
     }
   ],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-19T03:59:15.037Z"
-    }
-  ],
   "contentHash": "909411cc020a70c185f95481eedbb489d720074e0ba5e1b1e889cd1ed691ebb6",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:57:40.575Z"
+  "extractedAt": "2026-12-24T12:23:02.966Z"
 }
