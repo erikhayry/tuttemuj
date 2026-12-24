@@ -9,7 +9,7 @@ import { SourceUrl } from "./source.ts";
  */
 
 /** Bump when the shape or the build rules of the game files change. */
-export const GAME_DATA_VERSION = 2;
+export const GAME_DATA_VERSION = 3;
 
 /** An id in data/entities/places.json (`PlaceEntity.id`). */
 const PlaceId = Schema.NonEmptyString;
@@ -130,8 +130,15 @@ export const PlaceCard = Schema.Struct({
   kind: GazetteerKind,
   point: GeoPoint,
   facts: CardFacts,
-  /** Our own short Swedish line, from a template over the counts. Never page text. */
+  /**
+   * Our own short Swedish line (#188): the place's description from our extractions, else its uses
+   * with years, else a story pitch that names it, else a template over the counts. Never page text.
+   */
   line: Schema.NonEmptyString.check(Schema.isMaxLength(140)),
+  /** Where `line` comes from. */
+  lineSource: Schema.Literals(["description", "uses", "pitch", "counts"]),
+  /** The page the description or pitch was extracted from, to link with the line. */
+  lineUrl: Schema.optionalKey(SourceUrl),
   /** First and last year of dated events at the place. */
   years: Schema.optionalKey(Schema.Struct({ from: Schema.Int, to: Schema.Int })),
   /** The best showable photo by Jev's scores: loaded from the site, linked to its page. */

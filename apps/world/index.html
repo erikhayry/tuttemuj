@@ -12,8 +12,18 @@
     <aside class="panel" hidden>
       <strong class="panel__name"></strong>
       <p class="panel__line" hidden></p>
+      <a class="panel__line-source" href="https://www.nykarlebyvyer.nu" target="_blank" rel="noopener" hidden>Källa</a>
       <a class="panel__photo" href="https://www.nykarlebyvyer.nu" target="_blank" rel="noopener" hidden><img class="panel__img" alt="Foto på nykarlebyvyer.nu" loading="lazy" /></a>
       <a class="panel__link" href="https://www.nykarlebyvyer.nu" target="_blank" rel="noopener">Läs på nykarlebyvyer.nu</a>
+      <div class="challenge" hidden>
+        <button class="challenge__quiz" type="button">Fråga</button>
+        <button class="challenge__photo" type="button">Stå där fotografen stod</button>
+        <section class="quiz" hidden></section>
+        <section class="hunt" hidden>
+          <a class="hunt__photo" href="https://www.nykarlebyvyer.nu" target="_blank" rel="noopener"><img class="hunt__img" alt="Gammalt foto på nykarlebyvyer.nu" /></a>
+          <p class="hunt__text"></p>
+        </section>
+      </div>
     </aside>
     <section class="history" aria-label="Historiskt läge">
       <label class="history__head">År <output class="history__label">Idag</output></label>
@@ -22,6 +32,7 @@
     </section>
     <button class="mode" type="button">Spela</button>
     <p class="counter"></p>
+    <p class="compass"><span class="compass__arrow" aria-hidden="true">▲</span> <span class="compass__label"></span></p>
     <div class="joystick" aria-hidden="true"><div class="joystick__knob"></div></div>
     <p class="help help--free">WASD / dra: flytta · hjul: zooma · T: luta · V: vinter · klicka en markör · P: spela</p>
     <p class="help help--play">WASD / pilar: gå · gå över en diamant för att samla platsen · P: fri kamera</p>

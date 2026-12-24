@@ -61,8 +61,21 @@ export const pickupLayer = (
     return best;
   };
 
+  /** The nearest pickup not yet collected, and the spot it stands at (for the compass). */
+  const nearestOpen = (x: number, y: number) => {
+    let best: { pickup: Pickup; at: Spot } | undefined;
+    let bestD = Number.POSITIVE_INFINITY;
+    pickups.forEach((p, i) => {
+      if (collected.has(p.marker.id)) return;
+      const at = spots[i] ?? p.marker;
+      const d = Math.hypot(at.x - x, at.y - y);
+      if (d < bestD) [best, bestD] = [{ pickup: p, at }, d];
+    });
+    return best;
+  };
+
   paint();
   tick(0);
   mesh.computeBoundingSphere();
-  return { mesh, tick, paint, near };
+  return { mesh, tick, paint, near, nearestOpen };
 };

@@ -7,6 +7,7 @@ import type {
   PlaceCard,
   QuizQuestion,
 } from "@tuttemuj/schema";
+import { cardLineFor, lineFacts } from "./card-line.ts";
 import { SKIP_PAGE_TYPES } from "./quiz-common.ts";
 import type { PlaceLookup } from "./shared.ts";
 
@@ -80,6 +81,7 @@ export function placeCards(
   const classOf = new Map(classes.map((c) => [c.url as string, c]));
   const spotsAt = Map.groupBy(spots, (s) => s.placeId);
   const questionsAt = Map.groupBy(quiz, (q) => q.placeId);
+  const lines = lineFacts(pages, lookup);
 
   return [...lookup.located.values()]
     .map((place): PlaceCard => {
@@ -95,6 +97,8 @@ export function placeCards(
           return { s, score: c ? imageScore(c) : 0 };
         })
         .sort((a, b) => b.score - a.score || a.s.imageUrl.localeCompare(b.s.imageUrl))[0];
+      const fallback = cardLine(place.kind, place.pages.length, topUses, span);
+      const line = cardLineFor(lines, place.id, place.mainPage, canon, fallback);
       return {
         placeId: place.id,
         name: place.name,
@@ -108,7 +112,9 @@ export function placeCards(
           photos: spotsAt.get(place.id)?.length ?? 0,
           questions: questionsAt.get(place.id)?.length ?? 0,
         },
-        line: cardLine(place.kind, place.pages.length, topUses, span),
+        line: line.text,
+        lineSource: line.source,
+        ...(line.url ? { lineUrl: line.url } : {}),
         ...(span ? { years: span } : {}),
         ...(best
           ? { image: { imageUrl: best.s.imageUrl, pageUrl: best.s.pageUrl, score: best.score } }

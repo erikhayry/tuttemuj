@@ -95,7 +95,10 @@ console.log(
       `(när ${count("when")}, vem ${count("who")}, vad ${count("what-was-here")}, ` +
       `namn ${count("name-origin")})`,
     `difficulty: ${[1, 2, 3].map((d) => `${d}: ${quiz.filter((q) => q.difficulty === d).length}`).join(", ")}`,
-    `cards: ${cards.length}, ${cards.filter((c) => c.image).length} with an image`,
+    `cards: ${cards.length}, ${cards.filter((c) => c.image).length} with an image; lines: ` +
+      (["description", "uses", "pitch", "counts"] as const)
+        .map((s) => `${s} ${cards.filter((c) => c.lineSource === s).length}`)
+        .join(", "),
     `photo spots: ${spots.length} at ${new Set(spots.map((s) => s.placeId)).size} places, ` +
       `${spots.filter((s) => s.year !== undefined).length} with a year ` +
       `(image facts ${stats.facts}, one located place ${stats.onePlace}, ` +

@@ -1,0 +1,92 @@
+/* Play mode round 2 (#188): compass, quiz and photo hunt. Tokens are in styles.css. */
+.compass {
+  display: none;
+  position: fixed;
+  top: calc(var(--space-m) * 6.5);
+  right: var(--space-m);
+  align-items: center;
+  gap: var(--space-s);
+  padding: var(--space-s);
+  color: var(--color-pickup);
+  background: var(--color-panel);
+  border-radius: var(--radius);
+}
+.is-playing .compass {
+  display: flex;
+}
+.compass__arrow {
+  display: inline-block;
+  font-size: var(--arrow-size);
+  line-height: 1;
+  color: var(--color-link);
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.challenge {
+  display: grid;
+  gap: var(--space-s);
+}
+.challenge__quiz,
+.challenge__photo,
+.quiz__option {
+  padding: var(--space-s);
+  font: inherit;
+  text-align: left;
+  color: var(--color-text);
+  background: var(--color-option);
+  border: 0;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.challenge__quiz,
+.challenge__photo {
+  font-weight: bold;
+  color: var(--color-button-text);
+  background: var(--color-link);
+}
+
+.quiz,
+.quiz__options {
+  display: grid;
+  gap: var(--space-s);
+}
+.quiz__prompt {
+  font-weight: bold;
+}
+.quiz__option {
+  &:disabled {
+    cursor: default;
+  }
+  &.is-right {
+    color: var(--color-button-text);
+    background: var(--color-right);
+  }
+  &.is-wrong {
+    color: var(--color-button-text);
+    background: var(--color-wrong);
+  }
+}
+.quiz__result {
+  font-weight: bold;
+}
+
+.hunt {
+  display: grid;
+  gap: var(--space-s);
+}
+.hunt__photo img {
+  display: block;
+  width: 100%;
+  height: var(--photo-height);
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+/* Card + quiz + photo can be taller than a phone screen: scroll inside the panel. */
+.is-playing .panel {
+  max-height: calc(100dvh - var(--space-m) * 5);
+  overflow-y: auto;
+}
