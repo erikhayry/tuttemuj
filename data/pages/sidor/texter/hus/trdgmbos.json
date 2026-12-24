@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/trdgmbos.htm",
   "title": "Seminariets trädgårdsmästarbostad",
-  "summary": "Johannes Schalins bild från omkring 1900 av seminariets trädgårdsmästarbostad, byggd där greve Clas Totts residens påbörjades 1654; seminariet hyrde gården som kosthåll från 1873.",
+  "summary": "Seminariets trädgårdsmästarbostad med Högbacka i bakgrunden, fotograferad omkring 1900 av Johannes Schalin. Gården står där greve Clas Totts residens började byggas 1654, och seminariet hyrde den 1873 som kosthåll.",
   "topics": [
     "seminariet",
     "trädgård",
-    "clas tott"
+    "residenset"
   ],
   "people": [
     {
@@ -33,17 +33,33 @@
       "roles": [
         "änkefru"
       ]
+    },
+    {
+      "name": "Carl Grundfeldt",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Erik Birck",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Hans von Schantz",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Seminariets trädgårdsmästarbostad",
       "kind": "building",
-      "alternateNames": [],
-      "description": "På platsen där Clas Totts residens började byggas 1654; källaren finns kvar.",
+      "alternateNames": [
+        "Trädgårdsmästarbostaden"
+      ],
       "uses": [
         {
-          "use": "matsal",
+          "use": "kosthåll",
           "startYear": 1873,
           "endYear": 1882
         },
@@ -53,11 +69,14 @@
       ]
     },
     {
-      "name": "Högbacka hemman",
-      "kind": "farm",
-      "alternateNames": [
-        "Högbacka"
-      ],
+      "name": "Seminariets trädgård",
+      "kind": "other",
+      "alternateNames": []
+    },
+    {
+      "name": "Högbacka",
+      "kind": "landmark",
+      "alternateNames": [],
       "geo": {
         "lat": 63.5329078,
         "lng": 22.5301899,
@@ -89,67 +108,56 @@
       }
     },
     {
-      "name": "Seminariet",
+      "name": "Clas Totts residens",
       "kind": "building",
       "alternateNames": [],
-      "geo": {
-        "lat": 63.5263663,
-        "lng": 22.5260457,
-        "match": "name",
-        "gazetteerName": "seminariet",
-        "gazetteerKind": "building",
-        "source": "manual"
-      }
+      "description": "Påbörjades 1654; källaren finns kvar under trädgårdsmästarbostadens södra del."
     }
   ],
   "events": [
     {
-      "title": "Clas Totts residens börjar uppföras",
+      "title": "Residenset påbörjas",
       "date": {
         "year": 1654,
         "circa": false,
         "text": "1654"
       },
+      "description": "Greve Clas Totts residens började byggas 1654 på platsen för seminariets senare trädgårdsmästarbostad.",
       "people": [
         "Clas Tott"
       ],
       "places": [
+        "Clas Totts residens",
         "Seminariets trädgårdsmästarbostad"
       ]
     },
     {
-      "title": "Seminariet hyr gården som kosthåll",
+      "title": "Seminariet hyr gården",
       "date": {
         "year": 1873,
         "circa": false,
         "text": "År 1873"
       },
-      "people": [],
+      "description": "Seminariet hyrde 1873 gården av änkefru Kjellman som kosthåll, med blomsalen som matsal.",
+      "people": [
+        "Kjellman"
+      ],
       "places": [
         "Seminariets trädgårdsmästarbostad"
       ]
     },
     {
-      "title": "Seminariets kosthållsbyggnad klar",
+      "title": "Egen kosthållsbyggnad",
       "date": {
         "year": 1882,
         "circa": false,
         "text": "1882"
       },
+      "description": "Seminariets egen kosthållsbyggnad stod klar 1882, och blomsalen i trädgårdsmästarbostaden slutade vara matsal.",
       "people": [],
-      "places": []
-    },
-    {
-      "title": "Fotografi",
-      "date": {
-        "year": 1900,
-        "circa": true,
-        "text": "omkring 1900"
-      },
-      "people": [
-        "Johannes Schalin"
-      ],
-      "places": []
+      "places": [
+        "Seminariets trädgårdsmästarbostad"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -161,6 +169,18 @@
       "relation": "owned",
       "startYear": 1873,
       "endYear": 1873
+    },
+    {
+      "person": "Clas Tott",
+      "place": "Clas Totts residens",
+      "relation": "built",
+      "startYear": 1654,
+      "endYear": 1654
+    },
+    {
+      "person": "Carl Grundfeldt",
+      "place": "Seminariets trädgårdsmästarbostad",
+      "relation": "lived"
     }
   ],
   "images": [
@@ -168,21 +188,14 @@
       "image": 1,
       "places": [
         "Seminariets trädgårdsmästarbostad",
-        "Högbacka hemman",
-        "Seminariet"
-      ]
-    }
-  ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 2,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-24T12:57:58.482Z"
+        "Seminariets trädgård",
+        "Högbacka"
+      ],
+      "year": 1900
     }
   ],
   "contentHash": "2dee6ea4802726555acb9a7f60b0ce5ad1e7600ef5148936042d8ca4ed8c721f",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:42:51.270Z"
+  "extractedAt": "2026-12-24T12:19:07.203Z"
 }

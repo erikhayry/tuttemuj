@@ -212,11 +212,11 @@ export const PageExtraction = Schema.Struct({
 export type PageExtraction = typeof PageExtraction.Type;
 
 /** Bump when the extraction instructions or schema change, so pages get re-analysed. */
-export const EXTRACTION_VERSION = 3;
+export const EXTRACTION_VERSION = 4;
 
 /**
  * Pages extracted with this version or newer (but older than `EXTRACTION_VERSION`) are brought up
- * to date by `/enrich-pages`, not redone in full: what changed since can be added on (v3 only added
+ * to date by `/enrich-pages`, not redone in full: what changed since can be added on (v4 only added
  * `built`/`demolished`, #123). Set it to `EXTRACTION_VERSION` when a bump needs full redos.
  */
 export const ENRICHABLE_FROM_VERSION = 2;
@@ -250,5 +250,9 @@ export const ExtractionTask = Schema.Struct({
   draftPath: Schema.String,
   /** How many `[bild n]` markers the text has, so `extract:save` can check image numbers. */
   imageCount: Schema.Int.check(Schema.isGreaterThanOrEqualTo(0)),
+  /** Set when a long page is analysed in parts: this task is part `n` of `of` (see chunk.ts). */
+  part: Schema.optionalKey(
+    Schema.Struct({ n: Schema.Int.check(Schema.isGreaterThan(0)), of: Schema.Int }),
+  ),
 });
 export type ExtractionTask = typeof ExtractionTask.Type;
