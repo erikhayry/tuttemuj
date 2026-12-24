@@ -42,7 +42,7 @@ type Resolved = { entities: PlaceEntity[]; review: PlaceReview[] };
  * Merges only on evidence: a gazetteer entry that lists another entry's name as an alternate,
  * or a hand-confirmed entry in `merges`. A name in `genericNames` ("mejeriet") is ignored as an
  * alternate of a mention named after another village ("Kovjoki mejeri"). An entry in
- * `exclusions` keeps one page from joining one place.
+ * `exclusions` keeps one page from joining one place, or moves that link to another place.
  * Suspicious cases are reported in `review`, not merged.
  * Only places mentioned on at least one page are returned.
  */
@@ -89,7 +89,7 @@ export function resolvePlaces(
     });
     for (const j of idx.slice(1)) union(idx[0] as number, j);
   }
-  const allowed = exclusionCheck(exclusions, own, find);
+  const target = exclusionCheck(exclusions, own, find);
 
   const groups = new Map<number, Group>();
   const group = (root: number): Group => {
@@ -121,16 +121,20 @@ export function resolvePlaces(
           const e = entries[i] as GazetteerEntry;
           // A street name only matches a place that is itself a street.
           if (STREETLIKE.has(e.kind) && place.kind !== "street") continue;
-          if (!allowed(page.sourceUrl, find(i))) continue;
-          if (!hitRoots.has(find(i))) hitRoots.set(find(i), n);
+          const root = target(page.sourceUrl, find(i));
+          if (root === undefined) continue;
+          if (!hitRoots.has(root)) hitRoots.set(root, n);
+          if (root !== find(i)) continue; // moved: don't count the page for this entry
           const set = entryPages.get(e) ?? new Set<string>();
           set.add(page.sourceUrl);
           entryPages.set(e, set);
         }
       }
       if (hitRoots.size === 0 && place.address) {
-        for (const i of byName.get(normalizeName(place.address)) ?? [])
-          if (allowed(page.sourceUrl, find(i))) hitRoots.set(find(i), place.address);
+        for (const i of byName.get(normalizeName(place.address)) ?? []) {
+          const root = target(page.sourceUrl, find(i));
+          if (root !== undefined) hitRoots.set(root, place.address);
+        }
       }
       if (hitRoots.size === 0) {
         const key = normalizeName(place.name);
