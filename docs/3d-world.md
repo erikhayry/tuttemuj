@@ -53,8 +53,11 @@ an API key, the whole MTK is mirrored as files at kartat.kapsi.fi / nic.funet.fi
 considers CC BY 4.0 incompatible with ODbL, so MML data must never be put into OSM
 itself; mixing them in our own app is fine with both attributions.
 
-**MML Buildings 3D** would be ideal (LoD2, made from laser scanning) but the page says
-only a few sample areas exist; Nykarleby coverage is unknown. Check the status map once.
+**MML Buildings 3D** (LoD2, from laser scanning) does **not** cover the Nykarleby centre
+(checked 2026-12-24, #120). The kapsi mirror (`kartat.kapsi.fi/files/3D-rakennukset/kaikki/<year>/etrs89/citygml/`)
+has a 2021 "Kokkola" block whose southernmost sheets reach Q3331D/F/H; Q3331H spans
+N 7 056 000–7 062 000, about 3 km north of the bbox. The centre sheets (Q3331E, Q3331G)
+are missing. Check again when MML finishes national laser scanning (planned end of 2026).
 
 **Elevation.** The town is flat; the river banks are the only relief that matters.
 Elevation 2 m is open (CC BY 4.0). Low priority.
@@ -77,6 +80,45 @@ them in the town centre: lat 63.510–63.533, lng 22.515–22.551 (90 % within
 "bageri 1890–1920". There is **no built/demolished year** and **no link from a place
 to a building footprint** yet. Image scenes/landmarks (#100) can later put photos on
 the map.
+
+## 2b. Building heights from MTK (#120)
+
+`data/world/building-heights.json` (schema `BuildingHeightsFile` in `packages/schema`)
+gives storeys for every OSM building in the centre bbox. Attribution: **building storeys
+© Maanmittauslaitos, Topographic Database, CC BY 4.0**; footprints © OpenStreetMap
+contributors, ODbL. Keep both visible wherever the world is shown.
+
+**Source file.** No API key: the kapsi mirror has the MTK per map sheet as GML,
+`https://kartat.kapsi.fi/files/maastotietokanta/kaikki/etrs89/gml/Q3/Q33/Q3331R_mtk.zip`
+(3.8 MB zip, 30 MB XML, EPSG:3067). Q3331R (E 272–284 km, N 7 050–7 062 km) alone
+covers the bbox (E 276.8–279.0 km, N 7 050.3–7 052.8 km). The whole-country GeoPackage
+(`geopackage_maasto/mtkmaasto.zip`) is 22 GB: never needed. To rebuild:
+
+1. `mkdir -p .cache/mml/Q3331R`, download the zip into `.cache/mml/`, unzip into the folder.
+2. `pnpm --filter @tuttemuj/world-scripts heights` (one Overpass request, cached in
+   `.cache/world/osm-buildings.json`).
+
+No GDAL: the GML is read with a regex (`scripts/world/src/mml.ts`), projected with
+`proj4` and clipped with `polygon-clipping` (both pure JS).
+
+**MTK fields.** Each `Rakennus` has `kerrosluku` (0 undefined, 1 = 1–2 storeys,
+2 = 3 or more) and `kayttotarkoitus` (1 residential, 2 commercial/public, 3 holiday,
+4 industrial, 5 church-related, 6 other, 8 church). So the class is only "1–2" or "3+":
+there is no exact floor count.
+
+**Match.** OSM footprints are projected to EPSG:3067 and compared with every MML
+footprint whose box touches; the MML footprint covering the largest share of the OSM
+footprint wins if it covers ≥ 30 %.
+
+**Storeys rule (ours).** MML "3+" → 3. MML "1–2" → 1 for holiday/other uses (sheds,
+saunas) or a small OSM type (shed, garage, carport, hut, roof, sauna, barn), else 2. No
+match → default by OSM type: small types 1, apartments/church 3, else 2. Own overrides
+(church tower, water tower) come later.
+
+**Result (2026-12-24).** 1 728 OSM buildings, 1 907 MML buildings in the padded box.
+1 604 matched (93 %), median overlap 0.68 (10th percentile 0.47). Storeys: 1 → 674,
+2 → 1 020, 3 → 34. Only 33 MML buildings in the centre are "3+". The 124 unmatched are
+almost all `building=yes` (53 with some overlap under 30 %, 71 with none).
 
 ## 3. Pipeline
 
