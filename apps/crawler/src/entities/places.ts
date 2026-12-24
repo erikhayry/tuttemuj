@@ -4,10 +4,12 @@ import type {
   GeoPoint,
   PageExtraction,
   PlaceEntity,
+  PlaceExclusion,
   PlaceMerge,
   PlaceReview,
 } from "@tuttemuj/schema";
 import { normalizeName } from "../gazetteer/build.ts";
+import { exclusionCheck } from "./exclusions.ts";
 import { genericAlternateFilter } from "./generic-names.ts";
 
 const STREETLIKE = new Set<string>(["street", "address"]);
@@ -39,7 +41,8 @@ type Resolved = { entities: PlaceEntity[]; review: PlaceReview[] };
  *
  * Merges only on evidence: a gazetteer entry that lists another entry's name as an alternate,
  * or a hand-confirmed entry in `merges`. A name in `genericNames` ("mejeriet") is ignored as an
- * alternate of a mention named after another village ("Kovjoki mejeri").
+ * alternate of a mention named after another village ("Kovjoki mejeri"). An entry in
+ * `exclusions` keeps one page from joining one place.
  * Suspicious cases are reported in `review`, not merged.
  * Only places mentioned on at least one page are returned.
  */
@@ -48,6 +51,7 @@ export function resolvePlaces(
   pages: Pick<PageExtraction, "sourceUrl" | "places">[],
   merges: readonly PlaceMerge[] = [],
   genericNames: readonly string[] = [],
+  exclusions: readonly PlaceExclusion[] = [],
 ): Resolved {
   const mentionNames = genericAlternateFilter(entries, genericNames);
   // Union-find over gazetteer entries.
@@ -85,6 +89,7 @@ export function resolvePlaces(
     });
     for (const j of idx.slice(1)) union(idx[0] as number, j);
   }
+  const allowed = exclusionCheck(exclusions, own, find);
 
   const groups = new Map<number, Group>();
   const group = (root: number): Group => {
@@ -116,6 +121,7 @@ export function resolvePlaces(
           const e = entries[i] as GazetteerEntry;
           // A street name only matches a place that is itself a street.
           if (STREETLIKE.has(e.kind) && place.kind !== "street") continue;
+          if (!allowed(page.sourceUrl, find(i))) continue;
           if (!hitRoots.has(find(i))) hitRoots.set(find(i), n);
           const set = entryPages.get(e) ?? new Set<string>();
           set.add(page.sourceUrl);
@@ -124,7 +130,7 @@ export function resolvePlaces(
       }
       if (hitRoots.size === 0 && place.address) {
         for (const i of byName.get(normalizeName(place.address)) ?? [])
-          hitRoots.set(find(i), place.address);
+          if (allowed(page.sourceUrl, find(i))) hitRoots.set(find(i), place.address);
       }
       if (hitRoots.size === 0) {
         const key = normalizeName(place.name);

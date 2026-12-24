@@ -1,6 +1,7 @@
 /**
  * Build data/entities/places.json (canonical places) and places-review.json (suspected duplicates)
- * from data/gazetteer.json, data/sources/place-merges.json, generic-place-names.json and data/pages.
+ * from data/gazetteer.json, data/sources/place-merges.json, generic-place-names.json,
+ * place-exclusions.json and data/pages.
  */
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -8,6 +9,7 @@ import {
   GenericPlaceName,
   PageExtraction,
   PlaceEntity,
+  PlaceExclusion,
   PlaceMerge,
   PlaceReview,
 } from "@tuttemuj/schema";
@@ -25,6 +27,10 @@ const generic = Schema.decodeUnknownSync(Schema.Array(GenericPlaceName))(
   JSON.parse(await readFile(join(config.DATA_DIR, "sources", "generic-place-names.json"), "utf8")),
 );
 
+const exclusions = Schema.decodeUnknownSync(Schema.Array(PlaceExclusion))(
+  JSON.parse(await readFile(join(config.DATA_DIR, "sources", "place-exclusions.json"), "utf8")),
+);
+
 const dir = join(config.DATA_DIR, "pages");
 const pages: PageExtraction[] = [];
 for (const file of (await readdir(dir, { recursive: true })).filter((f) => f.endsWith(".json"))) {
@@ -38,6 +44,7 @@ const { entities, review } = resolvePlaces(
   pages,
   merges,
   generic.map((g) => g.name),
+  exclusions,
 );
 const out = join(config.DATA_DIR, "entities");
 await mkdir(out, { recursive: true });

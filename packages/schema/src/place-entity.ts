@@ -52,3 +52,17 @@ export const GenericPlaceName = Schema.Struct({
   note: Schema.optionalKey(Schema.String),
 });
 export type GenericPlaceName = typeof GenericPlaceName.Type;
+
+/**
+ * A per-page exclusion (data/sources/place-exclusions.json): on this page, no mention joins the
+ * place with this gazetteer name. For one-page mistakes that a name rule can't catch, e.g. a
+ * bare "tullhuset" that means another customs house than the museum.
+ */
+export const PlaceExclusion = Schema.Struct({
+  pageUrl: SourceUrl,
+  /** A gazetteer name of the place to leave out; any name of a merged place works. */
+  placeName: Schema.NonEmptyString,
+  /** Our own short words on why, in English. */
+  reason: Schema.NonEmptyString,
+});
+export type PlaceExclusion = typeof PlaceExclusion.Type;
