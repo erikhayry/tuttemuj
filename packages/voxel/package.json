@@ -1,0 +1,17 @@
+{
+  "name": "@tuttemuj/voxel",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "voxelize": "tsx scripts/voxelize.ts"
+  },
+  "dependencies": {
+    "@tuttemuj/schema": "workspace:*",
+    "effect": "~4.1.5"
+  }
+}

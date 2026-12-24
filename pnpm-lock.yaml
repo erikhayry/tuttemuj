@@ -320,6 +320,15 @@ importers:
         specifier: ~4.1.5
         version: 4.1.5
 
+  packages/voxel:
+    dependencies:
+      '@tuttemuj/schema':
+        specifier: workspace:*
+        version: link:../schema
+      effect:
+        specifier: ~4.1.5
+        version: 4.1.5
+
 packages:
 
   '@anthropic-ai/sdk@1.12.0':
