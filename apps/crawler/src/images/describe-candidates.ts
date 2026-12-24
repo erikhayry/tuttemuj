@@ -52,11 +52,13 @@ export function describeCandidates(opts: {
 }): DescribeCandidate[] {
   const imagesByPage = new Map(opts.frontier.map((e) => [e.url, e.images ?? []]));
   const out: DescribeCandidate[] = [];
+  // The same image is often on several pages: hand it out once (#131).
+  const seen = new Set<string>();
   for (const page of opts.pages) {
     const images = imagesByPage.get(page.sourceUrl) ?? [];
     const options = images.flatMap((image, i): DescribeCandidate[] => {
       const c = opts.classes.get(image.url);
-      if (!c || !isShowableImage(c) || opts.done.has(image.url)) return [];
+      if (!c || !isShowableImage(c) || opts.done.has(image.url) || seen.has(image.url)) return [];
       // `ImageFact.image` is the image's position in the page's image list plus one.
       const fact = page.images?.find((f) => f.image === i + 1);
       return [
@@ -67,7 +69,10 @@ export function describeCandidates(opts: {
       options.find((o) => namesCameraSpot(o)) ??
       options.find((o) => o.located.length > 0) ??
       options[0];
-    if (best) out.push(best);
+    if (best) {
+      out.push(best);
+      seen.add(best.image.url);
+    }
   }
   return out.sort(
     (a, b) =>
