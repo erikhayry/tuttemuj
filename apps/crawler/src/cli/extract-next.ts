@@ -5,9 +5,18 @@ import { prepareBatch } from "../extract/extract.ts";
 import { extractionPaths } from "../extract/paths.ts";
 import { Frontier } from "../frontier.ts";
 
-const limit = Number(process.argv[2] ?? 10);
-if (!Number.isInteger(limit) || limit <= 0) {
-  console.error("Usage: extract:next [count]");
+// `extract:next [count] [--version n]`: --version redoes only pages saved with extraction version n.
+const args = process.argv.slice(2);
+const versionAt = args.indexOf("--version");
+const onlyVersion = versionAt >= 0 ? Number(args[versionAt + 1]) : undefined;
+if (versionAt >= 0) args.splice(versionAt, 2);
+const limit = Number(args[0] ?? 10);
+if (
+  !Number.isInteger(limit) ||
+  limit <= 0 ||
+  (onlyVersion !== undefined && !Number.isInteger(onlyVersion))
+) {
+  console.error("Usage: extract:next [count] [--version n]");
   process.exit(1);
 }
 
@@ -18,6 +27,7 @@ const tasks = await prepareBatch({
   cache: new PageCache(config.CACHE_DIR),
   paths,
   limit,
+  onlyVersion,
 });
 
 console.log(`Batch: ${tasks.length} page(s) -> ${paths.batch}`);
