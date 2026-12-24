@@ -71,21 +71,24 @@ async function writeText(path: string, text: string): Promise<void> {
 
 /**
  * Write the next batch of pages to analyse: plain-text files, batch.json and the draft JSON Schema.
- * A long page is split into parts (#108); `limit` counts pages, not parts.
+ * A long page is split into parts (#108); `limit` counts pages, not parts. `maxParts` caps the
+ * tasks (#146): a short page is one, a long page one per part. A page that does not fit is left for
+ * the next run, except the first, which is taken whole so that it can't be stuck forever.
  */
 export async function prepareBatch(opts: {
   frontier: Frontier;
   cache: PageCache;
   paths: Paths;
   limit: number;
+  maxParts?: number;
   /** Only pages saved with this extraction version (redone in full, enriched or not). */
   onlyVersion?: number | undefined;
 }): Promise<ExtractionTask[]> {
-  const { frontier, cache, paths, limit, onlyVersion } = opts;
+  const { frontier, cache, paths, limit, maxParts = Number.POSITIVE_INFINITY, onlyVersion } = opts;
   const tasks: ExtractionTask[] = [];
   const reviewed = await loadReviewedKeys(paths.review);
   for (const entry of frontier.byPriority("fetched")) {
-    if (new Set(tasks.map((t) => t.sourceUrl)).size >= limit) break;
+    if (new Set(tasks.map((t) => t.sourceUrl)).size >= limit || tasks.length >= maxParts) break;
     const needs = await needsExtraction(entry, paths, reviewed, onlyVersion);
     if (!needs) continue;
     const html = await cache.read(entry.url);
@@ -95,6 +98,7 @@ export async function prepareBatch(opts: {
     const page = parsePage(html, entry.url);
     const parts = splitText(page.markedText);
     if (needs === "if-long" && parts.length === 1) continue;
+    if (tasks.length > 0 && tasks.length + parts.length > maxParts) continue;
     const base = {
       sourceUrl: entry.url,
       title: page.title,

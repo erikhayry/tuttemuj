@@ -1,22 +1,27 @@
 import { join } from "node:path";
+import { parseArgs } from "node:util";
 import { PageCache } from "../cache.ts";
 import { loadConfig } from "../config.ts";
 import { prepareBatch } from "../extract/extract.ts";
 import { extractionPaths } from "../extract/paths.ts";
 import { Frontier } from "../frontier.ts";
 
-// `extract:next [count] [--version n]`: --version redoes only pages saved with extraction version n.
-const args = process.argv.slice(2);
-const versionAt = args.indexOf("--version");
-const onlyVersion = versionAt >= 0 ? Number(args[versionAt + 1]) : undefined;
-if (versionAt >= 0) args.splice(versionAt, 2);
-const limit = Number(args[0] ?? 10);
+// `extract:next [count] [--max-parts N] [--version n]`: --max-parts caps the tasks (a long page is
+// one per part); --version redoes only pages saved with extraction version n.
+const { values, positionals } = parseArgs({
+  options: { "max-parts": { type: "string" }, version: { type: "string" } },
+  allowPositionals: true,
+});
+const limit = Number(positionals[0] ?? 10);
+const maxParts = values["max-parts"] === undefined ? undefined : Number(values["max-parts"]);
+const onlyVersion = values.version === undefined ? undefined : Number(values.version);
+const isCount = (n: number) => Number.isInteger(n) && n > 0;
 if (
-  !Number.isInteger(limit) ||
-  limit <= 0 ||
+  !isCount(limit) ||
+  (maxParts !== undefined && !isCount(maxParts)) ||
   (onlyVersion !== undefined && !Number.isInteger(onlyVersion))
 ) {
-  console.error("Usage: extract:next [count] [--version n]");
+  console.error("Usage: extract:next [count] [--max-parts N] [--version n]");
   process.exit(1);
 }
 
@@ -27,10 +32,12 @@ const tasks = await prepareBatch({
   cache: new PageCache(config.CACHE_DIR),
   paths,
   limit,
+  ...(maxParts === undefined ? {} : { maxParts }),
   onlyVersion,
 });
 
-console.log(`Batch: ${tasks.length} page(s) -> ${paths.batch}`);
+const pages = new Set(tasks.map((t) => t.sourceUrl)).size;
+console.log(`Batch: ${pages} page(s), ${tasks.length} task(s) -> ${paths.batch}`);
 console.log(`Draft schema: ${paths.schema}`);
 for (const t of tasks)
   console.log(`- ${t.sourceUrl}\n  text:  ${t.textPath}\n  draft: ${t.draftPath}`);

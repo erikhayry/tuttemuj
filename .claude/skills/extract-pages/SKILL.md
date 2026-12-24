@@ -14,6 +14,7 @@ Turn crawled pages into structured facts that validate against `PageExtractionDr
 ## Steps
 
 1. Run `pnpm --filter @tuttemuj/crawler extract:next <count>`. It prints each page's text file and draft path.
+   - If the arguments include `--max-parts N`, add it to the command. It caps the tasks in the batch (a long page is one per part), so fewer than `<count>` pages may come back.
    - `--version n` (e.g. `extract:next 10 --version 1`) picks only pages saved with extraction version `n` and redoes them in full, enriched or not.
    - The JSON Schema for drafts is in `.cache/extract/draft.schema.json`. Read it once.
 2. For each page:
