@@ -2,10 +2,10 @@
 import { type BadgeId, type BadgeRule, ButtonId, type PlaceEntity } from "@tuttemuj/schema";
 
 /**
- * How close counts as standing at a viewpoint (#221): the gem hint radius
- * (docs/gamification.md).
+ * How close counts as standing at a viewpoint (#221): room for phone GPS error, while keeping the
+ * spots separate.
  */
-export const VIEWPOINT_BADGE_RADIUS_M = 200;
+export const VIEWPOINT_BADGE_RADIUS_M = 30;
 
 /** How the places of a `placesIn` badge are picked. */
 export type Selector =

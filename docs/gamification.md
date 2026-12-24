@@ -95,7 +95,7 @@ Theme tags come from `themes:build` (#199): keyword rules on our own titles, top
 
 ### Photo hunt (#221)
 
-One badge per named viewpoint, earned within 200 m of it (the gem hint radius), and one for all of them. The badge lists the old photos taken there, loaded from the site and linking to their pages (scene kind photo, postcard or portrait; before the 2000s or undated; no sensitive pages).
+One badge per named viewpoint, earned within 30 m of it (room for GPS error), and one for all of them. The badge lists the old photos taken there, loaded from the site and linking to their pages (scene kind photo, postcard or portrait; before the 2000s or undated; no sensitive pages).
 
 | Id                                   | Name (sv, after "Fotografens plats:") | Photos |
 | ------------------------------------ | ------------------------------------- | ------ |
@@ -106,7 +106,7 @@ One badge per named viewpoint, earned within 200 m of it (the gem hint radius), 
 | `view-karleksstigen`                 | Kärleksstigen (point is approximate)  | 5      |
 | `view-all`                           | all five viewpoints                   |        |
 
-The viewpoints are 40–260 m apart, so at 200 m one visit near the church earns several of them. The radius is `VIEWPOINT_BADGE_RADIUS_M` in `apps/crawler/src/game/badge-list.ts`.
+The radius is `VIEWPOINT_BADGE_RADIUS_M` in `apps/crawler/src/game/badge-list.ts`.
 
 **42 badges** (each level and each of the 3 trails counted). 36 are in `badges.json`; the 3 trails wait on review (#153), the 3 gem badges are not in the catalogue yet.
 
