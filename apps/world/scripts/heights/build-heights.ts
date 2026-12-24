@@ -1,7 +1,7 @@
 // Builds data/world/building-heights.json: OSM footprints in the town centre with storeys
 // from the MML Topographic Database (issue #120, docs/3d-world.md).
 // Needs the MML sheet in .cache/mml/ (download steps in the doc). Run: pnpm --filter
-// @tuttemuj/world-scripts heights
+// @tuttemuj/world heights
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { BuildingHeightsFile } from "@tuttemuj/schema";
@@ -11,7 +11,7 @@ import { matchBuilding } from "./match.ts";
 import { readMmlBuildings } from "./mml.ts";
 import { loadOsmBuildings } from "./osm.ts";
 
-const ROOT = join(import.meta.dirname, "../../..");
+const ROOT = join(import.meta.dirname, "../../../..");
 /** [south, west, north, east], the town-centre bbox from docs/3d-world.md. */
 const BBOX = [63.512, 22.512, 63.533, 22.552] as const;
 /** The one 1:25 000 half-sheet (12 × 12 km) that covers the bbox. */

@@ -7,11 +7,14 @@
     "start": "vite",
     "fetch-osm": "tsx scripts/fetch-osm.ts",
     "build-grid": "tsx scripts/build-grid.ts",
-    "typecheck": "tsc -p ."
+    "typecheck": "tsc -p .",
+    "heights": "tsx scripts/heights/build-heights.ts"
   },
   "dependencies": {
     "@tuttemuj/schema": "workspace:*",
     "effect": "~4.1.5",
+    "polygon-clipping": "0.15.7",
+    "proj4": "2.23.0",
     "three": "^0.188.0"
   },
   "devDependencies": {
