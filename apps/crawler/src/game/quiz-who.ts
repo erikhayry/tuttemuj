@@ -5,6 +5,7 @@ import {
   type PersonPlaceRelationKind,
   type QuizQuestion,
 } from "@tuttemuj/schema";
+import type { IsDisputed } from "./disputed.ts";
 import { makeQuestion, midYear, SKIP_PAGE_TYPES, type Span, timePhrase } from "./quiz-common.ts";
 import { type PlaceLookup, seededOrder } from "./shared.ts";
 
@@ -49,6 +50,7 @@ const ERA = 60;
 export function whoQuestions(
   pages: readonly PageExtraction[],
   lookup: PlaceLookup,
+  isDisputed: IsDisputed,
 ): QuizQuestion[] {
   const all: Candidate[] = [];
   for (const page of pages) {
@@ -71,6 +73,13 @@ export function whoQuestions(
     if (once && c.startYear !== undefined && c.endYear !== undefined && c.startYear !== c.endYear)
       continue;
     if (!time) continue;
+    // A birth or death is an event too, and the prompt states its year.
+    const onceYear = c.startYear ?? c.endYear;
+    if (once && onceYear !== undefined) {
+      const title = `${c.person} ${c.relation === "born" ? "föds" : "dör"}`;
+      if (isDisputed({ title, year: onceYear, sourceUrl: c.sourceUrl, placeIds: [c.placeId] }))
+        continue;
+    }
     const kinds = OBJECT_KINDS[c.relation];
     if (kinds && !kinds.has(lookup.located.get(c.placeId)?.kind ?? "")) continue;
     const here = atPlace.get(c.placeId) ?? [];

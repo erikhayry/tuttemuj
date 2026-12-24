@@ -30,6 +30,11 @@ export const EventConflict = Schema.Struct({
   title: Schema.NonEmptyString,
   about: EventConflictAbout,
   /**
+   * Case-insensitive regex on an event title: which events in the version years are this one.
+   * `game:build` asks no question about them (#181).
+   */
+  titlePattern: Schema.NonEmptyString,
+  /**
    * True when the two main dates are the two sides of one night ("natten mellan 12 och 13
    * januari"). The app can then say "natten mellan …" instead of "… eller …".
    */

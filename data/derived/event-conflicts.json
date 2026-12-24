@@ -3,6 +3,7 @@
   "conflicts": [
     {
       "id": "stadsbranden-1858-datum",
+      "titlePattern": "stadsbrand|(nykarleby|staden)( stads?)? ?(brand|brinner)|nykarleby stad brinner|branden i (nykarleby|staden)",
       "title": "Stadsbranden i Nykarleby 1858",
       "about": "date",
       "overnight": true,
@@ -90,6 +91,7 @@
     },
     {
       "id": "stadsbranden-1858-radhuset",
+      "titlePattern": "rådhus\\S* (brinner|brann|klarar)|stadsbrand\\S* förstör rådhus|^stadsbranden\\.?$",
       "title": "Brann rådhuset i stadsbranden 1858?",
       "about": "what",
       "overnight": false,
@@ -118,6 +120,7 @@
     },
     {
       "id": "stadsbranden-1858-start",
+      "titlePattern": "elden (bryter|börjar)|branden (börjar|startar|bryter)|brand.*(granholm|westlin)",
       "title": "Var började stadsbranden 1858?",
       "about": "what",
       "overnight": false,
@@ -143,6 +146,7 @@
     },
     {
       "id": "kyrkan-byggs",
+      "titlePattern": "kyrka(n)?\\b.*(bygg|timras|uppförs|invigs|färdig)|^ny kyrka|moderkyrkan|kyrktornet byggs|beslutar om ny kyrka",
       "title": "Kyrkan byggs",
       "about": "date",
       "overnight": false,
@@ -204,6 +208,7 @@
     },
     {
       "id": "trivialskolan-grundas",
+      "titlePattern": "trivialskola\\S* .*(grundas|inrättas|invigs|kommer till stånd)|trivialskola$|trivialskola\\.|lärdomsskola|^skolan grundas",
       "title": "Trivialskolan grundas",
       "about": "date",
       "overnight": false,
@@ -243,6 +248,7 @@
     },
     {
       "id": "trivialskolan-flyttas",
+      "titlePattern": "(trivialskola|^skolan).*flytta|flyttar trivialskolan",
       "title": "Trivialskolan flyttas till Vasa",
       "about": "date",
       "overnight": false,
@@ -294,6 +300,7 @@
     },
     {
       "id": "storbron-invigs",
+      "titlePattern": "(storbron|stora bron|^bron|^ny(a)? (stor)?bro(n)?)\\b.*(invigs|färdig|bygg|uppförs|grund)|^ny bro\\.?$|storbrons grund|brostugan och ny bro",
       "title": "Storbron invigs",
       "about": "date",
       "overnight": false,
@@ -331,6 +338,7 @@
     },
     {
       "id": "hamnen-flyttas",
+      "titlePattern": "hamn|brygg|andra ?sjön",
       "title": "Hamnen flyttas till Andra sjön",
       "about": "date",
       "overnight": false,
@@ -365,6 +373,7 @@
     },
     {
       "id": "normalskolan-borjar",
+      "titlePattern": "(normalskola|folkskolan för flickor)\\S*.*(start|börja|öppn)",
       "title": "Normalskolan börjar",
       "about": "date",
       "overnight": false,
@@ -403,6 +412,7 @@
     },
     {
       "id": "topelius-dor",
+      "titlePattern": "(topelius|zachris).*(dör|död|avlider|avled)",
       "title": "Zacharias Topelius dör",
       "about": "date",
       "overnight": false,
@@ -440,6 +450,7 @@
     },
     {
       "id": "eklund-fods",
+      "titlePattern": "eklund.*(föds|född)",
       "title": "R. R. Eklund föds",
       "about": "date",
       "overnight": false,
@@ -484,6 +495,7 @@
     },
     {
       "id": "jarnvagen-oppnas",
+      "titlePattern": "(järnväg|trafik|bana)\\S*.*(öppna|börjar|invigs|tillåts)",
       "title": "Nykarleby järnväg öppnas",
       "about": "date",
       "overnight": false,
@@ -521,6 +533,7 @@
     },
     {
       "id": "jarnvagen-saljs",
+      "titlePattern": "järnväg\\S*.*(säljs|till lilius)|säljer järnvägen|lilius köper",
       "title": "Nykarleby järnväg säljs",
       "about": "date",
       "overnight": false,
@@ -556,6 +569,7 @@
     },
     {
       "id": "kuddnas-invigs",
+      "titlePattern": "(kuddnäs|museet|topeliushemmet).*(invigs|öppnas)",
       "title": "Kuddnäs invigs som museum",
       "about": "date",
       "overnight": false,
@@ -593,6 +607,7 @@
     },
     {
       "id": "apoteket-brinner-1995",
+      "titlePattern": "apote.*(brinner|brand)",
       "title": "Gamla apoteket brinner",
       "about": "date",
       "overnight": false,
@@ -653,6 +668,7 @@
     },
     {
       "id": "normalskolan-nytt-hus-1908",
+      "titlePattern": "(normalskola|övningsskola|normen).*(flytta|öppnar|tas i bruk|färdig|klar|invigs|hus)|första skoldagen i normen|flytt till stenhuset",
       "title": "Normalskolans nya hus tas i bruk 1908",
       "about": "date",
       "overnight": false,
@@ -689,6 +705,7 @@
     },
     {
       "id": "kyrkbranden-1929",
+      "titlePattern": "brand i kyrkan|^kyrkbrand|kyrkan (brinner|eldhärjas|skadas av eld)",
       "title": "Branden i kyrkan 1929",
       "about": "date",
       "overnight": false,
@@ -724,6 +741,7 @@
     },
     {
       "id": "storbron-byggs-1815",
+      "titlePattern": "bro\\S*.*(bygg|börja)|brobygget|bygget av storbron|^ny bro",
       "title": "Storbron byggs på nytt",
       "about": "date",
       "overnight": false,
@@ -757,6 +775,7 @@
     },
     {
       "id": "topelius-koper-kuddnas",
+      "titlePattern": "(topelius|familjen).*köp.*kuddnäs|kuddnäs (köps|såld)",
       "title": "Topelius d.ä. köper Kuddnäs",
       "about": "date",
       "overnight": false,
@@ -794,6 +813,7 @@
     },
     {
       "id": "rijf-flyttar-till-socklot",
+      "titlePattern": "(rijf|rijfarna).*flyttar",
       "title": "Thomas Rijf flyttar till Socklot",
       "about": "date",
       "overnight": false,
@@ -831,6 +851,7 @@
     },
     {
       "id": "landskommunen-koper-kuddnas",
+      "titlePattern": "(kommunen|landsförsamlingen|landskommunen) köper kuddnäs|kuddnäs (köps|säljs|blir).*(fattig|kommun)",
       "title": "Landskommunen köper Kuddnäs till fattiggård",
       "about": "date",
       "overnight": false,
@@ -865,6 +886,7 @@
     },
     {
       "id": "kuddnasstiftelsen-bildas",
+      "titlePattern": "stiftelse(n)?\\b.*(bildas|grundas|räddar)|kuddnässtiftelsen bildas",
       "title": "Stiftelsen Z. Topelius barndomshem bildas",
       "about": "date",
       "overnight": false,
@@ -900,6 +922,7 @@
     },
     {
       "id": "topelius-flyttar-till-kuddnas",
+      "titlePattern": "topelius.*flyttar (in|till kuddnäs)",
       "title": "Doktor Topelius flyttar till Kuddnäs",
       "about": "date",
       "overnight": false,
@@ -935,6 +958,7 @@
     },
     {
       "id": "seminariet-laggs-ned",
+      "titlePattern": "seminari(et|um)\\b.*(läggs ne|upphör|dras in|flyttar|sista)|seminariets sista|sista lärarna",
       "title": "Nykarleby seminarium läggs ned",
       "about": "date",
       "overnight": false,
@@ -968,6 +992,7 @@
     },
     {
       "id": "eklunds-barndomshem-rivs",
+      "titlePattern": "eklund.*rivs",
       "title": "R. R. Eklunds barndomshem rivs 1959",
       "about": "date",
       "overnight": false,
@@ -1001,6 +1026,7 @@
     },
     {
       "id": "norra-tullhuset-kops",
+      "titlePattern": "(tullhuset|sundska gården).*(köps|säljs)|köper (norra )?tullhuset",
       "title": "Norra tullhuset köps till museum",
       "about": "date",
       "overnight": false,
@@ -1033,6 +1059,7 @@
     },
     {
       "id": "majniemi-aterupfors",
+      "titlePattern": "återuppförs|återinvigs|majniemi.*överlämnas|får (majniemi tillbaka|nycklarna|majniemis nycklar)",
       "title": "Majniemi återuppförs på Alörn 1897",
       "about": "date",
       "overnight": false,
@@ -1067,6 +1094,7 @@
     },
     {
       "id": "socklot-samlingshus-brinner",
+      "titlePattern": "(samlings|förenings|ungdoms)\\S*.*(brinner|brand)",
       "title": "Socklot samlingshus brinner 1928",
       "about": "date",
       "overnight": true,
@@ -1101,6 +1129,7 @@
     },
     {
       "id": "seminariets-bastu-brinner",
+      "titlePattern": "bastu.*(brinner|brand)",
       "title": "Seminariets bastu brinner",
       "about": "date",
       "overnight": false,
@@ -1137,6 +1166,7 @@
     },
     {
       "id": "juthbacka-teater-koper-scala",
+      "titlePattern": "köper scala|teater\\S* .*scala",
       "title": "Juthbacka teater köper Bio Scala",
       "about": "date",
       "overnight": false,
@@ -1169,6 +1199,7 @@
     },
     {
       "id": "nalorssagen-brinner",
+      "titlePattern": "såg\\S*.*(brinner|brand)",
       "title": "Nålörssågen brinner 1926",
       "about": "date",
       "overnight": false,
@@ -1204,6 +1235,7 @@
     },
     {
       "id": "busstationen-byggs",
+      "titlePattern": "busstation\\S*.*(bygg|invigs)|ny busstation",
       "title": "Busstationen vid torget byggs",
       "about": "date",
       "overnight": false,
@@ -1235,6 +1267,7 @@
     },
     {
       "id": "sundius-dor",
+      "titlePattern": "sundius.*(dör|död|avlider|avled)",
       "title": "Lagman Christian Sundius dör",
       "about": "date",
       "overnight": false,
@@ -1270,6 +1303,7 @@
     },
     {
       "id": "museiforeningen-bildas",
+      "titlePattern": "museiförening\\S*.*(bildas|grundas)",
       "title": "Nykarleby museiförening bildas",
       "about": "date",
       "overnight": false,
@@ -1314,6 +1348,7 @@
     },
     {
       "id": "barnhemmet-oppnar",
+      "titlePattern": "barnhem\\S*.*(öppn|inrätt|grundas|invigs)",
       "title": "Anna Nordqvists barnhem öppnar",
       "about": "date",
       "overnight": false,
@@ -1348,6 +1383,7 @@
     },
     {
       "id": "julgranen-flyttas-till-torget",
+      "titlePattern": "(julgran|granen).*flytta",
       "title": "Stadens julgran flyttas till torget",
       "about": "date",
       "overnight": false,
@@ -1381,6 +1417,7 @@
     },
     {
       "id": "nesslers-tryckeri-grundas",
+      "titlePattern": "(nessler|tryckeri)\\S*.*(grundas|öppnar|startar|inrätta)",
       "title": "Nesslers tryckeri grundas",
       "about": "date",
       "overnight": false,
@@ -1412,6 +1449,7 @@
     },
     {
       "id": "erik-birck-dor",
+      "titlePattern": "birck.*(dör|död|avlider|avled)",
       "title": "Historikern Erik Birck dör",
       "about": "date",
       "overnight": false,
@@ -1447,6 +1485,7 @@
     },
     {
       "id": "smedsbacka-kops",
+      "titlePattern": "smedsbacka.*köp|köper smedsbacka",
       "title": "Smedsbacka köps till folkhögskola",
       "about": "date",
       "overnight": false,
@@ -1481,6 +1520,7 @@
     },
     {
       "id": "herler-koper-bokhandeln",
+      "titlePattern": "herler.*köper|köper bokhandeln",
       "title": "Josef Herler köper bokhandeln",
       "about": "date",
       "overnight": false,
@@ -1512,6 +1552,7 @@
     },
     {
       "id": "gamla-kyrkan-rivs",
+      "titlePattern": "kyrka(n)?\\b.*riv",
       "title": "Den gamla kyrkan rivs",
       "about": "date",
       "overnight": false,
@@ -1543,6 +1584,7 @@
     },
     {
       "id": "stadsbiblioteket-grundas",
+      "titlePattern": "bibliotek\\S*.*(grundas|inrättas|öppn)",
       "title": "Stadsbiblioteket grundas",
       "about": "date",
       "overnight": false,
@@ -1573,6 +1615,7 @@
     },
     {
       "id": "john-nylund-dor",
+      "titlePattern": "nylund.*(dör|död|avlider|avled)",
       "title": "Grosshandlaren John Nylund dör",
       "about": "date",
       "overnight": false,
@@ -1607,6 +1650,7 @@
     },
     {
       "id": "guldpennan-invigs",
+      "titlePattern": "guldpennan.*invigs",
       "title": "Skulpturen Guldpennan invigs",
       "about": "date",
       "overnight": false,
@@ -1641,6 +1685,7 @@
     },
     {
       "id": "hedstroms-stuga-flyttas-till-varvet",
+      "titlePattern": "stuga\\S* flyttas till varvet",
       "title": "Gustaf Hedström flyttar sin stuga till Varvet",
       "about": "date",
       "overnight": false,
@@ -1673,6 +1718,7 @@
     },
     {
       "id": "stadskvarnen-brinner",
+      "titlePattern": "kvarn\\S*.*(brinner|brand)",
       "title": "Stadskvarnen brinner",
       "about": "date",
       "overnight": false,
@@ -1706,6 +1752,7 @@
     },
     {
       "id": "jarnvagen-rivs-upp",
+      "titlePattern": "(räls|järnväg)\\S*.*(rivs|rivning)",
       "title": "Rälsen på Nykarleby järnväg rivs upp",
       "about": "date",
       "overnight": false,
@@ -1736,6 +1783,7 @@
     },
     {
       "id": "rijf-koper-tags",
+      "titlePattern": "rijf.*köper tågs",
       "title": "Thomas Rijf köper Tågs hemman i Socklot",
       "about": "date",
       "overnight": false,
@@ -1768,6 +1816,7 @@
     },
     {
       "id": "apoteket-flyttar-till-torget",
+      "titlePattern": "apotek\\S*.*flytta",
       "title": "Apoteket flyttar till torget",
       "about": "date",
       "overnight": false,
@@ -1798,6 +1847,7 @@
     },
     {
       "id": "collander-dor",
+      "titlePattern": "collander.*(dör|död|avlider|avled)",
       "title": "Rådmannen Carl Josef Collander dör",
       "about": "date",
       "overnight": false,
@@ -1832,6 +1882,7 @@
     },
     {
       "id": "spolander-dor",
+      "titlePattern": "spolander.*(dör|död|avlider|avled)",
       "title": "Överläraren Karl Fredrik Spolander dör",
       "about": "date",
       "overnight": false,
@@ -1866,6 +1917,7 @@
     },
     {
       "id": "saltboden-flyttas",
+      "titlePattern": "saltbod\\S*.*flytta",
       "title": "Saltboden från Gamla hamn flyttas till Andra sjön",
       "about": "date",
       "overnight": false,
@@ -1896,6 +1948,7 @@
     },
     {
       "id": "kerrman-dor",
+      "titlePattern": "kerrman.*(dör|död|avlider|avled)",
       "title": "Kaptenskan Maria Albertina Kerrman dör",
       "about": "date",
       "overnight": false,
@@ -1930,6 +1983,7 @@
     },
     {
       "id": "ester-fougstedt-fods",
+      "titlePattern": "fougstedt.*(föds|född)",
       "title": "Ester Fougstedt föds",
       "about": "date",
       "overnight": false,
@@ -1964,6 +2018,7 @@
     },
     {
       "id": "ossian-sund-dor",
+      "titlePattern": "ossian sund\\b.*(dör|död|avlider|avled)",
       "title": "Tulluppsyningsmannen Ossian Sund dör",
       "about": "date",
       "overnight": false,
@@ -1998,6 +2053,7 @@
     },
     {
       "id": "knut-falck-dor",
+      "titlePattern": "falck.*(dör|död|avlider|avled)",
       "title": "Knut Falck dör i Stockholm",
       "about": "date",
       "overnight": false,

@@ -1,5 +1,6 @@
 /** "När"-questions: the year of a dated event at a located place. */
 import { normalizeName, type PageExtraction, type QuizQuestion } from "@tuttemuj/schema";
+import type { IsDisputed } from "./disputed.ts";
 import { makeQuestion, SKIP_PAGE_TYPES } from "./quiz-common.ts";
 import { type PlaceLookup, seededOrder } from "./shared.ts";
 
@@ -29,11 +30,13 @@ type Candidate = { placeId: string; place: string; title: string; year: number; 
 /**
  * One question per exact-year event (no "ca", no span) at each located place it names. An event
  * whose title holds a number is left out (it may give the year away). A title asked at one place
- * with two different years is ambiguous and dropped.
+ * with two different years is ambiguous and dropped. So is a disputed event, on every page that
+ * tells it at that place.
  */
 export function whenQuestions(
   pages: readonly PageExtraction[],
   lookup: PlaceLookup,
+  isDisputed: IsDisputed,
 ): QuizQuestion[] {
   const candidates: Candidate[] = [];
   for (const page of pages) {
@@ -58,10 +61,15 @@ export function whenQuestions(
 
   const yearsOf = new Map<string, Set<number>>();
   const key = (c: Candidate) => `${c.placeId}\n${normalizeName(c.title)}`;
+  const disputed = new Set(
+    candidates
+      .filter((c) => isDisputed({ ...c, placeIds: [c.placeId] }))
+      .map((c) => `${key(c)}\n${c.year}`),
+  );
   for (const c of candidates) yearsOf.set(key(c), (yearsOf.get(key(c)) ?? new Set()).add(c.year));
 
   return candidates
-    .filter((c) => yearsOf.get(key(c))?.size === 1)
+    .filter((c) => yearsOf.get(key(c))?.size === 1 && !disputed.has(`${key(c)}\n${c.year}`))
     .map((c) => {
       const answer = String(c.year);
       const options = wrongYears(`${c.placeId}${c.sourceUrl}${c.title}`, c.year);

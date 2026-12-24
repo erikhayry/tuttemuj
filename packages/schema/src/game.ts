@@ -9,7 +9,7 @@ import { SourceUrl } from "./source.ts";
  */
 
 /** Bump when the shape or the build rules of the game files change. */
-export const GAME_DATA_VERSION = 2;
+export const GAME_DATA_VERSION = 3;
 
 /** An id in data/entities/places.json (`PlaceEntity.id`). */
 const PlaceId = Schema.NonEmptyString;

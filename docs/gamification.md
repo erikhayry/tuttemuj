@@ -36,7 +36,7 @@ Image facts point to an image by its `[bild n]` marker number. The image URL is 
 
 ## Data (built by `game:build`, #104)
 
-`pnpm --filter @tuttemuj/crawler game:build` (also the last step of `pnpm data:rebuild`) writes `data/game/cards.json`, `data/game/quiz.json` and `data/game/photo-spots.json`. Offline, deterministic (same input, same bytes). Schemas in `packages/schema/src/game.ts` (`GAME_DATA_VERSION = 2`). Counts on 2026-12-24 (#139):
+`pnpm --filter @tuttemuj/crawler game:build` (also the last step of `pnpm data:rebuild`) writes `data/game/cards.json`, `data/game/quiz.json` and `data/game/photo-spots.json`. Offline, deterministic (same input, same bytes). Schemas in `packages/schema/src/game.ts` (`GAME_DATA_VERSION = 3`). Counts on 2026-12-24 (#139, before the disputed-event filter of #181):
 
 | File               | Items  | Places | Notes                                                                          |
 | ------------------ | ------ | ------ | ------------------------------------------------------------------------------ |
@@ -48,6 +48,7 @@ Rules:
 
 - **Place names** in prompts are the page's own name for the place ("Juthbacka"), so each question reads like its source page. The whole town (`nykarleby`) gets no items: its point is only the centre.
 - **När:** exact-year events only (no "ca", no span, no number in the title). A title with two years at one place is dropped. Wrong years 10–60 years off, ≥ 5 apart, never in the future.
+- **Disputed events (#181):** nothing is asked about an event in `data/derived/event-conflicts.json`: its title matches the conflict's `titlePattern` in a disputed year ("när"), or a "vem föddes/dog här" year is disputed. 285 questions dropped on 2026-12-24.
 - **Vem:** relations with years. "Vem ägde/byggde/drev X?" only for kinds that can be owned/built/run (a relation "built" at a lake is something built there); otherwise "X: vem bodde här …?". Wrong options: same relation at other places, same era (±60 years) first, never anyone tied to this place, one per surname, full names for full names. Several right answers in the town (many teachers at Seminariet) are fine: only one option is tied to the place.
 - **Vad:** place uses, with years when stated. Wrong options: uses seen at ≥ 3 places that this place never had, none inside another ("affär"/"klädaffär"). Dropped when the place name holds the answer ("Döbelnmonumentet: monument").
 - **Namn (`name-origin`):** "Varför heter X så?" from `PlaceMention.nameOrigin` (already our own sentence). One per place and page name, first page by URL. Wrong options: other places' origins, same place kind first, one per place, never one that shares a word stem with X's name or names its own place. An answer that repeats X's stem ("Topeliusparken … Topelius namn") is kept but marked easy.

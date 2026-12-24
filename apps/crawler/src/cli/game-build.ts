@@ -2,13 +2,15 @@
  * Build the game data (docs/gamification.md) offline into data/game/:
  * cards.json (PlaceCard[]), quiz.json (QuizQuestion[]) and photo-spots.json (PhotoSpot[]), from
  * data/pages, data/entities/places.json, data/frontier.jsonl, data/images.jsonl,
- * data/derived/image-scenes.jsonl (camera points, #100) and data/sources/use-synonyms.json.
+ * data/derived/image-scenes.jsonl (camera points, #100), data/sources/use-synonyms.json and
+ * data/derived/event-conflicts.json (disputed events are never asked, #181).
  * Deterministic: stable ids and sorted output. Fails if an item does not decode (e.g. no sourceUrl)
  * or points to a place without a location.
  */
 import { access, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
+  EventConflicts,
   FrontierEntry,
   GAME_DATA_VERSION,
   ImageClassification,
@@ -23,6 +25,7 @@ import {
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { placeCards } from "../game/cards.ts";
+import { disputedEvents, type IsDisputed } from "../game/disputed.ts";
 import { photoSpots } from "../game/photo-spots.ts";
 import { withCameraPoints } from "../game/photo-spots-camera.ts";
 import { dedupeQuestions } from "../game/quiz-common.ts";
@@ -61,12 +64,19 @@ const scenes = await access(scenesFile).then(
 );
 
 const lookup = placeLookup(places);
-const quiz = dedupeQuestions([
-  ...whenQuestions(pages, lookup),
-  ...whoQuestions(pages, lookup),
-  ...whatQuestions(pages, lookup, synonyms),
-  ...nameOriginQuestions(pages, lookup),
-]);
+const { conflicts } = Schema.decodeUnknownSync(EventConflicts)(
+  JSON.parse(await readFile(join(dataDir, "derived", "event-conflicts.json"), "utf8")),
+);
+const questions = (isDisputed: IsDisputed) =>
+  dedupeQuestions([
+    ...whenQuestions(pages, lookup, isDisputed),
+    ...whoQuestions(pages, lookup, isDisputed),
+    ...whatQuestions(pages, lookup, synonyms),
+    ...nameOriginQuestions(pages, lookup),
+  ]);
+const quiz = questions(disputedEvents(conflicts));
+// Built once more without the filter, only to report how many questions the conflicts removed.
+const disputedCount = questions(() => false).length - quiz.length;
 
 // Fallback spots at the place's point first, then real camera points where /images-describe has one.
 const fallback = photoSpots(pages, lookup, frontier, classes);
@@ -94,6 +104,7 @@ console.log(
     `quiz: ${quiz.length} questions at ${new Set(quiz.map((q) => q.placeId)).size} places ` +
       `(när ${count("when")}, vem ${count("who")}, vad ${count("what-was-here")}, ` +
       `namn ${count("name-origin")})`,
+    `disputed: ${disputedCount} questions dropped (${conflicts.length} event conflicts)`,
     `difficulty: ${[1, 2, 3].map((d) => `${d}: ${quiz.filter((q) => q.difficulty === d).length}`).join(", ")}`,
     `cards: ${cards.length}, ${cards.filter((c) => c.image).length} with an image`,
     `photo spots: ${spots.length} at ${new Set(spots.map((s) => s.placeId)).size} places, ` +
