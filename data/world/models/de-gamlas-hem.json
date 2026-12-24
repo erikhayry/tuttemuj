@@ -1,0 +1,124 @@
+{
+  "slug": "de-gamlas-hem",
+  "name": "De gamlas hem",
+  "placeId": "de-gamlas-hem",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 117374009,
+    "polygon": [
+      {
+        "lat": 63.525244,
+        "lng": 22.5293665
+      },
+      {
+        "lat": 63.5252282,
+        "lng": 22.5295543
+      },
+      {
+        "lat": 63.5252402,
+        "lng": 22.5295594
+      },
+      {
+        "lat": 63.525225,
+        "lng": 22.5297399
+      },
+      {
+        "lat": 63.5251211,
+        "lng": 22.5296958
+      },
+      {
+        "lat": 63.5251169,
+        "lng": 22.5297453
+      },
+      {
+        "lat": 63.5249956,
+        "lng": 22.5296939
+      },
+      {
+        "lat": 63.5250162,
+        "lng": 22.5294502
+      },
+      {
+        "lat": 63.5250517,
+        "lng": 22.5294652
+      },
+      {
+        "lat": 63.5250698,
+        "lng": 22.5292507
+      },
+      {
+        "lat": 63.5251643,
+        "lng": 22.5292908
+      },
+      {
+        "lat": 63.5251609,
+        "lng": 22.5293312
+      },
+      {
+        "lat": 63.525244,
+        "lng": 22.5293665
+      }
+    ]
+  },
+  "floors": 2,
+  "floorHeight": 3.2,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.8,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#ece6d6",
+    "roof": "#8c3a2e",
+    "trim": "#c9c2b0",
+    "window": "#3a4656",
+    "door": "#5e3b24"
+  },
+  "guesses": [
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "No page states the colour"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    },
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "Building that holds our point; it may include the 1973 extension"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 117374009, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/117374009"
+    },
+    {
+      "fact": "J. A. Lybeck's house after the 1858 fire; old people's home from 1925",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/vandring_sb.html"
+    },
+    {
+      "fact": "Upper floor with a view of the river",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birckjl/gh/02ghjlb.htm"
+    },
+    {
+      "fact": "Outbuildings torn down 1973 for an extension",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/gamlashe.htm"
+    }
+  ]
+}

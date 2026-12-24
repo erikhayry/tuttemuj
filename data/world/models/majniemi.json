@@ -1,0 +1,92 @@
+{
+  "slug": "majniemi",
+  "name": "Majniemi",
+  "placeId": "majniemi",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 1555299249,
+    "polygon": [
+      {
+        "lat": 63.5732121,
+        "lng": 22.4539773
+      },
+      {
+        "lat": 63.5731418,
+        "lng": 22.453987
+      },
+      {
+        "lat": 63.5731388,
+        "lng": 22.4538765
+      },
+      {
+        "lat": 63.5732091,
+        "lng": 22.4538669
+      },
+      {
+        "lat": 63.5732121,
+        "lng": 22.4539773
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 2.8,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.9,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#9c3b2e",
+    "roof": "#5d5a55",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#c9a13c"
+  },
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "Nearest building, 14 m from our point on Alörn"
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    },
+    {
+      "field": "palette.door",
+      "guess": true,
+      "evidence": "Yellow like the shutters the pages mention; shutters are not modelled"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 1555299249, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/1555299249"
+    },
+    {
+      "fact": "Red with white corners and yellow shutters",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/bnykar26.html"
+    },
+    {
+      "fact": "Small red cottage with a veranda on Alön",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/topelius_idun.html"
+    },
+    {
+      "fact": "Rebuilt on Alörn in 1897",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/diveb/majnieeb.htm"
+    }
+  ]
+}

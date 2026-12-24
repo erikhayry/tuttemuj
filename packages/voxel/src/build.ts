@@ -3,7 +3,7 @@
 import type { VoxelModelSpec } from "@tuttemuj/schema";
 import { paintBridge } from "./bridge.ts";
 import { Grid } from "./grid.ts";
-import { dilate, rasterize } from "./mask.ts";
+import { dilate, Mask, rasterize } from "./mask.ts";
 import { type Frame, makeFrame } from "./project.ts";
 import { roofHeights } from "./roof.ts";
 import { paintTower } from "./tower.ts";
@@ -19,6 +19,22 @@ export interface Built {
   readonly originCell: readonly [number, number];
 }
 
+type Point = readonly [number, number];
+
+/** The four corners of a rectangle along a → b, `width` cells across. */
+const wingCorners = (a: Point, b: Point, width: number): ReadonlyArray<Point> => {
+  const len = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+  // A unit vector at right angles to the wing, scaled to half its width.
+  const nx = (-(b[1] - a[1]) / len) * (width / 2);
+  const ny = ((b[0] - a[0]) / len) * (width / 2);
+  return [
+    [a[0] + nx, a[1] + ny],
+    [b[0] + nx, b[1] + ny],
+    [b[0] - nx, b[1] - ny],
+    [a[0] - nx, a[1] - ny],
+  ];
+};
+
 export const build = (spec: VoxelModelSpec): Built => {
   const vs = spec.voxelSize;
   const frame = makeFrame(spec.footprint.polygon);
@@ -26,7 +42,13 @@ export const build = (spec: VoxelModelSpec): Built => {
     const [x, y] = frame.toLocal(p);
     return [x / vs, y / vs] as const;
   };
-  const poly = spec.footprint.polygon.map(toCells);
+  // The plan: the OSM polygon, or (when the spec gives wings) one rectangle per wing.
+  const plans = spec.footprint.wings
+    ? spec.footprint.wings.map((wing) =>
+        wingCorners(toCells(wing.from), toCells(wing.to), wing.width / vs),
+      )
+    : [spec.footprint.polygon.map(toCells)];
+  const poly = plans.flat();
   const towers = (spec.towers ?? []).map((t) => ({
     t,
     at: toCells(t.center),
@@ -46,9 +68,15 @@ export const build = (spec: VoxelModelSpec): Built => {
   const minY = Math.floor(Math.min(...ys)) - margin;
   const w = Math.ceil(Math.max(...xs)) - minX + margin;
   const d = Math.ceil(Math.max(...ys)) - minY + margin;
-  const shifted = poly.map(([x, y]) => [x - minX, y - minY] as const);
-
-  const base = rasterize(shifted, w, d);
+  const base = new Mask(w, d);
+  for (const plan of plans) {
+    const part = rasterize(
+      plan.map(([x, y]) => [x - minX, y - minY] as const),
+      w,
+      d,
+    );
+    for (let i = 0; i < part.cells.length; i++) if (part.cells[i] === 1) base.cells[i] = 1;
+  }
   if (spec.shape === "bridge") {
     if (!spec.bridge) throw new Error(`${spec.slug}: shape "bridge" needs a "bridge" field`);
     const h = Math.round((spec.bridge.deck + spec.bridge.railing) / vs) + 2;

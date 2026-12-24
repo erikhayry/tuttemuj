@@ -1,0 +1,83 @@
+{
+  "slug": "brostugan",
+  "name": "Brostugan",
+  "placeId": "brostugan",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 122048835,
+    "polygon": [
+      {
+        "lat": 63.5224931,
+        "lng": 22.5231696
+      },
+      {
+        "lat": 63.522433,
+        "lng": 22.5231681
+      },
+      {
+        "lat": 63.5224322,
+        "lng": 22.5233479
+      },
+      {
+        "lat": 63.5224923,
+        "lng": 22.5233494
+      },
+      {
+        "lat": 63.5224931,
+        "lng": 22.5231696
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 3,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.9,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#e4c45e",
+    "roof": "#8c3a2e",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#5e3b24"
+  },
+  "guesses": [
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true,
+      "evidence": "No page states the roof shape"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 122048835, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/122048835"
+    },
+    {
+      "fact": "Built in 1817 with the new bridge",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/brostuge.htm"
+    },
+    {
+      "fact": "Small yellow timber building by Stora bron",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/hbl/grundrepbrostugan_82.html"
+    },
+    {
+      "fact": "Yellow and white café building",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/minhemby62.html"
+    }
+  ]
+}

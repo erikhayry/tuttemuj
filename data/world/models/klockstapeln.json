@@ -1,0 +1,105 @@
+{
+  "slug": "klockstapeln",
+  "name": "Nykarleby klockstapel",
+  "placeId": "klockstapeln",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 1555946302,
+    "polygon": [
+      {
+        "lat": 63.5228403,
+        "lng": 22.5273403
+      },
+      {
+        "lat": 63.5228729,
+        "lng": 22.5273526
+      },
+      {
+        "lat": 63.5228674,
+        "lng": 22.5274263
+      },
+      {
+        "lat": 63.5228348,
+        "lng": 22.527414
+      },
+      {
+        "lat": 63.5228403,
+        "lng": 22.5273403
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 3,
+  "roof": {
+    "kind": "hip",
+    "pitch": 1,
+    "overhang": 0.5
+  },
+  "towers": [
+    {
+      "center": {
+        "lat": 63.5228538,
+        "lng": 22.5273833
+      },
+      "size": 3.5,
+      "height": 9,
+      "spire": 7
+    }
+  ],
+  "parts": [],
+  "palette": {
+    "wall": "#e2b852",
+    "roof": "#4f7a55",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#7a4a2a",
+    "spire": "#4f7a55"
+  },
+  "guesses": [
+    {
+      "field": "towers[0].center",
+      "guess": true,
+      "evidence": "The middle of the footprint"
+    },
+    {
+      "field": "towers[0].height",
+      "guess": true
+    },
+    {
+      "field": "towers[0].spire",
+      "guess": true
+    },
+    {
+      "field": "towers[0].size",
+      "guess": true
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Same yellow as the church; no page states its colour"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "Green for the copper roof; the shade is guessed"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 1555946302, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/1555946302"
+    },
+    {
+      "fact": "Free-standing bell tower built 1702, three bells",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/english/e_naverk.htm"
+    },
+    {
+      "fact": "Copper roof 1991, starting with the bell tower",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kyrkan92.html"
+    },
+    {
+      "fact": "Sheet-metal roof in place of shingles 1889",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kyrkan1880_1980.html"
+    }
+  ]
+}
