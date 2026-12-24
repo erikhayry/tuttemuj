@@ -131,11 +131,15 @@
           "use": "kafé"
         }
       ],
+      "built": {
+        "year": 1964,
+        "evidence": "tornet byggdes 1964"
+      },
       "geo": {
-        "lat": 63.52427410771508,
-        "lng": 22.537208828429847,
+        "lat": 63.524336,
+        "lng": 22.5377093,
         "match": "name",
-        "gazetteerName": "nykarleby vattentorn",
+        "gazetteerName": "vattentornet",
         "gazetteerKind": "building",
         "source": "manual"
       }
@@ -247,6 +251,14 @@
       "places": [
         "Nykarleby kyrka"
       ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:47:33.921Z"
     }
   ],
   "contentHash": "96cb72e29caaf29cecca801246671479d19e9ca31d34c32f80ff0a5cb7a49e90",

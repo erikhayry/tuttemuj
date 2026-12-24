@@ -1,4 +1,5 @@
 export * from "./ask.ts";
+export * from "./building-years.ts";
 export * from "./buttons.ts";
 export * from "./coords.ts";
 export * from "./coords-proposal.ts";
@@ -9,6 +10,7 @@ export * from "./enrichment.ts";
 export * from "./entities.ts";
 export * from "./env.ts";
 export * from "./eval.ts";
+export * from "./event-conflict.ts";
 export * from "./extraction-model.ts";
 export * from "./gazetteer.ts";
 export * from "./image-class.ts";
@@ -22,3 +24,4 @@ export * from "./place-entity.ts";
 export * from "./place-kind.ts";
 export * from "./place-osm.ts";
 export * from "./source.ts";
+export * from "./top-places.ts";

@@ -1,7 +1,7 @@
 ---
 
 name: extract-pages
-version: 2
+version: 4
 description: Analyse crawled nykarlebyvyer.nu pages into structured data (people, places, events, dates, summary, page type, person–place relations, place uses, image facts) in data/pages. Use when the user asks to analyse, extract or process crawled pages, e.g. "/extract-pages 20".
 ---
 
@@ -14,11 +14,17 @@ Turn crawled pages into structured facts that validate against `PageExtractionDr
 ## Steps
 
 1. Run `pnpm --filter @tuttemuj/crawler extract:next <count>`. It prints each page's text file and draft path.
+   - If the arguments include `--max-parts N`, add it to the command. It caps the tasks in the batch (a long page is one per part), so fewer than `<count>` pages may come back.
+   - `--version n` (e.g. `extract:next 10 --version 1`) picks only pages saved with extraction version `n` and redoes them in full, enriched or not.
    - The JSON Schema for drafts is in `.cache/extract/draft.schema.json`. Read it once.
 2. For each page:
    - Read its text file. Large images are marked `[bild n]` in the text.
    - Write a draft JSON file to its `draftPath`.
    - To save context, do the pages one by one. Don't read them all first.
+   - **Long pages come in parts** (`…/part-1-of-3.txt`, with "Del n av m" under the title). Write one full draft per part to its own `draftPath`, from that part's text only, and do the parts one by one. `extract:save` merges them.
+     - Every part: all the people, places, events, relations and images that part states. Lists (registers, notices) are extracted entry by entry, not summarised. A part starts about 1,000 characters before the previous one ended; facts in that overlap may be repeated, they are merged by name.
+     - Use the same spelling for a person or place in every part, and give its variants as `alternateNames`, so the parts merge.
+     - Part 1's `title`, `summary`, `pageType` and `model` become the page's; other parts' are not used, so write part 1's summary for the whole page (the title and part 1 show what it is about). Other parts still need a valid summary: one short sentence about that part.
 3. Run `pnpm --filter @tuttemuj/crawler extract:save`.
    - It validates each draft and moves it to `data/pages/`.
    - If a draft is invalid, fix it and run the save again until nothing is invalid.
@@ -58,6 +64,7 @@ Turn crawled pages into structured facts that validate against `PageExtractionDr
   - Places that are tied to a physical spot in Nykarleby are the most important, since the app answers "what happened here?".
   - `uses`: what the place was used for, each as `use` (one short lowercase Swedish noun, such as "apotek", "skola", "bageri") with `startYear` and `endYear` when stated. Only uses the page states. Leave the field out when there are none.
   - `nameOrigin`: where the place's name comes from, in **your own words, one Swedish sentence**. Only when the page explains it.
+  - `built` / `demolished`: see "Built and demolished years" below.
 - `events`: things that happened, each with a `date` as precise as the page allows.
   - `year` is required.
   - Set `circa: true` for "omkring", "ca" and similar.
@@ -81,6 +88,16 @@ Turn crawled pages into structured facts that validate against `PageExtractionDr
   - `potential`: `"high"` when the page itself carries the story (a scene, dialogue, a sequence of events, personal memories); `"medium"` when the page has a strong story seed but only a few lines of it.
   - `pitch`: the story in your own words, in Swedish, 1–3 sentences. `reason`: why it works as a comic, in Swedish, one sentence.
   - `characters` and `places` reference names used in `people` and `places`.
+
+## Built and demolished years (#123)
+
+For the 3D world's historic mode ("vad stod här år 1900?"). On a place that is a building (or another structure: bridge, mill, tower), add these only when the page states the year:
+
+- `built`: when the building was built or finished. If the page gives a start and a finish year, use the finish year. If it was rebuilt after a fire, use the first building the page dates; mention the rebuild in `evidence`.
+- `demolished`: when it was torn down, burnt down for good, or moved away from the spot. A fire after which it was rebuilt is not `demolished`.
+- Each is `{ "year": 1708, "evidence": "byggd 1708" }`. Set `"circa": true` for "omkring", "ca", or a decade ("1830-talet" → 1830, circa).
+- `evidence`: a few Swedish words, **in your own words**, on what the page says happened (e.g. "uppfördes efter branden", "revs för nya skolan"). Never copy a sentence.
+- Never make up a year. No year from memory, none inferred from another (a photo year, the year someone moved in, "gamla"). A use that starts in a year (`uses`) is not by itself a `built` year.
 
 ## Rules
 
