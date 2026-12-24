@@ -47,12 +47,15 @@ async function needsExtraction(
   // An empty page or a menu is not worth redoing for a new version; only if its content changes.
   const { pageType } = existing.data;
   if (pageType !== undefined && NO_CONTENT_PAGE_TYPES.has(pageType)) return false;
-  // Pages from before the v1 fields are brought up to date by `/enrich-pages` (done or waiting),
-  // not redone in full. A version bump re-extracts only pages that are neither.
-  if (isEnriched(existing.data) || needsEnrichment(existing.data)) return false;
+  // Pages enriched with the current enrichment version are up to date.
+  if (isEnriched(existing.data)) return false;
   const { extractionVersion } = existing.data;
   if (extractionVersion >= EXTRACTION_VERSION) return false;
-  return extractionVersion >= LONG_PAGES_ONLY_SINCE_VERSION ? "if-long" : true;
+  // A long page is redone in parts even if `/enrich-pages` could add the new fields (#109): the
+  // parts find far more facts. A short one is left to `/enrich-pages` (`needsEnrichment`).
+  if (extractionVersion >= LONG_PAGES_ONLY_SINCE_VERSION) return "if-long";
+  // Pages from before the v1 fields are brought up to date by `/enrich-pages`, not redone in full.
+  return !needsEnrichment(existing.data);
 }
 
 const decodeTask = Schema.decodeUnknownSync(ExtractionTask);
