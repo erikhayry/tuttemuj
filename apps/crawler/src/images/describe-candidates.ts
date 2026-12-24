@@ -11,7 +11,14 @@ import type {
 import { isShowableImage } from "@tuttemuj/schema";
 
 /** A located place, as handed to the skill. */
-export type LocatedPlace = { name: string; lat: number; lng: number; metres?: number };
+export type LocatedPlace = {
+  name: string;
+  lat: number;
+  lng: number;
+  metres?: number;
+  /** The gazetteer name the page place resolved to. */
+  gazetteer?: string;
+};
 
 /** One image `/images-describe` may look at, with the page facts about it. */
 export type DescribeCandidate = {
@@ -25,7 +32,9 @@ export type DescribeCandidate = {
 
 const located = (page: PageExtraction, names: readonly string[]): LocatedPlace[] =>
   page.places.flatMap((p) =>
-    names.includes(p.name) && p.geo ? [{ name: p.name, lat: p.geo.lat, lng: p.geo.lng }] : [],
+    names.includes(p.name) && p.geo
+      ? [{ name: p.name, lat: p.geo.lat, lng: p.geo.lng, gazetteer: p.geo.gazetteerName }]
+      : [],
   );
 
 /**
@@ -85,16 +94,29 @@ export const isBuildingView = (c: ImageClassification | undefined): boolean =>
   c !== undefined && "buildingVisible" in c && c.buildingVisible > 0.7 && c.peopleSubject < 0.5;
 
 /**
- * The queue rank, lowest first (#215): captions that name the camera spot, then images tied to one
- * located place that show a building or street, then one located place, then several located
- * places, then old photos, then the rest.
+ * Tall landmarks you can take a bearing on from far away (#217): church, bell tower, water tower,
+ * Normen, Storbron and the power station. Gazetteer names, not page words.
+ */
+const TALL =
+  /^(kyrkan|sankta birgitta kyrkan|klockstapeln|vattentornet|nykarleby vattentorn|normen|storbron|kraftverket|nykarleby kraftverk)$/;
+export const hasTwoLandmarkFix = (c: Pick<DescribeCandidate, "located">): boolean => {
+  // Two page names can resolve to the same gazetteer place: count distinct places.
+  const names = new Set(c.located.map((p) => p.gazetteer ?? p.name));
+  return names.size > 1 && [...names].some((n) => TALL.test(n));
+};
+
+/**
+ * The queue rank, lowest first: captions that name the camera spot, then (#217) images tied to two
+ * or more located places with at least one tall landmark, building views first, then (#215) one
+ * located place (building views first), then several places, then old photos, then the rest.
  */
 const rank = (c: DescribeCandidate, cls: ImageClassification | undefined): number => {
   if (namesCameraSpot(c)) return 0;
   const building = isBuildingView(cls);
-  if (c.located.length === 1) return building ? 1 : 2;
-  if (c.located.length > 1) return building ? 3 : 4;
-  return isOldPhoto(c) ? 5 : 6;
+  if (hasTwoLandmarkFix(c)) return building ? 1 : 2;
+  if (c.located.length === 1) return building ? 3 : 4;
+  if (c.located.length > 1) return building ? 5 : 6;
+  return isOldPhoto(c) ? 7 : 8;
 };
 
 /**
