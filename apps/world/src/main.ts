@@ -5,6 +5,7 @@ import { attachControls } from "./controls.ts";
 import { loadGrid } from "./grid.ts";
 import { groundMesh } from "./ground.ts";
 import { markerMesh, showPlace } from "./markers.ts";
+import { applyTiles } from "./tiles/index.ts";
 
 /** Draw at 1/PIXEL of screen size; CSS scales it up with `image-rendering: pixelated`. */
 const PIXEL = 3;
@@ -18,7 +19,10 @@ renderer.setPixelRatio(1);
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x1c1c24);
 const markers = markerMesh(grid.markers);
-scene.add(groundMesh(grid), buildingMesh(grid), markers, ...lights());
+const ground = groundMesh(grid);
+const buildings = buildingMesh(grid);
+const tickTiles = applyTiles(grid, ground, buildings);
+scene.add(ground, buildings, markers, ...lights());
 
 // Start over the middle of the located places (roughly the town square).
 const xs = grid.markers.map((m) => m.x).sort((a, b) => a - b);
@@ -46,6 +50,7 @@ resize();
 let last = performance.now();
 renderer.setAnimationLoop((now) => {
   step((now - last) / 1000);
+  tickTiles(now);
   last = now;
   view.update(innerWidth / innerHeight);
   renderer.render(scene, view.camera);
