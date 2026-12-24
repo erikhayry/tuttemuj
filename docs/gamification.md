@@ -34,6 +34,26 @@ Distinct located places with: dated events 389, relations 345, images 378. So al
 
 Image facts point to an image by its `[bild n]` marker number. The image URL is `images[n-1]` of the page's entry in `data/frontier.jsonl` (to be confirmed in #104).
 
+## Data (built by `game:build`, #104)
+
+`pnpm --filter @tuttemuj/crawler game:build` (also the last step of `pnpm data:rebuild`) writes `data/game/quiz.json` and `data/game/photo-spots.json`. Offline, deterministic (same input, same bytes). Schemas in `packages/schema/src/game.ts` (`GAME_DATA_VERSION = 1`). Counts on 2026-12-24:
+
+| File               | Items  | Places | Notes                                                  |
+| ------------------ | ------ | ------ | ------------------------------------------------------ |
+| `quiz.json`        | 11,040 | 319    | när 7,134 · vem 2,043 · vad 1,863; 232 places have ≥ 3 |
+| `photo-spots.json` | 2,090  | 225    | all `precision: "place"`; 1,139 with a year            |
+
+Rules:
+
+- **Place names** in prompts are the page's own name for the place ("Juthbacka"), so each question reads like its source page. The whole town (`nykarleby`) gets no items: its point is only the centre.
+- **När:** exact-year events only (no "ca", no span, no number in the title). A title with two years at one place is dropped. Wrong years 10–60 years off, ≥ 5 apart, never in the future.
+- **Vem:** relations with years. "Vem ägde/byggde/drev X?" only for kinds that can be owned/built/run (a relation "built" at a lake is something built there); otherwise "X: vem bodde här …?". Wrong options: same relation at other places, same era (±60 years) first, never anyone tied to this place, one per surname, full names for full names. Several right answers in the town (many teachers at Seminariet) are fine: only one option is tied to the place.
+- **Vad:** place uses, with years when stated. Wrong options: uses seen at ≥ 3 places that this place never had, none inside another ("affär"/"klädaffär"). Dropped when the place name holds the answer ("Döbelnmonumentet: monument").
+- **Photo spots:** image facts that name exactly one place, which is located; the image is `images[n-1]` of the page's frontier entry (confirmed against `markImages` and by hand on `willmansper.html`: `[bild 6]` = `pw05.jpg`), used only when the frontier `contentHash` equals the page file's; only `isShowableImage`. One spot per image (first page by URL). `data/derived/image-scenes.jsonl` (#100) is not read yet.
+- **Spot check:** 10 random questions (4 när, 3 vem, 3 vad) checked against their page files: all 10 match the page's event, relation or use.
+
+Not built yet: `cards.json`, `name-origin` questions, `quests.json`, `badges.json`.
+
 ## Game modes
 
 Ranked by value for effort. "Have it?" uses the numbers above.
