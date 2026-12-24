@@ -8,6 +8,7 @@ import type {
   PlaceReview,
 } from "@tuttemuj/schema";
 import { normalizeName } from "../gazetteer/build.ts";
+import { genericAlternateFilter } from "./generic-names.ts";
 
 const STREETLIKE = new Set<string>(["street", "address"]);
 
@@ -37,14 +38,18 @@ type Resolved = { entities: PlaceEntity[]; review: PlaceReview[] };
  * Merge page mentions and gazetteer entries into canonical places.
  *
  * Merges only on evidence: a gazetteer entry that lists another entry's name as an alternate,
- * or a hand-confirmed entry in `merges`. Suspicious cases are reported in `review`, not merged.
+ * or a hand-confirmed entry in `merges`. A name in `genericNames` ("mejeriet") is ignored as an
+ * alternate of a mention named after another village ("Kovjoki mejeri").
+ * Suspicious cases are reported in `review`, not merged.
  * Only places mentioned on at least one page are returned.
  */
 export function resolvePlaces(
   entries: GazetteerEntry[],
   pages: Pick<PageExtraction, "sourceUrl" | "places">[],
   merges: readonly PlaceMerge[] = [],
+  genericNames: readonly string[] = [],
 ): Resolved {
+  const mentionNames = genericAlternateFilter(entries, genericNames);
   // Union-find over gazetteer entries.
   const parent = entries.map((_, i) => i);
   const find = (i: number): number => {
@@ -104,7 +109,7 @@ export function resolvePlaces(
 
   for (const page of pages) {
     for (const place of page.places) {
-      const names = [place.name, ...place.alternateNames].map(normalizeName);
+      const names = mentionNames([place.name, ...place.alternateNames].map(normalizeName));
       const hitRoots = new Map<number, string>(); // root -> first matching name
       for (const n of names) {
         for (const i of byName.get(n) ?? []) {
