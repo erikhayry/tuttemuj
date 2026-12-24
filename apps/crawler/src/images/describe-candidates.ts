@@ -81,7 +81,8 @@ export const photoYear = (c: Pick<DescribeCandidate, "image" | "fact">): number 
  * `peopleSubject` < 0.5: these are the images a camera point can be worked out for.
  */
 export const isBuildingView = (c: ImageClassification | undefined): boolean =>
-  c !== undefined && c.buildingVisible > 0.7 && c.peopleSubject < 0.5;
+  // `in` narrows the union: failed classifications have no scores.
+  c !== undefined && "buildingVisible" in c && c.buildingVisible > 0.7 && c.peopleSubject < 0.5;
 
 /**
  * The queue rank, lowest first (#215): captions that name the camera spot, then images tied to one
