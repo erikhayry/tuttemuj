@@ -1,8 +1,14 @@
 // Turn a hand-written badge into the catalogue entry, and count what can earn it.
-import { Badge, type BadgeRule, type Theme } from "@tuttemuj/schema";
+import { Badge, type Theme, type Viewpoint } from "@tuttemuj/schema";
 import { Schema } from "effect";
-import type { BadgeSpec, Selector } from "./badge-list.ts";
+import {
+  type BadgeSpec,
+  type ListedRule,
+  type Selector,
+  VIEWPOINT_BADGE_RADIUS_M,
+} from "./badge-list.ts";
 import type { Facts } from "./facts.ts";
+import type { ViewpointPhotos } from "./viewpoint-photos.ts";
 
 export type Inputs = {
   facts: Facts;
@@ -10,6 +16,8 @@ export type Inputs = {
   themes: Map<Theme, string[]> | undefined;
   /** Images with a camera point, or undefined while there is no image scene file. */
   cameraSpots: number | undefined;
+  viewpoints: readonly Viewpoint[];
+  viewpointPhotos: ViewpointPhotos;
 };
 
 export type Resolved = {
@@ -41,7 +49,7 @@ const pagesIn = (evidence: ReadonlyMap<unknown, Set<string>>): number =>
 
 /** How much of the data can count towards a rule that has no place list. */
 function supply(
-  rule: Exclude<BadgeRule, { type: "placesIn" }>,
+  rule: ListedRule,
   { facts, themes, cameraSpots }: Inputs,
 ): Pick<Resolved, "needed" | "available" | "unit" | "pages"> {
   const of = (needed: number, available: number | undefined, unit: string, pages?: number) => ({
@@ -109,6 +117,37 @@ export function resolveBadge(spec: BadgeSpec, inputs: Inputs): Resolved | undefi
       available: placeIds.length,
       unit: "places",
       pages: new Set(sources.values()).size,
+    };
+  }
+
+  if ("viewpoint" in spec) {
+    const viewpoint = inputs.viewpoints.find((v) => v.id === spec.viewpoint);
+    if (!viewpoint) throw new Error(`badges:build: no viewpoint ${spec.viewpoint}`);
+    const photos = inputs.viewpointPhotos.get(viewpoint.id) ?? [];
+    const rule = {
+      type: "viewpoint",
+      viewpointId: viewpoint.id,
+      location: viewpoint.location,
+      radiusM: VIEWPOINT_BADGE_RADIUS_M,
+    };
+    return {
+      // With no photo there is nothing to hunt: leave `photos` out so the build fails below.
+      badge: decode({ ...ids, rule, ...(photos.length > 0 ? { photos } : {}) }),
+      needed: 1,
+      available: photos.length,
+      unit: "photos",
+      pages: new Set(photos.map((p) => p.sourceUrl)).size,
+    };
+  }
+
+  if ("allViewpoints" in spec) {
+    const viewpointIds = inputs.viewpoints.map((v) => v.id);
+    return {
+      badge: decode({ ...ids, rule: { type: "viewpoints", viewpointIds } }),
+      needed: viewpointIds.length,
+      available: viewpointIds.length,
+      unit: "viewpoints",
+      pages: undefined,
     };
   }
 

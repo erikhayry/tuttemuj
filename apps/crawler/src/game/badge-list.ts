@@ -1,15 +1,27 @@
 // The hand list of badges. Place and page lists are filled in by `resolve.ts`.
 import { type BadgeId, type BadgeRule, ButtonId, type PlaceEntity } from "@tuttemuj/schema";
 
+/**
+ * How close counts as standing at a viewpoint (#221): the gem hint radius
+ * (docs/gamification.md).
+ */
+export const VIEWPOINT_BADGE_RADIUS_M = 200;
+
 /** How the places of a `placesIn` badge are picked. */
 export type Selector =
   | { by: "kind"; kinds: readonly PlaceEntity["kind"][] }
   | { by: "use"; uses: readonly string[] }
   | { by: "maxPages"; pages: number };
 
+/** The rules written out by hand; the others have parts that are filled in from data. */
+export type ListedRule = Exclude<BadgeRule, { type: "placesIn" | "viewpoint" | "viewpoints" }>;
+
 export type BadgeSpec = { id: BadgeId } & (
-  | { rule: Exclude<BadgeRule, { type: "placesIn" }> }
+  | { rule: ListedRule }
   | { select: Selector; count: number }
+  /** A named viewpoint, or all of them: filled in from data/sources/viewpoints.json. */
+  | { viewpoint: string }
+  | { allViewpoints: true }
 );
 
 export const BADGE_SPECS: readonly BadgeSpec[] = [
@@ -61,4 +73,10 @@ export const BADGE_SPECS: readonly BadgeSpec[] = [
   { id: "streak-3", rule: { type: "streak", days: 3 } },
   { id: "streak-7", rule: { type: "streak", days: 7 } },
   { id: "photographer", rule: { type: "cameraSpot", count: 1 } },
+  { id: "view-storbron-sydvast", viewpoint: "storbron-sydvast" },
+  { id: "view-storbron-nordvast", viewpoint: "storbron-nordvast" },
+  { id: "view-alvstranden-soder-om-storbron", viewpoint: "alvstranden-soder-om-storbron" },
+  { id: "view-storbron-vastra-brofastet", viewpoint: "storbron-vastra-brofastet" },
+  { id: "view-karleksstigen", viewpoint: "karleksstigen" },
+  { id: "view-all", allViewpoints: true },
 ];

@@ -3,6 +3,7 @@
 import { Schema } from "effect";
 import { ButtonId } from "./buttons.ts";
 import { Theme, ThemeTags } from "./game-themes.ts";
+import { GeoPoint } from "./gazetteer.ts";
 import { GemKind } from "./gem.ts";
 import { SourceUrl } from "./source.ts";
 
@@ -40,6 +41,13 @@ export const BadgeId = Schema.Literals([
   "streak-3",
   "streak-7",
   "photographer",
+  // One per named viewpoint (`view-<viewpoint id>`, #221), and one for all of them.
+  "view-storbron-sydvast",
+  "view-storbron-nordvast",
+  "view-alvstranden-soder-om-storbron",
+  "view-storbron-vastra-brofastet",
+  "view-karleksstigen",
+  "view-all",
 ]);
 export type BadgeId = typeof BadgeId.Type;
 
@@ -81,8 +89,24 @@ export const BadgeRule = Schema.Union([
     kinds: Schema.optionalKey(Schema.Array(GemKind)),
   }),
   Schema.Struct({ type: Schema.Literal("cameraSpot"), count: Count }),
+  /** Be within `radiusM` of a named viewpoint (data/sources/viewpoints.json). */
+  Schema.Struct({
+    type: Schema.Literal("viewpoint"),
+    viewpointId: Schema.NonEmptyString,
+    location: GeoPoint,
+    radiusM: Count,
+  }),
+  /** Earn the `viewpoint` badge of every one of these. */
+  Schema.Struct({
+    type: Schema.Literal("viewpoints"),
+    viewpointIds: Schema.NonEmptyArray(Schema.NonEmptyString),
+  }),
 ]);
 export type BadgeRule = typeof BadgeRule.Type;
+
+/** An old photo to show with a badge: loaded from the site, linking to its page. */
+export const BadgePhoto = Schema.Struct({ sourceUrl: SourceUrl, imageUrl: SourceUrl });
+export type BadgePhoto = typeof BadgePhoto.Type;
 
 export const Badge = Schema.Struct({
   id: BadgeId,
@@ -94,6 +118,8 @@ export const Badge = Schema.Struct({
   sources: Schema.optionalKey(Schema.Record(Schema.String, SourceUrl)),
   /** For `theme`: the pages that count. */
   sourceUrls: Schema.optionalKey(Schema.Array(SourceUrl)),
+  /** For `viewpoint`: the old photos taken there. */
+  photos: Schema.optionalKey(Schema.NonEmptyArray(BadgePhoto)),
 });
 export type Badge = typeof Badge.Type;
 

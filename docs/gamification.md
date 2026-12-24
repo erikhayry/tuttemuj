@@ -93,7 +93,22 @@ Theme tags come from `themes:build` (#199): keyword rules on our own titles, top
 | `gem-kinds`    | Allt i ett        | find a story, a photo and a fact gem                   | after Follow-up 1                 |
 | `photographer` | Fotografens plats | stand within 20 m of a camera point and open the photo | 66 camera points; grows with #100 |
 
-**36 badges** (each level and each of the 3 trails counted). 30 are in `badges.json`; the 3 trails wait on review (#153), the 3 gem badges are not in the catalogue yet.
+### Photo hunt (#221)
+
+One badge per named viewpoint, earned within 200 m of it (the gem hint radius), and one for all of them. The badge lists the old photos taken there, loaded from the site and linking to their pages (scene kind photo, postcard or portrait; before the 2000s or undated; no sensitive pages).
+
+| Id                                   | Name (sv, after "Fotografens plats:") | Photos |
+| ------------------------------------ | ------------------------------------- | ------ |
+| `view-storbron-sydvast`              | Storbron sydväst                      | 14     |
+| `view-storbron-nordvast`             | Storbron nordväst                     | 9      |
+| `view-alvstranden-soder-om-storbron` | Älvstranden söder om Storbron         | 6      |
+| `view-storbron-vastra-brofastet`     | Västra brofästet                      | 10     |
+| `view-karleksstigen`                 | Kärleksstigen (point is approximate)  | 5      |
+| `view-all`                           | all five viewpoints                   |        |
+
+The viewpoints are 40–260 m apart, so at 200 m one visit near the church earns several of them. The radius is `VIEWPOINT_BADGE_RADIUS_M` in `apps/crawler/src/game/badge-list.ts`.
+
+**42 badges** (each level and each of the 3 trails counted). 36 are in `badges.json`; the 3 trails wait on review (#153), the 3 gem badges are not in the catalogue yet.
 
 ## Gems (pärlor)
 
@@ -184,6 +199,13 @@ export const BadgeRule = Schema.Union([
     kinds: Schema.optionalKey(Schema.Array(GemKind)),
   }),
   Schema.Struct({ type: Schema.Literal("cameraSpot"), count: Schema.Int }),
+  Schema.Struct({
+    type: Schema.Literal("viewpoint"),
+    viewpointId: Schema.String,
+    location: GeoPoint,
+    radiusM: Schema.Int,
+  }),
+  Schema.Struct({ type: Schema.Literal("viewpoints"), viewpointIds: Schema.Array(Schema.String) }),
 ]);
 
 // placeIds lists are resolved offline (e.g. "all church places"), so the app only counts.
@@ -226,7 +248,7 @@ export const Progress = Schema.Struct({
 **Round 3 (#219):**
 
 - **All image scenes so far** (1,431 images, 234 camera points, #217) and the sensitive-event filter (#210): a photo gem is skipped when its page is sensitive, like stories and facts.
-- **Named viewpoints.** `data/sources/viewpoints.json` (`Viewpoints`) holds 4 standard church-and-bridge spots: `storbron-sydvast` (17 cameras), `storbron-nordvast` (10), `alvstranden-soder-om-storbron` (6) and `storbron-vastra-brofastet` (9). Each sits at the middle of the camera points that cluster there (within 45 m and 25° of the view's bearing). A photo gem whose camera matches a viewpoint takes the viewpoint's point and gets `viewpointId`, so the player stands on the known spot, not on a guessed distance. Photo hunts can group images by `viewpointId`.
+- **Named viewpoints.** `data/sources/viewpoints.json` (`Viewpoints`) holds 4 standard church-and-bridge spots (#221 adds a 5th, `karleksstigen`): `storbron-sydvast` (17 cameras), `storbron-nordvast` (10), `alvstranden-soder-om-storbron` (6) and `storbron-vastra-brofastet` (9). Each sits at the middle of the camera points that cluster there (within 45 m and 25° of the view's bearing). A photo gem whose camera matches a viewpoint takes the viewpoint's point and gets `viewpointId`, so the player stands on the known spot, not on a guessed distance. Photo hunts can group images by `viewpointId`.
 - **Result (2026-12-24):** 200 gems on 161 places (round 2: 193 on 164): story 155 (160), photo 25 (14), fact 20 (19). Rarity: 73 vanlig (62), 120 sällsynt (122), 7 legendarisk (9). 10 of the 25 photo gems have a camera point; 1 stands on a named viewpoint. Two legendary stories left with the sensitive filter.
 
 ### Files

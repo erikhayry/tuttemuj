@@ -8,10 +8,13 @@ import { join } from "node:path";
 import {
   Badge,
   BadgeThemesFile,
-  GeoPoint,
+  ImageClassification,
+  ImageReviews,
+  ImageScene,
   PageExtraction,
   PlaceEntity,
   type Theme,
+  Viewpoints,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
@@ -19,6 +22,8 @@ import { BADGE_SPECS } from "../game/badge-list.ts";
 import { collectFacts } from "../game/facts.ts";
 import { type Inputs, resolveBadge } from "../game/resolve.ts";
 import { loadSensitiveFilter } from "../game/sensitive.ts";
+import { viewpointPhotos } from "../game/viewpoint-photos.ts";
+import { readJsonl } from "../jsonl.ts";
 
 const { DATA_DIR } = loadConfig();
 const readJson = async (path: string): Promise<unknown> => JSON.parse(await readFile(path, "utf8"));
@@ -53,22 +58,25 @@ const readThemes = async (): Promise<Inputs["themes"]> => {
   return byTheme;
 };
 
-// Only the camera point matters here, so the scene rows are decoded just that far.
-const Scene = Schema.Struct({
-  camera: Schema.optionalKey(Schema.Struct({ location: GeoPoint })),
-});
-const readCameraSpots = async (): Promise<number | undefined> => {
-  const text = await readOptional(join(DATA_DIR, "derived", "image-scenes.jsonl"));
-  return text
-    ?.split("\n")
-    .filter((line) => line.trim() !== "")
-    .filter((line) => Schema.decodeUnknownSync(Scene)(JSON.parse(line)).camera).length;
-};
+const scenes = await readJsonl(join(DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
+const viewpoints = Schema.decodeUnknownSync(Viewpoints)(
+  await readJson(join(DATA_DIR, "sources", "viewpoints.json")),
+);
 
 const inputs: Inputs = {
   facts: collectFacts(places, pages, sensitive),
   themes: await readThemes(),
-  cameraSpots: await readCameraSpots(),
+  cameraSpots: scenes.length > 0 ? scenes.filter((s) => s.camera).length : undefined,
+  viewpoints,
+  viewpointPhotos: viewpointPhotos({
+    viewpoints,
+    scenes,
+    imageClasses: await readJsonl(join(DATA_DIR, "images.jsonl"), ImageClassification),
+    imageReviews: Schema.decodeUnknownSync(ImageReviews)(
+      await readJson(join(DATA_DIR, "sources", "image-reviews.json")),
+    ),
+    skippedPages: skipped,
+  }),
 };
 const resolved = BADGE_SPECS.flatMap((spec) => resolveBadge(spec, inputs) ?? []);
 

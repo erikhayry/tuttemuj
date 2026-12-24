@@ -65,4 +65,21 @@ export const badgesSv = {
   "badges.streak-7.hint": "Använd appen 7 dagar i rad.",
   "badges.photographer.title": "Fotografens plats",
   "badges.photographer.hint": "Ställ dig där fotografen stod och öppna bilden.",
+  "badges.view-storbron-sydvast.title": "Fotografens plats: Storbron sydväst",
+  "badges.view-storbron-sydvast.hint":
+    "Ställ dig där fotografen stod och jämför de gamla bilderna.",
+  "badges.view-storbron-nordvast.title": "Fotografens plats: Storbron nordväst",
+  "badges.view-storbron-nordvast.hint":
+    "Ställ dig där fotografen stod och jämför de gamla bilderna.",
+  "badges.view-alvstranden-soder-om-storbron.title":
+    "Fotografens plats: Älvstranden söder om Storbron",
+  "badges.view-alvstranden-soder-om-storbron.hint":
+    "Ställ dig där fotografen stod och jämför de gamla bilderna.",
+  "badges.view-storbron-vastra-brofastet.title": "Fotografens plats: Västra brofästet",
+  "badges.view-storbron-vastra-brofastet.hint":
+    "Ställ dig där fotografen stod och jämför de gamla bilderna.",
+  "badges.view-karleksstigen.title": "Fotografens plats: Kärleksstigen",
+  "badges.view-karleksstigen.hint": "Ställ dig där fotografen stod och jämför de gamla bilderna.",
+  "badges.view-all.title": "Alla fotografens platser",
+  "badges.view-all.hint": "Besök alla fotografens platser.",
 } satisfies Record<BadgeKey, string>;
