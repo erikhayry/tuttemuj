@@ -1,6 +1,7 @@
 /**
  * The next images for `/images-describe` (docs/images-describe.md). Picks showable images that are
- * not described yet, one per page, preferring images whose page facts name a located place. Each
+ * not described yet, one per page: captions that name the camera spot first, then images whose page
+ * facts name a located place. Each
  * image is fetched politely (one at a time, CRAWL_DELAY_MS apart, the crawler's User-Agent) into a
  * temporary folder and converted to a JPEG for Claude to look at. `images:describe-save` deletes it.
  *
@@ -19,6 +20,7 @@ import {
   type ImageDescribeTask,
   ImageScene,
   PageExtraction,
+  PlaceOsmFile,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
@@ -51,15 +53,15 @@ const classes = new Map(
 const scenes = await readJsonl(join(config.DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
 const frontier = await readJsonl(join(config.DATA_DIR, "frontier.jsonl"), FrontierEntry);
 const entries = await readGazetteerEntries(config.DATA_DIR);
-// Building footprint centroids from OSM (data/sources/place-osm.json, #121), worked out once into
-// .cache/place-osm-centres.json. Some place points are too rough to tell left from right (#131).
-const OsmCentres = Schema.Record(
-  Schema.String,
-  Schema.Struct({ lat: Schema.Number, lng: Schema.Number, osm: Schema.String }),
+// Building footprint centroids from OSM (`centre` in data/sources/place-osm.json, #121, #208),
+// keyed by gazetteer name. Some place points are too rough to tell left from right (#131).
+const placeOsm = Schema.decodeUnknownSync(PlaceOsmFile)(
+  await readJson(join(config.DATA_DIR, "sources", "place-osm.json")),
 );
-const osmCentres = await readJson(join(config.CACHE_DIR, "place-osm-centres.json")).then(
-  (v) => Schema.decodeUnknownSync(OsmCentres)(v),
-  () => ({}) as typeof OsmCentres.Type,
+const osmCentres = Object.fromEntries(
+  placeOsm.linked.flatMap((l) =>
+    l.centre ? [[l.placeName, { ...l.centre, osm: `${l.osmType}/${l.osmId}` }]] : [],
+  ),
 );
 const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
   const c = osmCentres[name];

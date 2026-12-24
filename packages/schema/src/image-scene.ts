@@ -6,7 +6,7 @@ import { GeoPoint } from "./gazetteer.ts";
 import { IsoDateTime, SourceUrl } from "./source.ts";
 
 /** Must equal `version` in .claude/skills/images-describe/SKILL.md. */
-export const IMAGE_DESCRIBE_VERSION = 2;
+export const IMAGE_DESCRIBE_VERSION = 3;
 
 /** Our own words, kept short so they can never turn into page text. */
 const Evidence = Schema.NonEmptyString.check(Schema.isMaxLength(300));
@@ -82,8 +82,12 @@ export const ImageScenePlace = Schema.Struct({
  */
 export const ImageCamera = Schema.Struct({
   location: GeoPoint,
-  /** Compass direction the camera faces: 0 north, 90 east. */
-  bearing: Schema.Int.check(Schema.isBetween({ minimum: 0, maximum: 359 })),
+  /**
+   * Compass direction the camera faces: 0 north, 90 east. Left out for a panorama that sweeps a wide
+   * view, where the point is known but no single direction fits (#208).
+   */
+  // `optionalKey` is Zod's `.optional()`: the key may be missing, but not `undefined`.
+  bearing: Schema.optionalKey(Schema.Int.check(Schema.isBetween({ minimum: 0, maximum: 359 }))),
   confidence: Schema.Literals(["low", "medium", "high"]),
   /** Located gazetteer names the point and bearing are worked out from (at least one). */
   // `NonEmptyArray` is Zod's `.array().nonempty()`: decoding fails on `[]`.
@@ -108,6 +112,10 @@ export const ImageSceneDraft = Schema.Struct({
   places: Schema.Array(ImageScenePlace),
   camera: Schema.optionalKey(ImageCamera),
   landmarks: Schema.Array(Landmark),
+  /** A "gem" for the badges and photo hunts (#196, #208): an especially interesting, sharp old photo. */
+  gem: Schema.optionalKey(Schema.Literal(true)),
+  /** Why it is a gem, in our own words (never the caption). Only with `gem`. */
+  gemReason: Schema.optionalKey(Schema.String.check(Schema.isMaxLength(160))),
 });
 export type ImageSceneDraft = typeof ImageSceneDraft.Type;
 

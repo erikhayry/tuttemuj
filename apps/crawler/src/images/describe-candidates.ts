@@ -29,12 +29,21 @@ const located = (page: PageExtraction, names: readonly string[]): LocatedPlace[]
   );
 
 /**
- * Does the caption or page title say where the photo was taken from ("från …", "utsikt från … mot
- * …", "taget från …")? Those give the best camera points, so they come first (#131).
+ * Does the caption say where the photo was taken from? Only the image's own alt text counts, not the
+ * page title: titles like "Brev från hembygden" are story names, not camera spots (#208). Only
+ * phrases that name a spot: "från X mot Y", "utsikt från", "vy från", "taget/tagen från",
+ * "sett/sedd från".
  */
-const SPOT = /(^|[^a-zåäö])(från(?! +(år +)?\d)|utsikt|taget|tagen|sett mot)(?![a-zåäö])/i;
-export const namesCameraSpot = (c: Pick<DescribeCandidate, "image" | "page">): boolean =>
-  SPOT.test(c.image.alt ?? "") || SPOT.test(c.page.title);
+const W = "(?![a-zåäö])"; // a word end, so "från" does not match "frånvaro"
+const SPOT = new RegExp(
+  [
+    `(^|[^a-zåäö])från${W}(?! +(år +)?\\d).{2,60}?[^a-zåäö]mot${W}`,
+    `(^|[^a-zåäö])(utsikt|vy|vyn|taget|tagen|tagna|sett|sedd|sedda) +från${W}`,
+  ].join("|"),
+  "i",
+);
+export const namesCameraSpot = (c: Pick<DescribeCandidate, "image">): boolean =>
+  SPOT.test(c.image.alt ?? "");
 
 /** A stable shuffle: the same images come up every run, spread over many pages and sections. */
 const hash = (s: string) => createHash("sha1").update(s).digest("hex");

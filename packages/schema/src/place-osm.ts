@@ -2,6 +2,7 @@
 // voxel models know which building footprint belongs to which place entity. Matched once from an
 // Overpass query near each place's point; only clear matches are linked, the rest say why not.
 import { Schema } from "effect";
+import { GeoPoint } from "./gazetteer.ts";
 import { IsoDateTime } from "./source.ts";
 
 /** How the OSM object was chosen. */
@@ -29,6 +30,11 @@ export const PlaceOsmLink = Schema.Struct({
   distanceM: Schema.Number.check(Schema.isGreaterThanOrEqualTo(0)),
   /** Why this object, in our own words. */
   evidence: Evidence,
+  /**
+   * The centroid of the footprint, worked out by `place-osm:centres` (#208). Camera points use it
+   * instead of the place's own point, which is often rough (#131).
+   */
+  centre: Schema.optionalKey(GeoPoint),
 });
 export type PlaceOsmLink = typeof PlaceOsmLink.Type;
 
