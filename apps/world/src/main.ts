@@ -6,6 +6,8 @@ import { loadGrid } from "./grid.ts";
 import { groundMesh } from "./ground.ts";
 import { markerLayer, showPlace } from "./markers.ts";
 import { loadModels } from "./models.ts";
+import { createPlay, type Play } from "./play/index.ts";
+import { applyTiles } from "./tiles/index.ts";
 
 /** Draw at 1/PIXEL of screen size; CSS scales it up with `image-rendering: pixelated`. */
 const PIXEL = 3;
@@ -19,8 +21,10 @@ renderer.setPixelRatio(1);
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x1c1c24);
 const markers = markerLayer(grid.markers);
+const ground = groundMesh(grid);
 const buildings = buildingMesh(grid);
-scene.add(groundMesh(grid), buildings.mesh, markers.mesh, ...lights());
+const tickTiles = applyTiles(grid, ground, buildings.mesh);
+scene.add(ground, buildings.mesh, markers.mesh, ...lights());
 
 // Voxel models load in the background; their buildings' boxes show until then.
 const t0 = performance.now();
@@ -44,17 +48,41 @@ const view = createView(
     : new THREE.Vector3(mid(xs, 1000), 0, -mid(ys, 1000)),
 );
 
-const raycaster = new THREE.Raycaster();
-const step = attachControls(canvas, view, (e) => {
-  const r = canvas.getBoundingClientRect();
-  const ndc = new THREE.Vector2(
-    ((e.clientX - r.left) / r.width) * 2 - 1,
-    -((e.clientY - r.top) / r.height) * 2 + 1,
-  );
-  raycaster.setFromCamera(ndc, view.camera);
-  const hit = raycaster.intersectObject(markers.mesh)[0];
-  showPlace(hit?.instanceId === undefined ? undefined : grid.markers[hit.instanceId]);
+// Free camera (fly over, click markers) or play mode (walk and pick up places, #172).
+let play: Play | undefined;
+let playing = false;
+const modeButton = document.querySelector<HTMLButtonElement>(".mode");
+const setPlaying = async (on: boolean) => {
+  play ??= await createPlay(grid, scene, view); // built on first use, then kept
+  playing = on;
+  if (on) play.enter();
+  else play.exit();
+  markers.mesh.visible = !on;
+  document.body.classList.toggle("is-playing", on);
+  if (modeButton) modeButton.textContent = on ? "Fri kamera" : "Spela";
+};
+modeButton?.addEventListener("click", () => void setPlaying(!playing));
+addEventListener("keydown", (e) => {
+  if (e.key.toLowerCase() === "p") void setPlaying(!playing);
 });
+if (new URLSearchParams(location.search).has("play")) void setPlaying(true);
+
+const raycaster = new THREE.Raycaster();
+const step = attachControls(
+  canvas,
+  view,
+  (e) => {
+    const r = canvas.getBoundingClientRect();
+    const ndc = new THREE.Vector2(
+      ((e.clientX - r.left) / r.width) * 2 - 1,
+      -((e.clientY - r.top) / r.height) * 2 + 1,
+    );
+    raycaster.setFromCamera(ndc, view.camera);
+    const hit = raycaster.intersectObject(markers.mesh)[0];
+    showPlace(hit?.instanceId === undefined ? undefined : grid.markers[hit.instanceId]);
+  },
+  () => !playing,
+);
 
 const resize = () =>
   renderer.setSize(Math.ceil(innerWidth / PIXEL), Math.ceil(innerHeight / PIXEL), false);
@@ -63,7 +91,10 @@ resize();
 
 let last = performance.now();
 renderer.setAnimationLoop((now) => {
-  step((now - last) / 1000);
+  const dt = Math.min(0.1, (now - last) / 1000); // cap, so a hidden tab doesn't teleport the walker
+  if (playing) play?.step(dt, now);
+  else step(dt);
+  tickTiles(now);
   last = now;
   view.update(innerWidth / innerHeight);
   markers.update(view.state.viewWidth);
