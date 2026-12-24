@@ -18,6 +18,7 @@ Describe the next showable images (default 10, at most 10 per batch so the image
   - The caption says "from X towards Y": the point of X, bearing towards Y.
 - **OSM centres.** A place in `pagePlaces` or `nearby` may carry `osmCentre`: the centroid of its OSM building footprint. Use it instead of the place's own point for camera maths (left/right order, lines); still list the gazetteer name in `fromPlaces`.
 - **Aerial photos and the town model**: no camera point. `kind` is `photo` (aerial) or `other` (model), and `subject` starts with "Flygfoto" or "Stadsmodell" so they can be found later.
+- **Colourised copies.** When the caption says "AI-kolorering", "kolorerad" or "färglagd", set `colourised: true` and trust the page year over how old the picture looks (the colour is new, the photo is old). Not a page-year mismatch.
 - `namesSpot: true` means the caption or title may name the camera spot ("från …", "utsikt från … mot …"): check it first.
 - `bearing`: the compass direction the camera faces (0 north, 90 east). Work it out from the coordinates: 1 m north ≈ 0.000009° lat, 1 m east ≈ 0.00002° lng here.
 - `confidence`: `high` only when the caption names the spot and the direction is clear; `medium` when two located landmarks line up; `low` when it rests on street midpoints or on one landmark. Say in `evidence` what is weak.

@@ -100,6 +100,11 @@ export const ImageSceneDraft = Schema.Struct({
   subject: Schema.NonEmptyString.check(Schema.isMaxLength(120)),
   kind: ImageKind,
   era: Schema.optionalKey(ImageEra),
+  /**
+   * A colourised copy of an old photo (the caption says "AI-kolorering", "kolorerad", "färglagd").
+   * The colours are new, so the page year counts over how old the picture looks (#148).
+   */
+  colourised: Schema.optionalKey(Schema.Literal(true)),
   places: Schema.Array(ImageScenePlace),
   camera: Schema.optionalKey(ImageCamera),
   landmarks: Schema.Array(Landmark),
