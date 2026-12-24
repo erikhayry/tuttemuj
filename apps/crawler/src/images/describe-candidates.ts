@@ -45,13 +45,21 @@ const SPOT = new RegExp(
 export const namesCameraSpot = (c: Pick<DescribeCandidate, "image">): boolean =>
   SPOT.test(c.image.alt ?? "");
 
+/**
+ * Is the photo old (before 1950)? The page's year for the image, or else a year in the caption
+ * ("1920-talet", "år 1935"). Photo gems need old photos with camera points (#203, #208).
+ */
+const OLD_YEAR = /(^|[^0-9])(18[0-9]{2}|19[0-4][0-9])($|[^0-9])/;
+export const isOldPhoto = (c: Pick<DescribeCandidate, "image" | "fact">): boolean =>
+  c.fact?.year !== undefined ? c.fact.year < 1950 : OLD_YEAR.test(c.image.alt ?? "");
+
 /** A stable shuffle: the same images come up every run, spread over many pages and sections. */
 const hash = (s: string) => createHash("sha1").update(s).digest("hex");
 
 /**
  * Showable images not described yet, at most one per page. Images whose caption names the camera
- * spot come first, then images whose page facts name a located place, then the rest, each group in
- * a stable shuffled order.
+ * spot come first, then old photos (before 1950), then images whose page facts name a located place,
+ * then the rest, each group in a stable shuffled order.
  */
 export function describeCandidates(opts: {
   pages: readonly PageExtraction[];
@@ -76,6 +84,8 @@ export function describeCandidates(opts: {
     });
     const best =
       options.find((o) => namesCameraSpot(o)) ??
+      options.find((o) => isOldPhoto(o) && o.located.length > 0) ??
+      options.find((o) => isOldPhoto(o)) ??
       options.find((o) => o.located.length > 0) ??
       options[0];
     if (best) {
@@ -86,6 +96,7 @@ export function describeCandidates(opts: {
   return out.sort(
     (a, b) =>
       Number(namesCameraSpot(b)) - Number(namesCameraSpot(a)) ||
+      Number(isOldPhoto(b)) - Number(isOldPhoto(a)) ||
       Number(b.located.length > 0) - Number(a.located.length > 0) ||
       hash(a.image.url).localeCompare(hash(b.image.url)),
   );
