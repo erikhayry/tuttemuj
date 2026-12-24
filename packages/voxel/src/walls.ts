@@ -2,7 +2,7 @@
 import type { Palette } from "@tuttemuj/schema";
 import type { Grid } from "./grid.ts";
 import type { Mask } from "./mask.ts";
-import type { RoofCell } from "./roof.ts";
+import { isEave, type RoofCell } from "./roof.ts";
 
 const BRICK = "#6e3a2f";
 
@@ -45,7 +45,8 @@ export const paintBody = (g: Grid, b: Body): void => {
       }
       const edge = base.edge(x, y);
       const corner = (edge.x && edge.y) || (!edge.x && !edge.y && isDiagonalCorner(base, x, y));
-      const gableEnd = b.gableEnds && (cell.ridgeAlongX ? edge.x : edge.y);
+      // A wall that is not an eave is a gable end: the wall colour runs up to the roof.
+      const gableEnd = b.gableEnds && (edge.x || edge.y) && !isEave(base, x, y);
       for (let z = 0; z <= top; z++) {
         let color = palette.wall;
         if (z >= b.wallTop) color = gableEnd && z < top ? palette.wall : palette.roof;

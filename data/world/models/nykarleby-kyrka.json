@@ -99,15 +99,17 @@
     "pitch": 1.1,
     "overhang": 0.5
   },
-  "tower": {
-    "center": {
-      "lat": 63.5226465,
-      "lng": 22.5261228
-    },
-    "size": 6,
-    "height": 20,
-    "spire": 14
-  },
+  "towers": [
+    {
+      "center": {
+        "lat": 63.5226465,
+        "lng": 22.5261228
+      },
+      "size": 6,
+      "height": 20,
+      "spire": 14
+    }
+  ],
   "parts": [
     "door"
   ],
@@ -119,11 +121,35 @@
     "door": "#7a4a2a",
     "spire": "#4f7a55"
   },
-  "estimates": [
-    "Wall height 7 m, tower 20 m + spire 14 m: guessed, no page gives them",
-    "Tower centre placed on the footprint's west arm (pages say west tower)",
-    "Roof pitch 1.1 (about 48°) guessed from the cross-church type",
-    "Green roof from the 1970 stamp; today's roof colour not confirmed"
+  "guesses": [
+    {
+      "field": "floorHeight",
+      "guess": true,
+      "evidence": "No page gives the wall height"
+    },
+    {
+      "field": "towers[0].center",
+      "guess": true,
+      "evidence": "Placed on the footprint's west arm; pages say west tower"
+    },
+    {
+      "field": "towers[0].height",
+      "guess": true
+    },
+    {
+      "field": "towers[0].spire",
+      "guess": true
+    },
+    {
+      "field": "roof.pitch",
+      "guess": true,
+      "evidence": "About 48°, typical of a cross church"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "Green from the 1970 stamp; today's colour not confirmed"
+    }
   ],
   "sources": [
     {

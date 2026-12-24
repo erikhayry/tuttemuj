@@ -1,0 +1,128 @@
+{
+  "slug": "juthbacka",
+  "name": "Juthbacka herrgård",
+  "placeId": "juthbacka",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 121116409,
+    "polygon": [
+      {
+        "lat": 63.5156796,
+        "lng": 22.5243587
+      },
+      {
+        "lat": 63.5156981,
+        "lng": 22.5243784
+      },
+      {
+        "lat": 63.5157575,
+        "lng": 22.5244416
+      },
+      {
+        "lat": 63.5157484,
+        "lng": 22.5244848
+      },
+      {
+        "lat": 63.5157389,
+        "lng": 22.5245295
+      },
+      {
+        "lat": 63.515754,
+        "lng": 22.5245455
+      },
+      {
+        "lat": 63.5157132,
+        "lng": 22.5247381
+      },
+      {
+        "lat": 63.5156961,
+        "lng": 22.5247199
+      },
+      {
+        "lat": 63.5156761,
+        "lng": 22.5248146
+      },
+      {
+        "lat": 63.5156002,
+        "lng": 22.5247339
+      },
+      {
+        "lat": 63.5156796,
+        "lng": 22.5243587
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 3.5,
+  "roof": {
+    "kind": "hip",
+    "pitch": 0.7,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#e6c662",
+    "roof": "#7d3328",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#5e3b24"
+  },
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "Untagged OSM way 2 m from our Juthbacka point, which is rough (4 decimals). The bigger building 18 m west may be the 1980s hotel"
+    },
+    {
+      "field": "floors",
+      "guess": true
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Yellow from the pages; the shade is guessed"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 121116409, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/121116409"
+    },
+    {
+      "fact": "Yellow manor house",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/wikmana/nib/01pihlai.html"
+    },
+    {
+      "fact": "Main building finished 1821, built by lieutenant Carl Backman",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/juthbace.htm"
+    },
+    {
+      "fact": "Plaque: built 1821 by Carl Backman",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/juthbamt.htm"
+    },
+    {
+      "fact": "The manor is from 1821; the hotel was built in the 1980s",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/juthba05.htm"
+    },
+    {
+      "fact": "New windows, heating and bathrooms 1951–1960",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/mannil/juthb/07juthb.htm"
+    }
+  ]
+}

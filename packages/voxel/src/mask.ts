@@ -71,8 +71,15 @@ export const runs = (mask: Mask, x: number, y: number): Runs => {
   return { distX: Math.min(l, r), runX: l + r + 1, distY: Math.min(d, u), runY: d + u + 1 };
 };
 
-/** Chebyshev distance (in cells) from each covered cell to the nearest uncovered one, minus one. */
-export const distanceField = (mask: Mask): Int32Array => {
+/**
+ * Chebyshev distance (in cells) from each covered cell to the nearest seed cell.
+ * By default the seeds are all border cells (a covered cell next to an uncovered one); pass `seed`
+ * to start only from some of them, e.g. only the eave walls of a gable roof.
+ */
+export const distanceField = (
+  mask: Mask,
+  seed: (x: number, y: number) => boolean = () => true,
+): Int32Array => {
   const dist = new Int32Array(mask.w * mask.h).fill(-1);
   let frontier: Array<[number, number]> = [];
   for (let y = 0; y < mask.h; y++)
@@ -81,7 +88,7 @@ export const distanceField = (mask: Mask): Int32Array => {
       let border = false;
       for (let dy = -1; dy <= 1; dy++)
         for (let dx = -1; dx <= 1; dx++) if (!mask.has(x + dx, y + dy)) border = true;
-      if (border) {
+      if (border && seed(x, y)) {
         dist[y * mask.w + x] = 0;
         frontier.push([x, y]);
       }

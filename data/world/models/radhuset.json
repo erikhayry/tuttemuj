@@ -62,10 +62,25 @@
     "window": "#3a4656",
     "door": "#5e3b24"
   },
-  "estimates": [
-    "OSM way 120878831 is untagged; chosen as the building at our rådhuset point (6 m away)",
-    "One floor of 3.5 m guessed",
-    "Red roof guessed; no page states the roof colour"
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "Untagged OSM way at our rådhuset point (6 m away)"
+    },
+    {
+      "field": "floors",
+      "guess": true
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    }
   ],
   "sources": [
     {

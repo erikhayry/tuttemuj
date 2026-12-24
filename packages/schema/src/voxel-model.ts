@@ -52,6 +52,29 @@ export const Palette = Schema.Struct({
 });
 export type Palette = typeof Palette.Type;
 
+/** A deck on piers, for `shape: "bridge"`. The footprint is the deck's outline. */
+export const BridgeDeck = Schema.Struct({
+  /** Top of the deck above the water or ground, in metres. */
+  deck: Schema.Number,
+  /** Number of spans along the bridge (piers stand between them). */
+  spans: Schema.Int.check(Schema.isBetween({ minimum: 1, maximum: 20 })),
+  /** Railing height in metres. */
+  railing: Schema.Number,
+});
+export type BridgeDeck = typeof BridgeDeck.Type;
+
+/**
+ * One value we had to guess, marked so the owner can check it.
+ * `field` names the spec field (e.g. "floors", "palette.roof", "towers[0].height").
+ */
+export const Guess = Schema.Struct({
+  field: Schema.NonEmptyString,
+  guess: Schema.Literal(true),
+  /** What the guess rests on, in our own short words (an OSM tag, a similar building…). */
+  evidence: Schema.optionalKey(Schema.String),
+});
+export type Guess = typeof Guess.Type;
+
 /** Where one number or colour in the spec came from. */
 export const ModelSource = Schema.Struct({
   /** What this source backs, in our own short words, e.g. "yellow walls". */
@@ -71,19 +94,33 @@ export const VoxelModelSpec = Schema.Struct({
   voxelSize: Schema.Literals([0.5, 1]),
   footprint: Schema.Struct({
     osmWay: Schema.Int,
-    /** The way's outline, closed (last point = first). Copied from OSM, © OpenStreetMap contributors. */
+    /**
+     * The way's outline, closed (last point = first). Copied from OSM, © OpenStreetMap contributors.
+     * For a bridge (a line in OSM) it is a rectangle around the line, built by hand.
+     */
     polygon: Schema.Array(GeoPoint),
   }),
+  /** What to build. Defaults to "building" (walls and a roof). */
+  shape: Schema.optionalKey(Schema.Literals(["building", "bridge"])),
+  /** True when the building is gone; the world can show it as a "then" model. */
+  historic: Schema.optionalKey(Schema.Boolean),
+  /** Years the pages give: when it was built and when it was lost (burned, torn down). */
+  years: Schema.optionalKey(
+    Schema.Struct({ built: Schema.optionalKey(Schema.Int), gone: Schema.optionalKey(Schema.Int) }),
+  ),
   floors: Schema.Int.check(Schema.isBetween({ minimum: 1, maximum: 6 })),
   /** Metres per floor (wall height = floors × floorHeight). */
   floorHeight: Schema.Number,
   roof: Roof,
-  tower: Schema.optionalKey(Tower),
+  /** Square towers with spires (a church's west tower, the two towers of Normen). */
+  towers: Schema.optionalKey(Schema.Array(Tower)),
+  /** Only for `shape: "bridge"`. */
+  bridge: Schema.optionalKey(BridgeDeck),
   /** Small extra parts the generator knows how to place. */
   parts: Schema.Array(Schema.Literals(["chimney", "door"])),
   palette: Palette,
-  /** Numbers we had to guess, so the owner can check them. */
-  estimates: Schema.Array(Schema.String),
+  /** Every value we had to guess, each marked `guess: true`, so the owner can check them. */
+  guesses: Schema.Array(Guess),
   sources: Schema.Array(ModelSource),
 });
 export type VoxelModelSpec = typeof VoxelModelSpec.Type;

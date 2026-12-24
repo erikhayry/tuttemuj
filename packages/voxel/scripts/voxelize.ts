@@ -35,6 +35,9 @@ for (const file of (await readdir(specDir)).filter((f) => f.endsWith(".json")).s
     slug: spec.slug,
     name: spec.name,
     file: `${spec.slug}.vox`,
+    // Spreading `{}` adds nothing, so these keys only appear for models that have them.
+    ...(spec.historic ? { historic: true } : {}),
+    ...(spec.years ? { years: spec.years } : {}),
     voxelSize: spec.voxelSize,
     size: [grid.w, grid.d, grid.h],
     origin: frame.origin,
