@@ -3,7 +3,9 @@
  * data/derived/image-scenes.jsonl and delete the temporary JPEGs `images:describe-next` fetched.
  *
  * Checks: every draft is an image of the current batch; every place is a gazetteer name; a camera
- * point is only worked out from located gazetteer places.
+ * point is only worked out from located gazetteer places; `sameAs` names a described image. Tasks
+ * that `images:describe-next` found to be byte-identical copies (`copyOf`) get a copy of that row,
+ * so both pages link to it (#213). A colour hint without `colourised` is only warned about.
  *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-save
  */
@@ -12,13 +14,14 @@ import { dirname, join } from "node:path";
 import {
   IMAGE_DESCRIBE_VERSION,
   ImageDescribeTask,
+  ImageScene,
   ImageSceneDraft,
   normalizeName,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
-import { appendJsonl } from "../jsonl.ts";
+import { appendJsonl, readJsonl } from "../jsonl.ts";
 
 const config = loadConfig();
 const cacheDir = join(config.CACHE_DIR, "images-describe");
@@ -34,7 +37,10 @@ const drafts = Schema.decodeUnknownSync(Schema.Array(ImageSceneDraft))(
 const entries = await readGazetteerEntries(config.DATA_DIR);
 const names = new Set(entries.map((e) => e.name));
 const locatedNames = new Set(entries.filter((e) => e.location).map((e) => e.name));
-const inBatch = new Set(batch.map((t) => t.url));
+const inBatch = new Set(batch.filter((t) => !t.copyOf).map((t) => t.url));
+const path = join(config.DATA_DIR, "derived", "image-scenes.jsonl");
+const scenes = new Map((await readJsonl(path, ImageScene)).map((s) => [s.url, s]));
+const draftByUrl = new Map(drafts.map((d) => [d.url, d]));
 
 const problems = drafts.flatMap((d) => [
   ...(inBatch.has(d.url) ? [] : [`${d.url}: not in the current batch`]),
@@ -44,16 +50,24 @@ const problems = drafts.flatMap((d) => [
   ...(d.camera?.fromPlaces ?? [])
     .filter((n) => !locatedNames.has(normalizeName(n)))
     .map((n) => `${d.url}: camera place "${n}" has no coordinates in the gazetteer`),
+  ...(d.sameAs && !scenes.has(d.sameAs) && !draftByUrl.has(d.sameAs)
+    ? [`${d.url}: sameAs ${d.sameAs} is not described`]
+    : []),
 ]);
+for (const t of batch.filter((t) => t.colourHint && !draftByUrl.get(t.url)?.colourised)) {
+  console.error(`note: ${t.url}: caption hints at colour, but colourised is not set`);
+}
 if (problems.length > 0) {
   console.error(problems.join("\n"));
   process.exit(1);
 }
 
 const describedAt = new Date().toISOString();
-const path = join(config.DATA_DIR, "derived", "image-scenes.jsonl");
+const fingerprints = new Map(batch.flatMap((t) => (t.fingerprint ? [[t.url, t.fingerprint]] : [])));
 for (const d of drafts) {
+  const fingerprint = fingerprints.get(d.url);
   await appendJsonl(path, {
+    ...(fingerprint ? { fingerprint } : {}),
     ...d,
     places: d.places.map((p) => ({ ...p, name: normalizeName(p.name) })),
     ...(d.camera
@@ -62,6 +76,27 @@ for (const d of drafts) {
     skillVersion: IMAGE_DESCRIBE_VERSION,
     describedAt,
   });
+}
+
+// Byte-identical copies: the described row with this image's URL and page. A gem counts once.
+let copied = 0;
+for (const t of batch.filter((t) => t.copyOf)) {
+  const original = scenes.get(t.copyOf ?? "") ?? draftByUrl.get(t.copyOf ?? "");
+  if (!original) {
+    console.error(`skip copy ${t.url}: ${t.copyOf} has no row`);
+    continue;
+  }
+  const { gem: _gem, gemReason: _reason, fingerprint: _f, ...rest } = original as ImageScene;
+  await appendJsonl(path, {
+    ...rest,
+    url: t.url,
+    pageUrl: t.pageUrl,
+    sameAs: t.copyOf,
+    ...(t.fingerprint ? { fingerprint: t.fingerprint } : {}),
+    skillVersion: IMAGE_DESCRIBE_VERSION,
+    describedAt,
+  });
+  copied++;
 }
 
 // The site's images are never kept: delete every JPEG of the batch, described or not.
@@ -75,5 +110,5 @@ const counts = {
   camera: drafts.filter((d) => d.camera).length,
 };
 console.log(
-  `Saved ${drafts.length} of ${batch.length} images: ${counts.places} with places, ${counts.camera} with a camera point. Temp images deleted.`,
+  `Saved ${drafts.length} of ${inBatch.size} images (+${copied} copies): ${counts.places} with places, ${counts.camera} with a camera point. Temp images deleted.`,
 );

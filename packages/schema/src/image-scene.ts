@@ -6,7 +6,7 @@ import { GeoPoint } from "./gazetteer.ts";
 import { IsoDateTime, SourceUrl } from "./source.ts";
 
 /** Must equal `version` in .claude/skills/images-describe/SKILL.md. */
-export const IMAGE_DESCRIBE_VERSION = 3;
+export const IMAGE_DESCRIBE_VERSION = 4;
 
 /** Our own words, kept short so they can never turn into page text. */
 const Evidence = Schema.NonEmptyString.check(Schema.isMaxLength(300));
@@ -96,6 +96,12 @@ export const ImageCamera = Schema.Struct({
 });
 export type ImageCamera = typeof ImageCamera.Type;
 
+/** A file's size in bytes and SHA-1: a derived fact, not the image. */
+export const Fingerprint = Schema.Struct({
+  bytes: Schema.Int.check(Schema.isGreaterThan(0)),
+  sha1: Schema.String.check(Schema.isPattern(/^[0-9a-f]{40}$/)),
+});
+
 /** What Claude writes for one image in .cache/images-describe/drafts.json. */
 export const ImageSceneDraft = Schema.Struct({
   url: SourceUrl,
@@ -116,6 +122,11 @@ export const ImageSceneDraft = Schema.Struct({
   gem: Schema.optionalKey(Schema.Literal(true)),
   /** Why it is a gem, in our own words (never the caption). Only with `gem`. */
   gemReason: Schema.optionalKey(Schema.String.check(Schema.isMaxLength(160))),
+  /**
+   * The same picture as this already described image, shown on another page (#213). The row copies
+   * that description, so both pages link to it. Set by hand when the picture is clearly the same.
+   */
+  sameAs: Schema.optionalKey(SourceUrl),
 });
 export type ImageSceneDraft = typeof ImageSceneDraft.Type;
 
@@ -125,6 +136,8 @@ export const ImageScene = Schema.Struct({
   ...ImageSceneDraft.fields,
   skillVersion: Schema.Int.check(Schema.isGreaterThan(0)),
   describedAt: IsoDateTime,
+  /** The fetched file's size and SHA-1, to spot byte-identical copies on other pages (#213). */
+  fingerprint: Schema.optionalKey(Fingerprint),
 });
 export type ImageScene = typeof ImageScene.Type;
 
@@ -134,5 +147,13 @@ export const ImageDescribeTask = Schema.Struct({
   pageUrl: SourceUrl,
   /** The temporary JPEG, deleted by `images:describe-save`. */
   jpgPath: Schema.String,
+  fingerprint: Schema.optionalKey(Fingerprint),
+  /**
+   * Set when the file is byte-identical to an image already described: `images:describe-save`
+   * copies that row instead of waiting for a draft (#213).
+   */
+  copyOf: Schema.optionalKey(SourceUrl),
+  /** The caption or title hints at a colourised copy ("kolorerad", "färglagd", "AI"). */
+  colourHint: Schema.optionalKey(Schema.Literal(true)),
 });
 export type ImageDescribeTask = typeof ImageDescribeTask.Type;

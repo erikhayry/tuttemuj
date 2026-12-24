@@ -73,3 +73,34 @@ All 30 have places because the queue starts with images the page already ties to
 - Compass captions on address pages give many cameras, but only low ones: the address points are rough and the pictures are mostly after 1950.
 - Captions are often copied between pages and do not fit the picture (about 10 cases). AI-colourised or AI-made images (sparkle watermark) are common and not marked on the page.
 - "sett norrifrån"-style captions are not yet caught by the spot pattern.
+
+## Batch 4 (#213, skill version 4)
+
+15 batches of 20, old photos first (the queue after batch 3). New in version 4: the spot test also catches "sett norrifrån" and "i riktning mot"; every new row stores the file's size and SHA-1 (`fingerprint`), so a byte-identical file on another page is linked by `images:describe-next` without a new look; a same-name file already described is pointed out (`maybeCopyOf`) and Claude sets `sameAs` when it is clearly the same picture; caption colour words give a `colourHint`.
+
+| Measure                           | Count                                                 |
+| --------------------------------- | ----------------------------------------------------- |
+| Images described                  | 300 (231 photo, 54 portrait, 12 postcard, 3 other)    |
+| With at least one gazetteer place | 102                                                   |
+| With a camera point               | 1 (low)                                               |
+| Era before 1950                   | 271                                                   |
+| Colourised                        | 25 (most found by the AI sparkle, not by the caption) |
+| Copies linked (`sameAs`)          | 7 by eye, 0 byte-identical                            |
+| Gems                              | 20 (7 %)                                              |
+
+### Spot checks (judged by hand)
+
+| Image                                                 | Result                                                                                                                                |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `vykort/NY/NY_A/NYAK026F.JPG` (church, bridge)        | Plausible, low. Bridge left, church centre, bell tower right: camera on the south bank facing north. The distance is a guess.         |
+| `bilder/sparb100/lararkolc.jpg`                       | Copy found. A colourised copy of `bilder/personer/KOLL1887.JPG` (1887 group at a table): `sameAs` and `colourised` set.               |
+| `vykort/KM/KMA/efomt010f.jpg`                         | Rule held. The new "söderifrån" pattern put it first, but it is an aerial view, and the page fact (Bangatan) does not fit. No camera. |
+| `bilder/storbron_an/18_Nykarleby_Harry_A_Nyman_2.jpg` | Rule held. Church and bell tower are visible behind the bridge, but the bridge has one point and no direction, so no camera.          |
+| `bilder/fordon/wa_backf.jpg`                          | Good. The bank's name on the facade identifies Föreningsbanken (`via: landmark`). Gem: a family car in front of it in 1924.           |
+
+### What we learned
+
+- The old-photo queue is mostly portraits and group pictures: only a third have a place and almost none a camera point. For camera points, the queue should put images whose page facts name located places first again.
+- The same old photo often appears on several pages, often once in black and white and once AI-colourised (the bridge series, the 1887 group, the folk high school building site). The files differ, so the SHA-1 does not catch them; only looking does.
+- Older rows have no `fingerprint`, so byte-identical copies of them are not caught yet.
+- Captions copied between pages still do not fit the picture now and then (a 1910s caption on a modern colour photo, a 1940–41 class caption on a 1950s scout group).
