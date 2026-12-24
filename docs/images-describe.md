@@ -135,3 +135,36 @@ All 30 have places because the queue starts with images the page already ties to
 - Tall landmarks give the direction: the water tower, the bell tower and the church made every medium camera. A queue that looks for them (Jev: tower visible) would yield more.
 - Captions still clash with page facts now and then (a 1951 fact on a 1990s colour photo, 1973 vs 1959, 1984 vs 2007).
 - Some high views (over Källbacken, along Mathesiusgatan) look taken from the water tower, but the caption does not say so; no camera was set.
+
+## Batch 6 (#217, skill version 4)
+
+10 batches of 20. New first step in the queue (`hasTwoLandmarkFix` in `describe-candidates.ts`): images whose page facts name two or more distinct located places, at least one a tall landmark (church, bell tower, water tower, Normen, Storbron, the power station), building views first. That queue held 151 pages and ran out after about 180 images; the last batch fell back to single-place 2006 photos (1 camera in 20), so the batch stopped at 200, not 300.
+
+| Measure                           | Count                                  |
+| --------------------------------- | -------------------------------------- |
+| Images described                  | 200 (149 photo, 50 postcard, 1 other)  |
+| With at least one gazetteer place | 196                                    |
+| With a camera point               | 96 (0 high, 62 medium, 34 low)         |
+| Era before 1950                   | 4                                      |
+| Colourised                        | 2 (AI, no colour hint in the caption)  |
+| Copies linked (`sameAs`)          | 1 byte copy, 2 by eye, 2 colour copies |
+| Gems                              | 15 (7.5 %)                             |
+
+Also: the two leads from #215 got low cameras on the water tower (`upp/mathesius_69.jpg` facing south down Mathesiusgatan, `bertlins/vattento_norr.jpg` facing north-northeast to Källbacken), both taken from high up with no other tall structure nearby; and `forsa/68stathuc.jpg`, `forsa/83stoppbc.jpg` now point to their black-and-white originals with `sameAs`.
+
+### Spot checks (judged by hand)
+
+| Image                           | Result                                                                                                                                 |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `bilder/vyer/alven73.jpg`       | Good, medium. Church and water tower about 40° apart, as from the town mill: camera at the mill facing north-east.                     |
+| `bilder/sjoskogs/KVALL.JPG`     | Good, medium. Bell tower 7° left of the church tower, as from the power station dam; the picture shows the same gap.                   |
+| `bilder/hus/GRASTENS.JPG`       | Good, medium. The stone cellar wall in front and the bridge behind line up: camera at the cellar facing south-west.                    |
+| `bilder/settpastan/..._016.jpg` | Plausible, low. Normen left and the bus station right, 40° apart, fit Sollefteågatan; the street point is a midpoint.                  |
+| `vykort/lt/lt_b/LTBX115F.JPG`   | Rule held. Old view along the wooden bridge: the bell tower stands far right of the church, more than the OSM points allow; no camera. |
+
+### What we learned
+
+- Two located landmarks work: 48 % got a camera point (batch 5: 7 %), most of them medium.
+- The queue is now dominated by the church-and-bridge postcard series (about 60 cards from four standard spots: south-west below the bridge, north-west across the water, the rapids upstream, the bridge itself).
+- Views along the bridge towards the church always show the bell tower 15–25° right of the church tower, while the OSM points put them almost in line from there. Either the old bridge met the shore further south or one point is off; those views got no camera.
+- Pages with many images (the Willman trucks, the 2019 bridge works, Sett på sta'n 1982) keep returning one image per run and give few cameras.
