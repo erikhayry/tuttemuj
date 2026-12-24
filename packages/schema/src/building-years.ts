@@ -1,4 +1,5 @@
 import { Schema } from "effect";
+import { SourceUrl } from "./source.ts";
 
 /**
  * When a building was built or was gone, for the 3D world's historic mode ("what stood here in
@@ -38,3 +39,31 @@ export const builtBeforeDemolished = Schema.makeFilter<{
     d.demolished.year >= d.built.year ||
     "demolished.year must not be before built.year",
 );
+
+/** One page's statement about when a place was built or was gone. */
+export const BuildingClaim = Schema.Struct({
+  field: Schema.Literals(["built", "demolished"]),
+  ...BuildingYear.fields,
+  sourceUrl: SourceUrl,
+});
+export type BuildingClaim = typeof BuildingClaim.Type;
+
+/** The claim chosen as the answer. Its evidence text stays in `claims`. */
+const BuildingAnswer = Schema.Struct({
+  year: Schema.Int,
+  circa: Schema.optionalKey(Schema.Boolean),
+  sourceUrl: SourceUrl,
+});
+
+/**
+ * All claims about one place and the one answer per field (rule: docs/places.md). Unlike a single
+ * page's years, `demolished` may be before `built` here: pages can disagree.
+ */
+export const PlaceBuildingYears = Schema.Struct({
+  claims: Schema.Array(BuildingClaim).check(Schema.isMinLength(1)),
+  built: Schema.optionalKey(BuildingAnswer),
+  demolished: Schema.optionalKey(BuildingAnswer),
+  /** True when the claims for one field are more than 5 years apart. */
+  conflict: Schema.Boolean,
+});
+export type PlaceBuildingYears = typeof PlaceBuildingYears.Type;
