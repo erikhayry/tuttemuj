@@ -42,6 +42,10 @@
         "moderkyrkan"
       ],
       "description": "Sockenns träkyrka i staden, uppförd 1708.",
+      "built": {
+        "year": 1708,
+        "evidence": "moderkyrkan av trä uppförd 1708"
+      },
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -55,7 +59,11 @@
       "name": "Munsala kyrka",
       "kind": "building",
       "alternateNames": [],
-      "description": "Munsala kapells gråstenskyrka från 1784."
+      "description": "Munsala kapells gråstenskyrka från 1784.",
+      "built": {
+        "year": 1784,
+        "evidence": "kyrkan uppförd av gråsten"
+      }
     },
     {
       "name": "Munsala",
@@ -304,6 +312,14 @@
     }
   ],
   "images": [],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:53:51.594Z"
+    }
+  ],
   "contentHash": "0ebbd02a0c94e9f678919a1ffdb11f6baddfccfcda3533bf66b25f9082e56af0",
   "extractionVersion": 2,
   "model": "claude-opus-5-5",
