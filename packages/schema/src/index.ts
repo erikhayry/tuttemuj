@@ -1,5 +1,6 @@
 export * from "./ask.ts";
 export * from "./building-heights.ts";
+export * from "./building-years.ts";
 export * from "./buttons.ts";
 export * from "./coords.ts";
 export * from "./coords-proposal.ts";

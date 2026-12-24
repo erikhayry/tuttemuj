@@ -48,19 +48,22 @@ function enrichmentText(page: PageExtraction, title: string, markedText: string,
 
 /**
  * Write the next batch of already extracted pages that need the v1 fields. A page whose content has
- * changed since it was extracted is skipped: `/extract-pages` redoes it in full first.
+ * changed since it was extracted is skipped: `/extract-pages` redoes it in full first. `only`
+ * limits the batch to these URLs (e.g. pages about buildings), still in priority order.
  */
 export async function prepareEnrichBatch(opts: {
   frontier: Frontier;
   cache: PageCache;
   paths: Paths;
   limit: number;
+  only?: ReadonlySet<string> | undefined;
 }): Promise<EnrichmentTask[]> {
-  const { frontier, cache, paths, limit } = opts;
+  const { frontier, cache, paths, limit, only } = opts;
   const tasks: EnrichmentTask[] = [];
   for (const entry of frontier.byPriority("fetched")) {
     if (tasks.length >= limit) break;
     if (!entry.contentHash) continue;
+    if (only && !only.has(entry.url)) continue;
     const existing = safeDecode(PageExtraction)(await readJson(paths.page(entry.url)));
     if (!existing.success || existing.data.contentHash !== entry.contentHash) continue;
     if (!needsEnrichment(existing.data)) continue;
@@ -127,6 +130,8 @@ export function mergeEnrichment(
         ...p,
         ...(add.uses ? { uses: add.uses } : {}),
         ...(add.nameOrigin ? { nameOrigin: add.nameOrigin } : {}),
+        ...(add.built ? { built: add.built } : {}),
+        ...(add.demolished ? { demolished: add.demolished } : {}),
       };
     }),
     pageType: draft.pageType,

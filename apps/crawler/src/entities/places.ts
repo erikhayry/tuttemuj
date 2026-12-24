@@ -1,4 +1,5 @@
 import type {
+  BuildingClaim,
   GazetteerEntry,
   GazetteerKind,
   GeoPoint,
@@ -8,6 +9,7 @@ import type {
   PlaceReview,
 } from "@tuttemuj/schema";
 import { normalizeName } from "../gazetteer/build.ts";
+import { claimsOf, summarizeClaims } from "./place-years.ts";
 
 const STREETLIKE = new Set<string>(["street", "address"]);
 
@@ -29,6 +31,7 @@ type Group = {
   entries: GazetteerEntry[];
   pages: Set<string>;
   seenNames: Set<string>;
+  claims: BuildingClaim[];
 };
 
 type Resolved = { entities: PlaceEntity[]; review: PlaceReview[] };
@@ -85,7 +88,7 @@ export function resolvePlaces(
   const group = (root: number): Group => {
     let g = groups.get(root);
     if (!g) {
-      g = { entries: [], pages: new Set(), seenNames: new Set() };
+      g = { entries: [], pages: new Set(), seenNames: new Set(), claims: [] };
       groups.set(root, g);
     }
     return g;
@@ -97,7 +100,7 @@ export function resolvePlaces(
   // Mentions that match no gazetteer entry, grouped by normalised name.
   const unmatched = new Map<
     string,
-    { kind: GazetteerKind; pages: Set<string>; aliases: Set<string> }
+    { kind: GazetteerKind; pages: Set<string>; aliases: Set<string>; claims: BuildingClaim[] }
   >();
   const entryPages = new Map<GazetteerEntry, Set<string>>();
   const ambiguous: { roots: number[]; url: string; name: string }[] = [];
@@ -117,6 +120,7 @@ export function resolvePlaces(
           entryPages.set(e, set);
         }
       }
+      const namedRoots = hitRoots.size;
       if (hitRoots.size === 0 && place.address) {
         for (const i of byName.get(normalizeName(place.address)) ?? [])
           hitRoots.set(find(i), place.address);
@@ -127,7 +131,9 @@ export function resolvePlaces(
           kind: place.kind,
           pages: new Set<string>(),
           aliases: new Set<string>(),
+          claims: [],
         };
+        u.claims.push(...claimsOf(place, page.sourceUrl));
         u.pages.add(page.sourceUrl);
         for (const a of names) if (a !== key) u.aliases.add(a);
         unmatched.set(key, u);
@@ -140,6 +146,9 @@ export function resolvePlaces(
         g.pages.add(page.sourceUrl);
         for (const n of names) if (roots.length === 1) g.seenNames.add(n);
       }
+      // Years are about one building: only the place its own name (else its first other name) hits,
+      // and never the place at its address. `hitRoots` keeps that order.
+      if (namedRoots > 0) group(roots[0] as number).claims.push(...claimsOf(place, page.sourceUrl));
       if (roots.length > 1) ambiguous.push({ roots, url: page.sourceUrl, name: place.name });
     }
   }
@@ -172,6 +181,7 @@ export function resolvePlaces(
       ...(location ? { location } : {}),
       gazetteerNames: g.entries.map((e) => e.name).sort(bySv),
       pages: [...g.pages].sort(),
+      ...summarizeClaims(g.claims),
       root,
     });
   }
@@ -182,6 +192,7 @@ export function resolvePlaces(
       aliases: [...u.aliases].sort(bySv),
       gazetteerNames: [],
       pages: [...u.pages].sort(),
+      ...summarizeClaims(u.claims),
     });
   }
 

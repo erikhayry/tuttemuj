@@ -1,4 +1,5 @@
 import { Schema } from "effect";
+import { PlaceBuildingYears } from "./building-years.ts";
 import { ArrayWithDefault } from "./defaults.ts";
 import { GazetteerKind, GeoPoint } from "./gazetteer.ts";
 import { SourceUrl } from "./source.ts";
@@ -19,6 +20,8 @@ export const PlaceEntity = Schema.Struct({
   gazetteerNames: ArrayWithDefault(Schema.String),
   /** Every page that mentions the place. */
   pages: Schema.Array(SourceUrl).check(Schema.isMinLength(1)),
+  /** Built and demolished years gathered from those pages (#142). Missing: no page states one. */
+  buildingYears: Schema.optionalKey(PlaceBuildingYears),
 });
 export type PlaceEntity = typeof PlaceEntity.Type;
 
