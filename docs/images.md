@@ -47,6 +47,16 @@ On 2026-11-24, on hand-labelled images from the site:
 
 Known weak spot: a photograph of a printed page or a picture counts as a photo.
 
+## Reviewed images (#117)
+
+Jev was unsure (`photo` 0.3–0.7) about 693 images. Claude looked at each once and answered the same four questions yes or no, in `data/sources/image-reviews.json`. `isShowableImage(c, review)` prefers the review; the loader passes it on.
+
+- `pnpm --silent --filter @tuttemuj/crawler images:review-next [20]` fetches the next unreviewed ones politely (one at a time, `CRAWL_DELAY_MS` apart) into a temp folder as small JPEGs and prints only URLs and paths.
+- Write `.cache/images-review/drafts.json` (`ImageReviewDraft[]`), then `images:review-save` merges it and deletes the temp images.
+- How it was judged: printed material (ads, posters, covers, cards, labels, newspaper pages with text, maps, satellite images, drawings, paintings, renders) is not a photo. Photographed objects are photos, but have no building or people, so they stay hidden. Interiors and town models count as "building visible". AI-coloured old photos count as photos.
+- Optional `gem: true` + `gemReason` (our own words) marks an especially fine old photo, for gamification (#196).
+- Result 2026-12-24: 662 reviewed, 157 shown, 505 hidden, 17 gems. 31 unsure images are on no crawled page and were skipped.
+
 ## Versions
 
 Bump `IMAGE_QUESTIONS_VERSION` when the questions, their wording or the model (`JEV_MODEL`, pinned to `jev-1.14.0`) change; every image is then asked again.

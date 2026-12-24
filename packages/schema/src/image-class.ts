@@ -1,4 +1,5 @@
 import { Schema } from "effect";
+import type { ImageReview } from "./image-review.ts";
 import { IsoDateTime, SourceUrl } from "./source.ts";
 
 /**
@@ -55,11 +56,14 @@ const YES = 0.7;
 
 /**
  * Shown in "Visa gamla bilder härifrån": a photograph with a building or people in it. Tested on 60
- * hand-labelled images (docs/images.md): right on all 30 that the wording was not tuned on.
+ * hand-labelled images (docs/images.md): right on all 30 that the wording was not tuned on. A
+ * reviewed answer (data/sources/image-reviews.json, #117) wins over Jev's scores.
  */
-export const isShowableImage = (c: ImageClassification): boolean =>
-  !("skipped" in c) && c.photo > YES && (c.buildingVisible > YES || c.peopleVisible > YES);
+export const isShowableImage = (c: ImageClassification, review?: ImageReview): boolean =>
+  review
+    ? review.photo && (review.buildingVisible || review.peopleVisible)
+    : !("skipped" in c) && c.photo > YES && (c.buildingVisible > YES || c.peopleVisible > YES);
 
-/** Jev could not tell whether it is a photo. Hidden until a person has looked at it. */
-export const needsImageReview = (c: ImageClassification): boolean =>
-  !("skipped" in c) && c.photo >= 1 - YES && c.photo <= YES;
+/** Jev could not tell whether it is a photo. Hidden until a person (or Claude) has looked at it. */
+export const needsImageReview = (c: ImageClassification, review?: ImageReview): boolean =>
+  !review && !("skipped" in c) && c.photo >= 1 - YES && c.photo <= YES;
