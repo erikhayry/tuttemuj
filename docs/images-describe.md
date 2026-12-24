@@ -59,13 +59,13 @@ All 30 have places because the queue starts with images the page already ties to
 
 ### Spot checks (judged by hand)
 
-| Image                                         | Result                                                                                                                                      |
-| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| `bilder/vyer/VYFRKT2.jpg` (from church tower) | Good, high. The caption names the tower and the direction; the bell tower east of the church shows where the OSM centres put it.            |
-| `bilder/hus/KYRKOBOM.JPG` (toll bar, 1880s)   | Good, medium. Bell tower right of and behind the church: camera at the east end of the bridge, south of the line between their OSM centres. |
-| `bilder/hus/285DYHRS.JPG` (square)            | Good, medium. Two buildings line up in the right order (316° left, 339° right) from a point on the square.                                  |
-| `bilder/hus/ESPENSYN.JPG`                     | Plausible, low. Bell tower (240°) left of the church (247°); one pair of close points, so low.                                              |
-| `bilder/hus/ALVVYJLB.JPG`                     | Rule held. The caption's point contradicts what the picture shows, so no camera.                                                            |
+| Image                                            | Result                                                                                                                                      |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `bilder/diverse/VYFRKT2.JPG` (from church tower) | Good, high. The caption names the tower and the direction; the bell tower east of the church shows where the OSM centres put it.            |
+| `bilder/hus/KYRKOBOM.JPG` (toll bar, 1880s)      | Good, medium. Bell tower right of and behind the church: camera at the east end of the bridge, south of the line between their OSM centres. |
+| `bilder/birck3/285DYHRS.JPG` (square)            | Good, medium. Two buildings line up in the right order (316° left, 339° right) from a point on the square.                                  |
+| `bilder/fakta/ESPENSYN.JPG`                      | Plausible, low. Bell tower (240°) left of the church (247°); one pair of close points, so low.                                              |
+| `bilder/diverse/ALVVYJLB.JPG`                    | Rule held. The caption's point contradicts what the picture shows, so no camera.                                                            |
 
 ### What we learned
 
