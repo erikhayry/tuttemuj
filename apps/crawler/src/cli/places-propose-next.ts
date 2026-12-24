@@ -5,11 +5,13 @@
  *
  * The output holds page text, so it goes to stdout only and is never written to a file.
  *
- * Usage: pnpm --filter @tuttemuj/crawler places:propose-next [count=20]
+ * Usage: pnpm --filter @tuttemuj/crawler places:propose-next [count=20] [--kind building]
+ *
+ * `--kind <kind>` keeps only places of that kind (see `PlaceKind` in packages/schema).
  */
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { IgnoredPlace, ManualPlace, PageExtraction } from "@tuttemuj/schema";
+import { IgnoredPlace, ManualPlace, PageExtraction, PlaceKind } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { PageCache } from "../cache.ts";
 import { loadConfig } from "../config.ts";
@@ -19,7 +21,11 @@ import { proposalsByName, readProposals } from "../gazetteer/proposals.ts";
 import { proposeContext } from "../gazetteer/propose-context.ts";
 import { rankUnlocated } from "../gazetteer/unlocated.ts";
 
-const count = Number(process.argv.slice(2).find((a) => /^\d+$/.test(a)) ?? 20);
+const args = process.argv.slice(2);
+const count = Number(args.find((a) => /^\d+$/.test(a)) ?? 20);
+const kindArg = args.includes("--kind") ? args[args.indexOf("--kind") + 1] : undefined;
+// Validate the CLI input like any other I/O boundary: an unknown kind throws with the allowed list.
+const kind = kindArg === undefined ? undefined : Schema.decodeUnknownSync(PlaceKind)(kindArg);
 const config = loadConfig();
 // Generic on purpose: no personal details go to outside services. Override with OSM_USER_AGENT.
 const userAgent =
@@ -52,7 +58,9 @@ const done = new Set([
   ...proposalsByName(await readProposals(config.DATA_DIR)).keys(),
 ]);
 
-const open = rankUnlocated(entries, pages).filter((p) => !done.has(p.name));
+const open = rankUnlocated(entries, pages).filter(
+  (p) => !done.has(p.name) && (kind === undefined || p.kind === kind),
+);
 const cache = new PageCache(config.CACHE_DIR);
 const out = [];
 for (const place of open.slice(0, count)) {
