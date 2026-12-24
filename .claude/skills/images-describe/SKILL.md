@@ -1,0 +1,40 @@
+---
+
+name: images-describe
+version: 2
+description: Look at the site's images and save what each shows, which places are in it and where the photographer stood (point and direction), as derived facts in data/derived/image-scenes.jsonl. Use when the user asks to describe or analyse images, e.g. "/images-describe 10".
+---
+
+# Images describe
+
+Describe the next showable images (default 10, at most 10 per batch so the images don't fill the context). Each image is fetched politely to a temporary folder, looked at once, and deleted by the save step. Only our own words and derived facts are stored. See `docs/images-describe.md`.
+
+## Rules
+
+- **Never invent a camera point.** Give `camera` only when at least one **located** place (one with coordinates in the output: `pagePlaces` or `nearby`) is identified, by the caption/page or by seeing it, and the point and bearing follow from those coordinates. List them in `camera.fromPlaces` (gazetteer names). Never use coordinates or the layout of the town from memory.
+- Ways to get a camera point:
+  - The caption or page says where it was taken from ("vy från vattentornet"): that place's point.
+  - Two located things in line (a tower right behind a house): the camera is on that line, on the near side, a plausible distance away.
+  - The caption says "from X towards Y": the point of X, bearing towards Y.
+- **OSM centres.** A place in `pagePlaces` or `nearby` may carry `osmCentre`: the centroid of its OSM building footprint. Use it instead of the place's own point for camera maths (left/right order, lines); still list the gazetteer name in `fromPlaces`.
+- **Aerial photos and the town model**: no camera point. `kind` is `photo` (aerial) or `other` (model), and `subject` starts with "Flygfoto" or "Stadsmodell" so they can be found later.
+- **Colourised copies.** When the caption says "AI-kolorering", "kolorerad" or "färglagd", set `colourised: true` and trust the page year over how old the picture looks (the colour is new, the photo is old). Not a page-year mismatch.
+- `namesSpot: true` means the caption or title may name the camera spot ("från …", "utsikt från … mot …"): check it first.
+- `bearing`: the compass direction the camera faces (0 north, 90 east). Work it out from the coordinates: 1 m north ≈ 0.000009° lat, 1 m east ≈ 0.00002° lng here.
+- `confidence`: `high` only when the caption names the spot and the direction is clear; `medium` when two located landmarks line up; `low` when it rests on street midpoints or on one landmark. Say in `evidence` what is weak.
+- No camera for indoor photos, portraits, models, maps, and aerial photos (the altitude makes a ground point meaningless).
+- `places`: only gazetteer names. Use the `gazetteer` name printed for each page place, or a name from `nearby`. `via: "page"` when the page ties the image to it; `via: "landmark"` only when you can see it and recognise it with the help of the page (a tower the page names nearby). When the page fact and the picture disagree, trust neither: leave the place out and say so in the report.
+- `era`: a decade only when the image shows clues (cars, clothes, colour film, a year on the page that fits the picture). Leave it out otherwise. A year on the page that does not fit the picture (a modern photo with year 1902) is not an era: report it.
+- `subject`: short Swedish words of our own, at most 120 characters. `evidence`: our own words, at most 300 characters. **Never copy the caption or page text.**
+- `landmarks`: the fixed list in `packages/schema/src/image-scene.ts` (`church`, `tower`, `bridge`, `river`, `street`, `townhouse`, `people`…). Only what is visible.
+
+## Steps
+
+1. Be on `main` and up to date: `git switch main && git pull --ff-only`. For OSM centres, `.cache/place-osm-centres.json` must exist (worked out from `data/sources/place-osm.json`; optional).
+2. Run `TMPDIR=<a scratch folder> pnpm --silent --filter @tuttemuj/crawler images:describe-next <count>`. It fetches one image every few seconds and prints JSON per image: `jpgPath`, `pageTitle`, `alt`, `fact` (the page's facts for the image), `pagePlaces` and `nearby` (located places with coordinates). Don't save the output to a file: it holds page text.
+3. Look at each `jpgPath` with the Read tool, once.
+4. Write one draft per image to `.cache/images-describe/drafts.json`, an array of
+   `{ "url", "pageUrl", "subject", "kind", "era"?: { "decade", "evidence" }, "places": [{ "name", "via", "evidence" }], "camera"?: { "location": { "lat", "lng" }, "bearing", "confidence", "fromPlaces": [...], "evidence" }, "landmarks": [...] }`.
+5. Run `pnpm --silent --filter @tuttemuj/crawler images:describe-save`. It checks the drafts (in the batch, gazetteer names, camera places located), appends them to `data/derived/image-scenes.jsonl` and deletes the temporary images. Fix the drafts and run it again if it complains. If you stop early, run it anyway (with the drafts you have, or `[]`) so the images are deleted.
+6. `pnpm format`, then commit straight to `main` as `data: describe N images` and push.
+7. Report: how many got places and a camera point, and any page fact that disagrees with its picture.
