@@ -41,3 +41,14 @@ export const PlaceMerge = Schema.Struct({
   note: Schema.optionalKey(Schema.String),
 });
 export type PlaceMerge = typeof PlaceMerge.Type;
+
+/**
+ * A generic place name (data/sources/generic-place-names.json), e.g. "kyrkan" or "mejeriet".
+ * As a mention's alternate name it is ignored when the mention's own name already matches a
+ * place, so "Kovjoki mejeri" (alternate "mejeriet") does not also join the town's dairy.
+ */
+export const GenericPlaceName = Schema.Struct({
+  name: Schema.NonEmptyString,
+  note: Schema.optionalKey(Schema.String),
+});
+export type GenericPlaceName = typeof GenericPlaceName.Type;
