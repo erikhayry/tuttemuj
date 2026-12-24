@@ -11,9 +11,15 @@
     <canvas class="world"></canvas>
     <aside class="panel" hidden>
       <strong class="panel__name"></strong>
+      <p class="panel__line" hidden></p>
+      <a class="panel__photo" href="https://www.nykarlebyvyer.nu" target="_blank" rel="noopener" hidden><img class="panel__img" alt="Foto på nykarlebyvyer.nu" loading="lazy" /></a>
       <a class="panel__link" href="https://www.nykarlebyvyer.nu" target="_blank" rel="noopener">Läs på nykarlebyvyer.nu</a>
     </aside>
-    <p class="help">WASD / dra: flytta · hjul: zooma · T: luta · klicka en markör</p>
+    <button class="mode" type="button">Spela</button>
+    <p class="counter"></p>
+    <div class="joystick" aria-hidden="true"><div class="joystick__knob"></div></div>
+    <p class="help help--free">WASD / dra: flytta · hjul: zooma · T: luta · klicka en markör · P: spela</p>
+    <p class="help help--play">WASD / pilar: gå · gå över en diamant för att samla platsen · P: fri kamera</p>
     <p class="attribution">
       Kartdata ©
       <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>

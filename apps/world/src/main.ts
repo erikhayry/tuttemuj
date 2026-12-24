@@ -53,7 +53,7 @@ let play: Play | undefined;
 let playing = false;
 const modeButton = document.querySelector<HTMLButtonElement>(".mode");
 const setPlaying = async (on: boolean) => {
-  play ??= await createPlay(grid, scene, view); // built on first use, then kept
+  play ??= await createPlay(grid, scene, view, params.get("play") ?? undefined); // built on first use, then kept
   playing = on;
   if (on) play.enter();
   else play.exit();
@@ -65,7 +65,8 @@ modeButton?.addEventListener("click", () => void setPlaying(!playing));
 addEventListener("keydown", (e) => {
   if (e.key.toLowerCase() === "p") void setPlaying(!playing);
 });
-if (new URLSearchParams(location.search).has("play")) void setPlaying(true);
+const params = new URLSearchParams(location.search);
+if (params.has("play")) void setPlaying(true);
 
 const raycaster = new THREE.Raycaster();
 const step = attachControls(

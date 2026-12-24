@@ -18,6 +18,15 @@
     --radius: 0.25rem;
     --font-size-s: 0.75rem;
     --font: ui-monospace, monospace;
+    --font-size-m: 0.875rem;
+    --color-pickup: #5ae0ff;
+    --color-button-text: #1c1c24;
+    --panel-width: 18rem;
+    --photo-height: 8rem;
+    --joystick-size: 7rem;
+    --knob-size: 3rem;
+    --color-joystick: rgb(244 241 232 / 0.15);
+    --color-knob: rgb(244 241 232 / 0.6);
   }
 }
 
@@ -57,9 +66,85 @@
     padding: var(--space-m);
     background: var(--color-panel);
     border-radius: var(--radius);
+    max-width: var(--panel-width);
+    font-size: var(--font-size-m);
 
-    &[hidden] {
+    &[hidden],
+    & [hidden] {
       display: none;
+    }
+  }
+  .panel__photo img {
+    display: block;
+    width: 100%;
+    height: var(--photo-height);
+    object-fit: cover;
+    border-radius: var(--radius);
+  }
+
+  .mode {
+    position: fixed;
+    top: var(--space-m);
+    right: var(--space-m);
+    padding: var(--space-s) var(--space-m);
+    font: inherit;
+    font-weight: bold;
+    color: var(--color-button-text);
+    background: var(--color-link);
+    border: 0;
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+
+  /* Play-mode parts show only while body has .is-playing; free-camera help only without it. */
+  .counter,
+  .joystick,
+  .help--play {
+    display: none;
+  }
+  .counter {
+    position: fixed;
+    top: calc(var(--space-m) * 4);
+    right: var(--space-m);
+    padding: var(--space-s);
+    color: var(--color-pickup);
+    background: var(--color-panel);
+    border-radius: var(--radius);
+  }
+  .is-playing {
+    & .counter,
+    & .help--play {
+      display: block;
+    }
+    & .help--free {
+      display: none;
+    }
+    & .world {
+      cursor: default;
+    }
+  }
+
+  /* The touch joystick: only on coarse pointers (phones, tablets) and only in play mode. */
+  .joystick {
+    position: fixed;
+    bottom: calc(var(--space-m) * 4);
+    left: calc(var(--space-m) * 2);
+    width: var(--joystick-size);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--color-joystick);
+    touch-action: none;
+  }
+  .joystick__knob {
+    position: absolute;
+    inset: calc((var(--joystick-size) - var(--knob-size)) / 2);
+    border-radius: 50%;
+    background: var(--color-knob);
+    pointer-events: none;
+  }
+  @media (pointer: coarse) {
+    .is-playing .joystick {
+      display: block;
     }
   }
 

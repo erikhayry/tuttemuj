@@ -13,6 +13,10 @@ Research: `docs/3d-world.md`.
 Heights: OSM has no levels in the centre, so storeys come from the building type (house 1,
 default 2, apartments 3, church 6).
 
+## Play mode (#172)
+
+Press **P** or the "Spela" button (or open `/?play`, `/?play=<placeId>`). Walk a pixel character with WASD/arrows, or the touch joystick on phones; buildings and water block you. Walk over a cyan diamond to pick up that place: its card opens (our own line, the card photo loaded from nykarlebyvyer.nu, a link to the page). Collected places stay grey and are saved in localStorage. The cards come from `data/game/cards.json`, loaded only when play mode starts.
+
 ## Licence
 
 `data/osm-centre.json` and `data/grid.json` are derived from OpenStreetMap:
