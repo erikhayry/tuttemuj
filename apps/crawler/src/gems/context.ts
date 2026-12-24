@@ -6,12 +6,13 @@ import {
   type FrontierEntry,
   type GeoPoint,
   type ImageClassification,
+  type ImageReview,
+  type ImageScene,
   normalizeName,
   type PageExtraction,
   type PageGroup,
   type PersonEntity,
   type PlaceEntity,
-  type SceneCameraPoint,
 } from "@tuttemuj/schema";
 import type { SensitiveFilter } from "../game/sensitive.ts";
 
@@ -24,7 +25,8 @@ export type GemInput = {
   groups: readonly PageGroup[];
   frontier: readonly FrontierEntry[];
   imageClasses: readonly ImageClassification[];
-  scenes: readonly SceneCameraPoint[];
+  scenes: readonly ImageScene[];
+  imageReviews: readonly ImageReview[];
   /** What must never become a gem (#210). */
   sensitive: SensitiveFilter;
 };
@@ -56,6 +58,26 @@ export function buildContext(input: GemInput) {
     return [...ids].sort();
   };
 
+  /**
+   * Like `placeIdsFor`, but the mention's other names count only when its own name matches nothing.
+   * For owner spans (#203): "Haralds kvarn" with the other name "Harald" is the mill, not the farm.
+   */
+  const ownPlaceIdsFor = (page: PageExtraction, name: string): string[] => {
+    const own = index.get(page.sourceUrl)?.get(normalizeName(name));
+    return own?.size ? [...own].sort() : placeIdsFor(page, name);
+  };
+
+  // Gazetteer name or alias → located place id, for names in image scenes (#131). A name that two
+  // located places share is left out: we never guess which one.
+  const byGazetteerName = new Map<string, string | null>();
+  for (const place of located.values())
+    for (const name of new Set([place.name, ...place.aliases].map(normalizeName))) {
+      const had = byGazetteerName.get(name);
+      byGazetteerName.set(name, had === undefined || had === place.id ? place.id : null);
+    }
+  const placeIdByName = (name: string): string | undefined =>
+    byGazetteerName.get(normalizeName(name)) ?? undefined;
+
   // Translations and variants: facts are taken from the primary page only.
   const duplicates = new Set(input.groups.flatMap((g) => g.duplicates.map((d) => d.url)));
 
@@ -69,8 +91,8 @@ export function buildContext(input: GemInput) {
   }
 
   const classOf = new Map(input.imageClasses.map((c) => [c.url as string, c]));
-  const cameraOf = new Map<string, GeoPoint>();
-  for (const s of input.scenes) if (s.camera) cameraOf.set(s.url, s.camera.location);
+  const sceneOf = new Map(input.scenes.map((s) => [s.url as string, s]));
+  const reviewOf = new Map(input.imageReviews.map((r) => [r.url as string, r]));
 
   // Pages per person name (canonical name and aliases), for "≥ 2 pages agree".
   const pagesPerPerson = new Map<string, number>();
@@ -82,10 +104,13 @@ export function buildContext(input: GemInput) {
     pages: input.pages.filter((p) => !duplicates.has(p.sourceUrl)),
     located,
     placeIdsFor,
+    ownPlaceIdsFor,
+    placeIdByName,
     imagesOf,
     pagesPerImage,
     classOf,
-    cameraOf,
+    sceneOf,
+    reviewOf,
     pagesPerPerson,
     sensitive: input.sensitive,
   };

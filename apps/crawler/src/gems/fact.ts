@@ -1,7 +1,7 @@
 /**
  * Fact gems: one per located place, built from what all pages say about it.
  * Score (docs/gamification.md): name origin +3; oldest dated event at the place +2; that event has
- * an exact day before 1900 +2; owners span ≥ 100 years +2. The why-line only uses facts from the
+ * an exact day before 1900 +2; owners span ≥ 100 years on one page +2. The why-line only uses facts from the
  * gem's own `sourceUrl`, so the link always backs up what we say.
  */
 import type { EventMention, GemCandidate, GemScorePart, PageExtraction } from "@tuttemuj/schema";
@@ -11,7 +11,8 @@ type Dated = { page: PageExtraction; event: EventMention; key: string };
 type PlaceFacts = {
   origins: { page: PageExtraction; origin: string }[];
   events: Dated[];
-  ownerYears: number[];
+  /** Owner years per page: a span is only counted within one page (#203). */
+  ownerYears: Map<string, number[]>;
 };
 
 /** "Namnet är okänt" is no gem. */
@@ -36,8 +37,8 @@ const sortKey = (page: PageExtraction, e: EventMention): string => {
 
 function collect(ctx: GemContext): Map<string, PlaceFacts> {
   const facts = new Map<string, PlaceFacts>();
-  const of = (id: string) => {
-    const f = facts.get(id) ?? { origins: [], events: [], ownerYears: [] };
+  const of = (id: string): PlaceFacts => {
+    const f: PlaceFacts = facts.get(id) ?? { origins: [], events: [], ownerYears: new Map() };
     facts.set(id, f);
     return f;
   };
@@ -56,8 +57,12 @@ function collect(ctx: GemContext): Map<string, PlaceFacts> {
           of(id).events.push({ page, event, key: sortKey(page, event) });
     for (const r of page.relations ?? [])
       if (r.relation === "owned")
-        for (const id of ctx.placeIdsFor(page, r.place))
-          for (const y of [r.startYear, r.endYear]) if (y !== undefined) of(id).ownerYears.push(y);
+        for (const id of ctx.ownPlaceIdsFor(page, r.place)) {
+          const years = of(id).ownerYears;
+          const list = years.get(page.sourceUrl) ?? [];
+          years.set(page.sourceUrl, list);
+          for (const y of [r.startYear, r.endYear]) if (y !== undefined) list.push(y);
+        }
   }
   return facts;
 }
@@ -76,7 +81,15 @@ export function factCandidates(ctx: GemContext): GemCandidate[] {
     if (oldest) parts.push({ label: "äldsta daterade händelse", points: 2 });
     if (date?.day !== undefined && date.year < 1900)
       parts.push({ label: "exakt dag före 1900", points: 2 });
-    const span = f.ownerYears.length ? Math.max(...f.ownerYears) - Math.min(...f.ownerYears) : 0;
+    // The longest span one page gives. Across pages the years can belong to different places that
+    // share a name (harald's aliases cover farms in Forsby, Soklot and Jeppo), and the span is not
+    // backed by any one link. Was 382 years for harald (1549 on one page, 1931 on another).
+    const span = Math.max(
+      0,
+      ...[...f.ownerYears.values()].map((ys) =>
+        ys.length ? Math.max(...ys) - Math.min(...ys) : 0,
+      ),
+    );
     if (span >= 100) parts.push({ label: `ägare under ${span} år`, points: 2 });
 
     const source = origin?.page ?? oldest?.page;

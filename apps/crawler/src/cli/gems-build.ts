@@ -6,12 +6,14 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
   FrontierEntry,
+  GemReviews,
   ImageClassification,
+  ImageReviews,
+  ImageScene,
   PageExtraction,
   PageGroup,
   PersonEntity,
   PlaceEntity,
-  SceneCameraPoint,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
@@ -20,6 +22,7 @@ import { buildContext } from "../gems/context.ts";
 import { factCandidates } from "../gems/fact.ts";
 import { photoCandidates } from "../gems/photo.ts";
 import { topReport } from "../gems/report.ts";
+import { applyReviews, staleReviews, withoutDropped } from "../gems/review.ts";
 import { selectCandidates, toGems } from "../gems/select.ts";
 import { storyCandidates } from "../gems/story.ts";
 import { readJsonl } from "../jsonl.ts";
@@ -50,13 +53,17 @@ const ctx = buildContext({
   groups: await json("entities/page-groups.json", Schema.Array(PageGroup)),
   frontier: await readJsonl(join(data, "frontier.jsonl"), FrontierEntry),
   imageClasses: await readJsonl(join(data, "images.jsonl"), ImageClassification),
-  // Camera points from #131; a missing file means none yet.
-  scenes: await readJsonl(join(data, "derived", "image-scenes.jsonl"), SceneCameraPoint),
+  // Image scenes from #131 (camera points, decades); a missing file means none yet.
+  scenes: await readJsonl(join(data, "derived", "image-scenes.jsonl"), ImageScene),
+  imageReviews: await json("sources/image-reviews.json", ImageReviews),
 });
+const reviews = await json("sources/gem-reviews.json", GemReviews);
 
 const candidates = [...storyCandidates(ctx), ...photoCandidates(ctx), ...factCandidates(ctx)];
-const chosen = selectCandidates(candidates);
-const gems = toGems(chosen);
+const chosen = selectCandidates(withoutDropped(candidates, reviews));
+const gems = applyReviews(toGems(chosen), reviews);
+const stale = staleReviews(gems, reviews);
+if (stale.length) console.warn(`${stale.length} gem reviews match no gem: ${stale.join(", ")}`);
 
 await mkdir(join(data, "game"), { recursive: true });
 await writeFile(join(data, "game", "gems.json"), `${JSON.stringify(gems, null, 2)}\n`);
@@ -66,5 +73,6 @@ if (process.argv.includes("--report"))
 const byKind = (k: string) => gems.filter((g) => g.kind === k).length;
 console.log(
   `${candidates.length} candidates -> ${gems.length} gems on ${new Set(gems.map((g) => g.placeId)).size} places ` +
-    `(story ${byKind("story")}, photo ${byKind("photo")}, fact ${byKind("fact")}).`,
+    `(story ${byKind("story")}, photo ${byKind("photo")}, fact ${byKind("fact")}; ` +
+    `${gems.filter((g) => g.reviewed).length} reviewed).`,
 );

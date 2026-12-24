@@ -1,6 +1,7 @@
 import type {
   FrontierEntry,
   ImageClassification,
+  ImageReview,
   PageExtraction,
   PageGroup,
   PlaceEntity,
@@ -158,6 +159,8 @@ export type Rows = {
 export type ImageSources = {
   frontier: readonly FrontierEntry[];
   classes: readonly ImageClassification[];
+  /** Claude's reviews of images Jev was unsure about (#117); they win over Jev's scores. */
+  reviews?: readonly ImageReview[];
 };
 
 /** `duplicate_of` per duplicate page, only where both pages have been analysed. */
@@ -359,6 +362,7 @@ export function buildRows(
   // Large images per analysed page, numbered like the `[bild n]` markers (position in the frontier's
   // list, from 1). Jev's answers are matched by image URL.
   const classOf = new Map(imageSources.classes.map((c) => [c.url as string, c]));
+  const reviewOf = new Map((imageSources.reviews ?? []).map((r) => [r.url as string, r]));
   const pageImages: PageImageRow[] = [];
   for (const entry of imageSources.frontier) {
     if (!known.has(entry.url)) continue;
@@ -375,7 +379,7 @@ export function buildRows(
           photo: answered?.photo ?? null,
           building_visible: answered?.buildingVisible ?? null,
           people_visible: answered?.peopleVisible ?? null,
-          showable: c ? isShowableImage(c) : false,
+          showable: c ? isShowableImage(c, reviewOf.get(image.url)) : false,
         }),
       );
     });

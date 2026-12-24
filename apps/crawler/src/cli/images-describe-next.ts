@@ -1,0 +1,137 @@
+/**
+ * The next images for `/images-describe` (docs/images-describe.md). Picks showable images that are
+ * not described yet, one per page, preferring images whose page facts name a located place. Each
+ * image is fetched politely (one at a time, CRAWL_DELAY_MS apart, the crawler's User-Agent) into a
+ * temporary folder and converted to a JPEG for Claude to look at. `images:describe-save` deletes it.
+ *
+ * Prints, per image, the JPEG path and the page context (title, alt text, the page's facts for the
+ * image, located places on the page and near them). The alt text is the page's words, so the output
+ * goes to stdout only; .cache/images-describe/batch.json keeps just URLs and paths.
+ *
+ * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-next [count=10]
+ */
+import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import {
+  FrontierEntry,
+  ImageClassification,
+  type ImageDescribeTask,
+  ImageScene,
+  PageExtraction,
+} from "@tuttemuj/schema";
+import { Schema } from "effect";
+import { loadConfig } from "../config.ts";
+import { readGazetteerEntries } from "../gazetteer/load.ts";
+import {
+  describeCandidates,
+  namesCameraSpot,
+  nearbyPlaces,
+} from "../images/describe-candidates.ts";
+import { prepareImage } from "../images/prepare.ts";
+import { readJsonl } from "../jsonl.ts";
+
+const count = Number(process.argv.slice(2).find((a) => /^\d+$/.test(a)) ?? 10);
+const config = loadConfig();
+const readJson = async (path: string): Promise<unknown> => JSON.parse(await readFile(path, "utf8"));
+
+const pagesDir = join(config.DATA_DIR, "pages");
+const pages: PageExtraction[] = [];
+for (const file of (await readdir(pagesDir, { recursive: true })).filter((f) =>
+  f.endsWith(".json"),
+)) {
+  pages.push(Schema.decodeUnknownSync(PageExtraction)(await readJson(join(pagesDir, file))));
+}
+const classes = new Map(
+  (await readJsonl(join(config.DATA_DIR, "images.jsonl"), ImageClassification)).map((c) => [
+    c.url,
+    c,
+  ]),
+);
+const scenes = await readJsonl(join(config.DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
+const frontier = await readJsonl(join(config.DATA_DIR, "frontier.jsonl"), FrontierEntry);
+const entries = await readGazetteerEntries(config.DATA_DIR);
+// Building footprint centroids from OSM (data/sources/place-osm.json, #121), worked out once into
+// .cache/place-osm-centres.json. Some place points are too rough to tell left from right (#131).
+const OsmCentres = Schema.Record(
+  Schema.String,
+  Schema.Struct({ lat: Schema.Number, lng: Schema.Number, osm: Schema.String }),
+);
+const osmCentres = await readJson(join(config.CACHE_DIR, "place-osm-centres.json")).then(
+  (v) => Schema.decodeUnknownSync(OsmCentres)(v),
+  () => ({}) as typeof OsmCentres.Type,
+);
+const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
+  const c = osmCentres[name];
+  return c ? { ...p, osmCentre: c } : p;
+};
+
+const candidates = describeCandidates({
+  pages,
+  frontier: frontier.filter((e) => e.status === "fetched"),
+  classes,
+  done: new Set(scenes.map((s) => s.url)),
+});
+
+const IMAGE_FILE = /\.(jpe?g|png|gif)$/i;
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+// A folder of our own under the system temp dir (TMPDIR), deleted by images:describe-save.
+const dir = await mkdtemp(join(tmpdir(), "tuttemuj-describe-"));
+const tasks: ImageDescribeTask[] = [];
+const out = [];
+
+for (const c of candidates) {
+  if (tasks.length >= count) break;
+  if (tasks.length > 0 || out.length > 0) await sleep(config.CRAWL_DELAY_MS);
+  // The larger version the thumbnail links to, when there is one: landmarks are easier to see.
+  const fetchUrl =
+    c.image.fullUrl && IMAGE_FILE.test(c.image.fullUrl) ? c.image.fullUrl : c.image.url;
+  const src = join(dir, `src-${tasks.length}`);
+  const jpgPath = join(dir, `image-${tasks.length + 1}.jpg`);
+  try {
+    const res = await fetch(fetchUrl, {
+      headers: { "User-Agent": config.USER_AGENT },
+      signal: AbortSignal.timeout(config.CRAWL_TIMEOUT_MS),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    await writeFile(src, Buffer.from(await res.arrayBuffer()));
+    await prepareImage(src, jpgPath);
+  } catch (err) {
+    console.error(`skip ${c.image.url}: ${err instanceof Error ? err.message : err}`);
+    out.push(null); // counts as a request, so the next one still waits
+    continue;
+  } finally {
+    await rm(src, { force: true });
+  }
+  tasks.push({ url: c.image.url, pageUrl: c.page.sourceUrl, jpgPath });
+  const centre = c.located[0];
+  out.push({
+    url: c.image.url,
+    pageUrl: c.page.sourceUrl,
+    jpgPath,
+    pageTitle: c.page.title,
+    pageType: c.page.pageType,
+    ...(c.image.alt ? { alt: c.image.alt } : {}),
+    ...(c.fact ? { fact: c.fact } : {}),
+    pagePlaces: c.page.places.flatMap((p) =>
+      // `gazetteer` is the name `images:describe-save` accepts for this place.
+      p.geo
+        ? [
+            withOsm(
+              { name: p.name, gazetteer: p.geo.gazetteerName, lat: p.geo.lat, lng: p.geo.lng },
+              p.geo.gazetteerName,
+            ),
+          ]
+        : [],
+    ),
+    nearby: centre ? nearbyPlaces(entries, centre).map((n) => withOsm(n, n.name)) : [],
+    namesSpot: namesCameraSpot(c),
+  });
+  console.error(`${tasks.length}/${count} ${c.image.url}`);
+}
+
+const batchDir = join(config.CACHE_DIR, "images-describe");
+await mkdir(batchDir, { recursive: true });
+await writeFile(join(batchDir, "batch.json"), `${JSON.stringify(tasks, null, 2)}\n`);
+console.log(JSON.stringify(out.filter(Boolean), null, 2));
+console.error(`${candidates.length} showable images not described; handed out ${tasks.length}.`);

@@ -59,12 +59,22 @@ export const Gem = Schema.Struct({
 export type Gem = typeof Gem.Type;
 
 /**
- * The part of an image scene (data/derived/image-scenes.jsonl, #131) that gems use: where the
- * photographer stood. Other fields are ignored, so this works before that schema is merged.
+ * An owner verdict on one gem (data/sources/gem-reviews.json, #203). `gems:build` applies it: `drop`
+ * removes the gem (the next-best candidate may take its slot), `keep` ships it as it is, `edit` ships
+ * it with the owner's `why`. Kept and edited gems get `reviewed: true`.
  */
-export const SceneCameraPoint = Schema.Struct({
-  url: SourceUrl,
-  pageUrl: SourceUrl,
-  camera: Schema.optionalKey(Schema.Struct({ location: GeoPoint })),
-});
-export type SceneCameraPoint = typeof SceneCameraPoint.Type;
+// `Schema.Union` of structs tagged by `verdict` is like Zod's `z.discriminatedUnion("verdict", …)`:
+// TypeScript narrows on `review.verdict`, and only `edit` may (and must) carry a new `why`.
+export const GemReview = Schema.Union([
+  Schema.Struct({ id: Schema.NonEmptyString, verdict: Schema.Literals(["keep", "drop"]) }),
+  Schema.Struct({
+    id: Schema.NonEmptyString,
+    verdict: Schema.Literal("edit"),
+    /** Our own short Swedish, never page text. */
+    why: Schema.NonEmptyString.check(Schema.isMaxLength(200)),
+  }),
+]);
+export type GemReview = typeof GemReview.Type;
+
+/** data/sources/gem-reviews.json, hand-edited by the owner. */
+export const GemReviews = Schema.Array(GemReview);
