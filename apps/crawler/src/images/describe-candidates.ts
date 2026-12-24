@@ -32,13 +32,14 @@ const located = (page: PageExtraction, names: readonly string[]): LocatedPlace[]
  * Does the caption say where the photo was taken from? Only the image's own alt text counts, not the
  * page title: titles like "Brev från hembygden" are story names, not camera spots (#208). Only
  * phrases that name a spot: "från X mot Y", "utsikt från", "vy från", "taget/tagen från",
- * "sett/sedd från".
+ * "sett/sedd från", or a compass direction ("mot nordost"), which gives the bearing.
  */
 const W = "(?![a-zåäö])"; // a word end, so "från" does not match "frånvaro"
 const SPOT = new RegExp(
   [
     `(^|[^a-zåäö])från${W}(?! +(år +)?\\d).{2,60}?[^a-zåäö]mot${W}`,
     `(^|[^a-zåäö])(utsikt|vy|vyn|taget|tagen|tagna|sett|sedd|sedda) +från${W}`,
+    `(^|[^a-zåäö])mot +(norr|söder|öster|väster|nordost|nordväst|sydost|sydväst)${W}`,
   ].join("|"),
   "i",
 );
