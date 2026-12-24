@@ -104,3 +104,34 @@ All 30 have places because the queue starts with images the page already ties to
 - The same old photo often appears on several pages, often once in black and white and once AI-colourised (the bridge series, the 1887 group, the folk high school building site). The files differ, so the SHA-1 does not catch them; only looking does.
 - Older rows have no `fingerprint`, so byte-identical copies of them are not caught yet.
 - Captions copied between pages still do not fit the picture now and then (a 1910s caption on a modern colour photo, a 1940–41 class caption on a 1950s scout group).
+
+## Batch 5 (#215, skill version 4)
+
+15 batches of 20. New queue order in `describe-candidates.ts`: captions that name a camera spot first, then images whose page facts tie them to one located place (building views before portraits: Jev `buildingVisible` > 0.7 and `peopleSubject` < 0.5), then several located places, then old photos, then the rest. Older first inside each step (page year, or a year in the caption). The older single-place images were already done, so this batch ran from 1950 to 2006.
+
+| Measure                           | Count                                             |
+| --------------------------------- | ------------------------------------------------- |
+| Images described                  | 300 (285 photo, 13 postcard, 1 document, 1 other) |
+| With at least one gazetteer place | 294                                               |
+| With a camera point               | 22 (0 high, 5 medium, 17 low)                     |
+| Era before 1950                   | 0                                                 |
+| Colourised                        | 10                                                |
+| Copies linked (`sameAs`)          | 1 by eye                                          |
+| Gems                              | 19 (6 %)                                          |
+
+### Spot checks (judged by hand)
+
+| Image                         | Result                                                                                                                              |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `bilder/kv84/byggetlp.jpg`    | Good, medium. The water tower stands left behind the power station (both OSM centres): camera west-northwest of it by the river.    |
+| `bilder/hus/stadskv84.jpg`    | Good, medium. The bridge shows just left behind the town mill: camera south of the mill in the river bed, facing north.             |
+| `bilder/hus/kyrkog03_ss1.jpg` | Plausible, low. The bell tower closes the view down Kyrkogatan; the street point is a midpoint, so the distance is a guess.         |
+| `bilder/vyer/alven_061.jpg`   | Plausible, low. Church north-northeast and bridge north-northwest of Heikelska gården, as in the picture; the church looks farther. |
+| `bilder/hus/mejeriet04.jpg`   | Rule held. The page ties it to the old dairy, but a Bangatan street sign is on the house, so no place was set.                      |
+
+### What we learned
+
+- Pages tie 98 % of these images to a located place, but only 7 % get a camera point: one located place is one landmark, and one landmark gives no direction.
+- Tall landmarks give the direction: the water tower, the bell tower and the church made every medium camera. A queue that looks for them (Jev: tower visible) would yield more.
+- Captions still clash with page facts now and then (a 1951 fact on a 1990s colour photo, 1973 vs 1959, 1984 vs 2007).
+- Some high views (over Källbacken, along Mathesiusgatan) look taken from the water tower, but the caption does not say so; no camera was set.

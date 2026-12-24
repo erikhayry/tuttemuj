@@ -1,7 +1,7 @@
 /**
  * The next images for `/images-describe` (docs/images-describe.md). Picks showable images that are
- * not described yet, one per page: captions that name the camera spot first, then images whose page
- * facts name a located place. Each
+ * not described yet, one per page: captions that name the camera spot first, then images tied to one
+ * located place that show a building or street, older first (#215). Each
  * image is fetched politely (one at a time, CRAWL_DELAY_MS apart, the crawler's User-Agent) into a
  * temporary folder and converted to a JPEG for Claude to look at. `images:describe-save` deletes it.
  *
