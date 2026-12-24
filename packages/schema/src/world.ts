@@ -52,7 +52,10 @@ export const WorldMarker = Schema.Struct({
   name: Schema.String,
   x: Schema.Number,
   y: Schema.Number,
+  /** The place's main page (PlaceEntity.mainPage), which the marker links to. */
   sourceUrl: SourceUrl,
+  /** How many pages mention the place. The viewer shows the most-mentioned first when zoomed out. */
+  pages: Schema.Int.check(Schema.isGreaterThan(0)),
 });
 export type WorldMarker = typeof WorldMarker.Type;
 
