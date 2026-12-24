@@ -9,6 +9,7 @@ export * from "./enrichment.ts";
 export * from "./entities.ts";
 export * from "./env.ts";
 export * from "./eval.ts";
+export * from "./event-conflict.ts";
 export * from "./extraction-model.ts";
 export * from "./gazetteer.ts";
 export * from "./image-class.ts";
