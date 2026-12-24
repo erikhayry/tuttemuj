@@ -6,9 +6,16 @@ Research: `docs/3d-world.md`.
 - `pnpm world` starts the viewer (Vite, http://localhost:5180).
 - `pnpm --filter @tuttemuj/world fetch-osm` fetches OSM once (one Overpass request; run rarely).
 - `pnpm --filter @tuttemuj/world build-grid` rasterises it to a 4 m grid with place markers.
+- `pnpm --filter @tuttemuj/world build-tiles` draws our own 16×16 tile set from code
+  (palette `src/tiles/palette.ts`, 29 colours) into `public/tiles/atlas.png`. Add a path and
+  scale (`… build-tiles /tmp/atlas.png 8`) for an enlarged preview.
 
 Heights: OSM has no levels in the centre, so storeys come from the building type (house 1,
 default 2, apartments 3, church 6).
+
+## Play mode (#172)
+
+Press **P** or the "Spela" button (or open `/?play`, `/?play=<placeId>`). Walk a pixel character with WASD/arrows, or the touch joystick on phones; buildings and water block you. Walk over a cyan diamond to pick up that place: its card opens (our own line, the card photo loaded from nykarlebyvyer.nu, a link to the page). Collected places stay grey and are saved in localStorage. The cards come from `data/game/cards.json`, loaded only when play mode starts.
 
 ## Licence
 

@@ -12,7 +12,7 @@ v1 (see `docs/v1-plan.md`) has no AI: the user allows location and picks from 10
 - Never commit or republish page text. Raw HTML stays in `.cache/`, which is gitignored.
 - Every fact and every answer must be traceable to a `sourceUrl`, and the user must be shown that link.
 - The site owner has agreed that the app may show the site's images. Load them from nykarlebyvyer.nu and link each to its page; never rehost them.
-- Images may be fetched only to classify them with TypeSafe Jev (`images:classify`, see `docs/images.md`): politely, like the crawl, into a temporary folder, deleted right after. Only Jev's answers are stored, never the image.
+- Images may be fetched only to classify them with TypeSafe Jev (`images:classify`, see `docs/images.md`) or to describe them with the `/images-describe` skill (`images:describe-next`, see `docs/images-describe.md`): politely, like the crawl, into a temporary folder, deleted right after. Only the answers (Jev's scores, our own short descriptions and derived facts) are stored, never the image.
 
 ## Crawling
 

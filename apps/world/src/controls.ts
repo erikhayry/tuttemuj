@@ -1,10 +1,14 @@
 import type { View } from "./camera.ts";
 
-/** WASD/arrows and drag pan, wheel zooms, T toggles the tilt. Returns a per-frame step. */
+/**
+ * WASD/arrows and drag pan, wheel zooms, T toggles the tilt. Returns a per-frame step.
+ * While `isFree()` is false (play mode) dragging and clicks are ignored; the caller skips `step`.
+ */
 export const attachControls = (
   canvas: HTMLCanvasElement,
   view: View,
   onClick: (e: PointerEvent) => void,
+  isFree: () => boolean = () => true,
 ) => {
   const keys = new Set<string>();
   addEventListener("keydown", (e) => {
@@ -15,6 +19,7 @@ export const attachControls = (
 
   let drag: { x: number; y: number; moved: number } | undefined;
   canvas.addEventListener("pointerdown", (e) => {
+    if (!isFree()) return;
     drag = { x: e.clientX, y: e.clientY, moved: 0 };
     canvas.setPointerCapture(e.pointerId);
   });

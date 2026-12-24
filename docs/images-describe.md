@@ -1,0 +1,46 @@
+# Image scenes (`/images-describe`)
+
+Claude looks at the site's images and saves, per image, what it shows, which gazetteer places are in it and, when located landmarks allow, where the photographer stood and which way they faced. Rows go to `data/derived/image-scenes.jsonl` (`ImageScene` in `packages/schema/src/image-scene.ts`). They feed "Visa gamla bilder härifrån", the game (#97) and the 3D world (`landmarks`).
+
+## How it runs
+
+- `images:describe-next [n]` picks showable images (`isShowableImage`) not described yet, one per page, those whose page facts name a located place first. It fetches each like `images:classify` does: one at a time, `CRAWL_DELAY_MS` apart, the crawler's User-Agent, into a temporary folder (`TMPDIR`), converted to a JPEG with `sips`. It prints the JPEG path and the page context to stdout; `.cache/images-describe/batch.json` keeps only URLs and paths.
+- Claude reads each JPEG once and writes `.cache/images-describe/drafts.json` (skill: `.claude/skills/images-describe/SKILL.md`).
+- `images:describe-save` checks the drafts (in the batch, gazetteer names, camera places located), appends them and deletes the temporary folder. The image is never stored.
+- Runs in Claude Code on the subscription, like `/extract-pages`. About 2,000 tokens of context per image, so batches of 10.
+
+## Camera point rules
+
+A camera point is never guessed. It needs at least one located gazetteer place that is identified (by the caption or the page, or seen in the picture) and listed in `fromPlaces`. Ways: the caption names the spot ("från vattentornet"); two located things line up (a tower right behind a house); "from X towards Y". No camera for indoor photos, portraits, models, maps or aerial photos.
+
+## Pilot (2026-12-24, 30 images)
+
+Three batches of 10 from the top of the queue (images whose page facts name a located place, stable shuffled order).
+
+| Measure                           | Count                                                  |
+| --------------------------------- | ------------------------------------------------------ |
+| Images described                  | 30                                                     |
+| Kinds                             | 25 photo, 3 postcard, 1 portrait, 1 other (town model) |
+| With at least one gazetteer place | 30 (5 also with a place recognised in the picture)     |
+| With a camera point               | 7 (3 medium, 4 low, 0 high)                            |
+| With an era (decade)              | 9                                                      |
+| Most common landmarks             | townhouse 13, river 9, people 8, street 7, tower 6     |
+
+All 30 have places because the queue starts with images the page already ties to a located place; the rest of the 3,500 showable images will score lower.
+
+### Spot checks (judged by hand)
+
+| Image                                       | Result                                                                                                                                                                           |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `bilder/hus/GRONHUFH.JPG` (Grönhuset)       | Good. The water tower stands right behind Grönhuset; the line through both (63°) matches the bearing from the square to the house (71°). Camera on the square, medium.           |
+| `bilder/uppslags/UF19832.JPG`               | Good. The caption gives the water tower as the spot; the streets named lie west-southwest of it (245–256°). Medium only because the direction comes from street midpoints.       |
+| `bilder/hus/kyrkanvic.jpg` (church, bridge) | Doubtful. Bridge in front, church ahead: camera at the bridge facing east. But the second tower is to the right, where the gazetteer points put the bell tower to the left. Low. |
+| `bilder/vyer/vyer_180325_1.jpg`             | Rule held. The page fact says Bangatan and the dairy, but the picture shows a yellow building with a tower that does not fit; no camera given, only Bangatan via the page.       |
+| `bilder/hus/kallbacksg_finnac.jpg`          | Page fact wrong for the picture: year 1902, but it is a modern digital photo. No era given. Image facts' `year` sometimes belongs to the house, not the photo.                   |
+
+### What we learned
+
+- Captions that name the spot ("från", "utsikt från … mot …") give the best camera points. A later version could look for them first.
+- Street points are midpoints, so camera points from streets are rough. Building points work better.
+- Aerial photos and the town model are common and need their own handling (no ground camera).
+- Gazetteer points close together (church, bell tower) are sometimes not exact enough to check left/right order.

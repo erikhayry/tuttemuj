@@ -58,5 +58,8 @@ export const showPlace = (place: WorldMarker | undefined) => {
   panel.hidden = !place;
   if (!place) return;
   name.textContent = place.name;
+  // The card parts belong to play mode (play/card.ts); a free-camera click shows only the name.
+  for (const el of document.querySelectorAll<HTMLElement>(".panel__line, .panel__photo"))
+    el.hidden = true;
   link.href = place.sourceUrl;
 };
