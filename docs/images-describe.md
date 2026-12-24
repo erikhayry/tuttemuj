@@ -44,3 +44,127 @@ All 30 have places because the queue starts with images the page already ties to
 - Street points are midpoints, so camera points from streets are rough. Building points work better.
 - Aerial photos and the town model are common and need their own handling (no ground camera).
 - Gazetteer points close together (church, bell tower) are sometimes not exact enough to check left/right order.
+
+## Batch 3 (#208, skill version 3)
+
+15 batches of 20. Queue order: captions that name a camera spot or a compass direction first (about 105 of 15,725 alts), then photos from before 1950 (page year, or an old year in the caption), then the rest. Batches 1–7 and 11–15 were mostly old photos; batches 8–10 were compass captions, mostly 1950–2010.
+
+| Measure                           | Count                                       |
+| --------------------------------- | ------------------------------------------- |
+| Images described                  | 300                                         |
+| With at least one gazetteer place | 268                                         |
+| With a camera point               | 47 (3 high, 12 medium, 32 low); 0 panoramas |
+| Era before 1950                   | 206                                         |
+| Gems                              | 54 (18 %, more than the ~1 in 10 aimed at)  |
+
+### Spot checks (judged by hand)
+
+| Image                                            | Result                                                                                                                                      |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `bilder/diverse/VYFRKT2.JPG` (from church tower) | Good, high. The caption names the tower and the direction; the bell tower east of the church shows where the OSM centres put it.            |
+| `bilder/hus/KYRKOBOM.JPG` (toll bar, 1880s)      | Good, medium. Bell tower right of and behind the church: camera at the east end of the bridge, south of the line between their OSM centres. |
+| `bilder/birck3/285DYHRS.JPG` (square)            | Good, medium. Two buildings line up in the right order (316° left, 339° right) from a point on the square.                                  |
+| `bilder/fakta/ESPENSYN.JPG`                      | Plausible, low. Bell tower (240°) left of the church (247°); one pair of close points, so low.                                              |
+| `bilder/diverse/ALVVYJLB.JPG`                    | Rule held. The caption's point contradicts what the picture shows, so no camera.                                                            |
+
+### What we learned
+
+- OSM footprint centres (`place-osm.json` `centre`) fix the church / bell tower order: the bell tower lies east of the church. Left/right checks now work.
+- Compass captions on address pages give many cameras, but only low ones: the address points are rough and the pictures are mostly after 1950.
+- Captions are often copied between pages and do not fit the picture (about 10 cases). AI-colourised or AI-made images (sparkle watermark) are common and not marked on the page.
+- "sett norrifrån"-style captions are not yet caught by the spot pattern.
+
+## Batch 4 (#213, skill version 4)
+
+15 batches of 20, old photos first (the queue after batch 3). New in version 4: the spot test also catches "sett norrifrån" and "i riktning mot"; every new row stores the file's size and SHA-1 (`fingerprint`), so a byte-identical file on another page is linked by `images:describe-next` without a new look; a same-name file already described is pointed out (`maybeCopyOf`) and Claude sets `sameAs` when it is clearly the same picture; caption colour words give a `colourHint`.
+
+| Measure                           | Count                                                 |
+| --------------------------------- | ----------------------------------------------------- |
+| Images described                  | 300 (231 photo, 54 portrait, 12 postcard, 3 other)    |
+| With at least one gazetteer place | 102                                                   |
+| With a camera point               | 1 (low)                                               |
+| Era before 1950                   | 271                                                   |
+| Colourised                        | 25 (most found by the AI sparkle, not by the caption) |
+| Copies linked (`sameAs`)          | 7 by eye, 0 byte-identical                            |
+| Gems                              | 20 (7 %)                                              |
+
+### Spot checks (judged by hand)
+
+| Image                                                 | Result                                                                                                                                |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `vykort/NY/NY_A/NYAK026F.JPG` (church, bridge)        | Plausible, low. Bridge left, church centre, bell tower right: camera on the south bank facing north. The distance is a guess.         |
+| `bilder/sparb100/lararkolc.jpg`                       | Copy found. A colourised copy of `bilder/personer/KOLL1887.JPG` (1887 group at a table): `sameAs` and `colourised` set.               |
+| `vykort/KM/KMA/efomt010f.jpg`                         | Rule held. The new "söderifrån" pattern put it first, but it is an aerial view, and the page fact (Bangatan) does not fit. No camera. |
+| `bilder/storbron_an/18_Nykarleby_Harry_A_Nyman_2.jpg` | Rule held. Church and bell tower are visible behind the bridge, but the bridge has one point and no direction, so no camera.          |
+| `bilder/fordon/wa_backf.jpg`                          | Good. The bank's name on the facade identifies Föreningsbanken (`via: landmark`). Gem: a family car in front of it in 1924.           |
+
+### What we learned
+
+- The old-photo queue is mostly portraits and group pictures: only a third have a place and almost none a camera point. For camera points, the queue should put images whose page facts name located places first again.
+- The same old photo often appears on several pages, often once in black and white and once AI-colourised (the bridge series, the 1887 group, the folk high school building site). The files differ, so the SHA-1 does not catch them; only looking does.
+- Older rows have no `fingerprint`, so byte-identical copies of them are not caught yet.
+- Captions copied between pages still do not fit the picture now and then (a 1910s caption on a modern colour photo, a 1940–41 class caption on a 1950s scout group).
+
+## Batch 5 (#215, skill version 4)
+
+15 batches of 20. New queue order in `describe-candidates.ts`: captions that name a camera spot first, then images whose page facts tie them to one located place (building views before portraits: Jev `buildingVisible` > 0.7 and `peopleSubject` < 0.5), then several located places, then old photos, then the rest. Older first inside each step (page year, or a year in the caption). The older single-place images were already done, so this batch ran from 1950 to 2006.
+
+| Measure                           | Count                                             |
+| --------------------------------- | ------------------------------------------------- |
+| Images described                  | 300 (285 photo, 13 postcard, 1 document, 1 other) |
+| With at least one gazetteer place | 294                                               |
+| With a camera point               | 22 (0 high, 5 medium, 17 low)                     |
+| Era before 1950                   | 0                                                 |
+| Colourised                        | 10                                                |
+| Copies linked (`sameAs`)          | 1 by eye                                          |
+| Gems                              | 19 (6 %)                                          |
+
+### Spot checks (judged by hand)
+
+| Image                         | Result                                                                                                                              |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `bilder/kv84/byggetlp.jpg`    | Good, medium. The water tower stands left behind the power station (both OSM centres): camera west-northwest of it by the river.    |
+| `bilder/hus/stadskv84.jpg`    | Good, medium. The bridge shows just left behind the town mill: camera south of the mill in the river bed, facing north.             |
+| `bilder/hus/kyrkog03_ss1.jpg` | Plausible, low. The bell tower closes the view down Kyrkogatan; the street point is a midpoint, so the distance is a guess.         |
+| `bilder/vyer/alven_061.jpg`   | Plausible, low. Church north-northeast and bridge north-northwest of Heikelska gården, as in the picture; the church looks farther. |
+| `bilder/hus/mejeriet04.jpg`   | Rule held. The page ties it to the old dairy, but a Bangatan street sign is on the house, so no place was set.                      |
+
+### What we learned
+
+- Pages tie 98 % of these images to a located place, but only 7 % get a camera point: one located place is one landmark, and one landmark gives no direction.
+- Tall landmarks give the direction: the water tower, the bell tower and the church made every medium camera. A queue that looks for them (Jev: tower visible) would yield more.
+- Captions still clash with page facts now and then (a 1951 fact on a 1990s colour photo, 1973 vs 1959, 1984 vs 2007).
+- Some high views (over Källbacken, along Mathesiusgatan) look taken from the water tower, but the caption does not say so; no camera was set.
+
+## Batch 6 (#217, skill version 4)
+
+10 batches of 20. New first step in the queue (`hasTwoLandmarkFix` in `describe-candidates.ts`): images whose page facts name two or more distinct located places, at least one a tall landmark (church, bell tower, water tower, Normen, Storbron, the power station), building views first. That queue held 151 pages and ran out after about 180 images; the last batch fell back to single-place 2006 photos (1 camera in 20), so the batch stopped at 200, not 300.
+
+| Measure                           | Count                                  |
+| --------------------------------- | -------------------------------------- |
+| Images described                  | 200 (149 photo, 50 postcard, 1 other)  |
+| With at least one gazetteer place | 196                                    |
+| With a camera point               | 96 (0 high, 62 medium, 34 low)         |
+| Era before 1950                   | 4                                      |
+| Colourised                        | 2 (AI, no colour hint in the caption)  |
+| Copies linked (`sameAs`)          | 1 byte copy, 2 by eye, 2 colour copies |
+| Gems                              | 15 (7.5 %)                             |
+
+Also: the two leads from #215 got low cameras on the water tower (`upp/mathesius_69.jpg` facing south down Mathesiusgatan, `bertlins/vattento_norr.jpg` facing north-northeast to Källbacken), both taken from high up with no other tall structure nearby; and `forsa/68stathuc.jpg`, `forsa/83stoppbc.jpg` now point to their black-and-white originals with `sameAs`.
+
+### Spot checks (judged by hand)
+
+| Image                           | Result                                                                                                                                 |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `bilder/vyer/alven73.jpg`       | Good, medium. Church and water tower about 40° apart, as from the town mill: camera at the mill facing north-east.                     |
+| `bilder/sjoskogs/KVALL.JPG`     | Good, medium. Bell tower 7° left of the church tower, as from the power station dam; the picture shows the same gap.                   |
+| `bilder/hus/GRASTENS.JPG`       | Good, medium. The stone cellar wall in front and the bridge behind line up: camera at the cellar facing south-west.                    |
+| `bilder/settpastan/..._016.jpg` | Plausible, low. Normen left and the bus station right, 40° apart, fit Sollefteågatan; the street point is a midpoint.                  |
+| `vykort/lt/lt_b/LTBX115F.JPG`   | Rule held. Old view along the wooden bridge: the bell tower stands far right of the church, more than the OSM points allow; no camera. |
+
+### What we learned
+
+- Two located landmarks work: 48 % got a camera point (batch 5: 7 %), most of them medium.
+- The queue is now dominated by the church-and-bridge postcard series (about 60 cards from four standard spots: south-west below the bridge, north-west across the water, the rapids upstream, the bridge itself).
+- Views along the bridge towards the church always show the bell tower 15–25° right of the church tower, while the OSM points put them almost in line from there. Either the old bridge met the shore further south or one point is off; those views got no camera.
+- Pages with many images (the Willman trucks, the 2019 bridge works, Sett på sta'n 1982) keep returning one image per run and give few cameras.

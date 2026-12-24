@@ -1,6 +1,7 @@
 /**
  * The next images for `/images-describe` (docs/images-describe.md). Picks showable images that are
- * not described yet, one per page, preferring images whose page facts name a located place. Each
+ * not described yet, one per page: captions that name the camera spot first, then images tied to two
+ * located places with a tall landmark (#217), then one located place, building views first. Each
  * image is fetched politely (one at a time, CRAWL_DELAY_MS apart, the crawler's User-Agent) into a
  * temporary folder and converted to a JPEG for Claude to look at. `images:describe-save` deletes it.
  *
@@ -10,21 +11,24 @@
  *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-next [count=10]
  */
+import { createHash } from "node:crypto";
 import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { basename, join } from "node:path";
 import {
   FrontierEntry,
   ImageClassification,
   type ImageDescribeTask,
   ImageScene,
   PageExtraction,
+  PlaceOsmFile,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 import {
   describeCandidates,
+  hintsColourised,
   namesCameraSpot,
   nearbyPlaces,
 } from "../images/describe-candidates.ts";
@@ -51,15 +55,15 @@ const classes = new Map(
 const scenes = await readJsonl(join(config.DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
 const frontier = await readJsonl(join(config.DATA_DIR, "frontier.jsonl"), FrontierEntry);
 const entries = await readGazetteerEntries(config.DATA_DIR);
-// Building footprint centroids from OSM (data/sources/place-osm.json, #121), worked out once into
-// .cache/place-osm-centres.json. Some place points are too rough to tell left from right (#131).
-const OsmCentres = Schema.Record(
-  Schema.String,
-  Schema.Struct({ lat: Schema.Number, lng: Schema.Number, osm: Schema.String }),
+// Building footprint centroids from OSM (`centre` in data/sources/place-osm.json, #121, #208),
+// keyed by gazetteer name. Some place points are too rough to tell left from right (#131).
+const placeOsm = Schema.decodeUnknownSync(PlaceOsmFile)(
+  await readJson(join(config.DATA_DIR, "sources", "place-osm.json")),
 );
-const osmCentres = await readJson(join(config.CACHE_DIR, "place-osm-centres.json")).then(
-  (v) => Schema.decodeUnknownSync(OsmCentres)(v),
-  () => ({}) as typeof OsmCentres.Type,
+const osmCentres = Object.fromEntries(
+  placeOsm.linked.flatMap((l) =>
+    l.centre ? [[l.placeName, { ...l.centre, osm: `${l.osmType}/${l.osmId}` }]] : [],
+  ),
 );
 const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
   const c = osmCentres[name];
@@ -73,20 +77,29 @@ const candidates = describeCandidates({
   done: new Set(scenes.map((s) => s.url)),
 });
 
+// Copies (#213): a byte-identical file (same SHA-1) is linked to the row already described, without
+// asking Claude again. A file with the same name but no fingerprint yet (older rows) is only pointed
+// out (`maybeCopyOf`), for Claude to compare by eye.
+const bySha1 = new Map(scenes.flatMap((s) => (s.fingerprint ? [[s.fingerprint.sha1, s.url]] : [])));
+const fileName = (url: string) => basename(new URL(url).pathname).toLowerCase();
+const byName = new Map(scenes.map((s) => [fileName(s.url), s.url]));
+
 const IMAGE_FILE = /\.(jpe?g|png|gif)$/i;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 // A folder of our own under the system temp dir (TMPDIR), deleted by images:describe-save.
 const dir = await mkdtemp(join(tmpdir(), "tuttemuj-describe-"));
 const tasks: ImageDescribeTask[] = [];
 const out = [];
+let copies = 0;
 
 for (const c of candidates) {
-  if (tasks.length >= count) break;
+  if (tasks.length - copies >= count) break;
   if (tasks.length > 0 || out.length > 0) await sleep(config.CRAWL_DELAY_MS);
   // The larger version the thumbnail links to, when there is one: landmarks are easier to see.
   const fetchUrl =
     c.image.fullUrl && IMAGE_FILE.test(c.image.fullUrl) ? c.image.fullUrl : c.image.url;
   const src = join(dir, `src-${tasks.length}`);
+  let fingerprint: { bytes: number; sha1: string } | undefined;
   const jpgPath = join(dir, `image-${tasks.length + 1}.jpg`);
   try {
     const res = await fetch(fetchUrl, {
@@ -94,7 +107,9 @@ for (const c of candidates) {
       signal: AbortSignal.timeout(config.CRAWL_TIMEOUT_MS),
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    await writeFile(src, Buffer.from(await res.arrayBuffer()));
+    const bytes = Buffer.from(await res.arrayBuffer());
+    fingerprint = { bytes: bytes.length, sha1: createHash("sha1").update(bytes).digest("hex") };
+    await writeFile(src, bytes);
     await prepareImage(src, jpgPath);
   } catch (err) {
     console.error(`skip ${c.image.url}: ${err instanceof Error ? err.message : err}`);
@@ -103,7 +118,19 @@ for (const c of candidates) {
   } finally {
     await rm(src, { force: true });
   }
-  tasks.push({ url: c.image.url, pageUrl: c.page.sourceUrl, jpgPath });
+  const task = { url: c.image.url, pageUrl: c.page.sourceUrl, jpgPath, fingerprint };
+  const copyOf = fingerprint && bySha1.get(fingerprint.sha1);
+  if (copyOf) {
+    // Nothing for Claude to look at: images:describe-save copies the described row.
+    tasks.push({ ...task, copyOf });
+    copies++;
+    console.error(`copy ${c.image.url} = ${copyOf}`);
+    continue;
+  }
+  if (fingerprint) bySha1.set(fingerprint.sha1, c.image.url);
+  const colourHint = hintsColourised(c);
+  tasks.push({ ...task, ...(colourHint ? { colourHint: true as const } : {}) });
+  const maybeCopyOf = byName.get(fileName(c.image.url));
   const centre = c.located[0];
   out.push({
     url: c.image.url,
@@ -126,12 +153,16 @@ for (const c of candidates) {
     ),
     nearby: centre ? nearbyPlaces(entries, centre).map((n) => withOsm(n, n.name)) : [],
     namesSpot: namesCameraSpot(c),
+    ...(colourHint ? { colourHint } : {}),
+    ...(maybeCopyOf ? { maybeCopyOf } : {}),
   });
-  console.error(`${tasks.length}/${count} ${c.image.url}`);
+  console.error(`${tasks.length - copies}/${count} ${c.image.url}`);
 }
 
 const batchDir = join(config.CACHE_DIR, "images-describe");
 await mkdir(batchDir, { recursive: true });
 await writeFile(join(batchDir, "batch.json"), `${JSON.stringify(tasks, null, 2)}\n`);
 console.log(JSON.stringify(out.filter(Boolean), null, 2));
-console.error(`${candidates.length} showable images not described; handed out ${tasks.length}.`);
+console.error(
+  `${candidates.length} showable images not described; handed out ${tasks.length - copies}, ${copies} copies linked.`,
+);
