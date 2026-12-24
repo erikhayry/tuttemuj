@@ -46,18 +46,25 @@ Run it with `pnpm --filter @tuttemuj/voxel voxelize [--preview <dir>]`. It is of
 3. **Rasterize** at 1 voxel = 0.5 m. Every model uses the same scale. Grow the mask by the overhang for
    the roof.
 4. **Roof.** The height rises with distance from the edge. _Gable_ and _mansard_ measure across each
-   wing's narrow side, so cross and L plans get a ridge per wing with vertical gable ends. _Hip_ uses a
-   Chebyshev distance field. _Flat_ stays at 0. One rule covers any plan shape.
+   wing's narrow side, so cross and L plans get a ridge per wing with vertical gable ends. Where wings
+   meet, that is capped by the distance to the nearest eave wall (a long wall of a wing), so the ridges
+   join with a valley inside and a hip outside instead of a lump. _Hip_ uses a Chebyshev distance field
+   from every wall. _Flat_ stays at 0. One rule covers any plan shape.
 5. **Paint.** Walls, corner and eave trim, window rows mid-floor about every 3 m, a door on one long
    side, a brick chimney on the ridge, and a square tower with louvres and a stepped spire. Only voxels
-   with an empty neighbour are exported.
+   with an empty neighbour are exported. `towers` takes any number of towers (Normen has two).
+6. **Bridges** (`shape: "bridge"`). OSM draws a bridge as a line, so the spec holds a rectangle built
+   around it. The generator lays a plank deck at `bridge.deck` metres, railings on the long sides and
+   stone piers between `bridge.spans` spans. z = 0 is the water.
 
 ## Data rules
 
 - Footprints are © OpenStreetMap contributors, ODbL ([copyright](https://www.openstreetmap.org/copyright)).
   Credit OSM wherever the world is shown.
 - Specs hold only numbers, colours, our short "fact" words and `sourceUrl`s. They never hold page text.
-  Each guessed number is listed in `estimates` for the owner to check.
+  Each guessed value is listed in `guesses` as `{ field, guess: true, evidence }` for the owner to check.
+- A building that is gone gets `historic: true` and the `years` the pages give (`built`, `gone`).
+  Both are copied to `index.json`, so the world can show it as a "then" model.
 - Colours are judged from what pages state (e.g. "gul kyrka", "vitt hus och brutet tak av rött tegel").
   No image was downloaded.
 - Overpass was overloaded when the footprints were fetched. Two small bbox calls to the OSM API
@@ -71,5 +78,17 @@ Run it with `pnpm --filter @tuttemuj/voxel voxelize [--preview <dir>]`. It is of
 | `radhuset`        | 120878831 (untagged)      | 56×61×27      | gable, red (guessed) | L plan (1729 part + 1852 wing), yellow, one floor (guessed)               |
 | `kuddnas`         | 122056967 (untagged)      | 46×26×23      | mansard, red tile    | White rendered log house. The two wings the pages mention are not in OSM. |
 
-Next candidates: Juthbacka, Storbron, Gamla apoteket, Normen, the windmills. Check first that each
-still stands and has an OSM way.
+## The next six (#129)
+
+| Model                     | OSM way                       | Size (voxels) | Notes                                                                                   |
+| ------------------------- | ----------------------------- | ------------- | --------------------------------------------------------------------------------------- |
+| `kuddnas-gula-byggningen` | 122056959 (untagged)          | 40×30×23      | The yellow wing with the big hall, 25 m NE of the main house (which building: guessed)  |
+| `kuddnas-flygel`          | 122056960 (untagged)          | 30×20×19      | The second wing, 24 m SE of the main house (which building and colour: guessed)         |
+| `juthbacka`               | 121116409 (untagged)          | 46×28×20      | Yellow manor from 1821. Floors and roof guessed                                         |
+| `storbron`                | 37274034 (road, surface wood) | 140×22×10     | Bridge, 68 m. Built 1815–1817, rebuilt since. Deck height and spans guessed             |
+| `gamla-apoteket`          | 120878824 (today's building)  | 69×35×22      | `historic`: 1860–1995 (burned). White rendered, one storey. Outline is today's building |
+| `normen`                  | 120878702 (untagged)          | 78×62×41      | Light yellow stone school (1906–1908), two storeys, red tile roof, two towers           |
+
+No windmill yet: no page gives a windmill's place, and none is said to still stand (one is drawn on
+Kjellman's 1842 map). Footprints came from five small OSM API
+calls, one at a time (three `map` bboxes, two `way/full`).

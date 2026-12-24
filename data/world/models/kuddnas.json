@@ -46,10 +46,20 @@
     "window": "#3a4656",
     "door": "#6b5034"
   },
-  "estimates": [
-    "OSM way 122056967 is untagged; chosen as the building at our Kuddnäs point (2 m away)",
-    "The two wings the pages mention are not in the OSM outline",
-    "Floor height 3 m and mansard pitch guessed"
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "Untagged OSM way at our Kuddnäs point (2 m away)"
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof.pitch",
+      "guess": true
+    }
   ],
   "sources": [
     {
