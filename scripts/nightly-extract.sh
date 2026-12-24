@@ -6,8 +6,8 @@
 #   /extract-pages  EXTRACT_COUNT (default 500): new pages, changed pages, and pages a lower-tier
 #                   model did (REDO_MODEL_FAMILIES in packages/schema), redone in full. Since
 #                   version 2 the skill writes the v1 fields too, so a page is done in one pass.
-#                   Run as sessions of EXTRACT_BATCH pages (default 40) and at most
-#                   EXTRACT_MAX_PARTS tasks (default 40; a long page is one task per part), so no
+#                   Run as sessions of EXTRACT_BATCH pages (default 100) and at most
+#                   EXTRACT_MAX_PARTS tasks (default 100; a long page is one task per part), so no
 #                   session runs out of context and a night's work is capped. It stops at the
 #                   first session that fails or saves nothing.
 #   /enrich-pages   ENRICH_COUNT (default 50): adds the v1 fields to pages already extracted,
@@ -27,8 +27,8 @@ for cmd in pnpm claude perl; do
 done
 
 EXTRACT_COUNT="${EXTRACT_COUNT:-500}"
-EXTRACT_BATCH="${EXTRACT_BATCH:-40}"
-EXTRACT_MAX_PARTS="${EXTRACT_MAX_PARTS:-40}"
+EXTRACT_BATCH="${EXTRACT_BATCH:-100}"
+EXTRACT_MAX_PARTS="${EXTRACT_MAX_PARTS:-100}"
 ENRICH_COUNT="${ENRICH_COUNT:-50}"
 CLAUDE_TIME_LIMIT="${CLAUDE_TIME_LIMIT:-5400}"
 CLAUDE_MODEL="${CLAUDE_MODEL:-claude-opus-5-5}"
