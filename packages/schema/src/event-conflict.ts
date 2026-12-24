@@ -49,3 +49,43 @@ export const EventConflicts = Schema.Struct({
   conflicts: Schema.Array(EventConflict),
 });
 export type EventConflicts = typeof EventConflicts.Type;
+
+/** Which field of the date the pages disagree on (candidates only). */
+export const ConflictField = Schema.Literals(["year", "month", "day"]);
+export type ConflictField = typeof ConflictField.Type;
+
+/**
+ * A group of events that may be told differently, written by `events:conflict-candidates` to
+ * .cache/event-conflicts/candidates.json (#168). Only a lead for a person to review: never shown
+ * to users. Each page group (data/entities/page-groups.json) counts once, via its primary URL.
+ */
+export const EventConflictCandidate = Schema.Struct({
+  rank: Schema.Int,
+  /** Event type from the title words, e.g. "fire", "built". */
+  type: Schema.String,
+  /** Place or person entity ids the events share, or "town" for the town fire bucket. */
+  subjects: Schema.Array(Schema.String),
+  field: ConflictField,
+  /** Number of distinct page groups in the candidate. */
+  pages: Schema.Int,
+  versions: Schema.Array(
+    Schema.Struct({
+      /** e.g. "1858-01-12" or "1858". */
+      date: Schema.String,
+      /** Our event titles, so a reviewer sees what was matched. Extracted titles, not page text. */
+      titles: Schema.Array(Schema.String),
+      sourceUrls: Schema.Array(SourceUrl).check(Schema.isMinLength(1)),
+    }),
+  ).check(Schema.isMinLength(2)),
+});
+export type EventConflictCandidate = typeof EventConflictCandidate.Type;
+
+export const EventConflictCandidates = Schema.Struct({
+  builtAt: IsoDateTime,
+  /** Events used, groups flagged, and groups dropped by the build-stage rule. */
+  counts: Schema.Struct({ events: Schema.Int, flagged: Schema.Int, stages: Schema.Int }),
+  candidates: Schema.Array(EventConflictCandidate),
+  /** Groups the build-stage rule dropped, so a reviewer can check the rule. */
+  stageGroups: Schema.Array(EventConflictCandidate),
+});
+export type EventConflictCandidates = typeof EventConflictCandidates.Type;
