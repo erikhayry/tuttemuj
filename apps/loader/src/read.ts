@@ -3,6 +3,7 @@ import { join } from "node:path";
 import {
   FrontierEntry,
   ImageClassification,
+  ImageReviews,
   PageExtraction,
   PageGroup,
   PlaceEntity,
@@ -49,6 +50,11 @@ export async function readData(dataDir: string) {
     // Where each page's large images are, and what Jev said about them.
     frontier: await jsonl("frontier.jsonl", FrontierEntry),
     imageClasses: await jsonl("images.jsonl", ImageClassification),
+    // Claude's yes/no answers for images Jev was unsure about (#117); a missing file is none.
+    imageReviews: await readFile(join(dataDir, "sources", "image-reviews.json"), "utf8").then(
+      (t) => Schema.decodeUnknownSync(ImageReviews)(JSON.parse(t)),
+      () => [],
+    ),
     pages,
     places: await json("places.json", Schema.Array(PlaceEntity)),
     groups: await json("page-groups.json", Schema.Array(PageGroup)),

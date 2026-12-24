@@ -139,5 +139,5 @@ const all = [...rows.values()];
 console.log(
   `Classified ${counts.classified} images (${counts.decorative} decorative skipped, ${counts.failed} failed), ` +
     `${counts.tokens} input tokens. ${todo.length - counts.classified - counts.decorative - counts.failed} left. ` +
-    `In total ${all.filter(isShowableImage).length} showable, ${all.filter(needsImageReview).length} to review.`,
+    `In total ${all.filter((c) => isShowableImage(c)).length} showable, ${all.filter((c) => needsImageReview(c)).length} to review.`,
 );
