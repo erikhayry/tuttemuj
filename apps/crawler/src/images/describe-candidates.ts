@@ -68,10 +68,37 @@ export const isOldPhoto = (c: Pick<DescribeCandidate, "image" | "fact">): boolea
 /** A stable shuffle: the same images come up every run, spread over many pages and sections. */
 const hash = (s: string) => createHash("sha1").update(s).digest("hex");
 
+/** The photo's year: the page's year for the image, or else the first year in the caption. */
+const YEAR = /(^|[^0-9])(1[89][0-9]{2}|20[0-2][0-9])($|[^0-9])/;
+export const photoYear = (c: Pick<DescribeCandidate, "image" | "fact">): number | undefined => {
+  if (c.fact?.year !== undefined) return c.fact.year;
+  const m = YEAR.exec(c.image.alt ?? "");
+  return m ? Number(m[2]) : undefined;
+};
+
 /**
- * Showable images not described yet, at most one per page. Images whose caption names the camera
- * spot come first, then old photos (before 1950), then images whose page facts name a located place,
- * then the rest, each group in a stable shuffled order.
+ * Does Jev see a building or street view rather than people (#215)? `buildingVisible` > 0.7 and
+ * `peopleSubject` < 0.5: these are the images a camera point can be worked out for.
+ */
+export const isBuildingView = (c: ImageClassification | undefined): boolean =>
+  c !== undefined && c.buildingVisible > 0.7 && c.peopleSubject < 0.5;
+
+/**
+ * The queue rank, lowest first (#215): captions that name the camera spot, then images tied to one
+ * located place that show a building or street, then one located place, then several located
+ * places, then old photos, then the rest.
+ */
+const rank = (c: DescribeCandidate, cls: ImageClassification | undefined): number => {
+  if (namesCameraSpot(c)) return 0;
+  const building = isBuildingView(cls);
+  if (c.located.length === 1) return building ? 1 : 2;
+  if (c.located.length > 1) return building ? 3 : 4;
+  return isOldPhoto(c) ? 5 : 6;
+};
+
+/**
+ * Showable images not described yet, at most one per page, in `rank` order. Within a rank older
+ * photos come first (no year last), then a stable shuffled order.
  */
 export function describeCandidates(opts: {
   pages: readonly PageExtraction[];
@@ -80,6 +107,12 @@ export function describeCandidates(opts: {
   done: ReadonlySet<string>;
 }): DescribeCandidate[] {
   const imagesByPage = new Map(opts.frontier.map((e) => [e.url, e.images ?? []]));
+  const rankOf = (c: DescribeCandidate) => rank(c, opts.classes.get(c.image.url));
+  const yearOf = (c: DescribeCandidate) => photoYear(c) ?? 9999;
+  const order = (a: DescribeCandidate, b: DescribeCandidate) =>
+    rankOf(a) - rankOf(b) ||
+    yearOf(a) - yearOf(b) ||
+    hash(a.image.url).localeCompare(hash(b.image.url));
   const out: DescribeCandidate[] = [];
   // The same image is often on several pages: hand it out once (#131).
   const seen = new Set<string>();
@@ -94,24 +127,13 @@ export function describeCandidates(opts: {
         { image, page, ...(fact ? { fact } : {}), located: located(page, fact?.places ?? []) },
       ];
     });
-    const best =
-      options.find((o) => namesCameraSpot(o)) ??
-      options.find((o) => isOldPhoto(o) && o.located.length > 0) ??
-      options.find((o) => isOldPhoto(o)) ??
-      options.find((o) => o.located.length > 0) ??
-      options[0];
+    const best = options.sort(order)[0];
     if (best) {
       out.push(best);
       seen.add(best.image.url);
     }
   }
-  return out.sort(
-    (a, b) =>
-      Number(namesCameraSpot(b)) - Number(namesCameraSpot(a)) ||
-      Number(isOldPhoto(b)) - Number(isOldPhoto(a)) ||
-      Number(b.located.length > 0) - Number(a.located.length > 0) ||
-      hash(a.image.url).localeCompare(hash(b.image.url)),
-  );
+  return out.sort(order);
 }
 
 /** Rough metres between two points: fine at Nykarleby's latitude for a few kilometres. */
