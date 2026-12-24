@@ -4,17 +4,19 @@ import { heightScale, metresPerStorey } from "../palette.ts";
 import { type TileName, tileIndex } from "./atlas.ts";
 import { styleFor } from "./building-style.ts";
 import { tileLookup } from "./texture.ts";
+import { wingBoxes } from "./wings.ts";
 
 /**
  * Gives the building InstancedMesh pixel roofs and walls. Each instance gets its roof
- * and wall tile and its building's bounding box as per-instance attributes (like a
+ * (summer and winter), wall tile and its wing's box as per-instance attributes (like a
  * prop per instance), read back from the instance's position so it works for any
- * order or subset of cells.
+ * order or subset of cells. Each wing of an L or T gets its own ridge direction.
  */
 export const tileBuildings = (mesh: THREE.InstancedMesh, grid: Grid, atlas: THREE.Texture) => {
   const { width, cellSize, buildingCells, storeyCells } = grid;
-  const boxes = buildingBoxes(grid);
+  const boxes = wingBoxes(grid);
   const roof = new Float32Array(mesh.count);
+  const snowRoof = new Float32Array(mesh.count);
   const wall = new Float32Array(mesh.count);
   const gable = new Float32Array(mesh.count);
   const box = new Float32Array(mesh.count * 4);
@@ -25,15 +27,17 @@ export const tileBuildings = (mesh: THREE.InstancedMesh, grid: Grid, atlas: THRE
     p.setFromMatrixPosition(m);
     const i = Math.floor(-p.z / cellSize) * width + Math.floor(p.x / cellSize);
     const b = buildingCells[i] ?? 0;
-    const bb = boxes.get(b) ?? [0, 0, 1, 1];
+    const bb = boxes.get(i) ?? [0, 0, 1, 1];
     const s = styleFor(b, storeyCells[i] ?? 1, bb[2] - bb[0] >= bb[3] - bb[1]);
     roof[n] = tileIndex(s.roof);
+    snowRoof[n] = tileIndex(winterRoof(s.roof));
     wall[n] = tileIndex(s.wall);
     gable[n] = gableKind(s.roof);
     box.set(bb, n * 4);
   }
   const g = mesh.geometry;
   g.setAttribute("aRoof", new THREE.InstancedBufferAttribute(roof, 1));
+  g.setAttribute("aSnowRoof", new THREE.InstancedBufferAttribute(snowRoof, 1));
   g.setAttribute("aWall", new THREE.InstancedBufferAttribute(wall, 1));
   g.setAttribute("aGable", new THREE.InstancedBufferAttribute(gable, 1));
   g.setAttribute("aBox", new THREE.InstancedBufferAttribute(box, 4));
@@ -41,33 +45,25 @@ export const tileBuildings = (mesh: THREE.InstancedMesh, grid: Grid, atlas: THRE
   return mesh;
 };
 
+/** The same roof under snow; the ridge keeps its direction. */
+const winterRoof = (roof: TileName): TileName =>
+  roof.includes("GableNs")
+    ? "roofSnowGableNs"
+    : roof.includes("GableEw")
+      ? "roofSnowGableEw"
+      : "roofSnowFlat";
+
 const gableKind = (roof: TileName) =>
   roof.includes("GableNs") ? 1 : roof.includes("GableEw") ? 2 : 0;
 
-/** Bounding box per building id in metres: [west, south, east, north]. */
-const buildingBoxes = ({ width, height, cellSize, buildingCells }: Grid) => {
-  const boxes = new Map<number, [number, number, number, number]>();
-  for (let y = 0; y < height; y++)
-    for (let x = 0; x < width; x++) {
-      const b = buildingCells[y * width + x] ?? 0;
-      if (b === 0) continue;
-      const bb = boxes.get(b) ?? [Infinity, Infinity, -Infinity, -Infinity];
-      boxes.set(b, [
-        Math.min(bb[0], x * cellSize),
-        Math.min(bb[1], y * cellSize),
-        Math.max(bb[2], (x + 1) * cellSize),
-        Math.max(bb[3], (y + 1) * cellSize),
-      ]);
-    }
-  return boxes;
-};
-
 const material = (atlas: THREE.Texture) =>
   new THREE.ShaderMaterial({
-    uniforms: { uAtlas: { value: atlas } },
+    uniforms: { uAtlas: { value: atlas }, uWinter: { value: 0 } },
     // USE_INSTANCING makes three declare `instanceMatrix` for us in a ShaderMaterial.
     vertexShader: /* glsl */ `
       attribute float aRoof;
+      attribute float aSnowRoof;
+      uniform float uWinter;
       attribute float aWall;
       attribute float aGable;
       attribute vec4 aBox;
@@ -79,7 +75,7 @@ const material = (atlas: THREE.Texture) =>
         vec4 world = modelMatrix * instanceMatrix * vec4(position, 1.0);
         vWorld = world.xyz;
         vNormal = normalize(mat3(instanceMatrix) * normal);
-        vRoof = aRoof; vWall = aWall; vGable = aGable; vBox = aBox;
+        vRoof = uWinter > 0.5 ? aSnowRoof : aRoof; vWall = aWall; vGable = aGable; vBox = aBox;
         gl_Position = projectionMatrix * viewMatrix * world;
       }
     `,

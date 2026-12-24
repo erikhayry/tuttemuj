@@ -1,5 +1,5 @@
 /**
- * Our own 29-colour palette for a Nordic small town (original, not taken from any game).
+ * Our own 31-colour palette for a Nordic small town (original, not taken from any game).
  * Every tile pixel is one of these; the tile script checks it. Hex as 0xRRGGBB.
  */
 export const palette = {
@@ -34,8 +34,10 @@ export const palette = {
   ochre0: 0xa8782c,
   ochre1: 0xd6a640,
   ochre2: 0xeccb6e,
-  // White trim (and snow, later).
+  // White trim and snow, with two cool shadow tones for winter.
   white: 0xf1ece0,
+  snow0: 0xc5cfda,
+  snow1: 0x93a7bc,
   // Black and grey roofs (tin, felt).
   black: 0x1b1b20,
   grey0: 0x6a7078,
