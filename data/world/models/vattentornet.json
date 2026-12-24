@@ -40,17 +40,17 @@
   },
   "waterTower": {
     "height": 60,
-    "shaft": 7,
-    "tank": 14,
-    "tankHeight": 9,
-    "cap": 1.5,
+    "shaft": 6,
+    "tank": 19,
+    "tankHeight": 14,
+    "cap": 2.5,
     "windows": 2.5
   },
   "parts": [],
   "palette": {
-    "wall": "#c9c6bd",
+    "wall": "#d6d3cb",
     "roof": "#6f7378",
-    "trim": "#efece4",
+    "trim": "#eeece6",
     "window": "#3a4656",
     "door": "#5a4a3a"
   },
@@ -61,33 +61,9 @@
       "evidence": "OSM has the tower only as a point (node 438696662); a 16 m square is drawn round it"
     },
     {
-      "field": "waterTower.shaft",
-      "guess": true,
-      "evidence": "No page gives the shaft's width"
-    },
-    {
-      "field": "waterTower.tank",
-      "guess": true,
-      "evidence": "No page gives the tank's width; 14 m holds the stated 600 m³ in about 4 m of water, leaving room for the café"
-    },
-    {
       "field": "waterTower.tankHeight",
       "guess": true,
-      "evidence": "Chosen so the shaft below the tank is about 46 m, the height of the mural in the lift shaft"
-    },
-    {
-      "field": "waterTower.cap",
-      "guess": true
-    },
-    {
-      "field": "waterTower.windows",
-      "guess": true,
-      "evidence": "The café sits at the top of the tower; the band's height is guessed"
-    },
-    {
-      "field": "palette",
-      "guess": true,
-      "evidence": "No page states the colours; plain grey concrete is assumed"
+      "evidence": "The tank is a cone that narrows to the shaft over about 17 m; the generator draws a cylinder, so 14 m is a middle value"
     }
   ],
   "sources": [
@@ -110,6 +86,18 @@
     {
       "fact": "Café Panorama at the very top",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/jt/panorama84.html"
+    },
+    {
+      "fact": "Silhouette, scaled to 60 m: shaft about 6 m wide, tank about 19 m at the top, cap about 2.5 m, window band about 2.5 m",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/op/vattento.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/vattentornet_sn24.JPG",
+      "photoYear": 2024
+    },
+    {
+      "fact": "Light grey concrete with vertical ribs on the tank, a dark window band and a white rim at the top",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/op/vattento.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/vattentom.jpg",
+      "photoYear": 2021
     }
   ]
 }

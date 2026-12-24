@@ -60,12 +60,11 @@
       }
     ]
   },
-  "floors": 2,
+  "floors": 3,
   "floorHeight": 3.5,
   "roof": {
-    "kind": "hip",
-    "pitch": 0.35,
-    "overhang": 0.5
+    "kind": "flat",
+    "pitch": 0
   },
   "parts": [
     "door"
@@ -79,26 +78,18 @@
   },
   "guesses": [
     {
-      "field": "floors",
-      "guess": true
-    },
-    {
       "field": "floorHeight",
       "guess": true
     },
     {
-      "field": "roof",
-      "guess": true,
-      "evidence": "No page states the roof shape"
-    },
-    {
       "field": "palette.wall",
       "guess": true,
-      "evidence": "Yellow on the town model; today's shade not confirmed"
+      "evidence": "Yellow on the town model; a black-and-white photo from about 1990 shows a light colour"
     },
     {
       "field": "palette.roof",
-      "guess": true
+      "guess": true,
+      "evidence": "Flat roof, not seen from above"
     }
   ],
   "sources": [
@@ -117,6 +108,11 @@
     {
       "fact": "Ready to move into in 1980; town office, post and police",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/nkbypost/81april.htm"
+    },
+    {
+      "fact": "Three floors (shops behind a colonnade, then two office floors) and a flat roof",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/nkbypost/tomtjobbare90.html",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/nkbypost/ambetshuset.jpg"
     }
   ]
 }

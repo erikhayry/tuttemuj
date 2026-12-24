@@ -65,8 +65,10 @@ Run it with `pnpm --filter @tuttemuj/voxel voxelize [--preview <dir>]`. It is of
   Each guessed value is listed in `guesses` as `{ field, guess: true, evidence }` for the owner to check.
 - A building that is gone gets `historic: true` and the `years` the pages give (`built`, `gone`).
   Both are copied to `index.json`, so the world can show it as a "then" model.
-- Colours are judged from what pages state (e.g. "gul kyrka", "vitt hus och brutet tak av rött tegel").
-  No image was downloaded.
+- Colours are judged from what pages state (e.g. "gul kyrka", "vitt hus och brutet tak av rött tegel"),
+  and since #180 from the site's photos (see "Photo facts" below).
+- A value seen in a photo gets a `sources` entry with `imageUrl` (the image), `sourceUrl` (its page) and
+  `photoYear` when known. Its `guess` mark is dropped only when the photo shows it.
 - Overpass was overloaded when the footprints were fetched. Two small bbox calls to the OSM API
   (`/api/0.6/map`) were used instead.
 
@@ -139,3 +141,30 @@ with a window band under its top rim, and a low cone for a cap. OSM has the towe
 | `vattentornet` | node 438696662 | 36×34×124     | 60 m tall (page: "a bit over 60 m"), built 1963–64, café at the top. Shaft, tank, cap and colours guessed |
 
 The footprint came from one OSM API `map` bbox call.
+
+## Photo facts (#180)
+
+30 photos were looked at (fetched politely one at a time to a temp folder, deleted right after; only our
+own words are stored). Newest photos first, so colours match today's look.
+
+| Model                     | From photos (year)                                                                |
+| ------------------------- | --------------------------------------------------------------------------------- |
+| `asgard`                  | 2 floors (was 1), hip roof, mustard walls, pale green roof, tower sizes (2004)    |
+| `brostugan`               | Ochre walls, pale green-grey gable roof (2022, 2019)                              |
+| `jarnvagsstationen`       | 1 floor, red walls, dark brown tile gable roof (2016)                             |
+| `juthbacka`               | 2 floors, mansard roof, ochre walls (2022, 2006)                                  |
+| `klockstapeln`            | Ochre walls, dark grey roof (not green), belfry and spire proportions (2025)      |
+| `kraftverket`             | White walls, brown steep hip roof, 2 floors (2014, 2006)                          |
+| `kuddnas-gula-byggningen` | 1 floor, yellow walls, light grey gable roof (2018)                               |
+| `normen`                  | Pale yellow walls, hip roofs (2024)                                               |
+| `nykarleby-kyrka`         | Dark grey roof (not green); tower and roof proportions (2024)                     |
+| `radhuset`                | 1 floor (2018)                                                                    |
+| `seminariet`              | Cream walls, brown-red trim, grey hip roofs (2007)                                |
+| `tullhuset`               | Red walls, orange tile gable roof (2014)                                          |
+| `vattentornet`            | Shaft 6 m, tank 19 m, cap and window band 2.5 m, light grey concrete (2024, 2021) |
+| `ambetshuset`             | 3 floors, flat roof (about 1990, black and white)                                 |
+| `gamla-apoteket`          | Hip roof (1987, black and white)                                                  |
+
+No usable photo: `de-gamlas-hem` (1972 photo, building unclear), `kuddnas`, `kuddnas-flygel` (which
+building unclear), `majniemi` (too far away), `storbron` (bridge out of frame). Proportions are read
+from one photo each, so they are rough; perspective is not corrected.

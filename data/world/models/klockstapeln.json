@@ -29,7 +29,7 @@
     ]
   },
   "floors": 1,
-  "floorHeight": 3,
+  "floorHeight": 4.5,
   "roof": {
     "kind": "hip",
     "pitch": 1,
@@ -41,49 +41,21 @@
         "lat": 63.5228538,
         "lng": 22.5273833
       },
-      "size": 3.5,
-      "height": 9,
-      "spire": 7
+      "size": 2,
+      "height": 9.5,
+      "spire": 4.5
     }
   ],
   "parts": [],
   "palette": {
-    "wall": "#e2b852",
-    "roof": "#4f7a55",
+    "wall": "#cf8b2e",
+    "roof": "#4a4e52",
     "trim": "#f3efe4",
     "window": "#3a4656",
     "door": "#7a4a2a",
-    "spire": "#4f7a55"
+    "spire": "#3a3c3f"
   },
-  "guesses": [
-    {
-      "field": "towers[0].center",
-      "guess": true,
-      "evidence": "The middle of the footprint"
-    },
-    {
-      "field": "towers[0].height",
-      "guess": true
-    },
-    {
-      "field": "towers[0].spire",
-      "guess": true
-    },
-    {
-      "field": "towers[0].size",
-      "guess": true
-    },
-    {
-      "field": "palette.wall",
-      "guess": true,
-      "evidence": "Same yellow as the church; no page states its colour"
-    },
-    {
-      "field": "palette.roof",
-      "guess": true,
-      "evidence": "Green for the copper roof; the shade is guessed"
-    }
-  ],
+  "guesses": [],
   "sources": [
     {
       "fact": "Footprint: OSM way 1555946302, © OpenStreetMap contributors (ODbL)",
@@ -100,6 +72,18 @@
     {
       "fact": "Sheet-metal roof in place of shingles 1889",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kyrkan1880_1980.html"
+    },
+    {
+      "fact": "Ochre walls with white corner boards; dark grey bell-shaped metal roof (not green in 2025)",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/torn/klocksta.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/kyrkan/klocksatpeln1_2506.jpg",
+      "photoYear": 2025
+    },
+    {
+      "fact": "Proportions to the base side: walls 1.2×, belfry 0.46× wide, belfry top 2.6×, lantern and spire 1.3×",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/torn/klocksta.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/kyrkan/klocksatpeln1_2506.jpg",
+      "photoYear": 2025
     }
   ]
 }

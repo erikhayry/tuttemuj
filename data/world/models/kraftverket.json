@@ -48,15 +48,15 @@
   "floorHeight": 4,
   "roof": {
     "kind": "hip",
-    "pitch": 0.5,
+    "pitch": 1.2,
     "overhang": 0.5
   },
   "parts": [
     "door"
   ],
   "palette": {
-    "wall": "#d8d2c4",
-    "roof": "#4d5257",
+    "wall": "#ebe9e2",
+    "roof": "#7a634c",
     "trim": "#b8b0a0",
     "window": "#3a4656",
     "door": "#4a4a48"
@@ -68,26 +68,13 @@
       "evidence": "The nearer of two industrial buildings at our point; the pages do not say which one is the power house"
     },
     {
-      "field": "floors",
-      "guess": true,
-      "evidence": "A ground floor is mentioned, so at least two"
-    },
-    {
       "field": "floorHeight",
       "guess": true
     },
     {
-      "field": "roof",
-      "guess": true
-    },
-    {
-      "field": "palette.wall",
+      "field": "roof.pitch",
       "guess": true,
-      "evidence": "No page states the colour"
-    },
-    {
-      "field": "palette.roof",
-      "guess": true
+      "evidence": "Hip roof with dormers seen; pitch read roughly as steep"
     }
   ],
   "sources": [
@@ -106,6 +93,18 @@
     {
       "fact": "Siren on the roof from 1944",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/turist59.htm"
+    },
+    {
+      "fact": "White rendered walls; steep brown sheet-metal hip roof with two dormers",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/kfspolav.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/kraftverklp14.jpg",
+      "photoYear": 2014
+    },
+    {
+      "fact": "White house with brown hip roof by the dam; two rows of windows",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/elvnyled.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/vyer/kraftvls.jpg",
+      "photoYear": 2006
     }
   ]
 }

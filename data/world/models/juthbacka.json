@@ -52,11 +52,11 @@
       }
     ]
   },
-  "floors": 1,
+  "floors": 2,
   "floorHeight": 3.5,
   "roof": {
-    "kind": "hip",
-    "pitch": 0.7,
+    "kind": "mansard",
+    "pitch": 1.5,
     "overhang": 0.5
   },
   "parts": [
@@ -64,7 +64,7 @@
     "chimney"
   ],
   "palette": {
-    "wall": "#e6c662",
+    "wall": "#d9a33f",
     "roof": "#7d3328",
     "trim": "#f3efe4",
     "window": "#3a4656",
@@ -77,26 +77,18 @@
       "evidence": "Kept way 121116409 as the 1821 main house: a plain 21×12 m block (one Gustavian manor house) 2 m from our point. The L-shaped way 121117005 (29×29 m) joined to it and way 121116422 (36×18 m) 25 m west fit the 1980s hotel better"
     },
     {
-      "field": "floors",
-      "guess": true
-    },
-    {
       "field": "floorHeight",
       "guess": true
     },
     {
-      "field": "roof",
-      "guess": true
+      "field": "roof.pitch",
+      "guess": true,
+      "evidence": "The gable end in the 2022 photo shows a broken (mansard) roof; pitch guessed"
     },
     {
       "field": "palette.roof",
       "guess": true,
       "evidence": "No page states the roof colour"
-    },
-    {
-      "field": "palette.wall",
-      "guess": true,
-      "evidence": "Yellow from the pages; the shade is guessed"
     }
   ],
   "sources": [
@@ -127,6 +119,18 @@
     {
       "fact": "Gustavian-style manor finished 1821, with park, terraces and an alley",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/juthbakav_lp.html"
+    },
+    {
+      "fact": "Two floors; ochre walls with white corner boards and a central pediment; mansard roof seen at the gable end",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/konsten/markkulav_foto24.html",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/markkula_v/juthbackaf.jpg",
+      "photoYear": 2022
+    },
+    {
+      "fact": "Two floors, yellow main house with white pilasters",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/uppslfinl/juthback.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/juthbalp.jpg",
+      "photoYear": 2006
     }
   ]
 }

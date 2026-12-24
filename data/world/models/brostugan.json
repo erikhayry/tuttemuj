@@ -40,8 +40,8 @@
     "chimney"
   ],
   "palette": {
-    "wall": "#e4c45e",
-    "roof": "#8c3a2e",
+    "wall": "#d6a43e",
+    "roof": "#b8c3ad",
     "trim": "#f3efe4",
     "window": "#3a4656",
     "door": "#5e3b24"
@@ -52,14 +52,9 @@
       "guess": true
     },
     {
-      "field": "roof",
+      "field": "roof.pitch",
       "guess": true,
-      "evidence": "No page states the roof shape"
-    },
-    {
-      "field": "palette.roof",
-      "guess": true,
-      "evidence": "No page states the roof colour"
+      "evidence": "The photos show a gable roof; its pitch is guessed"
     }
   ],
   "sources": [
@@ -78,6 +73,18 @@
     {
       "fact": "Yellow and white café building",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/minhemby62.html"
+    },
+    {
+      "fact": "Ochre-yellow walls, white trim, pale green-grey sheet-metal gable roof",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/brostulp.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/vyer/juthasv_ef22d.JPG",
+      "photoYear": 2022
+    },
+    {
+      "fact": "Same yellow walls and pale roof",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/storbr19.html",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/storbron/sb20190407_5.jpg",
+      "photoYear": 2019
     }
   ]
 }

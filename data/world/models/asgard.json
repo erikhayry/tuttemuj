@@ -28,11 +28,11 @@
       }
     ]
   },
-  "floors": 1,
-  "floorHeight": 4,
+  "floors": 2,
+  "floorHeight": 3.5,
   "roof": {
-    "kind": "gable",
-    "pitch": 0.8,
+    "kind": "hip",
+    "pitch": 0.3,
     "overhang": 0.5
   },
   "towers": [
@@ -41,53 +41,32 @@
         "lat": 63.5217137,
         "lng": 22.5322682
       },
-      "size": 3,
-      "height": 11.5,
-      "spire": 3
+      "size": 2.5,
+      "height": 10.5,
+      "spire": 3.5
     }
   ],
   "parts": [
     "door"
   ],
   "palette": {
-    "wall": "#e4c45e",
-    "roof": "#5d6266",
+    "wall": "#b59c45",
+    "roof": "#9fb38a",
     "trim": "#f3efe4",
     "window": "#3a4656",
     "door": "#5e3b24",
-    "spire": "#5d6266"
+    "spire": "#9fb38a"
   },
   "guesses": [
     {
       "field": "floorHeight",
-      "guess": true
-    },
-    {
-      "field": "roof",
-      "guess": true
-    },
-    {
-      "field": "towers[0].center",
       "guess": true,
-      "evidence": "The middle of the footprint; pages say only that the tower is on the roof"
+      "evidence": "Wall height about 7 m from the 2004 photo, split over two floors"
     },
     {
-      "field": "towers[0].height",
-      "guess": true
-    },
-    {
-      "field": "towers[0].spire",
+      "field": "roof.pitch",
       "guess": true,
-      "evidence": "A low spire for the 'folded umbrella' top"
-    },
-    {
-      "field": "palette.wall",
-      "guess": true,
-      "evidence": "Yellow on the town model"
-    },
-    {
-      "field": "palette.roof",
-      "guess": true
+      "evidence": "The photo shows a hip roof rising about 1.8 m; pitch read roughly"
     }
   ],
   "sources": [
@@ -110,6 +89,24 @@
     {
       "fact": "Timbered for the brigade's festivities",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/op/minnfilm.htm"
+    },
+    {
+      "fact": "Two floors of windows; hip roof; mustard-yellow walls; pale green sheet-metal roof",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/asgard.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/missions.jpg",
+      "photoYear": 2004
+    },
+    {
+      "fact": "Lantern with arched openings in the middle of the ridge, top about 1.4× the wall height; spire about half the wall height",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/asgard.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/missions.jpg",
+      "photoYear": 2004
+    },
+    {
+      "fact": "Night photo: two floors, tower and spire confirmed; colours not readable",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/fakta/asgard.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/missions13.jpg",
+      "photoYear": 2013
     }
   ]
 }

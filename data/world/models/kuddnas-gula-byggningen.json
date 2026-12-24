@@ -40,8 +40,8 @@
     "chimney"
   ],
   "palette": {
-    "wall": "#e3c35f",
-    "roof": "#8c3a2e",
+    "wall": "#e3b440",
+    "roof": "#c8ccc8",
     "trim": "#f3efe4",
     "window": "#3a4656",
     "door": "#6b5034"
@@ -53,26 +53,13 @@
       "evidence": "Untagged OSM way 25 m NE of the main house; the largest building next to it, and the pages say it holds a big hall"
     },
     {
-      "field": "floors",
-      "guess": true
-    },
-    {
       "field": "floorHeight",
       "guess": true
     },
     {
-      "field": "roof",
-      "guess": true
-    },
-    {
-      "field": "palette.roof",
+      "field": "roof.pitch",
       "guess": true,
-      "evidence": "No page states the roof colour"
-    },
-    {
-      "field": "palette.wall",
-      "guess": true,
-      "evidence": "Yellow from the name; the shade is guessed"
+      "evidence": "The photo shows a gable roof; its pitch is guessed"
     }
   ],
   "sources": [
@@ -99,6 +86,18 @@
     {
       "fact": "Café Emeli was in the gula byggningen",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/cafeer.htm"
+    },
+    {
+      "fact": "One floor with a gable window; yellow walls, white trim; light grey sheet-metal gable roof",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/nyapre/kuddnas1898.html",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/kuddnas18.jpg",
+      "photoYear": 2018
+    },
+    {
+      "fact": "Yellow house beside the white main house (caption)",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kuddnbok.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/kuddnasb.jpg",
+      "photoYear": 2006
     }
   ]
 }

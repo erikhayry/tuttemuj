@@ -132,9 +132,9 @@
     "chimney"
   ],
   "palette": {
-    "wall": "#efede6",
-    "roof": "#5d6266",
-    "trim": "#c9c2b0",
+    "wall": "#ebe3c6",
+    "roof": "#8d9194",
+    "trim": "#6b3026",
     "window": "#3a4656",
     "door": "#5e3b24"
   },
@@ -149,14 +149,9 @@
       "guess": true
     },
     {
-      "field": "roof",
+      "field": "roof.pitch",
       "guess": true,
-      "evidence": "No page states the roof shape"
-    },
-    {
-      "field": "palette.roof",
-      "guess": true,
-      "evidence": "No page states the roof colour"
+      "evidence": "The photo shows hip roofs; pitch guessed"
     }
   ],
   "sources": [
@@ -171,6 +166,12 @@
     {
       "fact": "Large two-storey houses west of the river",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbysemi_jh_sfv.html"
+    },
+    {
+      "fact": "Two floors; pale cream board walls with brown-red corners, frames and eaves; grey sheet-metal hip roofs",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/semiplak.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/minnesst/miljsehb.jpg",
+      "photoYear": 2007
     }
   ]
 }

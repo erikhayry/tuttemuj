@@ -43,34 +43,21 @@
     "chimney"
   ],
   "palette": {
-    "wall": "#9c3b2e",
-    "roof": "#4d5257",
+    "wall": "#8f2e24",
+    "roof": "#5b4538",
     "trim": "#f3efe4",
     "window": "#3a4656",
     "door": "#5e3b24"
   },
   "guesses": [
     {
-      "field": "floors",
-      "guess": true
-    },
-    {
       "field": "floorHeight",
       "guess": true
     },
     {
-      "field": "roof",
-      "guess": true
-    },
-    {
-      "field": "palette.roof",
+      "field": "roof.pitch",
       "guess": true,
-      "evidence": "No page states the roof colour"
-    },
-    {
-      "field": "palette.wall",
-      "guess": true,
-      "evidence": "Red today (it was yellow); shade guessed"
+      "evidence": "The photo shows a gable roof; its pitch is guessed"
     }
   ],
   "sources": [
@@ -89,6 +76,12 @@
     {
       "fact": "Rail traffic ended 1982",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kampen.html"
+    },
+    {
+      "fact": "One floor; red walls, white trim; dark brown tile gable roof",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/jt/lastbilsc.html",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/jvgstat16_1.jpg",
+      "photoYear": 2016
     }
   ]
 }

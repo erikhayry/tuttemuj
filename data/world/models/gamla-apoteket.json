@@ -52,7 +52,7 @@
   "floors": 1,
   "floorHeight": 3.5,
   "roof": {
-    "kind": "gable",
+    "kind": "hip",
     "pitch": 0.8,
     "overhang": 0.5
   },
@@ -78,8 +78,9 @@
       "guess": true
     },
     {
-      "field": "roof",
-      "guess": true
+      "field": "roof.pitch",
+      "guess": true,
+      "evidence": "A black-and-white photo shows a hip roof; pitch guessed"
     },
     {
       "field": "palette.roof",
@@ -111,6 +112,12 @@
     {
       "fact": "Half-burned pharmacy torn down 1997",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/kronika_mb.html"
+    },
+    {
+      "fact": "White rendered walls, one floor with small frieze windows, hip roof, wooden porch (black-and-white)",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/jt/apotbev87.html",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/jt/apotext85.jpg",
+      "photoYear": 1987
     }
   ]
 }

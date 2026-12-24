@@ -117,6 +117,10 @@ export const ModelSource = Schema.Struct({
   sourceUrl: Schema.optionalKey(SourceUrl),
   /** For sources off nykarlebyvyer.nu: OpenStreetMap, Wikipedia… */
   url: Schema.optionalKey(Schema.String),
+  /** For a fact seen in a photo (#180): the image on nykarlebyvyer.nu; `sourceUrl` is its page. */
+  imageUrl: Schema.optionalKey(SourceUrl),
+  /** The year the photo was taken, when the page says. */
+  photoYear: Schema.optionalKey(Schema.Int),
 });
 export type ModelSource = typeof ModelSource.Type;
 

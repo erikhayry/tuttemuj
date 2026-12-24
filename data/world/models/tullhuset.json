@@ -40,8 +40,8 @@
     "chimney"
   ],
   "palette": {
-    "wall": "#9c3b2e",
-    "roof": "#c0603f",
+    "wall": "#8e2b22",
+    "roof": "#c8643a",
     "trim": "#f3efe4",
     "window": "#3a4656",
     "door": "#5e3b24"
@@ -52,14 +52,9 @@
       "guess": true
     },
     {
-      "field": "roof",
+      "field": "roof.pitch",
       "guess": true,
-      "evidence": "Shape guessed; the tile roof is from the pages"
-    },
-    {
-      "field": "palette.wall",
-      "guess": true,
-      "evidence": "Red from the pages; the shade is guessed"
+      "evidence": "The photo shows a gable roof of orange tile; pitch guessed"
     }
   ],
   "sources": [
@@ -86,6 +81,12 @@
     {
       "fact": "Museum in the old customs house since 1952",
       "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/enstran2.htm"
+    },
+    {
+      "fact": "Low red house with white corners and an orange tile gable roof (the museum's main building, left in the photo)",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/herlmuse.htm",
+      "imageUrl": "https://www.nykarlebyvyer.nu/bilder/hus/herlmus14.jpg",
+      "photoYear": 2014
     }
   ]
 }
