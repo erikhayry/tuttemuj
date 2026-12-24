@@ -1,0 +1,16 @@
+{
+  "name": "@tuttemuj/world-scripts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "heights": "tsx src/build-heights.ts",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@tuttemuj/schema": "workspace:*",
+    "effect": "~4.1.5",
+    "polygon-clipping": "0.15.7",
+    "proj4": "2.23.0"
+  }
+}
