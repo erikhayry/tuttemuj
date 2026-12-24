@@ -73,13 +73,26 @@
           "startYear": 1607,
           "endYear": 1707
         }
-      ]
+      ],
+      "built": {
+        "year": 1610,
+        "circa": true,
+        "evidence": "första sockenkyrkan byggd ca 1607–10"
+      },
+      "demolished": {
+        "year": 1707,
+        "evidence": "revs före nya kyrkan"
+      }
     },
     {
       "name": "Nykarleby kyrka",
       "kind": "building",
       "alternateNames": [],
       "description": "Den nuvarande kyrkan från 1708, i vars tak valvbräder från den gamla kyrkan återanvänts.",
+      "built": {
+        "year": 1708,
+        "evidence": "nuvarande kyrkan byggd 1708"
+      },
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -247,6 +260,14 @@
         "Prestegårdz Åker"
       ],
       "year": 1651
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:53:51.594Z"
     }
   ],
   "contentHash": "953881867c40bd7d13692ca6805a1d3a03021e70a76e78ec463a524099131260",

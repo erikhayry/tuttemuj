@@ -6,8 +6,10 @@
 #   /extract-pages  EXTRACT_COUNT (default 500): new pages, changed pages, and pages a lower-tier
 #                   model did (REDO_MODEL_FAMILIES in packages/schema), redone in full. Since
 #                   version 2 the skill writes the v1 fields too, so a page is done in one pass.
-#                   Run as sessions of EXTRACT_BATCH pages (default 100), so no session runs out of
-#                   context; it stops at the first session that fails or saves nothing.
+#                   Run as sessions of EXTRACT_BATCH pages (default 100) and at most
+#                   EXTRACT_MAX_PARTS tasks (default 100; a long page is one task per part), so no
+#                   session runs out of context and a night's work is capped. It stops at the
+#                   first session that fails or saves nothing.
 #   /enrich-pages   ENRICH_COUNT (default 50): adds the v1 fields to pages already extracted,
 #                   until that backlog is done. Then it finds nothing and costs nothing.
 # Every session uses CLAUDE_MODEL (default claude-opus-5-5) and is stopped after CLAUDE_TIME_LIMIT
@@ -26,13 +28,14 @@ done
 
 EXTRACT_COUNT="${EXTRACT_COUNT:-500}"
 EXTRACT_BATCH="${EXTRACT_BATCH:-100}"
+EXTRACT_MAX_PARTS="${EXTRACT_MAX_PARTS:-100}"
 ENRICH_COUNT="${ENRICH_COUNT:-50}"
 CLAUDE_TIME_LIMIT="${CLAUDE_TIME_LIMIT:-5400}"
 CLAUDE_MODEL="${CLAUDE_MODEL:-claude-opus-5-5}"
-for n in "$EXTRACT_COUNT" "$EXTRACT_BATCH" "$ENRICH_COUNT" "$CLAUDE_TIME_LIMIT"; do
-  [[ "$n" =~ ^[0-9]+$ ]] || { echo "EXTRACT_COUNT, EXTRACT_BATCH, ENRICH_COUNT and CLAUDE_TIME_LIMIT must be numbers." >&2; exit 1; }
+for n in "$EXTRACT_COUNT" "$EXTRACT_BATCH" "$EXTRACT_MAX_PARTS" "$ENRICH_COUNT" "$CLAUDE_TIME_LIMIT"; do
+  [[ "$n" =~ ^[0-9]+$ ]] || { echo "EXTRACT_COUNT, EXTRACT_BATCH, EXTRACT_MAX_PARTS, ENRICH_COUNT and CLAUDE_TIME_LIMIT must be numbers." >&2; exit 1; }
 done
-(( EXTRACT_BATCH > 0 )) || { echo "EXTRACT_BATCH must be above 0." >&2; exit 1; }
+(( EXTRACT_BATCH > 0 && EXTRACT_MAX_PARTS > 0 )) || { echo "EXTRACT_BATCH and EXTRACT_MAX_PARTS must be above 0." >&2; exit 1; }
 
 [[ "$(git rev-parse --abbrev-ref HEAD)" == "main" ]] || { echo "Refusing to run: not on main." >&2; exit 1; }
 if [[ -n "$(git status --porcelain -- . ':!data')" ]]; then
@@ -50,11 +53,11 @@ pnpm install --frozen-lockfile --silent
 # Never allowed: publishing, pushing or anything else that touches production.
 # Returns non-zero when the skill failed or hit the time limit; the caller carries on.
 run_skill() {
-  local skill="$1" count="$2"
-  echo "== $(date -u +%FT%TZ) /$skill $count pages ($CLAUDE_MODEL, limit ${CLAUDE_TIME_LIMIT}s)"
+  local skill="$1" count="$2" options="${3:-}"
+  echo "== $(date -u +%FT%TZ) /$skill $count pages $options ($CLAUDE_MODEL, limit ${CLAUDE_TIME_LIMIT}s)"
   # perl's alarm stops claude after the time limit (macOS has no timeout command).
   env -u ANTHROPIC_API_KEY perl -e 'alarm shift; exec @ARGV' "$CLAUDE_TIME_LIMIT" claude -p --model "$CLAUDE_MODEL" \
-    "/$skill $count. This is an unattended run: do not ask questions, and do not run data:publish (the wrapper script does that)." \
+    "/$skill $count${options:+ $options}. This is an unattended run: do not ask questions, and do not run data:publish (the wrapper script does that)." \
     --permission-mode acceptEdits \
     --allowedTools "Read" "Write" "Edit" "Bash(pnpm:*)" \
     --disallowedTools "Bash(pnpm data:publish:*)" "Bash(pnpm * sync*)" "Bash(pnpm * embed*)" "Bash(git push:*)"
@@ -76,7 +79,7 @@ if (( EXTRACT_COUNT > 0 )); then
   while (( remaining > 0 )); do
     n=$(( remaining < EXTRACT_BATCH ? remaining : EXTRACT_BATCH ))
     before="$(changed_pages)"
-    if ! run_skill extract-pages "$n"; then
+    if ! run_skill extract-pages "$n" "--max-parts $EXTRACT_MAX_PARTS"; then
       echo "/extract-pages stopped or failed (exit $?); committing what it saved." >&2
       status="extract (incomplete)"
       break

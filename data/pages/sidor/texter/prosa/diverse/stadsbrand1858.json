@@ -124,6 +124,10 @@
         "Kyrkan"
       ],
       "description": "Träkyrka från 1707 med målade änglar, räddades i branden.",
+      "built": {
+        "year": 1707,
+        "evidence": "uppförd 1707 enligt tidningen, räddades"
+      },
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -162,6 +166,10 @@
         "Bron"
       ],
       "description": "Bron byggdes 1817 och klarade sig i branden.",
+      "built": {
+        "year": 1817,
+        "evidence": "bron byggd 1817"
+      },
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -198,7 +206,11 @@
       "alternateNames": [
         "Fru S. Lybecks hus"
       ],
-      "description": "Högkvarter för både svenska och ryska befälhavare 1808; förstördes i branden."
+      "description": "Högkvarter för både svenska och ryska befälhavare 1808; förstördes i branden.",
+      "demolished": {
+        "year": 1858,
+        "evidence": "förstört i stadsbranden"
+      }
     },
     {
       "name": "Jutheska huset",
@@ -207,7 +219,11 @@
         "Juthe'ska huset",
         "Wennerholmska huset"
       ],
-      "description": "Här låg Döbeln sjuk före striden vid Juthas; förstördes i branden."
+      "description": "Här låg Döbeln sjuk före striden vid Juthas; förstördes i branden.",
+      "demolished": {
+        "year": 1858,
+        "evidence": "förstört i stadsbranden"
+      }
     },
     {
       "name": "Olsonska gården",
@@ -372,6 +388,14 @@
     }
   ],
   "images": [],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:45:11.495Z"
+    }
+  ],
   "contentHash": "a8be8810065e885cfb0a51b908ee606eef24425dcbdf0051178aa467f851f298",
   "extractionVersion": 2,
   "model": "claude-opus-5-5",
