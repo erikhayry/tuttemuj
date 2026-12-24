@@ -47,8 +47,9 @@ test("each of the 10 buttons answers with results that link to nykarlebyvyer.nu"
     expect(button).toBe(id);
     for (const result of results) {
       expect(result.button, id).toBe(id);
-      // `nearby` answers with places, not pages, so it has no source link of its own.
-      if ("sourceUrl" in result) expect(new URL(result.sourceUrl).hostname, id).toBe(SOURCE_HOST);
+      // `nearby` answers with places, not pages: it links to the place's main page instead (#176).
+      const link = "sourceUrl" in result ? result.sourceUrl : result.mainPage;
+      expect(new URL(link).hostname, id).toBe(SOURCE_HOST);
     }
   }
 });

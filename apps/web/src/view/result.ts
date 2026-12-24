@@ -100,6 +100,8 @@ export const resultView = (lang: Lang, h: H, r: ButtonResult): Html => {
       ...("sourceUrl" in r
         ? [sourceLink(lang, h, r.sourceUrl, "pageTitle" in r ? r.pageTitle : undefined)]
         : []),
+      // A place card has no single source page: it links to the place's main page (#176).
+      ...(r.button === "nearby" ? [sourceLink(lang, h, r.mainPage)] : []),
     ],
   );
 };
