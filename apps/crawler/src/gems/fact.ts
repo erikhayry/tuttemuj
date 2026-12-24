@@ -43,11 +43,15 @@ function collect(ctx: GemContext): Map<string, PlaceFacts> {
   };
   for (const page of ctx.pages) {
     for (const m of page.places)
-      if (m.nameOrigin && !UNKNOWN.test(m.nameOrigin))
+      if (
+        m.nameOrigin &&
+        !UNKNOWN.test(m.nameOrigin) &&
+        !ctx.sensitive.text(page.sourceUrl, m.nameOrigin)
+      )
         for (const id of ctx.placeIdsFor(page, m.name))
           of(id).origins.push({ page, origin: m.nameOrigin });
     for (const event of page.events)
-      if (event.date && !event.date.circa)
+      if (event.date && !event.date.circa && !ctx.sensitive.event(page.sourceUrl, event))
         for (const id of new Set(event.places.flatMap((n) => ctx.placeIdsFor(page, n))))
           of(id).events.push({ page, event, key: sortKey(page, event) });
     for (const r of page.relations ?? [])

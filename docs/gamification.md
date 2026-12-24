@@ -253,3 +253,17 @@ Builds run in `pnpm data:rebuild`, are deterministic and fail if a gem lacks a `
 3. Visit radius 50 m, gem radius 60 m: OK, larger for islands and districts?
 4. Drop the quiz and points from v1 (proposed)?
 5. Themes: 1808, fires, Topelius, seminary, sea, railway: the right six?
+
+## Sensitive events (#210)
+
+Gamification never makes a gem, badge or quiz question from a violent death, execution, suicide,
+fatal accident or war crime. The v1 buttons still show them.
+
+- Word rules: `apps/crawler/src/game/sensitive-rules.ts`.
+- Hand list: `data/sources/sensitive-events.json` (`include` / `exclude`; no `title` = whole page).
+- `gems:build`: skips story and photo gems from a page whose title or pitch is sensitive, and fact
+  gems' sensitive events and name origins.
+- `badges:build`: the same for theme pages, centuries, on-this-day and name origins.
+- Check: `pnpm --filter @tuttemuj/crawler sensitive:report --all`.
+- A new quiz or quest builder must use `loadSensitiveFilter` too.
+- Rules miss euphemisms, so the owner's gem review is still needed.

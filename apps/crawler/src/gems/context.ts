@@ -13,6 +13,7 @@ import {
   type PlaceEntity,
   type SceneCameraPoint,
 } from "@tuttemuj/schema";
+import type { SensitiveFilter } from "../game/sensitive.ts";
 
 export type LocatedPlace = PlaceEntity & { location: GeoPoint };
 
@@ -24,6 +25,8 @@ export type GemInput = {
   frontier: readonly FrontierEntry[];
   imageClasses: readonly ImageClassification[];
   scenes: readonly SceneCameraPoint[];
+  /** What must never become a gem (#210). */
+  sensitive: SensitiveFilter;
 };
 
 export type GemContext = ReturnType<typeof buildContext>;
@@ -84,5 +87,6 @@ export function buildContext(input: GemInput) {
     classOf,
     cameraOf,
     pagesPerPerson,
+    sensitive: input.sensitive,
   };
 }

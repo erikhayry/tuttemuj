@@ -18,6 +18,7 @@ import { loadConfig } from "../config.ts";
 import { BADGE_SPECS } from "../game/badge-list.ts";
 import { collectFacts } from "../game/facts.ts";
 import { type Inputs, resolveBadge } from "../game/resolve.ts";
+import { loadSensitiveFilter } from "../game/sensitive.ts";
 
 const { DATA_DIR } = loadConfig();
 const readJson = async (path: string): Promise<unknown> => JSON.parse(await readFile(path, "utf8"));
@@ -37,13 +38,18 @@ for (const file of (await readdir(pageDir, { recursive: true })).sort())
   if (file.endsWith(".json"))
     pages.push(Schema.decodeUnknownSync(PageExtraction)(await readJson(join(pageDir, file))));
 
+const sensitive = await loadSensitiveFilter(DATA_DIR);
+// Theme badges count opened pages: never one that is about something sensitive.
+const skipped = new Set<string>(pages.filter((p) => sensitive.page(p)).map((p) => p.sourceUrl));
+
 const readThemes = async (): Promise<Inputs["themes"]> => {
   const text = await readOptional(join(DATA_DIR, "game", "themes.json"));
   if (text === undefined) return undefined;
   const file = Schema.decodeUnknownSync(BadgeThemesFile)(JSON.parse(text));
   const byTheme = new Map<Theme, string[]>();
   for (const [url, themes] of Object.entries(file.pages).sort(([a], [b]) => a.localeCompare(b)))
-    for (const theme of themes) byTheme.set(theme, [...(byTheme.get(theme) ?? []), url]);
+    for (const theme of skipped.has(url) ? [] : themes)
+      byTheme.set(theme, [...(byTheme.get(theme) ?? []), url]);
   return byTheme;
 };
 
@@ -60,7 +66,7 @@ const readCameraSpots = async (): Promise<number | undefined> => {
 };
 
 const inputs: Inputs = {
-  facts: collectFacts(places, pages),
+  facts: collectFacts(places, pages, sensitive),
   themes: await readThemes(),
   cameraSpots: await readCameraSpots(),
 };

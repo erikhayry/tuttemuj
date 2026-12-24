@@ -1,5 +1,6 @@
 // What the badges can draw from: the facts in data/ that are tied to a located place.
 import { normalizeName, type PageExtraction, type PlaceEntity } from "@tuttemuj/schema";
+import type { SensitiveFilter } from "./sensitive.ts";
 
 /** A place id or other key → the pages that show it. */
 export type Evidence = Map<string, Set<string>>;
@@ -27,6 +28,7 @@ const add = <K>(map: Map<K, Set<string>>, key: K, url: string) =>
 export function collectFacts(
   allPlaces: readonly PlaceEntity[],
   extracted: readonly PageExtraction[],
+  sensitive: SensitiveFilter,
 ): Facts {
   const places = allPlaces.filter((p) => p.location).sort((a, b) => a.id.localeCompare(b.id));
   // page → any name of a place → place ids, the same matching the loader does.
@@ -63,7 +65,8 @@ export function collectFacts(
     for (const mention of page.places) {
       const ids = idsFor(mention.name);
       for (const id of ids) {
-        if (mention.nameOrigin) add(facts.nameOrigins, id, url);
+        if (mention.nameOrigin && !sensitive.text(url, mention.nameOrigin))
+          add(facts.nameOrigins, id, url);
         for (const { use } of mention.uses ?? []) {
           const key = use.trim().toLowerCase();
           const byPlace: Evidence = facts.uses.get(key) ?? new Map();
@@ -79,6 +82,7 @@ export function collectFacts(
         add(facts.images, `${url}#${image.image}`, url);
     for (const event of page.events) {
       if (!event.places.some((name) => idsFor(name).size > 0)) continue;
+      if (sensitive.event(url, event)) continue;
       const { year, month, day } = event.date ?? {};
       if (year !== undefined) add(facts.centuries, Math.floor(year / 100) * 100, url);
       if (month !== undefined && day !== undefined) add(facts.days, `${month}-${day}`, url);

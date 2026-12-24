@@ -11,6 +11,7 @@ const FIRST_PHOTO_YEAR = 1840;
 export function photoCandidates(ctx: GemContext): GemCandidate[] {
   const out: GemCandidate[] = [];
   for (const page of ctx.pages) {
+    if (ctx.sensitive.page(page)) continue;
     const urls = ctx.imagesOf.get(page.sourceUrl) ?? [];
     for (const fact of page.images ?? []) {
       // Before 1840 there were no photos here: the year is what the image shows (a church built

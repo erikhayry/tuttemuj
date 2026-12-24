@@ -11,6 +11,7 @@ export function storyCandidates(ctx: GemContext): GemCandidate[] {
   for (const page of ctx.pages) {
     const pitch = page.comicCandidate;
     if (!pitch || (page.pageType !== "story" && page.pageType !== "article")) continue;
+    if (ctx.sensitive.page(page)) continue;
 
     // The places the pitch is set in; if it names none that are located, the page's own places,
     // but only when there are at most two (a page that lists many places is not *about* them).

@@ -15,6 +15,7 @@ import {
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
+import { loadSensitiveFilter } from "../game/sensitive.ts";
 import { buildContext } from "../gems/context.ts";
 import { factCandidates } from "../gems/fact.ts";
 import { photoCandidates } from "../gems/photo.ts";
@@ -43,6 +44,7 @@ const pages = await Promise.all(
 
 const ctx = buildContext({
   pages,
+  sensitive: await loadSensitiveFilter(data),
   places: await json("entities/places.json", Schema.Array(PlaceEntity)),
   people: await json("entities/people.json", Schema.Array(PersonEntity)),
   groups: await json("entities/page-groups.json", Schema.Array(PageGroup)),
