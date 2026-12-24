@@ -1,4 +1,5 @@
 import { Effect, Schema, Struct } from "effect";
+import { BuildingYearFields, builtBeforeDemolished } from "./building-years.ts";
 import { ArrayWithDefault } from "./defaults.ts";
 import { PlaceGeo } from "./gazetteer.ts";
 import { PlaceKind } from "./place-kind.ts";
@@ -81,12 +82,16 @@ export const PlaceMention = Schema.Struct({
   uses: Schema.optionalKey(Schema.Array(PlaceUse)),
   /** Where the name comes from, in our own words (Swedish, one sentence). Only if the page explains it. */
   nameOrigin: Schema.optionalKey(Schema.NonEmptyString),
+  /** Built and demolished years of a building, only when the page states them (#123). */
+  ...BuildingYearFields,
 });
 export type PlaceMention = typeof PlaceMention.Type;
 
 /** What the analyst writes for a place: everything except the geocoded location. */
 // `mapFields(Struct.omit([...]))` is Zod's `.omit()`; `Struct.assign` below is `.extend()`.
-export const PlaceMentionDraft = PlaceMention.mapFields(Struct.omit(["geo"]));
+export const PlaceMentionDraft = PlaceMention.mapFields(Struct.omit(["geo"])).check(
+  builtBeforeDemolished,
+);
 export type PlaceMentionDraft = typeof PlaceMentionDraft.Type;
 
 export const EventMention = Schema.Struct({
@@ -161,7 +166,7 @@ export const PageEnrichment = Schema.Struct({
 export type PageEnrichment = typeof PageEnrichment.Type;
 
 /** Bump when the `/enrich-pages` instructions or draft change, so pages get enriched again. */
-export const ENRICH_VERSION = 1;
+export const ENRICH_VERSION = 2;
 
 /** A page whose story could be retold as a comic (used by a separate comics project). */
 export const ComicCandidate = Schema.Struct({
@@ -207,7 +212,14 @@ export const PageExtraction = Schema.Struct({
 export type PageExtraction = typeof PageExtraction.Type;
 
 /** Bump when the extraction instructions or schema change, so pages get re-analysed. */
-export const EXTRACTION_VERSION = 2;
+export const EXTRACTION_VERSION = 3;
+
+/**
+ * Pages extracted with this version or newer (but older than `EXTRACTION_VERSION`) are brought up
+ * to date by `/enrich-pages`, not redone in full: what changed since can be added on (v3 only added
+ * `built`/`demolished`, #123). Set it to `EXTRACTION_VERSION` when a bump needs full redos.
+ */
+export const ENRICHABLE_FROM_VERSION = 2;
 
 /**
  * What the analyst (Claude Code, run manually) writes for one page.
