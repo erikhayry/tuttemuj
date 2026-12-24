@@ -3,10 +3,9 @@
   "title": "NyCarleby Regale Bränneri",
   "summary": "Kronobränneriet vid Harald söder om Nykarleby grundades 1779 av Eric af Wetterstedt och byggdes ut till ett trettiotal hus fram till 1786. Det levererade brännvin till armén och till Göteborg och var ett av rikets sista kronobrännerier när det stängdes år 1800. Sidan rekonstruerar byggnaderna utifrån en inventering från 1788.",
   "topics": [
+    "kronobränneriet",
     "brännvin",
-    "kronobränneri",
     "1700-talet",
-    "industri",
     "byggnader"
   ],
   "people": [
@@ -16,17 +15,19 @@
         "E. af Wetterstedt"
       ],
       "roles": [
-        "kammarråd",
         "rådman",
+        "kammarråd",
         "arrendator"
-      ]
+      ],
+      "description": "Grundade kronobränneriet vid Harald 1779 och byggde upp hela anläggningen fram till 1786."
     },
     {
       "name": "Liljencrants",
       "alternateNames": [],
       "roles": [
         "statssekreterare"
-      ]
+      ],
+      "description": "Föreslog 1774 att brännvinsbränningen skulle bli kronans regale."
     },
     {
       "name": "Gustaf III",
@@ -40,7 +41,8 @@
       "alternateNames": [],
       "roles": [
         "skeppare"
-      ]
+      ],
+      "description": "Från Nykarleby; åtog sig 1793 att frakta upp till 40 000 kannor brännvin per år till Göteborg."
     },
     {
       "name": "Anders Gabriel Westberg",
@@ -50,52 +52,63 @@
       "roles": [
         "magasinsförvaltare",
         "hovsekreterare"
-      ]
+      ],
+      "description": "Magasinsförvaltare vid kronobränneriet; dog där 1795."
     },
     {
       "name": "Nils Sahlbom",
       "alternateNames": [],
       "roles": [
         "slussbyggmästare"
-      ]
+      ],
+      "description": "Bodde på Forsbacka 1783 och ledde troligen bygget av kvarn- och hjulhuset."
     },
     {
       "name": "Isac Giers",
       "alternateNames": [],
+      "deathYear": 1794,
       "roles": [
         "vaktkarl"
-      ]
+      ],
+      "description": "Vaktkarl på bränneriet."
     },
     {
       "name": "Alexander Sedenius",
       "alternateNames": [],
       "roles": [
         "inspektor"
-      ]
+      ],
+      "description": "Inspektor vid kronobränneriet 1799."
     },
     {
       "name": "Gröndahl",
       "alternateNames": [],
       "roles": [
-        "fältkommissarie",
         "inspektor",
+        "fältkommissarie",
         "arrendator"
-      ]
+      ],
+      "description": "Inspektor och arrendator av bränneriet; ägde Loilax hemman i Munsala och förlorade mycket 1808."
     },
     {
       "name": "Carl Robert Gröndahl",
       "alternateNames": [],
       "birthYear": 1796,
       "deathYear": 1811,
-      "roles": []
+      "roles": [
+        "elev"
+      ],
+      "description": "Son till bränneriets inspektor."
     },
     {
       "name": "Claes Jacob von Hohenthal",
       "alternateNames": [],
       "roles": [
+        "stabskapten",
         "inspektör",
         "major"
-      ]
+      ],
+      "description": "Inspektör för regala bränneriet i Nykarleby."
     },
     {
       "name": "Christian Ulric Westberg",
@@ -103,33 +116,39 @@
       "birthYear": 1767,
       "deathYear": 1805,
       "roles": [
-        "inspektor",
-        "länsman"
-      ]
+        "inspektor"
+      ],
+      "description": "Inspektor för bränneriet i Nykarleby."
     },
     {
       "name": "P. Enegren",
       "alternateNames": [],
       "roles": [
         "medaljör"
-      ]
-    },
-    {
-      "name": "J. F. Bergström",
-      "alternateNames": [],
-      "roles": []
+      ],
+      "description": "Bodde en tid i Nykarleby medan fadern var anställd vid Haralds kronobränneri."
     },
     {
       "name": "Ilkka Mäntylä",
       "alternateNames": [],
       "roles": [
         "historiker"
-      ]
+      ],
+      "description": "Skrev om kronobrännerierna 1995."
+    },
+    {
+      "name": "Johan Forshaell",
+      "alternateNames": [],
+      "roles": [
+        "kyrkoherde"
+      ],
+      "description": "Nämnde bränneriet i sin stadsbeskrivning 1784."
     },
     {
       "name": "Karin",
       "alternateNames": [],
-      "roles": []
+      "roles": [],
+      "description": "Hustru till sidans författare; transkriberade inventeringen."
     }
   ],
   "places": [
@@ -137,35 +156,31 @@
       "name": "NyCarleby Regale Bränneri",
       "kind": "building",
       "alternateNames": [
-        "Kronobränneriet",
-        "Haralds kronbränneri",
-        "Nykarleby kronobränneri"
+        "kronobränneriet",
+        "haralds kronobränneri",
+        "regala bränneriet",
+        "nykarleby kronobränneri"
       ],
-      "description": "Kronobränneri på västra sidan av älven vid Harald, ca 6 km söder om staden, med brännhus, kvarn, magasin, mälthus och ett tjugotal andra byggnader.",
+      "description": "Kronobränneri vid Harald på västra sidan av älven, ca 5–6 km söder om staden; grundat 1779, drift från 1781, stängt år 1800 och auktionerat 1810.",
       "uses": [
         {
-          "use": "bränneri",
+          "use": "kronobränneri",
           "startYear": 1781,
           "endYear": 1800
-        },
-        {
-          "use": "kvarn"
-        },
-        {
-          "use": "spannmålsmagasin"
-        },
-        {
-          "use": "tegelbruk",
-          "startYear": 1780
         }
-      ]
+      ],
+      "built": {
+        "year": 1779,
+        "evidence": "grundat"
+      }
     },
     {
       "name": "Harald",
       "kind": "farm",
       "alternateNames": [
-        "Haralds gård"
+        "haralds gård"
       ],
+      "description": "Hemman söder om staden där kronobränneriet låg; rester av grunden har hittats i åkern.",
       "geo": {
         "lat": 63.4766530878393,
         "lng": 22.537315932150378,
@@ -178,13 +193,14 @@
     {
       "name": "Haraldsholmen",
       "kind": "island",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Holme i älven där bränneriet enligt Tuneld (1792) låg."
     },
     {
       "name": "Nykarleby älv",
       "kind": "waterbody",
       "alternateNames": [
-        "Lappo älv"
+        "lappo älv"
       ],
       "geo": {
         "lat": 63.52143194693046,
@@ -199,7 +215,7 @@
       "name": "Juthas",
       "kind": "village",
       "alternateNames": [],
-      "description": "Vid Juthas vägskäl möttes kustvägen och inlandsvägen.",
+      "description": "Vägskälet där kustvägen och inlandsvägen möttes.",
       "geo": {
         "lat": 63.4965492,
         "lng": 22.523442,
@@ -213,7 +229,6 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
-      "description": "Gula byggningen vid Kuddnäs kommer från bränneriet.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -222,6 +237,12 @@
         "gazetteerKind": "farm",
         "source": "manual"
       }
+    },
+    {
+      "name": "Gula byggningen vid Kuddnäs",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Flyttad från kronobränneriet efter auktionen 1810."
     },
     {
       "name": "Forsbacka",
@@ -237,36 +258,289 @@
       }
     },
     {
-      "name": "Loilax hemman",
+      "name": "Loilax",
       "kind": "farm",
-      "alternateNames": []
+      "alternateNames": [],
+      "description": "Hemman i Munsala."
+    },
+    {
+      "name": "Karaktärsbyggnaden vid kronobränneriet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bränneriets tvåvånings bostadshus av grantimmer, 42 ½ × 17 ¾ alnar, med åtta rum per våning och tegelkakelugnar.",
+      "built": {
+        "year": 1781,
+        "evidence": "uppförd 1781"
+      }
+    },
+    {
+      "name": "Brännhuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Bränneriets tvåvånings brännhus av timmer, 21 × 70 alnar och 12 alnar högt.",
+      "built": {
+        "year": 1781,
+        "evidence": "uppförd 1781"
+      }
+    },
+    {
+      "name": "Qvarn- och Hjulhuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1782,
+        "evidence": "uppförd 1782"
+      }
+    },
+    {
+      "name": "Spannmålsmagasinet och lagerkällaren vid kronobränneriet",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer och gråsten.",
+      "built": {
+        "year": 1782,
+        "evidence": "uppförd 1782"
+      }
+    },
+    {
+      "name": "Gröpmagasinet vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Mälthuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Drängstugan vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1783,
+        "evidence": "uppförd 1783"
+      }
+    },
+    {
+      "name": "Sprut- och klockhuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1783,
+        "evidence": "uppförd 1783"
+      }
+    },
+    {
+      "name": "Bagarstugan vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1781,
+        "evidence": "uppförd 1781"
+      }
+    },
+    {
+      "name": "Materialboden vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, korsvirke.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Vagnshuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, korsvirke, 9 ⅔ × 11 alnar.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Stallet vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet.",
+      "built": {
+        "year": 1782,
+        "evidence": "uppförd 1782"
+      }
+    },
+    {
+      "name": "Avträdeshuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, korsvirke.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Större fähuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Foderladan vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Mindre fähuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1781,
+        "evidence": "uppförd 1781"
+      }
+    },
+    {
+      "name": "Svinhuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Byggnadsmaterialhuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, brädor.",
+      "built": {
+        "year": 1786,
+        "evidence": "uppförd 1786"
+      }
+    },
+    {
+      "name": "Kolhuset vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, korsvirke.",
+      "built": {
+        "year": 1785,
+        "evidence": "uppförd 1785"
+      }
+    },
+    {
+      "name": "Klensmedjan vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1782,
+        "evidence": "uppförd 1782"
+      }
+    },
+    {
+      "name": "Kalkboden vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1784,
+        "evidence": "uppförd 1784"
+      }
+    },
+    {
+      "name": "Iskällaren vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1783,
+        "evidence": "uppförd 1783"
+      }
+    },
+    {
+      "name": "Dranklåran vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer.",
+      "built": {
+        "year": 1781,
+        "evidence": "uppförd 1781"
+      }
+    },
+    {
+      "name": "Andra dranklåran vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Byggnad vid kronobränneriet, grantimmer, 11 ½ × 14 alnar, delvis under jord.",
+      "built": {
+        "year": 1786,
+        "evidence": "uppförd 1786"
+      }
+    },
+    {
+      "name": "Tegelugnen vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Tegelugn vid kronobränneriet, öster om älven; den första byggnaden.",
+      "built": {
+        "year": 1780,
+        "evidence": "uppförd 1780"
+      }
+    },
+    {
+      "name": "Tegelslageriet vid Nykarleby Regale Bränneri",
+      "kind": "building",
+      "alternateNames": [],
+      "built": {
+        "year": 1780,
+        "evidence": "uppförd 1780"
+      }
+    },
+    {
+      "name": "Brunnen vid Nykarleby Regale Bränneri",
+      "kind": "landmark",
+      "alternateNames": [],
+      "built": {
+        "year": 1780,
+        "evidence": "uppförd 1780"
+      }
     }
   ],
   "events": [
     {
-      "title": "Bränneriet grundas",
+      "title": "Kronobränneriet grundas",
       "date": {
         "year": 1779,
         "circa": false,
         "text": "1779"
       },
-      "description": "Eric af Wetterstedt grundade 1779 kronobränneriet vid Harald söder om Nykarleby och köpte marken av hemmansägaren.",
-      "people": [
-        "Eric af Wetterstedt"
-      ],
-      "places": [
-        "NyCarleby Regale Bränneri",
-        "Harald"
-      ]
-    },
-    {
-      "title": "Tegelbruket byggs",
-      "date": {
-        "year": 1780,
-        "circa": false,
-        "text": "1780"
-      },
-      "description": "De första byggnaderna vid kronobränneriet, tegelbruket öster om älven vid Haralds gård, uppfördes 1780.",
+      "description": "Rådman Eric af Wetterstedt föreslog och grundade kronobränneriet vid Harald; han köpte marken och fick hjälp av 24 soldater.",
       "people": [
         "Eric af Wetterstedt"
       ],
@@ -282,50 +556,22 @@
         "circa": false,
         "text": "1781"
       },
-      "description": "Brännhuset vid kronobränneriet stod klart 1781 och produktionen började samma år.",
-      "people": [],
-      "places": [
-        "NyCarleby Regale Bränneri"
-      ]
-    },
-    {
-      "title": "Bränneriet inventeras",
-      "date": {
-        "year": 1788,
-        "month": 1,
-        "day": 4,
-        "circa": false,
-        "text": "Den 4. Januarii, 1788"
-      },
-      "description": "Den 4 januari 1788 gjordes en detaljerad beskrivning av alla byggnader vid kronobränneriet i Nykarleby.",
+      "description": "Produktionen började och nådde sin topp 1783 med 44 000 kannor.",
       "people": [
-        "J. F. Bergström"
+        "Eric af Wetterstedt"
       ],
       "places": [
         "NyCarleby Regale Bränneri"
       ]
     },
     {
-      "title": "Brännvin skickas till Karlskrona",
-      "date": {
-        "year": 1790,
-        "circa": false,
-        "text": "1790"
-      },
-      "description": "År 1790 beordrades 26 000 kannor brännvin från kronobränneriet i Nykarleby till Karlskrona.",
-      "people": [],
-      "places": [
-        "NyCarleby Regale Bränneri"
-      ]
-    },
-    {
-      "title": "Glansk ska frakta brännvin till Göteborg",
+      "title": "Brännvin till Göteborg",
       "date": {
         "year": 1793,
         "circa": false,
         "text": "1793"
       },
-      "description": "Skepparen J. Glansk från Nykarleby åtog sig 1793 att varje år frakta upp till 40 000 kannor brännvin från kronobränneriet till Göteborg.",
+      "description": "Skepparen J. Glansk åtog sig att frakta upp till 40 000 kannor brännvin per år till Göteborg.",
       "people": [
         "J. Glansk"
       ],
@@ -334,55 +580,73 @@
       ]
     },
     {
-      "title": "Kronobränneriet läggs ner",
+      "title": "Bränneriet stängs",
       "date": {
         "year": 1800,
         "circa": false,
-        "text": "år 1800"
+        "text": "1800"
       },
-      "description": "Riksdagen i Norrköping beslöt år 1800 att lägga ner kronobrännerierna i Nykarleby, Visby och Gripsholm.",
+      "description": "Riksdagen i Norrköping beslöt att stänga kronobrännerierna i Nykarleby, Visby och Gripsholm.",
       "people": [],
       "places": [
         "NyCarleby Regale Bränneri"
       ]
     },
     {
-      "title": "Bränneriets hus säljs på auktion",
+      "title": "Auktion på bränneriets hus",
       "date": {
         "year": 1810,
         "month": 3,
         "circa": false,
-        "text": "I mars 1810"
+        "text": "mars 1810"
       },
-      "description": "I mars 1810 såldes kronobränneriets hus vid Harald på auktion, och några av dem flyttades.",
+      "description": "Alla bränneriets hus såldes på auktion; gula byggningen vid Kuddnäs kommer därifrån.",
       "people": [],
       "places": [
         "NyCarleby Regale Bränneri",
-        "Kuddnäs"
+        "Gula byggningen vid Kuddnäs"
+      ]
+    },
+    {
+      "title": "Inventeringen 1788",
+      "date": {
+        "year": 1788,
+        "month": 1,
+        "day": 4,
+        "circa": false,
+        "text": "4 jan. 1788"
+      },
+      "description": "En beskrivning av alla bränneriets hus upprättades.",
+      "people": [
+        "Eric af Wetterstedt"
+      ],
+      "places": [
+        "NyCarleby Regale Bränneri"
+      ]
+    },
+    {
+      "title": "Tegelbruket byggs",
+      "date": {
+        "year": 1780,
+        "circa": false,
+        "text": "1780"
+      },
+      "description": "Tegelugnen och tegelslageriet var bränneriets första byggnader.",
+      "people": [],
+      "places": [
+        "Tegelugnen vid Nykarleby Regale Bränneri",
+        "Tegelslageriet vid Nykarleby Regale Bränneri"
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Kammarrådet Eric af Wetterstedt bygger på 1780-talet ett helt brännvinssamhälle med soldaters hjälp vid en avsides fors söder om Nykarleby. Han grälar med direktionen, och brännvinet skeppas till flottan i Karlskrona och ända till Göteborg.",
-    "reason": "En ambitiös huvudperson och en ovanlig 1700-talsmiljö ger en stark historisk berättelse.",
-    "characters": [
-      "Eric af Wetterstedt",
-      "J. Glansk"
-    ],
-    "places": [
-      "NyCarleby Regale Bränneri",
-      "Harald"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "article",
   "relations": [
     {
       "person": "Eric af Wetterstedt",
       "place": "NyCarleby Regale Bränneri",
       "relation": "built",
-      "startYear": 1780,
-      "endYear": 1786
+      "startYear": 1779
     },
     {
       "person": "Eric af Wetterstedt",
@@ -398,15 +662,13 @@
       "person": "Anders Gabriel Westberg",
       "place": "NyCarleby Regale Bränneri",
       "relation": "died",
-      "startYear": 1795,
-      "endYear": 1795
+      "startYear": 1795
     },
     {
       "person": "Nils Sahlbom",
       "place": "Forsbacka",
       "relation": "lived",
-      "startYear": 1783,
-      "endYear": 1783
+      "startYear": 1783
     },
     {
       "person": "Isac Giers",
@@ -416,16 +678,17 @@
     {
       "person": "Alexander Sedenius",
       "place": "NyCarleby Regale Bränneri",
-      "relation": "worked"
+      "relation": "worked",
+      "startYear": 1799
     },
     {
       "person": "Gröndahl",
       "place": "NyCarleby Regale Bränneri",
-      "relation": "worked"
+      "relation": "ran"
     },
     {
       "person": "Gröndahl",
-      "place": "Loilax hemman",
+      "place": "Loilax",
       "relation": "owned"
     },
     {
@@ -439,21 +702,14 @@
       "relation": "worked"
     },
     {
-      "person": "P. Enegren",
-      "place": "NyCarleby Regale Bränneri",
-      "relation": "worked"
+      "person": "Eric af Wetterstedt",
+      "place": "Harald",
+      "relation": "owned"
     }
   ],
-  "images": [
-    {
-      "image": 1,
-      "places": [
-        "NyCarleby Regale Bränneri"
-      ]
-    }
-  ],
+  "images": [],
   "contentHash": "918671ebc84e25aa2c1cd61ef035b39298dc2c05fbd6f3bc7bd28ea20e5a32eb",
-  "extractionVersion": 2,
+  "extractionVersion": 4,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-12-15T04:00:41.286Z"
+  "extractedAt": "2026-12-24T13:55:06.403Z"
 }

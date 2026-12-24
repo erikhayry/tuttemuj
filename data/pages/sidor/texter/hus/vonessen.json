@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/vonessen.htm",
   "title": "von Essens gård våren 1980",
-  "summary": "Lars Pensars bild från 1980 av Meta von Essens gård vid Juthasvägen 7, som revs 1981.",
+  "summary": "Meta von Essens gård på Juthasvägen 7, mellan Badhusstigen och gamla Andrasjövägen, fotograferad våren 1980 strax innan den revs 1981.",
   "topics": [
     "rivna hus"
   ],
@@ -44,10 +44,10 @@
   "places": [
     {
       "name": "von Essens gård",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
       "address": "Juthasvägen 7",
-      "description": "Mellan Badhusstigen och gamla Andrasjövägen.",
+      "description": "På västra sidan av Juthasvägen mellan Badhusstigen och gamla Andrasjövägen.",
       "geo": {
         "lat": 63.52139949999999,
         "lng": 22.5224406,
@@ -59,7 +59,7 @@
     },
     {
       "name": "Bror Åströms gård",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": []
     },
     {
@@ -87,28 +87,30 @@
         "gazetteerKind": "street",
         "source": "nkby-2018"
       }
+    },
+    {
+      "name": "Andrasjövägen",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5219692,
+        "lng": 22.4894431,
+        "match": "name",
+        "gazetteerName": "andrasjövägen",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
-    {
-      "title": "Fotografi",
-      "date": {
-        "year": 1980,
-        "circa": false,
-        "text": "våren 1980"
-      },
-      "people": [],
-      "places": [
-        "von Essens gård"
-      ]
-    },
     {
       "title": "Gården rivs",
       "date": {
         "year": 1981,
         "circa": false,
-        "text": "Revs 1981"
+        "text": "1981"
       },
+      "description": "Meta von Essens gård på Juthasvägen 7 revs 1981.",
       "people": [],
       "places": [
         "von Essens gård"
@@ -127,6 +129,11 @@
       "person": "Sanna Liljeström",
       "place": "von Essens gård",
       "relation": "owned"
+    },
+    {
+      "person": "Bror Åström",
+      "place": "Bror Åströms gård",
+      "relation": "owned"
     }
   ],
   "images": [
@@ -134,22 +141,13 @@
       "image": 1,
       "places": [
         "von Essens gård",
-        "Bror Åströms gård",
-        "Juthasvägen"
+        "Bror Åströms gård"
       ],
       "year": 1980
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-16T03:52:23.191Z"
-    }
-  ],
   "contentHash": "9c6a5f078d0c1d3d5ec002029668da4506b9ad46d73d5989d68bc45296269b1c",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:56:10.404Z"
+  "extractedAt": "2026-12-24T12:21:24.607Z"
 }

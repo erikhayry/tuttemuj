@@ -92,6 +92,10 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Träkyrka uppförd 1708–1710.",
+      "built": {
+        "year": 1710,
+        "evidence": "uppförd 1708–1710"
+      },
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -129,7 +133,11 @@
           "use": "beckbruk",
           "startYear": 1784
         }
-      ]
+      ],
+      "built": {
+        "year": 1784,
+        "evidence": "beckbruket anlades 1784"
+      }
     },
     {
       "name": "Norra tullen",
@@ -282,6 +290,14 @@
       "places": [
         "Kuddnäs"
       ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:43:57.757Z"
     }
   ],
   "contentHash": "d56e94ccae640bbeeb2447ba905b0945da2ed2109563fb35d03e897cb8c8e100",

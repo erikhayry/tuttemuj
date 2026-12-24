@@ -137,6 +137,10 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Uppfört 1736 med torn och urverk, brann ned 1858.",
+      "built": {
+        "year": 1736,
+        "evidence": "rådhuset med torn uppsatt 1736"
+      },
       "geo": {
         "lat": 63.5220214,
         "lng": 22.5268777,
@@ -233,6 +237,10 @@
       "alternateNames": [
         "storbron"
       ],
+      "built": {
+        "year": 1817,
+        "evidence": "bron byggd 1817, räddades"
+      },
       "geo": {
         "lat": 63.522451,
         "lng": 22.524766,
@@ -259,7 +267,11 @@
       "name": "Turdinska gården",
       "kind": "building",
       "alternateNames": [],
-      "description": "Stadens förnämsta gård, förstörd i branden."
+      "description": "Stadens förnämsta gård, förstörd i branden.",
+      "demolished": {
+        "year": 1858,
+        "evidence": "förintad i branden"
+      }
     },
     {
       "name": "Dyhrs gård",
@@ -446,6 +458,14 @@
       "places": [
         "Rådhuset"
       ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:47:09.985Z"
     }
   ],
   "contentHash": "959a53df7603c17f5d55142d493cf789da6f54c4f6711ac51ffc6ce073258d03",
