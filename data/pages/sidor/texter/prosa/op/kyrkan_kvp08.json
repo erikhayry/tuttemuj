@@ -104,6 +104,10 @@
           "startYear": 1708
         }
       ],
+      "built": {
+        "year": 1708,
+        "evidence": "upptimrad sommaren 1708, tornet 1710"
+      },
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -124,12 +128,21 @@
           "startYear": 1620,
           "endYear": 1708
         }
-      ]
+      ],
+      "built": {
+        "year": 1620,
+        "circa": true,
+        "evidence": "första kyrkan byggd på 1620-talet"
+      }
     },
     {
       "name": "Kyrktornet",
       "kind": "landmark",
-      "alternateNames": []
+      "alternateNames": [],
+      "built": {
+        "year": 1710,
+        "evidence": "tornet med tuppen uppfört 1710"
+      }
     }
   ],
   "events": [
@@ -260,6 +273,14 @@
     }
   ],
   "images": [],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:49:08.438Z"
+    }
+  ],
   "contentHash": "f29ade0734ccec49bf92b53d87509fdac354b5ac2b490f4d6d7be8e76a5fabc1",
   "extractionVersion": 2,
   "model": "claude-opus-5-5",
