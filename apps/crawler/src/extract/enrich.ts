@@ -3,6 +3,7 @@ import { dirname } from "node:path";
 import {
   ENRICH_VERSION,
   EnrichmentTask,
+  LONG_PAGES_ONLY_SINCE_VERSION,
   needsEnrichment,
   PageEnrichmentDraft,
   PageExtraction,
@@ -12,10 +13,11 @@ import { Schema } from "effect";
 import type { PageCache } from "../cache.ts";
 import type { Frontier } from "../frontier.ts";
 import { parsePage } from "../parse.ts";
-import type { SaveResult } from "./extract.ts";
+import { splitText } from "./chunk.ts";
 import { readJson, writeJson } from "./json.ts";
 import type { enrichmentPaths } from "./paths.ts";
 import { referenceErrors } from "./references.ts";
+import type { SaveResult } from "./save.ts";
 
 type Paths = ReturnType<typeof enrichmentPaths>;
 
@@ -70,6 +72,10 @@ export async function prepareEnrichBatch(opts: {
     const html = await cache.read(entry.url);
     if (!html) continue; // Cache missing (e.g. other machine); skip.
     const page = parsePage(html, entry.url);
+    // A long page saved with a recent version is redone in parts by `/extract-pages` (#109), which
+    // finds far more facts than adding fields on; leave it to that.
+    const recent = existing.data.extractionVersion >= LONG_PAGES_ONLY_SINCE_VERSION;
+    if (recent && splitText(page.markedText).length > 1) continue;
     const textPath = paths.text(entry.url);
     await mkdir(dirname(textPath), { recursive: true });
     await writeFile(
