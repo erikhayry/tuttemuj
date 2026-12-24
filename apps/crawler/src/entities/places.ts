@@ -1,13 +1,18 @@
 import type {
+  BuildingClaim,
   GazetteerEntry,
   GazetteerKind,
   GeoPoint,
   PageExtraction,
   PlaceEntity,
+  PlaceExclusion,
   PlaceMerge,
   PlaceReview,
 } from "@tuttemuj/schema";
 import { normalizeName } from "../gazetteer/build.ts";
+import { exclusionCheck } from "./exclusions.ts";
+import { genericAlternateFilter } from "./generic-names.ts";
+import { claimsOf, summarizeClaims } from "./place-years.ts";
 
 const STREETLIKE = new Set<string>(["street", "address"]);
 
@@ -29,6 +34,7 @@ type Group = {
   entries: GazetteerEntry[];
   pages: Set<string>;
   seenNames: Set<string>;
+  claims: BuildingClaim[];
 };
 
 type Resolved = { entities: PlaceEntity[]; review: PlaceReview[] };
@@ -37,14 +43,20 @@ type Resolved = { entities: PlaceEntity[]; review: PlaceReview[] };
  * Merge page mentions and gazetteer entries into canonical places.
  *
  * Merges only on evidence: a gazetteer entry that lists another entry's name as an alternate,
- * or a hand-confirmed entry in `merges`. Suspicious cases are reported in `review`, not merged.
+ * or a hand-confirmed entry in `merges`. A name in `genericNames` ("mejeriet") is ignored as an
+ * alternate of a mention named after another village ("Kovjoki mejeri"). An entry in
+ * `exclusions` keeps one page from joining one place, or moves that link to another place.
+ * Suspicious cases are reported in `review`, not merged.
  * Only places mentioned on at least one page are returned.
  */
 export function resolvePlaces(
   entries: GazetteerEntry[],
   pages: Pick<PageExtraction, "sourceUrl" | "places">[],
   merges: readonly PlaceMerge[] = [],
+  genericNames: readonly string[] = [],
+  exclusions: readonly PlaceExclusion[] = [],
 ): Resolved {
+  const mentionNames = genericAlternateFilter(entries, genericNames);
   // Union-find over gazetteer entries.
   const parent = entries.map((_, i) => i);
   const find = (i: number): number => {
@@ -80,12 +92,13 @@ export function resolvePlaces(
     });
     for (const j of idx.slice(1)) union(idx[0] as number, j);
   }
+  const target = exclusionCheck(exclusions, own, find);
 
   const groups = new Map<number, Group>();
   const group = (root: number): Group => {
     let g = groups.get(root);
     if (!g) {
-      g = { entries: [], pages: new Set(), seenNames: new Set() };
+      g = { entries: [], pages: new Set(), seenNames: new Set(), claims: [] };
       groups.set(root, g);
     }
     return g;
@@ -97,29 +110,35 @@ export function resolvePlaces(
   // Mentions that match no gazetteer entry, grouped by normalised name.
   const unmatched = new Map<
     string,
-    { kind: GazetteerKind; pages: Set<string>; aliases: Set<string> }
+    { kind: GazetteerKind; pages: Set<string>; aliases: Set<string>; claims: BuildingClaim[] }
   >();
   const entryPages = new Map<GazetteerEntry, Set<string>>();
   const ambiguous: { roots: number[]; url: string; name: string }[] = [];
 
   for (const page of pages) {
     for (const place of page.places) {
-      const names = [place.name, ...place.alternateNames].map(normalizeName);
+      const names = mentionNames([place.name, ...place.alternateNames].map(normalizeName));
       const hitRoots = new Map<number, string>(); // root -> first matching name
       for (const n of names) {
         for (const i of byName.get(n) ?? []) {
           const e = entries[i] as GazetteerEntry;
           // A street name only matches a place that is itself a street.
           if (STREETLIKE.has(e.kind) && place.kind !== "street") continue;
-          if (!hitRoots.has(find(i))) hitRoots.set(find(i), n);
+          const root = target(page.sourceUrl, find(i));
+          if (root === undefined) continue;
+          if (!hitRoots.has(root)) hitRoots.set(root, n);
+          if (root !== find(i)) continue; // moved: don't count the page for this entry
           const set = entryPages.get(e) ?? new Set<string>();
           set.add(page.sourceUrl);
           entryPages.set(e, set);
         }
       }
+      const namedRoots = hitRoots.size;
       if (hitRoots.size === 0 && place.address) {
-        for (const i of byName.get(normalizeName(place.address)) ?? [])
-          hitRoots.set(find(i), place.address);
+        for (const i of byName.get(normalizeName(place.address)) ?? []) {
+          const root = target(page.sourceUrl, find(i));
+          if (root !== undefined) hitRoots.set(root, place.address);
+        }
       }
       if (hitRoots.size === 0) {
         const key = normalizeName(place.name);
@@ -127,7 +146,9 @@ export function resolvePlaces(
           kind: place.kind,
           pages: new Set<string>(),
           aliases: new Set<string>(),
+          claims: [],
         };
+        u.claims.push(...claimsOf(place, page.sourceUrl));
         u.pages.add(page.sourceUrl);
         for (const a of names) if (a !== key) u.aliases.add(a);
         unmatched.set(key, u);
@@ -140,6 +161,9 @@ export function resolvePlaces(
         g.pages.add(page.sourceUrl);
         for (const n of names) if (roots.length === 1) g.seenNames.add(n);
       }
+      // Years are about one building: only the place its own name (else its first other name) hits,
+      // and never the place at its address. `hitRoots` keeps that order.
+      if (namedRoots > 0) group(roots[0] as number).claims.push(...claimsOf(place, page.sourceUrl));
       if (roots.length > 1) ambiguous.push({ roots, url: page.sourceUrl, name: place.name });
     }
   }
@@ -172,6 +196,7 @@ export function resolvePlaces(
       ...(location ? { location } : {}),
       gazetteerNames: g.entries.map((e) => e.name).sort(bySv),
       pages: [...g.pages].sort(),
+      ...summarizeClaims(g.claims),
       root,
     });
   }
@@ -182,6 +207,7 @@ export function resolvePlaces(
       aliases: [...u.aliases].sort(bySv),
       gazetteerNames: [],
       pages: [...u.pages].sort(),
+      ...summarizeClaims(u.claims),
     });
   }
 

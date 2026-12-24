@@ -1,4 +1,5 @@
 import { Schema } from "effect";
+import { PlaceBuildingYears } from "./building-years.ts";
 import { ArrayWithDefault } from "./defaults.ts";
 import { GazetteerKind, GeoPoint } from "./gazetteer.ts";
 import { SourceUrl } from "./source.ts";
@@ -19,6 +20,8 @@ export const PlaceEntity = Schema.Struct({
   gazetteerNames: ArrayWithDefault(Schema.String),
   /** Every page that mentions the place. */
   pages: Schema.Array(SourceUrl).check(Schema.isMinLength(1)),
+  /** Built and demolished years gathered from those pages (#142). Missing: no page states one. */
+  buildingYears: Schema.optionalKey(PlaceBuildingYears),
 });
 export type PlaceEntity = typeof PlaceEntity.Type;
 
@@ -41,3 +44,33 @@ export const PlaceMerge = Schema.Struct({
   note: Schema.optionalKey(Schema.String),
 });
 export type PlaceMerge = typeof PlaceMerge.Type;
+
+/**
+ * A generic place name (data/sources/generic-place-names.json), e.g. "kyrkan" or "mejeriet".
+ * As a mention's alternate name it is ignored when the mention's own name already matches a
+ * place, so "Kovjoki mejeri" (alternate "mejeriet") does not also join the town's dairy.
+ */
+export const GenericPlaceName = Schema.Struct({
+  name: Schema.NonEmptyString,
+  note: Schema.optionalKey(Schema.String),
+});
+export type GenericPlaceName = typeof GenericPlaceName.Type;
+
+/**
+ * A per-page exclusion (data/sources/place-exclusions.json): on this page, no mention joins the
+ * place with this gazetteer name (or it joins `moveTo` instead). For one-page mistakes that a name rule can't catch, e.g. a
+ * bare "tullhuset" that means another customs house than the museum.
+ */
+export const PlaceExclusion = Schema.Struct({
+  pageUrl: SourceUrl,
+  /** A gazetteer name of the place to leave out; any name of a merged place works. */
+  placeName: Schema.NonEmptyString,
+  /**
+   * A gazetteer name of the place the page means instead. Optional, like Zod's `.optional()`:
+   * without it the link is only removed.
+   */
+  moveTo: Schema.optionalKey(Schema.NonEmptyString),
+  /** Our own short words on why, in English. */
+  reason: Schema.NonEmptyString,
+});
+export type PlaceExclusion = typeof PlaceExclusion.Type;

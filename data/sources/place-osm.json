@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T12:14:49.983Z",
-  "osmTimestamp": "2026-12-24T12:11:01Z",
+  "generatedAt": "2026-12-24T12:18:20.281Z",
+  "osmTimestamp": "2026-12-24T12:17:06Z",
   "linked": [
     {
       "placeId": "kyrkan",
@@ -71,14 +71,11 @@
       "placeId": "kraftverket",
       "placeName": "kraftverket",
       "osmType": "way",
-      "osmId": 923531006,
-      "match": "name",
-      "distanceM": 0,
-      "evidence": "OSM name \"Stadsforsens kraftverk\" matches the place name or an alias; contains the point. It is a landuse=industrial area, not a footprint; buildings way/117374007 and way/117374006 are 3–5 m from the point.",
-      "centre": {
-        "lat": 63.525397,
-        "lng": 22.528741
-      }
+      "osmId": 117374007,
+      "match": "by-hand",
+      "distanceM": 3,
+      "evidence": "The nearer of two industrial buildings at the point (the other is way/117374006, 5 m). The pages do not say which of them is which.",
+      "manual": true
     },
     {
       "placeId": "kristliga-folkhogskolan-i-nykarleby",
@@ -328,6 +325,19 @@
       }
     },
     {
+      "placeId": "restaurang-von-dobeln",
+      "placeName": "restaurang von döbeln",
+      "osmType": "way",
+      "osmId": 120878735,
+      "match": "contains-point",
+      "distanceM": 0,
+      "evidence": "Building footprint (building=yes) contains the point. Same footprint as liljedahls-affarshus.",
+      "centre": {
+        "lat": 63.522443,
+        "lng": 22.531453
+      }
+    },
+    {
       "placeId": "busstationen",
       "placeName": "busstationen",
       "osmType": "way",
@@ -464,7 +474,7 @@
       "osmId": 120878735,
       "match": "contains-point",
       "distanceM": 0,
-      "evidence": "Building footprint (building=yes) contains the point.",
+      "evidence": "Building footprint (building=yes) contains the point. Same footprint as restaurang-von-dobeln.",
       "centre": {
         "lat": 63.522443,
         "lng": 22.531453
@@ -477,7 +487,7 @@
       "osmId": 117590570,
       "match": "name",
       "distanceM": 0,
-      "evidence": "OSM name \"Tullmagasinet\" matches the place name or an alias; contains the point.",
+      "evidence": "OSM name \"Tullmagasinet\" matches the place name or an alias; 0 m from the point.",
       "centre": {
         "lat": 63.518833,
         "lng": 22.462239
@@ -524,7 +534,7 @@
     {
       "placeId": "idrotts-och-ungdomsgarden",
       "placeName": "idrotts- och ungdomsgården",
-      "reason": "Point is inside a building OSM names Stjärnhallen; not clear it is the same building."
+      "reason": "The building at the point is named \"Stjärnhallen\" in OSM; not clear it is the same building."
     },
     {
       "placeId": "sockenstugan",
@@ -535,11 +545,6 @@
       "placeId": "charlottenlund",
       "placeName": "charlottenlund",
       "reason": "Nearest OSM building is 36 m away (over 15 m); the point may be rough."
-    },
-    {
-      "placeId": "restaurang-von-dobeln",
-      "placeName": "restaurang von döbeln",
-      "reason": "Point is inside the Liljedahl business building, but OSM's Nykarleby Wardshus (24 m) also matches an alias; conflicting."
     },
     {
       "placeId": "varnamogarden",
@@ -564,7 +569,7 @@
     {
       "placeId": "foreningsbanken",
       "placeName": "föreningsbanken",
-      "reason": "Point is inside a building OSM names Nykarleby Wardshus, which is an alias of restaurang-von-dobeln; conflicting."
+      "reason": "The building at the point is named \"Nykarleby Wardshus\" in OSM; not clear it is the same building."
     }
   ]
 }

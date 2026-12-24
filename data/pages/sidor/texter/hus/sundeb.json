@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/sundeb.htm",
   "title": "Henrik Sunds gård",
-  "summary": "Gården på tomt nr 79 vid Topeliusesplanaden 25, byggd av viktualiehandlaren Henrik Sund efter 1858 och i släktens ägo till 1965, då den revs för stadens första parkhus.",
+  "summary": "Sunds gård på tomt 79 vid Topeliusesplanaden 25 byggdes av viktualiehandlaren Henrik Sund, som ropade in tomten 1858. Gården gick i arv i släkten Sund tills den 1965 såldes, revs och ersattes av det första parkhuset.",
   "topics": [
-    "hus",
-    "släkt",
-    "rivna hus"
+    "rivna hus",
+    "stadsplan",
+    "släkten sund"
   ],
   "people": [
     {
@@ -23,8 +23,11 @@
       ]
     },
     {
-      "name": "Matts Julius Ossian Sund",
-      "alternateNames": [],
+      "name": "Ossian Sund",
+      "alternateNames": [
+        "Matts Julius Ossian Sund"
+      ],
+      "deathYear": 1950,
       "roles": [
         "tulluppsyningsman",
         "hamnmästare"
@@ -48,12 +51,12 @@
       ]
     },
     {
-      "name": "Woldemar Backman",
+      "name": "Karl Wenelius",
       "alternateNames": [],
       "roles": []
     },
     {
-      "name": "Karl Wenelius",
+      "name": "Woldemar Backman",
       "alternateNames": [],
       "roles": []
     }
@@ -61,27 +64,21 @@
   "places": [
     {
       "name": "Sunds gård",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [
-        "Ossian Sunds gård",
         "Henrik Sunds gård",
-        "Tomt nr 79"
+        "Ossian Sunds gård",
+        "Topeliusesplanaden 25"
       ],
-      "address": "Topeliusesplanaden 25",
-      "description": "Vid korsningen med Lybecksgatan; riven 1965, ersatt av första parkhuset.",
-      "geo": {
-        "lat": 63.52529850000001,
-        "lng": 22.5324888,
-        "match": "address",
-        "gazetteerName": "topeliusesplanaden 25",
-        "gazetteerKind": "address",
-        "source": "nkby-2018"
-      }
+      "address": "tomt nr 79",
+      "description": "I kvarteret 501, vid korsningen med Lybecksgatan."
     },
     {
-      "name": "Parkhuset",
+      "name": "Första parkhuset",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "Parkhuset"
+      ],
       "uses": [
         {
           "use": "bostadshus"
@@ -94,7 +91,9 @@
     {
       "name": "Östra Esplanadgatan",
       "kind": "street",
-      "alternateNames": [],
+      "alternateNames": [
+        "Topeliusesplanaden"
+      ],
       "geo": {
         "lat": 63.52383125976564,
         "lng": 22.531867828384666,
@@ -103,16 +102,30 @@
         "gazetteerKind": "street",
         "source": "manual"
       }
+    },
+    {
+      "name": "Lybecksgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5242987,
+        "lng": 22.536147,
+        "match": "name",
+        "gazetteerName": "lybecksgatan",
+        "gazetteerKind": "street",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
     {
-      "title": "Henrik Sund ropar in tomten",
+      "title": "Tomten inropas",
       "date": {
         "year": 1858,
         "circa": false,
         "text": "1858"
       },
+      "description": "Viktualiehandlaren Henrik Sund ropade 1858 in tomt 79 vid Östra Esplanadgatan och byggde Sunds gård.",
       "people": [
         "Henrik Sund"
       ],
@@ -121,12 +134,13 @@
       ]
     },
     {
-      "title": "Änkan ärver gården",
+      "title": "Gården ärvs",
       "date": {
         "year": 1866,
         "circa": false,
         "text": "1866"
       },
+      "description": "Henrik Sunds änka och hennes medarvingar ärvde Sunds gård 1866.",
       "people": [],
       "places": [
         "Sunds gård"
@@ -139,6 +153,7 @@
         "circa": false,
         "text": "1876"
       },
+      "description": "Förmannen Julius Sund, brorson till Henrik Sund, övertog Sunds gård 1876.",
       "people": [
         "Julius Sund"
       ],
@@ -147,14 +162,15 @@
       ]
     },
     {
-      "title": "Ossian och Maria Sund ärver gården",
+      "title": "Ossian och Maria Sund ärver",
       "date": {
         "year": 1910,
         "circa": false,
         "text": "1910"
       },
+      "description": "Tulluppsyningsmannen Ossian Sund och hans hustru Maria ärvde Sunds gård 1910.",
       "people": [
-        "Matts Julius Ossian Sund",
+        "Ossian Sund",
         "Maria Sund"
       ],
       "places": [
@@ -168,24 +184,26 @@
         "month": 8,
         "day": 25,
         "circa": false,
-        "text": "25.8.1950"
+        "text": "25.8.1950 i Nykarleby"
       },
+      "description": "Ossian Sund dog den 25 augusti 1950 i Nykarleby enligt dottersonen Brynolf Blomqvist.",
       "people": [
-        "Matts Julius Ossian Sund"
+        "Ossian Sund"
       ],
       "places": []
     },
     {
-      "title": "Gården säljs till Antell & Nylund och rivs för parkhuset",
+      "title": "Gården säljs och rivs",
       "date": {
         "year": 1965,
         "circa": false,
         "text": "1965"
       },
+      "description": "Sunds gård såldes 1965 till byggfirman Antell & Nylund, som rev den och byggde det första parkhuset på tomten.",
       "people": [],
       "places": [
         "Sunds gård",
-        "Parkhuset"
+        "Första parkhuset"
       ]
     }
   ],
@@ -195,14 +213,15 @@
     {
       "person": "Henrik Sund",
       "place": "Sunds gård",
-      "relation": "owned",
-      "startYear": 1858,
-      "endYear": 1866
+      "relation": "built",
+      "startYear": 1858
     },
     {
       "person": "Henrik Sund",
       "place": "Sunds gård",
-      "relation": "built"
+      "relation": "owned",
+      "startYear": 1858,
+      "endYear": 1866
     },
     {
       "person": "Julius Sund",
@@ -211,7 +230,7 @@
       "startYear": 1876
     },
     {
-      "person": "Matts Julius Ossian Sund",
+      "person": "Ossian Sund",
       "place": "Sunds gård",
       "relation": "owned",
       "startYear": 1910,
@@ -229,20 +248,14 @@
     {
       "image": 1,
       "places": [
-        "Sunds gård"
+        "Sunds gård",
+        "Östra Esplanadgatan",
+        "Lybecksgatan"
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-16T03:52:23.191Z"
-    }
-  ],
   "contentHash": "014f8ac2df46f62700596c0b4f476b2d40002d26e6571be6103a4e9abb44e587",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:42:51.270Z"
+  "extractedAt": "2026-12-24T12:16:53.348Z"
 }

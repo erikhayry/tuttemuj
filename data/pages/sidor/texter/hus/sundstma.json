@@ -1,18 +1,24 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/sundstma.htm",
   "title": "Rådman Sandströms magasin",
-  "summary": "Lars Pensars teckning och Holger Haglunds foto från 1955 av rådman Sandströms magasin strax norr om Juthasvägen–Badhusstigen, där stenskvättor häckade i stenfoten varje år.",
+  "summary": "Rådman Sandströms magasin låg strax norr om korsningen Juthasvägen–Badhusstigen, där stenskvättor häckade i stenfoten varje år. Sidan har Lars Pensars teckning från 2002 och ett foto av Holger Haglund från januari 1955.",
   "topics": [
     "magasin",
-    "fåglar",
-    "minnen"
+    "fåglar"
   ],
   "people": [
+    {
+      "name": "Sandström",
+      "alternateNames": [],
+      "roles": [
+        "rådman"
+      ]
+    },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
       "roles": [
-        "fotograf"
+        "tecknare"
       ]
     },
     {
@@ -24,17 +30,40 @@
     },
     {
       "name": "Elisabet Sund",
+      "alternateNames": [
+        "Eliabet Sund"
+      ],
+      "roles": []
+    },
+    {
+      "name": "Peter Karlberg",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Ester Mannfors",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Bjarne",
+      "alternateNames": [],
+      "roles": []
+    },
+    {
+      "name": "Erik Birck",
       "alternateNames": [],
       "roles": []
     }
   ],
   "places": [
     {
-      "name": "Sandströms magasin vid Juthasvägen",
+      "name": "Sandströms magasin",
       "kind": "building",
       "alternateNames": [
         "Rådman Sandströms magasin"
       ],
+      "description": "Strax norr om korsningen Juthasvägen–Badhusstigen.",
       "uses": [
         {
           "use": "magasin"
@@ -70,7 +99,7 @@
   ],
   "events": [
     {
-      "title": "Holger Haglund fotograferar magasinet",
+      "title": "Foto av magasinet",
       "date": {
         "year": 1955,
         "month": 1,
@@ -78,43 +107,59 @@
         "circa": false,
         "text": "den 22.1.1955"
       },
-      "people": [],
+      "description": "Holger Haglund fotograferade Sandströms magasin vid Juthasvägen den 22 januari 1955.",
+      "people": [
+        "Holger Haglund"
+      ],
       "places": [
-        "Sandströms magasin vid Juthasvägen"
+        "Sandströms magasin"
+      ]
+    },
+    {
+      "title": "Teckning av magasinet",
+      "date": {
+        "year": 2002,
+        "circa": false,
+        "text": "hösten 2002"
+      },
+      "description": "Lars Pensar tecknade Sandströms magasin hösten 2002.",
+      "people": [
+        "Lars Pensar"
+      ],
+      "places": [
+        "Sandströms magasin"
       ]
     }
   ],
   "comicCandidate": null,
   "pageType": "photo",
-  "relations": [],
+  "relations": [
+    {
+      "person": "Sandström",
+      "place": "Sandströms magasin",
+      "relation": "owned"
+    }
+  ],
   "images": [
     {
       "image": 1,
       "places": [
-        "Sandströms magasin vid Juthasvägen"
+        "Sandströms magasin"
       ],
       "year": 2002
     },
     {
       "image": 2,
       "places": [
-        "Sandströms magasin vid Juthasvägen",
+        "Sandströms magasin",
         "Juthasvägen",
         "Badhusstigen"
       ],
       "year": 1955
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-16T03:52:23.191Z"
-    }
-  ],
   "contentHash": "b97650e6078cc2d80134858c86d385b0d745148537f23a01f520dff978c0c3fc",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:42:51.270Z"
+  "extractedAt": "2026-12-24T12:16:53.348Z"
 }

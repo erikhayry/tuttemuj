@@ -1,11 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/tomtebo.htm",
-  "title": "Tomtebo 2003",
-  "summary": "Lekstugan Tomtebo, byggd på 1940-talet för familjen Schaumans barn vid Wiks hotell, flyttades till Grisselön och sedan Djupsten innan den revs 2004.",
+  "title": "Tomtebo",
+  "summary": "Tomtebo var en lekstuga som byggdes på 1940-talet för familjen Schaumans barn vid Wiks hotell. Stugan flyttades till Grisselön och sedan till Djupsten, där den revs 2004.",
   "topics": [
     "lekstugor",
-    "flyttade hus",
-    "skärgård"
+    "flyttade hus"
   ],
   "people": [
     {
@@ -45,11 +44,15 @@
     {
       "name": "Tomtebo",
       "kind": "building",
-      "alternateNames": [],
-      "description": "Lekstuga byggd på 1940-talet vid Wiks hotell; flyttad till Grisselön och senare Djupsten, riven 2004.",
+      "alternateNames": [
+        "Tomtebostugan"
+      ],
       "uses": [
         {
           "use": "lekstuga"
+        },
+        {
+          "use": "gäststuga"
         }
       ]
     },
@@ -104,35 +107,41 @@
       "date": {
         "year": 1940,
         "endYear": 1949,
-        "circa": true,
+        "circa": false,
         "text": "på 1940-talet"
       },
+      "description": "Lekstugan Tomtebo byggdes på 1940-talet för familjen Schauman, som ägde Wiks hotell i Nykarleby.",
       "people": [],
       "places": [
-        "Tomtebo"
+        "Tomtebo",
+        "Wiks hotell"
       ]
     },
     {
       "title": "Holger Haglund köper stugan",
       "date": {
-        "year": 1958,
+        "year": 1955,
+        "endYear": 1959,
         "circa": true,
         "text": "I slutet av 1950-talet"
       },
+      "description": "Holger Haglund köpte Tomtebo i slutet av 1950-talet, och stugan blev utflyktsmål för familjen på Grisselön.",
       "people": [
         "Holger Haglund"
       ],
       "places": [
-        "Tomtebo"
+        "Tomtebo",
+        "Grisselön"
       ]
     },
     {
-      "title": "Stugan flyttas till Djupsten",
+      "title": "Flyttad till Djupsten",
       "date": {
         "year": 1965,
         "circa": true,
         "text": "I medlet av 1960-talet"
       },
+      "description": "Tomtebo flyttades i mitten av 1960-talet till Djupsten.",
       "people": [],
       "places": [
         "Tomtebo",
@@ -140,7 +149,7 @@
       ]
     },
     {
-      "title": "Fotografi av Tomtebo",
+      "title": "Foto av Tomtebo",
       "date": {
         "year": 2003,
         "month": 10,
@@ -148,7 +157,10 @@
         "circa": false,
         "text": "den 25 oktober 2003"
       },
-      "people": [],
+      "description": "Jan Haglund fotograferade stugan Tomtebo på Djupsten den 25 oktober 2003.",
+      "people": [
+        "Jan Haglund"
+      ],
       "places": [
         "Tomtebo"
       ]
@@ -160,9 +172,11 @@
         "circa": false,
         "text": "2004"
       },
+      "description": "Tomtebo på Djupsten revs 2004 för att ge plats åt en ny gäststuga.",
       "people": [],
       "places": [
-        "Tomtebo"
+        "Tomtebo",
+        "Djupsten"
       ]
     }
   ],
@@ -196,16 +210,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-16T03:52:23.191Z"
-    }
-  ],
   "contentHash": "0ebc94653dcf052a86a1411bebd9541e7fde408a8bdbd8fef110bb31436704b8",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:42:51.270Z"
+  "extractedAt": "2026-12-24T12:19:07.203Z"
 }

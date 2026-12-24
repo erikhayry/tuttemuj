@@ -6,8 +6,9 @@ import { Schema } from "effect";
 import { describe, expect, it } from "vitest";
 import { PageCache } from "../cache.ts";
 import { Frontier } from "../frontier.ts";
-import { prepareBatch, saveDrafts } from "./extract.ts";
+import { prepareBatch } from "./extract.ts";
 import { extractionPaths, pageId } from "./paths.ts";
+import { saveDrafts } from "./save.ts";
 
 const URL_A = "https://www.nykarlebyvyer.nu/sidor/texter/hus/a.htm";
 

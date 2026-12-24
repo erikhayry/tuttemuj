@@ -1,6 +1,6 @@
 // Which OpenStreetMap object is which place (data/sources/place-osm.json), so the 3D world and the
-// voxel models know which building footprint belongs to which place entity. Matched once from an
-// Overpass query near each place's point; only clear matches are linked, the rest say why not.
+// voxel models know which building footprint belongs to which place entity. Rebuilt by
+// `pnpm --filter @tuttemuj/crawler places:osm-link` from one Overpass query; only clear matches are linked, the rest say why not.
 import { Schema } from "effect";
 import { GeoPoint } from "./gazetteer.ts";
 import { IsoDateTime } from "./source.ts";
@@ -13,6 +13,8 @@ export const PlaceOsmMatch = Schema.Literals([
   "contains-point",
   /** The nearest building is at most 15 m from the point, and the next one is clearly farther. */
   "nearest-building",
+  /** Chosen by a person when the rules above cannot decide; the link also has `manual: true`. */
+  "by-hand",
 ]);
 export type PlaceOsmMatch = typeof PlaceOsmMatch.Type;
 
@@ -30,6 +32,8 @@ export const PlaceOsmLink = Schema.Struct({
   distanceM: Schema.Number.check(Schema.isGreaterThanOrEqualTo(0)),
   /** Why this object, in our own words. */
   evidence: Evidence,
+  /** Set by hand: `places:osm-link` keeps the link as it is instead of matching again. */
+  manual: Schema.optionalKey(Schema.Literal(true)),
   /**
    * The centroid of the footprint, worked out by `place-osm:centres` (#208). Camera points use it
    * instead of the place's own point, which is often rough (#131).
