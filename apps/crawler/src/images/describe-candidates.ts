@@ -32,7 +32,7 @@ const located = (page: PageExtraction, names: readonly string[]): LocatedPlace[]
  * Does the caption or page title say where the photo was taken from ("från …", "utsikt från … mot
  * …", "taget från …")? Those give the best camera points, so they come first (#131).
  */
-const SPOT = /(^|[^a-zåäö])(från|utsikt|taget|tagen|sett mot)(?![a-zåäö])/i;
+const SPOT = /(^|[^a-zåäö])(från(?! +(år +)?\d)|utsikt|taget|tagen|sett mot)(?![a-zåäö])/i;
 export const namesCameraSpot = (c: Pick<DescribeCandidate, "image" | "page">): boolean =>
   SPOT.test(c.image.alt ?? "") || SPOT.test(c.page.title);
 
