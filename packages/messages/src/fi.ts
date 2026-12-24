@@ -1,3 +1,4 @@
+import { badgesEmpty } from "./badges-empty.ts";
 import type { MessageKey } from "./sv.ts";
 
 /**
@@ -8,6 +9,7 @@ import type { MessageKey } from "./sv.ts";
  * time). So a new Swedish message cannot be forgotten here.
  */
 export const fi: Record<MessageKey, string> = {
+  ...badgesEmpty,
   "app.title": "",
   "app.tagline": "",
   "buttons.who-lived-here.label": "",
