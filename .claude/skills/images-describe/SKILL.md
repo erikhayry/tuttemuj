@@ -1,7 +1,7 @@
 ---
 
 name: images-describe
-version: 1
+version: 2
 description: Look at the site's images and save what each shows, which places are in it and where the photographer stood (point and direction), as derived facts in data/derived/image-scenes.jsonl. Use when the user asks to describe or analyse images, e.g. "/images-describe 10".
 ---
 
@@ -16,6 +16,9 @@ Describe the next showable images (default 10, at most 10 per batch so the image
   - The caption or page says where it was taken from ("vy från vattentornet"): that place's point.
   - Two located things in line (a tower right behind a house): the camera is on that line, on the near side, a plausible distance away.
   - The caption says "from X towards Y": the point of X, bearing towards Y.
+- **OSM centres.** A place in `pagePlaces` or `nearby` may carry `osmCentre`: the centroid of its OSM building footprint. Use it instead of the place's own point for camera maths (left/right order, lines); still list the gazetteer name in `fromPlaces`.
+- **Aerial photos and the town model**: no camera point. `kind` is `photo` (aerial) or `other` (model), and `subject` starts with "Flygfoto" or "Stadsmodell" so they can be found later.
+- `namesSpot: true` means the caption or title may name the camera spot ("från …", "utsikt från … mot …"): check it first.
 - `bearing`: the compass direction the camera faces (0 north, 90 east). Work it out from the coordinates: 1 m north ≈ 0.000009° lat, 1 m east ≈ 0.00002° lng here.
 - `confidence`: `high` only when the caption names the spot and the direction is clear; `medium` when two located landmarks line up; `low` when it rests on street midpoints or on one landmark. Say in `evidence` what is weak.
 - No camera for indoor photos, portraits, models, maps, and aerial photos (the altitude makes a ground point meaningless).
@@ -26,7 +29,7 @@ Describe the next showable images (default 10, at most 10 per batch so the image
 
 ## Steps
 
-1. Be on `main` and up to date: `git switch main && git pull --ff-only`.
+1. Be on `main` and up to date: `git switch main && git pull --ff-only`. For OSM centres, `.cache/place-osm-centres.json` must exist (worked out from `data/sources/place-osm.json`; optional).
 2. Run `TMPDIR=<a scratch folder> pnpm --silent --filter @tuttemuj/crawler images:describe-next <count>`. It fetches one image every few seconds and prints JSON per image: `jpgPath`, `pageTitle`, `alt`, `fact` (the page's facts for the image), `pagePlaces` and `nearby` (located places with coordinates). Don't save the output to a file: it holds page text.
 3. Look at each `jpgPath` with the Read tool, once.
 4. Write one draft per image to `.cache/images-describe/drafts.json`, an array of
