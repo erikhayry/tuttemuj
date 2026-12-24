@@ -1,13 +1,16 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/npld50/05npld50.htm",
-  "title": "Sjukdomsförhållandena i Nykarleby provinsialläkardistrikt",
-  "summary": "Vintern 1868 drog svältande skaror från Jeppo, Forsby och Härmä till Nykarleby för att tigga. Staden kokade soppa åt de fattiga, medan tyfus dödade över två tusen i trakten, bland dem skalden Topelius mor på Kuddnäs. Sidan följer sedan farsoterna och vaccinationen fram till 1920-talet.",
+  "title": "V Sjukdomsförhållandena i Nykarleby provinsialläkardistrikt. En 50-års berättelse 1870-1920 (1924) av Woldemar Backman",
+  "summary": "Kapitlet om sjukdomar i Woldemar Backmans 50-årsberättelse om Nykarleby provinsialläkardistrikt (1924) börjar med nödåren 1867–68, då svält och tyfus skördade tusentals liv och Nykarleby stad ordnade soppkök. Därefter följer epidemierna av koppor, tyfus och difteri fram till 1923.",
   "topics": [
     "nödåren 1867–68",
-    "sjukdomar",
+    "epidemier",
     "tyfus",
     "koppor",
-    "vaccination"
+    "svält",
+    "lungsot",
+    "vaccination",
+    "syfilis"
   ],
   "people": [
     {
@@ -17,44 +20,43 @@
       ],
       "roles": [
         "provinsialläkare"
-      ]
+      ],
+      "description": "Provinsialläkare som i februari 1868 skrev till myndigheterna om svälten och om landskommunens likgiltighet."
     },
     {
       "name": "Doktorinnan Topelius",
       "alternateNames": [],
       "roles": [],
-      "description": "Skalden Zacharias Topelius mor."
+      "description": "Skaldens mor, som utövade stor välgörenhet på Kuddnäs under nödåren och dog i tyfus."
     },
     {
-      "name": "Zachris Topelius",
+      "name": "Woldemar Backman",
       "alternateNames": [],
+      "roles": [
+        "provinsialläkare",
+        "författare"
+      ],
+      "description": "Skrev 50-årsberättelsen."
+    },
+    {
+      "name": "Zacharias Topelius d.ä.",
+      "alternateNames": [
+        "Zachris Topelius"
+      ],
       "roles": [
         "vaccinatör",
         "stadsläkare",
         "provinsialläkare"
-      ]
-    },
-    {
-      "name": "J. H. Jernstedt",
-      "alternateNames": [],
-      "roles": [
-        "vaccinatör"
-      ]
+      ],
+      "description": "Var som student vaccinatör i Nordösterbotten, sedermera stads- och provinsialläkare i Nykarleby."
     },
     {
       "name": "Tord Dreijer",
       "alternateNames": [],
       "roles": [
         "läkare"
-      ]
-    },
-    {
-      "name": "Woldemar Backman",
-      "alternateNames": [],
-      "roles": [
-        "författare",
-        "läkare"
-      ]
+      ],
+      "description": "Gjorde en massundersökning av lungsot i Jeppo 1917."
     }
   ],
   "places": [
@@ -62,6 +64,7 @@
       "name": "Kuddnäs",
       "kind": "farm",
       "alternateNames": [],
+      "description": "Familjen Topelius gård där doktorinnan Topelius hjälpte nödlidande 1868.",
       "geo": {
         "lat": 63.5303,
         "lng": 22.5337,
@@ -72,9 +75,16 @@
       }
     },
     {
+      "name": "Nykarleby landskommun",
+      "kind": "other",
+      "alternateNames": [],
+      "description": "Där brydde sig enligt provinsialläkaren varken kronobetjänte eller undsättningskommittén om de svältande 1868."
+    },
+    {
       "name": "Forsby",
       "kind": "village",
       "alternateNames": [],
+      "description": "By i Nykarleby landskommun varifrån många fattiga gick till staden för att tigga 1868.",
       "geo": {
         "lat": 63.49979843502178,
         "lng": 22.54475819706958,
@@ -88,6 +98,7 @@
       "name": "Jeppo",
       "kind": "village",
       "alternateNames": [],
+      "description": "Kommun där prästgården och arkivet brann, så att uppgifter om 1886 saknas.",
       "geo": {
         "lat": 63.4079847,
         "lng": 22.6471336,
@@ -98,9 +109,21 @@
       }
     },
     {
+      "name": "Jeppo prästgård",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Prästgården i Jeppo som brann tillsammans med arkivet.",
+      "uses": [
+        {
+          "use": "prästgård"
+        }
+      ]
+    },
+    {
       "name": "Munsala",
       "kind": "village",
       "alternateNames": [],
+      "description": "Hade flest döda i koppor i distriktet 1874.",
       "geo": {
         "lat": 63.45255479999999,
         "lng": 22.4371037,
@@ -113,38 +136,53 @@
   ],
   "events": [
     {
-      "title": "Soppkök i Nykarleby",
+      "title": "Stadens nödhjälp",
       "date": {
-        "year": 1868,
-        "month": 2,
-        "day": 3,
-        "circa": false
+        "year": 1867,
+        "month": 10,
+        "day": 10,
+        "circa": false,
+        "text": "Den 10 oktober 1867"
       },
-      "description": "Den 3 februari 1868 beslöt fattigvårdsstyrelsen i Nykarleby att öppna ett soppkök, som delade ut 55 och snart 75 portioner om dagen till stadens fattiga.",
+      "description": "Fattigvårdsstyrelsen i Nykarleby lät köpa renmossa och havre och senare rågmjöl att dela ut åt stadens behövande.",
       "people": [],
       "places": []
     },
     {
-      "title": "Tyfus och svält",
+      "title": "Soppkök för stadens fattiga",
       "date": {
         "year": 1868,
-        "circa": false
+        "circa": false,
+        "text": "Den 3 februari 1868"
       },
-      "description": "År 1868 dog 2 148 människor i tyfus och 457 av svält i Nykarleby provinsialläkardistrikt.",
-      "people": [
-        "Kristian Fredrik Forsius"
-      ],
+      "description": "Fattigvårdsstyrelsen i Nykarleby öppnade ett soppkök som dagligen gav 55–75 portioner bröd och soppa åt stadens fattiga fram till 3 juni.",
+      "people": [],
       "places": []
     },
     {
-      "title": "Topelius mor dör i tyfus",
+      "title": "Svält och tyfus",
       "date": {
-        "year": 1867,
-        "endYear": 1868,
+        "year": 1868,
         "circa": false,
-        "text": "nödåren 1867–68"
+        "text": "vintern 1868"
       },
-      "description": "Under nödåren 1867–68 smittades skalden Topelius mor av tyfus och dog, efter att ha hjälpt många nödställda från sin gård Kuddnäs.",
+      "description": "Under nödåret dog 13 i tyfus i Nykarleby stad, 199 i landskommunen med Jeppo och 158 i Munsala; skaror av tiggare från Jeppo och Forsby sökte sig till staden.",
+      "people": [],
+      "places": [
+        "Nykarleby landskommun",
+        "Jeppo",
+        "Munsala",
+        "Forsby"
+      ]
+    },
+    {
+      "title": "Doktorinnan Topelius dör",
+      "date": {
+        "year": 1868,
+        "circa": false,
+        "text": "1868"
+      },
+      "description": "Skaldens mor, doktorinnan Topelius, smittades av tyfus när hon hjälpte nödlidande på Kuddnäs och dog.",
       "people": [
         "Doktorinnan Topelius"
       ],
@@ -153,25 +191,109 @@
       ]
     },
     {
-      "title": "Koppepidemi",
+      "title": "Koppor i Munsala",
       "date": {
         "year": 1874,
-        "circa": false
+        "circa": false,
+        "text": "År 1874"
       },
-      "description": "År 1874 dog 339 människor i koppor i Nykarleby provinsialläkardistrikt, flest i Munsala med 72 döda.",
+      "description": "En koppepidemi nådde sin höjdpunkt, och i Munsala dog 72 personer, flest i distriktet.",
       "people": [],
       "places": [
         "Munsala"
+      ]
+    },
+    {
+      "title": "Koppor hos länsmannen",
+      "date": {
+        "year": 1916,
+        "circa": false,
+        "text": "År 1916"
+      },
+      "description": "Kronolänsmannen i Nykarleby och tre av hans barn insjuknade i koppor.",
+      "people": [],
+      "places": []
+    },
+    {
+      "title": "Scharlakansfeber",
+      "date": {
+        "year": 1875,
+        "endYear": 1878,
+        "circa": false,
+        "text": "Mellan åren 1875—78"
+      },
+      "description": "En scharlakansfeberepidemi drabbade hela distriktet; i Munsala dog 44 och i Nykarleby landskommun 37.",
+      "people": [],
+      "places": [
+        "Munsala",
+        "Nykarleby landskommun"
+      ]
+    },
+    {
+      "title": "Kikhosta i landskommunen",
+      "date": {
+        "year": 1871,
+        "endYear": 1878,
+        "circa": false,
+        "text": "under åren 1871—78"
+      },
+      "description": "Svåra kikhostepidemier krävde 53 liv i Nykarleby landskommun.",
+      "people": [],
+      "places": [
+        "Nykarleby landskommun"
+      ]
+    },
+    {
+      "title": "Lungsotsundersökning i Jeppo",
+      "date": {
+        "year": 1917,
+        "circa": false,
+        "text": "Jeppo (1917)"
+      },
+      "description": "Doktor Tord Dreijer undersökte befolkningen i Jeppo och fann lungsot hos 1,9 procent.",
+      "people": [
+        "Tord Dreijer"
+      ],
+      "places": [
+        "Jeppo"
+      ]
+    },
+    {
+      "title": "Tvångsvaccination i länet",
+      "date": {
+        "year": 1889,
+        "circa": false,
+        "text": "år 1889"
+      },
+      "description": "Den nya vaccinationslagen trädde i kraft i Vasa län, och varje kommun, bland dem Nykarleby, Munsala och Jeppo, blev ett eget vaccinationsdistrikt.",
+      "people": [],
+      "places": [
+        "Nykarleby landskommun",
+        "Munsala",
+        "Jeppo"
+      ]
+    },
+    {
+      "title": "Vaccinationen sviktar i Jeppo",
+      "date": {
+        "year": 1919,
+        "endYear": 1924,
+        "circa": false,
+        "text": "åren 1919—1924"
+      },
+      "description": "Endast 9–38 barn om året vaccinerades i Jeppo, och provinsialläkaren uppmanade kommunalnämnden att ingripa.",
+      "people": [],
+      "places": [
+        "Jeppo"
       ]
     }
   ],
   "comicCandidate": {
     "potential": "medium",
-    "pitch": "Vintern 1868 äter folk bröd av bark och mossa, och dag efter dag kommer svältande från byarna in till den lilla staden. I soppköket delas en halv kaka bröd och en halv kanna soppa ut. På Kuddnäs hjälper gamla doktorinnan Topelius alla hon kan – tills hon själv blir smittad.",
-    "reason": "Nöd och godhet ställs mot varandra i en stark vinterscen med ett personligt offer.",
+    "pitch": "Nödvintern 1868 äter folk stampbröd av bark och halm. I Nykarleby delar staden ut soppa och strömming, medan doktorinnan Topelius på Kuddnäs hjälper de svältande tills hon själv dör i tyfus.",
+    "reason": "Ett starkt historiskt drama om svält, solidaritet och uppoffring.",
     "characters": [
-      "Doktorinnan Topelius",
-      "Kristian Fredrik Forsius"
+      "Doktorinnan Topelius"
     ],
     "places": [
       "Kuddnäs"
@@ -182,12 +304,19 @@
     {
       "person": "Doktorinnan Topelius",
       "place": "Kuddnäs",
-      "relation": "owned"
+      "relation": "lived"
+    },
+    {
+      "person": "Doktorinnan Topelius",
+      "place": "Kuddnäs",
+      "relation": "died",
+      "startYear": 1868,
+      "endYear": 1868
     }
   ],
   "images": [],
   "contentHash": "6192cd88321dfe35ea6240e8411b6971abb71dac423f9ec4acb776b3aac9a5d1",
-  "extractionVersion": 2,
+  "extractionVersion": 4,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-12-19T17:55:44.249Z"
+  "extractedAt": "2026-12-24T15:31:52.789Z"
 }

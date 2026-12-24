@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/wikshof.htm",
   "title": "Wiks hotell 1937",
-  "summary": "Vykort av Wiks hotell 1937 med Lars Pensars minnen av bilar som fastnade i diket vid Bankgatan–Esplanaden och poliser som jagade cyklister i parken.",
+  "summary": "Vykort av Wiks hotell 1937 i korsningen Bankgatan–Esplanaden. Lars Pensar minns hur bilar körde i diket i korsningen och hur poliser jagade cyklister i parkerna.",
   "topics": [
     "hotell",
-    "minnen",
-    "trafik"
+    "vykort",
+    "cykling"
   ],
   "people": [
     {
@@ -14,16 +14,14 @@
       "roles": []
     },
     {
-      "name": "William Pihlainen",
+      "name": "Pihlainen",
       "alternateNames": [],
       "roles": []
     },
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     }
   ],
   "places": [
@@ -31,7 +29,6 @@
       "name": "Wiks hotell",
       "kind": "building",
       "alternateNames": [],
-      "address": "Bankgatan 10",
       "uses": [
         {
           "use": "hotell"
@@ -41,27 +38,40 @@
         }
       ],
       "geo": {
-        "lat": 63.52272370000001,
+        "lat": 63.5227237,
         "lng": 22.5318378,
-        "match": "address",
-        "gazetteerName": "bankgatan 10",
-        "gazetteerKind": "address",
+        "match": "name",
+        "gazetteerName": "wiks hotell",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Bankgatan",
+      "kind": "street",
+      "alternateNames": [],
+      "geo": {
+        "lat": 63.5222074,
+        "lng": 22.5351597,
+        "match": "name",
+        "gazetteerName": "bankgatan",
+        "gazetteerKind": "street",
         "source": "nkby-2018"
       }
     },
     {
-      "name": "Topeliusesplanaden",
+      "name": "Esplanaden",
       "kind": "street",
       "alternateNames": [
-        "Esplanaden"
+        "Topeliusesplanaden"
       ],
       "geo": {
-        "lat": 63.523653,
-        "lng": 22.531456,
+        "lat": 63.5222646,
+        "lng": 22.5305322,
         "match": "name",
-        "gazetteerName": "topeliusesplanaden",
-        "gazetteerKind": "street",
-        "source": "nkby-2018"
+        "gazetteerName": "esplanaden",
+        "gazetteerKind": "district",
+        "source": "manual"
       }
     },
     {
@@ -93,25 +103,13 @@
   ],
   "events": [
     {
-      "title": "Vykort av Wiks hotell",
-      "date": {
-        "year": 1937,
-        "circa": false,
-        "text": "1937"
-      },
-      "people": [],
-      "places": [
-        "Wiks hotell"
-      ]
-    },
-    {
-      "title": "Handelslaget renoverar fönstren",
+      "title": "Renoverade fönster",
       "date": {
         "year": 1948,
-        "month": 12,
         "circa": false,
         "text": "julen 1948"
       },
+      "description": "Handelslaget öppnade Wiks hotells renoverade och upplysta skyltfönster till julen 1948.",
       "people": [],
       "places": [
         "Wiks hotell"
@@ -122,7 +120,7 @@
   "pageType": "postcard",
   "relations": [
     {
-      "person": "William Pihlainen",
+      "person": "Pihlainen",
       "place": "Wiks hotell",
       "relation": "ran"
     }
@@ -132,21 +130,14 @@
       "image": 1,
       "places": [
         "Wiks hotell",
-        "Topeliusesplanaden"
+        "Bankgatan",
+        "Esplanaden"
       ],
       "year": 1937
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-16T03:52:23.191Z"
-    }
-  ],
   "contentHash": "c09d158866157518350d78db4585f4a9315b2bb40706a0e6e1f26046a74744fb",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:56:10.404Z"
+  "extractedAt": "2026-12-24T12:23:02.966Z"
 }

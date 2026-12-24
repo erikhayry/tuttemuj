@@ -12,6 +12,11 @@ export const extractionPaths = (dataDir: string, cacheDir: string) => ({
   schema: join(cacheDir, "extract", "draft.schema.json"),
   text: (url: SourceUrl) => join(cacheDir, "extract", "text", `${pageId(url)}.txt`),
   draft: (url: SourceUrl) => join(cacheDir, "extract", "drafts", `${pageId(url)}.json`),
+  /** Text and draft of part `n` of a long page (#108), e.g. `…/fa1901_/part-1-of-3.txt`. */
+  partText: (url: SourceUrl, n: number, of: number) =>
+    join(cacheDir, "extract", "text", pageId(url), `part-${n}-of-${of}.txt`),
+  partDraft: (url: SourceUrl, n: number, of: number) =>
+    join(cacheDir, "extract", "drafts", pageId(url), `part-${n}-of-${of}.json`),
   page: (url: SourceUrl) => join(dataDir, "pages", `${pageId(url)}.json`),
   /** Todo list of redos that lost too many facts (see redo-guard.ts). */
   review: join(dataDir, "extract-review.jsonl"),
