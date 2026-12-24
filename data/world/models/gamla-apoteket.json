@@ -1,0 +1,116 @@
+{
+  "slug": "gamla-apoteket",
+  "name": "Gamla apoteket",
+  "placeId": "gamla-apoteket",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 120878824,
+    "polygon": [
+      {
+        "lat": 63.5243342,
+        "lng": 22.5284427
+      },
+      {
+        "lat": 63.5243152,
+        "lng": 22.5286615
+      },
+      {
+        "lat": 63.5241954,
+        "lng": 22.5286091
+      },
+      {
+        "lat": 63.5241884,
+        "lng": 22.5286891
+      },
+      {
+        "lat": 63.5241422,
+        "lng": 22.5286688
+      },
+      {
+        "lat": 63.5241492,
+        "lng": 22.5285883
+      },
+      {
+        "lat": 63.5240322,
+        "lng": 22.528537
+      },
+      {
+        "lat": 63.5240512,
+        "lng": 22.5283187
+      },
+      {
+        "lat": 63.5243342,
+        "lng": 22.5284427
+      }
+    ]
+  },
+  "historic": true,
+  "years": {
+    "built": 1860,
+    "gone": 1995
+  },
+  "floors": 1,
+  "floorHeight": 3.5,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.8,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#f2efe6",
+    "roof": "#8c3a2e",
+    "trim": "#c9c2b0",
+    "window": "#3a4656",
+    "door": "#5e3b24"
+  },
+  "guesses": [
+    {
+      "field": "footprint",
+      "guess": true,
+      "evidence": "OSM way 120878824 is today's building on the site (Bostads Ab Apotekaren, 2003), not the old pharmacy's outline"
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 120878824, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/120878824"
+    },
+    {
+      "fact": "Pharmacy building from 1860; burned 1995; Bostads Ab Apotekaren built on the site 2003",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/jt/dramnatt.html"
+    },
+    {
+      "fact": "Wooden pharmacy house from after the 1858 fire, protected 1991, destroyed by fire November 1995",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/kronqvib/apotket/apotekbk.htm"
+    },
+    {
+      "fact": "One-storey rendered wooden building",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/backmanw/opwb/apotek150.htm"
+    },
+    {
+      "fact": "White rendered one-storey house; the dispensary was in the street corner",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/wilkman.html"
+    },
+    {
+      "fact": "Half-burned pharmacy torn down 1997",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/div/kronika_mb.html"
+    }
+  ]
+}

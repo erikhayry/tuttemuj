@@ -1,0 +1,104 @@
+{
+  "slug": "kuddnas-gula-byggningen",
+  "name": "Gula byggningen på Kuddnäs",
+  "placeId": "gula-byggningen-vid-kuddnas",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 122056959,
+    "polygon": [
+      {
+        "lat": 63.5304976,
+        "lng": 22.5339986
+      },
+      {
+        "lat": 63.5303948,
+        "lng": 22.533919
+      },
+      {
+        "lat": 63.5303435,
+        "lng": 22.5342528
+      },
+      {
+        "lat": 63.5304462,
+        "lng": 22.5343325
+      },
+      {
+        "lat": 63.5304976,
+        "lng": 22.5339986
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 3.5,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.9,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#e3c35f",
+    "roof": "#8c3a2e",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#6b5034"
+  },
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "Untagged OSM way 25 m NE of the main house; the largest building next to it, and the pages say it holds a big hall"
+    },
+    {
+      "field": "floors",
+      "guess": true
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Yellow from the name; the shade is guessed"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 122056959, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/122056959"
+    },
+    {
+      "fact": "A wing (flygelbyggnad) of Kuddnäs with a big hall and a high stone stair",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/schalin/kzs/02kuzs.htm"
+    },
+    {
+      "fact": "The hall was used for drill, artists and theatre",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/schalin/kzs/11kuzs.htm"
+    },
+    {
+      "fact": "The yellow house stands next to the white main house",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/kuddnas_dn19.html"
+    },
+    {
+      "fact": "Kuddnäs has a main house and the gula byggningen, among other buildings",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/gpub/kuddnas/01ftillas.html"
+    },
+    {
+      "fact": "Café Emeli was in the gula byggningen",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/cafeer.htm"
+    }
+  ]
+}

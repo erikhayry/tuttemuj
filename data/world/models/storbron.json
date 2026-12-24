@@ -1,0 +1,100 @@
+{
+  "slug": "storbron",
+  "name": "Storbron",
+  "placeId": "storbron",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 37274034,
+    "polygon": [
+      {
+        "lat": 63.5223536,
+        "lng": 22.5253442
+      },
+      {
+        "lat": 63.5224713,
+        "lng": 22.523996
+      },
+      {
+        "lat": 63.5225583,
+        "lng": 22.5240342
+      },
+      {
+        "lat": 63.5224406,
+        "lng": 22.5253824
+      },
+      {
+        "lat": 63.5223536,
+        "lng": 22.5253442
+      }
+    ]
+  },
+  "shape": "bridge",
+  "years": {
+    "built": 1817
+  },
+  "floors": 1,
+  "floorHeight": 3,
+  "roof": {
+    "kind": "flat",
+    "pitch": 0
+  },
+  "bridge": {
+    "deck": 3,
+    "spans": 5,
+    "railing": 1
+  },
+  "parts": [],
+  "palette": {
+    "wall": "#8a8a86",
+    "roof": "#9a7a52",
+    "trim": "#6e5638",
+    "window": "#3a4656",
+    "door": "#6e5638"
+  },
+  "guesses": [
+    {
+      "field": "footprint.polygon",
+      "guess": true,
+      "evidence": "A rectangle around OSM way 37274034 (the road, 68 m), 3.5 m out on one side of the road and 2 m past the cycleway (way 967635559, 4.4 m away) on the other"
+    },
+    {
+      "field": "bridge.deck",
+      "guess": true
+    },
+    {
+      "field": "bridge.spans",
+      "guess": true
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Grey stone piers; the pages say the abutment stands on bedrock, not what the piers are made of"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Road and cycleway on the bridge, surface wood: OSM ways 37274034 and 967635559, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/37274034"
+    },
+    {
+      "fact": "Built 1815 and rebuilt a couple of times since",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/storbroe.htm"
+    },
+    {
+      "fact": "A new bridge was built in 1817, with the Brostugan",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/brostuge.htm"
+    },
+    {
+      "fact": "The old bridge was burned by the Russians at midsummer 1808",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/1806ho-7.htm"
+    },
+    {
+      "fact": "The bridge abutment stands on bedrock",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_F/JHFR043S.HTM"
+    },
+    {
+      "fact": "Seen in a panorama from 2005",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/panorama/kraftb05.htm"
+    }
+  ]
+}

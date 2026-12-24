@@ -1,0 +1,18 @@
+# apps/world
+
+Prototype (#105): Nykarleby town centre as a retro top-down block world, from OpenStreetMap.
+Research: `docs/3d-world.md`.
+
+- `pnpm world` starts the viewer (Vite, http://localhost:5180).
+- `pnpm --filter @tuttemuj/world fetch-osm` fetches OSM once (one Overpass request; run rarely).
+- `pnpm --filter @tuttemuj/world build-grid` rasterises it to a 4 m grid with place markers.
+
+Heights: OSM has no levels in the centre, so storeys come from the building type (house 1,
+default 2, apartments 3, church 6).
+
+## Licence
+
+`data/osm-centre.json` and `data/grid.json` are derived from OpenStreetMap:
+**© OpenStreetMap contributors**, available under the
+[Open Database License (ODbL)](https://www.openstreetmap.org/copyright).
+Markers come from our own `data/entities/places.json` and link to nykarlebyvyer.nu.

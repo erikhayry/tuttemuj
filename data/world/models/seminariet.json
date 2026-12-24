@@ -1,0 +1,176 @@
+{
+  "slug": "seminariet",
+  "name": "Nykarleby seminarium",
+  "placeId": "seminariet",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 122048773,
+    "polygon": [
+      {
+        "lat": 63.5267988,
+        "lng": 22.5253518
+      },
+      {
+        "lat": 63.5267383,
+        "lng": 22.5260525
+      },
+      {
+        "lat": 63.5267679,
+        "lng": 22.5260654
+      },
+      {
+        "lat": 63.5267099,
+        "lng": 22.5267387
+      },
+      {
+        "lat": 63.5266697,
+        "lng": 22.5267213
+      },
+      {
+        "lat": 63.5266012,
+        "lng": 22.5266915
+      },
+      {
+        "lat": 63.5265461,
+        "lng": 22.5273303
+      },
+      {
+        "lat": 63.5264423,
+        "lng": 22.5272853
+      },
+      {
+        "lat": 63.5265019,
+        "lng": 22.5265951
+      },
+      {
+        "lat": 63.5265408,
+        "lng": 22.526612
+      },
+      {
+        "lat": 63.5265842,
+        "lng": 22.5261095
+      },
+      {
+        "lat": 63.5263914,
+        "lng": 22.5260258
+      },
+      {
+        "lat": 63.5263791,
+        "lng": 22.5261678
+      },
+      {
+        "lat": 63.5262964,
+        "lng": 22.5261319
+      },
+      {
+        "lat": 63.5262907,
+        "lng": 22.5261978
+      },
+      {
+        "lat": 63.5261504,
+        "lng": 22.5261369
+      },
+      {
+        "lat": 63.526157,
+        "lng": 22.5260605
+      },
+      {
+        "lat": 63.5260797,
+        "lng": 22.5260269
+      },
+      {
+        "lat": 63.52609,
+        "lng": 22.525908
+      },
+      {
+        "lat": 63.5260445,
+        "lng": 22.5258883
+      },
+      {
+        "lat": 63.5260593,
+        "lng": 22.5257173
+      },
+      {
+        "lat": 63.5260959,
+        "lng": 22.5257332
+      },
+      {
+        "lat": 63.5261043,
+        "lng": 22.5256355
+      },
+      {
+        "lat": 63.5264206,
+        "lng": 22.5257728
+      },
+      {
+        "lat": 63.5264068,
+        "lng": 22.5259328
+      },
+      {
+        "lat": 63.5266317,
+        "lng": 22.5260304
+      },
+      {
+        "lat": 63.5266942,
+        "lng": 22.5253064
+      },
+      {
+        "lat": 63.5267988,
+        "lng": 22.5253518
+      }
+    ]
+  },
+  "floors": 2,
+  "floorHeight": 4,
+  "roof": {
+    "kind": "hip",
+    "pitch": 0.6,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#efede6",
+    "roof": "#5d6266",
+    "trim": "#c9c2b0",
+    "window": "#3a4656",
+    "door": "#5e3b24"
+  },
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "OSM building=school that holds our point; it may include parts added after 1875"
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true,
+      "evidence": "No page states the roof shape"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 122048773, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/122048773"
+    },
+    {
+      "fact": "Main building: white-painted, two storeys, built 1873–1875",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kulhisvm.htm"
+    },
+    {
+      "fact": "Large two-storey houses west of the river",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkbysemi_jh_sfv.html"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "kraftverket",
+  "name": "Nykarleby kraftverk",
+  "placeId": "kraftverket",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 117374007,
+    "polygon": [
+      {
+        "lat": 63.5254848,
+        "lng": 22.5285444
+      },
+      {
+        "lat": 63.5254681,
+        "lng": 22.5286474
+      },
+      {
+        "lat": 63.5255193,
+        "lng": 22.5286891
+      },
+      {
+        "lat": 63.5254872,
+        "lng": 22.5288873
+      },
+      {
+        "lat": 63.5254144,
+        "lng": 22.528828
+      },
+      {
+        "lat": 63.5254376,
+        "lng": 22.5286851
+      },
+      {
+        "lat": 63.5254017,
+        "lng": 22.5286559
+      },
+      {
+        "lat": 63.5254274,
+        "lng": 22.5284976
+      },
+      {
+        "lat": 63.5254848,
+        "lng": 22.5285444
+      }
+    ]
+  },
+  "floors": 2,
+  "floorHeight": 4,
+  "roof": {
+    "kind": "hip",
+    "pitch": 0.5,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door"
+  ],
+  "palette": {
+    "wall": "#d8d2c4",
+    "roof": "#4d5257",
+    "trim": "#b8b0a0",
+    "window": "#3a4656",
+    "door": "#4a4a48"
+  },
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "The nearer of two industrial buildings at our point; the pages do not say which one is the power house"
+    },
+    {
+      "field": "floors",
+      "guess": true,
+      "evidence": "A ground floor is mentioned, so at least two"
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "No page states the colour"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 117374007, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/117374007"
+    },
+    {
+      "fact": "Power station and dam built 1925–26; new station 1984",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/karta/kraftvee.htm"
+    },
+    {
+      "fact": "Fish hatchery on the ground floor",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/fiskevar.htm"
+    },
+    {
+      "fact": "Siren on the roof from 1944",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/turist59.htm"
+    }
+  ]
+}

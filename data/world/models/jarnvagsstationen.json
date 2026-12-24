@@ -1,0 +1,94 @@
+{
+  "slug": "jarnvagsstationen",
+  "name": "Nykarleby järnvägsstation",
+  "placeId": "nykarleby-jarnvagsstation",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 136458168,
+    "polygon": [
+      {
+        "lat": 63.526318,
+        "lng": 22.5447573
+      },
+      {
+        "lat": 63.5262791,
+        "lng": 22.5445603
+      },
+      {
+        "lat": 63.5264095,
+        "lng": 22.544431
+      },
+      {
+        "lat": 63.5264484,
+        "lng": 22.544628
+      },
+      {
+        "lat": 63.526318,
+        "lng": 22.5447573
+      }
+    ]
+  },
+  "years": {
+    "built": 1949
+  },
+  "floors": 1,
+  "floorHeight": 3.5,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.7,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#9c3b2e",
+    "roof": "#4d5257",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#5e3b24"
+  },
+  "guesses": [
+    {
+      "field": "floors",
+      "guess": true
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Red today (it was yellow); shade guessed"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 136458168, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/136458168"
+    },
+    {
+      "fact": "Station by Kvarnvägen built 1948–49",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kampen.html"
+    },
+    {
+      "fact": "Once yellow with a veranda; red today, veranda gone",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/jvgfors/68stathu.htm"
+    },
+    {
+      "fact": "Rail traffic ended 1982",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/kampen.html"
+    }
+  ]
+}

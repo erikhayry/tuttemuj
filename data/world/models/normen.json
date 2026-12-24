@@ -1,0 +1,182 @@
+{
+  "slug": "normen",
+  "name": "Normen (Normalskolan)",
+  "placeId": "normen",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 120878702,
+    "polygon": [
+      {
+        "lat": 63.5227372,
+        "lng": 22.528209
+      },
+      {
+        "lat": 63.522712,
+        "lng": 22.528507
+      },
+      {
+        "lat": 63.5227297,
+        "lng": 22.5285145
+      },
+      {
+        "lat": 63.52272,
+        "lng": 22.5286295
+      },
+      {
+        "lat": 63.522704,
+        "lng": 22.5286227
+      },
+      {
+        "lat": 63.5226945,
+        "lng": 22.5287344
+      },
+      {
+        "lat": 63.5226321,
+        "lng": 22.5287078
+      },
+      {
+        "lat": 63.5226291,
+        "lng": 22.5287431
+      },
+      {
+        "lat": 63.5225814,
+        "lng": 22.5287228
+      },
+      {
+        "lat": 63.522589,
+        "lng": 22.528633
+      },
+      {
+        "lat": 63.5224625,
+        "lng": 22.5285792
+      },
+      {
+        "lat": 63.5224611,
+        "lng": 22.5285961
+      },
+      {
+        "lat": 63.5223921,
+        "lng": 22.5285667
+      },
+      {
+        "lat": 63.5224273,
+        "lng": 22.5281496
+      },
+      {
+        "lat": 63.5225067,
+        "lng": 22.5281834
+      },
+      {
+        "lat": 63.5225012,
+        "lng": 22.5282485
+      },
+      {
+        "lat": 63.5225332,
+        "lng": 22.5282621
+      },
+      {
+        "lat": 63.5225446,
+        "lng": 22.5281272
+      },
+      {
+        "lat": 63.5227372,
+        "lng": 22.528209
+      }
+    ]
+  },
+  "floors": 2,
+  "floorHeight": 4.5,
+  "roof": {
+    "kind": "hip",
+    "pitch": 0.8,
+    "overhang": 0.5
+  },
+  "towers": [
+    {
+      "center": {
+        "lat": 63.5224114,
+        "lng": 22.5285257
+      },
+      "size": 4,
+      "height": 13,
+      "spire": 5
+    },
+    {
+      "center": {
+        "lat": 63.5224428,
+        "lng": 22.5281932
+      },
+      "size": 4,
+      "height": 13,
+      "spire": 5
+    }
+  ],
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#ead79a",
+    "roof": "#9c3b2b",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#5e3b24",
+    "spire": "#9c3b2b"
+  },
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "Untagged OSM way 3 m from our Normen point"
+    },
+    {
+      "field": "floorHeight",
+      "guess": true,
+      "evidence": "Stone school with high rooms"
+    },
+    {
+      "field": "roof.kind",
+      "guess": true
+    },
+    {
+      "field": "roof.pitch",
+      "guess": true
+    },
+    {
+      "field": "towers",
+      "guess": true,
+      "evidence": "Placed at the two corners of the side facing the square (the square is south of the building); sizes and heights guessed"
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Light yellow from the pages; the shade is guessed"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 120878702, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/120878702"
+    },
+    {
+      "fact": "Stone building in two storeys with two towers toward the square, light yellow with a red tile roof",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/op/normen06okt.html"
+    },
+    {
+      "fact": "Stone house built 1906–1907 after drawings by K. V. Reinius",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/semiovni.htm"
+    },
+    {
+      "fact": "Taken into use 1908; empty since 2014",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/op/normen_nytt_hus08.html"
+    },
+    {
+      "fact": "The town's first larger stone house; the attic was fitted out in the 1980s",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/LR/LR_F/LRFH031S.HTM"
+    },
+    {
+      "fact": "Art nouveau house in four levels by the square",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/holmstrf/normen.htm"
+    }
+  ]
+}

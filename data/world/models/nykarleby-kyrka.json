@@ -1,0 +1,228 @@
+{
+  "slug": "nykarleby-kyrka",
+  "name": "Nykarleby kyrka",
+  "placeId": "kyrkan",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 122048817,
+    "polygon": [
+      {
+        "lat": 63.5225741,
+        "lng": 22.5261187
+      },
+      {
+        "lat": 63.5225542,
+        "lng": 22.5263219
+      },
+      {
+        "lat": 63.5225036,
+        "lng": 22.526295
+      },
+      {
+        "lat": 63.5224809,
+        "lng": 22.5265282
+      },
+      {
+        "lat": 63.5225289,
+        "lng": 22.5265551
+      },
+      {
+        "lat": 63.5225222,
+        "lng": 22.5266328
+      },
+      {
+        "lat": 63.5224916,
+        "lng": 22.5266208
+      },
+      {
+        "lat": 63.5224822,
+        "lng": 22.5267224
+      },
+      {
+        "lat": 63.5225155,
+        "lng": 22.5267433
+      },
+      {
+        "lat": 63.5225409,
+        "lng": 22.5268898
+      },
+      {
+        "lat": 63.5225982,
+        "lng": 22.5269197
+      },
+      {
+        "lat": 63.5226555,
+        "lng": 22.526833
+      },
+      {
+        "lat": 63.5227048,
+        "lng": 22.5268539
+      },
+      {
+        "lat": 63.5227527,
+        "lng": 22.5263907
+      },
+      {
+        "lat": 63.5227088,
+        "lng": 22.52637
+      },
+      {
+        "lat": 63.5227293,
+        "lng": 22.5261785
+      },
+      {
+        "lat": 63.5226815,
+        "lng": 22.5261562
+      },
+      {
+        "lat": 63.5226895,
+        "lng": 22.5260815
+      },
+      {
+        "lat": 63.5226095,
+        "lng": 22.5260441
+      },
+      {
+        "lat": 63.5226008,
+        "lng": 22.5261307
+      },
+      {
+        "lat": 63.5225741,
+        "lng": 22.5261187
+      }
+    ],
+    "wings": [
+      {
+        "from": {
+          "lat": 63.5225848,
+          "lng": 22.5267943
+        },
+        "to": {
+          "lat": 63.5226526,
+          "lng": 22.5261387
+        },
+        "width": 17.4
+      },
+      {
+        "from": {
+          "lat": 63.5227375,
+          "lng": 22.5265387
+        },
+        "to": {
+          "lat": 63.5224916,
+          "lng": 22.5264108
+        },
+        "width": 11.8
+      },
+      {
+        "from": {
+          "lat": 63.5225697,
+          "lng": 22.5269043
+        },
+        "to": {
+          "lat": 63.5225813,
+          "lng": 22.5267925
+        },
+        "width": 6.6
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 7,
+  "roof": {
+    "kind": "gable",
+    "pitch": 1.1,
+    "overhang": 0.5
+  },
+  "towers": [
+    {
+      "center": {
+        "lat": 63.5226465,
+        "lng": 22.5261228
+      },
+      "size": 6,
+      "height": 20,
+      "spire": 14
+    }
+  ],
+  "parts": [
+    "door"
+  ],
+  "palette": {
+    "wall": "#e2b852",
+    "roof": "#4f7a55",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#7a4a2a",
+    "spire": "#4f7a55"
+  },
+  "guesses": [
+    {
+      "field": "floorHeight",
+      "guess": true,
+      "evidence": "No page gives the wall height"
+    },
+    {
+      "field": "towers[0].center",
+      "guess": true,
+      "evidence": "Placed on the footprint's west arm; pages say west tower"
+    },
+    {
+      "field": "towers[0].height",
+      "guess": true
+    },
+    {
+      "field": "towers[0].spire",
+      "guess": true
+    },
+    {
+      "field": "roof.pitch",
+      "guess": true,
+      "evidence": "About 48°, typical of a cross church"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "Green from the 1970 stamp; today's colour not confirmed"
+    },
+    {
+      "field": "footprint.wings",
+      "guess": true,
+      "evidence": "Three rectangles drawn along the OSM walls: nave 33×17 m, transept 28×12 m, chancel 6×7 m. The small north-east porch and the wider south-east block in OSM are left out"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 122048817, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/122048817"
+    },
+    {
+      "fact": "Wooden cross church with west tower, mainly from 1708",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/pettersl/svohist5/kyrkanlp.htm"
+    },
+    {
+      "fact": "Yellow church (drawing, still standing)",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/illustra/nkby1808.html"
+    },
+    {
+      "fact": "Green-painted sheet-metal roof on the 1970 stamp",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/filateli/fil_frim.htm"
+    },
+    {
+      "fact": "Spire with a weathercock",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/utsi1855.htm"
+    },
+    {
+      "fact": "Tower clock from 1889",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/urverklp.htm"
+    },
+    {
+      "fact": "Yellow wooden church by a river (photo caption)",
+      "url": "https://yle.fi/a/7-10036038"
+    },
+    {
+      "fact": "Copper roof laid 1991–92",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/kyrkan92.html"
+    }
+  ]
+}

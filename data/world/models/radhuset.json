@@ -1,0 +1,107 @@
+{
+  "slug": "radhuset",
+  "name": "Rådhuset",
+  "placeId": "radhuset",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 120878831,
+    "polygon": [
+      {
+        "lat": 63.5219791,
+        "lng": 22.5270345
+      },
+      {
+        "lat": 63.5218039,
+        "lng": 22.5269238
+      },
+      {
+        "lat": 63.5218269,
+        "lng": 22.5267692
+      },
+      {
+        "lat": 63.5219612,
+        "lng": 22.5268564
+      },
+      {
+        "lat": 63.5219976,
+        "lng": 22.5268152
+      },
+      {
+        "lat": 63.5220213,
+        "lng": 22.5265266
+      },
+      {
+        "lat": 63.5220927,
+        "lng": 22.5265561
+      },
+      {
+        "lat": 63.5220508,
+        "lng": 22.5270642
+      },
+      {
+        "lat": 63.5219791,
+        "lng": 22.5270345
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 3.5,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.8,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#e6c25a",
+    "roof": "#8c3a2e",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#5e3b24"
+  },
+  "guesses": [
+    {
+      "field": "footprint.osmWay",
+      "guess": true,
+      "evidence": "Untagged OSM way at our rådhuset point (6 m away)"
+    },
+    {
+      "field": "floors",
+      "guess": true
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "palette.roof",
+      "guess": true,
+      "evidence": "No page states the roof colour"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 120878831, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/120878831"
+    },
+    {
+      "fact": "Building from 1729, wing towards Sollefteågatan from 1852",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/JH/JH_P/Jhph001s.htm"
+    },
+    {
+      "fact": "Courtyard enclosed by the wings (L plan)",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/2225/2225_12F.html"
+    },
+    {
+      "fact": "Yellow rådhus at the end of the street",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/NN/NN_B/NNBV0612.HTM"
+    },
+    {
+      "fact": "Oldest part from 1729, survived the 1858 fire",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/hedstrom/op/kartpott.htm"
+    }
+  ]
+}
