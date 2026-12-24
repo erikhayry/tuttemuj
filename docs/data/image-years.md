@@ -8,12 +8,12 @@ Check of `images[].year` in `data/pages/**.json` (issue #133, follows #100). Don
 - 7 859 image facts in all, 4 491 of them with a year (57 %).
 - Sample: 40 facts picked at random (fixed seed) from all facts with a year. For each, the page text around `[bild n]` was read.
 
-| Where the year comes from | Count | Verdict |
-| --- | ---: | --- |
-| The caption or photo credit dates the image ("Foto: … 2005", drawing dated, postcard stamp) | 25 | right |
-| The page title or a section heading dates the whole photo set (e.g. "the ice break-up of 10 April 2024", "a photo walk in summer 1973") | 12 | right |
-| A news photo with no own date, given the year of the news article it belongs to | 2 | plausible |
-| A section heading that is the **date the photo was added to the site**, not when it was taken | 1 | wrong |
+| Where the year comes from                                                                                                               | Count | Verdict   |
+| --------------------------------------------------------------------------------------------------------------------------------------- | ----: | --------- |
+| The caption or photo credit dates the image ("Foto: … 2005", drawing dated, postcard stamp)                                             |    25 | right     |
+| The page title or a section heading dates the whole photo set (e.g. "the ice break-up of 10 April 2024", "a photo walk in summer 1973") |    12 | right     |
+| A news photo with no own date, given the year of the news article it belongs to                                                         |     2 | plausible |
+| A section heading that is the **date the photo was added to the site**, not when it was taken                                           |     1 | wrong     |
 
 None of the 40 years belonged to something else in the same paragraph (a build year, an event). The skill's "only when stated" rule holds well for captions.
 
