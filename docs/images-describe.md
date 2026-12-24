@@ -44,3 +44,32 @@ All 30 have places because the queue starts with images the page already ties to
 - Street points are midpoints, so camera points from streets are rough. Building points work better.
 - Aerial photos and the town model are common and need their own handling (no ground camera).
 - Gazetteer points close together (church, bell tower) are sometimes not exact enough to check left/right order.
+
+## Batch 3 (#208, skill version 3)
+
+15 batches of 20. Queue order: captions that name a camera spot or a compass direction first (about 105 of 15,725 alts), then photos from before 1950 (page year, or an old year in the caption), then the rest. Batches 1–7 and 11–15 were mostly old photos; batches 8–10 were compass captions, mostly 1950–2010.
+
+| Measure                           | Count                                       |
+| --------------------------------- | ------------------------------------------- |
+| Images described                  | 300                                         |
+| With at least one gazetteer place | 268                                         |
+| With a camera point               | 47 (3 high, 12 medium, 32 low); 0 panoramas |
+| Era before 1950                   | 206                                         |
+| Gems                              | 54 (18 %, more than the ~1 in 10 aimed at)  |
+
+### Spot checks (judged by hand)
+
+| Image                                            | Result                                                                                                                                      |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `bilder/diverse/VYFRKT2.JPG` (from church tower) | Good, high. The caption names the tower and the direction; the bell tower east of the church shows where the OSM centres put it.            |
+| `bilder/hus/KYRKOBOM.JPG` (toll bar, 1880s)      | Good, medium. Bell tower right of and behind the church: camera at the east end of the bridge, south of the line between their OSM centres. |
+| `bilder/birck3/285DYHRS.JPG` (square)            | Good, medium. Two buildings line up in the right order (316° left, 339° right) from a point on the square.                                  |
+| `bilder/fakta/ESPENSYN.JPG`                      | Plausible, low. Bell tower (240°) left of the church (247°); one pair of close points, so low.                                              |
+| `bilder/diverse/ALVVYJLB.JPG`                    | Rule held. The caption's point contradicts what the picture shows, so no camera.                                                            |
+
+### What we learned
+
+- OSM footprint centres (`place-osm.json` `centre`) fix the church / bell tower order: the bell tower lies east of the church. Left/right checks now work.
+- Compass captions on address pages give many cameras, but only low ones: the address points are rough and the pictures are mostly after 1950.
+- Captions are often copied between pages and do not fit the picture (about 10 cases). AI-colourised or AI-made images (sparkle watermark) are common and not marked on the page.
+- "sett norrifrån"-style captions are not yet caught by the spot pattern.

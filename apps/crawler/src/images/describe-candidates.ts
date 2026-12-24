@@ -29,20 +29,38 @@ const located = (page: PageExtraction, names: readonly string[]): LocatedPlace[]
   );
 
 /**
- * Does the caption or page title say where the photo was taken from ("från …", "utsikt från … mot
- * …", "taget från …")? Those give the best camera points, so they come first (#131).
+ * Does the caption say where the photo was taken from? Only the image's own alt text counts, not the
+ * page title: titles like "Brev från hembygden" are story names, not camera spots (#208). Only
+ * phrases that name a spot: "från X mot Y", "utsikt från", "vy från", "taget/tagen från",
+ * "sett/sedd från", or a compass direction ("mot nordost"), which gives the bearing.
  */
-const SPOT = /(^|[^a-zåäö])(från(?! +(år +)?\d)|utsikt|taget|tagen|sett mot)(?![a-zåäö])/i;
-export const namesCameraSpot = (c: Pick<DescribeCandidate, "image" | "page">): boolean =>
-  SPOT.test(c.image.alt ?? "") || SPOT.test(c.page.title);
+const W = "(?![a-zåäö])"; // a word end, so "från" does not match "frånvaro"
+const SPOT = new RegExp(
+  [
+    `(^|[^a-zåäö])från${W}(?! +(år +)?\\d).{2,60}?[^a-zåäö]mot${W}`,
+    `(^|[^a-zåäö])(utsikt|vy|vyn|taget|tagen|tagna|sett|sedd|sedda) +från${W}`,
+    `(^|[^a-zåäö])mot +(norr|söder|öster|väster|nordost|nordväst|sydost|sydväst)${W}`,
+  ].join("|"),
+  "i",
+);
+export const namesCameraSpot = (c: Pick<DescribeCandidate, "image">): boolean =>
+  SPOT.test(c.image.alt ?? "");
+
+/**
+ * Is the photo old (before 1950)? The page's year for the image, or else a year in the caption
+ * ("1920-talet", "år 1935"). Photo gems need old photos with camera points (#203, #208).
+ */
+const OLD_YEAR = /(^|[^0-9])(18[0-9]{2}|19[0-4][0-9])($|[^0-9])/;
+export const isOldPhoto = (c: Pick<DescribeCandidate, "image" | "fact">): boolean =>
+  c.fact?.year !== undefined ? c.fact.year < 1950 : OLD_YEAR.test(c.image.alt ?? "");
 
 /** A stable shuffle: the same images come up every run, spread over many pages and sections. */
 const hash = (s: string) => createHash("sha1").update(s).digest("hex");
 
 /**
  * Showable images not described yet, at most one per page. Images whose caption names the camera
- * spot come first, then images whose page facts name a located place, then the rest, each group in
- * a stable shuffled order.
+ * spot come first, then old photos (before 1950), then images whose page facts name a located place,
+ * then the rest, each group in a stable shuffled order.
  */
 export function describeCandidates(opts: {
   pages: readonly PageExtraction[];
@@ -67,6 +85,8 @@ export function describeCandidates(opts: {
     });
     const best =
       options.find((o) => namesCameraSpot(o)) ??
+      options.find((o) => isOldPhoto(o) && o.located.length > 0) ??
+      options.find((o) => isOldPhoto(o)) ??
       options.find((o) => o.located.length > 0) ??
       options[0];
     if (best) {
@@ -77,6 +97,7 @@ export function describeCandidates(opts: {
   return out.sort(
     (a, b) =>
       Number(namesCameraSpot(b)) - Number(namesCameraSpot(a)) ||
+      Number(isOldPhoto(b)) - Number(isOldPhoto(a)) ||
       Number(b.located.length > 0) - Number(a.located.length > 0) ||
       hash(a.image.url).localeCompare(hash(b.image.url)),
   );
