@@ -12,6 +12,7 @@ export * from "./eval.ts";
 export * from "./extraction-model.ts";
 export * from "./gazetteer.ts";
 export * from "./image-class.ts";
+export * from "./image-scene.ts";
 export * from "./names.ts";
 export * from "./nearby.ts";
 export * from "./no-content.ts";
