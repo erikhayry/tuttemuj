@@ -1,0 +1,115 @@
+{
+  "slug": "vattentornet",
+  "name": "Vattentornet",
+  "placeId": "vattentornet",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmNode": 438696662,
+    "polygon": [
+      {
+        "lat": 63.5241568,
+        "lng": 22.5378132
+      },
+      {
+        "lat": 63.5241568,
+        "lng": 22.5381354
+      },
+      {
+        "lat": 63.5243006,
+        "lng": 22.5381354
+      },
+      {
+        "lat": 63.5243006,
+        "lng": 22.5378132
+      },
+      {
+        "lat": 63.5241568,
+        "lng": 22.5378132
+      }
+    ]
+  },
+  "shape": "waterTower",
+  "years": {
+    "built": 1964
+  },
+  "floors": 1,
+  "floorHeight": 3,
+  "roof": {
+    "kind": "flat",
+    "pitch": 0
+  },
+  "waterTower": {
+    "height": 60,
+    "shaft": 7,
+    "tank": 14,
+    "tankHeight": 9,
+    "cap": 1.5,
+    "windows": 2.5
+  },
+  "parts": [],
+  "palette": {
+    "wall": "#c9c6bd",
+    "roof": "#6f7378",
+    "trim": "#efece4",
+    "window": "#3a4656",
+    "door": "#5a4a3a"
+  },
+  "guesses": [
+    {
+      "field": "footprint.polygon",
+      "guess": true,
+      "evidence": "OSM has the tower only as a point (node 438696662); a 16 m square is drawn round it"
+    },
+    {
+      "field": "waterTower.shaft",
+      "guess": true,
+      "evidence": "No page gives the shaft's width"
+    },
+    {
+      "field": "waterTower.tank",
+      "guess": true,
+      "evidence": "No page gives the tank's width; 14 m holds the stated 600 m³ in about 4 m of water, leaving room for the café"
+    },
+    {
+      "field": "waterTower.tankHeight",
+      "guess": true,
+      "evidence": "Chosen so the shaft below the tank is about 46 m, the height of the mural in the lift shaft"
+    },
+    {
+      "field": "waterTower.cap",
+      "guess": true
+    },
+    {
+      "field": "waterTower.windows",
+      "guess": true,
+      "evidence": "The café sits at the top of the tower; the band's height is guessed"
+    },
+    {
+      "field": "palette",
+      "guess": true,
+      "evidence": "No page states the colours; plain grey concrete is assumed"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Location: OSM node 438696662 (man_made=water_tower, year=1964), © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/node/438696662"
+    },
+    {
+      "fact": "A bit over 60 m tall, with a lift and a café",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/bidrag/pensarla/stadiljus16.html"
+    },
+    {
+      "fact": "Built 1963–1964, tank volume 600 m³",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/minnesst/vattento.htm"
+    },
+    {
+      "fact": "A 46 m tall mural in the lift shaft (1996)",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/diverse/adastra.htm"
+    },
+    {
+      "fact": "Café Panorama at the very top",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/jt/panorama84.html"
+    }
+  ]
+}

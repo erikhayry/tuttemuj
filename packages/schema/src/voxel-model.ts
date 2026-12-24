@@ -64,6 +64,26 @@ export const BridgeDeck = Schema.Struct({
 export type BridgeDeck = typeof BridgeDeck.Type;
 
 /**
+ * A round water tower for `shape: "waterTower"`: a shaft, a wider tank on top, and a low cap.
+ * It stands on the footprint's centre; all sizes are metres.
+ */
+export const WaterTower = Schema.Struct({
+  /** From the ground to the top of the cap. */
+  height: Schema.Number.check(Schema.isGreaterThan(0)),
+  /** Diameter of the shaft. */
+  shaft: Schema.Number.check(Schema.isGreaterThan(0)),
+  /** Diameter of the tank. */
+  tank: Schema.Number.check(Schema.isGreaterThan(0)),
+  /** Height of the tank's wall. */
+  tankHeight: Schema.Number.check(Schema.isGreaterThan(0)),
+  /** Height of the cap (a low cone) on top of the tank. */
+  cap: Schema.Number.check(Schema.isGreaterThanOrEqualTo(0)),
+  /** Height of the window band at the top of the tank (a café or a lookout), 0 for none. */
+  windows: Schema.optionalKey(Schema.Number.check(Schema.isGreaterThanOrEqualTo(0))),
+});
+export type WaterTower = typeof WaterTower.Type;
+
+/**
  * One straight wing of a building: a rectangle along the line `from` → `to`, `width` metres across.
  * For a messy OSM outline (the church's blob), a few wings give clean walls and one roof ridge each.
  */
@@ -71,6 +91,10 @@ export const Wing = Schema.Struct({
   from: GeoPoint,
   to: GeoPoint,
   width: Schema.Number.check(Schema.isGreaterThan(0)),
+  /** Wall height of this wing in metres, e.g. a lower chancel. Defaults to floors × floorHeight. */
+  height: Schema.optionalKey(Schema.Number.check(Schema.isGreaterThan(0))),
+  /** This wing's own roof. Defaults to the spec's `roof`. */
+  roof: Schema.optionalKey(Roof),
 });
 export type Wing = typeof Wing.Type;
 
@@ -111,10 +135,14 @@ export const VoxelModelSpec = Schema.Struct({
   /** Metres per voxel. Every model uses the same size so they fit one world. */
   voxelSize: Schema.Literals([0.5, 1]),
   footprint: Schema.Struct({
-    osmWay: Schema.Int,
+    /** The OSM way the outline was copied from. */
+    osmWay: Schema.optionalKey(Schema.Int),
+    /** For a building OSM draws as a point (the water tower): the node the polygon is built around. */
+    osmNode: Schema.optionalKey(Schema.Int),
     /**
      * The way's outline, closed (last point = first). Copied from OSM, © OpenStreetMap contributors.
-     * For a bridge (a line in OSM) it is a rectangle around the line, built by hand.
+     * For a bridge (a line in OSM) it is a rectangle around the line, built by hand; for a water
+     * tower (a point in OSM) a square around the node.
      */
     polygon: Schema.Array(GeoPoint),
     /**
@@ -124,7 +152,7 @@ export const VoxelModelSpec = Schema.Struct({
     wings: Schema.optionalKey(Schema.Array(Wing)),
   }),
   /** What to build. Defaults to "building" (walls and a roof). */
-  shape: Schema.optionalKey(Schema.Literals(["building", "bridge"])),
+  shape: Schema.optionalKey(Schema.Literals(["building", "bridge", "waterTower"])),
   /** True when the building is gone; the world can show it as a "then" model. */
   historic: Schema.optionalKey(Schema.Boolean),
   /** Years the pages give: when it was built and when it was lost (burned, torn down). */
@@ -137,6 +165,8 @@ export const VoxelModelSpec = Schema.Struct({
   towers: Schema.optionalKey(Schema.Array(Tower)),
   /** Only for `shape: "bridge"`. */
   bridge: Schema.optionalKey(BridgeDeck),
+  /** Only for `shape: "waterTower"`. */
+  waterTower: Schema.optionalKey(WaterTower),
   /** Small extra parts the generator knows how to place. */
   parts: Schema.Array(Schema.Literals(["chimney", "door"])),
   palette: Palette,
