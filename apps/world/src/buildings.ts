@@ -15,6 +15,8 @@ export const buildingMesh = (grid: Grid) => {
   const mesh = new THREE.InstancedMesh(box, new THREE.MeshLambertMaterial(), count);
   const m = new THREE.Matrix4();
   const colour = new THREE.Color();
+  /** Building number of each instance, so `hide` can find a building's boxes. */
+  const owner = new Uint16Array(count);
   let n = 0;
   for (let y = 0; y < height; y++)
     for (let x = 0; x < width; x++) {
@@ -29,13 +31,22 @@ export const buildingMesh = (grid: Grid) => {
         -(y + 0.5) * cellSize,
       );
       mesh.setMatrixAt(n, m);
+      owner[n] = b;
       mesh.setColorAt(
         n,
         colour.set(storeys >= 6 ? churchRoof : (roofColours[b % roofColours.length] ?? 0)),
       );
       n++;
     }
-  return mesh;
+
+  /** Squash the boxes of these buildings to nothing (a voxel model stands there now). */
+  const hide = (buildings: ReadonlySet<number>) => {
+    const zero = new THREE.Matrix4().makeScale(0, 0, 0);
+    for (let i = 0; i < count; i++) if (buildings.has(owner[i] ?? 0)) mesh.setMatrixAt(i, zero);
+    mesh.instanceMatrix.needsUpdate = true; // re-upload the matrices to the GPU
+    mesh.computeBoundingSphere();
+  };
+  return { mesh, hide };
 };
 
 export const lights = () => {

@@ -56,6 +56,27 @@ export const WorldMarker = Schema.Struct({
 });
 export type WorldMarker = typeof WorldMarker.Type;
 
+/**
+ * Where a voxel model (apps/world/public/models) sits in the world. build-grid copies it from
+ * public/models/index.json and projects the origin with the world's own projection.
+ */
+export const WorldModel = Schema.Struct({
+  slug: Schema.String,
+  /** File name under public/models/. */
+  file: Schema.String,
+  /** Grid metres (east, north) of the model's origin, from the bbox's south-west corner. */
+  x: Schema.Number,
+  y: Schema.Number,
+  /** Radians: turn the model's local frame by this to get east/north (packages/voxel). */
+  angle: Schema.Number,
+  voxelSize: Schema.Number,
+  /** Voxel (x, y) of the origin inside the model. */
+  originCell: Schema.Tuple([Schema.Number, Schema.Number]),
+  /** Building numbers (as in `building`) whose boxes the model replaces. */
+  buildings: Schema.Array(Schema.Number),
+});
+export type WorldModel = typeof WorldModel.Type;
+
 /** apps/world/data/grid.json: the rasterised town, cells row by row from the south-west. */
 export const WorldGrid = Schema.Struct({
   attribution: Schema.String,
@@ -69,5 +90,7 @@ export const WorldGrid = Schema.Struct({
   /** Run-length pairs [heightInStoreys, count]; 0 = no building. */
   storeys: Schema.Array(Schema.Tuple([Schema.Number, Schema.Number])),
   markers: Schema.Array(WorldMarker),
+  /** Voxel models drawn in place of their buildings' boxes (#130). */
+  models: Schema.Array(WorldModel),
 });
 export type WorldGrid = typeof WorldGrid.Type;

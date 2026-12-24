@@ -87,3 +87,22 @@ export const VoxelModelSpec = Schema.Struct({
   sources: Schema.Array(ModelSource),
 });
 export type VoxelModelSpec = typeof VoxelModelSpec.Type;
+
+/** One row of apps/world/public/models/index.json: where a built model sits on the map. */
+export const VoxelModelIndexEntry = Schema.Struct({
+  slug: Schema.NonEmptyString,
+  name: Schema.NonEmptyString,
+  file: Schema.NonEmptyString,
+  /** The OSM way the footprint came from; the world hides this building's box. */
+  osmWay: Schema.Int,
+  voxelSize: Schema.Number,
+  /** [x, y, z] in voxels; z is up. */
+  size: Schema.Tuple([Schema.Int, Schema.Int, Schema.Int]),
+  /** Lat/lng of the footprint's centroid, the model's local origin. */
+  origin: GeoPoint,
+  /** Voxel (x, y) of the origin. */
+  originCell: Schema.Tuple([Schema.Number, Schema.Number]),
+  /** Radians counter-clockwise from east. The model was turned by -angle; turn it back by +angle. */
+  angle: Schema.Number,
+});
+export type VoxelModelIndexEntry = typeof VoxelModelIndexEntry.Type;

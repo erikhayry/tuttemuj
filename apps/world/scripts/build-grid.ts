@@ -6,9 +6,11 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { GroundTypes, OsmCentre, PlaceEntity, WorldGrid, type WorldMarker } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { cellSize } from "./bbox.ts";
-import { areaGround, lineStyle, storeysOf } from "./classify.ts";
+import { areaGround, lineStyle } from "./classify.ts";
+import { worldModels } from "./models.ts";
 import { projector } from "./project.ts";
 import { type Pt, Raster } from "./raster.ts";
+import { extraBlocks, storeysFor, used } from "./storeys.ts";
 
 const read = (rel: string) => JSON.parse(readFileSync(new URL(rel, import.meta.url), "utf8"));
 const osm = Schema.decodeUnknownSync(OsmCentre)(read("../data/osm-centre.json"));
@@ -51,13 +53,26 @@ for (const { f, style } of lines)
     ground.strokeLine(toCell(r), style.halfWidthM / cellSize, g(style.ground));
 
 const buildings = osm.features.filter((f) => f.tags.building);
-buildings.forEach((f, i) => {
-  for (const r of f.rings) {
+const buildingOf = new Map<number, number>();
+const paintBuilding = (
+  rings: ReadonlyArray<ReadonlyArray<readonly [number, number]>>,
+  n: number,
+  s: number,
+) => {
+  for (const r of rings) {
     const cells = toCell(r);
     ground.fillPolygon(cells, g("building"));
-    building.fillPolygon(cells, i + 1);
-    storeys.fillPolygon(cells, storeysOf(f.tags));
+    building.fillPolygon(cells, n);
+    storeys.fillPolygon(cells, s);
   }
+};
+buildings.forEach((f, i) => {
+  buildingOf.set(f.id, i + 1);
+  paintBuilding(f.rings, i + 1, storeysFor(f));
+});
+// Landmarks with no OSM footprint (e.g. the water tower) get numbers after the OSM buildings.
+extraBlocks.forEach((b, i) => {
+  paintBuilding([b.ring], buildings.length + i + 1, b.storeys);
 });
 
 const markers: WorldMarker[] = places.flatMap((p) => {
@@ -70,7 +85,8 @@ const markers: WorldMarker[] = places.flatMap((p) => {
 });
 
 const grid = WorldGrid.make({
-  attribution: "Derived from © OpenStreetMap contributors, ODbL",
+  attribution:
+    "Derived from © OpenStreetMap contributors, ODbL; building storeys © Maanmittauslaitos, CC BY 4.0",
   cellSize,
   width,
   height,
@@ -78,8 +94,10 @@ const grid = WorldGrid.make({
   building: building.rle(),
   storeys: storeys.rle(),
   markers,
+  models: worldModels(proj, buildingOf),
 });
 writeFileSync(new URL("../data/grid.json", import.meta.url), `${JSON.stringify(grid)}\n`);
 console.log(
-  `Grid ${width}×${height} (${cellSize} m), ${buildings.length} buildings, ${lines.length} lines, ${areas.length} areas, ${markers.length} markers.`,
+  `Grid ${width}×${height} (${cellSize} m), ${buildings.length} buildings, ${lines.length} lines, ${areas.length} areas, ${markers.length} markers, ${grid.models.length} models.`,
 );
+console.log(`Storeys from: ${JSON.stringify(used)}, ${extraBlocks.length} extra landmark blocks.`);

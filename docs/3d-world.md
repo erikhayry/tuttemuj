@@ -95,10 +95,10 @@ covers the bbox (E 276.8–279.0 km, N 7 050.3–7 052.8 km). The whole-country 
 (`geopackage_maasto/mtkmaasto.zip`) is 22 GB: never needed. To rebuild:
 
 1. `mkdir -p .cache/mml/Q3331R`, download the zip into `.cache/mml/`, unzip into the folder.
-2. `pnpm --filter @tuttemuj/world-scripts heights` (one Overpass request, cached in
+2. `pnpm --filter @tuttemuj/world heights` (one Overpass request, cached in
    `.cache/world/osm-buildings.json`).
 
-No GDAL: the GML is read with a regex (`scripts/world/src/mml.ts`), projected with
+No GDAL: the GML is read with a regex (`apps/world/scripts/heights/mml.ts`), projected with
 `proj4` and clipped with `polygon-clipping` (both pure JS).
 
 **MTK fields.** Each `Rakennus` has `kerrosluku` (0 undefined, 1 = 1–2 storeys,
@@ -113,12 +113,28 @@ footprint wins if it covers ≥ 30 %.
 **Storeys rule (ours).** MML "3+" → 3. MML "1–2" → 1 for holiday/other uses (sheds,
 saunas) or a small OSM type (shed, garage, carport, hut, roof, sauna, barn), else 2. No
 match → default by OSM type: small types 1, apartments/church 3, else 2. Own overrides
-(church tower, water tower) come later.
+are in `data/world/height-overrides.json` (schema `HeightOverridesFile`, #130): the church
+(6 storeys, shown only if its voxel model fails to load) and the water tower, which has no
+OSM footprint and is added as a 12 m square block of 10 storeys (guessed).
 
 **Result (2026-12-24).** 1 728 OSM buildings, 1 907 MML buildings in the padded box.
 1 604 matched (93 %), median overlap 0.68 (10th percentile 0.47). Storeys: 1 → 674,
 2 → 1 020, 3 → 34. Only 33 MML buildings in the centre are "3+". The 124 unmatched are
 almost all `building=yes` (53 with some overlap under 30 %, 71 with none).
+
+## 2c. Voxel models in the viewer (#130)
+
+`build-grid` reads `apps/world/public/models/index.json` and writes each model's grid
+position, angle and the building number it replaces into `grid.json` (`models`). The viewer
+loads every `.vox` with three.js `VOXLoader`, greedy-meshes it (`buildMesh`), bakes the
+placement into the geometry (origin voxel → grid metres, turned by **+angle**, height ×
+`heightScale` like the boxes) and merges all models into one mesh: one draw call. Once loaded,
+the replaced buildings' boxes are squashed to nothing; if a model fails, its box stays.
+`?model=<slug>` starts the view over a model.
+
+Measured (desktop Chrome, 2026-12-24): 3 models, 94 KB of `.vox`, 17 496 triangles, 77 ms
+from start of load to mesh in the scene, 60 fps. The boxes are 20 859 instances
+(250 k triangles), so the models add ~7 %. No `.glb` export needed yet.
 
 ## 3. Pipeline
 

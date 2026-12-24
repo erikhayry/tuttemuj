@@ -8,7 +8,7 @@
  */
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
-import { VoxelModelSpec } from "@tuttemuj/schema";
+import { type VoxelModelIndexEntry, VoxelModelSpec } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { build, preview, toVox } from "../src/index.ts";
 
@@ -21,7 +21,7 @@ const previewDir = flag >= 0 ? process.argv[flag + 1] : undefined;
 await mkdir(outDir, { recursive: true });
 if (previewDir) await mkdir(previewDir, { recursive: true });
 
-const index = [];
+const index: Array<VoxelModelIndexEntry> = [];
 for (const file of (await readdir(specDir)).filter((f) => f.endsWith(".json")).sort()) {
   // Validate at the I/O boundary: a bad spec fails here with a readable schema error.
   const spec = Schema.decodeUnknownSync(VoxelModelSpec)(
@@ -35,11 +35,12 @@ for (const file of (await readdir(specDir)).filter((f) => f.endsWith(".json")).s
     slug: spec.slug,
     name: spec.name,
     file: `${spec.slug}.vox`,
+    osmWay: spec.footprint.osmWay,
     voxelSize: spec.voxelSize,
     size: [grid.w, grid.d, grid.h],
     origin: frame.origin,
     originCell,
-    // Radians, counter-clockwise from east. Rotate the model by -angle around originCell to place it.
+    // Radians, counter-clockwise from east. The model was turned by -angle; turn it by +angle around originCell to place it.
     angle: Number(frame.angle.toFixed(4)),
   });
   console.log(
