@@ -10,6 +10,7 @@ export * from "./entities.ts";
 export * from "./env.ts";
 export * from "./eval.ts";
 export * from "./extraction-model.ts";
+export * from "./game-themes.ts";
 export * from "./gazetteer.ts";
 export * from "./image-class.ts";
 export * from "./names.ts";
