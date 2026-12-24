@@ -23,6 +23,31 @@ const cellTexture = (grid: Grid, tiles: Record<GroundType, TileName>) => {
 };
 
 /**
+ * Historic mode (#171) hides buildings not built yet; this repaints their footprint cells
+ * (grey "building" ground) as grass in both cell maps, and puts them back when shown again.
+ */
+export const groundClearer = (grid: Grid, material: THREE.ShaderMaterial) => {
+  const building = GroundTypes.indexOf("building");
+  const maps = [
+    { tex: material.uniforms.uCells?.value, tiles: groundTile },
+    { tex: material.uniforms.uCellsWinter?.value, tiles: winterGroundTile },
+  ].flatMap(({ tex, tiles }) =>
+    tex instanceof THREE.DataTexture && tex.image.data instanceof Uint8Array
+      ? [{ tex, data: tex.image.data, base: tex.image.data.slice(), grass: tileIndex(tiles.grass) }]
+      : [],
+  );
+  return (hidden: ReadonlySet<number>) => {
+    for (const { tex, data, base, grass } of maps) {
+      grid.buildingCells.forEach((b, i) => {
+        const clear = b !== 0 && hidden.has(b) && grid.groundCells[i] === building;
+        data[i] = clear ? grass : (base[i] ?? 0);
+      });
+      tex.needsUpdate = true; // re-upload the cell map to the GPU
+    }
+  };
+};
+
+/**
  * The ground shader. It looks up the cell's tile index, then picks the pixel from the
  * atlas by world position, so tiles run on seamlessly across cells. Near a border with
  * another kind of cell it lays an edge tile (kerb, verge, shore) over that, turned to

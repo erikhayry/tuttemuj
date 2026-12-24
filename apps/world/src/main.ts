@@ -24,10 +24,10 @@ scene.background = new THREE.Color(0x1c1c24);
 const markers = markerLayer(grid.markers);
 const ground = groundMesh(grid);
 const buildings = buildingMesh(grid);
-const tickTiles = applyTiles(grid, ground, buildings.mesh);
+const tiles = applyTiles(grid, ground, buildings.mesh);
 scene.add(ground, buildings.mesh, markers.mesh, ...lights());
 
-const history = attachHistory(buildings.hide);
+const history = attachHistory(buildings.hide, tiles.clearGround);
 
 // Voxel models load in the background; their buildings' boxes show until then.
 const t0 = performance.now();
@@ -97,7 +97,7 @@ renderer.setAnimationLoop((now) => {
   const dt = Math.min(0.1, (now - last) / 1000); // cap, so a hidden tab doesn't teleport the walker
   if (playing) play?.step(dt, now);
   else step(dt);
-  tickTiles(now);
+  tiles.tick(now);
   last = now;
   view.update(innerWidth / innerHeight);
   markers.update(view.state.viewWidth);

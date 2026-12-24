@@ -181,8 +181,11 @@ export const VoxelModelIndexEntry = Schema.Struct({
   slug: Schema.NonEmptyString,
   name: Schema.NonEmptyString,
   file: Schema.NonEmptyString,
-  /** The OSM way the footprint came from; the world hides this building's box. */
-  osmWay: Schema.Int,
+  /**
+   * The OSM way the footprint came from; the world hides this building's box.
+   * Missing for a building OSM draws as a point (the water tower): there is no box to hide.
+   */
+  osmWay: Schema.optionalKey(Schema.Int),
   /** Copied from the spec: a gone building, shown only in its years (#171). */
   historic: Schema.optionalKey(Schema.Boolean),
   years: Schema.optionalKey(ModelYears),
