@@ -20,4 +20,5 @@ export * from "./person-entity.ts";
 export * from "./place-entity.ts";
 export * from "./place-kind.ts";
 export * from "./source.ts";
+export * from "./voxel-model.ts";
 export * from "./world.ts";

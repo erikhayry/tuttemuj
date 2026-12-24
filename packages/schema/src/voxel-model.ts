@@ -1,0 +1,89 @@
+// A recipe for one pixel-style 3D (voxel) model of a Nykarleby building (data/world/models/<slug>.json).
+// `packages/voxel` turns it into a MagicaVoxel .vox file. Only our own facts and numbers live here:
+// a footprint from OpenStreetMap (ODbL), sizes, a palette, and the sourceUrls each fact came from.
+import { Schema } from "effect";
+import { GeoPoint } from "./gazetteer.ts";
+import { SourceUrl } from "./source.ts";
+
+/** A colour as "#rrggbb". */
+export const HexColor = Schema.String.check(Schema.isPattern(/^#[0-9a-f]{6}$/));
+export type HexColor = typeof HexColor.Type;
+
+/**
+ * Roof shapes the generator can build on any footprint.
+ * - gable: ridge along each wing's long side, vertical gable ends.
+ * - hip: slopes up from every wall (works for cross and L plans).
+ * - mansard: a gable roof with a steep lower and a flat upper slope ("brutet tak").
+ * - flat: no slope.
+ */
+export const RoofKind = Schema.Literals(["gable", "hip", "mansard", "flat"]);
+export type RoofKind = typeof RoofKind.Type;
+
+export const Roof = Schema.Struct({
+  kind: RoofKind,
+  /** Rise per metre of run (1 = 45°). The mansard's lower slope; its upper slope is a quarter of this. */
+  pitch: Schema.Number.check(Schema.isBetween({ minimum: 0, maximum: 3 })),
+  /** Metres the roof overhangs the walls. 0 or 0.5 reads best from above. */
+  overhang: Schema.optionalKey(Schema.Number),
+});
+export type Roof = typeof Roof.Type;
+
+/** A square tower with a pointed spire, e.g. a church's west tower. */
+export const Tower = Schema.Struct({
+  center: GeoPoint,
+  /** Side of the square tower, in metres. */
+  size: Schema.Number,
+  /** Height of the tower walls from the ground, in metres. */
+  height: Schema.Number,
+  /** Height of the spire on top of the walls, in metres. */
+  spire: Schema.Number,
+});
+export type Tower = typeof Tower.Type;
+
+export const Palette = Schema.Struct({
+  wall: HexColor,
+  roof: HexColor,
+  /** Corners and the eave line. */
+  trim: HexColor,
+  window: HexColor,
+  door: HexColor,
+  /** Tower roof and spire. Defaults to `roof`. */
+  spire: Schema.optionalKey(HexColor),
+});
+export type Palette = typeof Palette.Type;
+
+/** Where one number or colour in the spec came from. */
+export const ModelSource = Schema.Struct({
+  /** What this source backs, in our own short words, e.g. "yellow walls". */
+  fact: Schema.String,
+  sourceUrl: Schema.optionalKey(SourceUrl),
+  /** For sources off nykarlebyvyer.nu: OpenStreetMap, Wikipedia… */
+  url: Schema.optionalKey(Schema.String),
+});
+export type ModelSource = typeof ModelSource.Type;
+
+export const VoxelModelSpec = Schema.Struct({
+  slug: Schema.NonEmptyString,
+  name: Schema.NonEmptyString,
+  /** The id in data/entities/places.json. */
+  placeId: Schema.NonEmptyString,
+  /** Metres per voxel. Every model uses the same size so they fit one world. */
+  voxelSize: Schema.Literals([0.5, 1]),
+  footprint: Schema.Struct({
+    osmWay: Schema.Int,
+    /** The way's outline, closed (last point = first). Copied from OSM, © OpenStreetMap contributors. */
+    polygon: Schema.Array(GeoPoint),
+  }),
+  floors: Schema.Int.check(Schema.isBetween({ minimum: 1, maximum: 6 })),
+  /** Metres per floor (wall height = floors × floorHeight). */
+  floorHeight: Schema.Number,
+  roof: Roof,
+  tower: Schema.optionalKey(Tower),
+  /** Small extra parts the generator knows how to place. */
+  parts: Schema.Array(Schema.Literals(["chimney", "door"])),
+  palette: Palette,
+  /** Numbers we had to guess, so the owner can check them. */
+  estimates: Schema.Array(Schema.String),
+  sources: Schema.Array(ModelSource),
+});
+export type VoxelModelSpec = typeof VoxelModelSpec.Type;
