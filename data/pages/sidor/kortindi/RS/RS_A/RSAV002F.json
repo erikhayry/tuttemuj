@@ -75,6 +75,10 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Byggd 1954, syns till höger på vykortet.",
+      "built": {
+        "year": 1954,
+        "evidence": "busstationen byggdes 1954"
+      },
       "geo": {
         "lat": 63.52222387418698,
         "lng": 22.53014916884063,
@@ -88,7 +92,11 @@
       "name": "Armas Pihlainens gård",
       "kind": "building",
       "alternateNames": [],
-      "description": "Revs 1966."
+      "description": "Revs 1966.",
+      "demolished": {
+        "year": 1966,
+        "evidence": "gården revs 1966"
+      }
     }
   ],
   "events": [
@@ -167,6 +175,14 @@
         "Armas Pihlainens gård"
       ],
       "year": 1960
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:26:56.566Z"
     }
   ],
   "contentHash": "b04fbaf37c4c2616342cf1099e1fd4a7e494c1f817492a46cd75294f5b61e66b",

@@ -1,12 +1,10 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/polis1936.html",
   "title": "Polisordning för Nykarleby stad av år 1936",
-  "summary": "År 1936 fick Nykarleby en polisordning som styrde allt från torghandel till snöbollskastning. Hattnålar skulle bäras försiktigt, höns fick inte ströva fritt och mattor bara dammas vissa tider. Hotellen måste anmäla sina gäster till polisen, och grammofonmusik genom öppna fönster krävde tillstånd.",
+  "summary": "Polisordningen för Nykarleby stad fastställdes av landshövdingen i Vasa län den 14 april 1936. Den reglerar ordningen på gator och torg, torghandel, snöröjning, husdjur, skyltar, hotell och samlingslokaler, med korta kommentarer om hur staden såg ut då.",
   "topics": [
     "polisordning",
-    "lagar",
-    "torghandel",
-    "vardagsliv",
+    "ordningsregler",
     "1930-talet"
   ],
   "people": [
@@ -14,7 +12,7 @@
       "name": "Stig Haglund",
       "alternateNames": [],
       "roles": [],
-      "description": "Digitaliserade skriften."
+      "description": "Digitaliserade och tillhandahöll polisordningen."
     }
   ],
   "places": [
@@ -30,6 +28,64 @@
           "use": "tryckeri"
         }
       ]
+    },
+    {
+      "name": "Busstationen",
+      "kind": "building",
+      "alternateNames": [],
+      "description": "Fick stadens första allmänna toalett på 1980-talet.",
+      "uses": [
+        {
+          "use": "allmän toalett",
+          "startYear": 1980
+        }
+      ],
+      "geo": {
+        "lat": 63.52222387418698,
+        "lng": 22.53014916884063,
+        "match": "name",
+        "gazetteerName": "busstationen",
+        "gazetteerKind": "building",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Torget",
+      "kind": "landmark",
+      "alternateNames": [],
+      "description": "Där spelade man fotboll innan sportplanen byggdes.",
+      "geo": {
+        "lat": 63.522438,
+        "lng": 22.528594,
+        "match": "name",
+        "gazetteerName": "torget",
+        "gazetteerKind": "district",
+        "source": "manual"
+      }
+    },
+    {
+      "name": "Sportplanen",
+      "kind": "other",
+      "alternateNames": [
+        "Nykarleby sportplan"
+      ],
+      "description": "Började byggas 1946."
+    },
+    {
+      "name": "Normen",
+      "kind": "building",
+      "alternateNames": [
+        "Normalskolan"
+      ],
+      "description": "Hade vattenklosetter med avlopp när staden i övrigt saknade avlopp.",
+      "geo": {
+        "lat": 63.52274980000001,
+        "lng": 22.528589,
+        "match": "name",
+        "gazetteerName": "normen",
+        "gazetteerKind": "building",
+        "source": "nkby-2018"
+      }
     }
   ],
   "events": [
@@ -42,9 +98,51 @@
         "circa": false,
         "text": "den 14 april 1936"
       },
-      "description": "Landshövdingen i Vasa län fastställde den 14 april 1936 en ny polisordning för Nykarleby stad.",
+      "description": "Landshövdingen i Vasa län fastställde en ny polisordning för Nykarleby stad, tryckt hos J. W. Nesslers tryckeri.",
+      "people": [],
+      "places": [
+        "J. W. Nesslers tryckeri"
+      ]
+    },
+    {
+      "title": "Stadsfullmäktige godkänner polisordningen",
+      "date": {
+        "year": 1935,
+        "month": 11,
+        "circa": false,
+        "text": "i november 1935"
+      },
+      "description": "Stadsfullmäktige i Nykarleby godkände förslaget till polisordning med smärre ändringar.",
       "people": [],
       "places": []
+    },
+    {
+      "title": "Stadens första allmänna toalett",
+      "date": {
+        "year": 1980,
+        "endYear": 1989,
+        "circa": false,
+        "text": "på 1980-talet"
+      },
+      "description": "Nykarlebys första allmänna bekvämlighetsinrättning kom på 1980-talet i busstationen.",
+      "people": [],
+      "places": [
+        "Busstationen"
+      ]
+    },
+    {
+      "title": "Sportplanen börjar byggas",
+      "date": {
+        "year": 1946,
+        "circa": false,
+        "text": "började byggas 1946"
+      },
+      "description": "Sportplanen i Nykarleby började byggas 1946; före det spelades fotboll på torget.",
+      "people": [],
+      "places": [
+        "Sportplanen",
+        "Torget"
+      ]
     }
   ],
   "comicCandidate": null,
@@ -52,7 +150,7 @@
   "relations": [],
   "images": [],
   "contentHash": "40e4eebaabc1ad813e3b5f23bdf260a9567d99fcc64c36f274b2ad1545981853",
-  "extractionVersion": 2,
+  "extractionVersion": 4,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-12-20T00:48:31.327Z"
+  "extractedAt": "2026-12-24T17:49:40.385Z"
 }

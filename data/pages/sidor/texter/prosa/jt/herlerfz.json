@@ -114,6 +114,10 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Gammal stadskvarn från 1759 som dränktes när kraftverksdammen höjdes.",
+      "built": {
+        "year": 1759,
+        "evidence": "texten säger 1600-talet, rättat till 1759"
+      },
       "geo": {
         "lat": 63.5209475,
         "lng": 22.5250358,
@@ -149,7 +153,12 @@
         {
           "use": "bryggeri"
         }
-      ]
+      ],
+      "demolished": {
+        "year": 1960,
+        "circa": true,
+        "evidence": "revs i slutet av 1960-talet"
+      }
     },
     {
       "name": "Topeliusparken",
@@ -277,6 +286,14 @@
       "places": [
         "Holmströmska gården"
       ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:47:09.985Z"
     }
   ],
   "contentHash": "777cbe36a847857207d0dd483f8be2ab5709c8c349901121c929047f1f0409ff",

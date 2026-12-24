@@ -321,6 +321,10 @@
           "use": "kyrka"
         }
       ],
+      "built": {
+        "year": 1710,
+        "evidence": "timrad 1708, tornet klart 1710; ersatte kyrkan från 1607"
+      },
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -335,6 +339,10 @@
       "kind": "building",
       "alternateNames": [],
       "description": "Uppförd 1702–1703.",
+      "built": {
+        "year": 1703,
+        "evidence": "uppförd 1702–1703"
+      },
       "geo": {
         "lat": 63.5228438,
         "lng": 22.527364,
@@ -382,6 +390,10 @@
           "startYear": 1876
         }
       ],
+      "built": {
+        "year": 1907,
+        "evidence": "skolhuset vid torget uppfört 1906–1907"
+      },
       "geo": {
         "lat": 63.52274980000001,
         "lng": 22.528589,
@@ -499,7 +511,15 @@
       "name": "Nykarleby Ungdomsförenings hus vid Jutas",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggt 1908, rivet 1971."
+      "description": "Byggt 1908, rivet 1971.",
+      "built": {
+        "year": 1908,
+        "evidence": "byggt 1908"
+      },
+      "demolished": {
+        "year": 1971,
+        "evidence": "rivet 1971"
+      }
     },
     {
       "name": "Kuddnäs",
@@ -1057,6 +1077,14 @@
       "places": [
         "Kommunala sjukhuset"
       ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:28:54.323Z"
     }
   ],
   "contentHash": "59cde930f91eb91aa90f861afae77bea1356920814af1227b9245b2ae3502270",

@@ -1,7 +1,10 @@
 import { Schema } from "effect";
+import { BuildingYearFields, builtBeforeDemolished } from "./building-years.ts";
 import { ArrayWithDefault } from "./defaults.ts";
 import {
   ENRICH_VERSION,
+  ENRICHABLE_FROM_VERSION,
+  EXTRACTION_VERSION,
   ImageFact,
   type PageExtraction,
   PageType,
@@ -20,7 +23,8 @@ export const PlaceEnrichmentDraft = Schema.Struct({
   name: Schema.NonEmptyString,
   uses: Schema.optionalKey(Schema.Array(PlaceUse)),
   nameOrigin: Schema.optionalKey(Schema.NonEmptyString),
-});
+  ...BuildingYearFields,
+}).check(builtBeforeDemolished);
 export type PlaceEnrichmentDraft = typeof PlaceEnrichmentDraft.Type;
 
 /**
@@ -36,7 +40,7 @@ export const PageEnrichmentDraft = Schema.Struct({
   relations: ArrayWithDefault(PersonPlaceRelation),
   /** Only images the page says something about. Numbers are the `[bild n]` markers. */
   images: ArrayWithDefault(ImageFact),
-  /** Only places that have a use or a name origin. */
+  /** Only places that have a use, a name origin or a built/demolished year. */
   places: ArrayWithDefault(PlaceEnrichmentDraft),
 });
 export type PageEnrichmentDraft = typeof PageEnrichmentDraft.Type;
@@ -67,12 +71,17 @@ export const isEnriched = (page: Pick<PageExtraction, "enrichments">): boolean =
  * extracted before v1) or an older enrichment. A page with a `pageType` and no stamp came from a
  * full v1-aware extraction and already has everything. Empty pages and menus have nothing to add.
  * A page that `/extract-pages` will redo with a stronger model (`needsModelRedo`) is left to it.
+ * A full extraction older than `EXTRACTION_VERSION` but not older than `ENRICHABLE_FROM_VERSION`
+ * only lacks fields that can be added on (e.g. `built`/`demolished`), so it is enriched too.
  */
 export const needsEnrichment = (
-  page: Pick<PageExtraction, "pageType" | "enrichments" | "model">,
+  page: Pick<PageExtraction, "pageType" | "enrichments" | "model" | "extractionVersion">,
 ): boolean => {
   if (needsModelRedo(page)) return false;
   if (page.pageType !== undefined && NO_CONTENT_PAGE_TYPES.has(page.pageType)) return false;
   if (isEnriched(page)) return false;
-  return page.pageType === undefined || (page.enrichments?.length ?? 0) > 0;
+  if (page.pageType === undefined || (page.enrichments?.length ?? 0) > 0) return true;
+  return (
+    page.extractionVersion >= ENRICHABLE_FROM_VERSION && page.extractionVersion < EXTRACTION_VERSION
+  );
 };
