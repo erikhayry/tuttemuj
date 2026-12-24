@@ -59,11 +59,9 @@ for (const id of ButtonId.literals) {
   test(`"${id}" shows results that link to nykarlebyvyer.nu, and back`, async ({ page }) => {
     await open(page, id);
 
-    // `nearby` answers with places to walk to. A place has many pages, so it has no source link.
-    if (id !== "nearby") {
-      const unlinked = cards(page).filter({ hasNot: page.locator("a.source-link") });
-      await expect(unlinked).toHaveCount(0);
-    }
+    // Every card links to the site. A `nearby` place card links to the place's main page (#176).
+    const unlinked = cards(page).filter({ hasNot: page.locator("a.source-link") });
+    await expect(unlinked).toHaveCount(0);
     for (const link of await cards(page).locator("a").all()) {
       await expect(link).toHaveAttribute("href", SOURCE_URL);
     }
