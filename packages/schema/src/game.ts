@@ -9,7 +9,7 @@ import { SourceUrl } from "./source.ts";
  */
 
 /** Bump when the shape or the build rules of the game files change. */
-export const GAME_DATA_VERSION = 1;
+export const GAME_DATA_VERSION = 2;
 
 /** An id in data/entities/places.json (`PlaceEntity.id`). */
 const PlaceId = Schema.NonEmptyString;
@@ -63,10 +63,17 @@ export type Challenge = typeof Challenge.Type;
 
 export const QuestStep = Schema.Struct({
   placeId: PlaceId,
-  /** Our own short line, Swedish. */
+  /** Our own short line, Swedish: how to find the place. */
   hint: Schema.NonEmptyString,
+  /** Our own 1–2 sentences, Swedish, about what happened here. Never page text. */
+  story: Schema.NonEmptyString,
+  /** The step's question; `challenge.ref` is its id. Kept inline: quests are curated, not built. */
+  question: QuizQuestion,
   challenge: Challenge,
+  /** The main page, the "Läs mer" link. */
   sourceUrl: SourceUrl,
+  /** Every page the step's facts come from, `sourceUrl` first. */
+  sourceUrls: Schema.Array(SourceUrl).check(Schema.isMinLength(1)),
 });
 export type QuestStep = typeof QuestStep.Type;
 

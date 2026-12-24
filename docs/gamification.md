@@ -52,7 +52,9 @@ Rules:
 - **Photo spots:** image facts that name exactly one place, which is located; the image is `images[n-1]` of the page's frontier entry (confirmed against `markImages` and by hand on `willmansper.html`: `[bild 6]` = `pw05.jpg`), used only when the frontier `contentHash` equals the page file's; only `isShowableImage`. One spot per image (first page by URL). `data/derived/image-scenes.jsonl` (#100) is not read yet.
 - **Spot check:** 10 random questions (4 när, 3 vem, 3 vad) checked against their page files: all 10 match the page's event, relation or use.
 
-Not built yet: `cards.json`, `name-origin` questions, `quests.json`, `badges.json`.
+- **Quests** (`quests.json`, #110): curated by hand, not built. Three quests (1808, the fires, Topelius), 5–6 steps each at located places. Each step has our own hint and 1–2 sentences, one question inline (`QuestStep.question`, same shape and stable id as `quiz.json`) and `sourceUrls`, every one a page of the step's place. All start `reviewed: false`: the owner reviews the text before the app shows a quest. `pnpm --filter @tuttemuj/crawler game:quests` checks the file and prints each route with distances.
+
+Not built yet: `cards.json`, `name-origin` questions, `badges.json`.
 
 ## Game modes
 
