@@ -26,7 +26,6 @@ const places = Schema.decodeUnknownSync(Schema.Array(PlaceEntity))(
 
 // Validate on the way out too: other issues (game, 3D) read this file.
 const out = Schema.decodeUnknownSync(TopPlaces)({
-  generatedAt: new Date().toISOString(),
   places: rankTopPlaces(places, countPlaceFacts(pages, places), limit),
 });
 await mkdir(join(config.DATA_DIR, "derived"), { recursive: true });
