@@ -123,7 +123,8 @@
           "lat": 63.5225813,
           "lng": 22.5267925
         },
-        "width": 6.6
+        "width": 6.6,
+        "height": 5
       }
     ]
   },
@@ -189,6 +190,11 @@
       "field": "footprint.wings",
       "guess": true,
       "evidence": "Three rectangles drawn along the OSM walls: nave 33×17 m, transept 28×12 m, chancel 6×7 m. The small north-east porch and the wider south-east block in OSM are left out"
+    },
+    {
+      "field": "footprint.wings[2].height",
+      "guess": true,
+      "evidence": "The chancel is drawn 2 m lower than the nave so it reads as its own part; no page gives its height"
     }
   ],
   "sources": [

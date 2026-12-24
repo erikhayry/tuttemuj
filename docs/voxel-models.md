@@ -122,3 +122,20 @@ Skipped: `vattentornet` (a 60 m water tower needs a new shape), `sjukhuset` (its
 down in 2019, so the OSM outline is unclear), and linked places whose building is gone (Samskolan,
 Karleborg, Kristliga folkhögskolan's main building, Wiks hotell). Footprints came from ten small
 `way/full` calls and one `map` bbox at Juthbacka, one at a time; Overpass was at capacity.
+
+## Round 4 (#174)
+
+**Per-wing height and roof.** A wing can set its own `height` (wall height in metres) and `roof`. Wings
+that share both form one part with one mask and roof. Parts are painted lowest first, so a taller part
+covers where a lower one runs into it, and its gable stands above the lower roof. The church's chancel
+now has 5 m walls instead of 7 m (guessed). Door and chimney go on the first part.
+
+**Water tower** (`shape: "waterTower"`). A round shaft with a door, a 45° flared underside, a wider tank
+with a window band under its top rim, and a low cone for a cap. OSM has the tower only as a point
+(`man_made=water_tower`), so the spec gives `footprint.osmNode` and a 16 m square drawn round it.
+
+| Model          | OSM            | Size (voxels) | Notes                                                                                                     |
+| -------------- | -------------- | ------------- | --------------------------------------------------------------------------------------------------------- |
+| `vattentornet` | node 438696662 | 36×34×124     | 60 m tall (page: "a bit over 60 m"), built 1963–64, café at the top. Shaft, tank, cap and colours guessed |
+
+The footprint came from one OSM API `map` bbox call.
