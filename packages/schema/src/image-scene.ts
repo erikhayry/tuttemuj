@@ -1,0 +1,130 @@
+// What `/images-describe` says one image shows: its subject, the places in it, and where the
+// photographer stood (data/derived/image-scenes.jsonl). Only our own short words and derived facts:
+// the image itself is never stored, and nothing is quoted from the page.
+import { Schema } from "effect";
+import { GeoPoint } from "./gazetteer.ts";
+import { IsoDateTime, SourceUrl } from "./source.ts";
+
+/** Must equal `version` in .claude/skills/images-describe/SKILL.md. */
+export const IMAGE_DESCRIBE_VERSION = 2;
+
+/** Our own words, kept short so they can never turn into page text. */
+const Evidence = Schema.NonEmptyString.check(Schema.isMaxLength(300));
+
+export const ImageKind = Schema.Literals([
+  "photo",
+  "postcard",
+  "drawing",
+  "map",
+  "document",
+  "portrait",
+  "other",
+]);
+
+/**
+ * Things that can be seen in the image. A fixed list (not free text) so the 3D world and the game
+ * can count and look them up: "every image with the church tower and the river".
+ */
+export const Landmark = Schema.Literals([
+  "church",
+  "tower",
+  "bridge",
+  "river",
+  "shore",
+  "sea",
+  "harbour",
+  "boat",
+  "street",
+  "square",
+  "townhouse",
+  "farmhouse",
+  "barn",
+  "mill",
+  "windmill",
+  "factory",
+  "school",
+  "railway",
+  "road",
+  "fence",
+  "field",
+  "forest",
+  "park",
+  "monument",
+  "cemetery",
+  "people",
+  "horse",
+  "car",
+  "snow",
+]);
+export type Landmark = typeof Landmark.Type;
+
+/** A decade, e.g. 1920. Only when the image itself shows clues (cars, clothes, buildings). */
+export const ImageEra = Schema.Struct({
+  decade: Schema.Int.check(
+    Schema.isBetween({ minimum: 1850, maximum: 2030 }),
+    Schema.isMultipleOf(10),
+  ),
+  evidence: Evidence,
+});
+
+/** A gazetteer place the image shows. */
+export const ImageScenePlace = Schema.Struct({
+  /** A gazetteer name (data/gazetteer.json), checked by `images:describe-save`. */
+  name: Schema.NonEmptyString,
+  /** How we know: the page ties the image to it, or it is recognised in the picture. */
+  via: Schema.Literals(["page", "landmark"]),
+  evidence: Evidence,
+});
+
+/**
+ * Where the photographer stood and which way they looked. Only from located places identified in
+ * the image (`fromPlaces`), never guessed from memory.
+ */
+export const ImageCamera = Schema.Struct({
+  location: GeoPoint,
+  /** Compass direction the camera faces: 0 north, 90 east. */
+  bearing: Schema.Int.check(Schema.isBetween({ minimum: 0, maximum: 359 })),
+  confidence: Schema.Literals(["low", "medium", "high"]),
+  /** Located gazetteer names the point and bearing are worked out from (at least one). */
+  // `NonEmptyArray` is Zod's `.array().nonempty()`: decoding fails on `[]`.
+  fromPlaces: Schema.NonEmptyArray(Schema.NonEmptyString),
+  evidence: Evidence,
+});
+export type ImageCamera = typeof ImageCamera.Type;
+
+/** What Claude writes for one image in .cache/images-describe/drafts.json. */
+export const ImageSceneDraft = Schema.Struct({
+  url: SourceUrl,
+  pageUrl: SourceUrl,
+  /** Short Swedish words of our own: "Storgatan mot kyrkan, vinter". */
+  subject: Schema.NonEmptyString.check(Schema.isMaxLength(120)),
+  kind: ImageKind,
+  era: Schema.optionalKey(ImageEra),
+  /**
+   * A colourised copy of an old photo (the caption says "AI-kolorering", "kolorerad", "färglagd").
+   * The colours are new, so the page year counts over how old the picture looks (#148).
+   */
+  colourised: Schema.optionalKey(Schema.Literal(true)),
+  places: Schema.Array(ImageScenePlace),
+  camera: Schema.optionalKey(ImageCamera),
+  landmarks: Schema.Array(Landmark),
+});
+export type ImageSceneDraft = typeof ImageSceneDraft.Type;
+
+/** One row of data/derived/image-scenes.jsonl: a draft plus what `images:describe-save` adds. */
+// `.fields` is the struct's field map, so spreading it is like Zod's `.extend()`: same fields, plus more.
+export const ImageScene = Schema.Struct({
+  ...ImageSceneDraft.fields,
+  skillVersion: Schema.Int.check(Schema.isGreaterThan(0)),
+  describedAt: IsoDateTime,
+});
+export type ImageScene = typeof ImageScene.Type;
+
+/** One image handed out by `images:describe-next` (.cache/images-describe/batch.json). No page text. */
+export const ImageDescribeTask = Schema.Struct({
+  url: SourceUrl,
+  pageUrl: SourceUrl,
+  /** The temporary JPEG, deleted by `images:describe-save`. */
+  jpgPath: Schema.String,
+});
+export type ImageDescribeTask = typeof ImageDescribeTask.Type;
