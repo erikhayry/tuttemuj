@@ -1,0 +1,73 @@
+import { Schema } from "effect";
+import { SourceUrl } from "./source.ts";
+
+/**
+ * Types for the retro block world prototype (apps/world, #105).
+ * The OSM-derived files are a derived database under ODbL: "© OpenStreetMap contributors".
+ */
+
+/** A lat/lng box, south-west to north-east. */
+export const WorldBbox = Schema.Struct({
+  south: Schema.Number,
+  west: Schema.Number,
+  north: Schema.Number,
+  east: Schema.Number,
+});
+export type WorldBbox = typeof WorldBbox.Type;
+
+/** One OSM way or relation member ring, trimmed to the tags the world uses. */
+export const OsmFeature = Schema.Struct({
+  id: Schema.Number,
+  tags: Schema.Record(Schema.String, Schema.String),
+  /** Outer rings as [lat, lng] pairs. A way has one; a multipolygon may have several. */
+  rings: Schema.Array(Schema.Array(Schema.Tuple([Schema.Number, Schema.Number]))),
+});
+export type OsmFeature = typeof OsmFeature.Type;
+
+/** apps/world/data/osm-centre.json */
+export const OsmCentre = Schema.Struct({
+  attribution: Schema.Literal("© OpenStreetMap contributors"),
+  fetchedAt: Schema.String,
+  bbox: WorldBbox,
+  features: Schema.Array(OsmFeature),
+});
+export type OsmCentre = typeof OsmCentre.Type;
+
+/** Ground type per cell; the index is what the grid stores. */
+export const GroundTypes = [
+  "grass",
+  "road",
+  "path",
+  "water",
+  "building",
+  "sand",
+  "forest",
+] as const;
+export const GroundType = Schema.Literals(GroundTypes);
+export type GroundType = typeof GroundType.Type;
+
+/** A located place drawn as a marker, in grid metres from the bbox's south-west corner. */
+export const WorldMarker = Schema.Struct({
+  id: Schema.String,
+  name: Schema.String,
+  x: Schema.Number,
+  y: Schema.Number,
+  sourceUrl: SourceUrl,
+});
+export type WorldMarker = typeof WorldMarker.Type;
+
+/** apps/world/data/grid.json: the rasterised town, cells row by row from the south-west. */
+export const WorldGrid = Schema.Struct({
+  attribution: Schema.String,
+  cellSize: Schema.Number,
+  width: Schema.Number,
+  height: Schema.Number,
+  /** Run-length pairs [groundIndex, count] over all cells. */
+  ground: Schema.Array(Schema.Tuple([Schema.Number, Schema.Number])),
+  /** Run-length pairs [buildingNumber, count]; 0 = no building, n = the nth building (1-based). */
+  building: Schema.Array(Schema.Tuple([Schema.Number, Schema.Number])),
+  /** Run-length pairs [heightInStoreys, count]; 0 = no building. */
+  storeys: Schema.Array(Schema.Tuple([Schema.Number, Schema.Number])),
+  markers: Schema.Array(WorldMarker),
+});
+export type WorldGrid = typeof WorldGrid.Type;

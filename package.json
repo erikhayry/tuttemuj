@@ -14,6 +14,7 @@
     "data:rebuild": "pnpm --filter @tuttemuj/crawler gazetteer:build && pnpm --filter @tuttemuj/crawler places:geocode && pnpm --filter @tuttemuj/crawler entities:build && pnpm --filter @tuttemuj/crawler people:build && pnpm --filter @tuttemuj/crawler page-groups:build",
     "data:publish": "pnpm data:rebuild && pnpm --filter @tuttemuj/loader sync && pnpm --filter @tuttemuj/loader embed",
     "coords": "pnpm --filter @tuttemuj/coords start",
+    "world": "pnpm --filter @tuttemuj/world start",
     "test:db": "pnpm --filter @tuttemuj/loader test:db"
   },
   "devDependencies": {
