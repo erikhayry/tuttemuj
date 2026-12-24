@@ -12,10 +12,10 @@ import { Schema } from "effect";
 import type { PageCache } from "../cache.ts";
 import type { Frontier } from "../frontier.ts";
 import { parsePage } from "../parse.ts";
-import type { SaveResult } from "./extract.ts";
 import { readJson, writeJson } from "./json.ts";
 import type { enrichmentPaths } from "./paths.ts";
 import { referenceErrors } from "./references.ts";
+import type { SaveResult } from "./save.ts";
 
 type Paths = ReturnType<typeof enrichmentPaths>;
 

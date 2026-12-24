@@ -1,14 +1,15 @@
-import { mkdir, rm, writeFile } from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import {
+  CHUNK_THRESHOLD_CHARS,
   EXTRACTION_VERSION,
   ExtractionTask,
   type FrontierEntry,
   isEnriched,
+  LONG_PAGES_ONLY_SINCE_VERSION,
   NO_CONTENT_PAGE_TYPES,
   needsEnrichment,
   needsModelRedo,
-  noContentPageType,
   PageExtraction,
   PageExtractionDraft,
   safeDecode,
@@ -16,41 +17,55 @@ import {
 import { Schema } from "effect";
 import type { PageCache } from "../cache.ts";
 import type { Frontier } from "../frontier.ts";
-import type { Gazetteer } from "../gazetteer/geocode.ts";
-import { appendJsonl } from "../jsonl.ts";
 import { parsePage } from "../parse.ts";
+import { splitText } from "./chunk.ts";
 import { readJson, writeJson } from "./json.ts";
 import type { extractionPaths } from "./paths.ts";
-import { loadReviewedKeys, redoReview, reviewKey } from "./redo-guard.ts";
-import { referenceErrors } from "./references.ts";
+import { loadReviewedKeys, reviewKey } from "./redo-guard.ts";
 
-type Paths = ReturnType<typeof extractionPaths>;
+export type Paths = ReturnType<typeof extractionPaths>;
 
 /**
  * A fetched page needs analysis if it has none, its content changed, a lower-tier model did it, or
- * the extraction version is old.
+ * the extraction version is old. "if-long": only if its text is cut into parts (see
+ * `LONG_PAGES_ONLY_SINCE_VERSION`); `prepareBatch` checks that once it has the text.
  */
 async function needsExtraction(
   entry: FrontierEntry,
   paths: Paths,
   reviewed: ReadonlySet<string>,
-): Promise<boolean> {
+): Promise<boolean | "if-long"> {
   if (entry.status !== "fetched" || !entry.contentHash) return false;
   const existing = safeDecode(PageExtraction)(await readJson(paths.page(entry.url)));
   if (!existing.success || existing.data.contentHash !== entry.contentHash) return true;
   // Redone in full with a stronger model, whatever its type or version (see REDO_MODEL_FAMILIES),
   // unless an earlier redo lost too many facts and the page waits on the todo list.
-  if (needsModelRedo(existing.data)) return !reviewed.has(reviewKey(entry.url, entry.contentHash));
+  const onTodoList = reviewed.has(reviewKey(entry.url, entry.contentHash));
+  if (needsModelRedo(existing.data)) return !onTodoList;
+  // A long page whose redo in parts lost facts (#108) also waits on the todo list.
+  if (onTodoList) return false;
   // An empty page or a menu is not worth redoing for a new version; only if its content changes.
   const { pageType } = existing.data;
   if (pageType !== undefined && NO_CONTENT_PAGE_TYPES.has(pageType)) return false;
   // Pages from before the v1 fields are brought up to date by `/enrich-pages` (done or waiting),
   // not redone in full. A version bump re-extracts only pages that are neither.
   if (isEnriched(existing.data) || needsEnrichment(existing.data)) return false;
-  return existing.data.extractionVersion < EXTRACTION_VERSION;
+  const { extractionVersion } = existing.data;
+  if (extractionVersion >= EXTRACTION_VERSION) return false;
+  return extractionVersion >= LONG_PAGES_ONLY_SINCE_VERSION ? "if-long" : true;
 }
 
-/** Write the next batch of pages to analyse: plain-text files, batch.json and the draft JSON Schema. */
+const decodeTask = Schema.decodeUnknownSync(ExtractionTask);
+
+async function writeText(path: string, text: string): Promise<void> {
+  await mkdir(dirname(path), { recursive: true });
+  await writeFile(path, text);
+}
+
+/**
+ * Write the next batch of pages to analyse: plain-text files, batch.json and the draft JSON Schema.
+ * A long page is split into parts (#108); `limit` counts pages, not parts.
+ */
 export async function prepareBatch(opts: {
   frontier: Frontier;
   cache: PageCache;
@@ -61,115 +76,40 @@ export async function prepareBatch(opts: {
   const tasks: ExtractionTask[] = [];
   const reviewed = await loadReviewedKeys(paths.review);
   for (const entry of frontier.byPriority("fetched")) {
-    if (tasks.length >= limit) break;
-    if (!(await needsExtraction(entry, paths, reviewed))) continue;
+    if (new Set(tasks.map((t) => t.sourceUrl)).size >= limit) break;
+    const needs = await needsExtraction(entry, paths, reviewed);
+    if (!needs) continue;
     const html = await cache.read(entry.url);
     if (!html || !entry.contentHash) continue; // Cache missing (e.g. other machine); skip.
+    // The text is never longer than the HTML, so short HTML needs no parsing to rule it out.
+    if (needs === "if-long" && html.length <= CHUNK_THRESHOLD_CHARS) continue;
     const page = parsePage(html, entry.url);
-    const textPath = paths.text(entry.url);
-    await mkdir(dirname(textPath), { recursive: true });
-    await writeFile(textPath, `${page.title}\n\n${page.markedText}\n`);
-    tasks.push(
-      Schema.decodeUnknownSync(ExtractionTask)({
-        sourceUrl: entry.url,
-        title: page.title,
-        contentHash: entry.contentHash,
-        textPath,
-        draftPath: paths.draft(entry.url),
-        imageCount: page.images.length,
-      }),
-    );
+    const parts = splitText(page.markedText);
+    if (needs === "if-long" && parts.length === 1) continue;
+    const base = {
+      sourceUrl: entry.url,
+      title: page.title,
+      contentHash: entry.contentHash,
+      imageCount: page.images.length,
+    };
+    if (parts.length === 1) {
+      const textPath = paths.text(entry.url);
+      await writeText(textPath, `${page.title}\n\n${page.markedText}\n`);
+      tasks.push(decodeTask({ ...base, textPath, draftPath: paths.draft(entry.url) }));
+      continue;
+    }
+    // A long page: one task per part, each with the title and URL so it can be read alone.
+    const of = parts.length;
+    for (const [i, text] of parts.entries()) {
+      const n = i + 1;
+      const textPath = paths.partText(entry.url, n, of);
+      await writeText(textPath, `${page.title}\n${entry.url}\nDel ${n} av ${of}\n\n${text}\n`);
+      const draftPath = paths.partDraft(entry.url, n, of);
+      tasks.push(decodeTask({ ...base, textPath, draftPath, part: { n, of } }));
+    }
   }
   await writeJson(paths.batch, tasks);
   const { schema, definitions } = Schema.toJsonSchemaDocument(PageExtractionDraft);
   await writeJson(paths.schema, { ...schema, $defs: definitions });
   return tasks;
-}
-
-export type SaveResult = {
-  saved: string[];
-  missing: string[];
-  invalid: Array<{ url: string; error: string }>;
-};
-
-/** `extract:save` also reports redos that lost too many facts (old page kept, page on the todo list). */
-export type ExtractSaveResult = SaveResult & { flagged: string[] };
-
-/** Validate drafts for the current batch, stamp bookkeeping fields, geocode and write them to data/pages. */
-export async function saveDrafts(opts: {
-  paths: Paths;
-  now?: Date;
-  /** When given, places get coordinates from the gazetteer. */
-  gazetteer?: Gazetteer;
-}): Promise<ExtractSaveResult> {
-  const { paths } = opts;
-  const now = (opts.now ?? new Date()).toISOString();
-  const tasks = Schema.decodeUnknownSync(Schema.Array(ExtractionTask))(
-    (await readJson(paths.batch)) ?? [],
-  );
-  const result: ExtractSaveResult = { saved: [], flagged: [], missing: [], invalid: [] };
-
-  for (const task of tasks) {
-    let raw: unknown;
-    try {
-      raw = await readJson(task.draftPath);
-    } catch (err) {
-      result.invalid.push({ url: task.sourceUrl, error: `Invalid JSON: ${String(err)}` });
-      continue;
-    }
-    if (raw === undefined) {
-      result.missing.push(task.sourceUrl);
-      continue;
-    }
-    const draft = safeDecode(PageExtractionDraft)(raw);
-    if (!draft.success) {
-      result.invalid.push({ url: task.sourceUrl, error: draft.message });
-      continue;
-    }
-    if (draft.data.sourceUrl !== task.sourceUrl) {
-      result.invalid.push({ url: task.sourceUrl, error: `sourceUrl is ${draft.data.sourceUrl}` });
-      continue;
-    }
-    // Names in relations and images must be on the page; the analyst fixes the draft otherwise.
-    const errors = referenceErrors(
-      {
-        people: draft.data.people.map((p) => p.name),
-        places: draft.data.places.map((p) => p.name),
-      },
-      draft.data,
-      task.imageCount,
-    );
-    if (errors.length) {
-      result.invalid.push({ url: task.sourceUrl, error: errors.join("\n") });
-      continue;
-    }
-    // Redo guard: keep the old page and note it for a person, so the night's run carries on.
-    const existing = safeDecode(PageExtraction)(await readJson(paths.page(task.sourceUrl)));
-    const review = redoReview(
-      existing.success ? existing.data : undefined,
-      draft.data,
-      task.contentHash,
-      now,
-    );
-    if (review) {
-      await appendJsonl(paths.review, review);
-      await rm(task.draftPath);
-      result.flagged.push(task.sourceUrl);
-      continue;
-    }
-    // A page the analyst typed as content but with no facts and a "no content" summary is still
-    // marked empty or menu, so a slip in the page type does not put it in search results.
-    const pageType = noContentPageType(draft.data) ?? draft.data.pageType;
-    const page = Schema.decodeUnknownSync(PageExtraction)({
-      ...draft.data,
-      pageType,
-      contentHash: task.contentHash,
-      extractionVersion: EXTRACTION_VERSION,
-      extractedAt: now,
-    });
-    await writeJson(paths.page(task.sourceUrl), opts.gazetteer?.geocodePage(page) ?? page);
-    await rm(task.draftPath);
-    result.saved.push(task.sourceUrl);
-  }
-  return result;
 }

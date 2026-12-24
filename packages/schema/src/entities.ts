@@ -207,7 +207,7 @@ export const PageExtraction = Schema.Struct({
 export type PageExtraction = typeof PageExtraction.Type;
 
 /** Bump when the extraction instructions or schema change, so pages get re-analysed. */
-export const EXTRACTION_VERSION = 2;
+export const EXTRACTION_VERSION = 3;
 
 /**
  * What the analyst (Claude Code, run manually) writes for one page.
@@ -238,5 +238,9 @@ export const ExtractionTask = Schema.Struct({
   draftPath: Schema.String,
   /** How many `[bild n]` markers the text has, so `extract:save` can check image numbers. */
   imageCount: Schema.Int.check(Schema.isGreaterThanOrEqualTo(0)),
+  /** Set when a long page is analysed in parts: this task is part `n` of `of` (see chunk.ts). */
+  part: Schema.optionalKey(
+    Schema.Struct({ n: Schema.Int.check(Schema.isGreaterThan(0)), of: Schema.Int }),
+  ),
 });
 export type ExtractionTask = typeof ExtractionTask.Type;
