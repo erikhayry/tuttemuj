@@ -1,0 +1,247 @@
+# Gamification plan (v2)
+
+Plan only (issue #196, epic #97). Replaces the game-mode plan of #101 / PR #107.
+
+**Not a game. A light layer on the v1 app.** The v1 app (location + 10 buttons, `docs/v1-plan.md`) stays the product. Gamification rewards what people already do in it: walk to places, open answers, and read the source page on nykarlebyvyer.nu. You collect **badges (märken)** and find **gems (pärlor)**, and see them in **your collection (Min samling)**.
+
+The play mode in the 3D world (#172, #188) is a separate, optional experiment. It is not part of this plan and nothing here depends on it.
+
+## Rules it keeps
+
+- **No AI at request time.** Badges and gems are built offline into `data/game/*.json` and only read by the app.
+- **Send people to the site.** Every gem and every badge step links to a `sourceUrl`. Opening that link is itself rewarded. Text is our own short Swedish (templates, our summaries and pitches), never page text.
+- **Images load from nykarlebyvyer.nu** and link to their page. Never rehosted.
+- **No accounts in v1.** Progress lives in local storage. The location never leaves the device: "am I at the place?" is checked on the phone against the points in the data files. Only place ids, gem ids and dates are stored.
+- **Quiet.** No points, no ranking list, no timers. A small toast when you earn something; everything else waits on the collection page.
+
+## Data we have (2026-12-25)
+
+Counted from `data/pages/**`, `data/entities/places.json`, `data/images.jsonl`, `data/frontier.jsonl` and the image scenes on branch `agent/131-images-describe-300`, with scratch scripts.
+
+| What                                               | Count                                              |
+| -------------------------------------------------- | -------------------------------------------------- |
+| Page files / located places                        | 8,407 / **411**                                    |
+| Located places with ≥ 10 pages / with 1–2 pages    | 209 / 120                                          |
+| Located places per button with a result            | 130 (`why-the-name`) to 330 (`what-happened-here`) |
+| Events at a located place / distinct day+month     | 7,449 / **365** (every day of the year)            |
+| Events at a located place by century               | 1600s 222, 1700s 367, 1800s 2,140, 1900s 4,136     |
+| Story pitches (`comicCandidate`) high / medium     | 873 / 1,107 (772 high at a located place)          |
+| Jev-scored images / photo > 0.5 and building > 0.7 | 15,348 / 7,132                                     |
+| Image scenes / with a camera point                 | 330 / **66** (#100, #131)                          |
+| Located districts + villages / islands             | 35 / 16                                            |
+
+Located places per button: who-lived 235, what-was-here 260, old images 321, what-happened 330, on-this-day 275, why-the-name 130, stories 264, who-worked 192, old maps 136.
+
+## Badges (märken)
+
+A badge is a rule over the local progress object (see Data model). Rules are checked on the phone after each action. "Have it?" says whether the data exists today, with the number of places or items the rule can draw from.
+
+### Walking (visit = you were within 50 m of a located place)
+
+| Id               | Name (sv)        | Rule                                    | Have it?                    |
+| ---------------- | ---------------- | --------------------------------------- | --------------------------- |
+| `first-step`     | Första steget    | visit 1 place                           | yes, 411 places             |
+| `walker-10`      | Flanör           | visit 10 places                         | yes                         |
+| `walker-25`      | Stadsvandrare    | visit 25 places                         | yes                         |
+| `walker-100`     | Nykarlebykännare | visit 100 places                        | yes                         |
+| `hidden-corners` | Bakgatorna       | visit 5 places that have only 1–2 pages | yes, 120 places             |
+| `islands`        | Öhopparen        | visit 3 islands                         | yes, 16                     |
+| `villages`       | Bybon            | visit 3 villages or districts           | yes, 35 points (no borders) |
+
+### What was here (place uses at visited places)
+
+| Id         | Name (sv)     | Rule                            | Have it?      |
+| ---------- | ------------- | ------------------------------- | ------------- |
+| `churches` | Kyrkvandraren | visit 3 places used as a church | yes, 5 places |
+| `schools`  | Skolgången    | visit 5 school places           | yes, 43       |
+| `harbours` | Hamnkaptenen  | visit 3 harbours or shipyards   | yes, 13 + 10  |
+| `mills`    | Mjölnaren     | visit 3 mills or sawmills       | yes, 11 + 5   |
+| `shops`    | Handelsmannen | visit 5 shops, banks or cafés   | yes, 29+18+19 |
+
+### Themes (open answers or source pages tagged with a theme)
+
+| Id           | Name (sv)       | Rule                                         | Have it?                             |
+| ------------ | --------------- | -------------------------------------------- | ------------------------------------ |
+| `t-1808`     | 1808            | open 5 pages about the war of 1808–09        | keyword guess: 252 pages, 174 places |
+| `t-fires`    | Stadsbränderna  | open 5 pages about the town fires            | keyword guess: 418 pages             |
+| `t-topelius` | Topelius stad   | open 5 pages naming Topelius                 | keyword guess: 716 pages             |
+| `t-seminar`  | Seminaristen    | open 5 pages about the seminary              | keyword guess: 646 pages             |
+| `t-sea`      | Sjöfarare       | open 5 pages about ships and shipping        | keyword guess: 411 pages             |
+| `t-railway`  | Banvakten       | open 5 pages about the railway               | keyword guess: 504 pages             |
+| `trail-*`    | (one per trail) | visit every place of a reviewed trail (#110) | 3 draft trails on PR #153            |
+
+Theme counts are loose keyword matches; a theme tag file is needed first (Follow-up 3).
+
+### Buttons, time and the site
+
+| Id                | Name (sv)     | Rule                                                 | Have it?            |
+| ----------------- | ------------- | ---------------------------------------------------- | ------------------- |
+| `curious`         | Nyfiken       | use all 10 buttons at least once                     | yes                 |
+| `images-25`       | Bildjägaren   | open 25 old images                                   | yes, 321 places     |
+| `names-5`         | Namnforskaren | open "Varför heter det så?" at 5 places              | yes, 130 places     |
+| `maps-5`          | Kartläsaren   | open old maps at 5 places                            | yes, 136 places     |
+| `centuries`       | Tidsresenären | open events from the 1600s, 1700s, 1800s and 1900s   | yes                 |
+| `today-3`/`-30`   | Dagens datum  | find an "on this day" event on 3 / 30 different days | yes, 365 day+months |
+| `reader-10`/`-50` | Läsaren       | open 10 / 50 source pages on nykarlebyvyer.nu        | yes                 |
+| `streak-3`/`-7`   | I farten      | use the app 3 / 7 days in a row                      | yes                 |
+
+### Gems
+
+| Id             | Name (sv)         | Rule                                                   | Have it?                          |
+| -------------- | ----------------- | ------------------------------------------------------ | --------------------------------- |
+| `gem-1`/`-10`  | Pärlfiskaren      | find 1 / 10 gems                                       | after Follow-up 1                 |
+| `gem-kinds`    | Allt i ett        | find a story, a photo and a fact gem                   | after Follow-up 1                 |
+| `photographer` | Fotografens plats | stand within 20 m of a camera point and open the photo | 66 camera points; grows with #100 |
+
+**36 badges** (each level and each of the 3 trails counted). 24 can be built from today's data; the 6 themes wait on tags, the 3 trails on review (#153), the 3 gem badges on the gem builder.
+
+## Gems (pärlor)
+
+**A gem is a precomputed, located, rarely seen story, old photo or fact with a high offline score, at most 2 per place, revealed when you stand within 60 m and open it.**
+
+### Kinds and score
+
+Each candidate gets a score from 0 to 10. Inputs are all offline data we already have.
+
+| Kind    | Must have                                                            | Adds to the score                                                                                                     | Candidates today                  |
+| ------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| `story` | story pitch, page about a located place, `pageType` story or article | pitch high +4 (medium +1); `pageType` story +2; place has ≤ 10 pages +2 (hidden); people named +1; ≥ 2 pages agree +1 | 749 pages (high), 248 places      |
+| `photo` | image fact with one located place, a year, Jev `photo > 0.5`         | year < 1950 +2, < 1900 +4; on only 1 page +2; `buildingVisible > 0.7` +1; camera point +2; #85 gem score +3           | 208 (pre-1950, 1 page), 78 places |
+| `fact`  | located place                                                        | name origin +3; oldest dated event at the place +2; exact day before 1900 +2; owners over ≥ 100 years +2              | 130 name origins                  |
+
+Selection: drop scores below 6; keep the best per kind per place and at most 2 per place; sort by score. Rarity by score: 6–7 `vanlig`, 8–9 `sällsynt`, 10 `legendarisk`. Target: about 250–400 gems over the ~280 places that have a candidate today (284 of 411). The top 50 are reviewed by the owner before they ship (`reviewed: true`).
+
+The "why" line is our own words: a template ("Den äldsta bilden härifrån, 1898") or the story pitch and summary we wrote at extraction. Never page text.
+
+### How you find one
+
+1. You press "Använd min plats". If a gem is within 200 m, the button screen shows "Det finns en pärla i närheten" (no arrow, no distance).
+2. Within 60 m, the result that holds the gem gets a "Pärla" ribbon. Opening it shows "Du hittade en pärla!", our why-line and the link to the page.
+3. The gem goes into the collection. Found gems stay findable for others; nothing is shared.
+
+## Collection and streaks
+
+- **Min samling** has three parts: Platser (visited places as cards, from `cards.json`), Pärlor (found gems, with rarity), Märken (earned in colour, others grey with the rule as a hint).
+- **Streak:** days in a row with at least one opened answer. Shown as a small number, never as a warning. No levels in v1; maybe later from the number of badges.
+- **Export / import** of the progress object as a file, for a new phone.
+
+## Where it shows in the v1 UI
+
+Small additions to the screens of #60; no new flow.
+
+1. **Button screen:** a star with the count of badges in the header (opens Min samling), and the "pärla i närheten" hint.
+2. **Result screen:** "Pärla" ribbon on gem items; opening the source link records `sourceOpened`.
+3. **Toast** (3 s, bottom): "Nytt märke: Kyrkvandraren" or "Du hittade en pärla!".
+4. **Min samling:** one new screen with the three parts above.
+5. **Settings:** "Visa märken och pärlor" on/off (default on), "Rensa min samling", export/import.
+
+## Data model (Effect Schema sketches)
+
+Goes in `packages/schema/src/gamification.ts` with `GAMIFICATION_DATA_VERSION = 1`. Reuses `SourceUrl`, `ButtonId` and place ids from `data/entities/places.json`.
+
+```ts
+const PlaceId = Schema.NonEmptyString;
+const GeoPoint = Schema.Struct({ lat: Schema.Number, lng: Schema.Number });
+const Theme = Schema.Literals(["1808", "fires", "topelius", "seminary", "sea", "railway"]);
+
+// A tagged union, like Zod's discriminatedUnion on "type".
+export const BadgeRule = Schema.Union([
+  Schema.Struct({ type: Schema.Literal("places"), count: Schema.Int }),
+  Schema.Struct({
+    type: Schema.Literal("placesIn"),
+    placeIds: Schema.Array(PlaceId),
+    count: Schema.Int,
+  }),
+  Schema.Struct({ type: Schema.Literal("theme"), theme: Theme, count: Schema.Int }),
+  Schema.Struct({
+    type: Schema.Literal("buttons"),
+    buttonIds: Schema.Array(ButtonId),
+    count: Schema.Int,
+  }),
+  Schema.Struct({ type: Schema.Literal("centuries"), centuries: Schema.Array(Schema.Int) }),
+  Schema.Struct({ type: Schema.Literal("onThisDay"), days: Schema.Int }),
+  Schema.Struct({ type: Schema.Literal("sources"), count: Schema.Int }),
+  Schema.Struct({ type: Schema.Literal("streak"), days: Schema.Int }),
+  Schema.Struct({
+    type: Schema.Literal("gems"),
+    count: Schema.Int,
+    kinds: Schema.optionalKey(Schema.Array(GemKind)),
+  }),
+  Schema.Struct({ type: Schema.Literal("cameraSpot"), count: Schema.Int }),
+]);
+
+// placeIds lists are resolved offline (e.g. "all church places"), so the app only counts.
+export const Badge = Schema.Struct({
+  id: Schema.NonEmptyString,
+  titleId: Schema.NonEmptyString, // message id; the text lives in @tuttemuj/messages
+  hintId: Schema.NonEmptyString,
+  rule: BadgeRule,
+});
+
+export const GemKind = Schema.Literals(["story", "photo", "fact"]);
+export const Gem = Schema.Struct({
+  id: Schema.NonEmptyString, // stable hash of kind + placeId + sourceUrl (+ imageUrl)
+  kind: GemKind,
+  placeId: PlaceId,
+  point: GeoPoint, // the place point, or the camera point for photo gems
+  sourceUrl: SourceUrl,
+  imageUrl: Schema.optionalKey(SourceUrl), // loaded from the site, never rehosted
+  why: Schema.NonEmptyString, // our own short Swedish
+  score: Schema.Int.check(Schema.isBetween({ minimum: 0, maximum: 10 })),
+  rarity: Schema.Literals(["vanlig", "sällsynt", "legendarisk"]),
+  reviewed: Schema.Boolean,
+});
+
+// Local only: decoded from local storage ("tuttemuj.progress.v1"), never sent anywhere.
+export const Progress = Schema.Struct({
+  version: Schema.Literal(1),
+  visits: Schema.Record({ key: PlaceId, value: Schema.String }), // placeId → first ISO date
+  buttonsUsed: Schema.Array(ButtonId),
+  sourcesOpened: Schema.Array(SourceUrl),
+  themesOpened: Schema.Record({ key: Theme, value: Schema.Int }),
+  centuriesOpened: Schema.Array(Schema.Int),
+  onThisDayDays: Schema.Array(Schema.String), // ISO dates
+  gemsFound: Schema.Record({ key: Schema.String, value: Schema.String }), // gemId → date
+  badges: Schema.Record({ key: Schema.String, value: Schema.String }), // badgeId → date
+  activeDays: Schema.Array(Schema.String), // for the streak, last 60 kept
+});
+```
+
+### Files
+
+| File                    | Built by                         | Contents                                |
+| ----------------------- | -------------------------------- | --------------------------------------- |
+| `data/game/gems.json`   | `gems:build` (offline)           | `Gem[]`, sorted by id                   |
+| `data/game/badges.json` | `badges:build` from a hand list  | `Badge[]`, with `placeIds` resolved     |
+| `data/game/themes.json` | theme tagger (offline, reviewed) | `sourceUrl → Theme[]`                   |
+| `data/game/cards.json`  | exists (PR #164)                 | one card per located place, for Platser |
+
+Builds run in `pnpm data:rebuild`, are deterministic and fail if a gem lacks a `sourceUrl` or a located place, or if a badge cannot be earned (fewer places than its count).
+
+## Existing game data: keep or drop
+
+| Data (PR)                           | Verdict                                                                  |
+| ----------------------------------- | ------------------------------------------------------------------------ |
+| `cards.json`, 409 cards (#139/#164) | **Keep.** The Platser part of Min samling.                               |
+| Camera photo spots (#139/#164)      | **Keep.** Feed photo gems and the `photographer` badge.                  |
+| Place-precision photo spots (#104)  | **Drop.** "The photo shows this place" is already the old-images button. |
+| `quiz.json` (#104/#136/#185)        | **Drop from v1.** A quiz is a game. Keep the code for a later opt-in.    |
+| Quests (#110/#153)                  | **Keep as trails** → `trail-*` badges: visit all places, no questions.   |
+| Points, game modes (#107)           | **Drop.** Badges and gems only.                                          |
+| 3D play mode (#172/#188)            | Separate experiment, not gamification.                                   |
+
+## Build order
+
+1. `gems:build` + `Gem` schema → `data/game/gems.json`; owner reviews the top 50.
+2. `badges.json` + `Badge` schema; the walking, uses, buttons, time and site badges first (23).
+3. Progress in local storage + badge checks + toasts in the v1 PWA.
+4. Min samling screen.
+5. Theme tags → theme badges; trails from #153 once reviewed.
+
+## Owner decisions
+
+1. Gamification in v1, or v1.1 after the 10 buttons ship?
+2. Gem hint: "en pärla i närheten" within 200 m (proposed), or fully hidden?
+3. Visit radius 50 m, gem radius 60 m: OK, larger for islands and districts?
+4. Drop the quiz and points from v1 (proposed)?
+5. Themes: 1808, fires, Topelius, seminary, sea, railway: the right six?

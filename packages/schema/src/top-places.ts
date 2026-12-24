@@ -1,6 +1,5 @@
 import { Schema } from "effect";
 import { GazetteerKind, GeoPoint } from "./gazetteer.ts";
-import { IsoDateTime } from "./source.ts";
 
 const Count = Schema.Int.check(Schema.isGreaterThanOrEqualTo(0));
 
@@ -46,7 +45,6 @@ export type TopPlace = typeof TopPlace.Type;
 
 /** data/derived/top-places.json, rebuilt by `pnpm --filter @tuttemuj/crawler places:top`. */
 export const TopPlaces = Schema.Struct({
-  generatedAt: IsoDateTime,
   /** Places ranked by `facts.total`, then by pages. */
   places: Schema.Array(TopPlace),
 });

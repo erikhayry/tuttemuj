@@ -1,9 +1,9 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/topepanm.htm",
   "title": "Topeliusparken",
-  "summary": "Bild av Topeliusparken från Lybecksgatan; inför sångfesten 1914 avverkades träd för publiken, men ett störtregn drev festen in i kyrkan och vinsten gick till en lekplats i parken.",
+  "summary": "Topeliusparken sedd norrut från Lybecksgatan, med Topeliusgatan bortom björkarna. Inför sångfesten 1914 fälldes träd för sittplatser, men ett störtregn flyttade festen till kyrkan och vinsten gick till en lekplats i parken.",
   "topics": [
-    "park",
+    "parker",
     "sångfest",
     "lekplats"
   ],
@@ -11,20 +11,22 @@
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
+    },
+    {
+      "name": "Otto Andersson",
+      "alternateNames": [],
+      "roles": []
     }
   ],
   "places": [
     {
       "name": "Topeliusparken",
       "kind": "landmark",
-      "alternateNames": [],
+      "alternateNames": [
+        "Parken"
+      ],
       "uses": [
-        {
-          "use": "park"
-        },
         {
           "use": "lekplats"
         }
@@ -66,8 +68,9 @@
     },
     {
       "name": "Grundfeldts gård",
-      "kind": "building",
+      "kind": "farm",
       "alternateNames": [],
+      "description": "Har en norra port mot parken.",
       "geo": {
         "lat": 63.5245713,
         "lng": 22.5321666,
@@ -78,9 +81,11 @@
       }
     },
     {
-      "name": "Kyrkan",
+      "name": "Nykarleby kyrka",
       "kind": "building",
-      "alternateNames": [],
+      "alternateNames": [
+        "kyrkan"
+      ],
       "geo": {
         "lat": 63.5225543,
         "lng": 22.5261296,
@@ -111,29 +116,35 @@
   ],
   "events": [
     {
-      "title": "Sångfesten flyttas till kyrkan på grund av störtregn",
+      "title": "Sångfesten 1914",
       "date": {
         "year": 1914,
         "circa": false,
         "text": "1914"
       },
+      "description": "Sångfesten 1914 skulle hållas i Topeliusparken, men ett störtregn drev publiken till kyrkan där festen hölls.",
       "people": [],
       "places": [
         "Topeliusparken",
-        "Kyrkan"
+        "Nykarleby kyrka"
+      ]
+    },
+    {
+      "title": "Torget som sportplan",
+      "date": {
+        "year": 1955,
+        "endYear": 1959,
+        "circa": false,
+        "text": "i slutet på 1950-talet"
+      },
+      "description": "Torget i Nykarleby användes ännu i slutet av 1950-talet som sportplan.",
+      "people": [],
+      "places": [
+        "Torget"
       ]
     }
   ],
-  "comicCandidate": {
-    "potential": "medium",
-    "pitch": "Inför den stora sångfesten 1914 fäller man träd i parken och bygger estrad och sittplatser – men ett störtregn driver hela publiken in i kyrkan, och vinsten blir en lekplats som ingen sen behöver.",
-    "reason": "En komisk vändning med folkmassa, väder och ironiskt slut.",
-    "characters": [],
-    "places": [
-      "Topeliusparken",
-      "Kyrkan"
-    ]
-  },
+  "comicCandidate": null,
   "pageType": "photo",
   "relations": [],
   "images": [
@@ -146,16 +157,8 @@
       ]
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-16T03:52:23.191Z"
-    }
-  ],
   "contentHash": "ccefe0f1607488dda5b3339b05e663947c544eae3b8ea48e900e2152c4a3f23e",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:42:51.270Z"
+  "extractedAt": "2026-12-24T12:19:07.203Z"
 }

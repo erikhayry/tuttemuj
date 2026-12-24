@@ -34,9 +34,13 @@ async function needsExtraction(
   entry: FrontierEntry,
   paths: Paths,
   reviewed: ReadonlySet<string>,
+  onlyVersion?: number,
 ): Promise<boolean> {
   if (entry.status !== "fetched" || !entry.contentHash) return false;
   const existing = safeDecode(PageExtraction)(await readJson(paths.page(entry.url)));
+  // `--version n`: redo exactly the pages saved with that extraction version, whatever else holds.
+  if (onlyVersion !== undefined)
+    return existing.success && existing.data.extractionVersion === onlyVersion;
   if (!existing.success || existing.data.contentHash !== entry.contentHash) return true;
   // Redone in full with a stronger model, whatever its type or version (see REDO_MODEL_FAMILIES),
   // unless an earlier redo lost too many facts and the page waits on the todo list.
@@ -56,13 +60,15 @@ export async function prepareBatch(opts: {
   cache: PageCache;
   paths: Paths;
   limit: number;
+  /** Only pages saved with this extraction version (redone in full, enriched or not). */
+  onlyVersion?: number | undefined;
 }): Promise<ExtractionTask[]> {
-  const { frontier, cache, paths, limit } = opts;
+  const { frontier, cache, paths, limit, onlyVersion } = opts;
   const tasks: ExtractionTask[] = [];
   const reviewed = await loadReviewedKeys(paths.review);
   for (const entry of frontier.byPriority("fetched")) {
     if (tasks.length >= limit) break;
-    if (!(await needsExtraction(entry, paths, reviewed))) continue;
+    if (!(await needsExtraction(entry, paths, reviewed, onlyVersion))) continue;
     const html = await cache.read(entry.url);
     if (!html || !entry.contentHash) continue; // Cache missing (e.g. other machine); skip.
     const page = parsePage(html, entry.url);
