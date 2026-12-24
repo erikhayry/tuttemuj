@@ -1,0 +1,115 @@
+{
+  "slug": "asgard",
+  "name": "Brandkårshuset Asgård",
+  "placeId": "brandkarshuset-asgard",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 120878764,
+    "polygon": [
+      {
+        "lat": 63.5217868,
+        "lng": 22.5320562
+      },
+      {
+        "lat": 63.5217444,
+        "lng": 22.5325272
+      },
+      {
+        "lat": 63.5216406,
+        "lng": 22.5324803
+      },
+      {
+        "lat": 63.521683,
+        "lng": 22.5320092
+      },
+      {
+        "lat": 63.5217868,
+        "lng": 22.5320562
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 4,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.8,
+    "overhang": 0.5
+  },
+  "towers": [
+    {
+      "center": {
+        "lat": 63.5217137,
+        "lng": 22.5322682
+      },
+      "size": 3,
+      "height": 11.5,
+      "spire": 3
+    }
+  ],
+  "parts": [
+    "door"
+  ],
+  "palette": {
+    "wall": "#e4c45e",
+    "roof": "#5d6266",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#5e3b24",
+    "spire": "#5d6266"
+  },
+  "guesses": [
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true
+    },
+    {
+      "field": "towers[0].center",
+      "guess": true,
+      "evidence": "The middle of the footprint; pages say only that the tower is on the roof"
+    },
+    {
+      "field": "towers[0].height",
+      "guess": true
+    },
+    {
+      "field": "towers[0].spire",
+      "guess": true,
+      "evidence": "A low spire for the 'folded umbrella' top"
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Yellow on the town model"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 120878764, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/120878764"
+    },
+    {
+      "fact": "Built 1893–94 by the volunteer fire brigade",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/brandkar.htm"
+    },
+    {
+      "fact": "House with a small tower like a folded umbrella",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/eklund/ldp/missions.htm"
+    },
+    {
+      "fact": "Yellow house on the town model",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/S0-02.HTM"
+    },
+    {
+      "fact": "Timbered for the brigade's festivities",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/op/minnfilm.htm"
+    }
+  ]
+}

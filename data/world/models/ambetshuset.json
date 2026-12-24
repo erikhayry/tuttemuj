@@ -1,0 +1,122 @@
+{
+  "slug": "ambetshuset",
+  "name": "Ämbetshuset",
+  "placeId": "ambetshuset",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 120878697,
+    "polygon": [
+      {
+        "lat": 63.522237,
+        "lng": 22.5309275
+      },
+      {
+        "lat": 63.5222009,
+        "lng": 22.5313124
+      },
+      {
+        "lat": 63.5219543,
+        "lng": 22.5311962
+      },
+      {
+        "lat": 63.5219368,
+        "lng": 22.5313827
+      },
+      {
+        "lat": 63.5219638,
+        "lng": 22.5313954
+      },
+      {
+        "lat": 63.5219349,
+        "lng": 22.5317043
+      },
+      {
+        "lat": 63.5217309,
+        "lng": 22.5316081
+      },
+      {
+        "lat": 63.5218132,
+        "lng": 22.5307303
+      },
+      {
+        "lat": 63.5219501,
+        "lng": 22.5307948
+      },
+      {
+        "lat": 63.5219456,
+        "lng": 22.5308425
+      },
+      {
+        "lat": 63.5221316,
+        "lng": 22.5309302
+      },
+      {
+        "lat": 63.5221363,
+        "lng": 22.53088
+      },
+      {
+        "lat": 63.522237,
+        "lng": 22.5309275
+      }
+    ]
+  },
+  "floors": 2,
+  "floorHeight": 3.5,
+  "roof": {
+    "kind": "hip",
+    "pitch": 0.35,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door"
+  ],
+  "palette": {
+    "wall": "#e2c46a",
+    "roof": "#5d6266",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#4a4a48"
+  },
+  "guesses": [
+    {
+      "field": "floors",
+      "guess": true
+    },
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true,
+      "evidence": "No page states the roof shape"
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Yellow on the town model; today's shade not confirmed"
+    },
+    {
+      "field": "palette.roof",
+      "guess": true
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 120878697, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/120878697"
+    },
+    {
+      "fact": "Town office building, built 1979–80",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/S0-02.HTM"
+    },
+    {
+      "fact": "Yellow house on the town model",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/modell/S0-02.HTM"
+    },
+    {
+      "fact": "Ready to move into in 1980; town office, post and police",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/nkbypost/81april.htm"
+    }
+  ]
+}

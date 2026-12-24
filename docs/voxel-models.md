@@ -92,3 +92,33 @@ Run it with `pnpm --filter @tuttemuj/voxel voxelize [--preview <dir>]`. It is of
 No windmill yet: no page gives a windmill's place, and none is said to still stand (one is drawn on
 Kjellman's 1842 map). Footprints came from five small OSM API
 calls, one at a time (three `map` bboxes, two `way/full`).
+
+## Round 3 (#162)
+
+**Wings.** A spec can give `footprint.wings`: rectangles (`from`, `to`, `width` in metres) that replace the
+polygon as the plan. The polygon still sets the turn and origin. The church now uses three wings (nave,
+transept, chancel) drawn along its OSM walls, so it reads as a cross from above again, with one ridge per
+arm and clean valleys where they meet.
+
+**Juthbacka.** Way 121116409 stays as the 1821 main house: a plain 21×12 m block, 2 m from our point. The
+L-shaped way joined to it (29×29 m) and the 36×18 m building 25 m west fit the 1980s hotel better.
+
+The next ten most-mentioned buildings that still stand and have an OSM link (`data/sources/place-osm.json`):
+
+| Model               | OSM way    | Size (voxels) | Notes                                                                                 |
+| ------------------- | ---------- | ------------- | ------------------------------------------------------------------------------------- |
+| `seminariet`        | 122048773  | 208×166×34    | White, two storeys (1873–75). The OSM outline is today's whole school complex         |
+| `brostugan`         | 122048835  | 22×18×18      | Small yellow timber café from 1817                                                    |
+| `kraftverket`       | 117374007  | 36×30×26      | Power house (1925–26, rebuilt 1984). Which of two buildings, colour and roof: guessed |
+| `tullhuset`         | 121116609  | 60×20×17      | Low red wooden house from about 1817, tile roof; the museum                           |
+| `majniemi`          | 1555299249 | 20×16×16      | Topelius' red cottage with white corners on Alörn (OSM building 14 m off)             |
+| `ambetshuset`       | 120878697  | 94×101×27     | Town office from 1979–80, yellow on the town model; floors and roof guessed           |
+| `klockstapeln`      | 1555946302 | 12×12×35      | Bell tower from 1702, copper roof; heights guessed                                    |
+| `de-gamlas-hem`     | 117374009  | 56×51×33      | Lybeck's house turned old people's home, two floors; colour guessed                   |
+| `asgard`            | 120878764  | 52×28×27      | Fire brigade house from 1893–94, yellow, small tower on the roof                      |
+| `jarnvagsstationen` | 136458168  | 36×26×20      | Station from 1948–49, red today                                                       |
+
+Skipped: `vattentornet` (a 60 m water tower needs a new shape), `sjukhuset` (its first part was torn
+down in 2019, so the OSM outline is unclear), and linked places whose building is gone (Samskolan,
+Karleborg, Kristliga folkhögskolan's main building, Wiks hotell). Footprints came from ten small
+`way/full` calls and one `map` bbox at Juthbacka, one at a time; Overpass was at capacity.

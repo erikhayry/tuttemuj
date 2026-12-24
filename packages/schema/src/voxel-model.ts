@@ -64,6 +64,17 @@ export const BridgeDeck = Schema.Struct({
 export type BridgeDeck = typeof BridgeDeck.Type;
 
 /**
+ * One straight wing of a building: a rectangle along the line `from` → `to`, `width` metres across.
+ * For a messy OSM outline (the church's blob), a few wings give clean walls and one roof ridge each.
+ */
+export const Wing = Schema.Struct({
+  from: GeoPoint,
+  to: GeoPoint,
+  width: Schema.Number.check(Schema.isGreaterThan(0)),
+});
+export type Wing = typeof Wing.Type;
+
+/**
  * One value we had to guess, marked so the owner can check it.
  * `field` names the spec field (e.g. "floors", "palette.roof", "towers[0].height").
  */
@@ -99,6 +110,11 @@ export const VoxelModelSpec = Schema.Struct({
      * For a bridge (a line in OSM) it is a rectangle around the line, built by hand.
      */
     polygon: Schema.Array(GeoPoint),
+    /**
+     * Optional: build the plan from these wings instead of the polygon. The polygon still sets the
+     * model's turn and origin, so the wings should follow its walls.
+     */
+    wings: Schema.optionalKey(Schema.Array(Wing)),
   }),
   /** What to build. Defaults to "building" (walls and a roof). */
   shape: Schema.optionalKey(Schema.Literals(["building", "bridge"])),

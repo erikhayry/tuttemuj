@@ -1,0 +1,91 @@
+{
+  "slug": "tullhuset",
+  "name": "Norra tullhuset (Nykarleby museum)",
+  "placeId": "tullhuset",
+  "voxelSize": 0.5,
+  "footprint": {
+    "osmWay": 121116609,
+    "polygon": [
+      {
+        "lat": 63.5274061,
+        "lng": 22.5332714
+      },
+      {
+        "lat": 63.5274133,
+        "lng": 22.5334146
+      },
+      {
+        "lat": 63.5271666,
+        "lng": 22.5334768
+      },
+      {
+        "lat": 63.5271594,
+        "lng": 22.5333336
+      },
+      {
+        "lat": 63.5274061,
+        "lng": 22.5332714
+      }
+    ]
+  },
+  "floors": 1,
+  "floorHeight": 3,
+  "roof": {
+    "kind": "gable",
+    "pitch": 0.8,
+    "overhang": 0.5
+  },
+  "parts": [
+    "door",
+    "chimney"
+  ],
+  "palette": {
+    "wall": "#9c3b2e",
+    "roof": "#c0603f",
+    "trim": "#f3efe4",
+    "window": "#3a4656",
+    "door": "#5e3b24"
+  },
+  "guesses": [
+    {
+      "field": "floorHeight",
+      "guess": true
+    },
+    {
+      "field": "roof",
+      "guess": true,
+      "evidence": "Shape guessed; the tile roof is from the pages"
+    },
+    {
+      "field": "palette.wall",
+      "guess": true,
+      "evidence": "Red from the pages; the shade is guessed"
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Footprint: OSM way 121116609, © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/way/121116609"
+    },
+    {
+      "fact": "Built about 1817, with a guard room",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/ii/kuddnas.htm"
+    },
+    {
+      "fact": "Low red wooden house by the main road",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/hbl/besok_72.html"
+    },
+    {
+      "fact": "Red main building",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/turist62.html"
+    },
+    {
+      "fact": "Single-roll roof tiles laid 2006",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/prosa/birck/iii/herlmuse.htm"
+    },
+    {
+      "fact": "Museum in the old customs house since 1952",
+      "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/enstran2.htm"
+    }
+  ]
+}
