@@ -113,6 +113,14 @@ Selection: drop scores below 6; keep the best per kind per place and at most 2 p
 
 The "why" line is our own words: a template ("Den äldsta bilden härifrån, 1898") or the story pitch and summary we wrote at extraction. Never page text.
 
+**Built (#198):** `pnpm --filter @tuttemuj/crawler gems:build` (part of `data:rebuild`; `--report` also writes `docs/gems-top50.md`). Code in `apps/crawler/src/gems/`. Choices made while building:
+
+- One gem per story page or photo: a pitch set in 3 places goes to the best-scoring (most hidden) one.
+- Photo years before 1840 are skipped: they are the year the image shows (a church built 1708) or a drawing.
+- Name origins that say the origin is unknown ("okänt", "oklart") score nothing.
+- A fact gem's why-line only uses facts from its own `sourceUrl`; the score may count facts from other pages.
+- Camera points are read from `data/derived/image-scenes.jsonl` (#131) when it exists; the #85 image gem score (+3) has no data yet. Without them photo gems are few (8 on 2026-12-24).
+
 ### How you find one
 
 1. You press "Använd min plats". If a gem is within 200 m, the button screen shows "Det finns en pärla i närheten" (no arrow, no distance).
