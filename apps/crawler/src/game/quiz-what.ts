@@ -1,5 +1,5 @@
 /** "Vad"-questions: what a located place was used for ("Vad fanns här förr?"). */
-import type { PageExtraction, QuizQuestion } from "@tuttemuj/schema";
+import type { PageExtraction, QuizQuestion, UseSynonymGroup } from "@tuttemuj/schema";
 import { makeQuestion, SKIP_PAGE_TYPES, type Span, timePhrase } from "./quiz-common.ts";
 import { type PlaceLookup, seededOrder } from "./shared.ts";
 
@@ -11,6 +11,16 @@ const COMMON = 3;
 const clean = (use: string): string => use.trim().toLowerCase();
 
 /**
+ * A use's group word from data/sources/use-synonyms.json ("folkskola" → "skola"), or the use itself.
+ * Uses are compared by group, so no wrong option is half right ("skola" when the answer is "folkskola").
+ */
+export const synonymCanon = (groups: readonly UseSynonymGroup[]) => {
+  const canon = new Map<string, string>();
+  for (const g of groups) for (const u of [g.canonical, ...g.uses]) canon.set(u, g.canonical);
+  return (use: string): string => canon.get(use) ?? use;
+};
+
+/**
  * One question per place use: "Vad fanns vid X 1900–1920?", or "Vad fanns förr vid X?" without
  * years. A place may have had several uses, so the question is "which of these": wrong options are
  * common uses in town that this place never had (on any page), so only the answer fits.
@@ -18,7 +28,9 @@ const clean = (use: string): string => use.trim().toLowerCase();
 export function whatQuestions(
   pages: readonly PageExtraction[],
   lookup: PlaceLookup,
+  synonyms: readonly UseSynonymGroup[],
 ): QuizQuestion[] {
+  const canon = synonymCanon(synonyms);
   const all: Candidate[] = [];
   for (const page of pages) {
     if (page.pageType && SKIP_PAGE_TYPES.has(page.pageType)) continue;
@@ -36,13 +48,16 @@ export function whatQuestions(
 
   const atPlace = Map.groupBy(all, (c) => c.placeId);
   const placesOfUse = new Map<string, Set<string>>();
-  for (const c of all) placesOfUse.set(c.use, (placesOfUse.get(c.use) ?? new Set()).add(c.placeId));
+  for (const c of all) {
+    const g = canon(c.use);
+    placesOfUse.set(g, (placesOfUse.get(g) ?? new Set()).add(c.placeId));
+  }
   const common = [...placesOfUse].filter(([, ps]) => ps.size >= COMMON).map(([use]) => use);
 
   const questions: QuizQuestion[] = [];
   for (const c of all) {
     const here = atPlace.get(c.placeId) ?? [];
-    const usesHere = new Set(here.map((o) => o.use));
+    const usesHere = new Set(here.map((o) => canon(o.use)));
     const time = timePhrase(c);
     // "Döbelnmonumentet: monument" gives itself away.
     if (c.place.toLowerCase().includes(c.use)) continue;
@@ -51,7 +66,8 @@ export function whatQuestions(
     const close = (a: string, b: string) => a.includes(b) || b.includes(a);
     const options: string[] = [];
     for (const u of seededOrder(`${c.placeId}${c.sourceUrl}${c.use}`, common, (u) => u)) {
-      if (usesHere.has(u) || [c.use, ...options].some((o) => close(o, u))) continue;
+      // `u` is already a group word; the answer is compared both as written and by its group.
+      if (usesHere.has(u) || [c.use, canon(c.use), ...options].some((o) => close(o, u))) continue;
       options.push(u);
       if (options.length === 3) break;
     }
@@ -64,6 +80,7 @@ export function whatQuestions(
         answer: c.use,
         options,
         sourceUrl: c.sourceUrl,
+        difficulty: 1,
       }),
     );
   }

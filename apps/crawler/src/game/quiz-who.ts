@@ -105,6 +105,7 @@ export function whoQuestions(
         answer: c.person,
         options,
         sourceUrl: c.sourceUrl,
+        difficulty: 2,
       }),
     );
   }

@@ -1,5 +1,5 @@
 import { Schema } from "effect";
-import { GeoPoint } from "./gazetteer.ts";
+import { GazetteerKind, GeoPoint } from "./gazetteer.ts";
 import { PlaceKind } from "./place-kind.ts";
 import { SourceUrl } from "./source.ts";
 
@@ -9,7 +9,7 @@ import { SourceUrl } from "./source.ts";
  */
 
 /** Bump when the shape or the build rules of the game files change. */
-export const GAME_DATA_VERSION = 1;
+export const GAME_DATA_VERSION = 2;
 
 /** An id in data/entities/places.json (`PlaceEntity.id`). */
 const PlaceId = Schema.NonEmptyString;
@@ -30,6 +30,11 @@ export const QuizQuestion = Schema.Struct({
   options: Schema.Array(Schema.NonEmptyString).check(Schema.isMinLength(2), Schema.isMaxLength(3)),
   /** The page the answer comes from: the reward is a link to it. */
   sourceUrl: SourceUrl,
+  /**
+   * 1 easy, 2 medium, 3 hard, from fixed build rules (docs/gamification.md). The app also uses it to
+   * pick a mix: data keeps every question, the app limits "när" per place when it picks.
+   */
+  difficulty: Schema.Literals([1, 2, 3]),
 });
 export type QuizQuestion = typeof QuizQuestion.Type;
 
@@ -97,3 +102,43 @@ export const Badge = Schema.Struct({
   rule: BadgeRule,
 });
 export type Badge = typeof Badge.Type;
+
+/** A group of place uses that mean (nearly) the same thing (data/sources/use-synonyms.json). */
+export const UseSynonymGroup = Schema.Struct({
+  /** The word shown when the group is a wrong option, e.g. "skola". */
+  canonical: Schema.NonEmptyString,
+  /** Other words of the group, lowercase, e.g. "folkskola", "skolhus". */
+  uses: Schema.Array(Schema.NonEmptyString).check(Schema.isMinLength(1)),
+});
+export type UseSynonymGroup = typeof UseSynonymGroup.Type;
+
+/** Counts for a card, so the app can show "12 sidor · 4 bilder" and rank rarity. */
+export const CardFacts = Schema.Struct({
+  pages: Schema.Int,
+  events: Schema.Int,
+  people: Schema.Int,
+  uses: Schema.Int,
+  photos: Schema.Int,
+  questions: Schema.Int,
+});
+export type CardFacts = typeof CardFacts.Type;
+
+/** One card per located place in the collection book ("Samla platser"). */
+export const PlaceCard = Schema.Struct({
+  placeId: PlaceId,
+  name: Schema.NonEmptyString,
+  kind: GazetteerKind,
+  point: GeoPoint,
+  facts: CardFacts,
+  /** Our own short Swedish line, from a template over the counts. Never page text. */
+  line: Schema.NonEmptyString.check(Schema.isMaxLength(140)),
+  /** First and last year of dated events at the place. */
+  years: Schema.optionalKey(Schema.Struct({ from: Schema.Int, to: Schema.Int })),
+  /** The best showable photo by Jev's scores: loaded from the site, linked to its page. */
+  image: Schema.optionalKey(
+    Schema.Struct({ imageUrl: SourceUrl, pageUrl: SourceUrl, score: Schema.Number }),
+  ),
+  /** Every page that mentions the place, sorted. */
+  sourceUrls: Schema.Array(SourceUrl).check(Schema.isMinLength(1)),
+});
+export type PlaceCard = typeof PlaceCard.Type;

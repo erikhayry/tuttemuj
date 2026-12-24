@@ -36,12 +36,13 @@ Image facts point to an image by its `[bild n]` marker number. The image URL is 
 
 ## Data (built by `game:build`, #104)
 
-`pnpm --filter @tuttemuj/crawler game:build` (also the last step of `pnpm data:rebuild`) writes `data/game/quiz.json` and `data/game/photo-spots.json`. Offline, deterministic (same input, same bytes). Schemas in `packages/schema/src/game.ts` (`GAME_DATA_VERSION = 1`). Counts on 2026-12-24:
+`pnpm --filter @tuttemuj/crawler game:build` (also the last step of `pnpm data:rebuild`) writes `data/game/cards.json`, `data/game/quiz.json` and `data/game/photo-spots.json`. Offline, deterministic (same input, same bytes). Schemas in `packages/schema/src/game.ts` (`GAME_DATA_VERSION = 2`). Counts on 2026-12-24 (#139):
 
-| File               | Items  | Places | Notes                                                  |
-| ------------------ | ------ | ------ | ------------------------------------------------------ |
-| `quiz.json`        | 11,040 | 319    | när 7,134 · vem 2,043 · vad 1,863; 232 places have ≥ 3 |
-| `photo-spots.json` | 2,090  | 225    | all `precision: "place"`; 1,139 with a year            |
+| File               | Items  | Places | Notes                                                                          |
+| ------------------ | ------ | ------ | ------------------------------------------------------------------------------ |
+| `cards.json`       | 409    | 409    | one per located place; 225 with an image                                       |
+| `quiz.json`        | 11,202 | 348    | när 7,134 · vem 2,043 · vad 1,863 · namn 162; 234 places have ≥ 3              |
+| `photo-spots.json` | 2,096  | 225    | 7 `precision: "camera"` (1 upgraded, 6 added), rest `place`; 1,139 with a year |
 
 Rules:
 
@@ -49,10 +50,15 @@ Rules:
 - **När:** exact-year events only (no "ca", no span, no number in the title). A title with two years at one place is dropped. Wrong years 10–60 years off, ≥ 5 apart, never in the future.
 - **Vem:** relations with years. "Vem ägde/byggde/drev X?" only for kinds that can be owned/built/run (a relation "built" at a lake is something built there); otherwise "X: vem bodde här …?". Wrong options: same relation at other places, same era (±60 years) first, never anyone tied to this place, one per surname, full names for full names. Several right answers in the town (many teachers at Seminariet) are fine: only one option is tied to the place.
 - **Vad:** place uses, with years when stated. Wrong options: uses seen at ≥ 3 places that this place never had, none inside another ("affär"/"klädaffär"). Dropped when the place name holds the answer ("Döbelnmonumentet: monument").
-- **Photo spots:** image facts that name exactly one place, which is located; the image is `images[n-1]` of the page's frontier entry (confirmed against `markImages` and by hand on `willmansper.html`: `[bild 6]` = `pw05.jpg`), used only when the frontier `contentHash` equals the page file's; only `isShowableImage`. One spot per image (first page by URL). `data/derived/image-scenes.jsonl` (#100) is not read yet.
+- **Namn (`name-origin`):** "Varför heter X så?" from `PlaceMention.nameOrigin` (already our own sentence). One per place and page name, first page by URL. Wrong options: other places' origins, same place kind first, one per place, never one that shares a word stem with X's name or names its own place. An answer that repeats X's stem ("Topeliusparken … Topelius namn") is kept but marked easy.
+- **Vad synonyms:** `data/sources/use-synonyms.json` (`UseSynonymGroup[]`) groups near-synonyms ("skola"/"folkskola"/"seminarium" …, all shops under "butik"). Uses are compared by group, so no wrong option is in the answer's group or in any group the place ever had; wrong options are shown as the group word. Cards count and show uses by group too.
+- **Cards:** `PlaceCard` per located place: name, kind, point, counts (pages, events, people, uses, photos, questions), first/last event year, our template line ("Byggnad på 48 sidor, bl.a. järnvägsstation och telegrafkontor, händelser 1896–1988."), the photo spot with the best Jev score (`photo × buildingVisible`) and every page as `sourceUrls`.
+- **Difficulty:** every question has `difficulty` 1–3. När: nearest wrong year ≥ 30 years off → 1, ≥ 15 → 2, else 3 (1,231 / 3,715 / 2,188). Vad 1, vem 2, namn 2 (1 when the answer repeats the name). Data keeps every question; **the app picks at most 40 % "när" per place** (orchestrator default) and can use `difficulty` to ramp up.
+- **Camera points:** `data/derived/image-scenes.jsonl` (#100) rows with a `camera` replace a spot's point with the camera point and add its `bearing` (`precision: "camera"`). A described image with no spot gets one at the first located place the scene names (page-tied first), if Jev calls it showable.
+- **Photo spots:** image facts that name exactly one place, which is located; the image is `images[n-1]` of the page's frontier entry (confirmed against `markImages` and by hand on `willmansper.html`: `[bild 6]` = `pw05.jpg`), used only when the frontier `contentHash` equals the page file's; only `isShowableImage`. One spot per image (first page by URL).
 - **Spot check:** 10 random questions (4 när, 3 vem, 3 vad) checked against their page files: all 10 match the page's event, relation or use.
 
-Not built yet: `cards.json`, `name-origin` questions, `quests.json`, `badges.json`.
+Not built yet: `quests.json`, `badges.json`.
 
 ## Game modes
 

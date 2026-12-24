@@ -29,6 +29,7 @@ export const makeQuestion = (q: {
   answer: string;
   options: readonly string[];
   sourceUrl: string;
+  difficulty: 1 | 2 | 3;
 }): QuizQuestion => ({
   id: stableId(q.kind, q.placeId, q.sourceUrl, q.answer),
   ...q,

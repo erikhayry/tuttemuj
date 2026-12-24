@@ -18,6 +18,12 @@ export const wrongYears = (seed: string, year: number): string[] => {
   return picked.map(String);
 };
 
+/** Close wrong years make it hard: nearest ≥ 30 years off is easy, ≥ 15 medium, else hard. */
+const yearDifficulty = (year: number, options: readonly string[]): 1 | 2 | 3 => {
+  const nearest = Math.min(...options.map((o) => Math.abs(Number(o) - year)));
+  return nearest >= 30 ? 1 : nearest >= 15 ? 2 : 3;
+};
+
 type Candidate = { placeId: string; place: string; title: string; year: number; sourceUrl: string };
 
 /**
@@ -58,13 +64,15 @@ export function whenQuestions(
     .filter((c) => yearsOf.get(key(c))?.size === 1)
     .map((c) => {
       const answer = String(c.year);
+      const options = wrongYears(`${c.placeId}${c.sourceUrl}${c.title}`, c.year);
       return makeQuestion({
         kind: "when",
         placeId: c.placeId,
         prompt: `${c.place}: vilket år? ${c.title.replace(/[.!?]+$/, "")}.`,
         answer,
-        options: wrongYears(`${c.placeId}${c.sourceUrl}${c.title}`, c.year),
+        options,
         sourceUrl: c.sourceUrl,
+        difficulty: yearDifficulty(c.year, options),
       });
     })
     .filter((q) => q.options.length >= 2);

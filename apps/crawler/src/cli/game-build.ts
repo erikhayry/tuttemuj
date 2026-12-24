@@ -1,7 +1,8 @@
 /**
  * Build the game data (docs/gamification.md) offline into data/game/:
- * quiz.json (QuizQuestion[]) and photo-spots.json (PhotoSpot[]), from data/pages,
- * data/entities/places.json, data/frontier.jsonl and data/images.jsonl.
+ * cards.json (PlaceCard[]), quiz.json (QuizQuestion[]) and photo-spots.json (PhotoSpot[]), from
+ * data/pages, data/entities/places.json, data/frontier.jsonl, data/images.jsonl,
+ * data/derived/image-scenes.jsonl (camera points, #100) and data/sources/use-synonyms.json.
  * Deterministic: stable ids and sorted output. Fails if an item does not decode (e.g. no sourceUrl)
  * or points to a place without a location.
  */
@@ -11,16 +12,22 @@ import {
   FrontierEntry,
   GAME_DATA_VERSION,
   ImageClassification,
+  ImageScene,
   PageExtraction,
   PhotoSpot,
+  PlaceCard,
   PlaceEntity,
   QuizQuestion,
+  UseSynonymGroup,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
+import { placeCards } from "../game/cards.ts";
 import { photoSpots } from "../game/photo-spots.ts";
+import { withCameraPoints } from "../game/photo-spots-camera.ts";
 import { dedupeQuestions } from "../game/quiz-common.ts";
-import { whatQuestions } from "../game/quiz-what.ts";
+import { nameOriginQuestions } from "../game/quiz-name-origin.ts";
+import { synonymCanon, whatQuestions } from "../game/quiz-what.ts";
 import { whenQuestions } from "../game/quiz-when.ts";
 import { whoQuestions } from "../game/quiz-who.ts";
 import { placeLookup } from "../game/shared.ts";
@@ -44,26 +51,31 @@ const places = Schema.decodeUnknownSync(Schema.Array(PlaceEntity))(
 );
 const frontier = await readJsonl(join(dataDir, "frontier.jsonl"), FrontierEntry);
 const classes = await readJsonl(join(dataDir, "images.jsonl"), ImageClassification);
+const synonyms = Schema.decodeUnknownSync(Schema.Array(UseSynonymGroup))(
+  JSON.parse(await readFile(join(dataDir, "sources", "use-synonyms.json"), "utf8")),
+);
+const scenesFile = join(dataDir, "derived", "image-scenes.jsonl");
+const scenes = await access(scenesFile).then(
+  () => readJsonl(scenesFile, ImageScene),
+  () => [],
+);
 
 const lookup = placeLookup(places);
 const quiz = dedupeQuestions([
   ...whenQuestions(pages, lookup),
   ...whoQuestions(pages, lookup),
-  ...whatQuestions(pages, lookup),
+  ...whatQuestions(pages, lookup, synonyms),
+  ...nameOriginQuestions(pages, lookup),
 ]);
 
-// Real camera points come from /images-describe (#100). Until its file and schema exist, every spot
-// uses the fallback precision "place".
-const scenes = join(dataDir, "derived", "image-scenes.jsonl");
-const hasScenes = await access(scenes).then(
-  () => true,
-  () => false,
-);
-if (hasScenes) console.warn(`${scenes} exists but is not read yet: using place points.`);
-const { spots, stats } = photoSpots(pages, lookup, frontier, classes);
+// Fallback spots at the place's point first, then real camera points where /images-describe has one.
+const fallback = photoSpots(pages, lookup, frontier, classes);
+const { spots, stats: camera } = withCameraPoints(fallback.spots, scenes, lookup, classes);
+const stats = fallback.stats;
+const cards = placeCards(pages, lookup, quiz, spots, classes, synonymCanon(synonyms));
 
 // Every item must sit at a located place: the app checks "am I there?" against that point.
-for (const item of [...quiz, ...spots])
+for (const item of [...quiz, ...spots, ...cards])
   if (!lookup.located.has(item.placeId)) throw new Error(`No location for place ${item.placeId}`);
 
 const out = join(dataDir, "game");
@@ -71,6 +83,7 @@ await mkdir(out, { recursive: true });
 // Decoding on the way out is the I/O check: a missing sourceUrl or a bad option count fails here.
 const write = (name: string, value: unknown) =>
   writeFile(join(out, name), `${JSON.stringify(value, null, 2)}\n`);
+await write("cards.json", Schema.decodeUnknownSync(Schema.Array(PlaceCard))(cards));
 await write("quiz.json", Schema.decodeUnknownSync(Schema.Array(QuizQuestion))(quiz));
 await write("photo-spots.json", Schema.decodeUnknownSync(Schema.Array(PhotoSpot))(spots));
 
@@ -79,10 +92,14 @@ console.log(
   [
     `game data v${GAME_DATA_VERSION}`,
     `quiz: ${quiz.length} questions at ${new Set(quiz.map((q) => q.placeId)).size} places ` +
-      `(när ${count("when")}, vem ${count("who")}, vad ${count("what-was-here")})`,
+      `(när ${count("when")}, vem ${count("who")}, vad ${count("what-was-here")}, ` +
+      `namn ${count("name-origin")})`,
+    `difficulty: ${[1, 2, 3].map((d) => `${d}: ${quiz.filter((q) => q.difficulty === d).length}`).join(", ")}`,
+    `cards: ${cards.length}, ${cards.filter((c) => c.image).length} with an image`,
     `photo spots: ${spots.length} at ${new Set(spots.map((s) => s.placeId)).size} places, ` +
       `${spots.filter((s) => s.year !== undefined).length} with a year ` +
       `(image facts ${stats.facts}, one located place ${stats.onePlace}, ` +
-      `image found ${stats.imageFound}, showable ${stats.showable})`,
+      `image found ${stats.imageFound}, showable ${stats.showable}); ` +
+      `camera points: ${camera.upgraded} upgraded, ${camera.added} added`,
   ].join("\n"),
 );
