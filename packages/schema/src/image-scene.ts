@@ -6,7 +6,7 @@ import { GeoPoint } from "./gazetteer.ts";
 import { IsoDateTime, SourceUrl } from "./source.ts";
 
 /** Must equal `version` in .claude/skills/images-describe/SKILL.md. */
-export const IMAGE_DESCRIBE_VERSION = 1;
+export const IMAGE_DESCRIBE_VERSION = 2;
 
 /** Our own words, kept short so they can never turn into page text. */
 const Evidence = Schema.NonEmptyString.check(Schema.isMaxLength(300));
@@ -100,6 +100,11 @@ export const ImageSceneDraft = Schema.Struct({
   subject: Schema.NonEmptyString.check(Schema.isMaxLength(120)),
   kind: ImageKind,
   era: Schema.optionalKey(ImageEra),
+  /**
+   * A colourised copy of an old photo (the caption says "AI-kolorering", "kolorerad", "färglagd").
+   * The colours are new, so the page year counts over how old the picture looks (#148).
+   */
+  colourised: Schema.optionalKey(Schema.Literal(true)),
   places: Schema.Array(ImageScenePlace),
   camera: Schema.optionalKey(ImageCamera),
   landmarks: Schema.Array(Landmark),

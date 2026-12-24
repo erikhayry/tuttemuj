@@ -23,7 +23,11 @@ import {
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
-import { describeCandidates, nearbyPlaces } from "../images/describe-candidates.ts";
+import {
+  describeCandidates,
+  namesCameraSpot,
+  nearbyPlaces,
+} from "../images/describe-candidates.ts";
 import { prepareImage } from "../images/prepare.ts";
 import { readJsonl } from "../jsonl.ts";
 
@@ -47,6 +51,20 @@ const classes = new Map(
 const scenes = await readJsonl(join(config.DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
 const frontier = await readJsonl(join(config.DATA_DIR, "frontier.jsonl"), FrontierEntry);
 const entries = await readGazetteerEntries(config.DATA_DIR);
+// Building footprint centroids from OSM (data/sources/place-osm.json, #121), worked out once into
+// .cache/place-osm-centres.json. Some place points are too rough to tell left from right (#131).
+const OsmCentres = Schema.Record(
+  Schema.String,
+  Schema.Struct({ lat: Schema.Number, lng: Schema.Number, osm: Schema.String }),
+);
+const osmCentres = await readJson(join(config.CACHE_DIR, "place-osm-centres.json")).then(
+  (v) => Schema.decodeUnknownSync(OsmCentres)(v),
+  () => ({}) as typeof OsmCentres.Type,
+);
+const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
+  const c = osmCentres[name];
+  return c ? { ...p, osmCentre: c } : p;
+};
 
 const candidates = describeCandidates({
   pages,
@@ -98,10 +116,16 @@ for (const c of candidates) {
     pagePlaces: c.page.places.flatMap((p) =>
       // `gazetteer` is the name `images:describe-save` accepts for this place.
       p.geo
-        ? [{ name: p.name, gazetteer: p.geo.gazetteerName, lat: p.geo.lat, lng: p.geo.lng }]
+        ? [
+            withOsm(
+              { name: p.name, gazetteer: p.geo.gazetteerName, lat: p.geo.lat, lng: p.geo.lng },
+              p.geo.gazetteerName,
+            ),
+          ]
         : [],
     ),
-    nearby: centre ? nearbyPlaces(entries, centre) : [],
+    nearby: centre ? nearbyPlaces(entries, centre).map((n) => withOsm(n, n.name)) : [],
+    namesSpot: namesCameraSpot(c),
   });
   console.error(`${tasks.length}/${count} ${c.image.url}`);
 }

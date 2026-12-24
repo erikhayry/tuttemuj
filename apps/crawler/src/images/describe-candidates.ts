@@ -28,12 +28,21 @@ const located = (page: PageExtraction, names: readonly string[]): LocatedPlace[]
     names.includes(p.name) && p.geo ? [{ name: p.name, lat: p.geo.lat, lng: p.geo.lng }] : [],
   );
 
+/**
+ * Does the caption or page title say where the photo was taken from ("från …", "utsikt från … mot
+ * …", "taget från …")? Those give the best camera points, so they come first (#131).
+ */
+const SPOT = /(^|[^a-zåäö])(från(?! +(år +)?\d)|utsikt|taget|tagen|sett mot)(?![a-zåäö])/i;
+export const namesCameraSpot = (c: Pick<DescribeCandidate, "image" | "page">): boolean =>
+  SPOT.test(c.image.alt ?? "") || SPOT.test(c.page.title);
+
 /** A stable shuffle: the same images come up every run, spread over many pages and sections. */
 const hash = (s: string) => createHash("sha1").update(s).digest("hex");
 
 /**
- * Showable images not described yet, at most one per page. Images whose page facts name a located
- * place come first, the rest after, each group in a stable shuffled order.
+ * Showable images not described yet, at most one per page. Images whose caption names the camera
+ * spot come first, then images whose page facts name a located place, then the rest, each group in
+ * a stable shuffled order.
  */
 export function describeCandidates(opts: {
   pages: readonly PageExtraction[];
@@ -43,22 +52,31 @@ export function describeCandidates(opts: {
 }): DescribeCandidate[] {
   const imagesByPage = new Map(opts.frontier.map((e) => [e.url, e.images ?? []]));
   const out: DescribeCandidate[] = [];
+  // The same image is often on several pages: hand it out once (#131).
+  const seen = new Set<string>();
   for (const page of opts.pages) {
     const images = imagesByPage.get(page.sourceUrl) ?? [];
     const options = images.flatMap((image, i): DescribeCandidate[] => {
       const c = opts.classes.get(image.url);
-      if (!c || !isShowableImage(c) || opts.done.has(image.url)) return [];
+      if (!c || !isShowableImage(c) || opts.done.has(image.url) || seen.has(image.url)) return [];
       // `ImageFact.image` is the image's position in the page's image list plus one.
       const fact = page.images?.find((f) => f.image === i + 1);
       return [
         { image, page, ...(fact ? { fact } : {}), located: located(page, fact?.places ?? []) },
       ];
     });
-    const best = options.find((o) => o.located.length > 0) ?? options[0];
-    if (best) out.push(best);
+    const best =
+      options.find((o) => namesCameraSpot(o)) ??
+      options.find((o) => o.located.length > 0) ??
+      options[0];
+    if (best) {
+      out.push(best);
+      seen.add(best.image.url);
+    }
   }
   return out.sort(
     (a, b) =>
+      Number(namesCameraSpot(b)) - Number(namesCameraSpot(a)) ||
       Number(b.located.length > 0) - Number(a.located.length > 0) ||
       hash(a.image.url).localeCompare(hash(b.image.url)),
   );
