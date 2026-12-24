@@ -2,17 +2,18 @@
 
 Some events are told differently on different pages: another day, another year, or another account of what happened. The app and the game must not state one page's version as fact. This doc lists what we found (#154) and how the app should show it.
 
-The reviewed list is in `data/derived/event-conflicts.json` (schema `EventConflicts` in `packages/schema/src/event-conflict.ts`).
+The reviewed list is in `data/derived/event-conflicts.json` (schema `EventConflicts` in `packages/schema/src/event-conflict.ts`). Candidates for review come from `pnpm --filter @tuttemuj/crawler events:conflict-candidates` (#168), which writes `.cache/event-conflicts/candidates.json` (gitignored, schema `EventConflictCandidates`). The builder never writes the app file.
 
 ## Method
 
-A one-off scratch script (not committed) read every event in `data/pages/**.json`:
+The builder (`apps/crawler/src/conflicts/`, first a scratch script in #154) reads every event in `data/pages/**.json`. Each page group (`data/entities/page-groups.json`) counts once: an English copy is mapped to its Swedish primary.
 
 1. **Type** each event from its title words: fire (`brinner`, `brand…`), built (`byggs`, `uppförs`), demolished (`rivs`), founded (`grundas`, `bildas`), inaugurated (`invigs`), opened, closed, moved, sold, battle, born, died. Untyped and undated events are skipped. Titles with `efter`, `före`, `minne…` are skipped ("Stadsplan efter branden" is a later event), and so are dates whose text is a span ("1864–65").
 2. **Group** by type + subject: the place entities of the event (`data/entities/places.json`), or the person entities for born/died. Fires with no place, or named "stadsbranden", go to one town bucket.
 3. **Cluster** each group by year, at most ±1 year apart.
 4. **Flag** a cluster when two or more pages state a different year, or a different month or day within the most common year. Only fields that both pages state count: "1858" and "12 januari 1858" agree. Circa dates and spans are left out.
-5. **Merge** clusters of one type that share half their pages (the 1858 fire shows up under the church, the square, the town hall…), then rank by number of pages.
+5. **Merge** clusters of one type and about the same year that share half their pages (the 1858 fire shows up under the church, the square, the town hall…), then rank by number of pages.
+6. **Build stages** (#168): years one apart are one event, not a conflict, when the earlier year's titles all say "started" (`börjar`, `inleds`, `byggstart`…) or the later year's all say "finished" (`färdig`, `blir klar`…), or (built, demolished, moved, sold) a page states a span covering both years ("1925–26"). These groups go to `stageGroups` in the candidates file, so the rule can be checked.
 
 ## Counts
 
@@ -34,7 +35,24 @@ The false positives are of three kinds:
 - **Two different events in one group (2):** the battle at Nykarleby (24 June 1808) and the battle at Juthas (13 September 1808) share place entities.
 - **Duplicate (1):** Granholms gård is the 1858 fire again.
 
-So about 6 in 10 flagged groups are real. The rest of the 101 groups are not reviewed yet.
+So about 6 in 10 flagged groups are real.
+
+## Review of the builder's candidates (#168)
+
+The builder run on 2026-12-24: 4 739 event rows → 120 flagged groups → 20 dropped as build stages → 100 candidates (year 64, month 16, day 20). All 100 were reviewed by hand against the page files.
+
+|                                       |     |
+| ------------------------------------- | --- |
+| Real conflicts already in the file    | 11  |
+| New real conflicts, added to the file | 41  |
+| Duplicates of a real one (1858 fire…) | 5   |
+| False hits                            | 43  |
+| …two different events in one group    | 32  |
+| …stages the rule missed               | 11  |
+
+False-hit rate after the build-stage rule: 43 of 100. The file now holds 56 conflicts (54 date, 2 "what").
+
+The stage rule drops two conflicts that #154 judged real: the church (1708 or 1709) and the harbour move (1863 or 1864), because some page gives a span covering both years. They stay in the file. Most remaining false hits are different events that share a place (other sales of Kuddnäs, other moves into the town hall) or a fuzzy title match.
 
 ## The reviewed conflicts
 
@@ -74,4 +92,4 @@ The full source lists are in the JSON. Spot checks against the cached text confi
 - `conflicts[]`: `id`, `title` (our words), `about` (`date` | `what`), `overnight`, `placeIds`, `personIds`, `versions[]`.
 - `versions[]`: `date` (a `HistoricalDate`) or `claim` (our words), and `sourceUrls` (at least one).
 
-The file is hand-reviewed, not generated: the raw heuristic has too many false positives to show users. A builder that flags candidates for review is follow-up work.
+The file is hand-reviewed, not generated: the raw heuristic has too many false hits (43 %) to show users. Run the builder after a large extract batch and review only candidates whose URLs are not in the file yet.
