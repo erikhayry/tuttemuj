@@ -34,9 +34,13 @@ async function needsExtraction(
   entry: FrontierEntry,
   paths: Paths,
   reviewed: ReadonlySet<string>,
+  onlyVersion?: number,
 ): Promise<boolean | "if-long"> {
   if (entry.status !== "fetched" || !entry.contentHash) return false;
   const existing = safeDecode(PageExtraction)(await readJson(paths.page(entry.url)));
+  // `--version n`: redo exactly the pages saved with that extraction version, whatever else holds.
+  if (onlyVersion !== undefined)
+    return existing.success && existing.data.extractionVersion === onlyVersion;
   if (!existing.success || existing.data.contentHash !== entry.contentHash) return true;
   // Redone in full with a stronger model, whatever its type or version (see REDO_MODEL_FAMILIES),
   // unless an earlier redo lost too many facts and the page waits on the todo list.
@@ -47,12 +51,15 @@ async function needsExtraction(
   // An empty page or a menu is not worth redoing for a new version; only if its content changes.
   const { pageType } = existing.data;
   if (pageType !== undefined && NO_CONTENT_PAGE_TYPES.has(pageType)) return false;
-  // Pages from before the v1 fields are brought up to date by `/enrich-pages` (done or waiting),
-  // not redone in full. A version bump re-extracts only pages that are neither.
-  if (isEnriched(existing.data) || needsEnrichment(existing.data)) return false;
+  // Pages enriched with the current enrichment version are up to date.
+  if (isEnriched(existing.data)) return false;
   const { extractionVersion } = existing.data;
   if (extractionVersion >= EXTRACTION_VERSION) return false;
-  return extractionVersion >= LONG_PAGES_ONLY_SINCE_VERSION ? "if-long" : true;
+  // A long page is redone in parts even if `/enrich-pages` could add the new fields (#109): the
+  // parts find far more facts. A short one is left to `/enrich-pages` (`needsEnrichment`).
+  if (extractionVersion >= LONG_PAGES_ONLY_SINCE_VERSION) return "if-long";
+  // Pages from before the v1 fields are brought up to date by `/enrich-pages`, not redone in full.
+  return !needsEnrichment(existing.data);
 }
 
 const decodeTask = Schema.decodeUnknownSync(ExtractionTask);
@@ -74,13 +81,15 @@ export async function prepareBatch(opts: {
   paths: Paths;
   limit: number;
   maxParts?: number;
+  /** Only pages saved with this extraction version (redone in full, enriched or not). */
+  onlyVersion?: number | undefined;
 }): Promise<ExtractionTask[]> {
-  const { frontier, cache, paths, limit, maxParts = Number.POSITIVE_INFINITY } = opts;
+  const { frontier, cache, paths, limit, maxParts = Number.POSITIVE_INFINITY, onlyVersion } = opts;
   const tasks: ExtractionTask[] = [];
   const reviewed = await loadReviewedKeys(paths.review);
   for (const entry of frontier.byPriority("fetched")) {
     if (new Set(tasks.map((t) => t.sourceUrl)).size >= limit || tasks.length >= maxParts) break;
-    const needs = await needsExtraction(entry, paths, reviewed);
+    const needs = await needsExtraction(entry, paths, reviewed, onlyVersion);
     if (!needs) continue;
     const html = await cache.read(entry.url);
     if (!html || !entry.contentHash) continue; // Cache missing (e.g. other machine); skip.

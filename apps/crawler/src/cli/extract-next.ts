@@ -6,15 +6,22 @@ import { prepareBatch } from "../extract/extract.ts";
 import { extractionPaths } from "../extract/paths.ts";
 import { Frontier } from "../frontier.ts";
 
+// `extract:next [count] [--max-parts N] [--version n]`: --max-parts caps the tasks (a long page is
+// one per part); --version redoes only pages saved with extraction version n.
 const { values, positionals } = parseArgs({
-  options: { "max-parts": { type: "string" } },
+  options: { "max-parts": { type: "string" }, version: { type: "string" } },
   allowPositionals: true,
 });
 const limit = Number(positionals[0] ?? 10);
 const maxParts = values["max-parts"] === undefined ? undefined : Number(values["max-parts"]);
+const onlyVersion = values.version === undefined ? undefined : Number(values.version);
 const isCount = (n: number) => Number.isInteger(n) && n > 0;
-if (!isCount(limit) || (maxParts !== undefined && !isCount(maxParts))) {
-  console.error("Usage: extract:next [count] [--max-parts N]");
+if (
+  !isCount(limit) ||
+  (maxParts !== undefined && !isCount(maxParts)) ||
+  (onlyVersion !== undefined && !Number.isInteger(onlyVersion))
+) {
+  console.error("Usage: extract:next [count] [--max-parts N] [--version n]");
   process.exit(1);
 }
 
@@ -26,6 +33,7 @@ const tasks = await prepareBatch({
   paths,
   limit,
   ...(maxParts === undefined ? {} : { maxParts }),
+  onlyVersion,
 });
 
 const pages = new Set(tasks.map((t) => t.sourceUrl)).size;

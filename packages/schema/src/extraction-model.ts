@@ -31,7 +31,8 @@ export const CHUNK_OVERLAP_CHARS = 1_000;
 
 /**
  * Pages saved with this extraction version or later are redone for a version bump only when their
- * text is long enough to be cut into parts: version 3 changed only how long pages are analysed.
+ * text is long enough to be cut into parts: version 3/4 changed how long pages are analysed, and
+ * the other change in 4 (`built`/`demolished`) is added to short pages by `/enrich-pages`.
  */
 export const LONG_PAGES_ONLY_SINCE_VERSION = 2;
 

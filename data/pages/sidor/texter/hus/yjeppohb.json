@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/texter/hus/yjeppohb.htm",
   "title": "Ytterjeppo hängbro 1928",
-  "summary": "Ytterjeppoborna samlades 1927 för att diskutera en bro över älven, där barnen fram till dess fått åka båt till skolan, och redan den 1 april 1928 invigdes hängbron med pantomim, kaffe och ett fyrverkeri som många aldrig sett förut.",
+  "summary": "Hängbron över älven i Ytterjeppo invigdes den 1 april 1928, drygt ett år efter att byborna samlats för att diskutera ett bygge. Tidningsklipp skildrar invigningsfesten på ungdomshuset med tal, kaffe och fyrverkeri vid bron.",
   "topics": [
     "broar",
-    "byaliv",
-    "fest"
+    "ytterjeppo",
+    "fester"
   ],
   "people": [
     {
@@ -37,9 +37,7 @@
     {
       "name": "Lars Pensar",
       "alternateNames": [],
-      "roles": [
-        "fotograf"
-      ]
+      "roles": []
     },
     {
       "name": "Stefan Eklund",
@@ -56,12 +54,16 @@
     {
       "name": "Ytterjeppo hängbro",
       "kind": "landmark",
-      "alternateNames": [],
-      "description": "Gångbro över älven i Ytterjeppo, byggd av August Eklund.",
-      "uses": [
-        {
-          "use": "gångbro"
-        }
+      "alternateNames": [
+        "hängbron i Ytterjeppo"
+      ],
+      "description": "Hängbro för fotgängare över älven."
+    },
+    {
+      "name": "Ytterjeppo ungdomshus",
+      "kind": "building",
+      "alternateNames": [
+        "ungdomshuset i Ytterjeppo"
       ]
     },
     {
@@ -76,29 +78,11 @@
         "gazetteerKind": "village",
         "source": "nkby-2018"
       }
-    },
-    {
-      "name": "Ytterjeppo ungdomshus",
-      "kind": "building",
-      "alternateNames": [],
-      "uses": [
-        {
-          "use": "möteslokal"
-        },
-        {
-          "use": "festlokal"
-        }
-      ]
-    },
-    {
-      "name": "Juthas hängbro",
-      "kind": "landmark",
-      "alternateNames": []
     }
   ],
   "events": [
     {
-      "title": "Möte om bro över älven",
+      "title": "Bymöte om bro",
       "date": {
         "year": 1927,
         "month": 1,
@@ -106,13 +90,15 @@
         "circa": false,
         "text": "Söndagen den 16 januari"
       },
+      "description": "Byborna i Ytterjeppo samlades den 16 januari 1927 på ungdomshuset för att diskutera en bro över älven.",
       "people": [],
       "places": [
-        "Ytterjeppo ungdomshus"
+        "Ytterjeppo ungdomshus",
+        "Ytterjeppo"
       ]
     },
     {
-      "title": "Hängbron invigs med fest och fyrverkeri",
+      "title": "Hängbron invigs",
       "date": {
         "year": 1928,
         "month": 4,
@@ -120,10 +106,12 @@
         "circa": false,
         "text": "den 1 april"
       },
+      "description": "Hängbron över älven i Ytterjeppo, byggd av byggmästaren August Eklund, invigdes den 1 april 1928 med fest på ungdomshuset och fyrverkeri vid bron.",
       "people": [
+        "August Eklund",
         "Holstius",
-        "J. Backman",
-        "August Eklund"
+        "Sarelin",
+        "J. Backman"
       ],
       "places": [
         "Ytterjeppo hängbro",
@@ -132,15 +120,16 @@
     }
   ],
   "comicCandidate": {
-    "potential": "high",
-    "pitch": "Barnen i Ytterjeppo har länge fått ros över älven till skolan, ibland med livet som insats. Byborna går samman och bygger en hängbro på ett år, och på invigningskvällen lyser raketer, tjärtunnor och en stor brasa över bron medan barn och gamla ser fyrverkeri för första gången.",
-    "reason": "En hel bys kamp och fest med en tydlig vändpunkt och ett spektakulärt slut.",
+    "potential": "medium",
+    "pitch": "I Ytterjeppo får barnen ros över älven till skolan, ibland med livet som insats. Byborna samlas, bygger en hängbro på drygt ett år och firar med kaffe, pantomim och det första fyrverkeri många någonsin sett.",
+    "reason": "En tydlig gemensam kamp med en festlig och visuell upplösning.",
     "characters": [
       "August Eklund",
       "Holstius"
     ],
     "places": [
-      "Ytterjeppo hängbro"
+      "Ytterjeppo hängbro",
+      "Ytterjeppo"
     ]
   },
   "pageType": "article",
@@ -148,7 +137,9 @@
     {
       "person": "August Eklund",
       "place": "Ytterjeppo hängbro",
-      "relation": "built"
+      "relation": "built",
+      "startYear": 1928,
+      "endYear": 1928
     }
   ],
   "images": [
@@ -174,16 +165,8 @@
       "year": 1928
     }
   ],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-19T03:59:15.037Z"
-    }
-  ],
   "contentHash": "906bfeded7eed80c953bbd89e8937b33f96de12988fc5d26ff56e368c392e687",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:56:10.404Z"
+  "extractedAt": "2026-12-24T12:24:52.310Z"
 }

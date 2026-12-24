@@ -1,25 +1,34 @@
 {
   "sourceUrl": "https://www.nykarlebyvyer.nu/sidor/kortindi/00/00typologi.html",
   "title": "Typologi över Nykarlebyvykort",
-  "summary": "Tabell för att datera vykort utifrån format, kanter, färg, baksidans tryck och förlag, användbar även för kort från Josef Herlers bokhandel som gav ut vykort från 1910- till 1960-talet.",
+  "summary": "En tabell för att datera vykort från Nykarleby efter format, färg, baksida och förlag, från 1890-talet till 2010-talet. Den är särskilt användbar för långlivade förlag som Josef Herlers bokhandel, som gav ut vykort från 1910- till 1960-talet.",
   "topics": [
     "vykort",
-    "datering"
+    "datering",
+    "förlag"
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Magdalena Gram",
+      "alternateNames": [],
+      "roles": []
+    }
+  ],
   "places": [
     {
-      "name": "Herlers bokhandel",
+      "name": "Josef Herlers bokhandel",
       "kind": "building",
       "alternateNames": [
-        "Josef Herlers bokhandel"
+        "Herlers bokhandel"
       ],
       "uses": [
         {
           "use": "bokhandel"
         },
         {
-          "use": "vykortsförlag"
+          "use": "vykortsförlag",
+          "startYear": 1910,
+          "endYear": 1969
         }
       ],
       "geo": {
@@ -34,12 +43,13 @@
   ],
   "events": [
     {
-      "title": "Delad adressida införs på vykort",
+      "title": "Delad baksida",
       "date": {
         "year": 1905,
         "circa": false,
-        "text": "1905 i Finland och Sverige"
+        "text": "1905"
       },
+      "description": "Vykort med tryckt delad baksida infördes 1905 i Finland och Sverige, vilket hjälper vid datering.",
       "people": [],
       "places": []
     }
@@ -48,16 +58,8 @@
   "pageType": "list",
   "relations": [],
   "images": [],
-  "enrichments": [
-    {
-      "skill": "enrich-pages",
-      "version": 1,
-      "model": "claude-opus-5-5",
-      "enrichedAt": "2026-12-19T03:59:15.037Z"
-    }
-  ],
   "contentHash": "6b49869b68e2f6dbb7df102e7b5e4a3fc6cdcfd52d00eeff1ecb64dc270eb5c6",
-  "extractionVersion": 1,
+  "extractionVersion": 2,
   "model": "claude-opus-5-5",
-  "extractedAt": "2026-11-15T18:56:10.404Z"
+  "extractedAt": "2026-12-24T12:23:02.966Z"
 }
