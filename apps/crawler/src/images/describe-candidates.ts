@@ -40,11 +40,22 @@ const SPOT = new RegExp(
     `(^|[^a-zåäö])från${W}(?! +(år +)?\\d).{2,60}?[^a-zåäö]mot${W}`,
     `(^|[^a-zåäö])(utsikt|vy|vyn|taget|tagen|tagna|sett|sedd|sedda) +från${W}`,
     `(^|[^a-zåäö])mot +(norr|söder|öster|väster|nordost|nordväst|sydost|sydväst)${W}`,
+    `(^|[^a-zåäö])(norr|söder|öster|väster|nordost|nordväst|sydost|sydväst)ifrån${W}`,
+    `(^|[^a-zåäö])i +riktning +mot${W}`,
   ].join("|"),
   "i",
 );
 export const namesCameraSpot = (c: Pick<DescribeCandidate, "image">): boolean =>
   SPOT.test(c.image.alt ?? "");
+
+/**
+ * Does the caption or page title hint at a colourised copy (#148, #213)? "kolorerad", "färglagd" or
+ * "AI" as a word. Only a hint: Claude still decides `colourised` by looking.
+ */
+const COLOUR = /kolorer|färglag/i;
+const AI = /(^|[^A-Za-zÅÄÖåäö])AI($|[^A-Za-zÅÄÖåäö])/; // capitals only, so not part of a word
+export const hintsColourised = (c: Pick<DescribeCandidate, "image" | "page">): boolean =>
+  [c.image.alt ?? "", c.page.title].some((t) => COLOUR.test(t) || AI.test(t));
 
 /**
  * Is the photo old (before 1950)? The page's year for the image, or else a year in the caption
