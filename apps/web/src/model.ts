@@ -1,11 +1,11 @@
-import { ButtonId } from "@tuttemuj/schema";
+import { ButtonId, IsoDate, Progress } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Spot } from "./api/services/Api.ts";
 
 // MODEL
-// Only what the visitor did and what the browser told us lives here: the position and the open
-// button. The buttons and results come from the API through queries (see definition.ts), and the
+// Only what the visitor did and what the browser told us lives here: the position, the open
+// button and the visitor's own progress (badges, visits), which this app owns. The buttons and results come from the API through queries (see definition.ts), and the
 // runtime keeps those in its cache, never in the Model, so there is no copy to keep in sync.
 
 /** Why the position failed. An id, not text: the view turns it into a message in the user's language. */
@@ -26,9 +26,25 @@ export const AppModel = Schema.Struct({
   location: Location,
   /** The button the visitor opened, if any. */
   selected: Schema.NullOr(ButtonId),
+  /** What the visitor collected. Saved to local storage after every change. */
+  progress: Progress,
+  /** The day on the visitor's clock, for the dates in `progress` and the streak. */
+  today: IsoDate,
 });
 export type AppModel = typeof AppModel.Type;
 
+// PROPS
+// Seeds read once in `init` (the guide's `initial*` naming): main.ts reads local storage and the
+// clock, so `init` stays pure. Later changes live in the Model.
+export const AppProps = Schema.Struct({ initialProgress: Progress, today: IsoDate });
+export type AppProps = typeof AppProps.Type;
+
 // INIT
 
-export const init = (): AppModel => ({ lang: "sv", location: Location.Idle(), selected: null });
+export const init = ($: { readonly props: AppProps }): AppModel => ({
+  lang: "sv",
+  location: Location.Idle(),
+  selected: null,
+  progress: $.props.initialProgress,
+  today: $.props.today,
+});

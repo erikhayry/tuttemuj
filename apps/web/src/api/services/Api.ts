@@ -1,4 +1,9 @@
-import { type ButtonId, ButtonResultsResponse, ButtonsResponse } from "@tuttemuj/schema";
+import {
+  type ButtonId,
+  ButtonResultsResponse,
+  ButtonsResponse,
+  PlacesNearResponse,
+} from "@tuttemuj/schema";
 import { Context, Effect, Layer, Schema } from "effect";
 import { HttpClient, HttpClientRequest, HttpClientResponse } from "effect/http";
 
@@ -17,7 +22,14 @@ export type Spot = typeof Spot.Type;
 // The search radius in metres, the same for every question.
 const RADIUS = "200";
 
-const spotParams = ({ lat, lng }: Spot) => ({ lat: String(lat), lng: String(lng), radius: RADIUS });
+const spotParams = ({ lat, lng }: Spot, radius = RADIUS) => ({
+  lat: String(lat),
+  lng: String(lng),
+  radius,
+});
+
+/** "Visited" means within 50 m (docs/gamification.md). Only the badges ask with this radius. */
+const VISIT_RADIUS = "50";
 
 // `Context.Service` declares a service: an interface plus a key. Code asks for it with
 // `yield* Api` and gets whatever Layer was provided, like React context but checked by the types.
@@ -28,6 +40,8 @@ export class Api extends Context.Service<
   {
     buttons(spot: Spot): Effect.Effect<ButtonsResponse, ApiFailed>;
     results(id: ButtonId, spot: Spot): Effect.Effect<ButtonResultsResponse, ApiFailed>;
+    /** The located places within the visit radius, for the badges. */
+    visited(spot: Spot): Effect.Effect<PlacesNearResponse, ApiFailed>;
   }
 >()("api/Api") {
   static readonly layer = Layer.effect(
@@ -63,7 +77,20 @@ export class Api extends Context.Service<
             Effect.mapError(failed),
           );
 
-      return Api.of({ buttons, results });
+      const visited = (spot: Spot) =>
+        client.get("/places/near", { urlParams: spotParams(spot, VISIT_RADIUS) }).pipe(
+          Effect.flatMap((response) =>
+            // Outside Nykarleby (400) there is simply nothing visited.
+            response.status === 400
+              ? Effect.succeed<PlacesNearResponse>({ places: [] })
+              : HttpClientResponse.filterStatusOk(response).pipe(
+                  Effect.flatMap(HttpClientResponse.schemaBodyJson(PlacesNearResponse)),
+                ),
+          ),
+          Effect.mapError(failed),
+        );
+
+      return Api.of({ buttons, results, visited });
     }),
   );
 }

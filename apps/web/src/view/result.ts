@@ -1,12 +1,17 @@
 import { message as t } from "@tuttemuj/messages";
 import type { ButtonResult, Lang } from "@tuttemuj/schema";
 import { Match } from "effect";
+import { AppMessage } from "../message.ts";
 import type { H } from "./shared.ts";
 
-/** Every answer links to the page it comes from. */
+/**
+ * Every answer links to the page it comes from. The click also tells `update`, which records the
+ * page for the badges; the link opens the page as usual (no `preventDefault`).
+ */
 const sourceLink = (h: H, lang: Lang, url: string, title?: string) =>
   h.a
     .attrs({ href: url, target: "_blank", rel: "noopener" })
+    .on("click", AppMessage.ClickedSource({ url }))
     .class("source-link")
     .children(title ? t(lang, "source.from", { title }) : t(lang, "source.read-more"));
 
@@ -71,15 +76,18 @@ export const resultView = (h: H, lang: Lang, r: ButtonResult) => {
   return h.li.class("card").children(
     // Old images are loaded from nykarlebyvyer.nu and link to their page; they are never rehosted.
     r.button === "old-images-from-here" &&
-      h.a.attrs({ href: r.sourceUrl, target: "_blank", rel: "noopener" }).children(
-        h.img
-          .attrs({
-            src: r.imageUrl,
-            alt: t(lang, "image.alt", { place: r.placeName }),
-            loading: "lazy",
-          })
-          .class("result-image"),
-      ),
+      h.a
+        .attrs({ href: r.sourceUrl, target: "_blank", rel: "noopener" })
+        .on("click", AppMessage.ClickedSource({ url: r.sourceUrl }))
+        .children(
+          h.img
+            .attrs({
+              src: r.imageUrl,
+              alt: t(lang, "image.alt", { place: r.placeName }),
+              loading: "lazy",
+            })
+            .class("result-image"),
+        ),
     h.p.class("result-title").children(heading),
     body && h.p.class("result-body").children(body),
     place &&

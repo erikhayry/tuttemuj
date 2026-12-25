@@ -27,6 +27,7 @@ export * from "./person-entity.ts";
 export * from "./place-entity.ts";
 export * from "./place-kind.ts";
 export * from "./place-osm.ts";
+export * from "./progress.ts";
 export * from "./sensitive.ts";
 export * from "./source.ts";
 export * from "./top-places.ts";

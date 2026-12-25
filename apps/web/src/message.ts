@@ -1,4 +1,5 @@
-import { ButtonId } from "@tuttemuj/schema";
+import { ButtonId, ButtonResultsResponse, IsoDate, SourceUrl } from "@tuttemuj/schema";
+import { Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Spot } from "./api/services/Api.ts";
 import { LocateError } from "./model.ts";
@@ -10,9 +11,15 @@ import { LocateError } from "./model.ts";
 
 export const AppMessage = UiSchema.TaggedEnum({
   ClickedLocate: {},
-  SucceededLocate: { position: Spot },
+  SucceededLocate: { position: Spot, today: IsoDate },
   FailedLocate: { reason: LocateError },
   ClickedButton: { id: ButtonId },
   ClickedBack: {},
+  // From the queries' `onChange` (definition.ts): new answers that the progress records.
+  LoadedGame: {},
+  LoadedVisited: { placeIds: Schema.Array(Schema.String) },
+  LoadedResults: { response: ButtonResultsResponse },
+  /** The visitor followed a link to nykarlebyvyer.nu. */
+  ClickedSource: { url: SourceUrl },
 });
 export type AppMessage = typeof AppMessage.Type;

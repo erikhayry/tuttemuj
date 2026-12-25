@@ -46,6 +46,9 @@
     --color-accent: #7c2d12;
     --color-accent-pressed: #431407;
     --color-on-accent: #ffffff;
+    --color-gold: #b45309;
+    --color-toast-bg: #1c1917;
+    --color-toast-text: #fafaf9;
 
     --space-1: 0.25rem;
     --space-2: 0.5rem;
@@ -62,6 +65,8 @@
     --font-size-xl: 1.875rem;
 
     --shadow-card: 0 1px 2px rgb(0 0 0 / 0.06);
+    --shadow-toast: 0 4px 12px rgb(0 0 0 / 0.2);
+    --toast-duration: 200ms;
     --measure: 28rem;
   }
 }
@@ -84,6 +89,52 @@
     max-width: var(--measure);
     margin-inline: auto;
     padding: var(--space-4) var(--space-4) var(--space-8);
+  }
+
+  .app-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-3);
+  }
+
+  .badge-star {
+    flex: none;
+    color: var(--color-gold);
+    font-weight: 600;
+  }
+
+  /* The kit's toast viewport is a popover in the top layer. The browser gives a popover its own
+     box (inset 0, border, padding); here it becomes a strip at the bottom of the screen. */
+  .toasts {
+    inset: auto var(--space-4) var(--space-4);
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    background: none;
+    overflow: visible;
+  }
+  .toast {
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-toast-bg);
+    color: var(--color-toast-text);
+    border-radius: var(--radius-m);
+    box-shadow: var(--shadow-toast);
+    font-weight: 500;
+    transition:
+      opacity var(--toast-duration),
+      translate var(--toast-duration);
+
+    /* The kit marks a toast while it enters and leaves, so it can fade. */
+    &[data-starting-style],
+    &[data-ending-style] {
+      opacity: 0;
+      translate: 0 var(--space-2);
+    }
+    & + & {
+      margin-top: var(--space-2);
+    }
   }
 
   .app-title {

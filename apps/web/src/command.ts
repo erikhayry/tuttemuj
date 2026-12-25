@@ -1,5 +1,9 @@
-import { Effect } from "effect";
-import { Command } from "effect/ui";
+import { message as t } from "@tuttemuj/messages";
+import { BadgeId, Lang, PROGRESS_STORAGE_KEY, Progress } from "@tuttemuj/schema";
+import { Effect, Schema } from "effect";
+import { Command, Component } from "effect/ui";
+import { Toaster } from "effect/ui/kit";
+import { isoDate } from "./game/dates.ts";
 import { AppMessage } from "./message.ts";
 
 // COMMANDS
@@ -20,6 +24,8 @@ export const Locate = Command.make("Locate", {}, () =>
           Effect.succeed(
             AppMessage.SucceededLocate({
               position: { lat: p.coords.latitude, lng: p.coords.longitude },
+              // The day comes with the position: `update` is pure and never reads the clock.
+              today: isoDate(new Date()),
             }),
           ),
         ),
@@ -36,3 +42,41 @@ export const Locate = Command.make("Locate", {}, () =>
     );
   }),
 );
+
+/** Keep the progress in local storage. It stays on this device; nothing is sent anywhere. */
+export const SaveProgress = Command.make(
+  "SaveProgress",
+  { args: { progress: Progress } },
+  ({ progress }) =>
+    Effect.sync(() => {
+      // Encoding with the Schema writes exactly the shape `loadProgress` (main.ts) decodes.
+      localStorage.setItem(
+        PROGRESS_STORAGE_KEY,
+        JSON.stringify(Schema.encodeSync(Progress)(progress)),
+      );
+      // `Component.noop`: the Command reports nothing back, there is no message to send.
+    }).pipe(Effect.as(Component.noop)),
+);
+
+/** How long a toast stays, in milliseconds (docs/gamification.md: 3 s). */
+const TOAST_MS = 3000;
+
+// A `Command.Service` needs a service, here the kit's `Toaster`, which passes the toast to the
+// `ToastProvider` drawn in the view (view/toasts.ts). With no `success` it reports nothing back.
+export class ShowBadgeToast extends Command.Service<ShowBadgeToast>()("game/ShowBadgeToast", {
+  args: { ids: Schema.Array(BadgeId), lang: Lang },
+}) {
+  static readonly layer = this.toLayer(
+    Effect.gen(function* () {
+      const toaster = yield* Toaster;
+      return ({ ids, lang }) =>
+        toaster.add({
+          id: `badge-${ids.join("-")}`,
+          title: t(lang, "game.toast.badge", {
+            names: ids.map((id) => t(lang, `badges.${id}.title`)).join(", "),
+          }),
+          timeout: TOAST_MS,
+        });
+    }),
+  );
+}
