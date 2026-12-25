@@ -1,4 +1,5 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
+import { deletePairs } from "./delete-pairs.ts";
 import type { Rows } from "./rows.ts";
 
 const BATCH = 500;
@@ -74,14 +75,7 @@ export async function syncRows(url: string, key: string, rows: Rows): Promise<Sy
     const wanted = new Set(links.map((r) => `${r[a]}\n${r[b]}`));
     const existing = await readAll(db, table, `${a},${b}`);
     const stale = existing.filter((r) => !wanted.has(`${r[a]}\n${r[b]}`));
-    for (const r of stale) {
-      const { error } = await db
-        .from(table)
-        .delete()
-        .eq(a, r[a] as string)
-        .eq(b, r[b] as string);
-      fail(`delete ${table}`, error);
-    }
+    await deletePairs(db, table, a, b, stale);
     await upsert(table, links, `${a},${b}`);
     return stale.length;
   };

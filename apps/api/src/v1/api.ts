@@ -9,7 +9,7 @@ import {
 import { HttpApi, HttpApiEndpoint, HttpApiGroup, HttpApiSchema, OpenApi } from "effect/http-api";
 
 // The API is *defined* here, apart from the code that serves it (handlers.ts). One definition gives
-// us request validation, the OpenAPI document and a typed client, and the Foldkit app (#60) can
+// us request validation, the OpenAPI document and a typed client, and the web app can
 // import this file without pulling in any server code. Compare with a tRPC router type or an
 // OpenAPI file, except the schemas are the same Effect Schemas the rest of the project uses.
 

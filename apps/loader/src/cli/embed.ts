@@ -7,10 +7,12 @@
  *   pnpm --filter @tuttemuj/loader embed                # everything that is new or changed
  *
  * Needs SUPABASE_URL, SUPABASE_SECRET_KEY and VOYAGE_API_KEY (gitignored .env). Never prints keys.
+ * VOYAGE_URL is Voyage's API unless set; the feature tests set it to a fake server on localhost.
  */
 import { fileURLToPath } from "node:url";
-import { EnvSecret, readEnv, supabaseEnvFields } from "@tuttemuj/schema";
-import { Schema } from "effect";
+import { VOYAGE_URL } from "@tuttemuj/embeddings";
+import { EnvSecret, EnvUrl, readEnv, supabaseEnvFields } from "@tuttemuj/schema";
+import { Effect, Schema } from "effect";
 import { embedItems, isNavigationPage } from "../embed-items.ts";
 import { embedMissing } from "../embed-sync.ts";
 import { readData } from "../read.ts";
@@ -41,8 +43,14 @@ console.log(
 if (dryRun) {
   console.log("Dry run: nothing sent.");
 } else {
-  const env = readEnv(Schema.Struct({ ...supabaseEnvFields, VOYAGE_API_KEY: EnvSecret }));
-  console.log(
-    await embedMissing(env.SUPABASE_URL, env.SUPABASE_SECRET_KEY, env.VOYAGE_API_KEY, items, limit),
+  const env = readEnv(
+    Schema.Struct({
+      ...supabaseEnvFields,
+      VOYAGE_API_KEY: EnvSecret,
+      // `withDecodingDefaultTypeKey` is Zod's `.default()`: a missing variable decodes to Voyage's URL.
+      VOYAGE_URL: EnvUrl.pipe(Schema.withDecodingDefaultTypeKey(Effect.succeed(VOYAGE_URL))),
+    }),
   );
+  const voyage = { key: env.VOYAGE_API_KEY, url: env.VOYAGE_URL };
+  console.log(await embedMissing(env.SUPABASE_URL, env.SUPABASE_SECRET_KEY, voyage, items, limit));
 }

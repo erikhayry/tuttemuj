@@ -44,7 +44,9 @@ const open = async (page: Page, id: ButtonId) => {
   await expect(cards(page).first()).toBeVisible();
 };
 
-test("allowing location shows only the buttons that have results there", async ({ page }) => {
+test("As a visitor at Torget, I only see buttons that have something to tell me", async ({
+  page,
+}) => {
   // The answer the app itself got, so the test and the screen talk about the same question.
   const answer = page.waitForResponse((r) => new URL(r.url()).pathname === "/api/buttons");
   await openAndLocate(page);
@@ -56,7 +58,11 @@ test("allowing location shows only the buttons that have results there", async (
 });
 
 for (const id of ButtonId.literals) {
-  test(`"${id}" shows results that link to nykarlebyvyer.nu, and back`, async ({ page }) => {
+  // `nearby` is the one button that answers with places, not with pages to read.
+  const gets = id === "nearby" ? "places to walk to" : "answers that link to nykarlebyvyer.nu";
+  const question = text(`buttons.${id}.label`);
+
+  test(`As a visitor who asks "${question}", I get ${gets} and can go back`, async ({ page }) => {
     await open(page, id);
 
     // Every card links to the site. A `nearby` place card links to the place's main page (#176).
@@ -71,7 +77,7 @@ for (const id of ButtonId.literals) {
   });
 }
 
-test("old images come from nykarlebyvyer.nu and each links to its page", async ({ page }) => {
+test("As a visitor, I can tap an old photo to read more on nykarlebyvyer.nu", async ({ page }) => {
   await open(page, "old-images-from-here");
 
   const images = cards(page).locator("a > img.result-image");
