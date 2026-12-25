@@ -8,12 +8,16 @@
     "sync": "tsx --env-file-if-exists=../../.env src/cli/sync.ts",
     "embed": "tsx --env-file-if-exists=../../.env src/cli/embed.ts",
     "search:try": "tsx --env-file-if-exists=../../.env src/cli/search.ts",
-    "test:db": "tsx src/cli/test-db.ts"
+    "test:db": "tsx src/cli/test-db.ts",
+    "test:loader": "playwright test"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",
     "@tuttemuj/embeddings": "workspace:*",
     "@tuttemuj/schema": "workspace:*",
     "effect": "~4.2.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
   }
 }

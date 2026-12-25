@@ -15,6 +15,16 @@ Playwright Test is the runner for UI feature tests and for all API tests, so the
 
 A feature test covers one thing a user (or a client of the API) can do, end to end, with real code and a real database. It checks the outcome the user sees, not how the code gets there. Edge cases go in a feature test only when the user would notice them (location denied, no places nearby).
 
+### Test names
+
+A feature test name says who, and what they get, in words a reader understands without knowing the code. It reads as one line of the test report.
+
+- UI: from the visitor's point of view, such as "As a visitor who said no to location, I learn how to allow it and can try again".
+- API: from the app's point of view, "As the app, I get …".
+- Property tests may keep rule-like names, such as "an unknown button id is always 400": they describe what must always hold.
+
+Avoid system terms (manifest, catalog, endpoint names) in the name. Put them in a comment or in the test.
+
 **Don't** write a test per function, mock internal modules, or test a branch just to raise coverage.
 
 ### UI features (v1)
@@ -50,7 +60,12 @@ Bombadil clicks and reloads at random and checks these after every step. We expo
 - No raw message key (such as `buttons.who-lived-here.label`) is ever visible: all text resolved from the catalog.
 - The app never calls anything but our API and nykarlebyvyer.nu (no AI, no Voyage).
 
-Run headless with `--chrome-grant-permissions geolocation --exit-on-violation --output-path`. A failure writes a trace with screenshots that `--reproduce` replays. Bombadil's docs show how to grant the geolocation permission but not how to set a position, so test builds may need a fixed position from the URL (`?lat=…&lng=…`). That is checked when the UI exists (#60).
+Run it with `pnpm --filter @tuttemuj/web test:bombadil [time limit]` (default `1m`; needs `pnpm test:db`). It runs Bombadil against a test build (`vite build --mode bombadil`, in `dist-bombadil/`) on a 412×915 phone screen, with the spec in `apps/web/tests/bombadil/spec.ts`. The test build differs from the real app in two ways, and the normal build contains neither:
+
+- **Fixed position.** Bombadil can allow location but not set a position, so `Locate` reads `?lat=…&lng=…` from the address (the run starts at Torget).
+- **No site images.** Images are a 1×1 pixel, so random clicking never loads nykarlebyvyer.nu. Bombadil does not follow links off the app's origin. "Images only from nykarlebyvyer.nu" is therefore checked by the Playwright tests, and Bombadil checks that the page requests nothing but its own origin.
+
+Exit code 2 means a property failed. The trace is in `apps/web/bombadil-results/`; replay it with the `--reproduce` command Bombadil prints.
 
 ### API
 
@@ -67,6 +82,12 @@ For generated input (positions inside and outside Nykarleby, every button id, ra
 
 The crawler, extraction and loader are tested the same way: run the command on a small fixture and check what it writes. For example, `extract:save` rejects an invalid draft and stamps the skill version, `places:geocode` locates a known address, and the loader syncs a fixture into the test database. No tests of single functions.
 
+- Crawl and refresh: `apps/crawler/tests/crawl.spec.ts` runs the crawl command for three nights against a local 4-page site. It needs no database or browser and runs in `pnpm test`.
+- Crawled content: `crawl-content.spec.ts` crawls pages in old charsets with links and images of every kind, and checks the cache and the frontier.
+- Extraction: `extract.spec.ts` runs `extract:next` and `extract:save` on one cached page (invalid drafts, version stamp, changed pages), and `dates:backfill`. It also checks that the data skills' versions match `packages/schema`.
+- Places: `gazetteer.spec.ts` runs `gazetteer:build`, `places:geocode` and `places:unlocated` on cut-down sources; `entities.spec.ts` runs `entities:build` and `page-groups:build`.
+- All of them use `apps/crawler/tests/cli.ts`: a temporary folder set as `DATA_DIR` and `CACHE_DIR`, and each command run in its own process. Requests can only reach the local test site.
+
 ## Test data
 
 Tests never touch production. `pnpm test:db` starts the local Supabase (`supabase start`, needs Docker), resets it to the migrations, and loads the fixture from `data/`. It refuses any database that is not on localhost, and writes the local URL and key to `.env.test` for the API tests.
@@ -77,6 +98,7 @@ Then run the tests:
 
 - UI: `pnpm --filter @tuttemuj/web test:ui` (first time: `pnpm --filter @tuttemuj/web exec playwright install chromium`). It builds the app and starts its own servers on ports 5273 and 8788.
 - API: `pnpm --filter @tuttemuj/api test:api`.
+- Loader: `pnpm --filter @tuttemuj/loader test:loader`. Each test writes a small data folder, runs `sync` or `embed` on it and reads the tables back. `embed` talks to a fake Voyage server on localhost (`VOYAGE_URL`), never the real one. The tests empty the database first, so run `pnpm test:db` again before the UI or API tests.
 
 Both use only the local database from `.env.test` (never `.env`) and refuse any other address.
 
@@ -86,4 +108,4 @@ The repo has about 20 Vitest unit test files today. They stay until the code the
 
 ## CI
 
-`.github/workflows/ci.yml` runs lint, typecheck and unit tests (`check` job) on every PR and on `main`. The `e2e` job starts a local Supabase, seeds it (`pnpm test:db`), then runs the API feature and property tests (`pnpm --filter @tuttemuj/api test:api`) and the UI feature tests. Bombadil runs on every PR with a short time limit (`--time-limit=1m`) and for longer on a nightly schedule.
+`.github/workflows/ci.yml` runs lint, typecheck and unit tests (`check` job) on every PR and on `main`. The `e2e` job starts a local Supabase, seeds it (`pnpm test:db`), then runs the API feature and property tests (`pnpm --filter @tuttemuj/api test:api`) and the UI feature tests. Bombadil runs on every PR for 1 minute (the trace is uploaded when it fails) and for 20 minutes nightly (`.github/workflows/bombadil-nightly.yml`).
