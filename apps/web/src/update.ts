@@ -49,13 +49,20 @@ export const update = (model: Model, message: Message) =>
       };
     },
 
-    SucceededLoadResults: ({ response }) => ({
-      model: modifyFields(model, { results: () => ResultsData.Success({ data: response }) }),
-    }),
+    // An answer can arrive after the user went back and opened another button. It belongs to the
+    // button it was asked for, so it is dropped unless that button is still open (found by Bombadil:
+    // "nearby" places showed up under "Berätta en historia härifrån").
+    SucceededLoadResults: ({ response }) =>
+      response.button !== model.selected
+        ? { model }
+        : {
+            model: modifyFields(model, { results: () => ResultsData.Success({ data: response }) }),
+          },
 
-    FailedLoadResults: () => ({
-      model: modifyFields(model, { results: () => ResultsData.Failure({ error: "api" }) }),
-    }),
+    FailedLoadResults: ({ id }) =>
+      id !== model.selected
+        ? { model }
+        : { model: modifyFields(model, { results: () => ResultsData.Failure({ error: "api" }) }) },
 
     ClickedBack: () => ({
       model: modifyFields(model, {

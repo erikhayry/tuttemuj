@@ -96,7 +96,7 @@ export const LoadResults = Command.define("LoadResults", {
       ButtonResultsResponse,
     ).pipe(
       Effect.map((response) => Message.SucceededLoadResults({ response })),
-      Effect.catch(() => Effect.succeed(Message.FailedLoadResults())),
+      Effect.catch(() => Effect.succeed(Message.FailedLoadResults({ id }))),
       Effect.provide(Http.layer),
     ),
 });

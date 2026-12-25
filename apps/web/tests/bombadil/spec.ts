@@ -1,5 +1,5 @@
 import { always, eventually, now } from "@antithesishq/bombadil";
-import { extract } from "@antithesishq/bombadil/browser";
+import { actions, extract } from "@antithesishq/bombadil/browser";
 import { sv } from "../../../../packages/messages/src/sv.ts";
 
 // UI property tests (docs/testing.md). Bombadil clicks, scrolls, reloads and goes back at random
@@ -108,3 +108,9 @@ export const noErrorNotice = always(() => notices.current.every((n) => n !== tex
 export const loadingEnds = always(
   now(isLoading).implies(eventually(() => !isLoading()).within(10, "seconds")),
 );
+
+// ACTIONS
+// While "Letar…" shows there is nothing to tap, and the default actions wait only once in a row
+// and never reload right after a wait, so Bombadil would stop with "no actions available" when an
+// answer takes longer than one wait. Waiting is always possible while loading.
+export const waitWhileLoading = actions(() => (isLoading() ? ["Wait"] : []));

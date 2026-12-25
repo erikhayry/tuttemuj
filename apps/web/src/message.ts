@@ -14,7 +14,8 @@ export const Message = defineMessageUnion({
   FailedLoadButtons: {},
   ClickedButton: { id: ButtonId },
   SucceededLoadResults: { response: ButtonResultsResponse },
-  FailedLoadResults: {},
+  /** Which button's results failed, so a late failure of another button is ignored. */
+  FailedLoadResults: { id: ButtonId },
   ClickedBack: {},
 });
 export type Message = typeof Message.Type;
