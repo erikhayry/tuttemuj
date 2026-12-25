@@ -5,7 +5,7 @@ import { sv } from "../../../../packages/messages/src/sv.ts";
 // UI property tests (docs/testing.md). Bombadil clicks, scrolls, reloads and goes back at random
 // in the test build (`vite build --mode bombadil`) and checks every exported property after each
 // step. Exports are reported by name, so each one is a single promise of the app.
-// Run it with `pnpm --filter @tuttemuj/web test:bombadil` (see tests/bombadil/run.sh).
+// Run it with `pnpm --filter @tuttemuj/web test:bombadil` (see tests/bombadil/run.ts).
 
 // Bombadil's own properties: no uncaught exceptions, no unhandled promise rejections, no error
 // logs, no 4xx/5xx page responses. Also its default actions (clicks, scrolling, back, reload).

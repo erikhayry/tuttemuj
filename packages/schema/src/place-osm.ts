@@ -1,5 +1,5 @@
-// Which OpenStreetMap object is which place (data/sources/place-osm.json), so the 3D world and the
-// voxel models know which building footprint belongs to which place entity. Rebuilt by
+// Which OpenStreetMap object is which place (data/sources/place-osm.json), so we know which
+// building footprint belongs to which place entity. Rebuilt by
 // `pnpm --filter @tuttemuj/crawler places:osm-link` from one Overpass query; only clear matches are linked, the rest say why not.
 import { Schema } from "effect";
 import { GeoPoint } from "./gazetteer.ts";

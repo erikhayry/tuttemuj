@@ -1,6 +1,6 @@
 # Image scenes (`/images-describe`)
 
-Claude looks at the site's images and saves, per image, what it shows, which gazetteer places are in it and, when located landmarks allow, where the photographer stood and which way they faced. Rows go to `data/derived/image-scenes.jsonl` (`ImageScene` in `packages/schema/src/image-scene.ts`). They feed "Visa gamla bilder härifrån", the game (#97) and the 3D world (`landmarks`).
+Claude looks at the site's images and saves, per image, what it shows, which gazetteer places are in it and, when located landmarks allow, where the photographer stood and which way they faced. Rows go to `data/derived/image-scenes.jsonl` (`ImageScene` in `packages/schema/src/image-scene.ts`). They feed "Visa gamla bilder härifrån" and the game (#97).
 
 ## How it runs
 

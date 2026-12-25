@@ -29,7 +29,7 @@ export const PlaceFactCounts = Schema.Struct({
 });
 export type PlaceFactCounts = typeof PlaceFactCounts.Type;
 
-/** One place in data/derived/top-places.json: a candidate for the game and the 3D world. */
+/** One place in data/derived/top-places.json: a candidate for the game. */
 export const TopPlace = Schema.Struct({
   /** `PlaceEntity.id` in data/entities/places.json. */
   id: Schema.String,

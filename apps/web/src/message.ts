@@ -1,21 +1,18 @@
-import { ButtonId, ButtonResultsResponse, ButtonsResponse } from "@tuttemuj/schema";
-import { defineMessageUnion } from "foldkit/message";
-import { LocateError, Position } from "./model.ts";
+import { ButtonId } from "@tuttemuj/schema";
+import { UiSchema } from "effect/ui";
+import { Spot } from "./api/services/Api.ts";
+import { LocateError } from "./model.ts";
 
 // MESSAGE
-// Everything that can happen. The view and the Commands send these; `update` is the only place that
-// reacts to them.
+// Everything that can happen, as facts in the past tense. The view and the Commands send these;
+// `update` is the only place that reacts to them. Loading the buttons and results needs no
+// messages: the queries load whenever the Model gives them args.
 
-export const Message = defineMessageUnion({
+export const AppMessage = UiSchema.TaggedEnum({
   ClickedLocate: {},
-  SucceededLocate: { position: Position },
+  SucceededLocate: { position: Spot },
   FailedLocate: { reason: LocateError },
-  SucceededLoadButtons: { response: ButtonsResponse },
-  FailedLoadButtons: {},
   ClickedButton: { id: ButtonId },
-  SucceededLoadResults: { response: ButtonResultsResponse },
-  /** Which button's results failed, so a late failure of another button is ignored. */
-  FailedLoadResults: { id: ButtonId },
   ClickedBack: {},
 });
-export type Message = typeof Message.Type;
+export type AppMessage = typeof AppMessage.Type;

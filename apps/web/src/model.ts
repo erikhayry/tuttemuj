@@ -1,44 +1,34 @@
-import { ButtonId, ButtonResultsResponse, ButtonsResponse } from "@tuttemuj/schema";
+import { ButtonId } from "@tuttemuj/schema";
 import { Schema } from "effect";
-import { AsyncData, type Runtime } from "foldkit";
-import type { Message } from "./message.ts";
+import { UiSchema } from "effect/ui";
+import { Spot } from "./api/services/Api.ts";
 
 // MODEL
-// The app is a few steps: find the position, load the buttons that have results there, then load
-// the results of one button. Each step is an `AsyncData` (Idle, Loading, Success, Failure): like the
-// `{ data, isLoading, error }` of React Query, but as one value that cannot be in two states at once.
-
-export const Position = Schema.Struct({ lat: Schema.Number, lng: Schema.Number });
-export type Position = typeof Position.Type;
+// Only what the visitor did and what the browser told us lives here: the position and the open
+// button. The buttons and results come from the API through queries (see definition.ts), and the
+// runtime keeps those in its cache, never in the Model, so there is no copy to keep in sync.
 
 /** Why the position failed. An id, not text: the view turns it into a message in the user's language. */
 export const LocateError = Schema.Literals(["denied", "unavailable"]);
 
-/** The API could not be reached or answered badly. */
-const ApiError = Schema.Literal("api");
-
-export const PositionData = AsyncData.Schema(Position, LocateError);
-export const ButtonsData = AsyncData.Schema(ButtonsResponse, ApiError);
-export const ResultsData = AsyncData.Schema(ButtonResultsResponse, ApiError);
-
-export const Model = Schema.Struct({
-  lang: Schema.Literals(["sv", "fi", "en"]),
-  position: PositionData.schema,
-  buttons: ButtonsData.schema,
-  /** The button the user opened, if any. */
-  selected: Schema.NullOr(ButtonId),
-  results: ResultsData.schema,
+// `UiSchema.TaggedEnum` is a union of tagged structs with a constructor and `match` for each case.
+// Like Foldkit's AsyncData, the position is one value that cannot be in two states at once.
+export const Location = UiSchema.TaggedEnum({
+  Idle: {},
+  Locating: {},
+  Located: { position: Spot },
+  Failed: { reason: LocateError },
 });
-export type Model = typeof Model.Type;
+export type Location = typeof Location.Type;
+
+export const AppModel = Schema.Struct({
+  lang: Schema.Literals(["sv", "fi", "en"]),
+  location: Location,
+  /** The button the visitor opened, if any. */
+  selected: Schema.NullOr(ButtonId),
+});
+export type AppModel = typeof AppModel.Type;
 
 // INIT
 
-export const init: Runtime.ApplicationInit<Model, Message> = () => ({
-  model: {
-    lang: "sv",
-    position: PositionData.Idle(),
-    buttons: ButtonsData.Idle(),
-    selected: null,
-    results: ResultsData.Idle(),
-  },
-});
+export const init = (): AppModel => ({ lang: "sv", location: Location.Idle(), selected: null });
