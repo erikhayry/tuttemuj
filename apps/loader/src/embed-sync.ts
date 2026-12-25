@@ -48,7 +48,7 @@ async function writeRows(db: SupabaseClient, rows: EmbeddingRow[]): Promise<void
 export async function embedMissing(
   supabaseUrl: string,
   supabaseKey: string,
-  voyageKey: string,
+  voyage: { key: string; url: string },
   items: EmbedItem[],
   limit: number,
 ) {
@@ -70,9 +70,10 @@ export async function embedMissing(
   for (let i = 0; i < batch.length; i += BATCH) {
     const part = batch.slice(i, i + BATCH);
     const result = await embed(
-      voyageKey,
+      voyage.key,
       part.map((p) => p.text),
       "document",
+      voyage.url,
     );
     tokens += result.tokens;
     const rows: EmbeddingRow[] = part.map((p, n) => ({
