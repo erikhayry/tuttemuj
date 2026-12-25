@@ -55,7 +55,8 @@ Jev was unsure (`photo` 0.3–0.7) about 693 images. Claude looked at each once 
 - Write `.cache/images-review/drafts.json` (`ImageReviewDraft[]`), then `images:review-save` merges it and deletes the temp images.
 - How it was judged: printed material (ads, posters, covers, cards, labels, newspaper pages with text, maps, satellite images, drawings, paintings, renders) is not a photo. Photographed objects are photos, but have no building or people, so they stay hidden. Interiors and town models count as "building visible". AI-coloured old photos count as photos.
 - Optional `gem: true` + `gemReason` (our own words) marks an especially fine old photo, for gamification (#196).
-- Result 2026-12-24: 662 reviewed, 157 shown, 505 hidden, 17 gems. 31 images with `photo` exactly 0.30 were left out by a rounding bug (#81) and are not reviewed yet: they stay hidden until `images:review-next` hands them out.
+- Result 2026-12-24: 662 reviewed, 157 shown, 505 hidden, 17 gems.
+- 2026-12-25 (#230): the 31 images with `photo` exactly 0.30 that a rounding bug (#81) had left out: 5 shown, 26 hidden, 1 gem. Now 693 reviewed, none waiting; 10,282 of 15,348 images showable.
 
 ## Versions
 
