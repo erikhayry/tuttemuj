@@ -161,6 +161,8 @@ export const NearbyPlaceResult = result("nearby", {
   lat: Schema.Number,
   lng: Schema.Number,
   pageCount: Schema.Int,
+  /** The page the place card links to: the place's main page, else the first page about it. */
+  mainPage: SourceUrl,
 });
 
 export const ButtonResult = Schema.Union([
