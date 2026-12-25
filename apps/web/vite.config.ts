@@ -1,4 +1,3 @@
-import { foldkit } from "@foldkit/vite-plugin";
 import { defineConfig } from "vite";
 
 // In development the app calls `/api/...`, and Vite forwards it to the local Effect server
@@ -8,7 +7,6 @@ const API_PORT = process.env.API_PORT ?? "8787";
 
 // `vite preview` (the built app) uses the same proxy.
 export default defineConfig({
-  plugins: [foldkit()],
   server: {
     proxy: {
       "/api": {

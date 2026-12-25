@@ -1,10 +1,11 @@
 import { setTimeout as sleep } from "node:timers/promises";
 import type { CrawlRun, FrontierEntry, SourceUrl } from "@tuttemuj/schema";
+import { applyFetched } from "./apply.ts";
 import type { PageCache } from "./cache.ts";
 import type { Config } from "./config.ts";
 import { type FetchOptions, fetchPage } from "./fetcher.ts";
 import type { Frontier } from "./frontier.ts";
-import { parsePage, sha256 } from "./parse.ts";
+import { refreshBatch, runRefresh } from "./refresh.ts";
 import { normalizeUrl } from "./url.ts";
 
 export type CrawlDeps = {
@@ -18,7 +19,8 @@ export type CrawlDeps = {
 };
 
 /** Fetch up to CRAWL_LIMIT pending URLs, one at a time with a pause in between.
- *  The entry page (ENTRY_URL, where new content is posted) is re-fetched first, every run. */
+ *  The entry page (ENTRY_URL, where new content is posted) is re-fetched first, every run.
+ *  What is left of CRAWL_LIMIT (at most REFRESH_LIMIT) re-checks fetched pages for changes. */
 export async function runCrawl(deps: CrawlDeps): Promise<CrawlRun> {
   const { config, frontier, cache } = deps;
   const wait = deps.sleep ?? sleep;
@@ -55,25 +57,15 @@ export async function runCrawl(deps: CrawlDeps): Promise<CrawlRun> {
     };
 
     if (result.kind === "ok") {
-      const page = parsePage(result.html, entry.url);
-      await cache.write(entry.url, result.html);
-      for (const link of page.links) if (frontier.add(link, entry.url, now())) run.discovered++;
-      const { error: _error, ...rest } = base;
-      frontier.update({
-        ...rest,
-        status: "fetched",
-        httpStatus: result.status,
-        contentHash: sha256(page.text),
-        images: page.images,
-        ...(result.lastModified ? { lastModified: result.lastModified } : {}),
-      });
+      const applied = await applyFetched(frontier, cache, base, result, now);
+      run.discovered += applied.added;
       run.fetched++;
-      log(`✓ ${entry.url} (+${page.links.length} links, ${page.images.length} images)`);
+      log(`✓ ${entry.url} (+${applied.links} links, ${applied.images} images)`);
     } else if (result.kind === "gone") {
       frontier.update({ ...base, status: "gone", httpStatus: result.status });
       run.gone++;
       log(`∅ ${entry.url} gone`);
-    } else {
+    } else if (result.kind === "error") {
       const giveUp = base.attempts >= config.CRAWL_MAX_ATTEMPTS;
       frontier.update({
         ...base,
@@ -88,11 +80,23 @@ export async function runCrawl(deps: CrawlDeps): Promise<CrawlRun> {
     await frontier.save();
   }
 
+  // Refresh: re-check fetched pages with what is left of CRAWL_LIMIT, oldest check first.
+  const refreshLimit = Math.min(config.REFRESH_LIMIT, config.CRAWL_LIMIT - batch.length);
+  const done = new Set<SourceUrl>(batch.map((e) => e.url));
+  if (entryUrl) done.add(entryUrl);
+  const toCheck = refreshBatch(frontier.byPriority("fetched"), refreshLimit, done);
+  const refresh = await runRefresh({ ...deps, wait, now, log }, toCheck);
+  if (refresh.checked > 0) log(`Refresh: ${refresh.checked} checked, ${refresh.changed} changed.`);
+
   return {
     startedAt,
     finishedAt: now().toISOString(),
     ...run,
+    gone: run.gone + refresh.gone,
+    failed: run.failed + refresh.failed,
     pendingAfter: frontier.pendingCount(),
+    checked: refresh.checked,
+    changed: refresh.changed,
   };
 }
 
@@ -111,30 +115,20 @@ async function refreshEntry(
   });
   if (result.kind !== "ok") {
     // Not fatal: the batch of pending pages is still crawled.
-    log(`✗ entry page ${url} ${result.kind === "gone" ? "gone" : result.error}`);
+    log(`✗ entry page ${url} ${result.kind === "error" ? result.error : result.kind}`);
     return 0;
   }
 
-  const page = parsePage(result.html, url);
-  await cache.write(url, result.html);
   frontier.add(url, undefined, now());
-  let added = 0;
-  for (const link of page.links) if (frontier.add(link, url, now())) added++;
-
   const known = frontier.get(url);
-  if (known) {
-    const { error: _error, ...rest } = known;
-    frontier.update({
-      ...rest,
-      status: "fetched",
-      attempts: known.attempts + 1,
-      lastAttemptAt: now().toISOString(),
-      httpStatus: result.status,
-      contentHash: sha256(page.text),
-      images: page.images,
-      ...(result.lastModified ? { lastModified: result.lastModified } : {}),
-    });
-  }
-  log(`⟳ entry page ${url} (${added} new of ${page.links.length} links)`);
-  return added;
+  if (!known) return 0;
+  const applied = await applyFetched(
+    frontier,
+    cache,
+    { ...known, attempts: known.attempts + 1, lastAttemptAt: now().toISOString() },
+    result,
+    now,
+  );
+  log(`⟳ entry page ${url} (${applied.added} new of ${applied.links} links)`);
+  return applied.added;
 }

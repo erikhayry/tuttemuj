@@ -19,8 +19,11 @@
     "page-groups:build": "tsx src/cli/page-groups-build.ts",
     "badges:build": "tsx src/cli/badges-build.ts",
     "themes:build": "tsx src/cli/themes-build.ts",
+    "events:conflict-candidates": "tsx src/cli/event-conflict-candidates.ts",
     "places:geocode": "tsx src/cli/places-geocode.ts",
     "places:unlocated": "tsx src/cli/places-unlocated.ts",
+    "places:osm-link": "tsx src/cli/places-osm-link.ts",
+    "places:top": "tsx src/cli/places-top.ts",
     "places:unmatched": "tsx src/cli/places-unmatched.ts",
     "extract:next": "tsx src/cli/extract-next.ts",
     "extract:save": "tsx src/cli/extract-save.ts",
@@ -42,6 +45,6 @@
   "dependencies": {
     "@tuttemuj/schema": "workspace:*",
     "cheerio": "^1.2.0",
-    "effect": "~4.1.5"
+    "effect": "~4.2.2"
   }
 }

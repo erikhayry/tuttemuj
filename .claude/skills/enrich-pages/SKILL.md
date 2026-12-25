@@ -1,7 +1,7 @@
 ---
 
 name: enrich-pages
-version: 1
+version: 2
 description: Add the v1 fields (page type, person–place relations, place uses, name origin, image facts) to pages that are already analysed, without redoing them. Use when the user asks to enrich pages, e.g. "/enrich-pages 20".
 ---
 
@@ -49,11 +49,22 @@ The draft schema is `PageEnrichmentDraft` in `packages/schema/src/enrichment.ts`
 - `places`: only places that have something to add, `[]` otherwise. `name` must be exactly a name from the list.
   - `uses`: what the place was used for, each as `use` (one short lowercase Swedish noun, such as "apotek", "skola", "bageri") with `startYear` and `endYear` when stated. Only for uses the page states.
   - `nameOrigin`: where the place's name comes from, in **your own words, one Swedish sentence**. Only when the page explains it.
+  - `built` / `demolished`: see "Built and demolished years" below.
 - `images`: only images the page says something about, `[]` otherwise.
   - `image` is the number in `[bild n]`.
   - `places`: names from the list of the places the image shows, when the page says so. A caption that names a street or a building counts. `[]` if it names none.
   - `year`: the year the image was made or shows, only when stated. "195X" or "1950-talet" is not a year: leave it out.
   - Leave out images with no stated place and no year.
+
+## Built and demolished years (#123)
+
+For historic data ("vad stod här år 1900?"). On a place that is a building (or another structure: bridge, mill, tower), add these only when the page states the year:
+
+- `built`: when the building was built or finished. If the page gives a start and a finish year, use the finish year. If it was rebuilt after a fire, use the first building the page dates; mention the rebuild in `evidence`.
+- `demolished`: when it was torn down, burnt down for good, or moved away from the spot. A fire after which it was rebuilt is not `demolished`.
+- Each is `{ "year": 1708, "evidence": "byggd 1708" }`. Set `"circa": true` for "omkring", "ca", or a decade ("1830-talet" → 1830, circa).
+- `evidence`: a few Swedish words, **in your own words**, on what the page says happened (e.g. "uppfördes efter branden", "revs för nya skolan"). Never copy a sentence.
+- Never make up a year. No year from memory, none inferred from another (a photo year, the year someone moved in, "gamla"). A use that starts in a year (`uses`) is not by itself a `built` year.
 
 ## Rules
 

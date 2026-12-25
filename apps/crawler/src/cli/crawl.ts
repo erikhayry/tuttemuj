@@ -16,5 +16,6 @@ const run = await runCrawl({ config, frontier, cache: new PageCache(config.CACHE
 await appendJsonl(join(config.DATA_DIR, "runs.jsonl"), run);
 console.log(
   `Done: ${run.fetched} fetched, ${run.gone} gone, ${run.failed} failed, ` +
-    `${run.discovered} new URLs, ${run.pendingAfter} pending.`,
+    `${run.discovered} new URLs, ${run.pendingAfter} pending, ` +
+    `${run.checked ?? 0} re-checked (${run.changed ?? 0} changed).`,
 );

@@ -24,16 +24,20 @@ export async function loadReviewedKeys(path: string): Promise<Set<string>> {
 export const reviewKey = (url: string, contentHash: string): string => `${url} ${contentHash}`;
 
 /**
- * The todo row when this draft would replace a lower-tier page of the same content with far fewer
- * facts; otherwise undefined and the draft is saved as usual.
+ * The todo row when this draft would replace a page of the same content with far fewer facts;
+ * otherwise undefined and the draft is saved as usual. Checked for lower-tier pages redone with a
+ * stronger model, and for long pages redone in parts (`chunked`, #108): a merged page with more
+ * facts passes, one that lost too many is set aside like any other redo.
  */
 export function redoReview(
   existing: PageExtraction | undefined,
   draft: PageExtractionDraft,
   contentHash: string,
   now: string,
+  chunked = false,
 ): ExtractReview | undefined {
-  if (!existing || existing.contentHash !== contentHash || !needsModelRedo(existing)) return;
+  if (!existing || existing.contentHash !== contentHash) return;
+  if (!chunked && !needsModelRedo(existing)) return;
   const oldFacts = factCount(existing);
   const newFacts = factCount(draft);
   if (!isSuspiciousRedo(oldFacts, newFacts)) return;

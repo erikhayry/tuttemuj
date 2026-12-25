@@ -87,7 +87,11 @@
       "name": "Erik och Heldine Fors hus",
       "kind": "building",
       "alternateNames": [],
-      "description": "Byggt 1907 av Häggblom i granngården och senare grundligt renoverat enligt ritningarna från 1907."
+      "description": "Byggt 1907 av Häggblom i granngården och senare grundligt renoverat enligt ritningarna från 1907.",
+      "built": {
+        "year": 1907,
+        "evidence": "huset byggt 1907 av Häggblom"
+      }
     }
   ],
   "events": [
@@ -171,6 +175,14 @@
         "Storbron",
         "Nykarleby kyrka"
       ]
+    }
+  ],
+  "enrichments": [
+    {
+      "skill": "enrich-pages",
+      "version": 2,
+      "model": "claude-opus-5-5",
+      "enrichedAt": "2026-12-24T12:22:54.006Z"
     }
   ],
   "contentHash": "5a5cd1d1eed55763277de30b3e2bbcd0d3cee05b2e0f81251c9e91b1b4558c01",
