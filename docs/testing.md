@@ -67,6 +67,8 @@ For generated input (positions inside and outside Nykarleby, every button id, ra
 
 The crawler, extraction and loader are tested the same way: run the command on a small fixture and check what it writes. For example, `extract:save` rejects an invalid draft and stamps the skill version, `places:geocode` locates a known address, and the loader syncs a fixture into the test database. No tests of single functions.
 
+- Crawl and refresh: `apps/crawler/tests/crawl.spec.ts` runs the crawl command for three nights against a local 4-page site. It needs no database or browser and runs in `pnpm test`.
+
 ## Test data
 
 Tests never touch production. `pnpm test:db` starts the local Supabase (`supabase start`, needs Docker), resets it to the migrations, and loads the fixture from `data/`. It refuses any database that is not on localhost, and writes the local URL and key to `.env.test` for the API tests.

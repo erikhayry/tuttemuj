@@ -9,6 +9,7 @@
   },
   "scripts": {
     "typecheck": "tsc -p .",
+    "test:e2e": "playwright test",
     "seed": "tsx src/cli/seed.ts",
     "crawl": "tsx src/cli/crawl.ts",
     "images:backfill": "tsx src/cli/images-backfill.ts",
@@ -42,5 +43,8 @@
     "@tuttemuj/schema": "workspace:*",
     "cheerio": "^1.2.0",
     "effect": "~4.1.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
   }
 }
