@@ -10,6 +10,7 @@ import {
   recordVisits,
 } from "./game/record.ts";
 import { Location } from "./model.ts";
+import { settingsUpdate } from "./settings-update.ts";
 
 // UPDATE
 // One pure handler per message tag: `(model, message) -> next model + Commands`. `$.model` is the
@@ -21,6 +22,8 @@ import { Location } from "./model.ts";
 // and gives back the new progress and the Commands that save it and show a toast.
 
 export const update = {
+  ...settingsUpdate,
+
   ClickedLocate: AppDef.update("ClickedLocate", ($) =>
     $.evolve({ location: Location.Locating() }).run(Locate.make()),
   ),

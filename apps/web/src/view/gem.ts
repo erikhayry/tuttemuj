@@ -13,7 +13,7 @@ export const loadedGems = (
 
 /** "Det finns en pärla i närheten": an unfound gem within 200 m. No arrow, no distance. */
 export const gemHint = AppDef.fragment((h, model: AppModel) => {
-  if (model.location._tag !== "Located") return null;
+  if (model.location._tag !== "Located" || !model.settings.showGame) return null;
   return gemNearby(loadedGems(h.queries.game), model.progress, model.location.position)
     ? h.p.class("gem-hint").children(t(model.lang, "gems.nearby"))
     : null;

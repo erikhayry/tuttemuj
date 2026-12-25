@@ -1,4 +1,11 @@
-import { emptyProgress, PROGRESS_STORAGE_KEY, Progress } from "@tuttemuj/schema";
+import {
+  defaultSettings,
+  emptyProgress,
+  PROGRESS_STORAGE_KEY,
+  Progress,
+  SETTINGS_STORAGE_KEY,
+  Settings,
+} from "@tuttemuj/schema";
 import { Effect, Layer, Schema } from "effect";
 import { FetchHttpClient } from "effect/http";
 import { BrowserHost } from "effect/ui/html";
@@ -6,15 +13,15 @@ import { App } from "./App.ts";
 import { isoDate } from "./game/dates.ts";
 
 /**
- * The saved progress, decoded with its Schema. Anything missing or broken starts empty, so a bad
+ * A saved value, decoded with its Schema. Anything missing or broken gives the fallback, so a bad
  * value in local storage can never stop the app from opening.
  */
-const loadProgress = (): Progress => {
+const load = <A>(key: string, schema: Schema.Codec<A, unknown>, fallback: () => A): A => {
   try {
-    const saved = localStorage.getItem(PROGRESS_STORAGE_KEY);
-    return saved ? Schema.decodeUnknownSync(Progress)(JSON.parse(saved)) : emptyProgress();
+    const saved = localStorage.getItem(key);
+    return saved ? Schema.decodeUnknownSync(schema)(JSON.parse(saved)) : fallback();
   } catch {
-    return emptyProgress();
+    return fallback();
   }
 };
 
@@ -26,7 +33,11 @@ const loadProgress = (): Progress => {
 export const Main = Layer.suspend(() =>
   BrowserHost.mount(
     App,
-    { initialProgress: loadProgress(), today: isoDate(new Date()) },
+    {
+      initialProgress: load(PROGRESS_STORAGE_KEY, Progress, emptyProgress),
+      initialSettings: load(SETTINGS_STORAGE_KEY, Settings, defaultSettings),
+      today: isoDate(new Date()),
+    },
     document.getElementById("root") as HTMLElement,
   ),
 ).pipe(Layer.provide(FetchHttpClient.layer));

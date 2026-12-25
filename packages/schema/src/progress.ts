@@ -66,3 +66,16 @@ export const emptyProgress = (): Progress => ({
   badges: {},
   activeDays: [],
 });
+
+/** The local storage key of the visitor's settings. */
+export const SETTINGS_STORAGE_KEY = "tuttemuj.settings.v1";
+
+/** The visitor's settings, kept on this device like the progress. */
+export const Settings = Schema.Struct({
+  version: Schema.Literal(1),
+  /** "Visa märken och pärlor": the star, the gem hint, the ribbons and the toasts. On by default. */
+  showGame: Schema.Boolean.pipe(Schema.withDecodingDefaultKey(Effect.succeed(true))),
+});
+export type Settings = typeof Settings.Type;
+
+export const defaultSettings = (): Settings => ({ version: 1, showGame: true });

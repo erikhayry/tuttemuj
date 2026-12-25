@@ -33,7 +33,8 @@ export const advance = (
     progress,
     commands: [
       SaveProgress.make({ progress }),
-      ...(earned.length > 0 || gems.length > 0
+      // With "Visa märken och pärlor" off, progress is still kept, just quietly.
+      ...(model.settings.showGame && (earned.length > 0 || gems.length > 0)
         ? [ShowGameToast.make({ badges: earned, gems, lang: model.lang })]
         : []),
     ],

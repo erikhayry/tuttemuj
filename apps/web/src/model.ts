@@ -1,4 +1,4 @@
-import { ButtonId, IsoDate, Progress } from "@tuttemuj/schema";
+import { ButtonId, IsoDate, Progress, Settings } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Spot } from "./api/services/Api.ts";
@@ -21,8 +21,12 @@ export const Location = UiSchema.TaggedEnum({
 });
 export type Location = typeof Location.Type;
 
-/** The screens: the main flow (position, buttons, results) or Min samling. */
-export const Screen = Schema.Literals(["main", "collection"]);
+/** The screens: the main flow (position, buttons, results), Min samling or the settings. */
+export const Screen = Schema.Literals(["main", "collection", "settings"]);
+
+/** What the settings screen last did, shown as a short line. Import and clear are the only ones. */
+export const SettingsNote = Schema.Literals(["none", "imported", "importFailed", "cleared"]);
+export type SettingsNote = typeof SettingsNote.Type;
 /** The three parts of Min samling, shown as tabs. */
 export const CollectionTab = Schema.Literals(["places", "gems", "badges"]);
 export type CollectionTab = typeof CollectionTab.Type;
@@ -38,13 +42,22 @@ export const AppModel = Schema.Struct({
   progress: Progress,
   /** The day on the visitor's clock, for the dates in `progress` and the streak. */
   today: IsoDate,
+  /** Saved to local storage after every change, like `progress`. */
+  settings: Settings,
+  /** The "Rensa min samling?" dialog is open. */
+  confirmingClear: Schema.Boolean,
+  settingsNote: SettingsNote,
 });
 export type AppModel = typeof AppModel.Type;
 
 // PROPS
 // Seeds read once in `init` (the guide's `initial*` naming): main.ts reads local storage and the
 // clock, so `init` stays pure. Later changes live in the Model.
-export const AppProps = Schema.Struct({ initialProgress: Progress, today: IsoDate });
+export const AppProps = Schema.Struct({
+  initialProgress: Progress,
+  initialSettings: Settings,
+  today: IsoDate,
+});
 export type AppProps = typeof AppProps.Type;
 
 // INIT
@@ -57,4 +70,7 @@ export const init = ($: { readonly props: AppProps }): AppModel => ({
   collectionTab: "badges",
   progress: $.props.initialProgress,
   today: $.props.today,
+  settings: $.props.initialSettings,
+  confirmingClear: false,
+  settingsNote: "none",
 });

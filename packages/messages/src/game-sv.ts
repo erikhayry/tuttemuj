@@ -30,4 +30,20 @@ export const gameSv = {
   "collection.badges.count": "{earned} av {total} märken",
   "collection.badge.earned": "Fick märket {date}",
   "collection.badge.locked": "Inte än",
+
+  // Settings.
+  "settings.title": "Inställningar",
+  "settings.show-game": "Visa märken och pärlor",
+  "settings.export": "Spara samlingen som fil",
+  "settings.import": "Hämta samlingen från fil",
+  "settings.transfer.help": "Spara samlingen som fil och hämta den på en ny telefon.",
+  "settings.clear": "Rensa min samling",
+  "settings.clear.title": "Rensa din samling?",
+  "settings.clear.body":
+    "Besökta platser, pärlor och märken tas bort från den här telefonen. Det går inte att ångra.",
+  "settings.clear.confirm": "Rensa",
+  "settings.cancel": "Avbryt",
+  "settings.note.imported": "Samlingen är hämtad.",
+  "settings.note.import-failed": "Filen kunde inte läsas. Välj en fil som sparats från Tuttemuj.",
+  "settings.note.cleared": "Samlingen är rensad.",
 } as const;

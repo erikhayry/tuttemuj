@@ -1,4 +1,4 @@
-import { ButtonId, ButtonResultsResponse, IsoDate, SourceUrl } from "@tuttemuj/schema";
+import { ButtonId, ButtonResultsResponse, IsoDate, Progress, SourceUrl } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Spot } from "./api/services/Api.ts";
@@ -18,6 +18,19 @@ export const AppMessage = UiSchema.TaggedEnum({
   ClickedCollection: {},
   ClickedCloseCollection: {},
   SelectedCollectionTab: { tab: CollectionTab },
+  // Settings.
+  ClickedSettings: {},
+  ClickedCloseSettings: {},
+  ToggledShowGame: { checked: Schema.Boolean },
+  RequestedOpenClear: {},
+  RequestedCloseClear: {},
+  ClickedConfirmClear: {},
+  ClickedExport: {},
+  // A `File` is not plain data, so it never goes in the Model: the message carries it to a Command.
+  // `Schema.instanceOf(File)`, not `Schema.File`, so a logged message does not hold the bytes.
+  ChoseImportFile: { files: Schema.Array(Schema.instanceOf(File)) },
+  ReadImport: { progress: Progress },
+  FailedImport: {},
   // From the queries' `onChange` (definition.ts): new answers that the progress records.
   LoadedGame: {},
   LoadedVisited: { placeIds: Schema.Array(Schema.String) },

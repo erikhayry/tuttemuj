@@ -23,8 +23,8 @@ test.describe("far from Nykarleby", () => {
     await openAndLocate(page);
 
     await expect(page.getByText(text("status.nothing-here"))).toBeVisible();
-    // The only button left is the badge star that opens Min samling.
-    await expect(page.getByRole("button")).toHaveCount(1);
+    // The only buttons left are the badge star (Min samling) and the settings link.
+    await expect(page.getByRole("button")).toHaveCount(2);
     await expect(page.locator(".badge-star")).toBeVisible();
     await expectOnlyCatalogText(page);
   });
