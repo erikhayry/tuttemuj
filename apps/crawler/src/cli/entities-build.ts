@@ -1,7 +1,7 @@
 /**
  * Build data/entities/places.json (canonical places) and places-review.json (suspected duplicates)
  * from data/gazetteer.json, data/sources/place-merges.json, generic-place-names.json,
- * place-exclusions.json and data/pages.
+ * place-exclusions.json and data/pages. Each place gets a `mainPage` (see entities/main-page.ts).
  */
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -15,6 +15,7 @@ import {
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
+import { pickMainPage } from "../entities/main-page.ts";
 import { resolvePlaces } from "../entities/places.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 
@@ -39,13 +40,16 @@ for (const file of (await readdir(dir, { recursive: true })).filter((f) => f.end
   );
 }
 
-const { entities, review } = resolvePlaces(
+const resolved = resolvePlaces(
   await readGazetteerEntries(config.DATA_DIR),
   pages,
   merges,
   generic.map((g) => g.name),
   exclusions,
 );
+const review = resolved.review;
+const byUrl = new Map(pages.map((p) => [p.sourceUrl, p]));
+const entities = resolved.entities.map((e) => ({ ...e, mainPage: pickMainPage(e, byUrl) }));
 const out = join(config.DATA_DIR, "entities");
 await mkdir(out, { recursive: true });
 await writeFile(

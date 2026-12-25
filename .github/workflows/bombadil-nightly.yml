@@ -1,0 +1,29 @@
+name: Bombadil nightly
+# A longer run of the UI property tests (docs/testing.md) than the 1 minute in CI.
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+jobs:
+  bombadil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+      - uses: supabase/setup-cli@v3
+        with:
+          version: 3.2.0
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test:db
+      - run: pnpm --filter @tuttemuj/web test:bombadil 20m
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bombadil-trace
+          path: apps/web/bombadil-results/
+          if-no-files-found: ignore

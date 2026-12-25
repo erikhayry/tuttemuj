@@ -21,7 +21,7 @@ jobs:
       - run: pnpm --filter @tuttemuj/web build
       - run: pnpm check:web-secrets
   e2e:
-    # UI feature tests and API feature and property tests (docs/testing.md) against a local
+    # UI feature tests, API feature and property tests and loader feature tests (docs/testing.md) against a local
     # Supabase seeded with the fixture from data/.
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -42,3 +42,14 @@ jobs:
       # The Vercel Function: the deployed bundle, called with /api/... requests.
       - run: pnpm --filter @tuttemuj/api test:web-handler
       - run: pnpm --filter @tuttemuj/web test:ui
+      # UI property tests (tests/bombadil): 1 minute of random clicking. The nightly workflow
+      # runs longer. On failure the trace is saved; replay it with Bombadil's `--reproduce`.
+      - run: pnpm --filter @tuttemuj/web test:bombadil 1m
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bombadil-trace
+          path: apps/web/bombadil-results/
+          if-no-files-found: ignore
+      # Last: the loader tests empty the database and sync their own small data folders.
+      - run: pnpm --filter @tuttemuj/loader test:loader

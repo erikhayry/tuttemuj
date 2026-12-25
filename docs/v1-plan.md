@@ -106,6 +106,8 @@ Built with Effect's `HttpApi` (#58) in `apps/api/src/v1/`: `api.ts` defines the 
 
 `apps/web` is an Effect UI single-page app: `definition.ts` (Schemas and queries), `model.ts`, `message.ts`, `update.ts`, `command.ts` (side effects), `api/` (the API client and its queries) and `view/`, joined in `App.ts` and mounted by the entry `main.ts`. Kit components (`Button`) are unstyled; it is styled with native CSS: variables and `@layer` in `src/styles.css`, no Tailwind. Run `pnpm --filter @tuttemuj/api dev:v1` and `pnpm --filter @tuttemuj/web dev`; Vite forwards `/api` to the Effect server, so there is no CORS to set up. `pnpm --filter @tuttemuj/web build` makes the static site in `apps/web/dist`.
 
+DevTools (#249): during `pnpm --filter @tuttemuj/web dev`, click the Effect UI DevTools button in the bottom-right corner to see each message, the Model before and after, and the Commands; agents can read the same log at `http://127.0.0.1:4774/mcp`. It is not in the build.
+
 - Flow: "Använd min plats" (the browser asks for permission), then the buttons that have results within 200 m, then the results of one button. Denied or unavailable location shows a message and "Försök igen". A position outside Nykarleby, or with no results, shows "nothing here yet".
 - All text comes from `@tuttemuj/messages`; the API's answers are checked with the shared schemas. Each result links to its page on nykarlebyvyer.nu; old images load from the site and link to their page.
 - Installable: `manifest.webmanifest`, icons and a service worker (`public/sw.js`, production only) that keeps the app shell for offline start. It never caches `/api` or the site's images.

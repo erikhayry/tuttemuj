@@ -10,6 +10,12 @@ const sourceLink = (h: H, lang: Lang, url: string, title?: string) =>
     .class("source-link")
     .children(title ? t(lang, "source.from", { title }) : t(lang, "source.read-more"));
 
+// A 1×1 GIF. The test build (`--mode bombadil`) shows it instead of the site's images, so random
+// clicking never loads them (the crawl is polite, so are the tests). The Playwright tests still
+// check the real addresses.
+const PIXEL = "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==";
+const imageSrc = (url: string): string => (import.meta.env.MODE === "bombadil" ? PIXEL : url);
+
 const yearText = (lang: Lang, year: number | undefined, circa = false): string =>
   year === undefined ? "" : t(lang, circa ? "year.circa" : "year.single", { year });
 
@@ -74,7 +80,7 @@ export const resultView = (h: H, lang: Lang, r: ButtonResult) => {
       h.a.attrs({ href: r.sourceUrl, target: "_blank", rel: "noopener" }).children(
         h.img
           .attrs({
-            src: r.imageUrl,
+            src: imageSrc(r.imageUrl),
             alt: t(lang, "image.alt", { place: r.placeName }),
             loading: "lazy",
           })
@@ -88,5 +94,7 @@ export const resultView = (h: H, lang: Lang, r: ButtonResult) => {
         .children(`${place} · ${t(lang, "distance.metres", { distance: r.distanceM })}`),
     "sourceUrl" in r &&
       sourceLink(h, lang, r.sourceUrl, "pageTitle" in r ? r.pageTitle : undefined),
+    // A place card has no single source page: it links to the place's main page (#176).
+    r.button === "nearby" && sourceLink(h, lang, r.mainPage),
   );
 };

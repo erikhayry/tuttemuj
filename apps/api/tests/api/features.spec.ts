@@ -8,12 +8,14 @@ import { BUTTON_IDS, queryString, SOURCE_HOST, TORGET } from "./support.ts";
 // real server and the seeded test database, and check the answer the way a client would read it.
 // Schemas are the same ones the server answers with, so a shape change fails here first.
 
-test("the service answers health checks", async ({ request }) => {
+test("As the app, I get a sign that the service is up", async ({ request }) => {
   const res = await request.get("/health");
   expect(res.status()).toBe(204);
 });
 
-test("places near Torget are located, nearest first, and each has pages", async ({ request }) => {
+test("As the app, I get places near Torget, nearest first, each with something to read", async ({
+  request,
+}) => {
   const res = await request.get(`/places/near?${queryString(TORGET)}`);
   expect(res.status()).toBe(200);
 
@@ -26,7 +28,9 @@ test("places near Torget are located, nearest first, and each has pages", async 
   for (const place of places) expect(place.pageCount).toBeGreaterThan(0);
 });
 
-test("buttons at Torget list only buttons with results, in button order", async ({ request }) => {
+test("As the app, I get only the buttons that have answers at Torget, in a fixed order", async ({
+  request,
+}) => {
   const res = await request.get(`/buttons?${queryString(TORGET)}`);
   expect(res.status()).toBe(200);
 
@@ -37,7 +41,9 @@ test("buttons at Torget list only buttons with results, in button order", async 
   expect(positions).toEqual([...positions].sort((a, b) => a - b));
 });
 
-test("each of the four spots has at least one button", async ({ request }) => {
+test("As the app, I get at least one button at each of the four test spots", async ({
+  request,
+}) => {
   for (const { name, lat, lng } of FIXTURE_SPOTS) {
     const res = await request.get(`/buttons?${queryString({ lat, lng })}`);
     expect(res.status(), name).toBe(200);
@@ -47,7 +53,7 @@ test("each of the four spots has at least one button", async ({ request }) => {
   }
 });
 
-test("each of the 10 buttons answers with results that link to nykarlebyvyer.nu", async ({
+test("As the app, I get answers for each of the 10 buttons, with links to nykarlebyvyer.nu", async ({
   request,
 }) => {
   for (const id of BUTTON_IDS) {
@@ -58,13 +64,16 @@ test("each of the 10 buttons answers with results that link to nykarlebyvyer.nu"
     expect(button).toBe(id);
     for (const result of results) {
       expect(result.button, id).toBe(id);
-      // `nearby` answers with places, not pages, so it has no source link of its own.
-      if ("sourceUrl" in result) expect(new URL(result.sourceUrl).hostname, id).toBe(SOURCE_HOST);
+      // `nearby` answers with places, not pages: it links to the place's main page instead (#176).
+      const link = "sourceUrl" in result ? result.sourceUrl : result.mainPage;
+      expect(new URL(link).hostname, id).toBe(SOURCE_HOST);
     }
   }
 });
 
-test("bad input is rejected with 400 before it reaches the database", async ({ request }) => {
+test("As the app, I get a 400 error when I ask something the service cannot answer", async ({
+  request,
+}) => {
   const badRequests = [
     `/places/near?${queryString({ ...TORGET, lat: 10 })}`, // outside Nykarleby
     `/places/near?${queryString({ ...TORGET, radius: "abc" })}`, // not a number
