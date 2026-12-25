@@ -23,7 +23,9 @@ test.describe("far from Nykarleby", () => {
     await openAndLocate(page);
 
     await expect(page.getByText(text("status.nothing-here"))).toBeVisible();
-    await expect(page.getByRole("button")).toHaveCount(0);
+    // The only button left is the badge star that opens Min samling.
+    await expect(page.getByRole("button")).toHaveCount(1);
+    await expect(page.locator(".badge-star")).toBeVisible();
     await expectOnlyCatalogText(page);
   });
 });

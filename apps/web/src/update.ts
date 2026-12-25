@@ -38,6 +38,15 @@ export const update = {
 
   ClickedBack: AppDef.update("ClickedBack", ($) => $.evolve({ selected: null })),
 
+  // Min samling is a screen of its own; closing it returns to where the visitor was.
+  ClickedCollection: AppDef.update("ClickedCollection", ($) => $.evolve({ screen: "collection" })),
+  ClickedCloseCollection: AppDef.update("ClickedCloseCollection", ($) =>
+    $.evolve({ screen: "main" }),
+  ),
+  SelectedCollectionTab: AppDef.update("SelectedCollectionTab", ($, { tab }) =>
+    $.evolve({ collectionTab: tab }),
+  ),
+
   // The catalogue arrived: what was collected before it may already earn badges.
   LoadedGame: AppDef.update("LoadedGame", ($) => {
     const { progress, commands } = advance($.model, $.queries.game, (p) => p);

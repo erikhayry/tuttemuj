@@ -32,3 +32,4 @@ export * from "./sensitive.ts";
 export * from "./source.ts";
 export * from "./top-places.ts";
 export * from "./viewpoint.ts";
+export * from "./web-game.ts";

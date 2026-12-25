@@ -3,6 +3,7 @@ import { AsyncResult } from "effect/reactivity";
 import { AppDef } from "../definition.ts";
 import { AppMessage } from "../message.ts";
 import { type AppModel, Location } from "../model.ts";
+import { collectionView } from "./collection/collection.ts";
 import { resultView } from "./result.ts";
 import { appButton, buttonKey, loading, locateButton, notice } from "./shared.ts";
 
@@ -55,6 +56,7 @@ const buttonsView = AppDef.fragment((h, model: AppModel) => {
 /** What to show under the heading, depending on where we are. */
 export const body = AppDef.fragment((h, model: AppModel) => {
   const { lang } = model;
+  if (model.screen === "collection") return collectionView(h, model);
   if (model.selected) return resultsView(h, model);
   return Location.match(model.location, {
     Idle: () =>
