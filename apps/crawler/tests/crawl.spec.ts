@@ -1,22 +1,17 @@
-import { execFile } from "node:child_process";
-import { mkdtemp, readFile, rm } from "node:fs/promises";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
-import { fileURLToPath } from "node:url";
-import { promisify } from "node:util";
+import { readFile } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
-import { CrawlRun, FrontierEntry, SOURCE_ORIGIN, type SourceUrl } from "@tuttemuj/schema";
+import { FrontierEntry } from "@tuttemuj/schema";
 import { readJsonl, writeJsonl } from "../src/jsonl.ts";
-import { type Page, startSite } from "./site.ts";
+import { ENTRY, setup, url } from "./run-crawl.ts";
+import type { Page } from "./site.ts";
 
 const DIR = "/sidor/texter/hus";
-const ENTRY = "/sidor/nyheter/nyinfort.htm";
-const url = (path: string): SourceUrl => `${SOURCE_ORIGIN}${path}`;
 const same = `${DIR}/same.htm`;
 const changed = `${DIR}/changed.htm`;
 const missing = `${DIR}/missing.htm`;
 const broken = `${DIR}/broken.htm`;
 const added = `${DIR}/added.htm`;
+const news = `${DIR}/news.htm`;
 /** A pending page that always fails, and one from a section the crawler skips. */
 const dead = `${DIR}/dead.htm`;
 const archive = "/sidor/nyheter/old2502.html";
@@ -40,45 +35,7 @@ test("nightly crawl and refresh keep the frontier and cache up to date", async (
     [broken, page("Hus D")],
     [dead, { kind: "broken" }],
   ]);
-  const site = await startSite(pages);
-  const dir = await mkdtemp(join(tmpdir(), "crawl-e2e-"));
-  const frontierPath = join(dir, "frontier.jsonl");
-  const seed = (path: string): FrontierEntry => ({
-    url: url(path),
-    status: "pending",
-    discoveredAt: new Date().toISOString(),
-    attempts: 0,
-  });
-  await writeJsonl(frontierPath, [seed(dead), seed(archive)]);
-
-  /** Run the crawl command, as the nightly job does, and read back what it wrote. */
-  const night = async () => {
-    await promisify(execFile)(
-      process.execPath,
-      ["--import", "tsx", "--import", "./tests/local-fetch.ts", "src/cli/crawl.ts"],
-      {
-        cwd: fileURLToPath(new URL("..", import.meta.url)),
-        env: {
-          PATH: process.env.PATH,
-          TEST_SITE_ORIGIN: site.origin,
-          DATA_DIR: dir,
-          CACHE_DIR: join(dir, "cache"),
-          CRAWL_DELAY_MS: "1000", // the shortest pause the config allows
-          CRAWL_MAX_ATTEMPTS: "2",
-        },
-      },
-    );
-    const entries = await readJsonl(frontierPath, FrontierEntry);
-    const byUrl = new Map(entries.map((e) => [e.url, e]));
-    const requests = site.take();
-    expect(requests.every((r) => r.userAgent.startsWith("TuttemujBot/"))).toBe(true);
-    return {
-      entry: (path: string) => byUrl.get(url(path)),
-      status: Object.fromEntries(requests.map((r) => [r.path, r.status])),
-      run: (await readJsonl(join(dir, "runs.jsonl"), CrawlRun)).at(-1),
-    };
-  };
-  const cached = (path: string) => readFile(join(dir, "cache", "pages", path), "utf8");
+  const { frontierPath, night, cached, close } = await setup(pages, [dead, archive]);
 
   try {
     const first = await test.step("new pages are found, fetched and cached", async () => {
@@ -94,6 +51,9 @@ test("nightly crawl and refresh keep the frontier and cache up to date", async (
       return first;
     });
 
+    // News posted on the entry page is crawled the same night.
+    pages.set(ENTRY, page("Nytt", [same, changed, missing, broken, news], TUESDAY));
+    pages.set(news, page("Hus F"));
     pages.set(changed, page("Hus B, ombyggt", [added], TUESDAY));
     pages.set(added, page("Hus E"));
     pages.set(missing, { kind: "missing" });
@@ -107,7 +67,9 @@ test("nightly crawl and refresh keep the frontier and cache up to date", async (
         [missing]: 302,
         [broken]: 500,
       });
-      expect(second.run).toMatchObject({ checked: 4, changed: 1, gone: 0 });
+      expect(second.run).toMatchObject({ fetched: 1, checked: 4, changed: 1, gone: 0 });
+      expect(second.entry(ENTRY)).toMatchObject({ status: "fetched", attempts: 2 });
+      expect(second.entry(news)).toMatchObject({ status: "fetched" });
       // The failing pending page is given up after CRAWL_MAX_ATTEMPTS.
       expect(second.entry(dead)).toMatchObject({ status: "failed", attempts: 2 });
 
@@ -145,7 +107,29 @@ test("nightly crawl and refresh keep the frontier and cache up to date", async (
       expect(await cached(missing)).toContain("Hus C");
     });
   } finally {
-    await site.close();
-    await rm(dir, { recursive: true, force: true });
+    await close();
+  }
+});
+
+test("CRAWL_LIMIT takes place pages first, also when the entry page fails", async () => {
+  const house = `${DIR}/house.htm`;
+  // Sorts before the house page by URL, but its section has a lower priority.
+  const other = "/sidor/texter/bidrag/other.htm";
+  const pages = new Map<string, Page>([
+    [ENTRY, { kind: "broken" }],
+    [house, page("Hus A")],
+    [other, page("Bidrag")],
+  ]);
+  const { night, close } = await setup(pages, [other, house]);
+
+  try {
+    const run = await night({ CRAWL_LIMIT: "1" });
+    expect(run.status).toEqual({ [ENTRY]: 500, [house]: 200 });
+    expect(run.run).toMatchObject({ attempted: 1, fetched: 1, pendingAfter: 1, checked: 0 });
+    expect(run.entry(ENTRY)).toBeUndefined();
+    expect(run.entry(house)).toMatchObject({ status: "fetched" });
+    expect(run.entry(other)).toMatchObject({ status: "pending", attempts: 0 });
+  } finally {
+    await close();
   }
 });
