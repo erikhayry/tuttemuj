@@ -15,6 +15,16 @@ Playwright Test is the runner for UI feature tests and for all API tests, so the
 
 A feature test covers one thing a user (or a client of the API) can do, end to end, with real code and a real database. It checks the outcome the user sees, not how the code gets there. Edge cases go in a feature test only when the user would notice them (location denied, no places nearby).
 
+### Test names
+
+A feature test name says who, and what they get, in words a reader understands without knowing the code. It reads as one line of the test report.
+
+- UI: from the visitor's point of view, such as "As a visitor who said no to location, I learn how to allow it and can try again".
+- API: from the app's point of view, "As the app, I get …".
+- Property tests may keep rule-like names, such as "an unknown button id is always 400": they describe what must always hold.
+
+Avoid system terms (manifest, catalog, endpoint names) in the name. Put them in a comment or in the test.
+
 **Don't** write a test per function, mock internal modules, or test a branch just to raise coverage.
 
 ### UI features (v1)
