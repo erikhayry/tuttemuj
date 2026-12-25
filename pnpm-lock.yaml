@@ -280,6 +280,12 @@ importers:
         specifier: ~4.2.2
         version: 4.2.2
     devDependencies:
+      '@effect/platform-node':
+        specifier: 4.2.2
+        version: 4.2.2(effect@4.2.2)(redis@6.4.0(@opentelemetry/api@1.10.0))
+      '@effect/ui-devtools':
+        specifier: ~4.2.2
+        version: 4.2.2(@effect/platform-node@4.2.2(effect@4.2.2))(effect@4.2.2)
       '@playwright/test':
         specifier: 1.65.1
         version: 1.65.1
@@ -425,6 +431,16 @@ packages:
     peerDependencies:
       effect: ^4.2.2
       redis: '>=5.1.0 <7.0.0'
+
+  '@effect/ui-devtools@4.2.2':
+    resolution: {integrity: sha512-HduWQ/q8k29Sp44oo6lyrWt8DlN1Q3VQ4C4hFTo2JIqI1q9x50hJjJeLwltQqHXPmpfq/1VeBwxZbKkz4iL/FA==}
+    hasBin: true
+    peerDependencies:
+      '@effect/platform-node': ^4.2.2
+      effect: ^4.2.2
+    peerDependenciesMeta:
+      '@effect/platform-node':
+        optional: true
 
   '@emnapi/core@2.0.0-beta.2':
     resolution: {integrity: sha512-MzCVoWtcg4Pm2B3je5mMvYMvj3MmBKw+fU7vbsJc9/iT8ip6/eYIHo/Dsm/mr+wsHB6SEyJDuxB09Yy6r/8+4A==}
@@ -1506,6 +1522,12 @@ snapshots:
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
+
+  '@effect/ui-devtools@4.2.2(@effect/platform-node@4.2.2(effect@4.2.2))(effect@4.2.2)':
+    dependencies:
+      effect: 4.2.2
+    optionalDependencies:
+      '@effect/platform-node': 4.2.2(effect@4.2.2)(redis@6.4.0(@opentelemetry/api@1.10.0))
 
   '@emnapi/core@2.0.0-beta.2':
     dependencies:
