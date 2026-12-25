@@ -6,7 +6,10 @@ import { expectOnlyCatalogText, openAndLocate, text } from "./support.ts";
 test.describe("installing", () => {
   test.use({ serviceWorkers: "allow" });
 
-  test("the app is installable: manifest, icons and service worker", async ({ page, request }) => {
+  test("As a visitor, I can add Tuttemuj to my home screen as an app", async ({
+    page,
+    request,
+  }) => {
     await page.goto("/");
     await expect(page.locator('link[rel="manifest"]')).toHaveAttribute(
       "href",
@@ -30,7 +33,9 @@ test.describe("installing", () => {
   });
 });
 
-test("all visible text comes from the Swedish catalog", async ({ page }) => {
+test("As a visitor, I read Swedish on the first screen and when I say no to location", async ({
+  page,
+}) => {
   await page.goto("/");
   await expect(page.locator("html")).toHaveAttribute("lang", "sv");
   await expect(page.getByRole("button", { name: text("location.allow") })).toBeVisible();

@@ -3,7 +3,9 @@ import { buttonList, expectOnlyCatalogText, HELSINGFORS, openAndLocate, text } f
 
 // What the visitor sees when there is no position, or nothing to tell about it. No database needed.
 
-test("denying location explains how to allow it and offers a retry", async ({ page }) => {
+test("As a visitor who said no to location, I learn how to allow it and can try again", async ({
+  page,
+}) => {
   // No permission is granted, so the browser refuses the position request.
   await openAndLocate(page);
 
@@ -15,7 +17,7 @@ test("denying location explains how to allow it and offers a retry", async ({ pa
 test.describe("far from Nykarleby", () => {
   test.use({ geolocation: HELSINGFORS, permissions: ["geolocation"] });
 
-  test("a spot with nothing around shows the 'nothing here' message and no buttons", async ({
+  test("As a visitor far from Nykarleby, I am told there is nothing here and get no buttons", async ({
     page,
   }) => {
     await openAndLocate(page);
