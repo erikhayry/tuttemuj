@@ -6,9 +6,10 @@ import type {
   IsoDate,
   Progress,
   WebBadge,
+  WebCameraPoint,
 } from "@tuttemuj/schema";
 import type { Spot } from "../api/services/Api.ts";
-import { distanceM, VISIT_RADIUS_M } from "./geo.ts";
+import { CAMERA_SPOT_RADIUS_M, distanceM, VISIT_RADIUS_M } from "./geo.ts";
 
 // Pure functions `(progress, what happened) -> progress`. `update` calls them; it never edits the
 // Progress by hand. Each returns the same object when nothing changed, so `update` can tell.
@@ -58,6 +59,19 @@ export const recordViewpoints = (p: Progress, badges: ReadonlyArray<WebBadge>, a
   );
   const viewpoints = addAll(p.viewpoints, here);
   return viewpoints === p.viewpoints ? p : { ...p, viewpoints };
+};
+
+/** Images whose camera point the visitor stands at, by image URL. */
+export const recordCameraSpots = (
+  p: Progress,
+  cameras: ReadonlyArray<WebCameraPoint>,
+  at: Spot,
+) => {
+  const here = cameras
+    .filter((c) => distanceM(at, c.point) <= CAMERA_SPOT_RADIUS_M)
+    .map((c) => c.imageUrl);
+  const cameraSpots = addAll(p.cameraSpots, here);
+  return cameraSpots === p.cameraSpots ? p : { ...p, cameraSpots };
 };
 
 /** What identifies one answer, for "open 25 old images". */

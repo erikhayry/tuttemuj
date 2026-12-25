@@ -6,6 +6,9 @@ import type { Spot } from "../api/services/Api.ts";
 /** You "visited" a place when you stood this close to it. */
 export const VISIT_RADIUS_M = 50;
 
+/** You stood where the photographer stood when this close to a camera point. */
+export const CAMERA_SPOT_RADIUS_M = 20;
+
 const EARTH_RADIUS_M = 6_371_000;
 const rad = (deg: number) => (deg * Math.PI) / 180;
 

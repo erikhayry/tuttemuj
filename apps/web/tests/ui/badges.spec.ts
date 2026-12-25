@@ -1,5 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
-import { PROGRESS_STORAGE_KEY, Progress } from "@tuttemuj/schema";
+import { PROGRESS_STORAGE_KEY, Progress, WebCameraPoints } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { ESPLANADEN, openAndLocate, text } from "./support.ts";
 
@@ -57,4 +57,24 @@ test("visiting a place earns a badge with a toast, kept on this device", async (
   await link.click();
   await expect.poll(async () => (await saved(page)).sourcesOpened).toContain(href);
   expect((await saved(page)).buttonsUsed.length).toBe(1);
+});
+
+test("standing where a photographer stood earns the photographer badge", async ({
+  page,
+  context,
+}) => {
+  // The first camera point of the built game files, so the test follows the data.
+  const response = await page.request.get("/game/cameras.json");
+  const [camera] = Schema.decodeUnknownSync(WebCameraPoints)(await response.json());
+  if (!camera) throw new Error("public/game/cameras.json has no camera points");
+  await context.setGeolocation({ latitude: camera.point.lat, longitude: camera.point.lng });
+
+  await openAndLocate(page);
+  const toast = page.locator(".toast", { hasText: text("badges.photographer.title") });
+  await expect(toast).toBeVisible();
+  const progress = await saved(page);
+  expect(progress.badges).toHaveProperty("photographer");
+  expect(progress.cameraSpots).toContain(camera.imageUrl);
+  // Only the image URL is stored, never the position.
+  expect(JSON.stringify(progress)).not.toContain(String(camera.point.lat));
 });
