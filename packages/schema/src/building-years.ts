@@ -2,7 +2,7 @@ import { Schema } from "effect";
 import { SourceUrl } from "./source.ts";
 
 /**
- * When a building was built or was gone, for the 3D world's historic mode ("what stood here in
+ * When a building was built or was gone, for historic data ("what stood here in
  * 1900?", #123). Only a year the page states: never a guess, never a year inferred from another one.
  */
 export const BuildingYear = Schema.Struct({
