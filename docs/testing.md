@@ -77,6 +77,7 @@ Then run the tests:
 
 - UI: `pnpm --filter @tuttemuj/web test:ui` (first time: `pnpm --filter @tuttemuj/web exec playwright install chromium`). It builds the app and starts its own servers on ports 5273 and 8788.
 - API: `pnpm --filter @tuttemuj/api test:api`.
+- Loader: `pnpm --filter @tuttemuj/loader test:loader`. Each test writes a small data folder, runs `sync` or `embed` on it and reads the tables back. `embed` talks to a fake Voyage server on localhost (`VOYAGE_URL`), never the real one. The tests empty the database first, so run `pnpm test:db` again before the UI or API tests.
 
 Both use only the local database from `.env.test` (never `.env`) and refuse any other address.
 

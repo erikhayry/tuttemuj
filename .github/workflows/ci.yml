@@ -18,7 +18,7 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
   e2e:
-    # UI feature tests and API feature and property tests (docs/testing.md) against a local
+    # UI feature tests, API feature and property tests and loader feature tests (docs/testing.md) against a local
     # Supabase seeded with the fixture from data/.
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -37,3 +37,5 @@ jobs:
       - run: pnpm test:db
       - run: pnpm --filter @tuttemuj/api test:api
       - run: pnpm --filter @tuttemuj/web test:ui
+      # Last: the loader tests empty the database and sync their own small data folders.
+      - run: pnpm --filter @tuttemuj/loader test:loader
