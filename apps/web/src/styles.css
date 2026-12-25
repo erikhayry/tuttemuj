@@ -54,6 +54,7 @@
     --color-gem-soft: #f5f3ff;
     --color-toast-bg: #1c1917;
     --color-toast-text: #fafaf9;
+    --color-backdrop: rgb(28 25 23 / 0.5);
 
     --space-1: 0.25rem;
     --space-2: 0.5rem;
@@ -198,7 +199,19 @@
       translate: calc(var(--switch-width) - var(--switch-height)) 0;
     }
   }
-  /* The kit shows the dialog's portal in the top layer; the popup places itself. */
+  /* The kit shows the dialog's portal in the top layer; the backdrop and popup place themselves. */
+  .dialog-backdrop {
+    position: fixed;
+    inset: 0;
+    background: var(--color-backdrop);
+    transition: opacity var(--toast-duration);
+
+    /* The kit sets these for the first frame after opening and while closing: fade in and out. */
+    &[data-starting-style],
+    &[data-ending-style] {
+      opacity: 0;
+    }
+  }
   .dialog {
     position: fixed;
     inset: auto var(--space-4) var(--space-8);
