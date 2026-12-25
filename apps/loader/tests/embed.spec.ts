@@ -3,7 +3,16 @@ import type { PageGroup } from "@tuttemuj/schema";
 import { EMBEDDING_MODEL } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { fakeVoyage } from "./fake-voyage.ts";
-import { type Data, dataDir, loader, page, removeDir, rows, url } from "./support.ts";
+import {
+  type Data,
+  dataDir,
+  emptyDatabase,
+  loader,
+  page,
+  removeDir,
+  rows,
+  url,
+} from "./support.ts";
 
 // `embed` sends our summaries, events and comic pitches to Voyage and stores the vectors. Here Voyage
 // is a fake server on localhost; the tests check what is sent and what lands in `embeddings`.
@@ -68,6 +77,7 @@ test.describe("embed", () => {
 
   test.beforeAll(async () => {
     voyage = await fakeVoyage();
+    await emptyDatabase();
     dir = await dataDir(data);
     // Embeddings point at pages, so the pages are synced first.
     await loader("sync", dir);

@@ -90,3 +90,19 @@ export async function rows<
   if (error) throw new Error(`read ${table}: ${error.message}`);
   return (data ?? []).map((row) => Schema.decodeUnknownSync(schema)(row));
 }
+
+/**
+ * Empties the test database so each test file starts from nothing. Every other table hangs off
+ * `pages` or `places` with `on delete cascade`, so two deletes clear it all. (`sync` could do it too,
+ * but it removes stale links one request at a time, which is slow for the whole fixture.)
+ */
+export async function emptyDatabase() {
+  for (const [table, key] of [
+    ["pages", "source_url"],
+    ["places", "id"],
+  ] as const) {
+    // PostgREST refuses a delete without a filter; "key is not null" matches every row.
+    const { error } = await db.from(table).delete().not(key, "is", null);
+    if (error) throw new Error(`empty ${table}: ${error.message}`);
+  }
+}

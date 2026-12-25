@@ -2,7 +2,18 @@ import { expect, test } from "@playwright/test";
 import type { PageGroup, PersonMention } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { EventRow, PagePersonRow } from "../src/rows.ts";
-import { type Data, dataDir, db, loader, page, place, removeDir, rows, url } from "./support.ts";
+import {
+  type Data,
+  dataDir,
+  db,
+  emptyDatabase,
+  loader,
+  page,
+  place,
+  removeDir,
+  rows,
+  url,
+} from "./support.ts";
 
 // `sync` loads a data folder into the database. These tests sync a few pages and read the tables back.
 
@@ -66,6 +77,7 @@ const Place = Schema.Struct({ id: Schema.String, location: Schema.NullOr(Schema.
 test.describe("sync", () => {
   let dir: string;
   test.beforeAll(async () => {
+    await emptyDatabase();
     dir = await dataDir(data);
     await loader("sync", dir);
   });

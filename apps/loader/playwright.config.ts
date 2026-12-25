@@ -10,4 +10,6 @@ export default defineConfig({
   workers: 1,
   fullyParallel: false,
   reporter: [["list"]],
+  // Each test runs a CLI command or two; the default 30 s is tight on a CI runner.
+  timeout: 120_000,
 });
