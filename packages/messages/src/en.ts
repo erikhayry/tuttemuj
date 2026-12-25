@@ -1,4 +1,4 @@
-import { badgesEmpty } from "./badges-empty.ts";
+import { badgesEmpty, gameEmpty } from "./badges-empty.ts";
 import type { MessageKey } from "./sv.ts";
 
 /**
@@ -10,6 +10,7 @@ import type { MessageKey } from "./sv.ts";
  */
 export const en: Record<MessageKey, string> = {
   ...badgesEmpty,
+  ...gameEmpty,
   "app.title": "",
   "app.tagline": "",
   "buttons.who-lived-here.label": "",

@@ -56,6 +56,9 @@ try {
     ...localDbEnv(),
     PORT: String(API_PORT),
   });
+  // The game files (badges, gems, places) the app fetches from public/game/.
+  const gameData = start("node", ["--import", "tsx", "scripts/game-data.ts"], web, {});
+  if ((await exitCode(gameData)) !== 0) throw new Error("game data failed");
   const build = start(VITE, ["build", "--mode", "bombadil", "--outDir", OUT_DIR], web, {});
   if ((await exitCode(build)) !== 0) throw new Error("test build failed");
   start(VITE, ["preview", "--outDir", OUT_DIR, "--port", String(WEB_PORT), "--strictPort"], web, {

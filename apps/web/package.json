@@ -4,8 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "game-data": "node --import tsx scripts/game-data.ts",
+    "dev": "pnpm game-data && vite",
+    "build": "pnpm game-data && vite build",
     "typecheck": "tsc -p .",
     "test:ui": "playwright test",
     "test:bombadil": "node --import tsx tests/bombadil/run.ts"

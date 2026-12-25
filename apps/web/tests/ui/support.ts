@@ -6,6 +6,8 @@ import { sv } from "../../../../packages/messages/src/sv.ts";
 // Texts come from the same catalog as the app, so rewording a message does not break a test.
 
 export const TORGET = { latitude: 63.522438, longitude: 22.528594 };
+/** By Esplanaden, within 50 m of several places: the spot of the gamification tests (#111). */
+export const ESPLANADEN = { latitude: 63.5225, longitude: 22.5306 };
 /** Far outside Nykarleby, so there is nothing to show. */
 export const HELSINGFORS = { latitude: 60.1699, longitude: 24.9384 };
 
@@ -30,6 +32,11 @@ export const openAndLocate = async (page: Page) => {
 
 // Messages without `{…}` values, matched exactly. A template such as `{year}` would match anything.
 const FIXED = new Set<string>(Object.values(sv).filter((m) => !m.includes("{")));
+// The few templates with a number in them that show on screens without data: the badge star.
+const COUNTS = [sv["game.badges.star"]].map(
+  (m) => new RegExp(`^${m.replace(/[.*+?^$()|[\]\\]/g, "\\$&").replace(/\{\w+\}/g, "\\d+")}$`),
+);
+const isCatalogText = (line: string) => FIXED.has(line) || COUNTS.some((re) => re.test(line));
 // "← " is a decoration the view puts before the "back" message.
 const withoutArrow = (line: string) => line.replace(/^← /, "");
 
@@ -45,5 +52,5 @@ export const expectOnlyCatalogText = async (page: Page) => {
     return found;
   });
   expect(shown.length).toBeGreaterThan(0);
-  for (const line of shown) expect(FIXED, line).toContain(withoutArrow(line));
+  for (const line of shown) expect(isCatalogText(withoutArrow(line)), line).toBe(true);
 };

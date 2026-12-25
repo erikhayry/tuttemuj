@@ -32,7 +32,7 @@ export default defineConfig({
       timeout: 30_000,
     },
     {
-      command: `vite build && vite preview --port ${WEB_PORT} --strictPort`,
+      command: `node --import tsx scripts/game-data.ts && vite build && vite preview --port ${WEB_PORT} --strictPort`,
       env: { API_PORT: String(API_PORT) },
       url: `http://localhost:${WEB_PORT}`,
       reuseExistingServer: false,
