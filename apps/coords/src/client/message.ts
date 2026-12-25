@@ -1,10 +1,13 @@
 import { CoordsNextResponse, CoordsRejection, GeoPoint } from "@tuttemuj/schema";
 import { Schema } from "effect";
-import { defineMessageUnion } from "foldkit/message";
+import { UiSchema } from "effect/ui";
 
-export const Message = defineMessageUnion({
-  SucceededLoadNext: { response: CoordsNextResponse },
-  FailedLoadNext: {},
+// MESSAGE
+// Everything that can happen, as facts in the past tense. `LoadedNext` comes from the query's
+// `onChange` (definition.ts), the Succeeded/Failed ones from the Commands (command.ts).
+
+export const AppMessage = UiSchema.TaggedEnum({
+  LoadedNext: { response: CoordsNextResponse },
   ChangedInput: { text: Schema.String },
   SubmittedCoords: {},
   SucceededSave: { name: Schema.String, location: GeoPoint },
@@ -15,4 +18,4 @@ export const Message = defineMessageUnion({
   SucceededIgnore: { name: Schema.String },
   ClickedRetry: {},
 });
-export type Message = typeof Message.Type;
+export type AppMessage = typeof AppMessage.Type;

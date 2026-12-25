@@ -218,9 +218,6 @@ importers:
 
   apps/coords:
     dependencies:
-      '@effect/platform-browser':
-        specifier: ~4.2.2
-        version: 4.2.2(effect@4.2.2)
       '@effect/platform-node':
         specifier: 4.2.2
         version: 4.2.2(effect@4.2.2)(redis@6.4.0(@opentelemetry/api@1.10.0))
@@ -233,13 +230,7 @@ importers:
       effect:
         specifier: ~4.2.2
         version: 4.2.2
-      foldkit:
-        specifier: 0.171.0
-        version: 0.171.0(@effect/platform-browser@4.2.2(effect@4.2.2))(effect@4.2.2)
     devDependencies:
-      '@foldkit/vite-plugin':
-        specifier: 0.29.1
-        version: 0.29.1(effect@4.2.2)(foldkit@0.171.0(@effect/platform-browser@4.2.2(effect@4.2.2))(effect@4.2.2))(redis@6.4.0(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
       vite:
         specifier: ^8.3.1
         version: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)
@@ -419,29 +410,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@effect/platform-browser@4.2.2':
-    resolution: {integrity: sha512-VUphrjxRR9C2ESbuaslo7bn1GGRaLgym3taVwerTxN++OHKsxBvXZRBcBNIaHHJyXVFIvG9qhqPaoEsio+rARA==}
-    peerDependencies:
-      effect: ^4.2.2
-
-  '@effect/platform-node-shared@4.1.5':
-    resolution: {integrity: sha512-JzlrYe4uKaBFTWihBRXo2pDjkUVB39kQpKdGfXdbp7Co5sKT8hbcjOmdB5pg/WOYESdGTddd3fxD4lwlZELbZQ==}
-    engines: {node: '>=22.19.0'}
-    peerDependencies:
-      effect: ^4.1.5
-
   '@effect/platform-node-shared@4.2.2':
     resolution: {integrity: sha512-Q61yhwkWlxfDVQnkl32talb9ZXkeE+Y9TL3l/3iOrpeaSyAz+s2m3HBKlcj9dREdtcaXc4C2IXmWpWkXw3HC5A==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       effect: ^4.2.2
-
-  '@effect/platform-node@4.1.5':
-    resolution: {integrity: sha512-tFnRvxF9EKc3oU17sDHj1JeLP+TL/IkaOEl3IUk2EjgMS0x7AWs0ioUXjdNKLb3Z1LdjVfMf/DxsNh9PW5FFAg==}
-    engines: {node: '>=22.19.0'}
-    peerDependencies:
-      effect: ^4.1.5
-      redis: '>=5.1.0 <7.0.0'
 
   '@effect/platform-node@4.2.2':
     resolution: {integrity: sha512-oZq3tVjlIdZrpBq7ZJs1t/HJwCXRqEWb9p3RI1rfNMiWCmiaohq2hSmXmTo3YxmvfFPfBWteCaJccdRuFJ86mQ==}
@@ -624,14 +597,6 @@ packages:
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
-
-  '@foldkit/vite-plugin@0.29.1':
-    resolution: {integrity: sha512-PYErA63nqfF4dn/exAkbHKzxHekqG2Q0pMGaT5ss6XnTfFglo11Cr6A3rDTE664IwaQ8GEXQQftCnX5Vzmb14g==}
-    engines: {node: '>=22.19.0'}
-    peerDependencies:
-      effect: ~4.1.0
-      foldkit: '>=0.167.0'
-      vite: ^8.0.0
 
   '@hono/node-server@2.1.11':
     resolution: {integrity: sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==}
@@ -1055,10 +1020,6 @@ packages:
     resolution: {integrity: sha512-TWrgLOFUQTH994YUyl1yT4uyavY5nNB5muff+RtWaqNVCAK408b5ZnnbNAUEWLTCpum9w6arT70i1XdQ4UeOPA==}
     engines: {node: '>=0.12'}
 
-  entities@9.0.0:
-    resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==}
-    engines: {node: '>=20.19.0'}
-
   es-module-lexer@2.3.2:
     resolution: {integrity: sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==}
 
@@ -1085,13 +1046,6 @@ packages:
     peerDependenciesMeta:
       picomatch:
         optional: true
-
-  foldkit@0.171.0:
-    resolution: {integrity: sha512-85T5T69XJd8S6hcjU9d8uXje8UmPf+WIvQvQVYyQvJYPo3L8iLl+W62Req7PxOiQtCw0AuSNPJfiyy+A1OBucA==}
-    engines: {node: '>=20.19.0'}
-    peerDependencies:
-      '@effect/platform-browser': ~4.1.0
-      effect: ~4.1.0
 
   fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
@@ -1219,9 +1173,6 @@ packages:
   parse5@7.3.0:
     resolution: {integrity: sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw==}
 
-  parse5@8.1.1:
-    resolution: {integrity: sha512-EcR/6WDcU7b2N3vQSxKALCk9lXGtUMQxXio008OEMBE0kavu/7JLfBEeFPzi43nMqVDSbEn3QCK+BMCc9zO//w==}
-
   picocolors@1.1.1:
     resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
 
@@ -1303,10 +1254,6 @@ packages:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
 
-  undici@8.13.1:
-    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==}
-    engines: {node: '>=22.19.0'}
-
   undici@8.14.1:
     resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
@@ -1352,14 +1299,6 @@ packages:
       tsx:
         optional: true
       yaml:
-        optional: true
-
-  vitefu@1.1.4:
-    resolution: {integrity: sha512-qbEIDswfXH3x3IYRMScl/bf1AVW0dn7Z8qkr7g7nohkusfuC7tcFa7t5EoTOz60AunosLM9sDrDjHxsX+Up+CQ==}
-    peerDependencies:
-      vite: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-    peerDependenciesMeta:
-      vite:
         optional: true
 
   vitest@5.1.0:
@@ -1416,18 +1355,6 @@ packages:
     resolution: {integrity: sha512-Tb2FUhB4vUsGQlfSquQLYkApkuPAFQXGFzxWKHHumVz2dK+X1RUm/HnID4+TfIGYJ1kTcwOaCk/buYCEJr6YjQ==}
     engines: {node: '>=20.11'}
     hasBin: true
-
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
 
   ws@8.23.4:
     resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
@@ -1501,34 +1428,11 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.7':
     optional: true
 
-  '@effect/platform-browser@4.2.2(effect@4.2.2)':
-    dependencies:
-      effect: 4.2.2
-
-  '@effect/platform-node-shared@4.1.5(effect@4.2.2)':
-    dependencies:
-      '@types/ws': 8.18.2
-      effect: 4.2.2
-      ws: 8.23.0
-    transitivePeerDependencies:
-      - bufferutil
-      - utf-8-validate
-
   '@effect/platform-node-shared@4.2.2(effect@4.2.2)':
     dependencies:
       '@types/ws': 8.18.2
       effect: 4.2.2
       ws: 8.23.4
-    transitivePeerDependencies:
-      - bufferutil
-      - utf-8-validate
-
-  '@effect/platform-node@4.1.5(effect@4.2.2)(redis@6.4.0(@opentelemetry/api@1.10.0))':
-    dependencies:
-      '@effect/platform-node-shared': 4.1.5(effect@4.2.2)
-      effect: 4.2.2
-      redis: 6.4.0(@opentelemetry/api@1.10.0)
-      undici: 8.13.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -1642,21 +1546,6 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.2':
     optional: true
-
-  '@foldkit/vite-plugin@0.29.1(effect@4.2.2)(foldkit@0.171.0(@effect/platform-browser@4.2.2(effect@4.2.2))(effect@4.2.2))(redis@6.4.0(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))':
-    dependencies:
-      '@effect/platform-node': 4.1.5(effect@4.2.2)(redis@6.4.0(@opentelemetry/api@1.10.0))
-      '@effect/platform-node-shared': 4.1.5(effect@4.2.2)
-      effect: 4.2.2
-      foldkit: 0.171.0(@effect/platform-browser@4.2.2(effect@4.2.2))(effect@4.2.2)
-      magic-string: 1.4.5
-      vite: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)
-      vitefu: 1.1.4(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
-      ws: 8.23.0
-    transitivePeerDependencies:
-      - bufferutil
-      - redis
-      - utf-8-validate
 
   '@hono/node-server@2.1.11(hono@4.13.20)':
     dependencies:
@@ -1961,8 +1850,6 @@ snapshots:
 
   entities@7.0.1: {}
 
-  entities@9.0.0: {}
-
   es-module-lexer@2.3.2: {}
 
   esbuild@0.28.2:
@@ -2005,12 +1892,6 @@ snapshots:
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
       picomatch: 4.0.7
-
-  foldkit@0.171.0(@effect/platform-browser@4.2.2(effect@4.2.2))(effect@4.2.2):
-    dependencies:
-      '@effect/platform-browser': 4.2.2(effect@4.2.2)
-      effect: 4.2.2
-      parse5: 8.1.1
 
   fsevents@2.3.3:
     optional: true
@@ -2111,10 +1992,6 @@ snapshots:
   parse5@7.3.0:
     dependencies:
       entities: 6.0.1
-
-  parse5@8.1.1:
-    dependencies:
-      entities: 9.0.0
 
   picocolors@1.1.1: {}
 
@@ -2225,8 +2102,6 @@ snapshots:
 
   undici@7.30.2: {}
 
-  undici@8.13.1: {}
-
   undici@8.14.1: {}
 
   vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15):
@@ -2242,10 +2117,6 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       tsx: 4.23.15
-
-  vitefu@1.1.4(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)):
-    optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)
 
   vitest@5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)):
     dependencies:
@@ -2276,8 +2147,6 @@ snapshots:
   whatwg-mimetype@4.0.0: {}
 
   why-is-node-running@3.2.1: {}
-
-  ws@8.23.0: {}
 
   ws@8.23.4: {}
 
