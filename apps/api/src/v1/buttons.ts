@@ -209,6 +209,7 @@ export const BUTTONS: Record<ButtonId, Spec> = {
       lat: Schema.Number,
       lng: Schema.Number,
       page_count: Schema.Int,
+      main_page: SourceUrl,
     }),
     map: (r) => ({
       button: "nearby",
@@ -217,6 +218,7 @@ export const BUTTONS: Record<ButtonId, Spec> = {
       lat: r.lat,
       lng: r.lng,
       pageCount: r.page_count,
+      mainPage: r.main_page,
     }),
   }),
 };

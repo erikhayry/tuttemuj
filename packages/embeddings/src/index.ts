@@ -8,6 +8,9 @@ const Response = Schema.Struct({
 
 export type Embedded = { vectors: ReadonlyArray<ReadonlyArray<number>>; tokens: number };
 
+/** Voyage's API. Tests point `embed` at a fake server on localhost instead (VOYAGE_URL). */
+export const VOYAGE_URL = "https://api.voyageai.com/v1";
+
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /**
@@ -18,9 +21,10 @@ export async function embed(
   apiKey: string,
   texts: string[],
   inputType: "document" | "query",
+  baseUrl: string = VOYAGE_URL,
 ): Promise<Embedded> {
   for (let attempt = 1; ; attempt++) {
-    const res = await fetch("https://api.voyageai.com/v1/embeddings", {
+    const res = await fetch(`${baseUrl}/embeddings`, {
       method: "POST",
       headers: { "content-type": "application/json", authorization: `Bearer ${apiKey}` },
       body: JSON.stringify({
