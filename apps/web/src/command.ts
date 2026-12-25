@@ -14,6 +14,18 @@ export const Locate = Command.define("Locate", {
   execute: Effect.callback<
     ReturnType<typeof Message.SucceededLocate> | ReturnType<typeof Message.FailedLocate>
   >((resume) => {
+    // Test build only (`vite build --mode bombadil`, see tests/bombadil): Bombadil can allow
+    // location but not set a position, so the position comes from `?lat=…&lng=…`. Vite replaces
+    // `import.meta.env.MODE` with a fixed string, so the normal build drops this block entirely.
+    if (import.meta.env.MODE === "bombadil") {
+      const query = new URLSearchParams(location.search);
+      const lat = Number(query.get("lat"));
+      const lng = Number(query.get("lng"));
+      if (query.has("lat") && query.has("lng") && Number.isFinite(lat) && Number.isFinite(lng)) {
+        resume(Effect.succeed(Message.SucceededLocate({ position: { lat, lng } })));
+        return;
+      }
+    }
     if (!navigator.geolocation) {
       resume(Effect.succeed(Message.FailedLocate({ reason: "unavailable" })));
       return;
