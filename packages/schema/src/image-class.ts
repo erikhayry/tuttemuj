@@ -51,8 +51,10 @@ export type ImageSkipped = typeof ImageSkipped.Type;
 export const ImageClassification = Schema.Union([ImageClassified, ImageSkipped]);
 export type ImageClassification = typeof ImageClassification.Type;
 
-/** A yes is above this, a no below 1 minus it; in between the question is not settled. */
+/** A yes is above `YES`, a no below `NO`; from one to the other the question is not settled. */
 const YES = 0.7;
+// Written out, not `1 - YES`: in floating point that is 0.30000000000000004, which leaves 0.3 out.
+const NO = 0.3;
 
 /**
  * Shown in "Visa gamla bilder härifrån": a photograph with a building or people in it. Tested on 60
@@ -66,4 +68,4 @@ export const isShowableImage = (c: ImageClassification, review?: ImageReview): b
 
 /** Jev could not tell whether it is a photo. Hidden until a person (or Claude) has looked at it. */
 export const needsImageReview = (c: ImageClassification, review?: ImageReview): boolean =>
-  !review && !("skipped" in c) && c.photo >= 1 - YES && c.photo <= YES;
+  !review && !("skipped" in c) && c.photo >= NO && c.photo <= YES;
