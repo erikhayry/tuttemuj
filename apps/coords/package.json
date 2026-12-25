@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "start": "tsx src/server/server.ts",
-    "typecheck": "tsc -p ."
+    "typecheck": "tsc -p .",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@effect/platform-node": "4.2.2",
@@ -14,6 +15,7 @@
     "effect": "~4.2.2"
   },
   "devDependencies": {
-    "vite": "^8.3.1"
+    "vite": "^8.3.1",
+    "@playwright/test": "1.65.1"
   }
 }
