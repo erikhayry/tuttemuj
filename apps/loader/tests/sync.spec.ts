@@ -44,7 +44,10 @@ const groups: PageGroup[] = [
       { url: url("not-analysed"), kind: "variant", evidence: ["same-images"] },
     ],
   },
-  { primary: url("not-analysed"), duplicates: [{ url: url("c"), kind: "variant", evidence: [] }] },
+  {
+    primary: url("not-analysed"),
+    duplicates: [{ url: url("c"), kind: "variant", evidence: ["same-images"] }],
+  },
 ];
 const storbron = place("storbron", [url("a"), url("gone")], {
   aliases: ["stora bron"],

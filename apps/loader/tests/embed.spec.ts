@@ -44,7 +44,10 @@ const menu = page("menu", {
   places: [{ name: "Torget", kind: "district", alternateNames: [] }],
 });
 const groups: PageGroup[] = [
-  { primary: url("a"), duplicates: [{ url: url("b"), kind: "english", evidence: [] }] },
+  {
+    primary: url("a"),
+    duplicates: [{ url: url("b"), kind: "english", evidence: ["same-images"] }],
+  },
 ];
 const data: Data = { pages: [a, b, ...navigation, postcard, menu], places: [], groups };
 
