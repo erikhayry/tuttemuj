@@ -9,7 +9,9 @@
     "eval": "tsx --env-file-if-exists=../../.env src/cli/eval.ts",
     "review": "tsx --env-file-if-exists=../../.env src/cli/review.ts",
     "dev:v1": "tsx --env-file-if-exists=../../.env src/v1/server.ts",
-    "test:api": "playwright test"
+    "test:api": "playwright test",
+    "test:web-handler": "pnpm build:vercel && tsx tests/web-handler.ts",
+    "build:vercel": "esbuild src/v1/web.ts --bundle --platform=node --format=esm --target=node24 --outfile=../../api/_bundle/handler.mjs --banner:js=\"import { createRequire } from 'node:module'; const require = createRequire(import.meta.url);\""
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.12.0",
@@ -22,6 +24,7 @@
     "hono": "^4.13.20"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.65.1",
+    "esbuild": "0.28.2"
   }
 }

@@ -17,6 +17,9 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
+      # The web build must not contain the server's Supabase secret (Vercel's build runs this too).
+      - run: pnpm --filter @tuttemuj/web build
+      - run: pnpm check:web-secrets
   e2e:
     # UI feature tests and API feature and property tests (docs/testing.md) against a local
     # Supabase seeded with the fixture from data/.
@@ -36,4 +39,6 @@ jobs:
       - run: pnpm --filter @tuttemuj/web exec playwright install --with-deps chromium
       - run: pnpm test:db
       - run: pnpm --filter @tuttemuj/api test:api
+      # The Vercel Function: the deployed bundle, called with /api/... requests.
+      - run: pnpm --filter @tuttemuj/api test:web-handler
       - run: pnpm --filter @tuttemuj/web test:ui

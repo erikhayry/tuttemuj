@@ -109,7 +109,27 @@ Built with Effect's `HttpApi` (#58) in `apps/api/src/v1/`: `api.ts` defines the 
 - Flow: "Använd min plats" (the browser asks for permission), then the buttons that have results within 200 m, then the results of one button. Denied or unavailable location shows a message and "Försök igen". A position outside Nykarleby, or with no results, shows "nothing here yet".
 - All text comes from `@tuttemuj/messages`; the API's answers are checked with the shared schemas. Each result links to its page on nykarlebyvyer.nu; old images load from the site and link to their page.
 - Installable: `manifest.webmanifest`, icons and a service worker (`public/sw.js`, production only) that keeps the app shell for offline start. It never caches `/api` or the site's images.
-- Not decided yet: where it is hosted and the production `/api` address.
+- Hosted on Vercel with the API on the same origin under `/api` (see Hosting).
+
+## Hosting (#95, #248)
+
+One Vercel project serves the static app and the v1 API as a Vercel Function on the same origin, so the app calls `/api/...` with no CORS, as in development.
+
+- `vercel.json` (repo root): installs with pnpm, builds the app (`apps/web/dist`), checks it for secrets, then bundles the API into `api/_bundle/handler.mjs` (`pnpm --filter @tuttemuj/api build:vercel`, esbuild). Region `arn1` (Stockholm), close to Finland.
+- `api/index.js` is the function. A rewrite sends every `/api/*` request to it; it removes the `/api` prefix (`apps/api/src/v1/web.ts`) like Vite's proxy and runs the same Effect Layer as the Node server (`apps/api/src/v1/app.ts`). Any other path that is not a file gets `index.html`.
+- The bundle is needed because the workspace packages export `.ts` files, which Vercel's Node runtime does not run.
+- `SUPABASE_URL` and `SUPABASE_SECRET_KEY` are read only by the function. `pnpm check:web-secrets` fails the build (on Vercel and in CI) if their names, their values or any `sb_secret_` key appear in `apps/web/dist`.
+- Tests: `pnpm --filter @tuttemuj/api test:web-handler` builds the bundle and calls the function entry with `/api/...` requests against the local seeded database (CI, e2e job). No Vercel login needed.
+
+First deploy (the owner, once):
+
+1. vercel.com → Add New → Project → import the GitHub repo `erikhayry/tuttemuj`.
+2. Root Directory: the repo root (leave empty). Framework Preset: Other. Leave build, output and install commands as they are: `vercel.json` sets them.
+3. Environment Variables, for Production and Preview: `SUPABASE_URL`, `SUPABASE_SECRET_KEY` (mark it Sensitive), and `ENABLE_EXPERIMENTAL_COREPACK=1` so Vercel installs with the pnpm version in `package.json` (`packageManager`), not its default. Never add a `VITE_` copy of the Supabase values.
+4. Deploy. Then check `https://<project>.vercel.app/api/health` answers 204 and the app shows buttons at Torget on a phone.
+5. Later: pick a domain and add it under Project → Settings → Domains.
+
+Not decided yet: the domain name. No rate limit (v1 makes no costly calls per request).
 
 ## Multi-language
 
