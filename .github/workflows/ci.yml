@@ -35,3 +35,4 @@ jobs:
       - run: pnpm --filter @tuttemuj/web exec playwright install --with-deps chromium
       - run: pnpm test:db
       - run: pnpm --filter @tuttemuj/web test:ui
+      - run: pnpm --filter @tuttemuj/api test:api features
