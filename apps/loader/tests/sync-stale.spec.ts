@@ -35,7 +35,8 @@ const data = (full: boolean): Data => ({
       images: [{ image: 1, places: ["p1", "p2"] }],
     }),
   ),
-  places: [place("p1", names.map(url)), place("p2", full ? names.map(url) : [])],
+  // A place needs a page: after, p2's only page is one that was never analysed.
+  places: [place("p1", names.map(url)), place("p2", full ? names.map(url) : [url("gone")])],
   groups: [],
 });
 
