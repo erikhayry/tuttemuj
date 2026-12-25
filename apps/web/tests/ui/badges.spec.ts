@@ -28,7 +28,7 @@ test("visiting a place earns a badge with a toast, kept on this device", async (
 
   await openAndLocate(page);
   const firstStep = text("badges.first-step.title");
-  await expect(page.locator(".toast")).toContainText(firstStep);
+  await expect(page.locator(".toast", { hasText: firstStep })).toBeVisible();
   await expect(star(page)).not.toHaveText(/★ 0$/);
 
   const progress = await saved(page);

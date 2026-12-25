@@ -3,6 +3,7 @@
 // checks: ids, rules, names and source URLs. No page text, no scores.
 import { Schema } from "effect";
 import { Badge } from "./badge.ts";
+import { Gem } from "./gem.ts";
 import { SourceUrl } from "./source.ts";
 
 /**
@@ -25,3 +26,18 @@ export type WebPlace = typeof WebPlace.Type;
 /** placeId → place. */
 export const WebPlaces = Schema.Record(Schema.String, WebPlace);
 export type WebPlaces = typeof WebPlaces.Type;
+
+/** A gem as the web app gets it: where it is, what it links to and our own short why-line. */
+export const WebGem = Schema.Struct({
+  id: Gem.fields.id,
+  kind: Gem.fields.kind,
+  placeId: Gem.fields.placeId,
+  point: Gem.fields.point,
+  sourceUrl: Gem.fields.sourceUrl,
+  imageUrl: Gem.fields.imageUrl,
+  why: Gem.fields.why,
+  rarity: Gem.fields.rarity,
+});
+export type WebGem = typeof WebGem.Type;
+
+export const WebGems = Schema.Array(WebGem);

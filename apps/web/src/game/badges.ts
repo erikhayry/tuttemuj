@@ -1,4 +1,4 @@
-import type { BadgeId, Progress, WebBadge } from "@tuttemuj/schema";
+import type { BadgeId, GemKind, Progress, WebBadge } from "@tuttemuj/schema";
 import { Match } from "effect";
 import { streak } from "./dates.ts";
 
@@ -9,7 +9,12 @@ const countIn = (wanted: ReadonlyArray<string>, have: ReadonlySet<string>) =>
   wanted.reduce((n, id) => (have.has(id) ? n + 1 : n), 0);
 
 /** Does `progress` meet the badge's rule today? */
-export const isEarned = (badge: WebBadge, progress: Progress, today: string): boolean =>
+export const isEarned = (
+  badge: WebBadge,
+  progress: Progress,
+  today: string,
+  gemKinds: ReadonlyMap<string, GemKind>,
+): boolean =>
   // `Match.discriminatorsExhaustive("type")` is a `switch` on `rule.type` that fails to compile
   // when a new rule type is added and not handled here.
   Match.value(badge.rule).pipe(
@@ -28,9 +33,12 @@ export const isEarned = (badge: WebBadge, progress: Progress, today: string): bo
       onThisDay: ({ days }) => progress.onThisDayDays.length >= days,
       sources: ({ count }) => progress.sourcesOpened.length >= count,
       streak: ({ days }) => streak(progress.activeDays, today) >= days,
-      // Gem kinds need the gem catalogue; no badge in badges.json uses `kinds` yet.
-      gems: ({ count, kinds }) =>
-        kinds === undefined && Object.keys(progress.gemsFound).length >= count,
+      // With `kinds`, every kind must be among the gems found ("a story, a photo and a fact").
+      gems: ({ count, kinds }) => {
+        const found = Object.keys(progress.gemsFound);
+        const foundKinds = new Set(found.map((id) => gemKinds.get(id)));
+        return found.length >= count && (kinds ?? []).every((k) => foundKinds.has(k));
+      },
       // The app has no camera points yet (follow-up), so this badge cannot be earned in v1.
       cameraSpot: () => false,
       viewpoint: ({ viewpointId }) => progress.viewpoints.includes(viewpointId),
@@ -44,5 +52,8 @@ export const newBadges = (
   badges: ReadonlyArray<WebBadge>,
   progress: Progress,
   today: string,
+  gemKinds: ReadonlyMap<string, GemKind>,
 ): ReadonlyArray<BadgeId> =>
-  badges.filter((b) => !(b.id in progress.badges) && isEarned(b, progress, today)).map((b) => b.id);
+  badges
+    .filter((b) => !(b.id in progress.badges) && isEarned(b, progress, today, gemKinds))
+    .map((b) => b.id);

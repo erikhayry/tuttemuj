@@ -1,7 +1,8 @@
 import { message as t } from "@tuttemuj/messages";
-import type { ButtonResult, Lang } from "@tuttemuj/schema";
+import type { ButtonResult, Lang, WebGem } from "@tuttemuj/schema";
 import { Match } from "effect";
 import { AppMessage } from "../message.ts";
+import { gemRibbon } from "./gem.ts";
 import type { H } from "./shared.ts";
 
 /**
@@ -69,34 +70,39 @@ const resultLines = (lang: Lang, r: ButtonResult): { heading: string; body: stri
     }),
   );
 
-export const resultView = (h: H, lang: Lang, r: ButtonResult) => {
+/** One result card. `gem`: the gem it holds when the visitor stands within 60 m. */
+export const resultView = (h: H, lang: Lang, r: ButtonResult, gem?: WebGem) => {
   const { heading, body } = resultLines(lang, r);
   const place = r.button === "nearby" ? "" : r.placeName;
   // No `key`: results can repeat (one page, several images), and the list is replaced whole.
-  return h.li.class("card").children(
-    // Old images are loaded from nykarlebyvyer.nu and link to their page; they are never rehosted.
-    r.button === "old-images-from-here" &&
-      h.a
-        .attrs({ href: r.sourceUrl, target: "_blank", rel: "noopener" })
-        .on("click", AppMessage.ClickedSource({ url: r.sourceUrl }))
-        .children(
-          h.img
-            .attrs({
-              src: r.imageUrl,
-              alt: t(lang, "image.alt", { place: r.placeName }),
-              loading: "lazy",
-            })
-            .class("result-image"),
-        ),
-    h.p.class("result-title").children(heading),
-    body && h.p.class("result-body").children(body),
-    place &&
-      h.p
-        .class("result-meta")
-        .children(`${place} · ${t(lang, "distance.metres", { distance: r.distanceM })}`),
-    "sourceUrl" in r &&
-      sourceLink(h, lang, r.sourceUrl, "pageTitle" in r ? r.pageTitle : undefined),
-    // A place card has no single source page: it links to the place's main page (#176).
-    r.button === "nearby" && sourceLink(h, lang, r.mainPage),
-  );
+  return h.li
+    .class("card")
+    .attrs({ "data-gem": gem ? "" : undefined })
+    .children(
+      gem && gemRibbon(h, lang, gem, body),
+      // Old images are loaded from nykarlebyvyer.nu and link to their page; they are never rehosted.
+      r.button === "old-images-from-here" &&
+        h.a
+          .attrs({ href: r.sourceUrl, target: "_blank", rel: "noopener" })
+          .on("click", AppMessage.ClickedSource({ url: r.sourceUrl }))
+          .children(
+            h.img
+              .attrs({
+                src: r.imageUrl,
+                alt: t(lang, "image.alt", { place: r.placeName }),
+                loading: "lazy",
+              })
+              .class("result-image"),
+          ),
+      h.p.class("result-title").children(heading),
+      body && h.p.class("result-body").children(body),
+      place &&
+        h.p
+          .class("result-meta")
+          .children(`${place} · ${t(lang, "distance.metres", { distance: r.distanceM })}`),
+      "sourceUrl" in r &&
+        sourceLink(h, lang, r.sourceUrl, "pageTitle" in r ? r.pageTitle : undefined),
+      // A place card has no single source page: it links to the place's main page (#176).
+      r.button === "nearby" && sourceLink(h, lang, r.mainPage),
+    );
 };

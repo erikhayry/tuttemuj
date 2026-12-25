@@ -57,7 +57,7 @@ export const collectionView = AppDef.fragment((h, model: AppModel) => {
                   ?.children(placesPanel(h, lang, progress, game.places)),
                 tabs
                   .panel({ element: h.div.class("tab-panel"), value: "gems" })
-                  ?.children(gemsPanel(h, lang, progress)),
+                  ?.children(gemsPanel(h, lang, progress, game.gems)),
                 tabs
                   .panel({ element: h.div.class("tab-panel"), value: "badges" })
                   ?.children(badgesPanel(h, lang, progress, game.badges)),

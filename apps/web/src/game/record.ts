@@ -114,3 +114,13 @@ export const recordBadges = (p: Progress, ids: ReadonlyArray<BadgeId>, today: Is
   ids.length === 0
     ? p
     : { ...p, badges: { ...p.badges, ...Object.fromEntries(ids.map((id) => [id, today])) } };
+
+/** Gems found now, with the day. A gem found before keeps its first day. */
+export const recordGems = (p: Progress, gemIds: ReadonlyArray<string>, today: IsoDate) => {
+  const fresh = gemIds.filter((id) => !(id in p.gemsFound));
+  if (fresh.length === 0) return p;
+  return {
+    ...p,
+    gemsFound: { ...p.gemsFound, ...Object.fromEntries(fresh.map((id) => [id, today])) },
+  };
+};
