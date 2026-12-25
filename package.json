@@ -14,7 +14,8 @@
     "data:rebuild": "pnpm --filter @tuttemuj/crawler gazetteer:build && pnpm --filter @tuttemuj/crawler places:geocode && pnpm --filter @tuttemuj/crawler entities:build && pnpm --filter @tuttemuj/crawler places:top && pnpm --filter @tuttemuj/crawler people:build && pnpm --filter @tuttemuj/crawler page-groups:build && pnpm --filter @tuttemuj/crawler themes:build && pnpm --filter @tuttemuj/crawler badges:build && pnpm --filter @tuttemuj/crawler gems:build",
     "data:publish": "pnpm data:rebuild && pnpm --filter @tuttemuj/loader sync && pnpm --filter @tuttemuj/loader embed",
     "coords": "pnpm --filter @tuttemuj/coords start",
-    "test:db": "pnpm --filter @tuttemuj/loader test:db"
+    "test:db": "pnpm --filter @tuttemuj/loader test:db",
+    "check:web-secrets": "tsx scripts/check-web-secrets.ts"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.7",
