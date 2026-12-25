@@ -5,15 +5,16 @@ import type { PageRow, Rows } from "./rows.ts";
 // so the feature and property tests check real answers and stay small. Only derived facts are
 // copied (places, pages, events, our own summaries); no page text is ever stored.
 
-/** The spots the tests stand at, from `data/sources/manual-places.json`. Andrasjön has no coordinates yet (#40). */
+/** The spots the tests stand at, the v1 acceptance criteria names. */
 export const FIXTURE_SPOTS = [
   { name: "torget", lat: 63.522438, lng: 22.528594 },
   { name: "storbron", lat: 63.522451, lng: 22.524766 },
   { name: "brostugan", lat: 63.522469, lng: 22.5233788 },
+  { name: "andrasjon", lat: 63.5202693, lng: 22.4689706 },
 ] as const;
 
 /**
- * Places within this many metres of a spot are in the fixture. 100 m gives about 50 places and 900
+ * Places within this many metres of a spot are in the fixture. 100 m gives about 50 places and 2,800
  * pages: popular places are mentioned on many pages, so a wider radius pulls in far more pages.
  */
 export const FIXTURE_RADIUS_M = 100;
