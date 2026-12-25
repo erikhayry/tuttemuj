@@ -7,7 +7,7 @@ Decided on 2026-11-24. **No unit tests.** We test features from the outside, the
 | Kind                    | UI                                                                                                                                     | API                                                                                                              |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | **Feature tests (e2e)** | [Playwright](https://playwright.dev): one test per user-visible feature                                                                | Playwright Test (`request` fixture): one test per endpoint feature                                               |
-| **Property tests**      | [Bombadil](https://github.com/antithesishq/bombadil): random exploration of the running app, checking properties written in TypeScript | Generated requests (Effect Schema's arbitrary generators with fast-check), checking properties of every response |
+| **Property tests**      | [Bombadil](https://github.com/antithesishq/bombadil): random exploration of the running app, checking properties written in TypeScript | Generated requests (Effect's own `Arbitrary`, built from the Effect Schemas), checking properties of every response |
 
 Playwright Test is the runner for UI feature tests and for all API tests, so there is one runner and one report. Bombadil runs on its own against the app's URL.
 
@@ -86,4 +86,4 @@ The repo has about 20 Vitest unit test files today. They stay until the code the
 
 ## CI
 
-`.github/workflows/ci.yml` runs lint, typecheck, unit tests and the UI feature tests on every PR. The API feature and property tests will be added to it (#64). Bombadil runs on every PR with a short time limit (`--time-limit=1m`) and for longer on a nightly schedule.
+`.github/workflows/ci.yml` runs lint, typecheck and unit tests (`check` job) on every PR and on `main`. The `e2e` job starts a local Supabase, seeds it (`pnpm test:db`), then runs the API feature and property tests (`pnpm --filter @tuttemuj/api test:api`) and the UI feature tests. Bombadil runs on every PR with a short time limit (`--time-limit=1m`) and for longer on a nightly schedule.
