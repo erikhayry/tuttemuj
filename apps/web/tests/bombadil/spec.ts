@@ -46,10 +46,15 @@ const results = extract((state) => ({
   })),
 }));
 
-/** The name a person would hear for each button and link: its text, or its image's alt text. */
+/** The name a person would hear for each button and link: its text, its image's alt text, or the
+ * `<label>` around it (the settings switch has no text of its own). */
 const controlNames = extract((state) =>
   [...state.document.querySelectorAll("main.app button, main.app a")].map(
-    (el) => el.textContent?.trim() || el.querySelector("img")?.getAttribute("alt")?.trim() || "",
+    (el) =>
+      el.textContent?.trim() ||
+      el.querySelector("img")?.getAttribute("alt")?.trim() ||
+      el.closest("label")?.textContent?.trim() ||
+      "",
   ),
 );
 
