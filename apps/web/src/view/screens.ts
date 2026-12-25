@@ -7,6 +7,7 @@ import { type AppModel, Location } from "../model.ts";
 import { collectionView } from "./collection/collection.ts";
 import { gemHint, loadedGems } from "./gem.ts";
 import { resultView } from "./result.ts";
+import { settingsView } from "./settings.ts";
 import { appButton, buttonKey, loading, locateButton, notice } from "./shared.ts";
 
 // A fragment is a piece of one component's view, typed against its definition, so it can read the
@@ -32,7 +33,7 @@ const resultsView = AppDef.fragment((h, model: AppModel) => {
                     h,
                     lang,
                     r,
-                    model.location._tag === "Located"
+                    model.location._tag === "Located" && model.settings.showGame
                       ? gemOf(loadedGems(h.queries.game), r, model.location.position)
                       : undefined,
                   ),
@@ -72,6 +73,7 @@ const buttonsView = AppDef.fragment((h, model: AppModel) => {
 export const body = AppDef.fragment((h, model: AppModel) => {
   const { lang } = model;
   if (model.screen === "collection") return collectionView(h, model);
+  if (model.screen === "settings") return settingsView(h, model);
   if (model.selected) return resultsView(h, model);
   return Location.match(model.location, {
     Idle: () =>

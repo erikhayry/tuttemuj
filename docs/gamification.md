@@ -164,6 +164,8 @@ Small additions to the screens of #60; no new flow.
 4. **Min samling:** one new screen with the three parts above.
 5. **Settings:** "Visa märken och pärlor" on/off (default on), "Rensa min samling", export/import.
 
+**Built (#111, PRs #254, #255, #256, #258):** progress in local storage (`Progress`, `tuttemuj.progress.v1`), badge checks and toasts, Min samling (tabs Platser, Pärlor, Märken), gems in results and settings, in `apps/web/src/game/` and `apps/web/src/view/`. The app fetches `public/game/{badges,gems,places}.json`, built by `apps/web/scripts/game-data.ts` before `dev`/`build`. Defaults used: hint 200 m, visit 50 m, gem 60 m, toast 3 s, no quiz or points, the six themes; all gems ship until the owner has reviewed them (`SHIP_UNREVIEWED_GEMS`).
+
 ## Data model (Effect Schema sketches)
 
 Goes in `packages/schema/src/gamification.ts` with `GAMIFICATION_DATA_VERSION = 1`. Reuses `SourceUrl`, `ButtonId` and place ids from `data/entities/places.json`.

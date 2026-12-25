@@ -49,6 +49,8 @@
     --color-gold: #b45309;
     --color-locked: #a8a29e;
     --color-gem: #6d28d9;
+    --color-danger: #b91c1c;
+    --color-switch-off: #d6d3d1;
     --color-gem-soft: #f5f3ff;
     --color-toast-bg: #1c1917;
     --color-toast-text: #fafaf9;
@@ -71,6 +73,8 @@
     --shadow-toast: 0 4px 12px rgb(0 0 0 / 0.2);
     --toast-duration: 200ms;
     --measure: 28rem;
+    --switch-width: 2.75rem;
+    --switch-height: 1.5rem;
   }
 }
 
@@ -138,6 +142,79 @@
     border-radius: var(--radius-m);
     color: var(--color-gem);
     font-weight: 500;
+  }
+
+  /* Settings */
+  .app-footer {
+    margin-top: auto;
+    padding-top: var(--space-4);
+  }
+  .button.secondary {
+    background: var(--color-surface);
+    color: var(--color-accent);
+    border: 1px solid var(--color-accent);
+  }
+  .button.danger {
+    background: var(--color-danger);
+  }
+  .file-button {
+    display: block;
+    cursor: pointer;
+  }
+  .setting {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    font-weight: 500;
+  }
+  .switch {
+    position: relative;
+    flex: none;
+    width: var(--switch-width);
+    height: var(--switch-height);
+    padding: 0;
+    background: var(--color-switch-off);
+    border: 0;
+    border-radius: var(--switch-height);
+    transition: background var(--toast-duration);
+
+    /* The kit sets `data-checked` on the parts while the switch is on. */
+    &[data-checked] {
+      background: var(--color-accent);
+    }
+  }
+  .switch-thumb {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: calc(var(--switch-height) - 4px);
+    height: calc(var(--switch-height) - 4px);
+    background: var(--color-surface);
+    border-radius: 50%;
+    transition: translate var(--toast-duration);
+
+    &[data-checked] {
+      translate: calc(var(--switch-width) - var(--switch-height)) 0;
+    }
+  }
+  /* The kit shows the dialog's portal in the top layer; the popup places itself. */
+  .dialog {
+    position: fixed;
+    inset: auto var(--space-4) var(--space-8);
+    max-width: var(--measure);
+    margin-inline: auto;
+    padding: var(--space-4);
+    background: var(--color-surface);
+    border-radius: var(--radius-m);
+    box-shadow: var(--shadow-toast);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+  .dialog-actions {
+    display: flex;
+    gap: var(--space-2);
   }
 
   /* Min samling */
@@ -313,6 +390,15 @@
 }
 
 @layer utilities {
+  /* Hidden from sight, still there for the browser and screen readers (the file input). */
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
   .muted {
     color: var(--color-text-muted);
   }

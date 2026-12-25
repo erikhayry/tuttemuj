@@ -1,9 +1,11 @@
 import { message as t } from "@tuttemuj/messages";
 import { ToasterRelay, ToastProvider } from "effect/ui/kit";
 import { AppDef } from "../definition.ts";
+import { AppMessage } from "../message.ts";
 import type { AppModel } from "../model.ts";
 import { badgeStar } from "./header.ts";
 import { body } from "./screens.ts";
+import { appButton } from "./shared.ts";
 
 // The root view: `(h, model) -> HTML`. It never changes state; its handlers only send messages.
 // The document title is set by the component's `head` (App.ts), not here.
@@ -19,9 +21,17 @@ const page = AppDef.fragment((h, model: AppModel) =>
             h.h1.class("app-title").children(t(model.lang, "app.title")),
             h.p.class("app-tagline", "muted").children(t(model.lang, "app.tagline")),
           ),
-          badgeStar(h, model),
+          model.settings.showGame && badgeStar(h, model),
         ),
       body(h, model),
+      model.screen === "main" &&
+        h.footer
+          .class("app-footer")
+          .children(
+            appButton(h, t(model.lang, "settings.title"), AppMessage.ClickedSettings()).class(
+              "link-button",
+            ),
+          ),
     ),
 );
 
