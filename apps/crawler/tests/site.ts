@@ -4,6 +4,8 @@ import type { AddressInfo } from "node:net";
 /** One page of the fake site: the answer the server gives for its path right now. */
 export type Page =
   | { kind: "page"; links?: string[]; text: string; modified: string }
+  /** A page served as these exact bytes, to test charsets and markup. No header charset unless given. */
+  | { kind: "raw"; body: Uint8Array; contentType?: string }
   | { kind: "missing" }
   | { kind: "broken" };
 
@@ -19,7 +21,11 @@ export async function startSite(pages: Map<string, Page>) {
   const server = createServer((req, res) => {
     const path = req.url ?? "/";
     const page = pages.get(path);
-    const reply = (status: number, headers: Record<string, string> = {}, body = "") => {
+    const reply = (
+      status: number,
+      headers: Record<string, string> = {},
+      body: string | Uint8Array = "",
+    ) => {
       // The redirect target is part of the same crawler request, so it is not recorded.
       if (path !== "/notfound.html") {
         requests.push({ path, status, userAgent: req.headers["user-agent"] ?? "" });
@@ -30,6 +36,9 @@ export async function startSite(pages: Map<string, Page>) {
     if (path === "/notfound.html") return reply(200, { "content-type": "text/html" });
     if (!page || page.kind === "missing") return reply(302, { location: "/notfound.html" });
     if (page.kind === "broken") return reply(500);
+    if (page.kind === "raw") {
+      return reply(200, { "content-type": page.contentType ?? "text/html" }, page.body);
+    }
     if (req.headers["if-modified-since"] === page.modified) return reply(304);
     const links = (page.links ?? []).map((href) => `<a href="${href}">x</a>`).join(" ");
     reply(
