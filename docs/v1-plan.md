@@ -71,7 +71,7 @@ Today `EXTRACTION_VERSION` is one number and the skill file isn't tied to it. Fr
 ## Stack
 
 - **Effect** for the server and shared logic. **Effect Schema** replaces Zod everywhere, including `packages/schema`, the crawler and the loader. CLAUDE.md is updated to match.
-- **Effect UI** (`effect/ui`, shipped in `effect` 4.2) for `apps/web` (#244). It has the same Elm flow as Foldkit, which the app used first, plus queries, Layers and the headless `effect/ui/kit`. It is marked experimental. `apps/coords` still uses Foldkit. Native apps (#5) are decided later.
+- **Effect UI** (`effect/ui`, shipped in `effect` 4.2) for `apps/web` (#244) and `apps/coords` (#247). It has the same Elm flow as Foldkit, which the app used first, plus queries, Layers and the headless `effect/ui/kit`. It is marked experimental. Foldkit is no longer used. Native apps (#5) are decided later.
 - **Supabase Postgres** with PostGIS stays the database. The loader keeps syncing from git `data/`.
 - **No AI and no Voyage at request time** in v1. The nightly embed can keep running so v2 has embeddings ready.
 

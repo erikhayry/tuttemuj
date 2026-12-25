@@ -1,53 +1,53 @@
-import { CoordsIgnoreResponse, CoordsNextResponse, CoordsSaveResponse } from "@tuttemuj/schema";
+import { CoordsSaveRequest } from "@tuttemuj/schema";
 import { Effect, Schema } from "effect";
-import { HttpClient, HttpClientRequest } from "effect/http";
-import { Command, Http } from "foldkit";
-import { Message } from "./message.ts";
+import { Command } from "effect/ui";
+import { Api } from "./api/services/Api.ts";
+import { AppMessage } from "./message.ts";
 
-/** POST JSON to the local server and check the answer with the schema the server built it from. */
-const postJson = <A, I>(path: string, body: unknown, schema: Schema.Codec<A, I>) =>
-  Effect.gen(function* () {
-    const client = yield* HttpClient.HttpClient;
-    const response = yield* client.execute(
-      HttpClientRequest.post(`/api${path}`).pipe(HttpClientRequest.bodyJsonUnsafe(body)),
-    );
-    if (response.status !== 200) return yield* Effect.fail(new Error(`HTTP ${response.status}`));
-    return yield* Schema.decodeUnknownEffect(schema)(yield* response.json);
-  });
+// COMMANDS
+// A Command is a side effect described as data: `update` returns it, the runtime runs it and sends
+// back the message it ends with. These need the `Api` service, so they are `Command.Service`s:
+// `toLayer` captures `Api` when the Layer is built, so the component requires only `Save` and
+// `Ignore` (and a test can swap them for fakes).
 
-export const LoadNext = Command.define("LoadNext", {
-  args: { skipped: Schema.Array(Schema.String) },
-  messages: [Message.SucceededLoadNext, Message.FailedLoadNext],
-  execute: (body) =>
-    postJson("/next", body, CoordsNextResponse).pipe(
-      Effect.map((response) => Message.SucceededLoadNext({ response })),
-      Effect.catch(() => Effect.succeed(Message.FailedLoadNext())),
-      Effect.provide(Http.layer),
-    ),
-});
+/** Write the coordinates to data/sources/manual-places.json. */
+export class Save extends Command.Service<Save>()("coords/Save", {
+  args: CoordsSaveRequest.fields,
+  success: AppMessage,
+}) {
+  static readonly layer = this.toLayer(
+    Effect.gen(function* () {
+      const api = yield* Api;
+      return (body) =>
+        api.save(body).pipe(
+          // `Effect.match` turns both outcomes into a message, so the Command never fails.
+          Effect.match({
+            onSuccess: (response) =>
+              response.result === "saved"
+                ? AppMessage.SucceededSave({ name: response.name, location: response.location })
+                : AppMessage.RejectedSave({ reason: response.reason }),
+            onFailure: () => AppMessage.FailedSave(),
+          }),
+        );
+    }),
+  );
+}
 
-export const Save = Command.define("Save", {
-  args: { name: Schema.String, input: Schema.String },
-  messages: [Message.SucceededSave, Message.RejectedSave, Message.FailedSave],
-  execute: (body) =>
-    postJson("/save", body, CoordsSaveResponse).pipe(
-      Effect.map((response) =>
-        response.result === "saved"
-          ? Message.SucceededSave({ name: response.name, location: response.location })
-          : Message.RejectedSave({ reason: response.reason }),
-      ),
-      Effect.catch(() => Effect.succeed(Message.FailedSave())),
-      Effect.provide(Http.layer),
-    ),
-});
-
-export const Ignore = Command.define("Ignore", {
+/** Add the place to data/sources/ignored-places.json ("Not in Nykarleby"). */
+export class Ignore extends Command.Service<Ignore>()("coords/Ignore", {
   args: { name: Schema.String },
-  messages: [Message.SucceededIgnore, Message.FailedSave],
-  execute: (body) =>
-    postJson("/ignore", body, CoordsIgnoreResponse).pipe(
-      Effect.map(({ name }) => Message.SucceededIgnore({ name })),
-      Effect.catch(() => Effect.succeed(Message.FailedSave())),
-      Effect.provide(Http.layer),
-    ),
-});
+  success: AppMessage,
+}) {
+  static readonly layer = this.toLayer(
+    Effect.gen(function* () {
+      const api = yield* Api;
+      return ({ name }) =>
+        api.ignore(name).pipe(
+          Effect.match({
+            onSuccess: ({ name }) => AppMessage.SucceededIgnore({ name }),
+            onFailure: () => AppMessage.FailedSave(),
+          }),
+        );
+    }),
+  );
+}
