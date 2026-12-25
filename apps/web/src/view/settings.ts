@@ -67,29 +67,28 @@ export const settingsView = AppDef.fragment((h, model: AppModel) => {
       view: (dialog) =>
         h.div(
           dialog.trigger(h.button.class("button", "danger")).children(t(lang, "settings.clear")),
-          dialog
-            .portal(h.div)
-            ?.children(
-              dialog
-                .popup(h.div.class("dialog"))
-                .children(
-                  dialog
-                    .title(h.h2.class("section-title"))
-                    .children(t(lang, "settings.clear.title")),
-                  dialog.description(h.p).children(t(lang, "settings.clear.body")),
-                  h.div
-                    .class("dialog-actions")
-                    .children(
-                      dialog
-                        .initialFocus(dialog.close(h.button.class("button", "secondary")))
-                        .children(t(lang, "settings.cancel")),
-                      h.button
-                        .class("button", "danger")
-                        .on("click", AppMessage.ClickedConfirmClear())
-                        .children(t(lang, "settings.clear.confirm")),
-                    ),
-                ),
-            ),
+          dialog.portal(h.div)?.children(
+            // The backdrop is an optional part: a page-wide layer behind the popup. A press on
+            // it asks nothing of an AlertDialog, so it only dims the page.
+            dialog.backdrop(h.div.class("dialog-backdrop")),
+            dialog
+              .popup(h.div.class("dialog"))
+              .children(
+                dialog.title(h.h2.class("section-title")).children(t(lang, "settings.clear.title")),
+                dialog.description(h.p).children(t(lang, "settings.clear.body")),
+                h.div
+                  .class("dialog-actions")
+                  .children(
+                    dialog
+                      .initialFocus(dialog.close(h.button.class("button", "secondary")))
+                      .children(t(lang, "settings.cancel")),
+                    h.button
+                      .class("button", "danger")
+                      .on("click", AppMessage.ClickedConfirmClear())
+                      .children(t(lang, "settings.clear.confirm")),
+                  ),
+              ),
+          ),
         ),
     }),
   );
