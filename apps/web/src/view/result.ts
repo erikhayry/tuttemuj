@@ -1,15 +1,14 @@
 import { message as t } from "@tuttemuj/messages";
 import type { ButtonResult, Lang } from "@tuttemuj/schema";
 import { Match } from "effect";
-import type { Html } from "foldkit/html";
 import type { H } from "./shared.ts";
 
 /** Every answer links to the page it comes from. */
-const sourceLink = (lang: Lang, h: H, url: string, title?: string): Html =>
-  h.a(
-    [h.Href(url), h.Target("_blank"), h.Rel("noopener"), h.Class("source-link")],
-    [title ? t(lang, "source.from", { title }) : t(lang, "source.read-more")],
-  );
+const sourceLink = (h: H, lang: Lang, url: string, title?: string) =>
+  h.a
+    .attrs({ href: url, target: "_blank", rel: "noopener" })
+    .class("source-link")
+    .children(title ? t(lang, "source.from", { title }) : t(lang, "source.read-more"));
 
 const yearText = (lang: Lang, year: number | undefined, circa = false): string =>
   year === undefined ? "" : t(lang, circa ? "year.circa" : "year.single", { year });
@@ -65,41 +64,29 @@ const resultLines = (lang: Lang, r: ButtonResult): { heading: string; body: stri
     }),
   );
 
-export const resultView = (lang: Lang, h: H, r: ButtonResult): Html => {
+export const resultView = (h: H, lang: Lang, r: ButtonResult) => {
   const { heading, body } = resultLines(lang, r);
   const place = r.button === "nearby" ? "" : r.placeName;
-  return h.li(
-    [h.Class("card")],
-    [
-      // Old images are loaded from nykarlebyvyer.nu and link to their page; they are never rehosted.
-      ...(r.button === "old-images-from-here"
-        ? [
-            h.a(
-              [h.Href(r.sourceUrl), h.Target("_blank"), h.Rel("noopener")],
-              [
-                h.img([
-                  h.Src(r.imageUrl),
-                  h.Alt(t(lang, "image.alt", { place: r.placeName })),
-                  h.Loading("lazy"),
-                  h.Class("result-image"),
-                ]),
-              ],
-            ),
-          ]
-        : []),
-      h.p([h.Class("result-title")], [heading]),
-      ...(body ? [h.p([h.Class("result-body")], [body])] : []),
-      ...(place
-        ? [
-            h.p(
-              [h.Class("result-meta")],
-              [`${place} · ${t(lang, "distance.metres", { distance: r.distanceM })}`],
-            ),
-          ]
-        : []),
-      ...("sourceUrl" in r
-        ? [sourceLink(lang, h, r.sourceUrl, "pageTitle" in r ? r.pageTitle : undefined)]
-        : []),
-    ],
+  // No `key`: results can repeat (one page, several images), and the list is replaced whole.
+  return h.li.class("card").children(
+    // Old images are loaded from nykarlebyvyer.nu and link to their page; they are never rehosted.
+    r.button === "old-images-from-here" &&
+      h.a.attrs({ href: r.sourceUrl, target: "_blank", rel: "noopener" }).children(
+        h.img
+          .attrs({
+            src: r.imageUrl,
+            alt: t(lang, "image.alt", { place: r.placeName }),
+            loading: "lazy",
+          })
+          .class("result-image"),
+      ),
+    h.p.class("result-title").children(heading),
+    body && h.p.class("result-body").children(body),
+    place &&
+      h.p
+        .class("result-meta")
+        .children(`${place} · ${t(lang, "distance.metres", { distance: r.distanceM })}`),
+    "sourceUrl" in r &&
+      sourceLink(h, lang, r.sourceUrl, "pageTitle" in r ? r.pageTitle : undefined),
   );
 };

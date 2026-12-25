@@ -16,6 +16,8 @@ const Config = Schema.Struct({
       Effect.succeed(`${SOURCE_ORIGIN}/sidor/nyheter/nyinfort.htm`),
     ),
   ),
+  /** Max fetched pages re-checked per run (If-Modified-Since), from what is left of CRAWL_LIMIT. 0 turns it off. */
+  REFRESH_LIMIT: envInt(1000, Schema.isGreaterThanOrEqualTo(0)),
   CRAWL_MAX_ATTEMPTS: envInt(3, Schema.isGreaterThan(0)),
   USER_AGENT: envString(
     "TuttemujBot/0.1 (+https://github.com/erikhayry/tuttemuj; polite nightly crawl)",

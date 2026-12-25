@@ -26,7 +26,22 @@ Pages are crawled in priority order, with place-related sections first (houses, 
 
 The site is crawled out, so each run first re-fetches the entry page (`ENTRY_URL`, default `/sidor/nyheter/nyinfort.htm`), where new content is posted. Links on it that are not yet in the frontier are added and crawled in the same run. The old news archive (`/sidor/nyheter/old<YYMM>.html`) is no longer crawled, even where its URLs are already in the frontier. If the entry page cannot be fetched, the run carries on with the pending pages.
 
-Settings come from environment variables: `CRAWL_LIMIT`, `CRAWL_DELAY_MS` (minimum 1000), `CRAWL_TIMEOUT_MS`, `CRAWL_MAX_ATTEMPTS`, `ENTRY_URL` and `USER_AGENT`.
+Settings come from environment variables: `CRAWL_LIMIT`, `CRAWL_DELAY_MS` (minimum 1000), `CRAWL_TIMEOUT_MS`, `CRAWL_MAX_ATTEMPTS`, `REFRESH_LIMIT`, `ENTRY_URL` and `USER_AGENT`.
+
+### Refresh: picking up changed pages
+
+After the pending pages, what is left of `CRAWL_LIMIT` (at most `REFRESH_LIMIT`, default 1000; `0` turns it off) re-checks pages that are already `fetched`, oldest check first (`lastCheckedAt`, or `lastAttemptAt` for rows from before it). Same delay, one request at a time. With about 8,700 pages, one full round takes about 9 nights.
+
+Each check sends `If-Modified-Since` with the page's stored `lastModified`. The site answers **304 Not Modified** when nothing changed (checked by hand on 2026-12-25), so an unchanged page costs one small request and nothing is downloaded.
+
+| Answer           | What happens                                                                                                                                                                                                                   |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 304              | Only `lastCheckedAt` is set. The hash stays, so `extract:next` does not pick the page again.                                                                                                                                   |
+| 200              | Cache, `contentHash`, images and `lastModified` are updated and new links join the frontier. If the hash changed, `extract:next` analyses the page again. A 200 with the same text counts as unchanged.                        |
+| Missing          | First miss: the page stays `fetched` with `missingSince`, and is checked again next night. A second miss at least 12 hours later marks it `gone`. Its `data/pages` file is kept; what the app shows for it is not decided yet. |
+| Error or timeout | Nothing changes except `lastAttemptAt` and `error`. The page stays `fetched` and is first in line next run.                                                                                                                    |
+
+The run line in `data/runs.jsonl` gets `checked` and `changed`. Refresh misses and errors count in `gone` and `failed` too.
 
 ## Nightly runs (macOS)
 

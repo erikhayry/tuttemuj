@@ -71,7 +71,7 @@ Today `EXTRACTION_VERSION` is one number and the skill file isn't tied to it. Fr
 ## Stack
 
 - **Effect** for the server and shared logic. **Effect Schema** replaces Zod everywhere, including `packages/schema`, the crawler and the loader. CLAUDE.md is updated to match.
-- **Foldkit** for the UI later. It is built on Effect and uses Effect Schema. It is pre-1.0 (v0.171) and web only (SPA, static or server rendering), which is fine for a mobile web app. Native apps (#5) are decided later.
+- **Effect UI** (`effect/ui`, shipped in `effect` 4.2) for `apps/web` (#244). It has the same Elm flow as Foldkit, which the app used first, plus queries, Layers and the headless `effect/ui/kit`. It is marked experimental. `apps/coords` still uses Foldkit. Native apps (#5) are decided later.
 - **Supabase Postgres** with PostGIS stays the database. The loader keeps syncing from git `data/`.
 - **No AI and no Voyage at request time** in v1. The nightly embed can keep running so v2 has embeddings ready.
 
@@ -104,7 +104,7 @@ Built with Effect's `HttpApi` (#58) in `apps/api/src/v1/`: `api.ts` defines the 
 
 ## The app (#60)
 
-`apps/web` is a Foldkit single-page app: `model.ts`, `message.ts`, `update.ts`, `command.ts` (side effects) and `view/`, gathered by a thin `main.ts` styled with native CSS: variables and `@layer` in `src/styles.css`, no Tailwind. Run `pnpm --filter @tuttemuj/api dev:v1` and `pnpm --filter @tuttemuj/web dev`; Vite forwards `/api` to the Effect server, so there is no CORS to set up. `pnpm --filter @tuttemuj/web build` makes the static site in `apps/web/dist`.
+`apps/web` is an Effect UI single-page app: `definition.ts` (Schemas and queries), `model.ts`, `message.ts`, `update.ts`, `command.ts` (side effects), `api/` (the API client and its queries) and `view/`, joined in `App.ts` and mounted by the entry `main.ts`. Kit components (`Button`) are unstyled; it is styled with native CSS: variables and `@layer` in `src/styles.css`, no Tailwind. Run `pnpm --filter @tuttemuj/api dev:v1` and `pnpm --filter @tuttemuj/web dev`; Vite forwards `/api` to the Effect server, so there is no CORS to set up. `pnpm --filter @tuttemuj/web build` makes the static site in `apps/web/dist`.
 
 - Flow: "Använd min plats" (the browser asks for permission), then the buttons that have results within 200 m, then the results of one button. Denied or unavailable location shows a message and "Försök igen". A position outside Nykarleby, or with no results, shows "nothing here yet".
 - All text comes from `@tuttemuj/messages`; the API's answers are checked with the shared schemas. Each result links to its page on nykarlebyvyer.nu; old images load from the site and link to their page.

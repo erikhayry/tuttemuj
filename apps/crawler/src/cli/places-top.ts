@@ -1,6 +1,6 @@
 /**
  * Rank place entities by how many derived facts the analysed pages hold about them and write the
- * top of the list to data/derived/top-places.json (candidates for the game and the 3D world).
+ * top of the list to data/derived/top-places.json (candidates for the game).
  *
  * Usage: pnpm --filter @tuttemuj/crawler places:top [limit=50]
  */
@@ -24,7 +24,7 @@ const places = Schema.decodeUnknownSync(Schema.Array(PlaceEntity))(
   await readJson(join(config.DATA_DIR, "entities", "places.json")),
 );
 
-// Validate on the way out too: other issues (game, 3D) read this file.
+// Validate on the way out too: other issues (the game) read this file.
 const out = Schema.decodeUnknownSync(TopPlaces)({
   places: rankTopPlaces(places, countPlaceFacts(pages, places), limit),
 });

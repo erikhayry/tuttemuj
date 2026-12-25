@@ -1,22 +1,17 @@
 import { message as t } from "@tuttemuj/messages";
-import type { Document } from "foldkit/html";
-import type { Model } from "../model.ts";
+import { AppDef } from "../definition.ts";
 import { body } from "./screens.ts";
-import type { H } from "./shared.ts";
 
-export const view = (model: Model, h: H): Document => ({
-  title: t(model.lang, "app.title"),
-  body: h.main(
-    [h.Class("app")],
-    [
+// The root view: `(h, model) -> HTML`. It never changes state; its handlers only send messages.
+// The document title is set by the component's `head` (App.ts), not here.
+export const view = AppDef.view((h, model) =>
+  h.main
+    .class("app")
+    .children(
       h.header(
-        [],
-        [
-          h.h1([h.Class("app-title")], [t(model.lang, "app.title")]),
-          h.p([h.Class("app-tagline muted")], [t(model.lang, "app.tagline")]),
-        ],
+        h.h1.class("app-title").children(t(model.lang, "app.title")),
+        h.p.class("app-tagline", "muted").children(t(model.lang, "app.tagline")),
       ),
-      body(model, h),
-    ],
-  ),
-});
+      body(h, model),
+    ),
+);
