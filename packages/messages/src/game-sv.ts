@@ -3,6 +3,18 @@ export const gameSv = {
   "game.badges.star": "★ {count}",
   "game.badges.count": "Min samling, {count} märken",
   "game.toast.badge": "Nytt märke: {names}",
+  "game.toast.gem": "Du hittade en pärla!",
+
+  // Gems (pärlor) in the results.
+  "gems.nearby": "Det finns en pärla i närheten.",
+  "gems.ribbon": "Pärla",
+  "gems.kind.story": "Berättelse",
+  "gems.kind.photo": "Bild",
+  "gems.kind.fact": "Fakta",
+  "gems.rarity.vanlig": "Vanlig",
+  "gems.rarity.sällsynt": "Sällsynt",
+  "gems.rarity.legendarisk": "Legendarisk",
+  "gems.found": "Hittad {date}",
 
   // Min samling: Platser, Pärlor, Märken.
   "collection.title": "Min samling",

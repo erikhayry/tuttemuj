@@ -7,7 +7,7 @@ test.use({ geolocation: ESPLANADEN, permissions: ["geolocation"] });
 
 test("Min samling shows the visited places and every badge, earned or not", async ({ page }) => {
   await openAndLocate(page);
-  await expect(page.locator(".toast")).toContainText(text("badges.first-step.title"));
+  await expect(page.locator(".toast", { hasText: text("badges.first-step.title") })).toBeVisible();
 
   // The star in the header opens the collection.
   await page.locator(".badge-star").click();

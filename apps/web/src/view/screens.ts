@@ -1,9 +1,11 @@
 import { message as t } from "@tuttemuj/messages";
 import { AsyncResult } from "effect/reactivity";
 import { AppDef } from "../definition.ts";
+import { gemOf } from "../game/gems.ts";
 import { AppMessage } from "../message.ts";
 import { type AppModel, Location } from "../model.ts";
 import { collectionView } from "./collection/collection.ts";
+import { gemHint, loadedGems } from "./gem.ts";
 import { resultView } from "./result.ts";
 import { appButton, buttonKey, loading, locateButton, notice } from "./shared.ts";
 
@@ -22,7 +24,20 @@ const resultsView = AppDef.fragment((h, model: AppModel) => {
       onSuccess: ({ value }) =>
         value.results.length === 0
           ? notice(h, lang, "results.empty")
-          : h.ul.class("stack").children(value.results.map((r) => resultView(h, lang, r))),
+          : h.ul
+              .class("stack")
+              .children(
+                value.results.map((r) =>
+                  resultView(
+                    h,
+                    lang,
+                    r,
+                    model.location._tag === "Located"
+                      ? gemOf(loadedGems(h.queries.game), r, model.location.position)
+                      : undefined,
+                  ),
+                ),
+              ),
     }),
   );
 });
@@ -68,6 +83,6 @@ export const body = AppDef.fragment((h, model: AppModel) => {
       notice(h, lang, reason === "denied" ? "location.denied.help" : "location.unavailable", [
         h.div.class("notice-action").children(locateButton(h, lang, "location.retry")),
       ]),
-    Located: () => buttonsView(h, model),
+    Located: () => h.div.class("stack").children(gemHint(h, model), buttonsView(h, model)),
   });
 });

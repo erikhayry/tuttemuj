@@ -8,7 +8,7 @@ import { GetButtons } from "./api/queries/GetButtons.ts";
 import { GetGame } from "./api/queries/GetGame.ts";
 import { GetVisited } from "./api/queries/GetVisited.ts";
 import { Api } from "./api/services/Api.ts";
-import { ShowBadgeToast } from "./command.ts";
+import { ShowGameToast } from "./command.ts";
 import { AppDef } from "./definition.ts";
 import { init } from "./model.ts";
 import { update } from "./update.ts";
@@ -42,7 +42,7 @@ export const App = AppDef.make({
         Layer.provide(Api.layer),
       ),
       GetGame.layer,
-      ShowBadgeToast.layer.pipe(Layer.provideMerge(Toaster.layer)),
+      ShowGameToast.layer.pipe(Layer.provideMerge(Toaster.layer)),
     ),
   ),
 );

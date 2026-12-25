@@ -78,20 +78,31 @@ export const SaveProgress = Command.make(
 const TOAST_MS = 3000;
 
 // A `Command.Service` needs a service, here the kit's `Toaster`, which passes the toast to the
-// `ToastProvider` drawn in the view (view/toasts.ts). With no `success` it reports nothing back.
-export class ShowBadgeToast extends Command.Service<ShowBadgeToast>()("game/ShowBadgeToast", {
-  args: { ids: Schema.Array(BadgeId), lang: Lang },
+// `ToastProvider` drawn in the view (view/view.ts). With no `success` it reports nothing back.
+export class ShowGameToast extends Command.Service<ShowGameToast>()("game/ShowGameToast", {
+  args: { badges: Schema.Array(BadgeId), gems: Schema.Array(Schema.String), lang: Lang },
 }) {
   static readonly layer = this.toLayer(
     Effect.gen(function* () {
       const toaster = yield* Toaster;
-      return ({ ids, lang }) =>
-        toaster.add({
-          id: `badge-${ids.join("-")}`,
-          title: t(lang, "game.toast.badge", {
-            names: ids.map((id) => t(lang, `badges.${id}.title`)).join(", "),
-          }),
-          timeout: TOAST_MS,
+      return ({ badges, gems, lang }) =>
+        Effect.gen(function* () {
+          if (gems.length > 0) {
+            yield* toaster.add({
+              id: `gem-${gems.join("-")}`,
+              title: t(lang, "game.toast.gem"),
+              timeout: TOAST_MS,
+            });
+          }
+          if (badges.length > 0) {
+            yield* toaster.add({
+              id: `badge-${badges.join("-")}`,
+              title: t(lang, "game.toast.badge", {
+                names: badges.map((id) => t(lang, `badges.${id}.title`)).join(", "),
+              }),
+              timeout: TOAST_MS,
+            });
+          }
         });
     }),
   );

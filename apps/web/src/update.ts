@@ -1,7 +1,14 @@
 import { Locate } from "./command.ts";
 import { AppDef } from "./definition.ts";
 import { advance } from "./game/advance.ts";
-import { recordButton, recordResults, recordSource, recordVisits } from "./game/record.ts";
+import { gemOf } from "./game/gems.ts";
+import {
+  recordButton,
+  recordGems,
+  recordResults,
+  recordSource,
+  recordVisits,
+} from "./game/record.ts";
 import { Location } from "./model.ts";
 
 // UPDATE
@@ -60,10 +67,16 @@ export const update = {
     return $.evolve({ progress }).run(...commands);
   }),
 
+  // Answers shown: record them, and any gem they hold within 60 m is found.
   LoadedResults: AppDef.update("LoadedResults", ($, { response }) => {
-    const { progress, commands } = advance($.model, $.queries.game, (p) =>
-      recordResults(p, response, $.model.today),
-    );
+    const { location, today } = $.model;
+    const { progress, commands } = advance($.model, $.queries.game, (p, game) => {
+      const found =
+        game && location._tag === "Located"
+          ? response.results.flatMap((r) => gemOf(game.gems, r, location.position)?.id ?? [])
+          : [];
+      return recordGems(recordResults(p, response, today), found, today);
+    });
     return $.evolve({ progress }).run(...commands);
   }),
 

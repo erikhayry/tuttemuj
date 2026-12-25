@@ -48,6 +48,8 @@
     --color-on-accent: #ffffff;
     --color-gold: #b45309;
     --color-locked: #a8a29e;
+    --color-gem: #6d28d9;
+    --color-gem-soft: #f5f3ff;
     --color-toast-bg: #1c1917;
     --color-toast-text: #fafaf9;
 
@@ -107,6 +109,35 @@
     border-radius: var(--radius-s);
     color: var(--color-gold);
     font-weight: 600;
+  }
+
+  /* Gems: a ribbon on the card that holds one, and the hint on the button screen. */
+  .card[data-gem] {
+    border-color: var(--color-gem);
+  }
+  .gem {
+    margin: calc(var(--space-4) * -1) calc(var(--space-4) * -1) var(--space-3);
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-gem-soft);
+    border-radius: var(--radius-m) var(--radius-m) 0 0;
+  }
+  .gem-ribbon {
+    color: var(--color-gem);
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .gem-why {
+    font-size: var(--font-size-s);
+  }
+  .gem-hint {
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-gem-soft);
+    border: 1px solid var(--color-gem);
+    border-radius: var(--radius-m);
+    color: var(--color-gem);
+    font-weight: 500;
   }
 
   /* Min samling */

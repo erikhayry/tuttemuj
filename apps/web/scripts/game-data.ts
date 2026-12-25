@@ -4,7 +4,7 @@
 //
 //   node --import tsx scripts/game-data.ts
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { Badge, PlaceEntity, WebBadges, WebPlaces } from "@tuttemuj/schema";
+import { Badge, Gem, PlaceEntity, WebBadges, WebGems, WebPlaces } from "@tuttemuj/schema";
 import { Schema } from "effect";
 
 const root = new URL("../../../", import.meta.url);
@@ -24,6 +24,26 @@ const badges = Schema.decodeUnknownSync(Schema.Array(Badge))(read("game/badges.j
   ({ id, rule, sourceUrls }) => ({ id, rule, ...(sourceUrls ? { sourceUrls } : {}) }),
 );
 
+/**
+ * The plan ships only gems the owner reviewed (`reviewed: true`), but none are reviewed yet
+ * (2026-12-25). v1 is not live, so every gem ships for now; set this to `false` once the top 50 are
+ * reviewed (owner decision in #111).
+ */
+const SHIP_UNREVIEWED_GEMS = true;
+
+const gems = Schema.decodeUnknownSync(Schema.Array(Gem))(read("game/gems.json"))
+  .filter((g) => SHIP_UNREVIEWED_GEMS || g.reviewed)
+  .map(({ id, kind, placeId, point, sourceUrl, imageUrl, why, rarity }) => ({
+    id,
+    kind,
+    placeId,
+    point,
+    sourceUrl,
+    ...(imageUrl ? { imageUrl } : {}),
+    why,
+    rarity,
+  }));
+
 // Only located places can be visited. Each links to its main page (else its first page).
 const places = Object.fromEntries(
   Schema.decodeUnknownSync(Schema.Array(PlaceEntity))(read("entities/places.json"))
@@ -34,6 +54,7 @@ const places = Object.fromEntries(
 mkdirSync(out, { recursive: true });
 write("badges.json", WebBadges, badges);
 write("places.json", WebPlaces, places);
+write("gems.json", WebGems, gems);
 console.log(
-  `game data: ${badges.length} badges, ${Object.keys(places).length} places → public/game/`,
+  `game data: ${badges.length} badges, ${gems.length} gems, ${Object.keys(places).length} places → public/game/`,
 );
