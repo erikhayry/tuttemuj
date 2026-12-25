@@ -1,3 +1,5 @@
+import { badgesSv } from "./badges-sv.ts";
+
 /**
  * Swedish messages: the one language v1 ships, and the source of truth for the keys.
  *
@@ -9,6 +11,7 @@
  * refuses to build until all three have it.
  */
 export const sv = {
+  ...badgesSv,
   "app.title": "Tuttemuj",
   "app.tagline": "Vad hände här? Nykarlebys historia där du går.",
 

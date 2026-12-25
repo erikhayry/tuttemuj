@@ -94,5 +94,7 @@ export const resultView = (h: H, lang: Lang, r: ButtonResult) => {
         .children(`${place} · ${t(lang, "distance.metres", { distance: r.distanceM })}`),
     "sourceUrl" in r &&
       sourceLink(h, lang, r.sourceUrl, "pageTitle" in r ? r.pageTitle : undefined),
+    // A place card has no single source page: it links to the place's main page (#176).
+    r.button === "nearby" && sourceLink(h, lang, r.mainPage),
   );
 };

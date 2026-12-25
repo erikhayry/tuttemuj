@@ -43,6 +43,8 @@ export const PlaceRow = Schema.Struct({
   gazetteer_names: Schema.Array(Schema.String),
   /** EWKT for a PostGIS geography column, or null. */
   location: Schema.NullOr(Schema.String),
+  /** The page most about the place (PlaceEntity.mainPage), or null. What a place card links to. */
+  main_page: Schema.NullOr(Schema.String),
 });
 export type PlaceRow = typeof PlaceRow.Type;
 
@@ -229,6 +231,7 @@ export function buildRows(
       aliases: p.aliases,
       gazetteer_names: p.gazetteerNames,
       location: p.location ? toWkt(p.location) : null,
+      main_page: p.mainPage ?? null,
     }),
   );
 
