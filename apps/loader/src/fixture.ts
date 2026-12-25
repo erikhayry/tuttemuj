@@ -14,7 +14,7 @@ export const FIXTURE_SPOTS = [
 ] as const;
 
 /**
- * Places within this many metres of a spot are in the fixture. 100 m gives about 50 places and 900
+ * Places within this many metres of a spot are in the fixture. 100 m gives about 50 places and 2,800
  * pages: popular places are mentioned on many pages, so a wider radius pulls in far more pages.
  */
 export const FIXTURE_RADIUS_M = 100;

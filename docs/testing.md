@@ -71,7 +71,7 @@ The crawler, extraction and loader are tested the same way: run the command on a
 
 Tests never touch production. `pnpm test:db` starts the local Supabase (`supabase start`, needs Docker), resets it to the migrations, and loads the fixture from `data/`. It refuses any database that is not on localhost, and writes the local URL and key to `.env.test` for the API tests.
 
-The fixture (`apps/loader/src/fixture.ts`) is the places within 100 m of Torget, Storbron, Brostugan and Andra sjön, with the pages, events, uses, relations and image facts that belong to them: about 50 places and 900 pages.
+The fixture (`apps/loader/src/fixture.ts`) is the places within 100 m of Torget, Storbron, Brostugan and Andra sjön, with the pages, events, uses, relations and image facts that belong to them: about 50 places and 2,800 pages.
 
 Then run the tests:
 
