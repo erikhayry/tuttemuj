@@ -37,5 +37,5 @@ jobs:
       - run: pnpm test:db
       - run: pnpm --filter @tuttemuj/api test:api
       - run: pnpm --filter @tuttemuj/web test:ui
-      # Last: the loader tests sync their own small data folders, which replaces the fixture.
+      # Last: the loader tests empty the database and sync their own small data folders.
       - run: pnpm --filter @tuttemuj/loader test:loader
