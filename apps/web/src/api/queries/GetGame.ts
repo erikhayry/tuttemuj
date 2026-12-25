@@ -1,11 +1,11 @@
-import { WebBadges } from "@tuttemuj/schema";
+import { WebBadges, WebPlaces } from "@tuttemuj/schema";
 import { Effect, Schema } from "effect";
 import { HttpClient, HttpClientResponse } from "effect/http";
 import { Query } from "effect/ui";
 import { ApiFailed } from "../services/Api.ts";
 
-/** The game files (badges) as the app gets them from `public/game/` (scripts/game-data.ts). */
-export const GameFiles = Schema.Struct({ badges: WebBadges });
+/** The game files as the app gets them from `public/game/` (scripts/game-data.ts). */
+export const GameFiles = Schema.Struct({ badges: WebBadges, places: WebPlaces });
 export type GameFiles = typeof GameFiles.Type;
 
 // Static files, not the API: they change only when the data is rebuilt, and fetching them (instead
@@ -27,9 +27,10 @@ export class GetGame extends Query.Service<GetGame>()("game/GetGame", {
             Effect.flatMap(HttpClientResponse.schemaBodyJson(schema)),
           );
       return () =>
-        Effect.all({ badges: file("badges.json", WebBadges) }).pipe(
-          Effect.mapError((error) => new ApiFailed({ reason: error.message })),
-        );
+        Effect.all({
+          badges: file("badges.json", WebBadges),
+          places: file("places.json", WebPlaces),
+        }).pipe(Effect.mapError((error) => new ApiFailed({ reason: error.message })));
     }),
   );
 }

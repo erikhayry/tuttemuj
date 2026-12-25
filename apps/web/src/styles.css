@@ -47,6 +47,7 @@
     --color-accent-pressed: #431407;
     --color-on-accent: #ffffff;
     --color-gold: #b45309;
+    --color-locked: #a8a29e;
     --color-toast-bg: #1c1917;
     --color-toast-text: #fafaf9;
 
@@ -100,8 +101,68 @@
 
   .badge-star {
     flex: none;
+    padding: var(--space-1) var(--space-2);
+    background: none;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-s);
     color: var(--color-gold);
     font-weight: 600;
+  }
+
+  /* Min samling */
+  .tab-list {
+    display: flex;
+    gap: var(--space-1);
+    margin-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .tab {
+    flex: 1;
+    padding: var(--space-2);
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    color: var(--color-text-muted);
+    font-weight: 500;
+
+    &[data-active] {
+      border-bottom-color: var(--color-accent);
+      color: var(--color-accent);
+    }
+  }
+  .place-name::first-letter {
+    text-transform: uppercase;
+  }
+  .badge-list {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .badge-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-m);
+    color: var(--color-locked);
+
+    &[data-earned] {
+      color: var(--color-text);
+      border-color: var(--color-gold);
+    }
+  }
+  .badge-icon {
+    font-size: var(--font-size-l);
+    .badge-item[data-earned] & {
+      color: var(--color-gold);
+    }
+  }
+  .badge-title {
+    font-weight: 600;
+  }
+  .badge-hint {
+    font-size: var(--font-size-s);
   }
 
   /* The kit's toast viewport is a popover in the top layer. The browser gives a popover its own

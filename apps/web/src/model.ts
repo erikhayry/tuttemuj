@@ -21,11 +21,19 @@ export const Location = UiSchema.TaggedEnum({
 });
 export type Location = typeof Location.Type;
 
+/** The screens: the main flow (position, buttons, results) or Min samling. */
+export const Screen = Schema.Literals(["main", "collection"]);
+/** The three parts of Min samling, shown as tabs. */
+export const CollectionTab = Schema.Literals(["places", "gems", "badges"]);
+export type CollectionTab = typeof CollectionTab.Type;
+
 export const AppModel = Schema.Struct({
   lang: Schema.Literals(["sv", "fi", "en"]),
   location: Location,
   /** The button the visitor opened, if any. */
   selected: Schema.NullOr(ButtonId),
+  screen: Screen,
+  collectionTab: CollectionTab,
   /** What the visitor collected. Saved to local storage after every change. */
   progress: Progress,
   /** The day on the visitor's clock, for the dates in `progress` and the streak. */
@@ -45,6 +53,8 @@ export const init = ($: { readonly props: AppProps }): AppModel => ({
   lang: "sv",
   location: Location.Idle(),
   selected: null,
+  screen: "main",
+  collectionTab: "badges",
   progress: $.props.initialProgress,
   today: $.props.today,
 });

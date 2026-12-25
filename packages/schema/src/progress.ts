@@ -2,7 +2,6 @@
 // Kept in the browser's local storage only and never sent anywhere: it holds place ids, page
 // URLs, gem ids and dates, never a position.
 import { Effect, Schema } from "effect";
-import { Badge } from "./badge.ts";
 import { ButtonId } from "./buttons.ts";
 import { SourceUrl } from "./source.ts";
 
@@ -67,16 +66,3 @@ export const emptyProgress = (): Progress => ({
   badges: {},
   activeDays: [],
 });
-
-/**
- * One badge as the web app gets it (`apps/web/public/game/badges.json`): only what the app needs to
- * check the rule. The texts are message ids (`badges.<id>.title`), the place lists are resolved.
- */
-export const WebBadge = Schema.Struct({
-  id: Badge.fields.id,
-  rule: Badge.fields.rule,
-  sourceUrls: Badge.fields.sourceUrls,
-});
-export type WebBadge = typeof WebBadge.Type;
-
-export const WebBadges = Schema.Array(WebBadge);

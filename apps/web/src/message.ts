@@ -2,7 +2,7 @@ import { ButtonId, ButtonResultsResponse, IsoDate, SourceUrl } from "@tuttemuj/s
 import { Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Spot } from "./api/services/Api.ts";
-import { LocateError } from "./model.ts";
+import { CollectionTab, LocateError } from "./model.ts";
 
 // MESSAGE
 // Everything that can happen, as facts in the past tense. The view and the Commands send these;
@@ -15,6 +15,9 @@ export const AppMessage = UiSchema.TaggedEnum({
   FailedLocate: { reason: LocateError },
   ClickedButton: { id: ButtonId },
   ClickedBack: {},
+  ClickedCollection: {},
+  ClickedCloseCollection: {},
+  SelectedCollectionTab: { tab: CollectionTab },
   // From the queries' `onChange` (definition.ts): new answers that the progress records.
   LoadedGame: {},
   LoadedVisited: { placeIds: Schema.Array(Schema.String) },
