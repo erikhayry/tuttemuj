@@ -85,11 +85,11 @@ Theme tags come from `themes:build` (#199): keyword rules on our own titles, top
 
 ### Gems
 
-| Id             | Name (sv)         | Rule                                                   | Have it?                          |
-| -------------- | ----------------- | ------------------------------------------------------ | --------------------------------- |
-| `gem-1`/`-10`  | Pärlfiskaren      | find 1 / 10 gems                                       | after Follow-up 1                 |
-| `gem-kinds`    | Allt i ett        | find a story, a photo and a fact gem                   | after Follow-up 1                 |
-| `photographer` | Fotografens plats | stand within 20 m of a camera point and open the photo | 66 camera points; grows with #100 |
+| Id             | Name (sv)         | Rule                                                                   | Have it?                           |
+| -------------- | ----------------- | ---------------------------------------------------------------------- | ---------------------------------- |
+| `gem-1`/`-10`  | Pärlfiskaren      | find 1 / 10 gems                                                       | after Follow-up 1                  |
+| `gem-kinds`    | Allt i ett        | find a story, a photo and a fact gem                                   | after Follow-up 1                  |
+| `photographer` | Fotografens plats | stand within 20 m of a camera point (`public/game/cameras.json`, #259) | 234 camera points; grows with #100 |
 
 ### Photo hunt (#221)
 

@@ -4,12 +4,12 @@ import type { GameFiles } from "../api/queries/GetGame.ts";
 import { SaveProgress, ShowGameToast } from "../command.ts";
 import type { AppModel } from "../model.ts";
 import { newBadges } from "./badges.ts";
-import { recordBadges, recordViewpoints } from "./record.ts";
+import { recordBadges, recordCameraSpots, recordViewpoints } from "./record.ts";
 
 /**
- * One step of the progress: apply `change`, record viewpoints at the current position, then any
- * badge that is now earned. Returns the new progress and the Commands to issue: save it (only when
- * it changed) and toast new badges and gems. Pure: `update` decides, the runtime runs the Commands.
+ * One step of the progress: apply `change`, record viewpoints and camera points at the current
+ * position, then any badge that is now earned. Returns the new progress and the Commands to issue:
+ * save it (only when it changed) and toast new badges and gems. Pure: `update` decides, the runtime runs the Commands.
  */
 export const advance = (
   model: AppModel,
@@ -23,7 +23,11 @@ export const advance = (
   const changed = change(model.progress, files);
   const placed =
     model.location._tag === "Located"
-      ? recordViewpoints(changed, badges, model.location.position)
+      ? recordCameraSpots(
+          recordViewpoints(changed, badges, model.location.position),
+          files?.cameras ?? [],
+          model.location.position,
+        )
       : changed;
   const earned = newBadges(badges, placed, model.today, gemKinds);
   const progress = recordBadges(placed, earned, model.today);
