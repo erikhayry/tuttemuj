@@ -37,5 +37,14 @@ jobs:
       - run: pnpm test:db
       - run: pnpm --filter @tuttemuj/api test:api
       - run: pnpm --filter @tuttemuj/web test:ui
+      # UI property tests (tests/bombadil): 1 minute of random clicking. The nightly workflow
+      # runs longer. On failure the trace is saved; replay it with Bombadil's `--reproduce`.
+      - run: pnpm --filter @tuttemuj/web test:bombadil 1m
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bombadil-trace
+          path: apps/web/bombadil-results/
+          if-no-files-found: ignore
       # Last: the loader tests empty the database and sync their own small data folders.
       - run: pnpm --filter @tuttemuj/loader test:loader

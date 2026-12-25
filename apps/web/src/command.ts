@@ -10,6 +10,18 @@ import { AppMessage } from "./message.ts";
 export const Locate = Command.make("Locate", {}, () =>
   // `Effect.callback` wraps a callback API (here `getCurrentPosition`) as an Effect, like `new Promise`.
   Effect.callback<AppMessage>((resume) => {
+    // Test build only (`vite build --mode bombadil`, see tests/bombadil): Bombadil can allow
+    // location but not set a position, so the position comes from `?lat=…&lng=…`. Vite replaces
+    // `import.meta.env.MODE` with a fixed string, so the normal build drops this block entirely.
+    if (import.meta.env.MODE === "bombadil") {
+      const query = new URLSearchParams(location.search);
+      const lat = Number(query.get("lat"));
+      const lng = Number(query.get("lng"));
+      if (query.has("lat") && query.has("lng") && Number.isFinite(lat) && Number.isFinite(lng)) {
+        resume(Effect.succeed(AppMessage.SucceededLocate({ position: { lat, lng } })));
+        return;
+      }
+    }
     if (!navigator.geolocation) {
       resume(Effect.succeed(AppMessage.FailedLocate({ reason: "unavailable" })));
       return;

@@ -50,7 +50,12 @@ Bombadil clicks and reloads at random and checks these after every step. We expo
 - No raw message key (such as `buttons.who-lived-here.label`) is ever visible: all text resolved from the catalog.
 - The app never calls anything but our API and nykarlebyvyer.nu (no AI, no Voyage).
 
-Run headless with `--chrome-grant-permissions geolocation --exit-on-violation --output-path`. A failure writes a trace with screenshots that `--reproduce` replays. Bombadil's docs show how to grant the geolocation permission but not how to set a position, so test builds may need a fixed position from the URL (`?lat=…&lng=…`). That is checked when the UI exists (#60).
+Run it with `pnpm --filter @tuttemuj/web test:bombadil [time limit]` (default `1m`; needs `pnpm test:db`). It runs Bombadil against a test build (`vite build --mode bombadil`, in `dist-bombadil/`) on a 412×915 phone screen, with the spec in `apps/web/tests/bombadil/spec.ts`. The test build differs from the real app in two ways, and the normal build contains neither:
+
+- **Fixed position.** Bombadil can allow location but not set a position, so `Locate` reads `?lat=…&lng=…` from the address (the run starts at Torget).
+- **No site images.** Images are a 1×1 pixel, so random clicking never loads nykarlebyvyer.nu. Bombadil does not follow links off the app's origin. "Images only from nykarlebyvyer.nu" is therefore checked by the Playwright tests, and Bombadil checks that the page requests nothing but its own origin.
+
+Exit code 2 means a property failed. The trace is in `apps/web/bombadil-results/`; replay it with the `--reproduce` command Bombadil prints.
 
 ### API
 
@@ -93,4 +98,4 @@ The repo has about 20 Vitest unit test files today. They stay until the code the
 
 ## CI
 
-`.github/workflows/ci.yml` runs lint, typecheck and unit tests (`check` job) on every PR and on `main`. The `e2e` job starts a local Supabase, seeds it (`pnpm test:db`), then runs the API feature and property tests (`pnpm --filter @tuttemuj/api test:api`) and the UI feature tests. Bombadil runs on every PR with a short time limit (`--time-limit=1m`) and for longer on a nightly schedule.
+`.github/workflows/ci.yml` runs lint, typecheck and unit tests (`check` job) on every PR and on `main`. The `e2e` job starts a local Supabase, seeds it (`pnpm test:db`), then runs the API feature and property tests (`pnpm --filter @tuttemuj/api test:api`) and the UI feature tests. Bombadil runs on every PR for 1 minute (the trace is uploaded when it fails) and for 20 minutes nightly (`.github/workflows/bombadil-nightly.yml`).
