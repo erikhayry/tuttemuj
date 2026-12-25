@@ -1,6 +1,7 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { embed } from "@tuttemuj/embeddings";
 import { EMBEDDING_MODEL } from "@tuttemuj/schema";
+import { deletePairs } from "./delete-pairs.ts";
 import type { EmbedItem } from "./embed-items.ts";
 import { readAll } from "./sync.ts";
 
@@ -48,7 +49,7 @@ async function writeRows(db: SupabaseClient, rows: EmbeddingRow[]): Promise<void
 export async function embedMissing(
   supabaseUrl: string,
   supabaseKey: string,
-  voyageKey: string,
+  voyage: { key: string; url: string },
   items: EmbedItem[],
   limit: number,
 ) {
@@ -60,19 +61,17 @@ export async function embedMissing(
   }[];
   const { todo, stale } = plan(items, existing);
 
-  for (const s of stale) {
-    const { error } = await db.from("embeddings").delete().eq("kind", s.kind).eq("ref", s.ref);
-    if (error) throw new Error(`delete embeddings: ${error.message}`);
-  }
+  await deletePairs(db, "embeddings", "kind", "ref", stale);
 
   const batch = todo.slice(0, limit);
   let tokens = 0;
   for (let i = 0; i < batch.length; i += BATCH) {
     const part = batch.slice(i, i + BATCH);
     const result = await embed(
-      voyageKey,
+      voyage.key,
       part.map((p) => p.text),
       "document",
+      voyage.url,
     );
     tokens += result.tokens;
     const rows: EmbeddingRow[] = part.map((p, n) => ({

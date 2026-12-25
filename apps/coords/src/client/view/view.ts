@@ -1,50 +1,50 @@
-import { AsyncData } from "foldkit";
-import type { Document, Html } from "foldkit/html";
-import { Message } from "../message.ts";
-import type { Model } from "../model.ts";
+import { AsyncResult } from "effect/reactivity";
+import { AppDef } from "../definition.ts";
+import { AppMessage } from "../message.ts";
+import type { AppModel } from "../model.ts";
 import { placeView } from "./place.ts";
 import { savedView } from "./saved.ts";
-import type { H } from "./shared.ts";
+import { appButton } from "./shared.ts";
 
-const body = (model: Model, h: H): Html =>
-  AsyncData.matchDataSplitEmpty(model.next, {
-    onIdle: () => h.empty,
-    onLoading: () => h.p([h.Class("muted")], ["Loading…"]),
+// A fragment is a piece of one component's view, typed against its definition, so it can read
+// `h.queries`. A query result is an `AsyncResult` (Initial, Success, Failure): like React Query's
+// `{ data, isLoading, error }`, but one value in one state at a time.
+const body = AppDef.fragment((h, model: AppModel) =>
+  AsyncResult.match(h.queries.next, {
+    onInitial: () => h.p.class("muted").children("Loading…"),
     onFailure: () =>
-      h.div(
-        [h.Class("card")],
-        [
-          h.p([], ["The local server did not answer."]),
-          h.button([h.OnClick(Message.ClickedRetry()), h.Class("button")], ["Try again"]),
-        ],
-      ),
-    onData: ({ place }) =>
+      h.div
+        .class("card")
+        .children(
+          h.p("The local server did not answer."),
+          appButton(h, "Try again", AppMessage.ClickedRetry()),
+        ),
+    onSuccess: ({ value: { place } }) =>
       place
-        ? placeView(model, h, place)
-        : h.p([h.Class("card")], ["No more places. Reload to see the skipped ones again."]),
-  });
+        ? placeView(h, model, place)
+        : h.p.class("card").children("No more places. Reload to see the skipped ones again."),
+  }),
+);
 
-export const view = (model: Model, h: H): Document => ({
-  title: "Tuttemuj coords",
-  body: h.main(
-    [h.Class("app")],
-    [
-      h.header(
-        [h.Class("app-header")],
-        [
-          h.h1([h.Class("app-title")], ["Coords"]),
-          h.p(
-            [h.Class("muted")],
-            [
-              AsyncData.isSuccess(model.next)
-                ? `${model.next.data.remaining} places without coordinates`
+// The root view: `(h, model) -> HTML`. It never changes state; its handlers only send messages.
+export const view = AppDef.view((h, model) => {
+  const next = h.queries.next;
+  return h.main
+    .class("app")
+    .children(
+      h.header
+        .class("app-header")
+        .children(
+          h.h1.class("app-title").children("Coords"),
+          h.p
+            .class("muted")
+            .children(
+              AsyncResult.isSuccess(next)
+                ? `${next.value.remaining} places without coordinates`
                 : "",
-            ],
-          ),
-        ],
-      ),
-      body(model, h),
-      savedView(model, h),
-    ],
-  ),
+            ),
+        ),
+      body(h, model),
+      savedView(h, model),
+    );
 });

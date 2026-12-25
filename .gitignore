@@ -8,7 +8,7 @@ dist/
 .DS_Store
 supabase/.temp/
 
-# Foldkit examples cloned for agents to read (see issue #60)
+# Example repos cloned for agents to read
 examples/
 
 # Playwright output
@@ -17,5 +17,15 @@ examples/
 /apps/web/test-results/
 /apps/web/playwright-report/
 
+# Vercel CLI (local link and build output)
+.vercel/
+/api/_bundle/
+# Bombadil (UI property tests): test build and traces
+/apps/web/dist-bombadil/
+/apps/web/bombadil-results/
+/apps/crawler/test-results/
+/apps/crawler/playwright-report/
+/apps/loader/test-results/
+/apps/loader/playwright-report/
 # Game files for the web app, built from data/game by apps/web/scripts/game-data.ts
 /apps/web/public/game/

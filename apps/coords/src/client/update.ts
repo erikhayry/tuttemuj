@@ -1,87 +1,83 @@
-import { AsyncData, type Update } from "foldkit";
-import { modifyFields } from "foldkit/struct";
-import { Ignore, LoadNext, Save } from "./command.ts";
-import { Message } from "./message.ts";
-import { type Model, NextData } from "./model.ts";
+import type { CoordsNextResponse } from "@tuttemuj/schema";
+import { AsyncResult } from "effect/reactivity";
+import { Component } from "effect/ui";
+import { HtmlCommand } from "effect/ui/html";
+import type { ApiFailed } from "./api/services/Api.ts";
+import { Ignore, Save } from "./command.ts";
+import { AppDef } from "./definition.ts";
+import type { AppModel } from "./model.ts";
+import { CoordsInput } from "./view/form.ts";
 
-/** The name of the place on screen, if one is. */
-const currentName = (model: Model): string | undefined =>
-  AsyncData.isSuccess(model.next) ? model.next.data.place?.name : undefined;
+// UPDATE
+// One pure handler per message tag: `(model, message) -> next model + Commands`. `$.model` is the
+// Model before this step, `$.evolve` changes the given fields and keeps the rest (like Foldkit's
+// `modifyFields`), and `.run` issues a Command. `$.queries` holds the query results.
 
-/** Clear the form and fetch the next place that is not in `skipped`. */
-const advance = (model: Model, skipped: Model["skipped"]) => ({
-  model: modifyFields(model, {
-    next: () => NextData.Loading(),
-    input: () => "",
-    saving: () => false,
-    saveError: () => null,
-    skipped: () => skipped,
-  }),
-  commands: [LoadNext({ skipped })],
+/** The name of the place on screen, if one is (and it is not being replaced). */
+const currentName = (
+  next: AsyncResult.AsyncResult<CoordsNextResponse, ApiFailed>,
+): string | undefined =>
+  AsyncResult.isSuccess(next) && !next.waiting ? next.value.place?.name : undefined;
+
+/** The fields that clear the form and fetch the next place that is not in `skipped`. */
+const advance = (model: AppModel, skipped: ReadonlyArray<string>): Partial<AppModel> => ({
+  input: "",
+  saving: false,
+  saveError: null,
+  skipped,
+  round: model.round + 1,
 });
 
-export const update = (model: Model, message: Message) =>
-  Message.match<Update.Return<Model, Message>>(message, {
-    SucceededLoadNext: ({ response }) => {
-      // A proposed point goes in the field, so confirming it is one press of Enter.
-      const point = response.place?.proposal?.location;
-      return {
-        model: modifyFields(model, {
-          next: () => NextData.Success({ data: response }),
-          input: () => (point ? `${point.lat}, ${point.lng}` : ""),
-        }),
-      };
-    },
+export const update = {
+  LoadedNext: AppDef.update("LoadedNext", ($, { response }) => {
+    const point = response.place?.proposal?.location;
+    // Focus the field once this render is on screen. `Component.noop` means "send no message back".
+    return $.evolve({ input: point ? `${point.lat}, ${point.lng}` : "" }).run(
+      HtmlCommand.focus(CoordsInput, () => Component.noop),
+    );
+  }),
 
-    FailedLoadNext: () => ({
-      model: modifyFields(model, { next: () => NextData.Failure({ error: "api" }) }),
+  ChangedInput: AppDef.update("ChangedInput", ($, { text }) =>
+    $.evolve({ input: text, saveError: null }),
+  ),
+
+  SubmittedCoords: AppDef.update("SubmittedCoords", ($) => {
+    const name = currentName($.queries.next);
+    if (!name || $.model.saving || !$.model.input.trim()) return $.model;
+    return $.evolve({ saving: true, saveError: null }).run(
+      Save.make({ name, input: $.model.input }),
+    );
+  }),
+
+  SucceededSave: AppDef.update("SucceededSave", ($, { name, location }) =>
+    $.evolve({
+      ...advance($.model, $.model.skipped),
+      saved: [{ name, location }, ...$.model.saved],
     }),
+  ),
 
-    ChangedInput: ({ text }) => ({
-      model: modifyFields(model, { input: () => text, saveError: () => null }),
-    }),
+  ClickedNotInNykarleby: AppDef.update("ClickedNotInNykarleby", ($) => {
+    const name = currentName($.queries.next);
+    if (!name || $.model.saving) return $.model;
+    return $.evolve({ saving: true, saveError: null }).run(Ignore.make({ name }));
+  }),
 
-    SubmittedCoords: () => {
-      const name = currentName(model);
-      if (!name || model.saving || !model.input.trim()) return { model };
-      return {
-        model: modifyFields(model, { saving: () => true, saveError: () => null }),
-        commands: [Save({ name, input: model.input })],
-      };
-    },
+  SucceededIgnore: AppDef.update("SucceededIgnore", ($, { name }) =>
+    $.evolve({ ...advance($.model, $.model.skipped), ignored: [name, ...$.model.ignored] }),
+  ),
 
-    SucceededSave: ({ name, location }) =>
-      advance(
-        modifyFields(model, { saved: (saved) => [{ name, location }, ...saved] }),
-        model.skipped,
-      ),
+  RejectedSave: AppDef.update("RejectedSave", ($, { reason }) =>
+    $.evolve({ saving: false, saveError: reason }),
+  ),
 
-    ClickedNotInNykarleby: () => {
-      const name = currentName(model);
-      if (!name || model.saving) return { model };
-      return {
-        model: modifyFields(model, { saving: () => true, saveError: () => null }),
-        commands: [Ignore({ name })],
-      };
-    },
+  FailedSave: AppDef.update("FailedSave", ($) => $.evolve({ saving: false, saveError: "api" })),
 
-    SucceededIgnore: ({ name }) =>
-      advance(modifyFields(model, { ignored: (ignored) => [name, ...ignored] }), model.skipped),
+  ClickedSkip: AppDef.update("ClickedSkip", ($) => {
+    const name = currentName($.queries.next);
+    // While a save is on its way, skipping would show the next place and then jump past it.
+    if (!name || $.model.saving) return $.model;
+    return $.evolve(advance($.model, [...$.model.skipped, name]));
+  }),
 
-    RejectedSave: ({ reason }) => ({
-      model: modifyFields(model, { saving: () => false, saveError: () => reason }),
-    }),
-
-    FailedSave: () => ({
-      model: modifyFields(model, { saving: () => false, saveError: () => "api" }),
-    }),
-
-    ClickedSkip: () => {
-      const name = currentName(model);
-      // While a save is on its way, skipping would show the next place and then jump past it.
-      if (!name || model.saving) return { model };
-      return advance(model, [...model.skipped, name]);
-    },
-
-    ClickedRetry: () => advance(model, model.skipped),
-  });
+  ClickedRetry: AppDef.update("ClickedRetry", ($) => $.evolve(advance($.model, $.model.skipped))),
+};
