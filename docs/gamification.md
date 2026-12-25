@@ -4,8 +4,6 @@ Plan only (issue #196, epic #97). Replaces the game-mode plan of #101 / PR #107.
 
 **Not a game. A light layer on the v1 app.** The v1 app (location + 10 buttons, `docs/v1-plan.md`) stays the product. Gamification rewards what people already do in it: walk to places, open answers, and read the source page on nykarlebyvyer.nu. You collect **badges (märken)** and find **gems (pärlor)**, and see them in **your collection (Min samling)**.
 
-The play mode in the 3D world (#172, #188) is a separate, optional experiment. It is not part of this plan and nothing here depends on it.
-
 ## Rules it keeps
 
 - **No AI at request time.** Badges and gems are built offline into `data/game/*.json` and only read by the app.
@@ -228,7 +226,6 @@ Builds run in `pnpm data:rebuild`, are deterministic and fail if a gem lacks a `
 | `quiz.json` (#104/#136/#185)        | **Drop from v1.** A quiz is a game. Keep the code for a later opt-in.    |
 | Quests (#110/#153)                  | **Keep as trails** → `trail-*` badges: visit all places, no questions.   |
 | Points, game modes (#107)           | **Drop.** Badges and gems only.                                          |
-| 3D play mode (#172/#188)            | Separate experiment, not gamification.                                   |
 
 ## Build order
 
