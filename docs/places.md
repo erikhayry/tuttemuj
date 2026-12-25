@@ -4,7 +4,7 @@
 
 ## Built and demolished years
 
-A place has `buildingYears` when at least one page states a year. It gives one answer per place, for the 3D historic mode and the game ("what stood here in 1900?"). The rule is a default that the owner may change.
+A place has `buildingYears` when at least one page states a year. It gives one answer per place, for historic data and the game ("what stood here in 1900?"). The rule is a default that the owner may change.
 
 - `claims`: every stated year, with `field` (`built` or `demolished`), `year`, `circa`, `evidence` (our own words) and `sourceUrl`. Nothing is thrown away.
 - `built`: the earliest non-circa claim that is not a rebuild or extension, else the earliest circa one. A claim is a rebuild when the first clause of its evidence (up to `;`) says so ("återuppförd", "ombyggd", "tillbyggd", "renoverad"…). If every claim is a rebuild, `built` is left out.
