@@ -1,5 +1,6 @@
 import { writeFile } from "node:fs/promises";
 import { join } from "node:path";
+import { stripVTControlCharacters } from "node:util";
 import { expect, test } from "@playwright/test";
 import { Schema } from "effect";
 import {
@@ -67,7 +68,9 @@ test("sync removes many stale links and keeps the others", async () => {
   try {
     await loader("sync", before);
     // The command prints "Upserted:" and then "Removed:"; only the second is about deletes.
-    const removed = (await loader("sync", after)).split("Removed:")[1];
+    // Playwright forces colour on, so `console.log` puts colour codes around the numbers.
+    const output = stripVTControlCharacters(await loader("sync", after));
+    const removed = output.split("Removed:")[1];
     for (const table of [
       "page_places",
       "event_places",
