@@ -22,7 +22,7 @@ export const ImageKind = Schema.Literals([
 ]);
 
 /**
- * Things that can be seen in the image. A fixed list (not free text) so the 3D world and the game
+ * Things that can be seen in the image. A fixed list (not free text) so the app and the game
  * can count and look them up: "every image with the church tower and the river".
  */
 export const Landmark = Schema.Literals([

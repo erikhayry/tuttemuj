@@ -1,77 +1,71 @@
 import { message as t } from "@tuttemuj/messages";
-import { AsyncData } from "foldkit";
-import type { Html } from "foldkit/html";
-import { Message } from "../message.ts";
-import type { Model } from "../model.ts";
+import { AsyncResult } from "effect/reactivity";
+import { AppDef } from "../definition.ts";
+import { AppMessage } from "../message.ts";
+import { type AppModel, Location } from "../model.ts";
 import { resultView } from "./result.ts";
-import { buttonKey, type H, locateButton, notice } from "./shared.ts";
+import { appButton, buttonKey, loading, locateButton, notice } from "./shared.ts";
 
-const resultsView = (model: Model, h: H): Html => {
+// A fragment is a piece of one component's view, typed against its definition, so it can read the
+// query results on `h.queries`. Each query result is an `AsyncResult` (Initial, Success, Failure):
+// like `{ data, isLoading, error }` in React Query, but one value that is in one state at a time.
+
+const resultsView = AppDef.fragment((h, model: AppModel) => {
   const { lang } = model;
-  return h.section(
-    [h.Class("stack")],
-    [
-      h.button(
-        [h.OnClick(Message.ClickedBack()), h.Class("link-button")],
-        [`← ${t(lang, "nav.back")}`],
-      ),
-      h.h2([h.Class("section-title")], [model.selected ? t(lang, buttonKey(model.selected)) : ""]),
-      AsyncData.matchDataSplitEmpty(model.results, {
-        onIdle: () => h.empty,
-        onLoading: () => h.p([h.Class("muted")], [t(lang, "status.loading")]),
-        onFailure: () => notice(lang, h, "status.error"),
-        onData: (data) =>
-          data.results.length === 0
-            ? notice(lang, h, "results.empty")
-            : h.ul(
-                [h.Class("stack")],
-                data.results.map((r) => resultView(lang, h, r)),
-              ),
-      }),
-    ],
+  return h.section.class("stack").children(
+    appButton(h, `← ${t(lang, "nav.back")}`, AppMessage.ClickedBack()).class("link-button"),
+    h.h2.class("section-title").children(model.selected ? t(lang, buttonKey(model.selected)) : ""),
+    AsyncResult.match(h.queries.results, {
+      onInitial: () => loading(h, lang),
+      onFailure: () => notice(h, lang, "status.error"),
+      onSuccess: ({ value }) =>
+        value.results.length === 0
+          ? notice(h, lang, "results.empty")
+          : h.ul.class("stack").children(value.results.map((r) => resultView(h, lang, r))),
+    }),
   );
-};
+});
 
-const buttonsView = (model: Model, h: H): Html => {
+const buttonsView = AppDef.fragment((h, model: AppModel) => {
   const { lang } = model;
-  return AsyncData.matchDataSplitEmpty(model.buttons, {
-    onIdle: () => h.empty,
-    onLoading: () => h.p([h.Class("muted")], [t(lang, "status.loading")]),
-    onFailure: () => notice(lang, h, "status.error", [locateButton(lang, h, "location.retry")]),
-    onData: (data) =>
-      data.buttons.length === 0
-        ? notice(lang, h, "status.nothing-here")
-        : h.ul(
-            [h.Class("stack")],
-            data.buttons.map((b) =>
-              h.li(
-                [],
-                [
-                  h.button(
-                    [h.OnClick(Message.ClickedButton({ id: b.button })), h.Class("button")],
-                    [t(lang, buttonKey(b.button))],
+  return AsyncResult.match(h.queries.buttons, {
+    onInitial: () => loading(h, lang),
+    // Locating again gives the query new args (or the same ones after a pause), so it fetches again.
+    onFailure: () => notice(h, lang, "status.error", [locateButton(h, lang, "location.retry")]),
+    onSuccess: ({ value }) =>
+      value.buttons.length === 0
+        ? notice(h, lang, "status.nothing-here")
+        : h.ul.class("stack").children(
+            // `key` tells the renderer which row is which when the list changes, like React's `key`.
+            value.buttons.map((b) =>
+              h.li
+                .key(b.button)
+                .children(
+                  appButton(
+                    h,
+                    t(lang, buttonKey(b.button)),
+                    AppMessage.ClickedButton({ id: b.button }),
                   ),
-                ],
-              ),
+                ),
             ),
           ),
   });
-};
+});
 
 /** What to show under the heading, depending on where we are. */
-export const body = (model: Model, h: H): Html => {
+export const body = AppDef.fragment((h, model: AppModel) => {
   const { lang } = model;
-  if (model.selected) return resultsView(model, h);
-  return AsyncData.matchDataSplitEmpty(model.position, {
-    onIdle: () =>
-      notice(lang, h, "location.explain", [
-        h.div([h.Class("notice-action")], [locateButton(lang, h, "location.allow")]),
+  if (model.selected) return resultsView(h, model);
+  return Location.match(model.location, {
+    Idle: () =>
+      notice(h, lang, "location.explain", [
+        h.div.class("notice-action").children(locateButton(h, lang, "location.allow")),
       ]),
-    onLoading: () => h.p([h.Class("muted")], [t(lang, "status.loading")]),
-    onFailure: (reason) =>
-      notice(lang, h, reason === "denied" ? "location.denied.help" : "location.unavailable", [
-        h.div([h.Class("notice-action")], [locateButton(lang, h, "location.retry")]),
+    Locating: () => loading(h, lang),
+    Failed: ({ reason }) =>
+      notice(h, lang, reason === "denied" ? "location.denied.help" : "location.unavailable", [
+        h.div.class("notice-action").children(locateButton(h, lang, "location.retry")),
       ]),
-    onData: () => buttonsView(model, h),
+    Located: () => buttonsView(h, model),
   });
-};
+});

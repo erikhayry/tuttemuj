@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { ButtonResultsResponse, ButtonsResponse, PlacesNearResponse } from "@tuttemuj/schema";
 import { Schema } from "effect";
+import { FIXTURE_SPOTS } from "../../../loader/src/fixture.ts";
 import { BUTTON_IDS, queryString, SOURCE_HOST, TORGET } from "./support.ts";
 
 // Feature tests: one per thing a client of the API can do (docs/testing.md). They run against the
@@ -34,6 +35,16 @@ test("buttons at Torget list only buttons with results, in button order", async 
 
   const positions = buttons.map((b) => BUTTON_IDS.indexOf(b.button));
   expect(positions).toEqual([...positions].sort((a, b) => a - b));
+});
+
+test("each of the four spots has at least one button", async ({ request }) => {
+  for (const { name, lat, lng } of FIXTURE_SPOTS) {
+    const res = await request.get(`/buttons?${queryString({ lat, lng })}`);
+    expect(res.status(), name).toBe(200);
+
+    const { buttons } = Schema.decodeUnknownSync(ButtonsResponse)(await res.json());
+    expect(buttons.length, name).toBeGreaterThan(0);
+  }
 });
 
 test("each of the 10 buttons answers with results that link to nykarlebyvyer.nu", async ({

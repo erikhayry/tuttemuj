@@ -58,7 +58,7 @@ The draft schema is `PageEnrichmentDraft` in `packages/schema/src/enrichment.ts`
 
 ## Built and demolished years (#123)
 
-For the 3D world's historic mode ("vad stod här år 1900?"). On a place that is a building (or another structure: bridge, mill, tower), add these only when the page states the year:
+For historic data ("vad stod här år 1900?"). On a place that is a building (or another structure: bridge, mill, tower), add these only when the page states the year:
 
 - `built`: when the building was built or finished. If the page gives a start and a finish year, use the finish year. If it was rebuilt after a fire, use the first building the page dates; mention the rebuild in `evidence`.
 - `demolished`: when it was torn down, burnt down for good, or moved away from the spot. A fire after which it was rebuilt is not `demolished`.

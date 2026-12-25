@@ -17,8 +17,9 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
-  ui:
-    # UI feature tests (docs/testing.md) against a local Supabase seeded with the fixture from data/.
+  e2e:
+    # UI feature tests and API feature and property tests (docs/testing.md) against a local
+    # Supabase seeded with the fixture from data/.
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -34,4 +35,5 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter @tuttemuj/web exec playwright install --with-deps chromium
       - run: pnpm test:db
+      - run: pnpm --filter @tuttemuj/api test:api
       - run: pnpm --filter @tuttemuj/web test:ui
