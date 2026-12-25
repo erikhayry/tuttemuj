@@ -35,7 +35,7 @@ Merges two changes that were both drafted as version 3 (#108 and #123, combined 
 - Only long pages are redone for this bump: a page saved with version 2 is re-extracted only if its text is cut into parts (`LONG_PAGES_ONLY_SINCE_VERSION`). Version 1 pages follow the old rules (enriched pages are not redone).
 - For version 4 the same holds: a page saved with version 2 or 3 is re-extracted only if its text is cut into parts; this check comes before the enrichment check, so a long page is re-extracted in parts (and gets `built`/`demolished` that way) rather than enriched.
 
-**Built and demolished years.** Also adds `built` and `demolished` to places (#123): `{ year, circa?, evidence }`, only when the page states the year, `evidence` a few Swedish words of our own. For the 3D world's historic mode. `PlaceMentionDraft` rejects a `demolished` year before the `built` year.
+**Built and demolished years.** Also adds `built` and `demolished` to places (#123): `{ year, circa?, evidence }`, only when the page states the year, `evidence` a few Swedish words of our own. For historic data. `PlaceMentionDraft` rejects a `demolished` year before the `built` year.
 
 Pages extracted with version 2 or 3 that are not long are **not** redone in full for this bump: `ENRICHABLE_FROM_VERSION` (2) in `packages/schema/src/entities.ts` sends them to `/enrich-pages`, which adds the two fields (enrich 2). `needsEnrichment` picks a page with `extractionVersion` from `ENRICHABLE_FROM_VERSION` up to below `EXTRACTION_VERSION` and no current enrichment, and `extract:next` skips it. Set `ENRICHABLE_FROM_VERSION` to `EXTRACTION_VERSION` on a future bump that needs full redos.
 

@@ -53,6 +53,10 @@ export const FrontierEntry = Schema.Struct({
   /** Large images found on the page (small icons, arrows etc. are filtered out). */
   images: Schema.optionalKey(Schema.Array(ImageRef)),
   error: Schema.optionalKey(Schema.String),
+  /** Last time the page was fetched or re-checked with a conditional request (refresh crawl). */
+  lastCheckedAt: Schema.optionalKey(IsoDateTime),
+  /** First refresh that found a fetched page missing. A second miss on a later night marks it `gone`. */
+  missingSince: Schema.optionalKey(IsoDateTime),
 });
 export type FrontierEntry = typeof FrontierEntry.Type;
 
@@ -66,5 +70,9 @@ export const CrawlRun = Schema.Struct({
   failed: NonNegativeInt,
   discovered: NonNegativeInt,
   pendingAfter: NonNegativeInt,
+  /** Fetched pages re-checked by the refresh crawl. Optional, so runs from before it stay valid. */
+  checked: Schema.optionalKey(NonNegativeInt),
+  /** Of those, pages whose content hash changed. */
+  changed: Schema.optionalKey(NonNegativeInt),
 });
 export type CrawlRun = typeof CrawlRun.Type;
