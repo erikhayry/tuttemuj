@@ -4,6 +4,7 @@
 import { Schema } from "effect";
 import { Badge } from "./badge.ts";
 import { Gem } from "./gem.ts";
+import { ImageCamera, ImageSceneDraft } from "./image-scene.ts";
 import { SourceUrl } from "./source.ts";
 
 /**
@@ -41,3 +42,17 @@ export const WebGem = Schema.Struct({
 export type WebGem = typeof WebGem.Type;
 
 export const WebGems = Schema.Array(WebGem);
+
+/**
+ * Where a photographer stood (`camera` in data/derived/image-scenes.jsonl), for the `photographer`
+ * badge: the point, the way they looked, the image and its page. No subject or evidence text.
+ */
+export const WebCameraPoint = Schema.Struct({
+  point: ImageCamera.fields.location,
+  bearing: ImageCamera.fields.bearing,
+  imageUrl: ImageSceneDraft.fields.url,
+  pageUrl: ImageSceneDraft.fields.pageUrl,
+});
+export type WebCameraPoint = typeof WebCameraPoint.Type;
+
+export const WebCameraPoints = Schema.Array(WebCameraPoint);

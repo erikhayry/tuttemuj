@@ -43,6 +43,8 @@ export const Progress = Schema.Struct({
   onThisDayDays: list(IsoDate),
   /** Named viewpoints (data/sources/viewpoints.json) the visitor stood at. */
   viewpoints: list(Schema.String),
+  /** Images whose camera point (where the photographer stood) the visitor stood at, by image URL. */
+  cameraSpots: list(SourceUrl),
   /** gemId → the day it was found. */
   gemsFound: dates,
   /** badgeId → the day it was earned. */
@@ -62,6 +64,7 @@ export const emptyProgress = (): Progress => ({
   centuriesOpened: [],
   onThisDayDays: [],
   viewpoints: [],
+  cameraSpots: [],
   gemsFound: {},
   badges: {},
   activeDays: [],

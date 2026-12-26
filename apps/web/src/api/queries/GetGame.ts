@@ -1,11 +1,16 @@
-import { WebBadges, WebGems, WebPlaces } from "@tuttemuj/schema";
+import { WebBadges, WebCameraPoints, WebGems, WebPlaces } from "@tuttemuj/schema";
 import { Effect, Schema } from "effect";
 import { HttpClient, HttpClientResponse } from "effect/http";
 import { Query } from "effect/ui";
 import { ApiFailed } from "../services/Api.ts";
 
 /** The game files as the app gets them from `public/game/` (scripts/game-data.ts). */
-export const GameFiles = Schema.Struct({ badges: WebBadges, gems: WebGems, places: WebPlaces });
+export const GameFiles = Schema.Struct({
+  badges: WebBadges,
+  gems: WebGems,
+  places: WebPlaces,
+  cameras: WebCameraPoints,
+});
 export type GameFiles = typeof GameFiles.Type;
 
 // Static files, not the API: they change only when the data is rebuilt, and fetching them (instead
@@ -31,6 +36,7 @@ export class GetGame extends Query.Service<GetGame>()("game/GetGame", {
           badges: file("badges.json", WebBadges),
           gems: file("gems.json", WebGems),
           places: file("places.json", WebPlaces),
+          cameras: file("cameras.json", WebCameraPoints),
         }).pipe(Effect.mapError((error) => new ApiFailed({ reason: error.message })));
     }),
   );

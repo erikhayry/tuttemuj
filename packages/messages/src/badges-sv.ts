@@ -64,7 +64,7 @@ export const badgesSv = {
   "badges.streak-7.title": "Stammis",
   "badges.streak-7.hint": "Använd appen 7 dagar i rad.",
   "badges.photographer.title": "Fotografens plats",
-  "badges.photographer.hint": "Ställ dig där fotografen stod och öppna bilden.",
+  "badges.photographer.hint": "Ställ dig där fotografen stod när en gammal bild togs.",
   "badges.view-storbron-sydvast.title": "Fotografens plats: Storbron sydväst",
   "badges.view-storbron-sydvast.hint":
     "Ställ dig där fotografen stod och jämför de gamla bilderna.",

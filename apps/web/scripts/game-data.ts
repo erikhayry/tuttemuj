@@ -1,10 +1,19 @@
-// Builds the game files the web app loads: public/game/*.json from data/game and data/entities,
-// with only the fields the app needs (no page text, no scores). Run before `vite dev` and
+// Builds the game files the web app loads: public/game/*.json from data/game, data/entities and
+// data/derived/image-scenes.jsonl, with only the fields the app needs (no page text, no scores). Run before `vite dev` and
 // `vite build`; the output is gitignored, since data/ is the source.
 //
 //   node --import tsx scripts/game-data.ts
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { Badge, Gem, PlaceEntity, WebBadges, WebGems, WebPlaces } from "@tuttemuj/schema";
+import {
+  Badge,
+  Gem,
+  ImageScene,
+  PlaceEntity,
+  WebBadges,
+  WebCameraPoints,
+  WebGems,
+  WebPlaces,
+} from "@tuttemuj/schema";
 import { Schema } from "effect";
 
 const root = new URL("../../../", import.meta.url);
@@ -51,10 +60,35 @@ const places = Object.fromEntries(
     .map((p) => [p.id, { name: p.name, mainPage: p.mainPage ?? (p.pages[0] as string) }]),
 );
 
+// Camera points for the `photographer` badge: only the point, the bearing and the two URLs. The
+// subject and evidence (our own words, but text) stay out. One point per image.
+const cameras = [
+  ...new Map(
+    readFileSync(new URL("data/derived/image-scenes.jsonl", root), "utf8")
+      .split("\n")
+      .filter((line) => line.trim() !== "")
+      .map((line) => Schema.decodeUnknownSync(ImageScene)(JSON.parse(line)))
+      .flatMap(({ url, pageUrl, camera }) =>
+        camera
+          ? [
+              {
+                point: camera.location,
+                ...(camera.bearing !== undefined ? { bearing: camera.bearing } : {}),
+                imageUrl: url,
+                pageUrl,
+              },
+            ]
+          : [],
+      )
+      .map((c) => [c.imageUrl, c] as const),
+  ).values(),
+];
+
 mkdirSync(out, { recursive: true });
 write("badges.json", WebBadges, badges);
 write("places.json", WebPlaces, places);
 write("gems.json", WebGems, gems);
+write("cameras.json", WebCameraPoints, cameras);
 console.log(
-  `game data: ${badges.length} badges, ${gems.length} gems, ${Object.keys(places).length} places → public/game/`,
+  `game data: ${badges.length} badges, ${gems.length} gems, ${Object.keys(places).length} places, ${cameras.length} camera points → public/game/`,
 );

@@ -39,8 +39,8 @@ export const isEarned = (
         const foundKinds = new Set(found.map((id) => gemKinds.get(id)));
         return found.length >= count && (kinds ?? []).every((k) => foundKinds.has(k));
       },
-      // The app has no camera points yet (follow-up), so this badge cannot be earned in v1.
-      cameraSpot: () => false,
+      // Camera points come from public/game/cameras.json; `advance` records the ones stood at.
+      cameraSpot: ({ count }) => progress.cameraSpots.length >= count,
       viewpoint: ({ viewpointId }) => progress.viewpoints.includes(viewpointId),
       viewpoints: ({ viewpointIds }) =>
         viewpointIds.every((id) => progress.viewpoints.includes(id)),
