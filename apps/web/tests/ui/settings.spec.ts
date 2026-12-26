@@ -37,12 +37,21 @@ test("the collection can be hidden, saved to a file, cleared and brought back", 
   const exported = Schema.decodeUnknownSync(Progress)(JSON.parse(await readFile(file, "utf8")));
   expect(exported.badges).toHaveProperty("first-step");
 
+  // The confirm dialog dims the page, starts on Cancel, keeps focus inside and closes on Escape.
+  const dialog = page.getByRole("alertdialog");
+  await page.getByRole("button", { name: text("settings.clear") }).click();
+  await expect(page.locator(".dialog-backdrop")).toBeVisible();
+  await expect(dialog.getByRole("button", { name: text("settings.cancel") })).toBeFocused();
+  for (let i = 0; i < 3; i++) {
+    await page.keyboard.press("Tab");
+    await expect(dialog.locator(":focus")).toHaveCount(1);
+  }
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
+
   // Clear, after the confirm dialog.
   await page.getByRole("button", { name: text("settings.clear") }).click();
-  await page
-    .getByRole("alertdialog")
-    .getByRole("button", { name: text("settings.clear.confirm") })
-    .click();
+  await dialog.getByRole("button", { name: text("settings.clear.confirm") }).click();
   await expect(page.getByText(text("settings.note.cleared"))).toBeVisible();
   await expect(badgeStar).toHaveText(text("game.badges.star").replace("{count}", "0"));
 
