@@ -5,7 +5,7 @@ import { Schema } from "effect";
 import { SourceUrl } from "./source.ts";
 
 export const LandmarkLook = Schema.Struct({
-  /** Our own words from a row's `places[].evidence` (the part before any ";"). */
+  /** Our own words from a row's `places[].evidence`: the part before any ";", without clauses that name a source. */
   look: Schema.NonEmptyString.check(Schema.isMaxLength(300)),
   /** The described image the words come from, to check against. */
   imageUrl: SourceUrl,
