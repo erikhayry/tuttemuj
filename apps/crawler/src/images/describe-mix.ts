@@ -18,8 +18,14 @@ const placeOf = (c: DescribeCandidate): string | undefined =>
  * bladet) and one place (torget). Each window of `RUN` takes, in queue order, the first candidate
  * within `LOOKAHEAD` whose section and place are both new to the window; else one with a new
  * section; else the next in line. Candidates keep their order otherwise, so it is stable.
+ *
+ * `tierOf` (#314): the window only reaches over candidates in the same tier as the next in line, so
+ * mixing never pulls a portrait ahead of a located outdoor view. The queue must be sorted by tier.
  */
-export function mixRuns(queue: readonly DescribeCandidate[]): DescribeCandidate[] {
+export function mixRuns(
+  queue: readonly DescribeCandidate[],
+  tierOf: (c: DescribeCandidate) => number = () => 0,
+): DescribeCandidate[] {
   const rest = [...queue];
   const out: DescribeCandidate[] = [];
   let groups = new Set<string>();
@@ -29,7 +35,14 @@ export function mixRuns(queue: readonly DescribeCandidate[]): DescribeCandidate[
       groups = new Set();
       places = new Set();
     }
-    const window = rest.slice(0, LOOKAHEAD);
+    const head = tierOf(rest[0] as DescribeCandidate);
+    let end = 1;
+    while (
+      end < Math.min(LOOKAHEAD, rest.length) &&
+      tierOf(rest[end] as DescribeCandidate) === head
+    )
+      end++;
+    const window = rest.slice(0, end);
     const newPlace = (c: DescribeCandidate) => {
       const p = placeOf(c);
       return p === undefined || !places.has(p);

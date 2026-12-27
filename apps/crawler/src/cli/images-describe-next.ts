@@ -1,7 +1,7 @@
 /**
  * The next images for `/images-describe` (docs/images-describe.md). Picks showable images that are
- * not described yet, one per page: captions that name the camera spot first, then images tied to two
- * located places with a tall landmark (#217), then one located place, building views first. Each
+ * not described yet, one per page: captions that name the camera spot first, then outdoor views of
+ * located places, portraits, indoor and event photos last (#314, `tier` in describe-candidates.ts). Each
  * image is fetched politely (one at a time, CRAWL_DELAY_MS apart, the crawler's User-Agent) into a
  * temporary folder and converted to a JPEG for Claude to look at. `images:describe-save` deletes it.
  *
@@ -10,7 +10,8 @@
  * goes to stdout only; .cache/images-describe/batch.json keeps just URLs and paths.
  *
  * `--brief` (#267) leaves out the title and alt text and prints one compact JSON line per image, so
- * an agent's output stays small and holds no page text.
+ * an agent's output stays small and holds no page text. Both forms map each `fact.places` name to its
+ * gazetteer main name (`factPlaces`, #314).
  *
  * The closing count is images, not pages (#273): it drops by about one per image described.
  *
@@ -33,6 +34,7 @@ import {
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
+import { canonicalName } from "../gazetteer/canonical.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 import { describeCandidates } from "../images/describe-candidates.ts";
 import { hintsColourised } from "../images/describe-hints.ts";
@@ -72,6 +74,7 @@ const classes = new Map(
 const scenes = await readJsonl(join(config.DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
 const frontier = await readJsonl(join(config.DATA_DIR, "frontier.jsonl"), FrontierEntry);
 const entries = await readGazetteerEntries(config.DATA_DIR);
+const canonical = canonicalName(entries);
 // Building footprint centroids from OSM (`centre` in data/sources/place-osm.json, #121, #208),
 // keyed by gazetteer name. Some place points are too rough to tell left from right (#131).
 const placeOsm = Schema.decodeUnknownSync(PlaceOsmFile)(
@@ -177,6 +180,7 @@ for (const c of candidates) {
       jpgPath,
       entries,
       osmCentres,
+      canonical,
       colourHint,
       ...(maybeCopyOf ? { maybeCopyOf } : {}),
       brief,

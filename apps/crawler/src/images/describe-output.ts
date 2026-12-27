@@ -25,7 +25,25 @@ export type DescribeOutputContext = {
   colourHint: boolean;
   maybeCopyOf?: string;
   brief: boolean;
+  /** A name to its gazetteer main name, or undefined (`canonicalName`, gazetteer/canonical.ts). */
+  canonical: (name: string) => string | undefined;
 };
+
+/** One `fact.places` entry and the gazetteer place it maps to (#314). */
+export type FactPlace = { name: string; gazetteer: string; located?: true };
+
+/**
+ * Each place the page's fact names, with the gazetteer main name it maps to (#314): the page place's
+ * geocoded name when it has coordinates, else its name or an alternate name in the gazetteer
+ * (unlocated), else `unmatched`. Shows at a glance which page names `images:describe-save` accepts.
+ */
+const factPlaces = (c: DescribeCandidate, ctx: DescribeOutputContext): FactPlace[] =>
+  (c.fact?.places ?? []).map((name) => {
+    const place = c.page.places.find((p) => p.name === name);
+    if (place?.geo) return { name, gazetteer: place.geo.gazetteerName, located: true };
+    const hit = [name, ...(place?.alternateNames ?? [])].map(ctx.canonical).find(Boolean);
+    return { name, gazetteer: hit ?? "unmatched" };
+  });
 
 /** `--brief` keeps only the closest nearby places (#271): enough to name what is in view. */
 const BRIEF_NEARBY = 8;
@@ -57,7 +75,7 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
     ...(ctx.brief ? {} : { pageTitle: c.page.title }),
     pageType: c.page.pageType,
     ...(!ctx.brief && c.image.alt ? { alt: c.image.alt } : {}),
-    ...(c.fact ? { fact: c.fact } : {}),
+    ...(c.fact ? { fact: c.fact, factPlaces: factPlaces(c, ctx) } : {}),
     pagePlaces: c.page.places.flatMap((p) =>
       // `gazetteer` is the name `images:describe-save` accepts for this place.
       p.geo
