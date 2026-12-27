@@ -1,5 +1,6 @@
 import type { ImageScene } from "./image-scene.ts";
 import { withSameAsCameras } from "./image-scene-camera.ts";
+import { withSameAsPlaces } from "./image-scene-places.ts";
 
 /**
  * The rows that count (#340). data/derived/image-scenes.jsonl is append-only, so a re-described
@@ -27,6 +28,9 @@ const withoutMirroredBearing = (s: ImageScene): ImageScene => {
   return { ...s, camera };
 };
 
-/** What builders read: the latest row per image, `sameAs` cameras filled, mirrored bearings dropped. */
+/**
+ * What builders read: the latest row per image, `sameAs` cameras filled and places shared (#390),
+ * mirrored bearings dropped.
+ */
 export const currentScenes = (scenes: readonly ImageScene[]): ImageScene[] =>
-  withSameAsCameras(latestScenes(scenes)).map(withoutMirroredBearing);
+  withSameAsPlaces(withSameAsCameras(latestScenes(scenes))).map(withoutMirroredBearing);
