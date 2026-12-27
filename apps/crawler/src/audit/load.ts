@@ -5,6 +5,7 @@ import {
   DateReview,
   FrontierEntry,
   GazetteerEntry,
+  ImagePlaceExclusion,
   ImageScene,
   latestScenes,
   PageExtraction,
@@ -72,6 +73,9 @@ export async function loadAuditData(dataDir: string) {
     ),
     dateReviews: Schema.decodeUnknownSync(Schema.Array(DateReview))(
       await readJson(join(dataDir, "sources/date-reviews.json")),
+    ),
+    imagePlaceExclusions: Schema.decodeUnknownSync(Schema.Array(ImagePlaceExclusion))(
+      await readJson(join(dataDir, "sources/image-place-exclusions.json")),
     ),
     // A re-described image has a newer row that replaces the old one (#340).
     scenes: latestScenes(await readJsonl(join(dataDir, "derived/image-scenes.jsonl"), ImageScene)),

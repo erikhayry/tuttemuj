@@ -18,6 +18,7 @@ import { loadConfig } from "../config.ts";
 import { pickMainPage } from "../entities/main-page.ts";
 import { resolvePlaces } from "../entities/places.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
+import { applyImagePlaceExclusions } from "../images/image-place-exclusions.ts";
 
 const config = loadConfig();
 const merges = Schema.decodeUnknownSync(Schema.Array(PlaceMerge))(
@@ -33,14 +34,16 @@ const exclusions = Schema.decodeUnknownSync(Schema.Array(PlaceExclusion))(
 );
 
 const dir = join(config.DATA_DIR, "pages");
-const pages: PageExtraction[] = [];
+const read: PageExtraction[] = [];
 for (const file of (await readdir(dir, { recursive: true }))
   .sort()
   .filter((f) => f.endsWith(".json"))) {
-  pages.push(
+  read.push(
     Schema.decodeUnknownSync(PageExtraction)(JSON.parse(await readFile(join(dir, file), "utf8"))),
   );
 }
+// An image whose fact names a place it doesn't show counts for neither its images nor its main page.
+const pages = await applyImagePlaceExclusions(config.DATA_DIR, read);
 
 const resolved = resolvePlaces(
   await readGazetteerEntries(config.DATA_DIR),
