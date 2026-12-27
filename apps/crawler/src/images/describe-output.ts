@@ -21,6 +21,9 @@ export type DescribeOutputContext = {
   brief: boolean;
 };
 
+/** `--brief` keeps only the closest nearby places (#271): enough to name what is in view. */
+const BRIEF_NEARBY = 8;
+
 export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext) {
   const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
     const centre = ctx.osmCentres[name];
@@ -46,7 +49,11 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
           ]
         : [],
     ),
-    nearby: centre ? nearbyPlaces(ctx.entries, centre).map((n) => withOsm(n, n.name)) : [],
+    nearby: centre
+      ? nearbyPlaces(ctx.entries, centre, 400, ctx.brief ? BRIEF_NEARBY : undefined).map((n) =>
+          withOsm(n, n.name),
+        )
+      : [],
     namesSpot: namesCameraSpot(c),
     ...(ctx.colourHint ? { colourHint: true } : {}),
     ...(ctx.maybeCopyOf ? { maybeCopyOf: ctx.maybeCopyOf } : {}),
