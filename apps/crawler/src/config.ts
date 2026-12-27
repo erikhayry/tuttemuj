@@ -27,10 +27,13 @@ const Config = Schema.Struct({
   DATA_DIR: envString(`${REPO_ROOT}data`),
   CACHE_DIR: envString(`${REPO_ROOT}.cache`),
   /**
-   * One image fetcher per machine (#132). Outside the clone on purpose: every worktree and clone has
-   * its own `.cache`, so a lock there would not stop a run in another one.
+   * One process fetching from the site per machine (#132, #285; site-lock.ts). Outside the clone on
+   * purpose: every worktree and clone has its own `.cache`, so a lock there would not stop a run in
+   * another one. Tests point it at a scratch folder.
    */
-  IMAGES_DESCRIBE_LOCK: envString(join(homedir(), ".cache", "tuttemuj", "images-describe.lock")),
+  SITE_FETCH_LOCK: envString(join(homedir(), ".cache", "tuttemuj", "site-fetch.lock")),
+  /** How long crawl and classify wait for another fetcher's lock before giving up (0: not at all). */
+  SITE_LOCK_WAIT_S: envInt(0, Schema.isGreaterThanOrEqualTo(0)),
 });
 export type Config = typeof Config.Type;
 

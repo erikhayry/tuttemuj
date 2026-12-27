@@ -10,6 +10,7 @@ The app shows the site's images (the site owner has agreed), loaded from nykarle
 - Needs `JEV_API_KEY` in `.env`. Without it the step does nothing. An API error stops the run and is never saved as an answer.
 - Cost: about 1,000–1,900 input tokens per image at $0.042 per million, so well under $1 for the whole site.
 - By hand: `IMAGE_CLASSIFY_LIMIT=5 pnpm --filter @tuttemuj/crawler images:classify`.
+- It holds the machine-wide site-fetch lock while it runs (#285, `docs/crawling.md`), so it never fetches at the same time as the crawl or an `/images-describe` run; exit 75 means another fetcher holds it.
 
 ## The questions
 

@@ -15,8 +15,8 @@
 #   /images-describe DESCRIBE_RUNS (default 3) runs of DESCRIBE_COUNT images (default and max 10,
 #                   the skill's cap), committed on their own as "data: describe N images" (#132).
 #                   Fetches images, so it waits up to DESCRIBE_WAIT seconds (default 3600) for the
-#                   nightly crawl to finish, and skips when another describe run (the owner, an
-#                   agent) holds the machine-wide lock (images:describe-lock). It stops at the first
+#                   machine-wide site-fetch lock (site-lock, #285), held by the crawl, classify or
+#                   another describe run (the owner, an agent), and skips if it stays taken. It stops at the first
 #                   run that fails or saves nothing (an empty queue).
 # Every session uses CLAUDE_MODEL (default claude-opus-5-5) and is stopped after CLAUDE_TIME_LIMIT
 # seconds (default 5400). Whatever a pass saved is
@@ -28,7 +28,6 @@ set -euo pipefail
 # Run from a temporary copy, so the `git pull` below can never change the script mid-run (#132).
 # git already replaces a changed file with a new one (the running copy keeps its old bytes), but an
 # in-place write would not; the copy makes it safe either way. NIGHTLY_REPO marks the copy.
-# The copy keeps the path ending scripts/<name>, so `pgrep -f scripts/nightly.sh` still finds the crawl.
 if [[ -z "${NIGHTLY_REPO:-}" ]]; then
   copy_dir="$(mktemp -d "${TMPDIR:-/tmp}/tuttemuj-nightly.XXXXXX")"
   mkdir "$copy_dir/scripts"
@@ -120,8 +119,8 @@ if (( ENRICH_COUNT > 0 )); then
   fi
 fi
 
-# /images-describe (#132): one image fetcher at a time, so never during the crawl and never while
-# another describe run (in any clone or worktree) holds the lock.
+# /images-describe (#132): one site fetcher at a time (#285), so never while the crawl, classify or
+# another describe run (in any clone or worktree) holds the site-fetch lock.
 described=0
 if (( DESCRIBE_RUNS > 0 )); then
   # shellcheck source=scripts/nightly-describe.sh

@@ -8,7 +8,6 @@ set -euo pipefail
 # Run from a temporary copy, so the `git pull` below can never change the script mid-run (#132).
 # git already replaces a changed file with a new one (the running copy keeps its old bytes), but an
 # in-place write would not; the copy makes it safe either way. NIGHTLY_REPO marks the copy.
-# The copy keeps the path ending scripts/<name>, so `pgrep -f scripts/nightly.sh` still finds the crawl.
 if [[ -z "${NIGHTLY_REPO:-}" ]]; then
   copy_dir="$(mktemp -d "${TMPDIR:-/tmp}/tuttemuj-nightly.XXXXXX")"
   mkdir "$copy_dir/scripts"
@@ -38,7 +37,17 @@ fi
 
 git pull --rebase --autostash --quiet
 pnpm install --frozen-lockfile --silent
-pnpm --filter @tuttemuj/crawler crawl
+# The crawl and images:classify take the machine-wide site-fetch lock (#285, docs/crawling.md), so
+# they never fetch while an /images-describe run (nightly, by hand or an agent) does. Each waits up
+# to SITE_LOCK_WAIT_S (default 3600) for it, then exits 75 and the night skips that step.
+export SITE_LOCK_WAIT_S="${SITE_LOCK_WAIT_S:-3600}"
+crawl_status=0
+pnpm --filter @tuttemuj/crawler crawl || crawl_status=$?
+if (( crawl_status == 75 )); then
+  echo "Another site fetcher held the lock for ${SITE_LOCK_WAIT_S}s; skipped the crawl." >&2
+elif (( crawl_status != 0 )); then
+  exit "$crawl_status"
+fi
 # After the crawl, never at the same time, so the site gets one request at a time. Needs JEV_API_KEY
 # in .env (otherwise it does nothing). A failure here must not lose the crawl's data.
 images="$(pnpm --silent --filter @tuttemuj/crawler images:classify 2>&1 | { grep -v CGColor || true; } | tail -n 1)" ||
