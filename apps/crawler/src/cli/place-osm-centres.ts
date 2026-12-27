@@ -55,18 +55,24 @@ if (!res.ok) throw new Error(`Overpass HTTP ${res.status}`);
 const answer = Schema.decodeUnknownSync(Answer)(await res.json());
 
 type P = typeof Point.Type;
-/** Area centroid of a closed ring (shoelace formula); the plain mean if the ring has no area. */
+/**
+ * Area centroid of a closed ring (shoelace formula); the plain mean if the ring has no area.
+ * Worked out relative to the ring's first node: with raw coordinates (63 × 22) the products cancel
+ * out on a small building and the centre lands tens of metres off (klockstapeln: 29 m, #273).
+ */
 const ringCentroid = (ring: readonly P[]): { c: GeoPoint; a: number } => {
+  const o = ring[0] as P;
   let a = 0;
   let x = 0;
   let y = 0;
   for (let i = 0; i < ring.length - 1; i++) {
     const p = ring[i] as P;
     const q = ring[i + 1] as P;
-    const f = p.lon * q.lat - q.lon * p.lat;
+    const [px, py, qx, qy] = [p.lon - o.lon, p.lat - o.lat, q.lon - o.lon, q.lat - o.lat];
+    const f = px * qy - qx * py;
     a += f;
-    x += (p.lon + q.lon) * f;
-    y += (p.lat + q.lat) * f;
+    x += (px + qx) * f;
+    y += (py + qy) * f;
   }
   if (Math.abs(a) < 1e-14) {
     const n = ring.length;
@@ -78,7 +84,7 @@ const ringCentroid = (ring: readonly P[]): { c: GeoPoint; a: number } => {
       a: 0,
     };
   }
-  return { c: { lat: y / (3 * a), lng: x / (3 * a) }, a: Math.abs(a / 2) };
+  return { c: { lat: o.lat + y / (3 * a), lng: o.lon + x / (3 * a) }, a: Math.abs(a / 2) };
 };
 
 const round = (n: number) => Math.round(n * 1e6) / 1e6;

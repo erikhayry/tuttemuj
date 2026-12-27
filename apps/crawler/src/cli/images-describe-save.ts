@@ -53,9 +53,11 @@ const problems = drafts.flatMap((d) => [
   ...(d.sameAs && !scenes.has(d.sameAs) && !draftByUrl.has(d.sameAs)
     ? [`${d.url}: sameAs ${d.sameAs} is not described`]
     : []),
+  // An AI-generated picture shows nothing that was there (#273): no camera point, no era.
+  ...(d.aiGenerated && (d.camera || d.era) ? [`${d.url}: aiGenerated with a camera or era`] : []),
 ]);
 for (const t of batch.filter((t) => t.colourHint && !draftByUrl.get(t.url)?.colourised)) {
-  console.error(`note: ${t.url}: caption hints at colour, but colourised is not set`);
+  console.error(`note: ${t.url}: caption or file name hints at colour, but colourised is not set`);
 }
 if (problems.length > 0) {
   console.error(problems.join("\n"));

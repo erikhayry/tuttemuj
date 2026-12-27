@@ -12,6 +12,8 @@
  * `--brief` (#267) leaves out the title and alt text and prints one compact JSON line per image, so
  * an agent's output stays small and holds no page text.
  *
+ * The closing count is images, not pages (#273): it drops by about one per image described.
+ *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-next [count=10] [--brief]
  */
 import { createHash } from "node:crypto";
@@ -29,8 +31,11 @@ import {
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
-import { describeCandidates, hintsColourised } from "../images/describe-candidates.ts";
+import { describeCandidates } from "../images/describe-candidates.ts";
+import { hintsColourised } from "../images/describe-hints.ts";
 import { describeOutput } from "../images/describe-output.ts";
+import { dHash } from "../images/dhash.ts";
+import { findCopy } from "../images/find-copy.ts";
 import { prepareImage } from "../images/prepare.ts";
 import { readJsonl } from "../jsonl.ts";
 
@@ -68,19 +73,26 @@ const osmCentres = Object.fromEntries(
   ),
 );
 
-const candidates = describeCandidates({
+const describedPerPage = new Map<string, number>();
+for (const s of scenes) describedPerPage.set(s.pageUrl, (describedPerPage.get(s.pageUrl) ?? 0) + 1);
+// Destructuring, like `const { a, b } = obj` in any JS: the queue and its real size (#273).
+const { candidates, queued } = describeCandidates({
   pages,
   frontier: frontier.filter((e) => e.status === "fetched"),
   classes,
   done: new Set(scenes.map((s) => s.url)),
+  describedPerPage,
 });
 
 // Copies (#213): a byte-identical file (same SHA-1) is linked to the row already described, without
-// asking Claude again. A file with the same name but no fingerprint yet (older rows) is only pointed
-// out (`maybeCopyOf`), for Claude to compare by eye.
+// asking Claude again. A file with the same name, or (#273) a near-identical picture (dHash), is only
+// pointed out (`maybeCopyOf`), for Claude to compare by eye.
 const bySha1 = new Map(scenes.flatMap((s) => (s.fingerprint ? [[s.fingerprint.sha1, s.url]] : [])));
 const fileName = (url: string) => basename(new URL(url).pathname).toLowerCase();
 const byName = new Map(scenes.map((s) => [fileName(s.url), s.url]));
+const byHash = scenes.flatMap((s): [string, string][] =>
+  s.fingerprint?.dhash ? [[s.fingerprint.dhash, s.url]] : [],
+);
 
 const IMAGE_FILE = /\.(jpe?g|png|gif)$/i;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -97,7 +109,7 @@ for (const c of candidates) {
   const fetchUrl =
     c.image.fullUrl && IMAGE_FILE.test(c.image.fullUrl) ? c.image.fullUrl : c.image.url;
   const src = join(dir, `src-${tasks.length}`);
-  let fingerprint: { bytes: number; sha1: string } | undefined;
+  let fingerprint: { bytes: number; sha1: string; dhash?: string } | undefined;
   const jpgPath = join(dir, `image-${tasks.length + 1}.jpg`);
   try {
     const res = await fetch(fetchUrl, {
@@ -109,6 +121,7 @@ for (const c of candidates) {
     fingerprint = { bytes: bytes.length, sha1: createHash("sha1").update(bytes).digest("hex") };
     await writeFile(src, bytes);
     await prepareImage(src, jpgPath);
+    fingerprint = { ...fingerprint, dhash: await dHash(jpgPath) };
   } catch (err) {
     console.error(`skip ${c.image.url}: ${err instanceof Error ? err.message : err}`);
     out.push(null); // counts as a request, so the next one still waits
@@ -126,9 +139,11 @@ for (const c of candidates) {
     continue;
   }
   if (fingerprint) bySha1.set(fingerprint.sha1, c.image.url);
+  const maybeCopyOf =
+    byName.get(fileName(c.image.url)) ?? findCopy(byHash, fingerprint?.dhash, c.image.url);
+  if (fingerprint?.dhash) byHash.push([fingerprint.dhash, c.image.url]);
   const colourHint = hintsColourised(c);
   tasks.push({ ...task, ...(colourHint ? { colourHint: true as const } : {}) });
-  const maybeCopyOf = byName.get(fileName(c.image.url));
   out.push(
     describeOutput(c, {
       jpgPath,
@@ -150,5 +165,5 @@ console.log(
   brief ? shown.map((o) => JSON.stringify(o)).join("\n") : JSON.stringify(shown, null, 2),
 );
 console.error(
-  `${candidates.length} showable images not described; handed out ${tasks.length - copies}, ${copies} copies linked.`,
+  `${queued} showable images not described (on ${candidates.length} pages); handed out ${tasks.length - copies}, ${copies} copies linked.`,
 );

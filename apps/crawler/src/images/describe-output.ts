@@ -7,7 +7,8 @@
  * page's facts for the image, flags), so an agent's output stays small and never holds page text.
  */
 import type { GazetteerEntry } from "@tuttemuj/schema";
-import { type DescribeCandidate, namesCameraSpot, nearbyPlaces } from "./describe-candidates.ts";
+import { type DescribeCandidate, nearbyPlaces } from "./describe-candidates.ts";
+import { namesCameraSpot } from "./describe-hints.ts";
 
 /** An OSM building centroid for a gazetteer name (`centre` in data/sources/place-osm.json). */
 export type OsmCentre = { lat: number; lng: number; osm: string };
