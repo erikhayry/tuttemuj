@@ -33,7 +33,14 @@ export async function fixture() {
         ["--import", "tsx", "--import", "./tests/local-fetch.ts", `src/cli/${script}.ts`, ...args],
         {
           cwd: fileURLToPath(new URL("..", import.meta.url)),
-          env: { PATH: process.env.PATH, DATA_DIR: dataDir, CACHE_DIR: cacheDir, ...env },
+          // The site-fetch lock lives in the fixture, never in ~/.cache/tuttemuj (#285).
+          env: {
+            PATH: process.env.PATH,
+            DATA_DIR: dataDir,
+            CACHE_DIR: cacheDir,
+            SITE_FETCH_LOCK: join(dir, "site-fetch.lock"),
+            ...env,
+          },
         },
       );
       return { code: 0, stdout, stderr };

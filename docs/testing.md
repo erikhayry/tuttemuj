@@ -85,10 +85,11 @@ The crawler, extraction and loader are tested the same way: run the command on a
 
 - Crawl and refresh: `apps/crawler/tests/crawl.spec.ts` runs the crawl command for three nights against a local 4-page site. It needs no database or browser and runs in `pnpm test`.
 - Crawled content: `crawl-content.spec.ts` crawls pages in old charsets with links and images of every kind, and checks the cache and the frontier.
+- Site-fetch lock (#285): `site-lock.spec.ts` checks that the crawl, `images:classify` and `images:describe-next` stop (exit 75, no requests) while another fetcher holds the lock, and take over a stale one (older than 3 h, or its process gone).
 - Extraction: `extract.spec.ts` runs `extract:next` and `extract:save` on one cached page (invalid drafts, version stamp, changed pages), and `dates:backfill`. It also checks that the data skills' versions match `packages/schema`.
 - Places: `gazetteer.spec.ts` runs `gazetteer:build`, `places:geocode` and `places:unlocated` on cut-down sources; `entities.spec.ts` runs `entities:build` and `page-groups:build`.
 - Coords tool: `apps/coords/tests/coords.spec.ts` starts the tool (ports 5375 and 8890) on a fresh copy of `apps/coords/tests/fixture` (three unlocated places, one proposal) and loads, saves, skips and ignores in a browser. It checks the copy's `manual-places.json` and `ignored-places.json`, and that the real `data/sources` did not change. Run it with `pnpm --filter @tuttemuj/coords test:e2e`; no database needed.
-- All of them use `apps/crawler/tests/cli.ts`: a temporary folder set as `DATA_DIR` and `CACHE_DIR`, and each command run in its own process. Requests can only reach the local test site.
+- All of them use `apps/crawler/tests/cli.ts`: a temporary folder set as `DATA_DIR` and `CACHE_DIR` (and `SITE_FETCH_LOCK`, so tests never touch `~/.cache/tuttemuj`), and each command run in its own process. Requests can only reach the local test site.
 
 ## Test data
 

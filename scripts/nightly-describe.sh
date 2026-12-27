@@ -12,11 +12,9 @@ describe_rows() {
   fi
 }
 
-# The nightly crawl (scripts/nightly.sh, 03:15) fetches pages and classifies images: while it runs,
-# a describe run would be a second fetcher. "nightly.sh" does not match "nightly-extract.sh".
-crawl_running() { pgrep -f "scripts/nightly\.sh" >/dev/null; }
-
-describe_lock() { pnpm --silent --filter @tuttemuj/crawler images:describe-lock "$1"; }
+# The machine-wide site-fetch lock (#285): the crawl, images:classify and every describe run (any
+# clone or worktree) take it, so only one of them fetches from the site at a time.
+describe_lock() { pnpm --silent --filter @tuttemuj/crawler site-lock "$1" images:describe; }
 
 DESCRIBE_NOTE="TMPDIR is already set to a temporary folder for the images: run images:describe-next without a TMPDIR= prefix. Skip step 1 (the wrapper pulled main) and the commit in step 6 (the wrapper commits); never run git. If images:describe-next says another run holds the lock, stop at once."
 
@@ -24,20 +22,16 @@ describe_pass() {
   describe_status="describe"
   local run waited before after tmp
   for (( run = 1; run <= DESCRIBE_RUNS; run++ )); do
+    # Wait for the crawl, classify or another describe run to give the lock back.
     waited=0
-    while crawl_running && (( waited < DESCRIBE_WAIT )); do
-      (( waited == 0 )) && echo "Waiting for the nightly crawl to finish before describing images."
+    local lock
+    while ! lock="$(describe_lock status)" && (( waited < DESCRIBE_WAIT )); do
+      (( waited == 0 )) && echo "Waiting for another site fetcher ($lock) before describing images."
       sleep 60
       waited=$(( waited + 60 ))
     done
-    if crawl_running; then
-      echo "The crawl is still running after ${DESCRIBE_WAIT}s; skipping /images-describe." >&2
-      describe_status="describe (skipped: crawl running)"
-      return 0
-    fi
-    local lock
     if ! lock="$(describe_lock status)"; then
-      echo "Another /images-describe run holds the lock ($lock); skipping." >&2
+      echo "Another site fetcher still holds the lock after ${DESCRIBE_WAIT}s ($lock); skipping." >&2
       describe_status="describe (skipped: locked)"
       return 0
     fi

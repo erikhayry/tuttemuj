@@ -60,6 +60,17 @@ Every night at 03:15, `scripts/nightly.sh` does the following:
 3. Classifies the next batch of images with TypeSafe Jev (`IMAGE_CLASSIFY_LIMIT`, default 1000), after the crawl so the site gets one request at a time. Needs `JEV_API_KEY` in the clone's `.env`; without it the step does nothing. See `docs/images.md`.
 4. Commits `data/` and pushes it, which is the backup.
 
+Steps 2 and 3 each take the machine-wide site-fetch lock (see below) and wait up to `SITE_LOCK_WAIT_S` seconds (default 3600 in the nightly job) for it; if it stays taken, the night skips that step.
+
+### One fetcher per machine (#285)
+
+Only one process fetches from nykarlebyvyer.nu at a time on a machine. The crawl, `images:classify` and `images:describe-next` all take one lock file, `SITE_FETCH_LOCK` (default `~/.cache/tuttemuj/site-fetch.lock`, outside the clone because every worktree has its own `.cache`). It records the job, the clone's `.cache` folder, the time and, for crawl and classify, the process id.
+
+- Crawl and classify hold it for their own run and give it back when they end (also on Ctrl-C). By hand they exit 75 at once when it is taken; set `SITE_LOCK_WAIT_S` to wait.
+- Describe holds it from `images:describe-next` to `images:describe-save` (see `docs/images-describe.md`).
+- A lock older than 3 hours, or whose process has died, is taken over.
+- `pnpm --silent --filter @tuttemuj/crawler site-lock status [job]` shows it (exit 75 when another fetcher holds it); `site-lock release [job]` frees this clone's lock for that job. `job` is `crawl`, `images:classify` or `images:describe` (default).
+
 The log is written to `.cache/nightly.log`.
 
 To run the same job now, use `/crawl` in Claude Code (`.claude/skills/crawl/SKILL.md`), or run `launchctl kickstart gui/$(id -u)/tuttemuj.crawl`.
@@ -71,7 +82,7 @@ A second job, `tuttemuj.extract`, runs at 04:00 (the crawl may still be running)
 1. Runs the data skills headless with `claude -p`, on your Claude Code subscription (`ANTHROPIC_API_KEY` is unset for them), one pass after the other:
    - `/extract-pages` for `EXTRACT_COUNT` pages (default 500), in sessions of `EXTRACT_BATCH` pages (default 100) so no session runs out of context: new pages, changed pages, and pages that a lower-tier model analysed (`REDO_MODEL_FAMILIES` in `packages/schema/src/extraction-model.ts`, today Haiku and Sonnet), which are redone in full. A redo that loses more than half the facts is set aside on a todo list (`data/extract-review.jsonl`) and the old page kept (see `docs/extraction-versions.md`). Since version 2 the skill writes the v1 fields too, so a page is done in one pass. It stops at the first session that fails (e.g. a usage limit) or saves nothing. Other pages from before v1 are left to `/enrich-pages`.
    - `/enrich-pages` for `ENRICH_COUNT` pages (default 50): adds the v1 fields to pages already extracted, until that backlog is done. After that it finds no pages and costs almost nothing.
-   - `/images-describe` (#132): `DESCRIBE_RUNS` runs (default 3) of `DESCRIBE_COUNT` images (default and max 10), so about 30 images a night. It fetches images, so it waits up to `DESCRIBE_WAIT` seconds (default 3600) for the nightly crawl to finish, and skips when another describe run (you by hand, an agent, any clone or worktree) holds the machine-wide lock (`~/.cache/tuttemuj/images-describe.lock`, see `docs/images-describe.md`). It stops at the first run that fails or saves nothing. Each run gets its own temporary image folder under `.cache`, deleted afterwards. The rows get their own commit, `data: describe N images`.
+   - `/images-describe` (#132): `DESCRIBE_RUNS` runs (default 3) of `DESCRIBE_COUNT` images (default and max 10), so about 30 images a night. It fetches images, so it waits up to `DESCRIBE_WAIT` seconds (default 3600) for the site-fetch lock (held by the crawl, classify or another describe run: you by hand, an agent, any clone or worktree; see "One fetcher per machine" above) and skips if it stays taken. It stops at the first run that fails or saves nothing. Each run gets its own temporary image folder under `.cache`, deleted afterwards. The rows get their own commit, `data: describe N images`.
    - Set a count to `0` to skip that pass (`DESCRIBE_RUNS=0` for the describe pass). Each pass is stopped after `CLAUDE_TIME_LIMIT` seconds (default 5400, i.e. 90 minutes), so one bad run can't use your subscription all night.
 2. Commits and pushes `data/` (image scenes first as `data: describe N images`, then `data: nightly extract <date>`, listing the passes that ran). Pages a pass saved are committed even if the pass was stopped or failed.
 3. Runs `pnpm data:publish`: rebuilds the derived files, syncs to Supabase and embeds the new pages with Voyage.
