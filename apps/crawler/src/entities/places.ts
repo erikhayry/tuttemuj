@@ -12,6 +12,7 @@ import type {
 import { normalizeName } from "../gazetteer/build.ts";
 import { exclusionCheck } from "./exclusions.ts";
 import { genericAlternateFilter } from "./generic-names.ts";
+import { placeGroups } from "./place-groups.ts";
 import { claimsOf, summarizeClaims } from "./place-years.ts";
 
 const STREETLIKE = new Set<string>(["street", "address"]);
@@ -57,41 +58,11 @@ export function resolvePlaces(
   exclusions: readonly PlaceExclusion[] = [],
 ): Resolved {
   const mentionNames = genericAlternateFilter(entries, genericNames);
-  // Union-find over gazetteer entries.
-  const parent = entries.map((_, i) => i);
-  const find = (i: number): number => {
-    let r = i;
-    while (parent[r] !== r) r = parent[r] as number;
-    parent[i] = r;
-    return r;
-  };
-  const union = (a: number, b: number) => {
-    const ra = find(a);
-    const rb = find(b);
-    if (ra !== rb) parent[Math.max(ra, rb)] = Math.min(ra, rb);
-  };
-
+  const { own, find } = placeGroups(entries, merges);
   const byName = new Map<string, number[]>();
-  const own = new Map<string, number>();
   entries.forEach((e, i) => {
-    own.set(normalizeName(e.name), i);
     for (const n of namesOf(e)) byName.set(n, [...(byName.get(n) ?? []), i]);
   });
-
-  entries.forEach((e, i) => {
-    for (const n of namesOf(e)) {
-      const j = own.get(n);
-      if (j !== undefined) union(i, j);
-    }
-  });
-  for (const merge of merges) {
-    const idx = merge.names.map((n) => {
-      const j = own.get(normalizeName(n));
-      if (j === undefined) throw new Error(`place-merges: "${n}" is not a gazetteer name`);
-      return j;
-    });
-    for (const j of idx.slice(1)) union(idx[0] as number, j);
-  }
   const target = exclusionCheck(exclusions, own, find);
 
   const groups = new Map<number, Group>();
