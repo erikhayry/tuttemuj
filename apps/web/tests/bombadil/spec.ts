@@ -79,10 +79,12 @@ const statusLines = extract((state) =>
 );
 const isLoading = () => statusLines.current.includes(text("status.loading"));
 
-/** The controls a tap on their centre does not reach, by their text. The controls are those of the
- * open dialog (a modal dialog blocks the rest), else every button and link of the page. Only
- * controls whose centre is on screen count, and nothing is checked while the dialog fades in or
- * out. Toasts sit at the bottom for 3 s, over whatever is there (#286, #293). */
+/** The controls a tap on them does not reach, by their text. The controls are those of the open
+ * dialog (a modal dialog blocks the rest), else every button and link of the page. Each is tapped
+ * at the centre of its part that is on screen (of its first line, if a link wraps), so a control
+ * cut off by the screen's edge is tried where a visitor would tap it. Controls with less than a few
+ * pixels on screen are skipped, and nothing is checked while the dialog fades in or out. Toasts sit
+ * at the bottom for 3 s, over whatever is there (#286, #293). */
 const controlsMissed = extract((state) => {
   const doc = state.document;
   const dialog = doc.querySelector(".dialog");
@@ -90,19 +92,21 @@ const controlsMissed = extract((state) => {
   const scope = dialog ?? doc.querySelector("main.app");
   if (!scope) return [];
   const { innerWidth, innerHeight } = state.window;
+  /** Too thin to tap: a sliver of a control at the screen's edge. */
+  const MIN_VISIBLE = 4;
   return [...scope.querySelectorAll("button, a")].flatMap((control) => {
-    const box = control.getBoundingClientRect();
-    const x = box.x + box.width / 2;
-    const y = box.y + box.height / 2;
-    if (
-      box.width === 0 ||
-      box.height === 0 ||
-      x < 0 ||
-      y < 0 ||
-      x >= innerWidth ||
-      y >= innerHeight
-    )
-      return [];
+    // The first line box: a wrapped link's bounding box also covers the text next to it (#304).
+    const box = control.getClientRects()[0];
+    if (!box) return [];
+    // Only the part on screen. A centre in the last half pixel row rounds to just off screen,
+    // where `elementFromPoint` finds nothing (#304).
+    const left = Math.max(box.left, 0);
+    const right = Math.min(box.right, innerWidth);
+    const top = Math.max(box.top, 0);
+    const bottom = Math.min(box.bottom, innerHeight);
+    if (right - left < MIN_VISIBLE || bottom - top < MIN_VISIBLE) return [];
+    const x = Math.floor((left + right) / 2);
+    const y = Math.floor((top + bottom) / 2);
     const hit = doc.elementFromPoint(x, y);
     return hit !== null && control.contains(hit) ? [] : [control.textContent?.trim() ?? ""];
   });
