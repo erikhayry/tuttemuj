@@ -5,7 +5,19 @@
 # so it never interferes with work in progress.
 set -euo pipefail
 
-cd "$(dirname "$0")/.."
+# Run from a temporary copy, so the `git pull` below can never change the script mid-run (#132).
+# git already replaces a changed file with a new one (the running copy keeps its old bytes), but an
+# in-place write would not; the copy makes it safe either way. NIGHTLY_REPO marks the copy.
+# The copy keeps the path ending scripts/<name>, so `pgrep -f scripts/nightly.sh` still finds the crawl.
+if [[ -z "${NIGHTLY_REPO:-}" ]]; then
+  copy_dir="$(mktemp -d "${TMPDIR:-/tmp}/tuttemuj-nightly.XXXXXX")"
+  mkdir "$copy_dir/scripts"
+  cp "$0" "$copy_dir/scripts/$(basename "$0")"
+  NIGHTLY_REPO="$(cd "$(dirname "$0")/.." && pwd)" NIGHTLY_COPY_DIR="$copy_dir" \
+    exec bash "$copy_dir/scripts/$(basename "$0")" "$@"
+fi
+trap 'rm -rf "${NIGHTLY_COPY_DIR:-}"' EXIT
+cd "$NIGHTLY_REPO"
 # launchd starts jobs with a minimal PATH; add the usual Node/pnpm install locations.
 export PNPM_HOME="${PNPM_HOME:-$HOME/Library/pnpm}"
 export PATH="$PNPM_HOME/bin:$PNPM_HOME:$HOME/.local/share/pnpm:/opt/homebrew/bin:/usr/local/bin:$PATH"

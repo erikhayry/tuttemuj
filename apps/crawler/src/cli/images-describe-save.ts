@@ -6,6 +6,7 @@
  * point is only worked out from located gazetteer places; `sameAs` names a described image. Tasks
  * that `images:describe-next` found to be byte-identical copies (`copyOf`) get a copy of that row,
  * so both pages link to it (#213). A colour hint without `colourised` is only warned about.
+ * Gives back the `/images-describe` lock once the images are deleted (#132).
  *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-save
  */
@@ -21,6 +22,7 @@ import {
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
+import { releaseLock } from "../images/describe-lock.ts";
 import { appendJsonl, readJsonl } from "../jsonl.ts";
 
 const config = loadConfig();
@@ -107,6 +109,7 @@ for (const dir of new Set(batch.map((t) => dirname(t.jpgPath)))) {
 }
 await rm(join(cacheDir, "batch.json"));
 await rm(join(cacheDir, "drafts.json"));
+await releaseLock(config);
 const counts = {
   places: drafts.filter((d) => d.places.length > 0).length,
   camera: drafts.filter((d) => d.camera).length,

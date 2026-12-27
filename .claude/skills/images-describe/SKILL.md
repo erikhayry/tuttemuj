@@ -1,7 +1,7 @@
 ---
 
 name: images-describe
-version: 6
+version: 7
 description: Look at the site's images and save what each shows, which places are in it and where the photographer stood (point and direction), as derived facts in data/derived/image-scenes.jsonl. Use when the user asks to describe or analyse images, e.g. "/images-describe 10".
 ---
 
@@ -36,10 +36,10 @@ Describe the next showable images (default 10, **at most 10 per run**, even when
 ## Steps
 
 1. Be up to date: the owner by hand on `main` (`git switch main && git pull --ff-only`); an agent on a fresh branch from `origin/main` for its batch issue (`git switch -c agent/<issue>-<slug> --no-track origin/main`). OSM centres come from `data/sources/place-osm.json`; after it changes, run `pnpm --filter @tuttemuj/crawler place-osm:centres` (one Overpass request).
-2. Run `TMPDIR=<a scratch folder> pnpm --silent --filter @tuttemuj/crawler images:describe-next <count> --brief`. It fetches one image every few seconds and prints one JSON line per image: `url`, `pageUrl`, `jpgPath`, `pageType`, `fact` (the page's facts for the image: places, year), `pagePlaces` and `nearby` (located places with coordinates), and flags (`namesSpot`, `colourHint`, `maybeCopyOf`). `--brief` leaves out the page title and alt text and keeps the 8 closest `nearby` places, so the output is small and holds no page text. The last stderr line gives the real queue size (images not described yet, #273). Always use it; without it the output holds page words and must never be saved to a file.
+2. Run `TMPDIR=<a scratch folder> pnpm --silent --filter @tuttemuj/crawler images:describe-next <count> --brief`. It fetches one image every few seconds and prints one JSON line per image: `url`, `pageUrl`, `jpgPath`, `pageType`, `fact` (the page's facts for the image: places, year), `pagePlaces` and `nearby` (located places with coordinates), and flags (`namesSpot`, `colourHint`, `maybeCopyOf`). `--brief` leaves out the page title and alt text and keeps the 8 closest `nearby` places, so the output is small and holds no page text. The last stderr line gives the real queue size (images not described yet, #273). If it exits 75 ("Another /images-describe run holds the lock"), another clone is fetching images (#132): stop and report it; do not fetch any other way. Always use `--brief`; without it the output holds page words and must never be saved to a file.
 3. Look at each `jpgPath` with the Read tool, once.
 4. Write one draft per image to `.cache/images-describe/drafts.json`, an array of
    `{ "url", "pageUrl", "subject", "kind", "era"?: { "decade", "evidence" }, "colourised"?: true, "aiGenerated"?: true, "sameAs"?, "places": [{ "name", "via", "evidence" }], "camera"?: { "location": { "lat", "lng" }, "bearing"?, "confidence", "fromPlaces": [...], "evidence" }, "landmarks": [...], "gem"?: true, "gemReason"? }`.
-5. Run `pnpm --silent --filter @tuttemuj/crawler images:describe-save`. It checks the drafts (in the batch, gazetteer names, camera places located), appends them to `data/derived/image-scenes.jsonl` and deletes the temporary images. Fix the drafts and run it again if it complains. If you stop early, run it anyway (with the drafts you have, or `[]`) so the images are deleted.
+5. Run `pnpm --silent --filter @tuttemuj/crawler images:describe-save`. It checks the drafts (in the batch, gazetteer names, camera places located), appends them to `data/derived/image-scenes.jsonl`, deletes the temporary images and gives back the lock. Fix the drafts and run it again if it complains. If you stop early, run it anyway (with the drafts you have, or `[]`) so the images are deleted.
 6. `pnpm format`, then commit as `data: describe N images`. The owner by hand: straight to `main` and push. An agent: on its branch, push and open a PR to `main` that closes the batch issue.
 7. Report: how many got places and a camera point, and any page fact that disagrees with its picture.

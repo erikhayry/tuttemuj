@@ -1,3 +1,5 @@
+import { homedir } from "node:os";
+import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { EnvUrl, envInt, envString, readEnv, SOURCE_ORIGIN } from "@tuttemuj/schema";
 import { Effect, Schema } from "effect";
@@ -24,6 +26,11 @@ const Config = Schema.Struct({
   ),
   DATA_DIR: envString(`${REPO_ROOT}data`),
   CACHE_DIR: envString(`${REPO_ROOT}.cache`),
+  /**
+   * One image fetcher per machine (#132). Outside the clone on purpose: every worktree and clone has
+   * its own `.cache`, so a lock there would not stop a run in another one.
+   */
+  IMAGES_DESCRIBE_LOCK: envString(join(homedir(), ".cache", "tuttemuj", "images-describe.lock")),
 });
 export type Config = typeof Config.Type;
 

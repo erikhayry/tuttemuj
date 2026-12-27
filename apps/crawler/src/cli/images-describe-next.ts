@@ -14,6 +14,9 @@
  *
  * The closing count is images, not pages (#273): it drops by about one per image described.
  *
+ * Takes the machine-wide lock first (#132, images/describe-lock.ts) and exits 75 without fetching
+ * anything when another clone's run holds it. `images:describe-save` gives it back.
+ *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-next [count=10] [--brief]
  */
 import { createHash } from "node:crypto";
@@ -33,6 +36,7 @@ import { loadConfig } from "../config.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 import { describeCandidates } from "../images/describe-candidates.ts";
 import { hintsColourised } from "../images/describe-hints.ts";
+import { acquireLock, LOCK_HELD_EXIT } from "../images/describe-lock.ts";
 import { describeOutput } from "../images/describe-output.ts";
 import { dHash } from "../images/dhash.ts";
 import { findCopy } from "../images/find-copy.ts";
@@ -44,6 +48,14 @@ const count = Number(args.find((a) => /^\d+$/.test(a)) ?? 10);
 // --brief (#267): no page title or alt text, one compact line per image (see describe-output.ts).
 const brief = args.includes("--brief");
 const config = loadConfig();
+// Only one image fetcher at a time (#132): stop before reading or fetching anything.
+const heldBy = await acquireLock(config);
+if (heldBy) {
+  console.error(
+    `Another /images-describe run holds the lock (${heldBy.owner}, since ${heldBy.since}). Stop and try later.`,
+  );
+  process.exit(LOCK_HELD_EXIT);
+}
 const readJson = async (path: string): Promise<unknown> => JSON.parse(await readFile(path, "utf8"));
 
 const pagesDir = join(config.DATA_DIR, "pages");
