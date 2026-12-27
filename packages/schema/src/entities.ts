@@ -212,7 +212,7 @@ export const PageExtraction = Schema.Struct({
 export type PageExtraction = typeof PageExtraction.Type;
 
 /** Bump when the extraction instructions or schema change, so pages get re-analysed. */
-export const EXTRACTION_VERSION = 4;
+export const EXTRACTION_VERSION = 5;
 
 /**
  * Pages extracted with this version or newer (but older than `EXTRACTION_VERSION`) are brought up

@@ -1,7 +1,7 @@
 ---
 
 name: extract-pages
-version: 4
+version: 5
 description: Analyse crawled nykarlebyvyer.nu pages into structured data (people, places, events, dates, summary, page type, person–place relations, place uses, image facts) in data/pages. Use when the user asks to analyse, extract or process crawled pages, e.g. "/extract-pages 20".
 ---
 
@@ -82,6 +82,9 @@ Turn crawled pages into structured facts that validate against `PageExtractionDr
   - `image` is the number in `[bild n]`.
   - `places`: names from `places` that the image shows, when the page says so. A caption that names a street or a building counts.
   - `year`: the year the image was made or shows, only when stated. "195X" or "1950-talet" is not a year: leave it out.
+  - The year must date the photo itself: its caption, photo credit, a date written on the image, or text that says when this picture was taken. Never use the article's own date: a newspaper reprint or article from 1987 that shows a photo says nothing about when the photo was taken, so leave `year` out unless the caption or text dates that photo (#363).
+  - A date heading or "(Inf. …)" note that only says when the photo was added to the site is not the year of the image either.
+  - A page title or heading that dates the whole photo set (a photo walk, an event, "Lucia 2014") does date the photos in it.
   - Leave out images with no stated place and no year.
 - `comicCandidate`: **always set it**: `null`, or an object if the page tells a story that could become a comic. The user turns local stories into comics in another project.
   - A candidate has people (named or not) and something happening to them: a conflict, a danger, a turning point, a vivid scene or a strong memory. Lists, map captions and plain facts are `null`.

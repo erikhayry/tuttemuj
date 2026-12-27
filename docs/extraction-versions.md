@@ -22,7 +22,13 @@ Bump when the instructions or the draft schema change in a way that makes old pa
 
 ## Versions
 
-### 4 (current)
+### 5 (current)
+
+Image years date the photo, not the article (#363, follow-up from #358). The extractor had put an article's own year on the photos printed with it (e.g. 1987 on images 2–6 of <https://www.nykarlebyvyer.nu/sidor/texter/prosa/diverse/nkby_jvg.html>). Now `images[].year` is set only when the caption, photo credit, a date on the image or the text dates that photo itself. A reprint's or article's publication date is never an image year, nor is a heading that only says when the photo was added to the site (the gap noted in `docs/data/image-years.md`). A title or heading that dates the whole photo set (a photo walk, an event) still counts.
+
+No other field changed. `ENRICHABLE_FROM_VERSION` stays 2, so the bump does not queue short pages for a full redo; affected pages are redone as a separate, targeted batch (`extract:next --urls` or `--version`). Side effects of the bump on the normal queues: `extract:next` redoes long pages saved with version 4 in parts (as it already did for versions 2 and 3), and `enrich:next` picks short version-4 pages that have no enrichment stamp. `/enrich-pages` still has the old image-year wording until its own version is bumped.
+
+### 4
 
 Merges two changes that were both drafted as version 3 (#108 and #123, combined for the long-page re-extract #109).
 
