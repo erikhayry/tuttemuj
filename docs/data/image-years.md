@@ -29,7 +29,7 @@ The same risk sits in the 12 page-level cases: they were all right here, because
 
 The pilot saw 1902 on a clearly modern photo. All 8 facts with year 1902 were checked: each has 1902 in its caption, page title or a date written on the postcard. So the year text is right for those images. If the pilot's picture was modern, the likely cause is that the **image number** points at the wrong picture (a `[bild n]` index that does not match the image list the pilot used), not the year rule. That is a separate check (see follow-up).
 
-## Suggested wording (optional, not applied)
+## Suggested wording (applied in extraction version 5, #363)
 
 If the owner wants to close the gap anyway, add to the `year` rule in `.claude/skills/extract-pages/SKILL.md`:
 
