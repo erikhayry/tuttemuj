@@ -79,15 +79,32 @@ const statusLines = extract((state) =>
 );
 const isLoading = () => statusLines.current.includes(text("status.loading"));
 
-/** For each button in an open dialog: whether a tap on its centre reaches it. Skipped while the
- * dialog fades in or out. Toasts are kept above a dialog, so they could cover its buttons (#286). */
-const dialogButtonsReached = extract((state) => {
-  const dialog = state.document.querySelector(".dialog");
-  if (!dialog || dialog.matches("[data-starting-style],[data-ending-style]")) return [];
-  return [...dialog.querySelectorAll("button")].map((button) => {
-    const box = button.getBoundingClientRect();
-    const hit = state.document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2);
-    return hit !== null && button.contains(hit);
+/** The controls a tap on their centre does not reach, by their text. The controls are those of the
+ * open dialog (a modal dialog blocks the rest), else every button and link of the page. Only
+ * controls whose centre is on screen count, and nothing is checked while the dialog fades in or
+ * out. Toasts sit at the bottom for 3 s, over whatever is there (#286, #293). */
+const controlsMissed = extract((state) => {
+  const doc = state.document;
+  const dialog = doc.querySelector(".dialog");
+  if (dialog?.matches("[data-starting-style],[data-ending-style]")) return [];
+  const scope = dialog ?? doc.querySelector("main.app");
+  if (!scope) return [];
+  const { innerWidth, innerHeight } = state.window;
+  return [...scope.querySelectorAll("button, a")].flatMap((control) => {
+    const box = control.getBoundingClientRect();
+    const x = box.x + box.width / 2;
+    const y = box.y + box.height / 2;
+    if (
+      box.width === 0 ||
+      box.height === 0 ||
+      x < 0 ||
+      y < 0 ||
+      x >= innerWidth ||
+      y >= innerHeight
+    )
+      return [];
+    const hit = doc.elementFromPoint(x, y);
+    return hit !== null && control.contains(hit) ? [] : [control.textContent?.trim() ?? ""];
   });
 });
 
@@ -126,11 +143,10 @@ export const loadingEnds = always(
   now(isLoading).implies(eventually(() => !isLoading()).within(10, "seconds")),
 );
 
-/** Nothing (such as a toast) covers the buttons of an open dialog. A modal dialog blocks the rest
- * of the page, so covered buttons leave the visitor, and Bombadil, with nothing to tap. */
-export const dialogButtonsReachable = always(() =>
-  dialogButtonsReached.current.every((reached) => reached),
-);
+/** Nothing, such as a toast, covers a control: every button and link on screen (or in an open
+ * dialog) can be tapped, also while toasts show. A covered button would leave the visitor waiting
+ * 3 s, and with a modal dialog open, Bombadil with nothing to tap (#286, #293). */
+export const controlsReachable = always(() => controlsMissed.current.length === 0);
 
 // ACTIONS
 // While "Letar…" shows there is nothing to tap, and the default actions wait only once in a row
