@@ -2,6 +2,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
+  DateReview,
   FrontierEntry,
   GazetteerEntry,
   ImageScene,
@@ -63,6 +64,9 @@ export async function loadAuditData(dataDir: string) {
     ),
     sharedPoints: Schema.decodeUnknownSync(Schema.Array(SharedPoint))(
       await readJson(join(dataDir, "sources/shared-points.json")),
+    ),
+    dateReviews: Schema.decodeUnknownSync(Schema.Array(DateReview))(
+      await readJson(join(dataDir, "sources/date-reviews.json")),
     ),
     scenes: await readJsonl(join(dataDir, "derived/image-scenes.jsonl"), ImageScene),
   };
