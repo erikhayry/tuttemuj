@@ -92,3 +92,16 @@ export const Nkby2018 = {
   postalAreas: Schema.Array(Schema.String),
 };
 export type Nkby2018Sources = { [K in keyof typeof Nkby2018]: (typeof Nkby2018)[K]["Type"] };
+
+/**
+ * Gazetteer names that may share one exact point (data/sources/shared-points.json), checked by
+ * `data:audit` (#296). For different places placed on the same spot on purpose (a hill named after
+ * the building on it), or a known clash still to be sorted out by hand (`todo`).
+ */
+export const SharedPoint = Schema.Struct({
+  names: Schema.Array(Schema.NonEmptyString).check(Schema.isMinLength(2)),
+  note: Schema.NonEmptyString,
+  /** The point is known to be wrong for at least one name, but not which: fix in the coords tool. */
+  todo: Schema.optionalKey(Schema.Literal(true)),
+});
+export type SharedPoint = typeof SharedPoint.Type;

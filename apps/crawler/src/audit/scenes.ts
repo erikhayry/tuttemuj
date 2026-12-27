@@ -1,0 +1,47 @@
+// Check 5: image scenes (data/derived/image-scenes.jsonl). Listed only: a batch agent appends to the
+// file, so it is never edited here.
+import type { AuditFinding, GazetteerEntry } from "@tuttemuj/schema";
+import { type AuditData, distanceM } from "./load.ts";
+
+/** A camera point further than this from every place it was worked out from is suspect. */
+export const MAX_CAMERA_DISTANCE_M = 2000;
+
+const WHERE = "derived/image-scenes.jsonl";
+
+export function checkScenes(data: AuditData): AuditFinding[] {
+  const byName = new Map<string, GazetteerEntry>();
+  for (const g of data.gazetteer)
+    for (const n of [g.name, ...(g.alternateNames ?? [])])
+      if (!byName.has(n.toLowerCase())) byName.set(n.toLowerCase(), g);
+  const findings: AuditFinding[] = [];
+  const warn = (kind: string, detail: string) =>
+    findings.push({ check: "scenes", severity: "warning", kind, detail, where: WHERE });
+
+  for (const s of data.scenes) {
+    for (const p of s.places)
+      if (!byName.has(p.name.toLowerCase()))
+        warn("place-not-in-gazetteer", `${s.url}: "${p.name}"`);
+    if (s.aiGenerated && s.era)
+      warn("ai-with-era", `${s.url}: AI-generated but dated ${s.era.decade}s`);
+    if (s.aiGenerated && s.camera)
+      warn("ai-with-camera", `${s.url}: AI-generated but has a camera point`);
+    if (!s.camera) continue;
+    const from = s.camera.fromPlaces.map((n) => byName.get(n.toLowerCase())?.location);
+    const located = from.filter((l) => l !== undefined);
+    if (located.length === 0) {
+      warn(
+        "camera-from-unlocated",
+        `${s.url}: none of ${s.camera.fromPlaces.join(", ")} is located`,
+      );
+      continue;
+    }
+    const at = s.camera.location;
+    const nearest = Math.min(...located.map((l) => distanceM(at, l)));
+    if (nearest > MAX_CAMERA_DISTANCE_M)
+      warn(
+        "camera-far",
+        `${s.url}: camera ${Math.round(nearest)} m from the nearest of ${s.camera.fromPlaces.join(", ")}`,
+      );
+  }
+  return findings;
+}
