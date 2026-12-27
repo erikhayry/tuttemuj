@@ -17,11 +17,13 @@ import { syncRows } from "../sync.ts";
 const dataDir = process.env.DATA_DIR ?? fileURLToPath(new URL("../../../../data", import.meta.url));
 const dryRun = process.argv.includes("--dry-run");
 
-const { pages, places, groups, frontier, imageClasses, imageReviews } = await readData(dataDir);
+const { pages, places, groups, frontier, imageClasses, imageReviews, imageScenes } =
+  await readData(dataDir);
 const rows = buildRows(pages, places, groups, {
   frontier,
   classes: imageClasses,
   reviews: imageReviews,
+  scenes: imageScenes,
 });
 const duplicates = rows.pages.filter((p) => p.duplicate_of !== null).length;
 console.log(
