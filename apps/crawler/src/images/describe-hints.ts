@@ -29,12 +29,13 @@ export const namesCameraSpot = (c: Pick<DescribeCandidate, "image">): boolean =>
 /**
  * Does the caption, page title or file name hint at a colourised copy (#148, #213, #273)?
  * "kolorerad", "färglagd" or "AI" as a word, or a file name ending in "c" (BRUMMELBc.jpg,
- * kv57ext1c.png): the site's AI-colourised copies are often named that way. Only a hint, and the
+ * kv57ext1c.png), maybe with one digit after it for a numbered copy (sjukhuspersonal54fc2.jpg, #346;
+ * two digits, as in ostroc16, are a series number, not a copy): the site's AI-colourised copies are often named that way. Only a hint, and the
  * file name one is weak (plenty of names just end in c): Claude still decides `colourised` by looking.
  */
 const COLOUR = /kolorer|färglag/i;
 const AI = /(^|[^A-Za-zÅÄÖåäö])AI($|[^A-Za-zÅÄÖåäö])/; // capitals only, so not part of a word
-const C_SUFFIX = /[A-Za-z0-9]c\.(jpe?g|png|gif)$/;
+const C_SUFFIX = /[A-Za-z0-9]c\d?\.(jpe?g|png|gif)$/;
 export const hintsColourisedByWords = (c: Pick<DescribeCandidate, "image" | "page">): boolean =>
   [c.image.alt ?? "", c.page.title].some((t) => COLOUR.test(t) || AI.test(t));
 /** Only the weak file-name hint (#319): `radhusgall02_1c` and `franalvenc` are real colour photos. */
