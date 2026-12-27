@@ -11,6 +11,7 @@ import { FetchHttpClient } from "effect/http";
 import { BrowserHost } from "effect/ui/html";
 import { App } from "./App.ts";
 import { isoDate } from "./game/dates.ts";
+import { Geolocation } from "./geolocation.ts";
 
 /**
  * A saved value, decoded with its Schema. Anything missing or broken gives the fallback, so a bad
@@ -26,11 +27,11 @@ const load = <A>(key: string, schema: Schema.Codec<A, unknown>, fallback: () => 
 };
 
 // The browser entry: it defines no components and provides only platform Layers (here `fetch` as
-// the HTTP client). A test can mount the same App with a fake client.
+// the HTTP client and where the position comes from). A test can mount the same App with fakes.
 //
 // `BrowserHost.mount` returns a Layer, and the app stays mounted while that Layer is alive.
 // `Layer.suspend` reads `document` when the Layer is built, not when this module is imported.
-export const Main = Layer.suspend(() =>
+const app = Layer.suspend(() =>
   BrowserHost.mount(
     App,
     {
@@ -41,6 +42,16 @@ export const Main = Layer.suspend(() =>
     document.getElementById("root") as HTMLElement,
   ),
 ).pipe(Layer.provide(FetchHttpClient.layer));
+
+// `vite dev` only: the dev map (src/dev/) stands in for the GPS. Vite replaces
+// `import.meta.env.DEV` with `false` in `vite build`, so this branch and the dynamic `import()`
+// are dropped and no map code ships. `Layer.unwrap` turns "an Effect that gives a Layer" (here:
+// load the module, then build its Layer) into a Layer.
+export const Main = import.meta.env.DEV
+  ? Layer.unwrap(
+      Effect.promise(() => import("./dev/main.ts")).pipe(Effect.map((m) => m.withDevMap(app))),
+    )
+  : app.pipe(Layer.provide(Geolocation.browser));
 
 // `Layer.launch` builds the Layer and keeps it running; `runFork` starts that in the background.
 Layer.launch(Main).pipe(Effect.runFork);

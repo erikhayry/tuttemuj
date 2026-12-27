@@ -1,5 +1,6 @@
 import { DevToolsVite } from "@effect/ui-devtools/node";
 import { defineConfig } from "vite";
+import { devPlaces } from "./scripts/dev-places.ts";
 
 // In development the app calls `/api/...`, and Vite forwards it to the local Effect server
 // (`pnpm --filter @tuttemuj/api dev:v1`), so the browser sees one origin and needs no CORS.
@@ -18,6 +19,8 @@ export default defineConfig({
     // It hooks into `BrowserHost.mount` itself, so main.ts needs no change. It also starts a
     // local MCP server (http://127.0.0.1:4774/mcp) that agents can use to read the app's state.
     DevToolsVite.plugin({ overlay: { position: "BottomRight" } }),
+    // The located places for the dev map (src/dev/), served in `vite dev` only.
+    devPlaces(),
   ],
   server: {
     proxy: {

@@ -35,6 +35,14 @@ export const update = {
     return $.evolve({ location: model.location, selected: null, today, progress }).run(...commands);
   }),
 
+  // Walking: like a new position, but an open button stays open and its results load again for
+  // the new spot (the query's args change).
+  MovedPosition: AppDef.update("MovedPosition", ($, { position, today }) => {
+    const model = { ...$.model, location: Location.Located({ position }), today };
+    const { progress, commands } = advance(model, $.queries.game, (p) => p);
+    return $.evolve({ location: model.location, today, progress }).run(...commands);
+  }),
+
   FailedLocate: AppDef.update("FailedLocate", ($, { reason }) =>
     $.evolve({ location: Location.Failed({ reason }) }),
   ),

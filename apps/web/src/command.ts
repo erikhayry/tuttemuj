@@ -4,60 +4,34 @@ import { Effect, Schema } from "effect";
 import { Command, Component } from "effect/ui";
 import { Toaster } from "effect/ui/kit";
 import { isoDate } from "./game/dates.ts";
+import { Geolocation } from "./geolocation.ts";
 import { AppMessage } from "./message.ts";
 
 // COMMANDS
 // A Command is a side effect described as data: `update` returns it, the runtime runs it and sends
 // back the message it ends with. `Command.make` is for bodies that need no services of their own.
 
-/** Ask the browser for the position. The browser shows its own permission prompt. */
-export const Locate = Command.make("Locate", {}, () =>
-  // `Effect.callback` wraps a callback API (here `getCurrentPosition`) as an Effect, like `new Promise`.
-  Effect.callback<AppMessage>((resume) => {
-    // Test build only (`vite build --mode bombadil`, see tests/bombadil): Bombadil can allow
-    // location but not set a position, so the position comes from `?lat=…&lng=…`. Vite replaces
-    // `import.meta.env.MODE` with a fixed string, so the normal build drops this block entirely.
-    if (import.meta.env.MODE === "bombadil") {
-      const query = new URLSearchParams(location.search);
-      const lat = Number(query.get("lat"));
-      const lng = Number(query.get("lng"));
-      if (query.has("lat") && query.has("lng") && Number.isFinite(lat) && Number.isFinite(lng)) {
-        resume(
-          Effect.succeed(
-            AppMessage.SucceededLocate({ position: { lat, lng }, today: isoDate(new Date()) }),
-          ),
+/**
+ * Ask for the position once. In the browser that shows its own permission prompt. The body only
+ * asks the `Geolocation` service (geolocation.ts), so the dev map can stand in for the GPS.
+ */
+export class Locate extends Command.Service<Locate>()("Locate", { success: AppMessage }) {
+  static readonly layer = this.toLayer(
+    Effect.gen(function* () {
+      const geolocation = yield* Geolocation;
+      return () =>
+        geolocation.current.pipe(
+          // `Effect.match` turns both outcomes into a message, so the Command never fails.
+          Effect.match({
+            // The day comes with the position: `update` is pure and never reads the clock.
+            onSuccess: (position) =>
+              AppMessage.SucceededLocate({ position, today: isoDate(new Date()) }),
+            onFailure: (reason) => AppMessage.FailedLocate({ reason }),
+          }),
         );
-        return;
-      }
-    }
-    if (!navigator.geolocation) {
-      resume(Effect.succeed(AppMessage.FailedLocate({ reason: "unavailable" })));
-      return;
-    }
-    navigator.geolocation.getCurrentPosition(
-      (p) =>
-        resume(
-          Effect.succeed(
-            AppMessage.SucceededLocate({
-              position: { lat: p.coords.latitude, lng: p.coords.longitude },
-              // The day comes with the position: `update` is pure and never reads the clock.
-              today: isoDate(new Date()),
-            }),
-          ),
-        ),
-      (e) =>
-        resume(
-          Effect.succeed(
-            AppMessage.FailedLocate({
-              // PERMISSION_DENIED is code 1; timeouts and "no position" are "unavailable".
-              reason: e.code === e.PERMISSION_DENIED ? "denied" : "unavailable",
-            }),
-          ),
-        ),
-      { enableHighAccuracy: true, timeout: 15_000, maximumAge: 30_000 },
-    );
-  }),
-);
+    }),
+  );
+}
 
 /** Keep the progress in local storage. It stays on this device; nothing is sent anywhere. */
 export const SaveProgress = Command.make(
