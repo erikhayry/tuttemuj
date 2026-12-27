@@ -10,7 +10,8 @@
  * goes to stdout only; .cache/images-describe/batch.json keeps just URLs and paths.
  *
  * `--brief` (#267) leaves out the title and alt text and prints one compact JSON line per image, so
- * an agent's output stays small and holds no page text. Both forms map each `fact.places` name to its
+ * an agent's output stays small and holds no page text. It adds each image's queue `tier` and
+ * `lowered: true` when it was ranked lower in its tier (#335). Both forms map each `fact.places` name to its
  * gazetteer main name (`factPlaces`, #314).
  *
  * The closing count is images, not pages (#273): it drops by about one per image described.
@@ -194,6 +195,7 @@ for (const c of candidates) {
       colourHint,
       ...(maybeCopyOf ? { maybeCopyOf } : {}),
       brief,
+      classification: classes.get(c.image.url),
     }),
   );
   console.error(`${tasks.length - copies}/${count} ${c.image.url}`);
