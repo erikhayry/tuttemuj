@@ -33,13 +33,13 @@ describe_pass() {
     if crawl_running; then
       echo "The crawl is still running after ${DESCRIBE_WAIT}s; skipping /images-describe." >&2
       describe_status="describe (skipped: crawl running)"
-      return
+      return 0
     fi
     local lock
     if ! lock="$(describe_lock status)"; then
       echo "Another /images-describe run holds the lock ($lock); skipping." >&2
       describe_status="describe (skipped: locked)"
-      return
+      return 0
     fi
     before="$(describe_rows)"
     mkdir -p .cache
@@ -54,9 +54,9 @@ describe_pass() {
     if (( ok == 0 )); then
       echo "/images-describe stopped or failed; committing what it saved." >&2
       describe_status="describe (incomplete)"
-      return
+      return 0
     fi
     # Nothing saved: the queue is empty (or the session did no work).
-    (( after > before )) || return
+    (( after > before )) || return 0
   done
 }
