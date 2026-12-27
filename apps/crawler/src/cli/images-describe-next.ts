@@ -9,7 +9,10 @@
  * image, located places on the page and near them). The alt text is the page's words, so the output
  * goes to stdout only; .cache/images-describe/batch.json keeps just URLs and paths.
  *
- * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-next [count=10]
+ * `--brief` (#267) leaves out the title and alt text and prints one compact JSON line per image, so
+ * an agent's output stays small and holds no page text.
+ *
+ * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-next [count=10] [--brief]
  */
 import { createHash } from "node:crypto";
 import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
@@ -26,16 +29,15 @@ import {
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
-import {
-  describeCandidates,
-  hintsColourised,
-  namesCameraSpot,
-  nearbyPlaces,
-} from "../images/describe-candidates.ts";
+import { describeCandidates, hintsColourised } from "../images/describe-candidates.ts";
+import { describeOutput } from "../images/describe-output.ts";
 import { prepareImage } from "../images/prepare.ts";
 import { readJsonl } from "../jsonl.ts";
 
-const count = Number(process.argv.slice(2).find((a) => /^\d+$/.test(a)) ?? 10);
+const args = process.argv.slice(2);
+const count = Number(args.find((a) => /^\d+$/.test(a)) ?? 10);
+// --brief (#267): no page title or alt text, one compact line per image (see describe-output.ts).
+const brief = args.includes("--brief");
 const config = loadConfig();
 const readJson = async (path: string): Promise<unknown> => JSON.parse(await readFile(path, "utf8"));
 
@@ -65,10 +67,6 @@ const osmCentres = Object.fromEntries(
     l.centre ? [[l.placeName, { ...l.centre, osm: `${l.osmType}/${l.osmId}` }]] : [],
   ),
 );
-const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
-  const c = osmCentres[name];
-  return c ? { ...p, osmCentre: c } : p;
-};
 
 const candidates = describeCandidates({
   pages,
@@ -131,38 +129,26 @@ for (const c of candidates) {
   const colourHint = hintsColourised(c);
   tasks.push({ ...task, ...(colourHint ? { colourHint: true as const } : {}) });
   const maybeCopyOf = byName.get(fileName(c.image.url));
-  const centre = c.located[0];
-  out.push({
-    url: c.image.url,
-    pageUrl: c.page.sourceUrl,
-    jpgPath,
-    pageTitle: c.page.title,
-    pageType: c.page.pageType,
-    ...(c.image.alt ? { alt: c.image.alt } : {}),
-    ...(c.fact ? { fact: c.fact } : {}),
-    pagePlaces: c.page.places.flatMap((p) =>
-      // `gazetteer` is the name `images:describe-save` accepts for this place.
-      p.geo
-        ? [
-            withOsm(
-              { name: p.name, gazetteer: p.geo.gazetteerName, lat: p.geo.lat, lng: p.geo.lng },
-              p.geo.gazetteerName,
-            ),
-          ]
-        : [],
-    ),
-    nearby: centre ? nearbyPlaces(entries, centre).map((n) => withOsm(n, n.name)) : [],
-    namesSpot: namesCameraSpot(c),
-    ...(colourHint ? { colourHint } : {}),
-    ...(maybeCopyOf ? { maybeCopyOf } : {}),
-  });
+  out.push(
+    describeOutput(c, {
+      jpgPath,
+      entries,
+      osmCentres,
+      colourHint,
+      ...(maybeCopyOf ? { maybeCopyOf } : {}),
+      brief,
+    }),
+  );
   console.error(`${tasks.length - copies}/${count} ${c.image.url}`);
 }
 
 const batchDir = join(config.CACHE_DIR, "images-describe");
 await mkdir(batchDir, { recursive: true });
 await writeFile(join(batchDir, "batch.json"), `${JSON.stringify(tasks, null, 2)}\n`);
-console.log(JSON.stringify(out.filter(Boolean), null, 2));
+const shown = out.filter(Boolean);
+console.log(
+  brief ? shown.map((o) => JSON.stringify(o)).join("\n") : JSON.stringify(shown, null, 2),
+);
 console.error(
   `${candidates.length} showable images not described; handed out ${tasks.length - copies}, ${copies} copies linked.`,
 );

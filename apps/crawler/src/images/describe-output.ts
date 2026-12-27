@@ -1,0 +1,54 @@
+/**
+ * What `images:describe-next` prints for one image (docs/images-describe.md). Pure, so the format can
+ * be checked without fetching anything.
+ *
+ * The full form adds the page title and the image's alt text: page words, for a human reading along.
+ * `--brief` (#267) leaves them out and keeps only derived data (paths, URLs, located places, the
+ * page's facts for the image, flags), so an agent's output stays small and never holds page text.
+ */
+import type { GazetteerEntry } from "@tuttemuj/schema";
+import { type DescribeCandidate, namesCameraSpot, nearbyPlaces } from "./describe-candidates.ts";
+
+/** An OSM building centroid for a gazetteer name (`centre` in data/sources/place-osm.json). */
+export type OsmCentre = { lat: number; lng: number; osm: string };
+
+export type DescribeOutputContext = {
+  jpgPath: string;
+  entries: readonly GazetteerEntry[];
+  osmCentres: Readonly<Record<string, OsmCentre>>;
+  colourHint: boolean;
+  maybeCopyOf?: string;
+  brief: boolean;
+};
+
+export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext) {
+  const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
+    const centre = ctx.osmCentres[name];
+    return centre ? { ...p, osmCentre: centre } : p;
+  };
+  const centre = c.located[0];
+  return {
+    url: c.image.url,
+    pageUrl: c.page.sourceUrl,
+    jpgPath: ctx.jpgPath,
+    ...(ctx.brief ? {} : { pageTitle: c.page.title }),
+    pageType: c.page.pageType,
+    ...(!ctx.brief && c.image.alt ? { alt: c.image.alt } : {}),
+    ...(c.fact ? { fact: c.fact } : {}),
+    pagePlaces: c.page.places.flatMap((p) =>
+      // `gazetteer` is the name `images:describe-save` accepts for this place.
+      p.geo
+        ? [
+            withOsm(
+              { name: p.name, gazetteer: p.geo.gazetteerName, lat: p.geo.lat, lng: p.geo.lng },
+              p.geo.gazetteerName,
+            ),
+          ]
+        : [],
+    ),
+    nearby: centre ? nearbyPlaces(ctx.entries, centre).map((n) => withOsm(n, n.name)) : [],
+    namesSpot: namesCameraSpot(c),
+    ...(ctx.colourHint ? { colourHint: true } : {}),
+    ...(ctx.maybeCopyOf ? { maybeCopyOf: ctx.maybeCopyOf } : {}),
+  };
+}
