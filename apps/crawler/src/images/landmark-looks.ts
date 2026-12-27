@@ -17,8 +17,27 @@ const LOOK_WORDS =
   /\b(röd\w*|vit\w*|gul\w*|grå\w*|svart\w*|torn\w*|hörntorn\w*|spir\w*|lanternin\w*|kupol\w*|cistern\w*|rund\w*|valv\w*|gavel\w*|tak\w*|sten\w*|trä\w*|räcke\w*|fönster\w*|fasad\w*|skylt\w*|fors\w*|damm\w*|långa|stor\w*|liten|lilla|mindre|fristående)\b/giu;
 const lookScore = (look: string) => look.match(LOOK_WORDS)?.length ?? 0;
 
-/** The first clause of an evidence string: the part about the picture, before "; sidan nämner …". */
-const firstClause = (evidence: string) => (evidence.split(";")[0] ?? "").trim().replace(/\.$/, "");
+/**
+ * Words that point at a source rather than at what is seen (#357): the page, its facts or caption,
+ * the file name, OSM, the gazetteer, the nearby list, or an earlier look ("som kyrkans look").
+ */
+const SOURCE_WORDS =
+  /\b(nearby|sidan\w*|sidans|page|nämn\w*|enligt|fakta|bildtext\w*|caption|filnamn\w*|osm|gazetteer\w*|look\w*|kopi\w*)\b/iu;
+
+/**
+ * Only the visual part of an evidence string: its first clause (before "; sidan nämner …"), with
+ * every comma part that names a source dropped ("Gul kyrka med högt torn, i nearby" → "Gul kyrka
+ * med högt torn"). Empty when the first part itself is about a source.
+ */
+export const visualLook = (evidence: string) => {
+  const parts = (evidence.split(";")[0] ?? "").trim().replace(/\.$/, "").split(/,\s*/);
+  const kept = [];
+  for (const part of parts) {
+    if (SOURCE_WORDS.test(part)) break;
+    kept.push(part);
+  }
+  return kept.join(", ").trim();
+};
 
 export function landmarkLooks(
   scenes: readonly ImageScene[],
@@ -31,7 +50,7 @@ export function landmarkLooks(
     for (const p of s.places.filter((p) => p.via === "landmark"))
       byName.set(p.name, [
         ...(byName.get(p.name) ?? []),
-        { look: firstClause(p.evidence), imageUrl: s.url },
+        { look: visualLook(p.evidence), imageUrl: s.url },
       ]);
   }
   return [...byName]
