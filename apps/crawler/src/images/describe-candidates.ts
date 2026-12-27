@@ -48,18 +48,41 @@ const located = (page: PageExtraction, names: readonly string[]): LocatedPlace[]
 /** A stable shuffle: the same images come up every run, spread over many pages and sections. */
 const hash = (s: string) => createHash("sha1").update(s).digest("hex");
 
+/** Jev's scores, or none for a failed classification (`in` narrows the union). */
+const scores = (cls: ImageClassification | undefined) =>
+  cls !== undefined && "buildingVisible" in cls ? cls : undefined;
+
 /**
- * The queue rank, lowest first: captions that name the camera spot, then (#217) images tied to two
- * or more located places with at least one tall landmark, building views first, then (#215) one
- * located place (building views first), then several places, then old photos, then the rest.
+ * The queue tier, lowest first (#314). Batch 13 got 0 camera points in 110 images: the v9 order
+ * served event, portrait and indoor photos. Now outdoor views of located places come first:
+ * 0. captions that name the camera spot;
+ * 1. page facts name a located place, Jev sees a building (`buildingVisible` > 0.5), not people;
+ * 2. the same, but people are the subject (a group in front of a located house);
+ * 3. outdoor views with no located place; 4. other non-people images;
+ * 5. people in front of an unlocated building; 6. portraits, indoor and event photos (low
+ *    `buildingVisible`, `peopleSubject` high) last.
  */
-const rank = (c: DescribeCandidate, cls: ImageClassification | undefined): number => {
+export const tier = (c: DescribeCandidate, cls: ImageClassification | undefined): number => {
   if (namesCameraSpot(c)) return 0;
-  const building = isBuildingView(cls);
-  if (hasTwoLandmarkFix(c)) return building ? 1 : 2;
-  if (c.located.length === 1) return building ? 3 : 4;
-  if (c.located.length > 1) return building ? 5 : 6;
-  return isOldPhoto(c) ? 7 : 8;
+  const s = scores(cls);
+  const outdoor = (s?.buildingVisible ?? 0) > 0.5;
+  const people = (s?.peopleSubject ?? 0) >= 0.5;
+  const isLocated = c.located.length > 0;
+  if (isLocated && outdoor) return people ? 2 : 1;
+  if (outdoor && !people) return 3;
+  if (!people) return 4;
+  return outdoor ? 5 : 6;
+};
+
+/**
+ * Inside a tier: two located places with a tall landmark first (#217), then building views
+ * (`isBuildingView`, #215), then one located place, then old photos, then the rest.
+ */
+const subRank = (c: DescribeCandidate, cls: ImageClassification | undefined): number => {
+  if (hasTwoLandmarkFix(c)) return 0;
+  if (isBuildingView(cls)) return 1;
+  if (c.located.length > 0) return 2;
+  return isOldPhoto(c) ? 3 : 4;
 };
 
 /**
@@ -70,10 +93,10 @@ const rank = (c: DescribeCandidate, cls: ImageClassification | undefined): numbe
 const SERIES = 3;
 
 /**
- * Showable images not described yet, at most one per page, in `rank` order. Within a rank, pages
- * with none described yet come first (#273), then older photos (no year last), then a stable
- * shuffled order. Pages that are a series (`SERIES`) go last, except captions that name the spot.
- * Last, `mixRuns` interleaves site sections and places within each run of 10 (#309).
+ * Showable images not described yet, at most one per page, in `tier` order (#314). Within a tier,
+ * pages that are a series (`SERIES`) go last, then `subRank`, then pages with none described yet
+ * first (#273), then older photos (no year last), then a stable shuffled order. Last, `mixRuns`
+ * interleaves site sections and places within each run of 10 (#309), inside one tier only.
  *
  * `queued` is the real queue size (#273): every showable image not described yet, counted once.
  * `candidates.length` counts pages, so it only drops when a page's last image is described.
@@ -89,11 +112,13 @@ export function describeCandidates(opts: {
   const imagesByPage = new Map(opts.frontier.map((e) => [e.url, e.images ?? []]));
   const described = (c: DescribeCandidate) => opts.describedPerPage?.get(c.page.sourceUrl) ?? 0;
   const series = (c: DescribeCandidate) => (described(c) >= SERIES && !namesCameraSpot(c) ? 1 : 0);
-  const rankOf = (c: DescribeCandidate) => rank(c, opts.classes.get(c.image.url));
+  const tierOf = (c: DescribeCandidate) => tier(c, opts.classes.get(c.image.url));
+  const subOf = (c: DescribeCandidate) => subRank(c, opts.classes.get(c.image.url));
   const yearOf = (c: DescribeCandidate) => photoYear(c) ?? 9999;
   const order = (a: DescribeCandidate, b: DescribeCandidate) =>
+    tierOf(a) - tierOf(b) ||
     series(a) - series(b) ||
-    rankOf(a) - rankOf(b) ||
+    subOf(a) - subOf(b) ||
     Math.min(described(a), 1) - Math.min(described(b), 1) ||
     yearOf(a) - yearOf(b) ||
     hash(a.image.url).localeCompare(hash(b.image.url));
@@ -120,8 +145,9 @@ export function describeCandidates(opts: {
       seen.add(best.image.url);
     }
   }
-  // Then interleave sections and places so a run of 10 is not one series (#309, describe-mix.ts).
-  return { candidates: mixRuns(out.sort(order)), queued: queued.size };
+  // Then interleave sections and places so a run of 10 is not one series (#309, describe-mix.ts),
+  // without pulling a later tier forward (#314).
+  return { candidates: mixRuns(out.sort(order), tierOf), queued: queued.size };
 }
 
 /** Rough metres between two points: fine at Nykarleby's latitude for a few kilometres. */
