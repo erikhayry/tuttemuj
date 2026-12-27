@@ -35,6 +35,12 @@ export function checkScenes(data: AuditData): AuditFinding[] {
           "era-clashes-page-year",
           `${url} on ${page.sourceUrl}: page year ${f.year} is ${ERA_CLASH_YEARS}+ years from the ${scene?.era?.decade}s we saw`,
         );
+      // The describer saw the picture contradict the page year (#362): builders drop it too.
+      else if (f.year !== undefined && scene?.yearMismatch)
+        warn(
+          "year-mismatch-page-year",
+          `${url} on ${page.sourceUrl}: page year ${f.year} does not fit the picture (yearMismatch)`,
+        );
     }
 
   for (const s of data.scenes) {

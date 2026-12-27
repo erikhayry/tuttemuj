@@ -8,13 +8,13 @@ import type {
   PlaceEntity,
 } from "@tuttemuj/schema";
 import {
-  eraClashes,
   GazetteerKind,
   IsoDateTime,
   isShowableImage,
   normalizeName,
   PageType,
   PersonPlaceRelationKind,
+  pageYearClashes,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 
@@ -365,9 +365,10 @@ export function buildRows(
           id,
           page_url: page.sourceUrl,
           image_number: image.image,
-          // The column has no "circa", so a clashing year (an article's year on an old photo) is
+          // The column has no "circa", so a clashing year (an article's year on an old photo, or one
+          // the describer flagged `yearMismatch`) is
           // left out rather than replaced by a decade.
-          year: eraClashes(image.year, scene) ? null : (image.year ?? null),
+          year: pageYearClashes(image.year, scene) ? null : (image.year ?? null),
         }),
       );
       const ids = new Set(image.places.flatMap((name) => [...placeIdsFor(page, name)]));
