@@ -144,3 +144,23 @@ export function nearbyPlaces(
     .sort((a, b) => (a.metres ?? 0) - (b.metres ?? 0))
     .slice(0, max);
 }
+
+/**
+ * Tall landmarks seen from far across town (#282). `--brief` adds them to `nearby` on top of the
+ * closest places, so a camera point is not blocked when Storbron or the water tower is in view but
+ * more than 8 places away. Gazetteer names.
+ */
+export const TALL_LANDMARKS = ["storbron", "vattentornet", "kyrkan", "klockstapeln", "normen"];
+
+/** Located tall landmarks within `radius` metres of a point, nearest first. */
+export const tallLandmarksNear = (
+  entries: readonly GazetteerEntry[],
+  at: GeoPoint,
+  radius = 1500,
+): LocatedPlace[] =>
+  nearbyPlaces(
+    entries.filter((e) => TALL_LANDMARKS.includes(e.name)),
+    at,
+    radius,
+    TALL_LANDMARKS.length,
+  );

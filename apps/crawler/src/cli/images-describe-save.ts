@@ -2,7 +2,8 @@
  * Check Claude's drafts in .cache/images-describe/drafts.json, append them to
  * data/derived/image-scenes.jsonl and delete the temporary JPEGs `images:describe-next` fetched.
  *
- * Checks: every draft is an image of the current batch; every place is a gazetteer name; a camera
+ * Checks: every draft is an image of the current batch; every place is a gazetteer name (an alternate
+ * name of exactly one entry is saved as that entry's name, #282); a camera
  * point is only worked out from located gazetteer places; `sameAs` names a described image. Tasks
  * that `images:describe-next` found to be byte-identical copies (`copyOf`) get a copy of that row,
  * so both pages link to it (#213). A colour hint without `colourised` is only warned about.
@@ -21,6 +22,7 @@ import {
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
+import { canonicalName } from "../gazetteer/canonical.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 import { appendJsonl, readJsonl } from "../jsonl.ts";
 import { releaseLock } from "../site-lock.ts";
@@ -37,7 +39,7 @@ const drafts = Schema.decodeUnknownSync(Schema.Array(ImageSceneDraft))(
 );
 
 const entries = await readGazetteerEntries(config.DATA_DIR);
-const names = new Set(entries.map((e) => e.name));
+const canonical = canonicalName(entries);
 const locatedNames = new Set(entries.filter((e) => e.location).map((e) => e.name));
 const inBatch = new Set(batch.filter((t) => !t.copyOf).map((t) => t.url));
 const path = join(config.DATA_DIR, "derived", "image-scenes.jsonl");
@@ -47,10 +49,10 @@ const draftByUrl = new Map(drafts.map((d) => [d.url, d]));
 const problems = drafts.flatMap((d) => [
   ...(inBatch.has(d.url) ? [] : [`${d.url}: not in the current batch`]),
   ...d.places
-    .filter((p) => !names.has(normalizeName(p.name)))
+    .filter((p) => !canonical(p.name))
     .map((p) => `${d.url}: place "${p.name}" is not a gazetteer name`),
   ...(d.camera?.fromPlaces ?? [])
-    .filter((n) => !locatedNames.has(normalizeName(n)))
+    .filter((n) => !locatedNames.has(canonical(n) ?? normalizeName(n)))
     .map((n) => `${d.url}: camera place "${n}" has no coordinates in the gazetteer`),
   ...(d.sameAs && !scenes.has(d.sameAs) && !draftByUrl.has(d.sameAs)
     ? [`${d.url}: sameAs ${d.sameAs} is not described`]
@@ -67,16 +69,16 @@ if (problems.length > 0) {
 }
 
 const describedAt = new Date().toISOString();
+// Every name passed the checks above, so `canonical` finds it.
+const toName = (name: string) => canonical(name) ?? normalizeName(name);
 const fingerprints = new Map(batch.flatMap((t) => (t.fingerprint ? [[t.url, t.fingerprint]] : [])));
 for (const d of drafts) {
   const fingerprint = fingerprints.get(d.url);
   await appendJsonl(path, {
     ...(fingerprint ? { fingerprint } : {}),
     ...d,
-    places: d.places.map((p) => ({ ...p, name: normalizeName(p.name) })),
-    ...(d.camera
-      ? { camera: { ...d.camera, fromPlaces: d.camera.fromPlaces.map(normalizeName) } }
-      : {}),
+    places: d.places.map((p) => ({ ...p, name: toName(p.name) })),
+    ...(d.camera ? { camera: { ...d.camera, fromPlaces: d.camera.fromPlaces.map(toName) } } : {}),
     skillVersion: IMAGE_DESCRIBE_VERSION,
     describedAt,
   });
