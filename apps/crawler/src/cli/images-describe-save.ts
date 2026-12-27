@@ -8,7 +8,9 @@
  * point is only worked out from located gazetteer places; `sameAs` names a described image. Tasks
  * that `images:describe-next` found to be byte-identical copies (`copyOf`) get a copy of that row,
  * so both pages link to it (#213). A colour hint without `colourised` is only warned about (softly
- * when only the file name hints, #319).
+ * when only the file name hints, #319). A mirrored scan gets no bearing (#340). A draft for an image
+ * that already has a row (a re-describe, data/sources/image-redescribe.json) is appended too: the
+ * later row wins (`latestScenes`).
  * Gives back the site-fetch lock (#285) once the images are deleted (#132).
  *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-save
@@ -65,6 +67,8 @@ const problems = drafts.flatMap((d) => [
     : []),
   // An AI-generated picture shows nothing that was there (#273): no camera point, no era.
   ...(d.aiGenerated && (d.camera || d.era) ? [`${d.url}: aiGenerated with a camera or era`] : []),
+  // Left and right are swapped in a mirrored scan (#340): a point may hold, a bearing never.
+  ...(d.mirrored && d.camera?.bearing !== undefined ? [`${d.url}: mirrored with a bearing`] : []),
 ]);
 // A hint from the caption words is worth a second look; a file name ending in "c" alone is weak
 // (#319: many are native colour photos), so it is only mentioned, softly.
@@ -125,9 +129,10 @@ await rm(join(cacheDir, "batch.json"));
 await rm(join(cacheDir, "drafts.json"));
 await releaseLock(config, "images:describe");
 const counts = {
+  replaced: drafts.filter((d) => scenes.has(d.url)).length,
   places: drafts.filter((d) => d.places.length > 0).length,
   camera: drafts.filter((d) => d.camera).length,
 };
 console.log(
-  `Saved ${drafts.length} of ${inBatch.size} images (+${copied} copies): ${counts.places} with places, ${counts.camera} with a camera point. Temp images deleted.`,
+  `Saved ${drafts.length} of ${inBatch.size} images (+${copied} copies, ${counts.replaced} re-described): ${counts.places} with places, ${counts.camera} with a camera point. Temp images deleted.`,
 );

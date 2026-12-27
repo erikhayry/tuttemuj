@@ -6,7 +6,7 @@ import { GeoPoint } from "./gazetteer.ts";
 import { IsoDateTime, SourceUrl } from "./source.ts";
 
 /** Must equal `version` in .claude/skills/images-describe/SKILL.md. */
-export const IMAGE_DESCRIBE_VERSION = 11;
+export const IMAGE_DESCRIBE_VERSION = 12;
 
 /** Our own words, kept short so they can never turn into page text. */
 const Evidence = Schema.NonEmptyString.check(Schema.isMaxLength(300));
@@ -129,6 +129,11 @@ export const ImageSceneDraft = Schema.Struct({
    * calls AI-generated. No camera point and no era: nothing in it is evidence.
    */
   aiGenerated: Schema.optionalKey(Schema.Literal(true)),
+  /**
+   * A mirror-image scan (#340): left and right are swapped (text reads backwards, a known street
+   * runs the wrong way). The camera may keep its point but never a bearing; the builders drop one.
+   */
+  mirrored: Schema.optionalKey(Schema.Literal(true)),
   places: Schema.Array(ImageScenePlace),
   camera: Schema.optionalKey(ImageCamera),
   landmarks: Schema.Array(Landmark),
