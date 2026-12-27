@@ -8,6 +8,7 @@ import { join } from "node:path";
 import {
   Badge,
   BadgeThemesFile,
+  currentScenes,
   ImageClassification,
   ImageReviews,
   ImageScene,
@@ -15,7 +16,6 @@ import {
   PlaceEntity,
   type Theme,
   Viewpoints,
-  withSameAsCameras,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
@@ -59,8 +59,8 @@ const readThemes = async (): Promise<Inputs["themes"]> => {
   return byTheme;
 };
 
-// Rows linked by `sameAs` share a camera point (#319).
-const scenes = withSameAsCameras(
+// Latest row per image, `sameAs` cameras shared (#319), no bearing from a mirrored scan (#340).
+const scenes = currentScenes(
   await readJsonl(join(DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene),
 );
 const viewpoints = Schema.decodeUnknownSync(Viewpoints)(

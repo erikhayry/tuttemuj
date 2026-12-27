@@ -5,6 +5,7 @@
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
+  currentScenes,
   FrontierEntry,
   GemReviews,
   ImageClassification,
@@ -15,7 +16,6 @@ import {
   PersonEntity,
   PlaceEntity,
   Viewpoints,
-  withSameAsCameras,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
@@ -58,10 +58,8 @@ const ctx = buildContext({
   frontier: await readJsonl(join(data, "frontier.jsonl"), FrontierEntry),
   imageClasses: await readJsonl(join(data, "images.jsonl"), ImageClassification),
   // Image scenes from #131 (camera points, decades); a missing file means none yet.
-  // Rows linked by `sameAs` share a camera point (#319).
-  scenes: withSameAsCameras(
-    await readJsonl(join(data, "derived", "image-scenes.jsonl"), ImageScene),
-  ),
+  // The latest row per image, `sameAs` cameras shared (#319), mirrored bearings dropped (#340).
+  scenes: currentScenes(await readJsonl(join(data, "derived", "image-scenes.jsonl"), ImageScene)),
   imageReviews: await json("sources/image-reviews.json", ImageReviews),
   viewpoints: await json("sources/viewpoints.json", Viewpoints),
 });

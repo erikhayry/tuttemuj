@@ -1,0 +1,56 @@
+// Pick how key landmarks look from our own saved descriptions (#340). Pure, so the build is
+// deterministic: the same rows always give the same file.
+import type { ImageScene, LandmarkLooks } from "@tuttemuj/schema";
+
+/** At most this many landmarks, and only ones recognised in at least `MIN_SIGHTINGS` pictures. */
+export const MAX_LANDMARKS = 12;
+const MIN_SIGHTINGS = 3;
+const LOOKS_PER_LANDMARK = 4;
+/** A clause shorter than this says too little about how the thing looks ("Bron syns."). */
+const MIN_LOOK_LENGTH = 25;
+
+/**
+ * Words about shape, colour and material: a clause with more of them says more about the look than
+ * one that only says where the thing is ("syns till höger").
+ */
+const LOOK_WORDS =
+  /\b(röd\w*|vit\w*|gul\w*|grå\w*|svart\w*|torn\w*|hörntorn\w*|spir\w*|lanternin\w*|kupol\w*|cistern\w*|rund\w*|valv\w*|gavel\w*|tak\w*|sten\w*|trä\w*|räcke\w*|fönster\w*|fasad\w*|skylt\w*|fors\w*|damm\w*|långa|stor\w*|liten|lilla|mindre|fristående)\b/giu;
+const lookScore = (look: string) => look.match(LOOK_WORDS)?.length ?? 0;
+
+/** The first clause of an evidence string: the part about the picture, before "; sidan nämner …". */
+const firstClause = (evidence: string) => (evidence.split(";")[0] ?? "").trim().replace(/\.$/, "");
+
+export function landmarkLooks(
+  scenes: readonly ImageScene[],
+  /** Rows waiting to be described again: their words are suspect, so they are left out. */
+  skip: ReadonlySet<string>,
+): LandmarkLooks {
+  const byName = new Map<string, { look: string; imageUrl: string }[]>();
+  for (const s of scenes) {
+    if (skip.has(s.url) || s.aiGenerated) continue;
+    for (const p of s.places.filter((p) => p.via === "landmark"))
+      byName.set(p.name, [
+        ...(byName.get(p.name) ?? []),
+        { look: firstClause(p.evidence), imageUrl: s.url },
+      ]);
+  }
+  return [...byName]
+    .filter(([, seen]) => seen.length >= MIN_SIGHTINGS)
+    .sort(([a, x], [b, y]) => y.length - x.length || a.localeCompare(b))
+    .slice(0, MAX_LANDMARKS)
+    .map(([name, seen]) => {
+      // Most look words first, then the longest; one per wording (copies repeat their row's words).
+      const unique = new Map<string, { look: string; imageUrl: string }>();
+      for (const l of seen.filter((l) => l.look.length >= MIN_LOOK_LENGTH))
+        if (!unique.has(l.look.toLowerCase())) unique.set(l.look.toLowerCase(), l);
+      const looks = [...unique.values()]
+        .sort(
+          (a, b) =>
+            lookScore(b.look) - lookScore(a.look) ||
+            b.look.length - a.look.length ||
+            a.imageUrl.localeCompare(b.imageUrl),
+        )
+        .slice(0, LOOKS_PER_LANDMARK);
+      return { name, sightings: seen.length, looks };
+    });
+}

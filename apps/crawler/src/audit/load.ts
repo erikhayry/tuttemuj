@@ -6,6 +6,7 @@ import {
   FrontierEntry,
   GazetteerEntry,
   ImageScene,
+  latestScenes,
   PageExtraction,
   PersonEntity,
   PersonNotSame,
@@ -72,7 +73,8 @@ export async function loadAuditData(dataDir: string) {
     dateReviews: Schema.decodeUnknownSync(Schema.Array(DateReview))(
       await readJson(join(dataDir, "sources/date-reviews.json")),
     ),
-    scenes: await readJsonl(join(dataDir, "derived/image-scenes.jsonl"), ImageScene),
+    // A re-described image has a newer row that replaces the old one (#340).
+    scenes: latestScenes(await readJsonl(join(dataDir, "derived/image-scenes.jsonl"), ImageScene)),
   };
 }
 

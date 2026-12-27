@@ -6,6 +6,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import {
   Badge,
+  currentScenes,
   Gem,
   ImageScene,
   PlaceEntity,
@@ -13,7 +14,6 @@ import {
   WebCameraPoints,
   WebGems,
   WebPlaces,
-  withSameAsCameras,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 
@@ -65,8 +65,8 @@ const places = Object.fromEntries(
 // subject and evidence (our own words, but text) stay out. One point per image.
 const cameras = [
   ...new Map(
-    // Rows linked by `sameAs` share a camera point (#319).
-    withSameAsCameras(
+    // Latest row per image, `sameAs` cameras shared (#319), no bearing from a mirrored scan (#340).
+    currentScenes(
       readFileSync(new URL("data/derived/image-scenes.jsonl", root), "utf8")
         .split("\n")
         .filter((line) => line.trim() !== "")

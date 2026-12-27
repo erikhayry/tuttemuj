@@ -109,11 +109,14 @@ export function describeCandidates(opts: {
   done: ReadonlySet<string>;
   /** Described images per page URL. */
   describedPerPage?: ReadonlyMap<string, number>;
+  /** Images to describe again (#340): handed out before every tier. Not in `done`. */
+  redo?: ReadonlySet<string>;
 }): { candidates: DescribeCandidate[]; queued: number } {
   const imagesByPage = new Map(opts.frontier.map((e) => [e.url, e.images ?? []]));
   const described = (c: DescribeCandidate) => opts.describedPerPage?.get(c.page.sourceUrl) ?? 0;
   const series = (c: DescribeCandidate) => (described(c) >= SERIES && !namesCameraSpot(c) ? 1 : 0);
-  const tierOf = (c: DescribeCandidate) => tier(c, opts.classes.get(c.image.url));
+  const tierOf = (c: DescribeCandidate) =>
+    opts.redo?.has(c.image.url) ? -1 : tier(c, opts.classes.get(c.image.url));
   const subOf = (c: DescribeCandidate) => subRank(c, opts.classes.get(c.image.url));
   const lowOf = (c: DescribeCandidate) => lowered(c, opts.classes.get(c.image.url));
   const yearOf = (c: DescribeCandidate) => photoYear(c) ?? 9999;
@@ -142,10 +145,11 @@ export function describeCandidates(opts: {
         { image, page, ...(fact ? { fact } : {}), located: located(page, fact?.places ?? []) },
       ];
     });
-    const best = options.sort(order)[0];
-    if (best) {
-      out.push(best);
-      seen.add(best.image.url);
+    // One per page, except re-describes (#340): two on one page both go first.
+    const [best, ...rest] = options.sort(order);
+    for (const c of best ? [best, ...rest.filter((c) => opts.redo?.has(c.image.url))] : []) {
+      out.push(c);
+      seen.add(c.image.url);
     }
   }
   // Then interleave sections and places so a run of 10 is not one series (#309, describe-mix.ts),

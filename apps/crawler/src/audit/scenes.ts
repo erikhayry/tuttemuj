@@ -25,6 +25,11 @@ export function checkScenes(data: AuditData): AuditFinding[] {
       warn("ai-with-era", `${s.url}: AI-generated but dated ${s.era.decade}s`);
     if (s.aiGenerated && s.camera)
       warn("ai-with-camera", `${s.url}: AI-generated but has a camera point`);
+    if (s.mirrored && s.camera?.bearing !== undefined)
+      warn(
+        "mirrored-with-bearing",
+        `${s.url}: mirrored scan with a camera bearing (dropped by builders)`,
+      );
     if (!s.camera) continue;
     const from = s.camera.fromPlaces.map((n) => byName.get(n.toLowerCase())?.location);
     const located = from.filter((l) => l !== undefined);

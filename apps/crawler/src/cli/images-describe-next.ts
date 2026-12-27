@@ -30,6 +30,7 @@ import {
   ImageClassification,
   type ImageDescribeTask,
   ImageScene,
+  latestScenes,
   PageExtraction,
   PlaceOsmFile,
 } from "@tuttemuj/schema";
@@ -44,6 +45,7 @@ import { describeOutput } from "../images/describe-output.ts";
 import { dHash } from "../images/dhash.ts";
 import { findCopy, nameKey, nearCopy } from "../images/find-copy.ts";
 import { prepareImage } from "../images/prepare.ts";
+import { readRedescribes } from "../images/redescribe.ts";
 import { readJsonl } from "../jsonl.ts";
 import { acquireLock, heldMessage, LOCK_HELD_EXIT } from "../site-lock.ts";
 
@@ -73,7 +75,14 @@ const classes = new Map(
     c,
   ]),
 );
-const scenes = await readJsonl(join(config.DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
+const allScenes = await readJsonl(
+  join(config.DATA_DIR, "derived", "image-scenes.jsonl"),
+  ImageScene,
+);
+// Re-describes (#340): listed images whose latest row is older than the entry go first, and their
+// new row wins over the old one (`latestScenes`).
+const redo = await readRedescribes(config.DATA_DIR, allScenes);
+const scenes = latestScenes(allScenes);
 const frontier = await readJsonl(join(config.DATA_DIR, "frontier.jsonl"), FrontierEntry);
 const entries = await readGazetteerEntries(config.DATA_DIR);
 const canonical = canonicalName(entries);
@@ -96,8 +105,9 @@ const { candidates, queued } = describeCandidates({
   pages,
   frontier: frontier.filter((e) => e.status === "fetched"),
   classes,
-  done: new Set(scenes.map((s) => s.url)),
+  done: new Set(scenes.map((s) => s.url).filter((u) => !redo.has(u))),
   describedPerPage,
+  redo: new Set(redo.keys()),
 });
 
 // Copies (#213): a byte-identical file (same SHA-1) is linked to the row already described, without
@@ -159,7 +169,9 @@ for (const c of candidates) {
     await rm(src, { force: true });
   }
   const task = { url: c.image.url, pageUrl: c.page.sourceUrl, jpgPath, fingerprint };
-  const copyOf = fingerprint && bySha1.get(fingerprint.sha1);
+  // A re-described image matches its own old row (and that row's copies): never a copy (#340).
+  const isRedo = redo.has(c.image.url);
+  const copyOf = !isRedo && fingerprint ? bySha1.get(fingerprint.sha1) : undefined;
   if (copyOf) {
     // Nothing for Claude to look at: images:describe-save copies the described row.
     tasks.push({ ...task, copyOf });
@@ -168,8 +180,9 @@ for (const c of candidates) {
     continue;
   }
   if (fingerprint) bySha1.set(fingerprint.sha1, c.image.url);
+  const sameName = byName.get(fileName(c.image.url));
   const maybeCopyOf =
-    byName.get(fileName(c.image.url)) ??
+    (sameName !== c.image.url ? sameName : undefined) ??
     stemCopy(c.image.url) ??
     findCopy(byHash, fingerprint?.dhash, c.image.url) ??
     nearCopy(byHash, fingerprint?.dhash, c.image.url);
@@ -185,8 +198,8 @@ for (const c of candidates) {
     ...(colourHint ? { colourHint: true as const } : {}),
     ...(hintByName ? { colourHintByName: true as const } : {}),
   });
-  out.push(
-    describeOutput(c, {
+  out.push({
+    ...describeOutput(c, {
       jpgPath,
       entries,
       osmCentres,
@@ -197,8 +210,12 @@ for (const c of candidates) {
       brief,
       classification: classes.get(c.image.url),
     }),
+    // Our own note on what the old row got wrong; the new draft replaces that row.
+    ...(isRedo ? { redescribe: redo.get(c.image.url) } : {}),
+  });
+  console.error(
+    `${tasks.length - copies}/${count} ${c.image.url}${isRedo ? " (re-describe)" : ""}`,
   );
-  console.error(`${tasks.length - copies}/${count} ${c.image.url}`);
 }
 
 const batchDir = join(config.CACHE_DIR, "images-describe");
