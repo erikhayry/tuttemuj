@@ -10,14 +10,9 @@
  */
 import type { GazetteerEntry, ImageClassification } from "@tuttemuj/schema";
 import type { PlaceTarget } from "../entities/place-target.ts";
-import {
-  type DescribeCandidate,
-  type LocatedPlace,
-  nearbyPlaces,
-  tallLandmarksNear,
-  tier,
-} from "./describe-candidates.ts";
+import { type DescribeCandidate, type LocatedPlace, tier } from "./describe-candidates.ts";
 import { lowered, namesCameraSpot } from "./describe-hints.ts";
+import { nearbyPlaces, tallLandmarksNear } from "./describe-nearby.ts";
 
 /** An OSM building centroid for a gazetteer name (`centre` in data/sources/place-osm.json). */
 export type OsmCentre = { lat: number; lng: number; osm: string };
