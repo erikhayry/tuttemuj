@@ -2,7 +2,8 @@
  * Check Claude's drafts in .cache/images-describe/drafts.json, append them to
  * data/derived/image-scenes.jsonl and delete the temporary JPEGs `images:describe-next` fetched.
  *
- * Checks: every draft is an image of the current batch; every place is a gazetteer name (an alternate
+ * Checks: every draft is an image of the current batch, with that batch entry's `pageUrl` (#327: batch
+ * 15 saved 7 rows with another image's page); every place is a gazetteer name (an alternate
  * name of exactly one entry is saved as that entry's name, #282); a camera
  * point is only worked out from located gazetteer places; `sameAs` names a described image. Tasks
  * that `images:describe-next` found to be byte-identical copies (`copyOf`) get a copy of that row,
@@ -42,13 +43,17 @@ const drafts = Schema.decodeUnknownSync(Schema.Array(ImageSceneDraft))(
 const entries = await readGazetteerEntries(config.DATA_DIR);
 const canonical = canonicalName(entries);
 const locatedNames = new Set(entries.filter((e) => e.location).map((e) => e.name));
-const inBatch = new Set(batch.filter((t) => !t.copyOf).map((t) => t.url));
+// URL → batch entry, so a draft is checked against the page it was handed out for (#327).
+const inBatch = new Map(batch.filter((t) => !t.copyOf).map((t) => [t.url, t]));
 const path = join(config.DATA_DIR, "derived", "image-scenes.jsonl");
 const scenes = new Map((await readJsonl(path, ImageScene)).map((s) => [s.url, s]));
 const draftByUrl = new Map(drafts.map((d) => [d.url, d]));
 
 const problems = drafts.flatMap((d) => [
-  ...(inBatch.has(d.url) ? [] : [`${d.url}: not in the current batch`]),
+  ...(inBatch.has(d.url) ? [] : [`${d.url}: image URL not in the current batch`]),
+  ...(inBatch.has(d.url) && inBatch.get(d.url)?.pageUrl !== d.pageUrl
+    ? [`${d.url}: pageUrl ${d.pageUrl} is not the batch's ${inBatch.get(d.url)?.pageUrl}`]
+    : []),
   ...d.places
     .filter((p) => !canonical(p.name))
     .map((p) => `${d.url}: place "${p.name}" is not a gazetteer name`),

@@ -77,3 +77,45 @@ export const hasTwoLandmarkFix = (c: Pick<DescribeCandidate, "located">): boolea
   const names = new Set(c.located.map((p) => p.gazetteer ?? p.name));
   return names.size > 1 && [...names].some((n) => TALL.test(n));
 };
+
+/**
+ * Is the photo likely indoors, or at least not a clear outdoor view (#327)? Jev has no indoor
+ * question, and an exhibition photo got `buildingVisible` 0.89 in batch 15. On the images described
+ * by 2026-12-27, outdoor views sit at 0.94 or more (lower quartile), rooms and exhibitions at a
+ * median of 0.77; below 0.9 only 2% got a camera point, against 13% above. So: `buildingVisible`
+ * under 0.9, or caption words for a room or an inside view. The page title is left out: a page about
+ * a house holds outdoor views too.
+ */
+const WEAK_BUILDING = 0.9;
+const INDOOR =
+  /(^|[^a-zåäö])(interiör\w*|inomhus|inifrån|inne +i|utställning\w*|salen|festsalen|matsalen|klassrummet|köket|kammaren|vardagsrummet|salongen|butiken)($|[^a-zåäö])/i;
+export const looksIndoor = (
+  c: Pick<DescribeCandidate, "image">,
+  cls: ImageClassification | undefined,
+): boolean =>
+  (cls !== undefined && "buildingVisible" in cls && cls.buildingVisible < WEAK_BUILDING) ||
+  INDOOR.test(c.image.alt ?? "");
+
+/**
+ * Is the photo clearly modern, from 2000 on (#327)? Batch 15 ran into 2006–2024 photos after about
+ * 40 images, and photo gems need old photos. The photo's year (`photoYear`); else a 20xx year or a
+ * digital camera's numbering (DSC_1234, IMG_1234, P1010123) in the file name, or the town's 400-year
+ * jubilee (2020) in the caption or file name. On the described images with an era: 841 of 919 from
+ * 2000 on are caught, and none older.
+ */
+const MODERN_FILE = /(^|[^0-9])20[0-2][0-9]($|[^0-9])|^(dsc[nf]?|img|p\d{3})_?\d{3,}/i;
+const JUBILEE = /400[ -]?(år|ar)|400-års/i;
+export const looksModern = (c: Pick<DescribeCandidate, "image" | "fact">): boolean => {
+  const year = photoYear(c);
+  if (year !== undefined) return year >= 2000;
+  const file = new URL(c.image.url).pathname.split("/").pop() ?? "";
+  return MODERN_FILE.test(file) || JUBILEE.test(c.image.alt ?? "") || JUBILEE.test(file);
+};
+
+/**
+ * How far down a tier an image goes (#327), 0 first: 1 clearly modern (`looksModern`), 2 likely
+ * indoor or a weak building view (`looksIndoor`), 3 both. Indoors no camera point can be worked out;
+ * modern photos make no photo gems. They stay in the queue, only behind the rest of their tier.
+ */
+export const lowered = (c: DescribeCandidate, cls: ImageClassification | undefined): number =>
+  (looksIndoor(c, cls) ? 2 : 0) + (looksModern(c) ? 1 : 0);

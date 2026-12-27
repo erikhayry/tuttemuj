@@ -13,6 +13,7 @@ import {
   hasTwoLandmarkFix,
   isBuildingView,
   isOldPhoto,
+  lowered,
   namesCameraSpot,
   photoYear,
 } from "./describe-hints.ts";
@@ -94,7 +95,7 @@ const SERIES = 3;
 
 /**
  * Showable images not described yet, at most one per page, in `tier` order (#314). Within a tier,
- * pages that are a series (`SERIES`) go last, then `subRank`, then pages with none described yet
+ * indoor and modern photos go last (`lowered`, #327), then pages that are a series (`SERIES`) go last, then `subRank`, then pages with none described yet
  * first (#273), then older photos (no year last), then a stable shuffled order. Last, `mixRuns`
  * interleaves site sections and places within each run of 10 (#309), inside one tier only.
  *
@@ -114,9 +115,11 @@ export function describeCandidates(opts: {
   const series = (c: DescribeCandidate) => (described(c) >= SERIES && !namesCameraSpot(c) ? 1 : 0);
   const tierOf = (c: DescribeCandidate) => tier(c, opts.classes.get(c.image.url));
   const subOf = (c: DescribeCandidate) => subRank(c, opts.classes.get(c.image.url));
+  const lowOf = (c: DescribeCandidate) => lowered(c, opts.classes.get(c.image.url));
   const yearOf = (c: DescribeCandidate) => photoYear(c) ?? 9999;
   const order = (a: DescribeCandidate, b: DescribeCandidate) =>
     tierOf(a) - tierOf(b) ||
+    lowOf(a) - lowOf(b) ||
     series(a) - series(b) ||
     subOf(a) - subOf(b) ||
     Math.min(described(a), 1) - Math.min(described(b), 1) ||
