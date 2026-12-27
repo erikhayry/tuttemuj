@@ -49,6 +49,28 @@ export const tallLandmarksNear = (
     TALL_LANDMARKS.length,
   );
 
+/**
+ * Tall landmarks within 1.5 km of `centre` or of any of `alsoNear` (#370), nearest to `centre`
+ * first, `metres` measured from `centre`. Used when `centre` is only the page's anchor (#365): a list
+ * page's first place can lie far out of town (alven18.jpg: Alön, 8 km) while other page places sit
+ * by the church, so klockstapeln never showed up although it is in the picture.
+ */
+export const tallLandmarksNearAny = (
+  entries: readonly GazetteerEntry[],
+  centre: GeoPoint,
+  alsoNear: readonly GeoPoint[],
+): LocatedPlace[] => {
+  const names = new Set(
+    [centre, ...alsoNear].flatMap((p) => tallLandmarksNear(entries, p).map((l) => l.name)),
+  );
+  return nearbyPlaces(
+    entries.filter((e) => names.has(e.name)),
+    centre,
+    Number.POSITIVE_INFINITY,
+    TALL_LANDMARKS.length,
+  );
+};
+
 /** Page places that lie within this many metres of their centroid are one area (#365). */
 const ONE_AREA = 400;
 
