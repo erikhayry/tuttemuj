@@ -79,6 +79,18 @@ const statusLines = extract((state) =>
 );
 const isLoading = () => statusLines.current.includes(text("status.loading"));
 
+/** For each button in an open dialog: whether a tap on its centre reaches it. Skipped while the
+ * dialog fades in or out. Toasts are kept above a dialog, so they could cover its buttons (#286). */
+const dialogButtonsReached = extract((state) => {
+  const dialog = state.document.querySelector(".dialog");
+  if (!dialog || dialog.matches("[data-starting-style],[data-ending-style]")) return [];
+  return [...dialog.querySelectorAll("button")].map((button) => {
+    const box = button.getBoundingClientRect();
+    const hit = state.document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2);
+    return hit !== null && button.contains(hit);
+  });
+});
+
 /** Every result links to its page on nykarlebyvyer.nu. `nearby` lists places, which have many
  * pages, so its cards need no link; any link they do have must still go to the site. */
 export const resultsLinkToTheSite = always(() => {
@@ -112,6 +124,12 @@ export const noErrorNotice = always(() => notices.current.every((n) => n !== tex
 /** "Letar…" (loading) always ends within 10 seconds. */
 export const loadingEnds = always(
   now(isLoading).implies(eventually(() => !isLoading()).within(10, "seconds")),
+);
+
+/** Nothing (such as a toast) covers the buttons of an open dialog. A modal dialog blocks the rest
+ * of the page, so covered buttons leave the visitor, and Bombadil, with nothing to tap. */
+export const dialogButtonsReachable = always(() =>
+  dialogButtonsReached.current.every((reached) => reached),
 );
 
 // ACTIONS

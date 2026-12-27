@@ -59,6 +59,7 @@ Bombadil clicks and reloads at random and checks these after every step. We expo
 - No button is shown that leads to an empty result.
 - No raw message key (such as `buttons.who-lived-here.label`) is ever visible: all text resolved from the catalog.
 - The app never calls anything but our API and nykarlebyvyer.nu (no AI, no Voyage).
+- Nothing covers the buttons of an open dialog. The kit keeps toasts above a modal dialog, so a dialog must sit where the toast strip can't reach its buttons (#286).
 
 Run it with `pnpm --filter @tuttemuj/web test:bombadil [time limit]` (default `1m`; needs `pnpm test:db`). It runs Bombadil against a test build (`vite build --mode bombadil`, in `dist-bombadil/`) on a 412×915 phone screen, with the spec in `apps/web/tests/bombadil/spec.ts`. The test build differs from the real app in two ways, and the normal build contains neither:
 
