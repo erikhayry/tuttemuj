@@ -10,6 +10,7 @@ import { join } from "node:path";
 import { ImageScene, LandmarkLooks, latestScenes } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
+import { readGazetteerEntries } from "../gazetteer/load.ts";
 import { landmarkLooks } from "../images/landmark-looks.ts";
 import { readRedescribes } from "../images/redescribe.ts";
 import { readJsonl } from "../jsonl.ts";
@@ -17,12 +18,22 @@ import { readJsonl } from "../jsonl.ts";
 const config = loadConfig();
 const rows = await readJsonl(join(config.DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
 const skip = new Set((await readRedescribes(config.DATA_DIR, rows)).keys());
+// Buildings and structures only (#378): a gazetteer kind of "building" or "landmark", by any name.
+const structures = new Set(
+  (await readGazetteerEntries(config.DATA_DIR))
+    .filter((e) => e.kind === "building" || e.kind === "landmark")
+    .flatMap((e) => [e.name, ...(e.alternateNames ?? [])].map((n) => n.toLowerCase())),
+);
 // Decode the result before writing: the file is checked at the I/O boundary.
-const looks = Schema.decodeUnknownSync(LandmarkLooks)(landmarkLooks(latestScenes(rows), skip));
+const looks = Schema.decodeUnknownSync(LandmarkLooks)(
+  landmarkLooks(latestScenes(rows), skip, (name) => structures.has(name.toLowerCase())),
+);
 await writeFile(
   join(config.DATA_DIR, "derived", "landmark-looks.json"),
   `${JSON.stringify(looks, null, 2)}\n`,
 );
+for (const l of looks)
+  console.log(`  ${l.name}: ${l.sightings} sightings, ${l.looks.length} looks`);
 console.log(
   `landmark looks: ${looks.length} landmarks, ${looks.flatMap((l) => l.looks).length} looks.`,
 );
