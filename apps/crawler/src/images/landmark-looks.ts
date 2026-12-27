@@ -20,9 +20,11 @@ const lookScore = (look: string) => look.match(LOOK_WORDS)?.length ?? 0;
 /**
  * Words that point at a source rather than at what is seen (#357): the page, its facts or caption,
  * the file name, OSM, the gazetteer, the nearby list, or an earlier look ("som kyrkans look").
+ * `printed text:` and `landmark looks:` tags (#374) are sources too: a name read off the picture or a
+ * match against these looks says nothing new about how the thing looks.
  */
 const SOURCE_WORDS =
-  /\b(nearby|sidan\w*|sidans|page|nämn\w*|enligt|fakta|bildtext\w*|caption|filnamn\w*|osm|gazetteer\w*|look\w*|kopi\w*)\b/iu;
+  /\b(nearby|sidan\w*|sidans|page|nämn\w*|enligt|fakta|bildtext\w*|caption|filnamn\w*|osm|printed|gazetteer\w*|look\w*|kopi\w*)\b/iu;
 
 /**
  * Only the visual part of an evidence string: its first clause (before "; sidan nämner …"), with

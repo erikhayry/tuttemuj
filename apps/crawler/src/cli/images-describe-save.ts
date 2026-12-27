@@ -10,7 +10,8 @@
  * so both pages link to it (#213). A colour hint without `colourised` is only warned about (softly
  * when only the file name hints, #319). A mirrored scan gets no bearing (#340). A draft for an image
  * that already has a row (a re-describe, data/sources/image-redescribe.json) is appended too: the
- * later row wins (`latestScenes`).
+ * later row wins (`latestScenes`). A place tagged `printed text:` or `landmark looks:` (#374) may be
+ * any gazetteer name not on the page; a landmark-looks one must be in landmark-looks.json.
  * Gives back the site-fetch lock (#285) once the images are deleted (#132).
  *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-save
@@ -28,6 +29,7 @@ import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { canonicalName } from "../gazetteer/canonical.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
+import { evidenceProblems, readLandmarkLookNames } from "../images/describe-evidence.ts";
 import { appendJsonl, readJsonl } from "../jsonl.ts";
 import { releaseLock } from "../site-lock.ts";
 
@@ -44,6 +46,7 @@ const drafts = Schema.decodeUnknownSync(Schema.Array(ImageSceneDraft))(
 
 const entries = await readGazetteerEntries(config.DATA_DIR);
 const canonical = canonicalName(entries);
+const lookNames = new Set(await readLandmarkLookNames(config.DATA_DIR));
 const locatedNames = new Set(entries.filter((e) => e.location).map((e) => e.name));
 // URL → batch entry, so a draft is checked against the page it was handed out for (#327).
 const inBatch = new Map(batch.filter((t) => !t.copyOf).map((t) => [t.url, t]));
@@ -59,6 +62,7 @@ const problems = drafts.flatMap((d) => [
   ...d.places
     .filter((p) => !canonical(p.name))
     .map((p) => `${d.url}: place "${p.name}" is not a gazetteer name`),
+  ...d.places.flatMap((p) => evidenceProblems(d.url, p, canonical(p.name), lookNames)),
   ...(d.camera?.fromPlaces ?? [])
     .filter((n) => !locatedNames.has(canonical(n) ?? normalizeName(n)))
     .map((n) => `${d.url}: camera place "${n}" has no coordinates in the gazetteer`),

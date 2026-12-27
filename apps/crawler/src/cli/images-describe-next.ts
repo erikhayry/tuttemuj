@@ -12,7 +12,9 @@
  * `--brief` (#267) leaves out the title and alt text and prints one compact JSON line per image, so
  * an agent's output stays small and holds no page text. It adds each image's queue `tier` and
  * `lowered: true` when it was ranked lower in its tier (#335). Both forms map each `fact.places` name to its
- * gazetteer main name (`factPlaces`, #314).
+ * gazetteer main name (`factPlaces`, #314). `--brief` ends with one more line,
+ * `{"landmarkLooks":[…]}` (#374): the names in data/derived/landmark-looks.json, the only ones a
+ * `landmark looks:` place may use when the page and `nearby` do not list it.
  *
  * The closing count is images, not pages (#273): it drops by about one per image described.
  *
@@ -27,6 +29,7 @@ import { join } from "node:path";
 import type { ImageDescribeTask } from "@tuttemuj/schema";
 import { loadConfig } from "../config.ts";
 import { copyIndex } from "../images/describe-copies.ts";
+import { readLandmarkLookNames } from "../images/describe-evidence.ts";
 import { fetchForDescribe } from "../images/describe-fetch.ts";
 import { hintsColourised, hintsColourisedByWords } from "../images/describe-hints.ts";
 import { loadDescribeQueue } from "../images/describe-load.ts";
@@ -110,8 +113,14 @@ const batchDir = join(config.CACHE_DIR, "images-describe");
 await mkdir(batchDir, { recursive: true });
 await writeFile(join(batchDir, "batch.json"), `${JSON.stringify(tasks, null, 2)}\n`);
 const shown = out.filter(Boolean);
+// Our own derived names, not page text, so they may go in the brief output (#374).
+const looksLine = brief
+  ? [JSON.stringify({ landmarkLooks: await readLandmarkLookNames(config.DATA_DIR) })]
+  : [];
 console.log(
-  brief ? shown.map((o) => JSON.stringify(o)).join("\n") : JSON.stringify(shown, null, 2),
+  brief
+    ? [...shown.map((o) => JSON.stringify(o)), ...looksLine].join("\n")
+    : JSON.stringify(shown, null, 2),
 );
 console.error(
   `${queued} showable images not described (on ${candidates.length} pages); handed out ${tasks.length - copies}, ${copies} copies linked.`,

@@ -114,9 +114,17 @@ export const looksModern = (c: Pick<DescribeCandidate, "image" | "fact">): boole
 };
 
 /**
+ * Is it one of the site's Christmas-star photos (#374)? About 1 in 6 images of batch 25 came from
+ * `bilder/stjarn/`, and none got a place: a star in a window says nothing about where it is.
+ */
+export const isChristmasStar = (c: Pick<DescribeCandidate, "image">): boolean =>
+  new URL(c.image.url).pathname.toLowerCase().includes("/bilder/stjarn/");
+
+/**
  * How far down a tier an image goes (#327), 0 first: 1 clearly modern (`looksModern`), 2 likely
- * indoor or a weak building view (`looksIndoor`), 3 both. Indoors no camera point can be worked out;
- * modern photos make no photo gems. They stay in the queue, only behind the rest of their tier.
+ * indoor or a weak building view (`looksIndoor`), 3 both; a Christmas star (#374) adds 4, so it goes
+ * behind those too. Indoors no camera point can be worked out; modern photos make no photo gems.
+ * They stay in the queue, only behind the rest of their tier.
  */
 export const lowered = (c: DescribeCandidate, cls: ImageClassification | undefined): number =>
-  (looksIndoor(c, cls) ? 2 : 0) + (looksModern(c) ? 1 : 0);
+  (isChristmasStar(c) ? 4 : 0) + (looksIndoor(c, cls) ? 2 : 0) + (looksModern(c) ? 1 : 0);
