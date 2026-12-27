@@ -99,7 +99,8 @@ The fixture (`apps/loader/src/fixture.ts`) is the places within 100 m of Torget,
 
 Then run the tests:
 
-- UI: `pnpm --filter @tuttemuj/web test:ui` (first time: `pnpm --filter @tuttemuj/web exec playwright install chromium`). It builds the app and starts its own servers on ports 5273 and 8788.
+- UI: `pnpm --filter @tuttemuj/web test:ui` (first time: `pnpm --filter @tuttemuj/web exec playwright install chromium`). It builds the app and starts its own servers on ports 5273 and 8788, plus `vite dev` on 5275 for the dev map test (project `dev`, `tests/dev`).
+- Dev map (by hand): in `pnpm --filter @tuttemuj/web dev`, tap **Dev** (bottom left) for a map of Nykarleby that stands in for the GPS. Tap "Använd min plats", then click to teleport, drag the dot, or walk with the arrow keys / WASD (5 m, Shift 25 m); the app reacts as to real GPS. Toggles show places, gems, camera points and the 50 m / 200 m circles. Dev only: none of it is in `vite build`.
 - API: `pnpm --filter @tuttemuj/api test:api`.
 - Loader: `pnpm --filter @tuttemuj/loader test:loader`. Each test writes a small data folder, runs `sync` or `embed` on it and reads the tables back. `embed` talks to a fake Voyage server on localhost (`VOYAGE_URL`), never the real one. The tests empty the database first, so run `pnpm test:db` again before the UI or API tests.
 

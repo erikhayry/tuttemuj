@@ -56,3 +56,17 @@ export const WebCameraPoint = Schema.Struct({
 export type WebCameraPoint = typeof WebCameraPoint.Type;
 
 export const WebCameraPoints = Schema.Array(WebCameraPoint);
+
+/**
+ * A located place for the dev map in `vite dev` (apps/web/src/dev): id, name and point. Served by
+ * the dev server only (`/__dev/places.json`, apps/web/scripts/dev-places.ts), never built.
+ */
+export const DevPlace = Schema.Struct({
+  id: Schema.String,
+  name: Schema.NonEmptyString,
+  lat: Schema.Number,
+  lng: Schema.Number,
+});
+export type DevPlace = typeof DevPlace.Type;
+
+export const DevPlaces = Schema.Array(DevPlace);
