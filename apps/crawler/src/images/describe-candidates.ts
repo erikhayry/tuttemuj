@@ -16,6 +16,7 @@ import {
   namesCameraSpot,
   photoYear,
 } from "./describe-hints.ts";
+import { mixRuns } from "./describe-mix.ts";
 
 /** A located place, as handed to the skill. */
 export type LocatedPlace = {
@@ -72,6 +73,7 @@ const SERIES = 3;
  * Showable images not described yet, at most one per page, in `rank` order. Within a rank, pages
  * with none described yet come first (#273), then older photos (no year last), then a stable
  * shuffled order. Pages that are a series (`SERIES`) go last, except captions that name the spot.
+ * Last, `mixRuns` interleaves site sections and places within each run of 10 (#309).
  *
  * `queued` is the real queue size (#273): every showable image not described yet, counted once.
  * `candidates.length` counts pages, so it only drops when a page's last image is described.
@@ -118,7 +120,8 @@ export function describeCandidates(opts: {
       seen.add(best.image.url);
     }
   }
-  return { candidates: out.sort(order), queued: queued.size };
+  // Then interleave sections and places so a run of 10 is not one series (#309, describe-mix.ts).
+  return { candidates: mixRuns(out.sort(order)), queued: queued.size };
 }
 
 /** Rough metres between two points: fine at Nykarleby's latitude for a few kilometres. */
