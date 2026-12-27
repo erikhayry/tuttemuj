@@ -12,11 +12,14 @@
  * that already has a row (a re-describe, data/sources/image-redescribe.json) is appended too: the
  * later row wins (`latestScenes`). A place tagged `printed text:` or `landmark looks:` (#374) may be
  * any gazetteer name not on the page; a landmark-looks one must be in landmark-looks.json.
+ * Optional .cache/images-describe/exclusions.json (#385): image-place exclusions for images of this
+ * batch whose page fact names a place the picture clearly contradicts; checked with the drafts and
+ * appended to data/sources/image-place-exclusions.json (duplicates skipped).
  * Gives back the site-fetch lock (#285) once the images are deleted (#132).
  *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-save
  */
-import { readFile, rm } from "node:fs/promises";
+import { access, readFile, rm } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import {
   IMAGE_DESCRIBE_VERSION,
@@ -29,6 +32,10 @@ import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { canonicalName } from "../gazetteer/canonical.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
+import {
+  appendImagePlaceExclusions,
+  checkNewImagePlaceExclusions,
+} from "../images/add-image-exclusions.ts";
 import { evidenceProblems, readLandmarkLookNames } from "../images/describe-evidence.ts";
 import { appendJsonl, readJsonl } from "../jsonl.ts";
 import { releaseLock } from "../site-lock.ts";
@@ -53,27 +60,40 @@ const inBatch = new Map(batch.filter((t) => !t.copyOf).map((t) => [t.url, t]));
 const path = join(config.DATA_DIR, "derived", "image-scenes.jsonl");
 const scenes = new Map((await readJsonl(path, ImageScene)).map((s) => [s.url, s]));
 const draftByUrl = new Map(drafts.map((d) => [d.url, d]));
+// Exclusions are optional: no file means none. Checked now, written only after the drafts pass.
+const exclusionsPath = join(cacheDir, "exclusions.json");
+const hasExclusions = await access(exclusionsPath).then(
+  () => true,
+  () => false,
+);
+const exclusions = await checkNewImagePlaceExclusions(
+  config.DATA_DIR,
+  hasExclusions ? await readJson(exclusionsPath) : [],
+  new Set(batch.map((t) => t.url)),
+);
 
-const problems = drafts.flatMap((d) => [
-  ...(inBatch.has(d.url) ? [] : [`${d.url}: image URL not in the current batch`]),
-  ...(inBatch.has(d.url) && inBatch.get(d.url)?.pageUrl !== d.pageUrl
-    ? [`${d.url}: pageUrl ${d.pageUrl} is not the batch's ${inBatch.get(d.url)?.pageUrl}`]
-    : []),
-  ...d.places
-    .filter((p) => !canonical(p.name))
-    .map((p) => `${d.url}: place "${p.name}" is not a gazetteer name`),
-  ...d.places.flatMap((p) => evidenceProblems(d.url, p, canonical(p.name), lookNames)),
-  ...(d.camera?.fromPlaces ?? [])
-    .filter((n) => !locatedNames.has(canonical(n) ?? normalizeName(n)))
-    .map((n) => `${d.url}: camera place "${n}" has no coordinates in the gazetteer`),
-  ...(d.sameAs && !scenes.has(d.sameAs) && !draftByUrl.has(d.sameAs)
-    ? [`${d.url}: sameAs ${d.sameAs} is not described`]
-    : []),
-  // An AI-generated picture shows nothing that was there (#273): no camera point, no era.
-  ...(d.aiGenerated && (d.camera || d.era) ? [`${d.url}: aiGenerated with a camera or era`] : []),
-  // Left and right are swapped in a mirrored scan (#340): a point may hold, a bearing never.
-  ...(d.mirrored && d.camera?.bearing !== undefined ? [`${d.url}: mirrored with a bearing`] : []),
-]);
+const problems = drafts
+  .flatMap((d) => [
+    ...(inBatch.has(d.url) ? [] : [`${d.url}: image URL not in the current batch`]),
+    ...(inBatch.has(d.url) && inBatch.get(d.url)?.pageUrl !== d.pageUrl
+      ? [`${d.url}: pageUrl ${d.pageUrl} is not the batch's ${inBatch.get(d.url)?.pageUrl}`]
+      : []),
+    ...d.places
+      .filter((p) => !canonical(p.name))
+      .map((p) => `${d.url}: place "${p.name}" is not a gazetteer name`),
+    ...d.places.flatMap((p) => evidenceProblems(d.url, p, canonical(p.name), lookNames)),
+    ...(d.camera?.fromPlaces ?? [])
+      .filter((n) => !locatedNames.has(canonical(n) ?? normalizeName(n)))
+      .map((n) => `${d.url}: camera place "${n}" has no coordinates in the gazetteer`),
+    ...(d.sameAs && !scenes.has(d.sameAs) && !draftByUrl.has(d.sameAs)
+      ? [`${d.url}: sameAs ${d.sameAs} is not described`]
+      : []),
+    // An AI-generated picture shows nothing that was there (#273): no camera point, no era.
+    ...(d.aiGenerated && (d.camera || d.era) ? [`${d.url}: aiGenerated with a camera or era`] : []),
+    // Left and right are swapped in a mirrored scan (#340): a point may hold, a bearing never.
+    ...(d.mirrored && d.camera?.bearing !== undefined ? [`${d.url}: mirrored with a bearing`] : []),
+  ])
+  .concat(exclusions.problems);
 // A hint from the caption words is worth a second look; a file name ending in "c" alone is weak
 // (#319: many are native colour photos), so it is only mentioned, softly.
 for (const t of batch.filter((t) => t.colourHint && !draftByUrl.get(t.url)?.colourised)) {
@@ -138,6 +158,8 @@ for (const dir of new Set(batch.map((t) => dirname(t.jpgPath)))) {
 }
 await rm(join(cacheDir, "batch.json"));
 await rm(join(cacheDir, "drafts.json"));
+await appendImagePlaceExclusions(config.DATA_DIR, exclusions.existing, exclusions.fresh);
+await rm(exclusionsPath, { force: true });
 await releaseLock(config, "images:describe");
 const counts = {
   replaced: drafts.filter((d) => scenes.has(d.url)).length,
@@ -145,5 +167,5 @@ const counts = {
   camera: drafts.filter((d) => d.camera).length,
 };
 console.log(
-  `Saved ${drafts.length} of ${inBatch.size} images (+${copied} copies, ${counts.replaced} re-described): ${counts.places} with places, ${counts.camera} with a camera point. Temp images deleted.`,
+  `Saved ${drafts.length} of ${inBatch.size} images (+${copied} copies, ${counts.replaced} re-described): ${counts.places} with places, ${counts.camera} with a camera point, ${exclusions.fresh.length} image-place exclusions added. Temp images deleted.`,
 );

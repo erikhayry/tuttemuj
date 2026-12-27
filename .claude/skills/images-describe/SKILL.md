@@ -1,7 +1,7 @@
 ---
 
 name: images-describe
-version: 14
+version: 15
 description: Look at the site's images and save what each shows, which places are in it and where the photographer stood (point and direction), as derived facts in data/derived/image-scenes.jsonl. Use when the user asks to describe or analyse images, e.g. "/images-describe 10".
 ---
 
@@ -32,7 +32,8 @@ Describe the next showable images (default 10, **at most 10 per run**, even when
 - `bearing`: the compass direction the camera faces (0 north, 90 east). Work it out from the coordinates: 1 m north ≈ 0.000009° lat, 1 m east ≈ 0.00002° lng here.
 - `confidence`: `high` only when the caption names the spot and the direction is clear; `medium` when two located landmarks line up; `low` when it rests on street midpoints or on one landmark. Say in `evidence` what is weak.
 - No camera for indoor photos, portraits, models, maps, and aerial photos (the altitude makes a ground point meaningless).
-- `places`: only gazetteer names. Use the `gazetteer` name printed for each page place, or a name from `nearby` (or a printed-text / landmark-looks place, see above). `via: "page"` when the page ties the image to it; `via: "landmark"` only when you can see it and recognise it with the help of the page (a tower the page names nearby). When the page fact and the picture disagree, trust neither: leave the place out and say so in the report.
+- `places`: only gazetteer names. Use the `gazetteer` name printed for each page place, or a name from `nearby` (or a printed-text / landmark-looks place, see above). `via: "page"` when the page ties the image to it; `via: "landmark"` only when you can see it and recognise it with the help of the page (a tower the page names nearby). When the page fact and the picture disagree, trust neither: leave the place out and say so in the report. With **clear** evidence that the image does not show it (another town, printed text naming something else, the place plainly not in view while the fact is about this picture), also record an exclusion (see below); never when you are only unsure.
+- **Image-place exclusions (#385).** For a page fact place you left out on clear evidence, add `{ "imageUrl": <the image url>, "place": <the name as `fact.places` writes it>, "reason": <our own short English words>, "reportedIn": <the batch issue URL> }` to `.cache/images-describe/exclusions.json` (an array; leave the file out when there are none). The save step checks the rows (image in the batch, its fact names the place), appends them to `data/sources/image-place-exclusions.json` without duplicates, and the builders then unlink that image from the place while the page keeps its own link. List each in the report.
 - `era`: a decade (1500–2030) only when the image shows clues (cars, clothes, colour film, a year on the page that fits the picture). Leave it out otherwise. A year on the page that does not fit the picture (a modern photo with year 1902) is not an era: report it.
 - `yearMismatch: true` (#362): set it when the picture clearly contradicts `fact.year` (a much older photo reprinted in a newer article, a modern photo with an old year, a date stamp in the picture that disagrees), even when you leave `era` out. The builders then drop the page year for this image. Not for a colourised copy whose page year is the old photo's, and not when you are only unsure.
 - `subject`: short Swedish words of our own, at most 120 characters. `evidence`: our own words, at most 300 characters. **Never copy the caption or page text.**
@@ -45,6 +46,6 @@ Describe the next showable images (default 10, **at most 10 per run**, even when
 3. Look at each `jpgPath` with the Read tool, once.
 4. Write one draft per image to `.cache/images-describe/drafts.json`, an array of
    `{ "url", "pageUrl", "subject", "kind", "era"?: { "decade", "evidence" }, "colourised"?: true, "aiGenerated"?: true, "mirrored"?: true, "yearMismatch"?: true, "sameAs"?, "places": [{ "name", "via", "evidence" }], "camera"?: { "location": { "lat", "lng" }, "bearing"?, "confidence", "fromPlaces": [...], "evidence" }, "landmarks": [...], "gem"?: true, "gemReason"? }`.
-5. Run `pnpm --silent --filter @tuttemuj/crawler images:describe-save`. It checks the drafts (in the batch, gazetteer names, camera places located), appends them to `data/derived/image-scenes.jsonl`, deletes the temporary images and gives back the lock. Fix the drafts and run it again if it complains. If you stop early, run it anyway (with the drafts you have, or `[]`) so the images are deleted.
+5. Run `pnpm --silent --filter @tuttemuj/crawler images:describe-save`. It checks the drafts (in the batch, gazetteer names, camera places located) and any `exclusions.json`, appends them to `data/derived/image-scenes.jsonl`, deletes the temporary images and gives back the lock. Fix the drafts and run it again if it complains. If you stop early, run it anyway (with the drafts you have, or `[]`) so the images are deleted.
 6. `pnpm data:rebuild` (offline: the scenes feed gems and badges, and CI fails on stale derived files), then `pnpm format`, then commit `data/` as `data: describe N images`. The owner by hand: straight to `main` and push. An agent: on its branch, push and open a PR to `main` that closes the batch issue.
-7. Report: how many got places and a camera point, and any page fact that disagrees with its picture.
+7. Report: how many got places and a camera point, any page fact that disagrees with its picture, and the image-place exclusions added.
