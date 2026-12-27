@@ -82,6 +82,8 @@ Every session runs with `CLAUDE_MODEL` (default `claude-opus-5-5`).
 
 It needs the clone's `.env` (`SUPABASE_URL`, `SUPABASE_SECRET_KEY`, `VOYAGE_API_KEY`) and Claude Code logged in on that machine. It refuses to run if there are changes outside `data/` or if it isn't on `main`. It can overlap with the crawl: it never commits `frontier.jsonl` or `runs.jsonl`, which the crawl owns. The log is `.cache/nightly-extract.log`. Run it now with `launchctl kickstart gui/$(id -u)/tuttemuj.extract`.
 
+Both nightly scripts re-run themselves from a temporary copy before `git pull` (#132), so a pulled change to a script takes effect the next night and never mid-run.
+
 Don't run `/extract-pages` by hand in the same clone at the same time. If you extract in another clone, pull first so you don't redo the same pages.
 
 ## Analysis (manual, with Claude Code)
