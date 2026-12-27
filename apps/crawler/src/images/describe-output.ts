@@ -7,10 +7,12 @@
  * page's facts for the image, flags), so an agent's output stays small and never holds page text.
  * It also adds the image's queue `tier` and `lowered: true` when the image was ranked lower in its
  * tier (indoor or modern, #327), so a batch report can count camera points per tier (#335).
+ * Under `--brief`, gazetteer names that share one point are one entry with an `aka` list (#350).
  */
 import type { GazetteerEntry, ImageClassification } from "@tuttemuj/schema";
 import type { PlaceTarget } from "../entities/place-target.ts";
 import { type DescribeCandidate, type LocatedPlace, tier } from "./describe-candidates.ts";
+import { collapseByPoint } from "./describe-collapse.ts";
 import { lowered, namesCameraSpot } from "./describe-hints.ts";
 import { nearbyPlaces, tallLandmarksNear } from "./describe-nearby.ts";
 
@@ -104,6 +106,10 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
     return centre ? { ...p, osmCentre: centre } : p;
   };
   const centre = c.located[0];
+  const pagePlaces = c.page.places.flatMap((p) => pagePlace(p, c.page.sourceUrl, ctx, withOsm));
+  const nearby = centre
+    ? nearbyFor(ctx.entries, centre, ctx.brief).map((n) => withOsm(n, n.name))
+    : [];
   return {
     url: c.image.url,
     pageUrl: c.page.sourceUrl,
@@ -112,8 +118,8 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
     pageType: c.page.pageType,
     ...(!ctx.brief && c.image.alt ? { alt: c.image.alt } : {}),
     ...(c.fact ? { fact: c.fact, factPlaces: factPlaces(c, ctx) } : {}),
-    pagePlaces: c.page.places.flatMap((p) => pagePlace(p, c.page.sourceUrl, ctx, withOsm)),
-    nearby: centre ? nearbyFor(ctx.entries, centre, ctx.brief).map((n) => withOsm(n, n.name)) : [],
+    pagePlaces: ctx.brief ? collapseByPoint(pagePlaces, (p) => p.gazetteer) : pagePlaces,
+    nearby: ctx.brief ? collapseByPoint(nearby, (n) => n.name) : nearby,
     namesSpot: namesCameraSpot(c),
     ...(ctx.colourHint ? { colourHint: true } : {}),
     ...(ctx.maybeCopyOf ? { maybeCopyOf: ctx.maybeCopyOf } : {}),
