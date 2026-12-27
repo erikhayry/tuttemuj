@@ -6,6 +6,7 @@
 import { readFileSync } from "node:fs";
 import type { AuditFinding } from "@tuttemuj/schema";
 import { checkDates } from "../audit/dates.ts";
+import { checkImagePlaceExclusions } from "../audit/image-exclusions.ts";
 import { loadAuditData } from "../audit/load.ts";
 import { checkPeople } from "../audit/people.ts";
 import { checkPlaces } from "../audit/places.ts";
@@ -37,6 +38,7 @@ const findings: AuditFinding[] = [
   ...checkSources(data),
   ...checkDates(data, pageText),
   ...checkPlaces(data),
+  ...checkImagePlaceExclusions(data),
   ...checkPeople(data),
   ...checkScenes(data),
 ];

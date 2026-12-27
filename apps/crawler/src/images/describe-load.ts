@@ -20,6 +20,7 @@ import { canonicalName } from "../gazetteer/canonical.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 import { readJsonl } from "../jsonl.ts";
 import { describeCandidates } from "./describe-candidates.ts";
+import { applyImagePlaceExclusions } from "./image-place-exclusions.ts";
 import { readRedescribes } from "./redescribe.ts";
 
 const readJson = async (path: string): Promise<unknown> => JSON.parse(await readFile(path, "utf8"));
@@ -27,11 +28,11 @@ const readJson = async (path: string): Promise<unknown> => JSON.parse(await read
 /** Everything `images:describe-next` needs before its first fetch. */
 export async function loadDescribeQueue(config: Config) {
   const pagesDir = join(config.DATA_DIR, "pages");
-  const pages: PageExtraction[] = [];
+  const read: PageExtraction[] = [];
   for (const file of (await readdir(pagesDir, { recursive: true })).filter((f) =>
     f.endsWith(".json"),
   )) {
-    pages.push(Schema.decodeUnknownSync(PageExtraction)(await readJson(join(pagesDir, file))));
+    read.push(Schema.decodeUnknownSync(PageExtraction)(await readJson(join(pagesDir, file))));
   }
   const classes = new Map(
     (await readJsonl(join(config.DATA_DIR, "images.jsonl"), ImageClassification)).map((c) => [
@@ -48,6 +49,8 @@ export async function loadDescribeQueue(config: Config) {
   const redo = await readRedescribes(config.DATA_DIR, allScenes);
   const scenes = latestScenes(allScenes);
   const frontier = await readJsonl(join(config.DATA_DIR, "frontier.jsonl"), FrontierEntry);
+  // A place a batch found the image doesn't show (#382) leaves its fact, `factPlaces` and `located`.
+  const pages = await applyImagePlaceExclusions(config.DATA_DIR, read, frontier);
   const entries = await readGazetteerEntries(config.DATA_DIR);
   const canonical = canonicalName(entries);
   const target = await readPlaceTarget(config.DATA_DIR, entries);
