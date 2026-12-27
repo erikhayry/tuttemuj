@@ -5,16 +5,19 @@
  * The full form adds the page title and the image's alt text: page words, for a human reading along.
  * `--brief` (#267) leaves them out and keeps only derived data (paths, URLs, located places, the
  * page's facts for the image, flags), so an agent's output stays small and never holds page text.
+ * It also adds the image's queue `tier` and `lowered: true` when the image was ranked lower in its
+ * tier (indoor or modern, #327), so a batch report can count camera points per tier (#335).
  */
-import type { GazetteerEntry } from "@tuttemuj/schema";
+import type { GazetteerEntry, ImageClassification } from "@tuttemuj/schema";
 import type { PlaceTarget } from "../entities/place-target.ts";
 import {
   type DescribeCandidate,
   type LocatedPlace,
   nearbyPlaces,
   tallLandmarksNear,
+  tier,
 } from "./describe-candidates.ts";
-import { namesCameraSpot } from "./describe-hints.ts";
+import { lowered, namesCameraSpot } from "./describe-hints.ts";
 
 /** An OSM building centroid for a gazetteer name (`centre` in data/sources/place-osm.json). */
 export type OsmCentre = { lat: number; lng: number; osm: string };
@@ -30,6 +33,8 @@ export type DescribeOutputContext = {
   canonical: (name: string) => string | undefined;
   /** place-exclusions.json for this page's links (`placeTarget`, entities/place-target.ts, #321). */
   target: PlaceTarget;
+  /** Jev's answers for the image (data/images.jsonl), for `tier` and `lowered` under `--brief`. */
+  classification: ImageClassification | undefined;
 };
 
 /** One `fact.places` entry and the gazetteer place it maps to (#314). */
@@ -92,6 +97,12 @@ const nearbyFor = (
   return [...closest, ...tallLandmarksNear(entries, centre).filter((p) => !seen.has(p.name))];
 };
 
+/** Where the image sat in the queue (#335): its `tier`, and `lowered` when indoor or modern (#327). */
+const queueRank = (c: DescribeCandidate, cls: ImageClassification | undefined) => ({
+  tier: tier(c, cls),
+  ...(lowered(c, cls) > 0 ? { lowered: true as const } : {}),
+});
+
 export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext) {
   const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
     const centre = ctx.osmCentres[name];
@@ -111,5 +122,6 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
     namesSpot: namesCameraSpot(c),
     ...(ctx.colourHint ? { colourHint: true } : {}),
     ...(ctx.maybeCopyOf ? { maybeCopyOf: ctx.maybeCopyOf } : {}),
+    ...(ctx.brief ? queueRank(c, ctx.classification) : {}),
   };
 }
