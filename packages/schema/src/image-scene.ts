@@ -169,5 +169,7 @@ export const ImageDescribeTask = Schema.Struct({
   copyOf: Schema.optionalKey(SourceUrl),
   /** The caption, title or file name hints at a colourised copy ("kolorerad", "AI", "…c.jpg"). */
   colourHint: Schema.optionalKey(Schema.Literal(true)),
+  /** The hint comes only from the file name ending in "c": weak, so the save step only mentions it (#319). */
+  colourHintByName: Schema.optionalKey(Schema.Literal(true)),
 });
 export type ImageDescribeTask = typeof ImageDescribeTask.Type;

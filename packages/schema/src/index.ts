@@ -20,6 +20,7 @@ export * from "./gem.ts";
 export * from "./image-class.ts";
 export * from "./image-review.ts";
 export * from "./image-scene.ts";
+export * from "./image-scene-camera.ts";
 export * from "./names.ts";
 export * from "./nearby.ts";
 export * from "./no-content.ts";

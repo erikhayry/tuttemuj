@@ -6,7 +6,8 @@
  * name of exactly one entry is saved as that entry's name, #282); a camera
  * point is only worked out from located gazetteer places; `sameAs` names a described image. Tasks
  * that `images:describe-next` found to be byte-identical copies (`copyOf`) get a copy of that row,
- * so both pages link to it (#213). A colour hint without `colourised` is only warned about.
+ * so both pages link to it (#213). A colour hint without `colourised` is only warned about (softly
+ * when only the file name hints, #319).
  * Gives back the site-fetch lock (#285) once the images are deleted (#132).
  *
  * Usage: pnpm --silent --filter @tuttemuj/crawler images:describe-save
@@ -60,8 +61,14 @@ const problems = drafts.flatMap((d) => [
   // An AI-generated picture shows nothing that was there (#273): no camera point, no era.
   ...(d.aiGenerated && (d.camera || d.era) ? [`${d.url}: aiGenerated with a camera or era`] : []),
 ]);
+// A hint from the caption words is worth a second look; a file name ending in "c" alone is weak
+// (#319: many are native colour photos), so it is only mentioned, softly.
 for (const t of batch.filter((t) => t.colourHint && !draftByUrl.get(t.url)?.colourised)) {
-  console.error(`note: ${t.url}: caption or file name hints at colour, but colourised is not set`);
+  console.error(
+    t.colourHintByName
+      ? `info: ${t.url}: file name ends in "c" (weak hint); fine if it is a native colour photo`
+      : `note: ${t.url}: caption hints at colour, but colourised is not set`,
+  );
 }
 if (problems.length > 0) {
   console.error(problems.join("\n"));
