@@ -17,6 +17,7 @@ export * from "./game-themes.ts";
 export * from "./gazetteer.ts";
 export * from "./gem.ts";
 export * from "./image-class.ts";
+export * from "./image-describe-lock.ts";
 export * from "./image-review.ts";
 export * from "./image-scene.ts";
 export * from "./names.ts";
