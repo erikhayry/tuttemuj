@@ -17,6 +17,8 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
+      # Offline consistency checks of data/ (#296): fails on facts without a crawled source or bad points.
+      - run: pnpm --filter @tuttemuj/crawler data:audit
       # The web build must not contain the server's Supabase secret (Vercel's build runs this too).
       - run: pnpm --filter @tuttemuj/web build
       - run: pnpm check:web-secrets

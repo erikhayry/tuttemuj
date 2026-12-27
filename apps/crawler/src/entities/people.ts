@@ -6,6 +6,7 @@ import {
   namesFit,
   normPerson,
   parseMergeName,
+  spellingKey,
   type Years,
   yearsFit,
 } from "./person-names.ts";
@@ -79,11 +80,13 @@ export function resolvePeople(pages: Page[], merges: readonly PersonMerge[] = []
     return root;
   };
   // `pair` is two names a page itself says are the same person: they may clash, others may not.
+  // Spelling variants ("Carl"/"Karl") never clash.
   const fits = (a: number, b: number, pair: string[]): boolean =>
     yearsFit(years[a] as Years, years[b] as Years) &&
     [...(keys[a] as Set<string>)].every((x) =>
       [...(keys[b] as Set<string>)].every(
-        (y) => (pair.includes(x) && pair.includes(y)) || !fullNamesClash(x, y),
+        (y) =>
+          (pair.includes(x) && pair.includes(y)) || !fullNamesClash(spellingKey(x), spellingKey(y)),
       ),
     );
   const union = (i: number, j: number, force = false): boolean => {
@@ -110,17 +113,18 @@ export function resolvePeople(pages: Page[], merges: readonly PersonMerge[] = []
   });
 
   // Same surname, fitting given names and the same birth and death years: "Petter Lybeck
-  // 1801–1836" is "Petter Abraham Lybeck 1801–1836".
+  // 1801–1836" is "Petter Abraham Lybeck 1801–1836". Old and new spellings count as the same
+  // ("Carl Wilhelm" is "Karl Vilhelm"), since the years already pin the person down (#296).
   const lives = new Map<string, number[]>();
+  const spelled = (i: number) => spellingKey(nodes[i]?.key as string);
   nodes.forEach((n, i) => {
     if (!isLinkable(n.key) || n.years.birth === undefined || n.years.death === undefined) return;
-    const life = `${n.key.split(" ").at(-1)}|${n.years.birth}|${n.years.death}`;
+    const life = `${spelled(i).split(" ").at(-1)}|${n.years.birth}|${n.years.death}`;
     lives.set(life, [...(lives.get(life) ?? []), i]);
   });
   for (const idx of lives.values())
     for (const [x, i] of idx.entries())
-      for (const j of idx.slice(x + 1))
-        if (namesFit(nodes[i]?.key as string, nodes[j]?.key as string)) union(i, j);
+      for (const j of idx.slice(x + 1)) if (namesFit(spelled(i), spelled(j))) union(i, j);
 
   for (const merge of merges) {
     const idx = merge.names.map((name) => {
