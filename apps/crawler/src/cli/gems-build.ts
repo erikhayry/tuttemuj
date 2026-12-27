@@ -35,7 +35,9 @@ const json = async <S extends Schema.Decoder<unknown>>(path: string, schema: S) 
   Schema.decodeUnknownSync(schema)(JSON.parse(await readFile(join(data, path), "utf8")));
 
 const pageDir = join(data, "pages");
-const files = (await readdir(pageDir, { recursive: true })).filter((f) => f.endsWith(".json"));
+const files = (await readdir(pageDir, { recursive: true }))
+  .sort()
+  .filter((f) => f.endsWith(".json"));
 const pages = await Promise.all(
   files
     .sort()

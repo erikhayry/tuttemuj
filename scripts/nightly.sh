@@ -54,6 +54,9 @@ images="$(pnpm --silent --filter @tuttemuj/crawler images:classify 2>&1 | { grep
   images="Image classification failed: $images"
 echo "$images"
 
+# The crawl changes data/frontier.jsonl, which some derived files read: rebuild them (offline) so
+# main never gets stale ones. CI's `check` job fails when `pnpm data:rebuild` would change data/ (#306).
+pnpm data:rebuild >/dev/null
 git add data
 if git diff --cached --quiet; then
   echo "No data changes."

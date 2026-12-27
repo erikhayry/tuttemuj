@@ -35,3 +35,15 @@ export const DateReview = Schema.Struct({
   note: Schema.NonEmptyString,
 });
 export type DateReview = typeof DateReview.Type;
+
+/**
+ * Two people that `data:audit` flags as maybe the same, checked by hand and found to be different
+ * (data/sources/person-not-same.json, #306). The audit no longer flags the pair. `Schema.Tuple` is a
+ * fixed-length array: exactly two person ids from data/entities/people.json.
+ */
+export const PersonNotSame = Schema.Struct({
+  ids: Schema.Tuple([Schema.NonEmptyString, Schema.NonEmptyString]),
+  /** Why they are two people, in our own words (never page text). */
+  note: Schema.NonEmptyString,
+});
+export type PersonNotSame = typeof PersonNotSame.Type;
