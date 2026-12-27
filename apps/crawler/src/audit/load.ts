@@ -8,6 +8,7 @@ import {
   ImageScene,
   PageExtraction,
   PersonEntity,
+  PersonNotSame,
   PersonReview,
   PlaceEntity,
   PlaceMerge,
@@ -55,6 +56,9 @@ export async function loadAuditData(dataDir: string) {
     ),
     peopleReview: Schema.decodeUnknownSync(Schema.Array(PersonReview))(
       await readJson(join(dataDir, "entities/people-review.json")),
+    ),
+    personNotSame: Schema.decodeUnknownSync(Schema.Array(PersonNotSame))(
+      await readJson(join(dataDir, "sources/person-not-same.json")),
     ),
     places: Schema.decodeUnknownSync(Schema.Array(PlaceEntity))(
       await readJson(join(dataDir, "entities/places.json")),

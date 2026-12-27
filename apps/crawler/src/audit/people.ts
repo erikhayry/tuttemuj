@@ -1,6 +1,7 @@
 // Check 4: people the people build kept apart but that may be one person: same surname, given names
 // that fit each other ("J. A." fits "Johan Adolf"), and life years that overlap. Listed only: a merge
-// needs page evidence and goes into data/sources/person-merges.json by hand.
+// needs page evidence and goes into data/sources/person-merges.json by hand; a pair found to be two
+// people goes into data/sources/person-not-same.json.
 import type { AuditFinding, PersonEntity } from "@tuttemuj/schema";
 import type { AuditData } from "./load.ts";
 
@@ -44,9 +45,24 @@ const span = (p: PersonEntity): [number, number] | undefined => {
 const years = (p: PersonEntity) => `${p.birthYear ?? "?"}–${p.deathYear ?? "?"}`;
 
 export function checkPeople(data: AuditData): AuditFinding[] {
-  const reviewed = new Set(
-    data.peopleReview.flatMap((r) => r.ids.flatMap((a) => r.ids.map((b) => `${a}|${b}`))),
-  );
+  // Pairs already decided: the build's review list, plus pairs checked by hand and found to be two
+  // people (data/sources/person-not-same.json). Both orders go in, so the lookup ignores order.
+  const reviewed = new Set([
+    ...data.peopleReview.flatMap((r) => r.ids.flatMap((a) => r.ids.map((b) => `${a}|${b}`))),
+    ...data.personNotSame.flatMap(({ ids: [a, b] }) => [`${a}|${b}`, `${b}|${a}`]),
+  ]);
+  const findings: AuditFinding[] = [];
+  // An id that is gone (renamed or merged) makes the entry useless: say so, so it gets fixed.
+  const ids = new Set(data.people.map((p) => p.id));
+  for (const { ids: pair } of data.personNotSame)
+    for (const id of pair.filter((x) => !ids.has(x)))
+      findings.push({
+        check: "people",
+        severity: "warning",
+        kind: "not-same-unknown-id",
+        detail: `${id} (in ${pair.join(" ~ ")}) is not in entities/people.json`,
+        where: "sources/person-not-same.json",
+      });
   const bySurname = new Map<string, PersonEntity[]>();
   for (const p of data.people) {
     const t = tokens(p.name);
@@ -55,7 +71,6 @@ export function checkPeople(data: AuditData): AuditFinding[] {
     const surname = t[t.length - 1] ?? "";
     bySurname.set(surname, [...(bySurname.get(surname) ?? []), p]);
   }
-  const findings: AuditFinding[] = [];
   for (const group of bySurname.values())
     for (let i = 0; i < group.length; i++)
       for (let j = i + 1; j < group.length; j++) {
