@@ -1,13 +1,13 @@
 ---
 
 name: images-describe
-version: 4
+version: 5
 description: Look at the site's images and save what each shows, which places are in it and where the photographer stood (point and direction), as derived facts in data/derived/image-scenes.jsonl. Use when the user asks to describe or analyse images, e.g. "/images-describe 10".
 ---
 
 # Images describe
 
-Describe the next showable images (default 10, at most 10 per batch so the images don't fill the context). Each image is fetched politely to a temporary folder, looked at once, and deleted by the save step. Only our own words and derived facts are stored. See `docs/images-describe.md`.
+Describe the next showable images (default 10, **at most 10 per run**, even when a batch issue asks for 20: run the steps twice instead, so the images don't fill the context). Each image is fetched politely to a temporary folder, looked at once, and deleted by the save step. Only our own words and derived facts are stored. See `docs/images-describe.md`.
 
 ## Rules
 
@@ -23,7 +23,7 @@ Describe the next showable images (default 10, at most 10 per batch so the image
 - **Copies (#213).** A byte-identical file already described is linked by `images:describe-next` itself (`copy … = …` on stderr) and never shown to you. `maybeCopyOf: <url>` means an image with the same file name is already described: if it is clearly the same picture (even colourised or cropped), set `sameAs: <that url>` and give the same places and camera; no `gem` on a copy.
 - `namesSpot: true` means the caption may name the camera spot ("från X mot Y", "utsikt från", "taget från", "sett från", "sett norrifrån", "i riktning mot", "mot norr"): check it first.
 - **Panoramas.** A wide view whose spot is known ("utsikt från vattentornet") but that sweeps too much for one direction: give `camera` without `bearing`, and say so in `evidence`.
-- **Gems.** Set `gem: true` and `gemReason` (our own words, at most 160 characters) only for a clearly special, sharp old photo: a lost building, a busy street scene, a rare view. About 1 in 10, not more (batch 3 had 18 %: too many). At most 2 per batch of 20.
+- **Gems.** Set `gem: true` and `gemReason` (our own words, at most 160 characters) only for a clearly special, sharp old photo: a lost building, a busy street scene, a rare view. About 1 in 10, not more (batch 3 had 18 %: too many). At most 1 per run of 10.
 - `bearing`: the compass direction the camera faces (0 north, 90 east). Work it out from the coordinates: 1 m north ≈ 0.000009° lat, 1 m east ≈ 0.00002° lng here.
 - `confidence`: `high` only when the caption names the spot and the direction is clear; `medium` when two located landmarks line up; `low` when it rests on street midpoints or on one landmark. Say in `evidence` what is weak.
 - No camera for indoor photos, portraits, models, maps, and aerial photos (the altitude makes a ground point meaningless).
@@ -35,7 +35,7 @@ Describe the next showable images (default 10, at most 10 per batch so the image
 ## Steps
 
 1. Be on `main` and up to date: `git switch main && git pull --ff-only`. OSM centres come from `data/sources/place-osm.json`; after it changes, run `pnpm --filter @tuttemuj/crawler place-osm:centres` (one Overpass request).
-2. Run `TMPDIR=<a scratch folder> pnpm --silent --filter @tuttemuj/crawler images:describe-next <count>`. It fetches one image every few seconds and prints JSON per image: `jpgPath`, `pageTitle`, `alt`, `fact` (the page's facts for the image), `pagePlaces` and `nearby` (located places with coordinates). Don't save the output to a file: it holds page text.
+2. Run `TMPDIR=<a scratch folder> pnpm --silent --filter @tuttemuj/crawler images:describe-next <count> --brief`. It fetches one image every few seconds and prints one JSON line per image: `url`, `pageUrl`, `jpgPath`, `pageType`, `fact` (the page's facts for the image: places, year), `pagePlaces` and `nearby` (located places with coordinates), and flags (`namesSpot`, `colourHint`, `maybeCopyOf`). `--brief` leaves out the page title and alt text, so the output is small and holds no page text. Always use it; without it the output holds page words and must never be saved to a file.
 3. Look at each `jpgPath` with the Read tool, once.
 4. Write one draft per image to `.cache/images-describe/drafts.json`, an array of
    `{ "url", "pageUrl", "subject", "kind", "era"?: { "decade", "evidence" }, "colourised"?: true, "sameAs"?, "places": [{ "name", "via", "evidence" }], "camera"?: { "location": { "lat", "lng" }, "bearing"?, "confidence", "fromPlaces": [...], "evidence" }, "landmarks": [...], "gem"?: true, "gemReason"? }`.
