@@ -110,7 +110,12 @@ export function resolvePlaces(
   // Mentions that match no gazetteer entry, grouped by normalised name.
   const unmatched = new Map<
     string,
-    { kind: GazetteerKind; pages: Set<string>; aliases: Set<string>; claims: BuildingClaim[] }
+    {
+      kinds: Map<GazetteerKind, number>;
+      pages: Set<string>;
+      aliases: Set<string>;
+      claims: BuildingClaim[];
+    }
   >();
   const entryPages = new Map<GazetteerEntry, Set<string>>();
   const ambiguous: { roots: number[]; url: string; name: string }[] = [];
@@ -143,11 +148,14 @@ export function resolvePlaces(
       if (hitRoots.size === 0) {
         const key = normalizeName(place.name);
         const u = unmatched.get(key) ?? {
-          kind: place.kind,
+          kinds: new Map<GazetteerKind, number>(),
           pages: new Set<string>(),
           aliases: new Set<string>(),
           claims: [],
         };
+        // One vote per page (#309), its first mention; the kind is picked below.
+        if (!u.pages.has(page.sourceUrl))
+          u.kinds.set(place.kind, (u.kinds.get(place.kind) ?? 0) + 1);
         u.claims.push(...claimsOf(place, page.sourceUrl));
         u.pages.add(page.sourceUrl);
         for (const a of names) if (a !== key) u.aliases.add(a);
@@ -203,7 +211,7 @@ export function resolvePlaces(
   for (const [name, u] of unmatched) {
     drafts.push({
       name,
-      kind: u.kind,
+      kind: majorityKind(u.kinds),
       aliases: [...u.aliases].sort(bySv),
       gazetteerNames: [],
       pages: [...u.pages].sort(),
@@ -253,3 +261,13 @@ export function resolvePlaces(
   }
   return { entities, review };
 }
+
+/**
+ * The kind most pages give (#309), not the first page's. Ties go to the kind seen first: pages
+ * are read in sorted order, and a Map keeps insertion order, so the result is stable.
+ */
+const majorityKind = (kinds: ReadonlyMap<GazetteerKind, number>): GazetteerKind => {
+  let best: [GazetteerKind, number] | undefined;
+  for (const [kind, n] of kinds) if (!best || n > best[1]) best = [kind, n];
+  return (best as [GazetteerKind, number])[0];
+};

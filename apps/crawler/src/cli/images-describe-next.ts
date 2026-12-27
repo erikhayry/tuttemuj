@@ -38,7 +38,7 @@ import { describeCandidates } from "../images/describe-candidates.ts";
 import { hintsColourised } from "../images/describe-hints.ts";
 import { describeOutput } from "../images/describe-output.ts";
 import { dHash } from "../images/dhash.ts";
-import { findCopy } from "../images/find-copy.ts";
+import { findCopy, nameKey } from "../images/find-copy.ts";
 import { prepareImage } from "../images/prepare.ts";
 import { readJsonl } from "../jsonl.ts";
 import { acquireLock, heldMessage, LOCK_HELD_EXIT } from "../site-lock.ts";
@@ -95,11 +95,24 @@ const { candidates, queued } = describeCandidates({
 });
 
 // Copies (#213): a byte-identical file (same SHA-1) is linked to the row already described, without
-// asking Claude again. A file with the same name, or (#273) a near-identical picture (dHash), is only
-// pointed out (`maybeCopyOf`), for Claude to compare by eye.
+// asking Claude again. A file with the same name, the same stem give or take one suffix letter
+// (#309), or (#273) a near-identical picture (dHash), is only pointed out (`maybeCopyOf`), for Claude
+// to compare by eye. Images handed out earlier in the same run count too.
 const bySha1 = new Map(scenes.flatMap((s) => (s.fingerprint ? [[s.fingerprint.sha1, s.url]] : [])));
 const fileName = (url: string) => basename(new URL(url).pathname).toLowerCase();
 const byName = new Map(scenes.map((s) => [fileName(s.url), s.url]));
+// Same stem give or take one suffix letter (#309, `nameKey`): catches old rows that have no dHash.
+const byStem = new Map(
+  scenes.flatMap((s): [string, string][] => {
+    const key = nameKey(s.url);
+    return key ? [[key, s.url]] : [];
+  }),
+);
+const stemCopy = (url: string) => {
+  const key = nameKey(url);
+  const hit = key ? byStem.get(key) : undefined;
+  return hit !== url ? hit : undefined;
+};
 const byHash = scenes.flatMap((s): [string, string][] =>
   s.fingerprint?.dhash ? [[s.fingerprint.dhash, s.url]] : [],
 );
@@ -150,8 +163,13 @@ for (const c of candidates) {
   }
   if (fingerprint) bySha1.set(fingerprint.sha1, c.image.url);
   const maybeCopyOf =
-    byName.get(fileName(c.image.url)) ?? findCopy(byHash, fingerprint?.dhash, c.image.url);
+    byName.get(fileName(c.image.url)) ??
+    stemCopy(c.image.url) ??
+    findCopy(byHash, fingerprint?.dhash, c.image.url);
   if (fingerprint?.dhash) byHash.push([fingerprint.dhash, c.image.url]);
+  byName.set(fileName(c.image.url), byName.get(fileName(c.image.url)) ?? c.image.url);
+  const key = nameKey(c.image.url);
+  if (key && !byStem.has(key)) byStem.set(key, c.image.url);
   const colourHint = hintsColourised(c);
   tasks.push({ ...task, ...(colourHint ? { colourHint: true as const } : {}) });
   out.push(

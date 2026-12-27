@@ -39,7 +39,7 @@ Add an entry to `data/sources/person-merges.json` and run `pnpm data:rebuild`:
 ]
 ```
 
-When a name is several people, pick one with `(f. 1838)` or `(d. 1899)`, or `(utan år)` for its mentions without years. The build stops with an error when a name matches no one or more than one person.
+When a name is several people, pick one with `(f. 1838)` or `(d. 1899)`, or `(utan år)` for its mentions without years. `(f. 1626, d. 1683)` picks the one with both years when another has only one of them (#309). The build stops with an error when a name matches no one or more than one person.
 
 ## Not the same person
 
