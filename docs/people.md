@@ -40,3 +40,11 @@ Add an entry to `data/sources/person-merges.json` and run `pnpm data:rebuild`:
 ```
 
 When a name is several people, pick one with `(f. 1838)` or `(d. 1899)`, or `(utan år)` for its mentions without years. The build stops with an error when a name matches no one or more than one person.
+
+## Not the same person
+
+`data:audit` lists pairs that may be one person (`maybe-same-person`). When a pair is checked against the pages and found to be two people, add it to `data/sources/person-not-same.json` (`PersonNotSame`: two ids from `data/entities/people.json` and a `note` in our own words) so the audit stops listing it. An id that no longer exists shows up as `not-same-unknown-id`.
+
+## Derived files in CI
+
+CI's `check` job runs `pnpm data:rebuild` and fails if anything in `data/` changes. After editing any source in `data/` (pages, `sources/`, `frontier.jsonl`, image scenes), run `pnpm data:rebuild` and commit the result. The build reads page files in sorted order, so the result is the same on every machine.

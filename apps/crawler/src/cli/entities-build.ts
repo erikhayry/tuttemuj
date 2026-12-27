@@ -34,7 +34,9 @@ const exclusions = Schema.decodeUnknownSync(Schema.Array(PlaceExclusion))(
 
 const dir = join(config.DATA_DIR, "pages");
 const pages: PageExtraction[] = [];
-for (const file of (await readdir(dir, { recursive: true })).filter((f) => f.endsWith(".json"))) {
+for (const file of (await readdir(dir, { recursive: true }))
+  .sort()
+  .filter((f) => f.endsWith(".json"))) {
   pages.push(
     Schema.decodeUnknownSync(PageExtraction)(JSON.parse(await readFile(join(dir, file), "utf8"))),
   );

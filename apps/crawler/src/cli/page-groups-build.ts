@@ -16,7 +16,9 @@ const frontier = await Frontier.load(join(config.DATA_DIR, "frontier.jsonl"));
 
 const extracted = new Map<string, PageExtraction>();
 const dir = join(config.DATA_DIR, "pages");
-for (const file of (await readdir(dir, { recursive: true })).filter((f) => f.endsWith(".json"))) {
+for (const file of (await readdir(dir, { recursive: true }))
+  .sort()
+  .filter((f) => f.endsWith(".json"))) {
   const page = Schema.decodeUnknownSync(PageExtraction)(
     JSON.parse(await readFile(join(dir, file), "utf8")),
   );

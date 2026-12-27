@@ -135,6 +135,9 @@ if (( described > 0 )); then
   git commit --quiet -m "data: describe $described images" \
     -m "Nightly /images-describe: $describe_status, up to $DESCRIBE_COUNT images per run."
 fi
+# Rebuild the derived files (offline) before the commit, so main never gets stale ones: CI's
+# `check` job fails when `pnpm data:rebuild` would change data/ (#306).
+pnpm data:rebuild >/dev/null
 git add data ":!data/frontier.jsonl" ":!data/runs.jsonl"
 pages=0
 if ! git diff --cached --quiet; then

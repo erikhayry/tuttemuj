@@ -14,7 +14,7 @@ if (!gazetteer) {
 }
 
 const dir = join(config.DATA_DIR, "pages");
-const files = (await readdir(dir, { recursive: true })).filter((f) => f.endsWith(".json"));
+const files = (await readdir(dir, { recursive: true })).sort().filter((f) => f.endsWith(".json"));
 let places = 0;
 let located = 0;
 for (const file of files) {

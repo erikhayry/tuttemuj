@@ -2,11 +2,13 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
+  DateReview,
   FrontierEntry,
   GazetteerEntry,
   ImageScene,
   PageExtraction,
   PersonEntity,
+  PersonNotSame,
   PersonReview,
   PlaceEntity,
   PlaceMerge,
@@ -55,6 +57,9 @@ export async function loadAuditData(dataDir: string) {
     peopleReview: Schema.decodeUnknownSync(Schema.Array(PersonReview))(
       await readJson(join(dataDir, "entities/people-review.json")),
     ),
+    personNotSame: Schema.decodeUnknownSync(Schema.Array(PersonNotSame))(
+      await readJson(join(dataDir, "sources/person-not-same.json")),
+    ),
     places: Schema.decodeUnknownSync(Schema.Array(PlaceEntity))(
       await readJson(join(dataDir, "entities/places.json")),
     ),
@@ -63,6 +68,9 @@ export async function loadAuditData(dataDir: string) {
     ),
     sharedPoints: Schema.decodeUnknownSync(Schema.Array(SharedPoint))(
       await readJson(join(dataDir, "sources/shared-points.json")),
+    ),
+    dateReviews: Schema.decodeUnknownSync(Schema.Array(DateReview))(
+      await readJson(join(dataDir, "sources/date-reviews.json")),
     ),
     scenes: await readJsonl(join(dataDir, "derived/image-scenes.jsonl"), ImageScene),
   };
