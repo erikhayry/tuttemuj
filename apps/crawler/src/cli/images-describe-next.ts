@@ -34,6 +34,7 @@ import {
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
+import { readPlaceTarget } from "../entities/place-target.ts";
 import { canonicalName } from "../gazetteer/canonical.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 import { describeCandidates } from "../images/describe-candidates.ts";
@@ -75,6 +76,7 @@ const scenes = await readJsonl(join(config.DATA_DIR, "derived", "image-scenes.js
 const frontier = await readJsonl(join(config.DATA_DIR, "frontier.jsonl"), FrontierEntry);
 const entries = await readGazetteerEntries(config.DATA_DIR);
 const canonical = canonicalName(entries);
+const target = await readPlaceTarget(config.DATA_DIR, entries);
 // Building footprint centroids from OSM (`centre` in data/sources/place-osm.json, #121, #208),
 // keyed by gazetteer name. Some place points are too rough to tell left from right (#131).
 const placeOsm = Schema.decodeUnknownSync(PlaceOsmFile)(
@@ -188,6 +190,7 @@ for (const c of candidates) {
       entries,
       osmCentres,
       canonical,
+      target,
       colourHint,
       ...(maybeCopyOf ? { maybeCopyOf } : {}),
       brief,

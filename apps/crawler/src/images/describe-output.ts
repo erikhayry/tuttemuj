@@ -7,6 +7,7 @@
  * page's facts for the image, flags), so an agent's output stays small and never holds page text.
  */
 import type { GazetteerEntry } from "@tuttemuj/schema";
+import type { PlaceTarget } from "../entities/place-target.ts";
 import {
   type DescribeCandidate,
   type LocatedPlace,
@@ -27,6 +28,8 @@ export type DescribeOutputContext = {
   brief: boolean;
   /** A name to its gazetteer main name, or undefined (`canonicalName`, gazetteer/canonical.ts). */
   canonical: (name: string) => string | undefined;
+  /** place-exclusions.json for this page's links (`placeTarget`, entities/place-target.ts, #321). */
+  target: PlaceTarget;
 };
 
 /** One `fact.places` entry and the gazetteer place it maps to (#314). */
@@ -36,13 +39,20 @@ export type FactPlace = { name: string; gazetteer: string; located?: true };
  * Each place the page's fact names, with the gazetteer main name it maps to (#314): the page place's
  * geocoded name when it has coordinates, else its name or an alternate name in the gazetteer
  * (unlocated), else `unmatched`. Shows at a glance which page names `images:describe-save` accepts.
+ * place-exclusions.json applies (#321): a moved link shows the place it is moved to, a removed
+ * link shows `unmatched`.
  */
 const factPlaces = (c: DescribeCandidate, ctx: DescribeOutputContext): FactPlace[] =>
   (c.fact?.places ?? []).map((name) => {
     const place = c.page.places.find((p) => p.name === name);
-    if (place?.geo) return { name, gazetteer: place.geo.gazetteerName, located: true };
-    const hit = [name, ...(place?.alternateNames ?? [])].map(ctx.canonical).find(Boolean);
-    return { name, gazetteer: hit ?? "unmatched" };
+    const hit = place?.geo
+      ? place.geo.gazetteerName
+      : [name, ...(place?.alternateNames ?? [])].map(ctx.canonical).find(Boolean);
+    const gazetteer = hit === undefined ? undefined : ctx.target(c.page.sourceUrl, hit);
+    if (gazetteer === undefined) return { name, gazetteer: "unmatched" };
+    const located =
+      gazetteer === hit ? place?.geo : ctx.entries.find((e) => e.name === gazetteer)?.location;
+    return located ? { name, gazetteer, located: true } : { name, gazetteer };
   });
 
 /** `--brief` keeps only the closest nearby places (#271): enough to name what is in view. */
