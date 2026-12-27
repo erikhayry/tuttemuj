@@ -7,7 +7,10 @@ import { IsoDateTime, SourceUrl } from "./source.ts";
 
 export const ImageRedescribe = Schema.Struct({
   url: SourceUrl,
-  /** Queued while the image's latest row was described before this time; a newer row clears it. */
+  /**
+   * Queued while the image's latest row was described before this time; a newer row clears it.
+   * Must not be in the future (#346): a future `since` keeps the image queued even after its new row.
+   */
   since: IsoDateTime,
   /** What was wrong with the old row, in our own words (never page text). */
   reason: Schema.NonEmptyString.check(Schema.isMaxLength(200)),
@@ -31,3 +34,10 @@ export const pendingRedescribes = (
       .map((r) => r.url),
   );
 };
+
+/**
+ * Rows whose `since` is later than `now` (#346). The schema can't check this itself (a decode should
+ * not depend on the clock), so the loader calls it and refuses the file.
+ */
+export const futureRedescribes = (list: ImageRedescribeFile, now: Date): ImageRedescribeFile =>
+  list.filter((r) => new Date(r.since).getTime() > now.getTime());
