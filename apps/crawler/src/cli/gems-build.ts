@@ -27,6 +27,7 @@ import { topReport } from "../gems/report.ts";
 import { applyReviews, staleReviews, withoutDropped } from "../gems/review.ts";
 import { selectCandidates, toGems } from "../gems/select.ts";
 import { storyCandidates } from "../gems/story.ts";
+import { applyImagePlaceExclusions } from "../images/image-place-exclusions.ts";
 import { readJsonl } from "../jsonl.ts";
 
 const config = loadConfig();
@@ -39,7 +40,7 @@ const pageDir = join(data, "pages");
 const files = (await readdir(pageDir, { recursive: true }))
   .sort()
   .filter((f) => f.endsWith(".json"));
-const pages = await Promise.all(
+const read = await Promise.all(
   files
     .sort()
     .map(async (f) =>
@@ -49,13 +50,17 @@ const pages = await Promise.all(
     ),
 );
 
+const frontier = await readJsonl(join(data, "frontier.jsonl"), FrontierEntry);
+// Image facts lose places their image doesn't show (#382) before photo gems are placed.
+const pages = await applyImagePlaceExclusions(data, read, frontier);
+
 const ctx = buildContext({
   pages,
   sensitive: await loadSensitiveFilter(data),
   places: await json("entities/places.json", Schema.Array(PlaceEntity)),
   people: await json("entities/people.json", Schema.Array(PersonEntity)),
   groups: await json("entities/page-groups.json", Schema.Array(PageGroup)),
-  frontier: await readJsonl(join(data, "frontier.jsonl"), FrontierEntry),
+  frontier,
   imageClasses: await readJsonl(join(data, "images.jsonl"), ImageClassification),
   // Image scenes from #131 (camera points, decades); a missing file means none yet.
   // The latest row per image, `sameAs` cameras shared (#319), mirrored bearings dropped (#340).

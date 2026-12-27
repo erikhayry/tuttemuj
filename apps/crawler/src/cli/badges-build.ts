@@ -24,6 +24,7 @@ import { collectFacts } from "../game/facts.ts";
 import { type Inputs, resolveBadge } from "../game/resolve.ts";
 import { loadSensitiveFilter } from "../game/sensitive.ts";
 import { viewpointPhotos } from "../game/viewpoint-photos.ts";
+import { applyImagePlaceExclusions } from "../images/image-place-exclusions.ts";
 import { readJsonl } from "../jsonl.ts";
 
 const { DATA_DIR } = loadConfig();
@@ -39,10 +40,12 @@ const places = Schema.decodeUnknownSync(Schema.Array(PlaceEntity))(
   await readJson(join(DATA_DIR, "entities", "places.json")),
 );
 const pageDir = join(DATA_DIR, "pages");
-const pages: PageExtraction[] = [];
+const read: PageExtraction[] = [];
 for (const file of (await readdir(pageDir, { recursive: true })).sort())
   if (file.endsWith(".json"))
-    pages.push(Schema.decodeUnknownSync(PageExtraction)(await readJson(join(pageDir, file))));
+    read.push(Schema.decodeUnknownSync(PageExtraction)(await readJson(join(pageDir, file))));
+// Image facts lose places their image doesn't show (#382), so photo badges don't count them.
+const pages = await applyImagePlaceExclusions(DATA_DIR, read);
 
 const sensitive = await loadSensitiveFilter(DATA_DIR);
 // Theme badges count opened pages: never one that is about something sensitive.

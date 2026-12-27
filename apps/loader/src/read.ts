@@ -4,11 +4,13 @@ import {
   currentScenes,
   FrontierEntry,
   ImageClassification,
+  ImagePlaceExclusion,
   ImageReviews,
   ImageScene,
   PageExtraction,
   PageGroup,
   PlaceEntity,
+  withoutExcludedImagePlaces,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 
@@ -48,9 +50,22 @@ export async function readData(dataDir: string) {
       .filter((l) => l.trim())
       .map((l) => Schema.decodeUnknownSync(schema)(JSON.parse(l)));
   };
+  const frontier = await jsonl("frontier.jsonl", FrontierEntry);
+  // Places a describe batch found an image doesn't show (#382); a missing file is none.
+  // Only a missing file is skipped: a broken one still throws when it is decoded.
+  const imagePlaceExclusions = Schema.decodeUnknownSync(Schema.Array(ImagePlaceExclusion))(
+    JSON.parse(
+      await readFile(join(dataDir, "sources", "image-place-exclusions.json"), "utf8").catch(
+        (err: NodeJS.ErrnoException) => {
+          if (err.code === "ENOENT") return "[]";
+          throw err;
+        },
+      ),
+    ),
+  );
   return {
     // Where each page's large images are, and what Jev said about them.
-    frontier: await jsonl("frontier.jsonl", FrontierEntry),
+    frontier,
     imageClasses: await jsonl("images.jsonl", ImageClassification),
     // Claude's yes/no answers for images Jev was unsure about (#117); a missing file is none.
     imageReviews: await readFile(join(dataDir, "sources", "image-reviews.json"), "utf8").then(
@@ -59,7 +74,8 @@ export async function readData(dataDir: string) {
     ),
     // Our image descriptions, the latest row per image (#340); their era checks page years (#358).
     imageScenes: currentScenes(await jsonl("derived/image-scenes.jsonl", ImageScene)),
-    pages,
+    // Image facts without those places, so `image_fact_places` skips them; page links stay.
+    pages: withoutExcludedImagePlaces(pages, frontier, imagePlaceExclusions),
     places: await json("places.json", Schema.Array(PlaceEntity)),
     groups: await json("page-groups.json", Schema.Array(PageGroup)),
   };
