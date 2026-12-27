@@ -55,6 +55,26 @@ const factPlaces = (c: DescribeCandidate, ctx: DescribeOutputContext): FactPlace
     return located ? { name, gazetteer, located: true } : { name, gazetteer };
   });
 
+type PagePlace = DescribeCandidate["page"]["places"][number];
+type WithOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => P;
+
+/**
+ * One located page place for `pagePlaces`, with `gazetteer` the name `images:describe-save` accepts.
+ * place-exclusions.json applies (#325): a removed link is dropped, a moved link shows the place it
+ * is moved to, at that place's point (dropped when that place has no coordinates).
+ */
+const pagePlace = (p: PagePlace, pageUrl: string, ctx: DescribeOutputContext, withOsm: WithOsm) => {
+  if (!p.geo) return [];
+  const gazetteer = ctx.target(pageUrl, p.geo.gazetteerName);
+  if (gazetteer === undefined) return [];
+  const point =
+    gazetteer === p.geo.gazetteerName
+      ? p.geo
+      : ctx.entries.find((e) => e.name === gazetteer)?.location;
+  if (!point) return [];
+  return [withOsm({ name: p.name, gazetteer, lat: point.lat, lng: point.lng }, gazetteer)];
+};
+
 /** `--brief` keeps only the closest nearby places (#271): enough to name what is in view. */
 const BRIEF_NEARBY = 8;
 
@@ -86,17 +106,7 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
     pageType: c.page.pageType,
     ...(!ctx.brief && c.image.alt ? { alt: c.image.alt } : {}),
     ...(c.fact ? { fact: c.fact, factPlaces: factPlaces(c, ctx) } : {}),
-    pagePlaces: c.page.places.flatMap((p) =>
-      // `gazetteer` is the name `images:describe-save` accepts for this place.
-      p.geo
-        ? [
-            withOsm(
-              { name: p.name, gazetteer: p.geo.gazetteerName, lat: p.geo.lat, lng: p.geo.lng },
-              p.geo.gazetteerName,
-            ),
-          ]
-        : [],
-    ),
+    pagePlaces: c.page.places.flatMap((p) => pagePlace(p, c.page.sourceUrl, ctx, withOsm)),
     nearby: centre ? nearbyFor(ctx.entries, centre, ctx.brief).map((n) => withOsm(n, n.name)) : [],
     namesSpot: namesCameraSpot(c),
     ...(ctx.colourHint ? { colourHint: true } : {}),
