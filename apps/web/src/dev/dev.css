@@ -1,0 +1,110 @@
+/* The dev map panel (`vite dev` only, loaded by src/dev/main.ts). Same tokens and layers as
+   src/styles.css; the few dev-only values are tokens here. */
+@layer tokens {
+  :root {
+    --dev-panel-width: min(92vw, 24rem);
+    --dev-map-height: min(50vh, 22rem);
+    --dev-z: 1000;
+    --dev-marker-size: 18px;
+    --color-dev-marker: #2563eb;
+    --color-dev-place: #0f766e;
+    --color-dev-camera: #b45309;
+  }
+}
+
+@layer components {
+  .dev {
+    position: fixed;
+    inset-block-end: var(--space-4);
+    inset-inline-start: var(--space-4);
+    z-index: var(--dev-z);
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: start;
+    gap: var(--space-2);
+    font-size: var(--font-size-s);
+  }
+
+  .dev-toggle,
+  .dev-button {
+    padding: var(--space-1) var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-s);
+    background: var(--color-toast-bg);
+    color: var(--color-toast-text);
+  }
+
+  .dev-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    width: var(--dev-panel-width);
+    padding: var(--space-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-m);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-toast);
+  }
+
+  .dev-map {
+    height: var(--dev-map-height);
+    border-radius: var(--radius-s);
+  }
+
+  .dev-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .dev-position {
+    font-family: ui-monospace, monospace;
+  }
+
+  .dev-check {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+  }
+
+  .dev-help {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+  }
+
+  /* Leaflet draws the marker and circles; these classes are set on them in map.ts. */
+  .dev-marker {
+    border: 3px solid var(--color-surface);
+    border-radius: 50%;
+    background: var(--color-dev-marker);
+    box-shadow: var(--shadow-toast);
+  }
+
+  .dev-radius-visit {
+    stroke: var(--color-dev-marker);
+    fill: var(--color-dev-marker);
+    fill-opacity: 0.12;
+  }
+
+  .dev-radius-hint {
+    stroke: var(--color-gem);
+    stroke-dasharray: 6 6;
+    fill: none;
+  }
+
+  .dev-place {
+    stroke: var(--color-dev-place);
+    fill: var(--color-dev-place);
+  }
+
+  .dev-gem {
+    stroke: var(--color-gem);
+    fill: var(--color-gem);
+  }
+
+  .dev-camera {
+    stroke: var(--color-dev-camera);
+    fill: var(--color-dev-camera);
+  }
+}

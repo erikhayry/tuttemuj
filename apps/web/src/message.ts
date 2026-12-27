@@ -13,6 +13,8 @@ export const AppMessage = UiSchema.TaggedEnum({
   ClickedLocate: {},
   SucceededLocate: { position: Spot, today: IsoDate },
   FailedLocate: { reason: LocateError },
+  /** A later position from `Geolocation.moves` (the dev map in `vite dev`), while walking. */
+  MovedPosition: { position: Spot, today: IsoDate },
   ClickedButton: { id: ButtonId },
   ClickedBack: {},
   ClickedCollection: {},
