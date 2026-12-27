@@ -7,7 +7,12 @@
  * page's facts for the image, flags), so an agent's output stays small and never holds page text.
  */
 import type { GazetteerEntry } from "@tuttemuj/schema";
-import { type DescribeCandidate, nearbyPlaces } from "./describe-candidates.ts";
+import {
+  type DescribeCandidate,
+  type LocatedPlace,
+  nearbyPlaces,
+  tallLandmarksNear,
+} from "./describe-candidates.ts";
 import { namesCameraSpot } from "./describe-hints.ts";
 
 /** An OSM building centroid for a gazetteer name (`centre` in data/sources/place-osm.json). */
@@ -24,6 +29,21 @@ export type DescribeOutputContext = {
 
 /** `--brief` keeps only the closest nearby places (#271): enough to name what is in view. */
 const BRIEF_NEARBY = 8;
+
+/**
+ * Places near the image's first located place. `--brief` keeps the 8 closest within 400 m, then adds
+ * every tall landmark within 1.5 km that is not among them (#282): they are seen from far away.
+ */
+const nearbyFor = (
+  entries: readonly GazetteerEntry[],
+  centre: LocatedPlace,
+  brief: boolean,
+): LocatedPlace[] => {
+  if (!brief) return nearbyPlaces(entries, centre, 400);
+  const closest = nearbyPlaces(entries, centre, 400, BRIEF_NEARBY);
+  const seen = new Set(closest.map((p) => p.name));
+  return [...closest, ...tallLandmarksNear(entries, centre).filter((p) => !seen.has(p.name))];
+};
 
 export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext) {
   const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
@@ -50,11 +70,7 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
           ]
         : [],
     ),
-    nearby: centre
-      ? nearbyPlaces(ctx.entries, centre, 400, ctx.brief ? BRIEF_NEARBY : undefined).map((n) =>
-          withOsm(n, n.name),
-        )
-      : [],
+    nearby: centre ? nearbyFor(ctx.entries, centre, ctx.brief).map((n) => withOsm(n, n.name)) : [],
     namesSpot: namesCameraSpot(c),
     ...(ctx.colourHint ? { colourHint: true } : {}),
     ...(ctx.maybeCopyOf ? { maybeCopyOf: ctx.maybeCopyOf } : {}),

@@ -2,15 +2,16 @@
 // `places:propose-next` to give Claude candidates; nothing found here becomes a location until the
 // user confirms it in the coords tool.
 //
-// Nominatim's usage policy: at most one request a second, an honest User-Agent, no bulk jobs. A
-// batch of 20 places is about 40 requests.
+// Nominatim's usage policy: at most one request a second, an honest User-Agent, no bulk jobs. We
+// wait 4 s, like the polite crawl (CLAUDE.md, #282). A batch of 20 places is about 40 requests,
+// so about 3 minutes.
 import { setTimeout as sleep } from "node:timers/promises";
 import { Schema } from "effect";
 
 const ENDPOINT = "https://nominatim.openstreetmap.org/search";
 /** west, north, east, south: the same box as `GeoPoint`. */
 const VIEWBOX = "21.7,63.75,23.2,63.3";
-const GAP_MS = 1100;
+const GAP_MS = 4000;
 
 const NominatimHit = Schema.Struct({
   lat: Schema.NumberFromString,
