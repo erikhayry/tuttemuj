@@ -6,7 +6,7 @@ import { GeoPoint } from "./gazetteer.ts";
 import { IsoDateTime, SourceUrl } from "./source.ts";
 
 /** Must equal `version` in .claude/skills/images-describe/SKILL.md. */
-export const IMAGE_DESCRIBE_VERSION = 12;
+export const IMAGE_DESCRIBE_VERSION = 13;
 
 /** Our own words, kept short so they can never turn into page text. */
 const Evidence = Schema.NonEmptyString.check(Schema.isMaxLength(300));
@@ -134,6 +134,12 @@ export const ImageSceneDraft = Schema.Struct({
    * runs the wrong way). The camera may keep its point but never a bearing; the builders drop one.
    */
   mirrored: Schema.optionalKey(Schema.Literal(true)),
+  /**
+   * The picture clearly contradicts the page's year for it (#362): an old photo reprinted in a newer
+   * article, or a date stamp in the picture. Set even when `era` is left out; the builders then drop
+   * the page year, as for an era clash (`pageYearClashes`).
+   */
+  yearMismatch: Schema.optionalKey(Schema.Literal(true)),
   places: Schema.Array(ImageScenePlace),
   camera: Schema.optionalKey(ImageCamera),
   landmarks: Schema.Array(Landmark),

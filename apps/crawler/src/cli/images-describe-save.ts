@@ -100,7 +100,8 @@ for (const d of drafts) {
   });
 }
 
-// Byte-identical copies: the described row with this image's URL and page. A gem counts once.
+// Byte-identical copies: the described row with this image's URL and page. A gem counts once, and
+// `yearMismatch` is about the other page's year (#362), so the copy does not inherit it.
 let copied = 0;
 for (const t of batch.filter((t) => t.copyOf)) {
   const original = scenes.get(t.copyOf ?? "") ?? draftByUrl.get(t.copyOf ?? "");
@@ -108,7 +109,13 @@ for (const t of batch.filter((t) => t.copyOf)) {
     console.error(`skip copy ${t.url}: ${t.copyOf} has no row`);
     continue;
   }
-  const { gem: _gem, gemReason: _reason, fingerprint: _f, ...rest } = original as ImageScene;
+  const {
+    gem: _gem,
+    gemReason: _reason,
+    fingerprint: _f,
+    yearMismatch: _y,
+    ...rest
+  } = original as ImageScene;
   await appendJsonl(path, {
     ...rest,
     url: t.url,
