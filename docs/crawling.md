@@ -71,8 +71,9 @@ A second job, `tuttemuj.extract`, runs at 04:00 (the crawl may still be running)
 1. Runs the data skills headless with `claude -p`, on your Claude Code subscription (`ANTHROPIC_API_KEY` is unset for them), one pass after the other:
    - `/extract-pages` for `EXTRACT_COUNT` pages (default 500), in sessions of `EXTRACT_BATCH` pages (default 100) so no session runs out of context: new pages, changed pages, and pages that a lower-tier model analysed (`REDO_MODEL_FAMILIES` in `packages/schema/src/extraction-model.ts`, today Haiku and Sonnet), which are redone in full. A redo that loses more than half the facts is set aside on a todo list (`data/extract-review.jsonl`) and the old page kept (see `docs/extraction-versions.md`). Since version 2 the skill writes the v1 fields too, so a page is done in one pass. It stops at the first session that fails (e.g. a usage limit) or saves nothing. Other pages from before v1 are left to `/enrich-pages`.
    - `/enrich-pages` for `ENRICH_COUNT` pages (default 50): adds the v1 fields to pages already extracted, until that backlog is done. After that it finds no pages and costs almost nothing.
-   - Set a count to `0` to skip that pass. Each pass is stopped after `CLAUDE_TIME_LIMIT` seconds (default 5400, i.e. 90 minutes), so one bad run can't use your subscription all night.
-2. Commits and pushes `data/` (`data: nightly extract <date>`, listing the passes that ran). Pages a pass saved are committed even if the pass was stopped or failed.
+   - `/images-describe` (#132): `DESCRIBE_RUNS` runs (default 3) of `DESCRIBE_COUNT` images (default and max 10), so about 30 images a night. It fetches images, so it waits up to `DESCRIBE_WAIT` seconds (default 3600) for the nightly crawl to finish, and skips when another describe run (you by hand, an agent, any clone or worktree) holds the machine-wide lock (`~/.cache/tuttemuj/images-describe.lock`, see `docs/images-describe.md`). It stops at the first run that fails or saves nothing. Each run gets its own temporary image folder under `.cache`, deleted afterwards. The rows get their own commit, `data: describe N images`.
+   - Set a count to `0` to skip that pass (`DESCRIBE_RUNS=0` for the describe pass). Each pass is stopped after `CLAUDE_TIME_LIMIT` seconds (default 5400, i.e. 90 minutes), so one bad run can't use your subscription all night.
+2. Commits and pushes `data/` (image scenes first as `data: describe N images`, then `data: nightly extract <date>`, listing the passes that ran). Pages a pass saved are committed even if the pass was stopped or failed.
 3. Runs `pnpm data:publish`: rebuilds the derived files, syncs to Supabase and embeds the new pages with Voyage.
 
 To change the counts or the time limit, add them under `EnvironmentVariables` in `~/Library/LaunchAgents/tuttemuj.extract.plist` and reload the job, or set them when running the script by hand (`EXTRACT_COUNT=20 scripts/nightly-extract.sh`).
@@ -80,6 +81,8 @@ To change the counts or the time limit, add them under `EnvironmentVariables` in
 Every session runs with `CLAUDE_MODEL` (default `claude-opus-5-5`).
 
 It needs the clone's `.env` (`SUPABASE_URL`, `SUPABASE_SECRET_KEY`, `VOYAGE_API_KEY`) and Claude Code logged in on that machine. It refuses to run if there are changes outside `data/` or if it isn't on `main`. It can overlap with the crawl: it never commits `frontier.jsonl` or `runs.jsonl`, which the crawl owns. The log is `.cache/nightly-extract.log`. Run it now with `launchctl kickstart gui/$(id -u)/tuttemuj.extract`.
+
+Both nightly scripts re-run themselves from a temporary copy before `git pull` (#132), so a pulled change to a script takes effect the next night and never mid-run.
 
 Don't run `/extract-pages` by hand in the same clone at the same time. If you extract in another clone, pull first so you don't redo the same pages.
 

@@ -6,7 +6,7 @@ import { GeoPoint } from "./gazetteer.ts";
 import { IsoDateTime, SourceUrl } from "./source.ts";
 
 /** Must equal `version` in .claude/skills/images-describe/SKILL.md. */
-export const IMAGE_DESCRIBE_VERSION = 5;
+export const IMAGE_DESCRIBE_VERSION = 7;
 
 /** Our own words, kept short so they can never turn into page text. */
 const Evidence = Schema.NonEmptyString.check(Schema.isMaxLength(300));
@@ -58,10 +58,14 @@ export const Landmark = Schema.Literals([
 ]);
 export type Landmark = typeof Landmark.Type;
 
-/** A decade, e.g. 1920. Only when the image itself shows clues (cars, clothes, buildings). */
+/**
+ * A decade, e.g. 1920. Only when the image itself shows clues (cars, clothes, buildings). From 1500:
+ * maps, drawings and boards are older than photos (an 1847 board lost its era at 1850, #273), and the
+ * earliest image year in the page facts is 1539.
+ */
 export const ImageEra = Schema.Struct({
   decade: Schema.Int.check(
-    Schema.isBetween({ minimum: 1850, maximum: 2030 }),
+    Schema.isBetween({ minimum: 1500, maximum: 2030 }),
     Schema.isMultipleOf(10),
   ),
   evidence: Evidence,
@@ -100,6 +104,11 @@ export type ImageCamera = typeof ImageCamera.Type;
 export const Fingerprint = Schema.Struct({
   bytes: Schema.Int.check(Schema.isGreaterThan(0)),
   sha1: Schema.String.check(Schema.isPattern(/^[0-9a-f]{40}$/)),
+  /**
+   * A 64-bit difference hash of the picture (#273), so copies under another name, re-encoded or
+   * resized, can be pointed out (`maybeCopyOf`). Says nothing about what the picture shows.
+   */
+  dhash: Schema.optionalKey(Schema.String.check(Schema.isPattern(/^[0-9a-f]{16}$/))),
 });
 
 /** What Claude writes for one image in .cache/images-describe/drafts.json. */
@@ -115,6 +124,11 @@ export const ImageSceneDraft = Schema.Struct({
    * The colours are new, so the page year counts over how old the picture looks (#148).
    */
   colourised: Schema.optionalKey(Schema.Literal(true)),
+  /**
+   * Made by an AI image generator, not a photo of something that was there (#273): a picture the page
+   * calls AI-generated. No camera point and no era: nothing in it is evidence.
+   */
+  aiGenerated: Schema.optionalKey(Schema.Literal(true)),
   places: Schema.Array(ImageScenePlace),
   camera: Schema.optionalKey(ImageCamera),
   landmarks: Schema.Array(Landmark),
@@ -153,7 +167,7 @@ export const ImageDescribeTask = Schema.Struct({
    * copies that row instead of waiting for a draft (#213).
    */
   copyOf: Schema.optionalKey(SourceUrl),
-  /** The caption or title hints at a colourised copy ("kolorerad", "färglagd", "AI"). */
+  /** The caption, title or file name hints at a colourised copy ("kolorerad", "AI", "…c.jpg"). */
   colourHint: Schema.optionalKey(Schema.Literal(true)),
 });
 export type ImageDescribeTask = typeof ImageDescribeTask.Type;

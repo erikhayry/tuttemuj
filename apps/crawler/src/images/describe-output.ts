@@ -7,7 +7,8 @@
  * page's facts for the image, flags), so an agent's output stays small and never holds page text.
  */
 import type { GazetteerEntry } from "@tuttemuj/schema";
-import { type DescribeCandidate, namesCameraSpot, nearbyPlaces } from "./describe-candidates.ts";
+import { type DescribeCandidate, nearbyPlaces } from "./describe-candidates.ts";
+import { namesCameraSpot } from "./describe-hints.ts";
 
 /** An OSM building centroid for a gazetteer name (`centre` in data/sources/place-osm.json). */
 export type OsmCentre = { lat: number; lng: number; osm: string };
@@ -20,6 +21,9 @@ export type DescribeOutputContext = {
   maybeCopyOf?: string;
   brief: boolean;
 };
+
+/** `--brief` keeps only the closest nearby places (#271): enough to name what is in view. */
+const BRIEF_NEARBY = 8;
 
 export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext) {
   const withOsm = <P extends { lat: number; lng: number }>(p: P, name: string) => {
@@ -46,7 +50,11 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
           ]
         : [],
     ),
-    nearby: centre ? nearbyPlaces(ctx.entries, centre).map((n) => withOsm(n, n.name)) : [],
+    nearby: centre
+      ? nearbyPlaces(ctx.entries, centre, 400, ctx.brief ? BRIEF_NEARBY : undefined).map((n) =>
+          withOsm(n, n.name),
+        )
+      : [],
     namesSpot: namesCameraSpot(c),
     ...(ctx.colourHint ? { colourHint: true } : {}),
     ...(ctx.maybeCopyOf ? { maybeCopyOf: ctx.maybeCopyOf } : {}),
