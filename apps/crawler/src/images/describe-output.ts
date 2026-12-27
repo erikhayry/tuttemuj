@@ -31,16 +31,15 @@ export type DescribeOutputContext = {
 const BRIEF_NEARBY = 8;
 
 /**
- * Places near the image's first located place. `--brief` keeps the 8 closest within 400 m, then adds
- * every tall landmark within 1.5 km that is not among them (#282): they are seen from far away.
+ * Places near the image's first located place: the 15 closest within 400 m (`--brief`: 8), then
+ * every tall landmark within 1.5 km that is not among them (#282, #292): they are seen from far away.
  */
 const nearbyFor = (
   entries: readonly GazetteerEntry[],
   centre: LocatedPlace,
   brief: boolean,
 ): LocatedPlace[] => {
-  if (!brief) return nearbyPlaces(entries, centre, 400);
-  const closest = nearbyPlaces(entries, centre, 400, BRIEF_NEARBY);
+  const closest = nearbyPlaces(entries, centre, 400, brief ? BRIEF_NEARBY : undefined);
   const seen = new Set(closest.map((p) => p.name));
   return [...closest, ...tallLandmarksNear(entries, centre).filter((p) => !seen.has(p.name))];
 };
