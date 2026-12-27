@@ -9,12 +9,12 @@
  * tier (indoor or modern, #327), so a batch report can count camera points per tier (#335).
  * Under `--brief`, gazetteer names that share one point are one entry with an `aka` list (#350).
  */
-import type { GazetteerEntry, ImageClassification } from "@tuttemuj/schema";
+import type { GazetteerEntry, GeoPoint, ImageClassification } from "@tuttemuj/schema";
 import type { PlaceTarget } from "../entities/place-target.ts";
 import { type DescribeCandidate, type LocatedPlace, tier } from "./describe-candidates.ts";
 import { collapseByPoint } from "./describe-collapse.ts";
 import { lowered, namesCameraSpot } from "./describe-hints.ts";
-import { nearbyPlaces, tallLandmarksNear } from "./describe-nearby.ts";
+import { nearbyPlaces, pageAnchor, tallLandmarksNear } from "./describe-nearby.ts";
 
 /** An OSM building centroid for a gazetteer name (`centre` in data/sources/place-osm.json). */
 export type OsmCentre = { lat: number; lng: number; osm: string };
@@ -81,12 +81,13 @@ const pagePlace = (p: PagePlace, pageUrl: string, ctx: DescribeOutputContext, wi
 const BRIEF_NEARBY = 8;
 
 /**
- * Places near the image's first located place: the 15 closest within 400 m (`--brief`: 8), then
- * every tall landmark within 1.5 km that is not among them (#282, #292): they are seen from far away.
+ * Places near the image's first located place (else the page's, `pageAnchor`, #365): the 15 closest
+ * within 400 m (`--brief`: 8), then every tall landmark within 1.5 km that is not among them (#282,
+ * #292): they are seen from far away.
  */
 const nearbyFor = (
   entries: readonly GazetteerEntry[],
-  centre: LocatedPlace,
+  centre: GeoPoint,
   brief: boolean,
 ): LocatedPlace[] => {
   const closest = nearbyPlaces(entries, centre, 400, brief ? BRIEF_NEARBY : undefined);
@@ -105,8 +106,9 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
     const centre = ctx.osmCentres[name];
     return centre ? { ...p, osmCentre: centre } : p;
   };
-  const centre = c.located[0];
   const pagePlaces = c.page.places.flatMap((p) => pagePlace(p, c.page.sourceUrl, ctx, withOsm));
+  // No located place in the image's facts: measure from the page's located places (#365).
+  const centre = c.located[0] ?? pageAnchor(pagePlaces);
   const nearby = centre
     ? nearbyFor(ctx.entries, centre, ctx.brief).map((n) => withOsm(n, n.name))
     : [];

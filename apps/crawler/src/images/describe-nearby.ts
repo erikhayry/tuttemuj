@@ -48,3 +48,24 @@ export const tallLandmarksNear = (
     radius,
     TALL_LANDMARKS.length,
   );
+
+/** Page places that lie within this many metres of their centroid are one area (#365). */
+const ONE_AREA = 400;
+
+/**
+ * Where `nearby` is measured from when the image's facts name no located place (#365): the page's
+ * located places. When they all lie within 400 m of their centroid, the centroid (one area, the
+ * photo is likely among them); else the first one, the place the page names first. Undefined when
+ * the page has no located place.
+ */
+export function pageAnchor(points: readonly GeoPoint[]): GeoPoint | undefined {
+  const [first] = points;
+  if (!first) return undefined;
+  const centre = {
+    lat: points.reduce((s, p) => s + p.lat, 0) / points.length,
+    lng: points.reduce((s, p) => s + p.lng, 0) / points.length,
+  };
+  return points.every((p) => metresBetween(centre, p) <= ONE_AREA)
+    ? centre
+    : { lat: first.lat, lng: first.lng };
+}
