@@ -146,11 +146,18 @@ export const yearsFit = (a: Years, b: Years): boolean =>
 
 /**
  * A merge name may end in "(f. 1838)" or "(d. 1899)" to pick one of several people with that name,
- * or in "(utan år)" to pick the mentions without years that no rule could place.
+ * or in "(f. 1626, d. 1683)" (#309) to pick the one with both years when another has only one, or
+ * in "(utan år)" to pick the mentions without years that no rule could place.
  */
 export const parseMergeName = (name: string): { key: string; years: Years; pool?: true } => {
   const undated = name.match(/^(.*?)\s*\(utan år\)\s*$/);
   if (undated) return { key: normPerson(undated[1] as string), years: {}, pool: true };
+  const both = name.match(/^(.*?)\s*\(f\.\s*(\d{3,4}),\s*d\.\s*(\d{3,4})\)\s*$/);
+  if (both)
+    return {
+      key: normPerson(both[1] as string),
+      years: { birth: Number(both[2]), death: Number(both[3]) },
+    };
   const m = name.match(/^(.*?)\s*\((f|d)\.\s*(\d{3,4})\)\s*$/);
   if (!m) return { key: normPerson(name), years: {} };
   const year = Number(m[3]);

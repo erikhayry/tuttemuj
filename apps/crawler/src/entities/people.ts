@@ -129,10 +129,16 @@ export function resolvePeople(pages: Page[], merges: readonly PersonMerge[] = []
   for (const merge of merges) {
     const idx = merge.names.map((name) => {
       const { key, years: y, pool } = parseMergeName(name);
+      // Each year the merge name gives must be on the node too: "(f. 1626, d. 1683)" skips a
+      // node with only 1626 (#309). With one year given, that is the old `hasYears` test.
+      const has = (n: Years) =>
+        y.birth !== undefined && y.death !== undefined
+          ? n.birth !== undefined && n.death !== undefined
+          : hasYears(n);
       const hits = (nodesByKey.get(key) ?? []).filter((j) =>
         pool
           ? nodes[j]?.pool
-          : !hasYears(y) || (hasYears(nodes[j]?.years ?? {}) && yearsFit(nodes[j]?.years ?? {}, y)),
+          : !hasYears(y) || (has(nodes[j]?.years ?? {}) && yearsFit(nodes[j]?.years ?? {}, y)),
       );
       if (hits.length !== 1)
         throw new Error(

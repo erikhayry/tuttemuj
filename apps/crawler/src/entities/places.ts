@@ -154,7 +154,8 @@ export function resolvePlaces(
           claims: [],
         };
         // One vote per page (#309), its first mention; the kind is picked below.
-        if (!u.pages.has(page.sourceUrl)) u.kinds.set(place.kind, (u.kinds.get(place.kind) ?? 0) + 1);
+        if (!u.pages.has(page.sourceUrl))
+          u.kinds.set(place.kind, (u.kinds.get(place.kind) ?? 0) + 1);
         u.claims.push(...claimsOf(place, page.sourceUrl));
         u.pages.add(page.sourceUrl);
         for (const a of names) if (a !== key) u.aliases.add(a);
