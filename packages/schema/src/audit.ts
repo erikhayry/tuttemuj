@@ -1,4 +1,5 @@
 import { Schema } from "effect";
+import { SourceUrl } from "./source.ts";
 
 /** The five checks of `data:audit` (#296). */
 export const AuditCheck = Schema.Literals(["sources", "dates", "places", "people", "scenes"]);
@@ -19,3 +20,18 @@ export const AuditFinding = Schema.Struct({
   where: Schema.optionalKey(Schema.String),
 });
 export type AuditFinding = typeof AuditFinding.Type;
+
+/**
+ * An event year that is not written on the page but follows from it alone (data/sources/date-reviews.json,
+ * #300): "följande år" after a stated year, an age after a stated birth year, "i fjol" in a dated
+ * article. `data:audit` no longer flags it. A year from outside knowledge never goes here: it is removed.
+ */
+export const DateReview = Schema.Struct({
+  sourceUrl: SourceUrl,
+  /** The event's title, as in the page file. */
+  event: Schema.NonEmptyString,
+  year: Schema.Int,
+  /** How the year follows from the page, in our own words (never page text). */
+  note: Schema.NonEmptyString,
+});
+export type DateReview = typeof DateReview.Type;
