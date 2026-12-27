@@ -112,6 +112,22 @@ export const namesFit = (a: string, b: string): boolean => {
   return true;
 };
 
+/**
+ * A name with old and new spellings made the same, for comparing only: "Carl Wilhelm Wahlberg" and
+ * "Karl Vilhelm Vahlberg" both become "karl vilhelm vahlberg" (w/v, c/k, ck/k, ch/k, th/t, ph/f,
+ * q/k, a final f/v as in Gustaf/Gustav). Used with equal birth and death years only (#296).
+ */
+export const spellingKey = (key: string): string =>
+  key
+    .replace(/ph/g, "f")
+    .replace(/th/g, "t")
+    .replace(/ch/g, "k")
+    .replace(/ck/g, "k")
+    .replace(/c/g, "k")
+    .replace(/w/g, "v")
+    .replace(/q/g, "k")
+    .replace(/f\b/g, "v");
+
 /** Spelled-out names with the same surname must fit; different surnames (maiden names) are fine. */
 export const fullNamesClash = (a: string, b: string): boolean =>
   !hasInitials(a) &&
