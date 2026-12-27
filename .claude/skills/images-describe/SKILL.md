@@ -1,7 +1,7 @@
 ---
 
 name: images-describe
-version: 15
+version: 16
 description: Look at the site's images and save what each shows, which places are in it and where the photographer stood (point and direction), as derived facts in data/derived/image-scenes.jsonl. Use when the user asks to describe or analyse images, e.g. "/images-describe 10".
 ---
 
@@ -17,7 +17,8 @@ Describe the next showable images (default 10, **at most 10 per run**, even when
   - Two located things in line (a tower right behind a house): the camera is on that line, on the near side, a plausible distance away.
   - The caption says "from X towards Y": the point of X, bearing towards Y.
 - **OSM centres.** A place in `pagePlaces` or `nearby` may carry `osmCentre`: the centroid of its OSM building footprint (`centre` in `data/sources/place-osm.json`, from `place-osm:centres`). Use it instead of the place's own point for camera maths (left/right order, lines); still list the gazetteer name in `fromPlaces`.
-- **Aerial photos and the town model**: no camera point. `kind` is `photo` (aerial) or `other` (model), and `subject` starts with "Flygfoto" or "Stadsmodell" so they can be found later.
+- **Postcards (#390).** A printed or published card (a picture postcard, with or without printed text or a card border) is `kind: "postcard"`, whatever it shows: an aerial view, a street, the church. `photo` is only for a photograph that was not printed as a card.
+- **Aerial photos and the town model**: no camera point. `kind` is `photo` (aerial), `postcard` (an aerial view printed as a card) or `other` (model), and `subject` starts with "Flygfoto" or "Stadsmodell" so they can be found later.
 - **Colourised copies.** When the caption says "AI-kolorering", "kolorerad" or "färglagd", set `colourised: true` and trust the page year over how old the picture looks (the colour is new, the photo is old). Not a page-year mismatch.
 - **Colour hint.** `colourHint: true` means the caption or title says "kolorerad", "färglagd" or "AI", or the file name ends in "c" (`BRUMMELBc.jpg`, `kv57ext1c.png`: the site's AI-colourised copies are often named so, but many other names end in c too). A small ✦ mark in a corner of the picture also means AI colouring. A file name ending in "c" is only a soft hint, weaker than the caption words, since it also matches modern colour photos (`mirkarac`, `idrgfrnoc`, `69unybac`). Check the picture first: an old b/w photo with tinted, flat, uneven colour is colourised; native colour film or a digital photo (natural colour, modern cars, clothes, signs) is not. Set `colourised: true` only for a colourised old photo. The save step notes hints left without it.
 - **AI-generated pictures.** When the page calls the picture AI-generated (made up by an image generator, not a colourised photo), set `aiGenerated: true`, describe it in `subject` ("AI-bild: …"), and give no `camera` and no `era`: nothing in it is evidence. Places only via the page.

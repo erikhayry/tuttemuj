@@ -24,6 +24,7 @@ export * from "./image-review.ts";
 export * from "./image-scene.ts";
 export * from "./image-scene-camera.ts";
 export * from "./image-scene-current.ts";
+export * from "./image-scene-places.ts";
 export * from "./image-year.ts";
 export * from "./landmark-looks.ts";
 export * from "./names.ts";
