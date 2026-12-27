@@ -1,6 +1,7 @@
 import type {
   FrontierEntry,
   ImageClassification,
+  ImagePlaceExclusion,
   ImageReview,
   ImageScene,
   PageExtraction,
@@ -17,6 +18,7 @@ import {
   pageYearClashes,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
+import { type ImagePlaceRow, imagePlaceRows } from "./image-places.ts";
 
 /** Rows as they are written to the tables in supabase/migrations. Only derived facts, never page text. */
 // Zod's `.nullable()` is `Schema.NullOr(...)`. The value is `null`, not a missing key, because
@@ -157,6 +159,8 @@ export type Rows = {
   imageFacts: ImageFactRow[];
   imageFactPlaces: ImageFactPlaceRow[];
   pageImages: PageImageRow[];
+  /** Image→place links from page facts and scene places, per image URL (#392). */
+  imagePlaces: ImagePlaceRow[];
 };
 
 /** Where the large images are (the crawl's frontier) and Jev's answers about them. */
@@ -167,6 +171,10 @@ export type ImageSources = {
   reviews?: readonly ImageReview[];
   /** Our image descriptions (`currentScenes`): a page year that clashes with their era is dropped (#358). */
   scenes?: readonly ImageScene[];
+  /** `latestScenes`: each row's own places, so a place shared from a `sameAs` copy can be marked (#392). */
+  ownScenes?: readonly ImageScene[];
+  /** Places a describe batch found an image doesn't show (#382): no scene link either. */
+  exclusions?: readonly ImagePlaceExclusion[];
 };
 
 /** `duplicate_of` per duplicate page, only where both pages have been analysed. */
@@ -414,5 +422,14 @@ export function buildRows(
     imageFacts,
     imageFactPlaces,
     pageImages,
+    imagePlaces: imagePlaceRows({
+      places,
+      frontier: imageSources.frontier,
+      imageFacts,
+      imageFactPlaces,
+      scenes: imageSources.scenes,
+      ownScenes: imageSources.ownScenes,
+      exclusions: imageSources.exclusions,
+    }),
   };
 }

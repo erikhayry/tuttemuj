@@ -19,6 +19,7 @@ export * from "./gazetteer.ts";
 export * from "./gem.ts";
 export * from "./image-class.ts";
 export * from "./image-place-exclusion.ts";
+export * from "./image-place-link.ts";
 export * from "./image-redescribe.ts";
 export * from "./image-review.ts";
 export * from "./image-scene.ts";

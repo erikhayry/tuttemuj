@@ -115,13 +115,20 @@ export const BUTTONS: Record<ButtonId, Spec> = {
   }),
   "old-images-from-here": spec({
     fn: "button_old_images_from_here",
-    row: Schema.Struct({ ...Place, ...Source, image_url: SourceUrl, year: NullInt }),
+    row: Schema.Struct({
+      ...Place,
+      ...Source,
+      image_url: SourceUrl,
+      year: NullInt,
+      via: Schema.Literals(["page", "scene"]),
+    }),
     map: (r) => ({
       button: "old-images-from-here",
       ...place(r),
       ...source(r),
       imageUrl: r.image_url,
       ...opt("year", r.year),
+      via: r.via,
     }),
   }),
   "old-maps": spec({
