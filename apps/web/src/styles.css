@@ -290,8 +290,12 @@
   }
 
   /* The kit's toast viewport is a popover in the top layer. The browser gives a popover its own
-     box (inset 0, border, padding); here it becomes a strip at the bottom of the screen. */
+     box (inset 0, border, padding); here it becomes a strip at the bottom of the screen.
+     A toast only tells; it has nothing to tap. So taps go through the strip and its toasts to
+     whatever is under them, and a toast never blocks a button for its 3 s (#293). The toasts
+     inherit `pointer-events`. */
   .toasts {
+    pointer-events: none;
     inset: auto var(--space-4) var(--space-4);
     max-width: var(--measure);
     margin: 0 auto;
