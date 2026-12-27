@@ -1,9 +1,11 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
+  currentScenes,
   FrontierEntry,
   ImageClassification,
   ImageReviews,
+  ImageScene,
   PageExtraction,
   PageGroup,
   PlaceEntity,
@@ -55,6 +57,8 @@ export async function readData(dataDir: string) {
       (t) => Schema.decodeUnknownSync(ImageReviews)(JSON.parse(t)),
       () => [],
     ),
+    // Our image descriptions, the latest row per image (#340); their era checks page years (#358).
+    imageScenes: currentScenes(await jsonl("derived/image-scenes.jsonl", ImageScene)),
     pages,
     places: await json("places.json", Schema.Array(PlaceEntity)),
     groups: await json("page-groups.json", Schema.Array(PageGroup)),

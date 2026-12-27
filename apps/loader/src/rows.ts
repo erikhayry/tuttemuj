@@ -2,11 +2,13 @@ import type {
   FrontierEntry,
   ImageClassification,
   ImageReview,
+  ImageScene,
   PageExtraction,
   PageGroup,
   PlaceEntity,
 } from "@tuttemuj/schema";
 import {
+  eraClashes,
   GazetteerKind,
   IsoDateTime,
   isShowableImage,
@@ -163,6 +165,8 @@ export type ImageSources = {
   classes: readonly ImageClassification[];
   /** Claude's reviews of images Jev was unsure about (#117); they win over Jev's scores. */
   reviews?: readonly ImageReview[];
+  /** Our image descriptions (`currentScenes`): a page year that clashes with their era is dropped (#358). */
+  scenes?: readonly ImageScene[];
 };
 
 /** `duplicate_of` per duplicate page, only where both pages have been analysed. */
@@ -317,6 +321,10 @@ export function buildRows(
   const placeUses: PlaceUseRow[] = [];
   const relations: PersonPlaceRelationRow[] = [];
   const imageFacts: ImageFactRow[] = [];
+  const imagesOf = new Map(
+    imageSources.frontier.map((e) => [e.url, (e.images ?? []).map((i) => i.url)]),
+  );
+  const sceneOf = new Map((imageSources.scenes ?? []).map((s) => [s.url as string, s]));
   const imageFactPlaces: ImageFactPlaceRow[] = [];
   for (const page of pages) {
     let u = 0;
@@ -349,12 +357,17 @@ export function buildRows(
         );
     for (const image of page.images ?? []) {
       const id = `${page.sourceUrl}#bild${image.image}`;
+      // `[bild n]` is the n-th large image in the frontier entry, so this finds its scene.
+      const url = imagesOf.get(page.sourceUrl)?.[image.image - 1];
+      const scene = url === undefined ? undefined : sceneOf.get(url);
       imageFacts.push(
         Schema.decodeUnknownSync(ImageFactRow)({
           id,
           page_url: page.sourceUrl,
           image_number: image.image,
-          year: image.year ?? null,
+          // The column has no "circa", so a clashing year (an article's year on an old photo) is
+          // left out rather than replaced by a decade.
+          year: eraClashes(image.year, scene) ? null : (image.year ?? null),
         }),
       );
       const ids = new Set(image.places.flatMap((name) => [...placeIdsFor(page, name)]));

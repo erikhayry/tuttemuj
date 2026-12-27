@@ -4,10 +4,17 @@
  * flagged as a gem by the image review (#117) +3.
  *
  * The year and the place come from the page's image fact; when the page gives none, from the image
- * scene (#131): its decade and the places the page ties the image to (`via: "page"`). A review
+ * scene (#131): its decade and the places the page ties the image to (`via: "page"`). A page year
+ * 30+ years from the scene's decade is the article's year, so the decade wins (#358). A review
  * (#117) wins over Jev's scores, as in `isShowableImage`.
  */
-import type { GemCandidate, GemScorePart, ImageFact, PageExtraction } from "@tuttemuj/schema";
+import {
+  type GemCandidate,
+  type GemScorePart,
+  type ImageFact,
+  imageYear,
+  type PageExtraction,
+} from "@tuttemuj/schema";
 import type { GemContext } from "./context.ts";
 import { viewpointOf } from "./viewpoint.ts";
 
@@ -31,8 +38,11 @@ function candidate(
   // photographed 1958) or it is a drawing. Not an old-photo gem. An image the review flagged as a
   // gem needs no year: someone looked at it and found it worth a walk.
   const review = ctx.reviewOf.get(imageUrl);
-  const circa = fact?.year === undefined;
-  const year = fact?.year ?? scene?.era?.decade;
+  // A page year that clashes with the decade we saw in the picture is the article's, not the
+  // photo's (#358): `imageYear` then takes the scene's decade.
+  const when = imageYear(fact?.year, scene);
+  const year = when?.year;
+  const circa = when?.circa ?? true;
   if (year !== undefined && year < FIRST_PHOTO_YEAR) return undefined;
   if (year === undefined && !review?.gem) return undefined;
 

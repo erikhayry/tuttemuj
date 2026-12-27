@@ -1,6 +1,11 @@
 // Check 5: image scenes (data/derived/image-scenes.jsonl). Listed only: a batch agent appends to the
 // file, so it is never edited here.
-import type { AuditFinding, GazetteerEntry } from "@tuttemuj/schema";
+import {
+  type AuditFinding,
+  ERA_CLASH_YEARS,
+  eraClashes,
+  type GazetteerEntry,
+} from "@tuttemuj/schema";
 import { type AuditData, distanceM } from "./load.ts";
 
 /** A camera point further than this from every place it was worked out from is suspect. */
@@ -16,6 +21,21 @@ export function checkScenes(data: AuditData): AuditFinding[] {
   const findings: AuditFinding[] = [];
   const warn = (kind: string, detail: string) =>
     findings.push({ check: "scenes", severity: "warning", kind, detail, where: WHERE });
+
+  // A page year 30+ years from the era we saw: builders show the decade instead (#358). Listed so
+  // the page fact can be fixed at re-extraction. `[bild n]` is the n-th large image of the frontier.
+  const imagesOf = new Map(data.frontier.map((e) => [e.url, e.images ?? []]));
+  const sceneOf = new Map(data.scenes.map((s) => [s.url as string, s]));
+  for (const { page } of data.pages)
+    for (const f of page.images ?? []) {
+      const url = imagesOf.get(page.sourceUrl)?.[f.image - 1]?.url;
+      const scene = url === undefined ? undefined : sceneOf.get(url);
+      if (eraClashes(f.year, scene))
+        warn(
+          "era-clashes-page-year",
+          `${url} on ${page.sourceUrl}: page year ${f.year} is ${ERA_CLASH_YEARS}+ years from the ${scene?.era?.decade}s we saw`,
+        );
+    }
 
   for (const s of data.scenes) {
     for (const p of s.places)
