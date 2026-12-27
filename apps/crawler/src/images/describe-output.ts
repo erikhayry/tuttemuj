@@ -14,7 +14,7 @@ import type { PlaceTarget } from "../entities/place-target.ts";
 import { type DescribeCandidate, type LocatedPlace, tier } from "./describe-candidates.ts";
 import { collapseByPoint } from "./describe-collapse.ts";
 import { lowered, namesCameraSpot } from "./describe-hints.ts";
-import { nearbyPlaces, pageAnchor, tallLandmarksNear } from "./describe-nearby.ts";
+import { nearbyPlaces, pageAnchor, tallLandmarksNearAny } from "./describe-nearby.ts";
 
 /** An OSM building centroid for a gazetteer name (`centre` in data/sources/place-osm.json). */
 export type OsmCentre = { lat: number; lng: number; osm: string };
@@ -35,14 +35,15 @@ export type DescribeOutputContext = {
 };
 
 /** One `fact.places` entry and the gazetteer place it maps to (#314). */
-export type FactPlace = { name: string; gazetteer: string; located?: true };
+export type FactPlace = { name: string; gazetteer: string; located?: true; excluded?: true };
 
 /**
  * Each place the page's fact names, with the gazetteer main name it maps to (#314): the page place's
  * geocoded name when it has coordinates, else its name or an alternate name in the gazetteer
  * (unlocated), else `unmatched`. Shows at a glance which page names `images:describe-save` accepts.
  * place-exclusions.json applies (#321): a moved link shows the place it is moved to, a removed
- * link shows `unmatched`.
+ * link shows `unmatched` with `excluded: true` (#370), so a batch report does not take it for a
+ * missing alias (KYRKTUPP: "Barnhemmet" is removed from kyrktupp.htm on purpose).
  */
 const factPlaces = (c: DescribeCandidate, ctx: DescribeOutputContext): FactPlace[] =>
   (c.fact?.places ?? []).map((name) => {
@@ -51,7 +52,10 @@ const factPlaces = (c: DescribeCandidate, ctx: DescribeOutputContext): FactPlace
       ? place.geo.gazetteerName
       : [name, ...(place?.alternateNames ?? [])].map(ctx.canonical).find(Boolean);
     const gazetteer = hit === undefined ? undefined : ctx.target(c.page.sourceUrl, hit);
-    if (gazetteer === undefined) return { name, gazetteer: "unmatched" };
+    if (gazetteer === undefined)
+      return hit === undefined
+        ? { name, gazetteer: "unmatched" }
+        : { name, gazetteer: "unmatched", excluded: true };
     const located =
       gazetteer === hit ? place?.geo : ctx.entries.find((e) => e.name === gazetteer)?.location;
     return located ? { name, gazetteer, located: true } : { name, gazetteer };
@@ -83,16 +87,19 @@ const BRIEF_NEARBY = 8;
 /**
  * Places near the image's first located place (else the page's, `pageAnchor`, #365): the 15 closest
  * within 400 m (`--brief`: 8), then every tall landmark within 1.5 km that is not among them (#282,
- * #292): they are seen from far away.
+ * #292): they are seen from far away. With the page's anchor as centre, a tall landmark within 1.5 km
+ * of any located page place counts too (#370): the anchor is only a guess at where the photo is.
  */
 const nearbyFor = (
   entries: readonly GazetteerEntry[],
   centre: GeoPoint,
   brief: boolean,
+  alsoNear: readonly GeoPoint[],
 ): LocatedPlace[] => {
   const closest = nearbyPlaces(entries, centre, 400, brief ? BRIEF_NEARBY : undefined);
   const seen = new Set(closest.map((p) => p.name));
-  return [...closest, ...tallLandmarksNear(entries, centre).filter((p) => !seen.has(p.name))];
+  const tall = tallLandmarksNearAny(entries, centre, alsoNear);
+  return [...closest, ...tall.filter((p) => !seen.has(p.name))];
 };
 
 /** Where the image sat in the queue (#335): its `tier`, and `lowered` when indoor or modern (#327). */
@@ -108,9 +115,12 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
   };
   const pagePlaces = c.page.places.flatMap((p) => pagePlace(p, c.page.sourceUrl, ctx, withOsm));
   // No located place in the image's facts: measure from the page's located places (#365).
-  const centre = c.located[0] ?? pageAnchor(pagePlaces);
+  const own = c.located[0];
+  const centre = own ?? pageAnchor(pagePlaces);
   const nearby = centre
-    ? nearbyFor(ctx.entries, centre, ctx.brief).map((n) => withOsm(n, n.name))
+    ? nearbyFor(ctx.entries, centre, ctx.brief, own ? [] : pagePlaces).map((n) =>
+        withOsm(n, n.name),
+      )
     : [];
   return {
     url: c.image.url,

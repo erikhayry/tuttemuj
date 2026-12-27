@@ -5,6 +5,7 @@ import {
   ERA_CLASH_YEARS,
   eraClashes,
   type GazetteerEntry,
+  sameAsCycles,
 } from "@tuttemuj/schema";
 import { type AuditData, distanceM } from "./load.ts";
 
@@ -42,6 +43,11 @@ export function checkScenes(data: AuditData): AuditFinding[] {
           `${url} on ${page.sourceUrl}: page year ${f.year} does not fit the picture (yearMismatch)`,
         );
     }
+
+  // Rows that name each other (#370): builders cope (`withSameAsCameras` visits each row once), but
+  // a cycle means neither row is the original, so it is worth a look.
+  for (const cycle of sameAsCycles(data.scenes))
+    warn("same-as-cycle", `sameAs cycle: ${[...cycle, cycle[0]].join(" -> ")}`);
 
   for (const s of data.scenes) {
     for (const p of s.places)
