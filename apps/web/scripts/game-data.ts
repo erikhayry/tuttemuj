@@ -13,6 +13,7 @@ import {
   WebCameraPoints,
   WebGems,
   WebPlaces,
+  withSameAsCameras,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 
@@ -64,10 +65,13 @@ const places = Object.fromEntries(
 // subject and evidence (our own words, but text) stay out. One point per image.
 const cameras = [
   ...new Map(
-    readFileSync(new URL("data/derived/image-scenes.jsonl", root), "utf8")
-      .split("\n")
-      .filter((line) => line.trim() !== "")
-      .map((line) => Schema.decodeUnknownSync(ImageScene)(JSON.parse(line)))
+    // Rows linked by `sameAs` share a camera point (#319).
+    withSameAsCameras(
+      readFileSync(new URL("data/derived/image-scenes.jsonl", root), "utf8")
+        .split("\n")
+        .filter((line) => line.trim() !== "")
+        .map((line) => Schema.decodeUnknownSync(ImageScene)(JSON.parse(line))),
+    )
       .flatMap(({ url, pageUrl, camera }) =>
         camera
           ? [

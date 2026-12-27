@@ -35,9 +35,12 @@ export const namesCameraSpot = (c: Pick<DescribeCandidate, "image">): boolean =>
 const COLOUR = /kolorer|färglag/i;
 const AI = /(^|[^A-Za-zÅÄÖåäö])AI($|[^A-Za-zÅÄÖåäö])/; // capitals only, so not part of a word
 const C_SUFFIX = /[A-Za-z0-9]c\.(jpe?g|png|gif)$/;
+export const hintsColourisedByWords = (c: Pick<DescribeCandidate, "image" | "page">): boolean =>
+  [c.image.alt ?? "", c.page.title].some((t) => COLOUR.test(t) || AI.test(t));
+/** Only the weak file-name hint (#319): `radhusgall02_1c` and `franalvenc` are real colour photos. */
+export const hintsColourisedByName = (url: string): boolean => C_SUFFIX.test(new URL(url).pathname);
 export const hintsColourised = (c: Pick<DescribeCandidate, "image" | "page">): boolean =>
-  [c.image.alt ?? "", c.page.title].some((t) => COLOUR.test(t) || AI.test(t)) ||
-  C_SUFFIX.test(new URL(c.image.url).pathname);
+  hintsColourisedByWords(c) || hintsColourisedByName(c.image.url);
 
 /**
  * Is the photo old (before 1950)? The page's year for the image, or else a year in the caption

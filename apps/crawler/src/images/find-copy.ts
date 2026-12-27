@@ -2,18 +2,33 @@ import { basename } from "node:path";
 import { hashDistance } from "./dhash.ts";
 
 /**
- * A file-name key for "maybe the same picture" (#309): the lower-case stem, without the extension
- * and without one last F, V or C (the site's variants of one picture, e.g. `LRAV025F.JPG` and
- * `VANDRING/Lrav025v.JPG`, or a colour copy `BRUMMELBc.jpg`). Other letters (`…_6a`, `…_6b`) are
- * usually a series of different pictures, so they are kept. Rows described before dHash (#273) can
- * only be matched this way. Short stems (under 4 characters after the cut) get no key.
+ * A file-name key for "maybe the same picture" (#309, #319): the lower-case stem, without the
+ * extension and without one last C, D, F, P or V (the site's variants of one picture, e.g.
+ * `LRAV025F.JPG` and `VANDRING/Lrav025v.JPG`, a colour copy `BRUMMELBc.jpg`, a detail `fgar064d`, a
+ * panorama `vyfrkt1p`). Other letters (`…_6a`, `…_6b`) are usually a series of different pictures,
+ * so they are kept. Rows described before dHash (#273) can only be matched this way. Short stems
+ * (under 4 characters after the cut) get no key.
  */
 export function nameKey(url: string): string | undefined {
   const stem = basename(new URL(url).pathname)
     .toLowerCase()
     .replace(/\.[a-z0-9]+$/, "");
-  const key = stem.replace(/[cfv]$/, "");
+  const key = stem.replace(/[cdfpv]$/, "");
   return key.length >= 4 ? key : undefined;
+}
+
+/**
+ * Two keys of at least 6 characters that differ by one inserted letter (`joupers` / `jouper`,
+ * `ltaax107` / `ltax107`), never a digit (`nnch065` / `nnch0651` are different cards). Alone this
+ * matched mostly different pictures (#319: 133 pairs in the described set, 4 real copies), so it is
+ * only used together with a loose dHash match (`nearCopy`).
+ */
+export function oneLetterApart(a: string, b: string): boolean {
+  if (a.length < 6 || b.length < 6 || Math.abs(a.length - b.length) !== 1) return false;
+  const [short, long] = a.length < b.length ? [a, b] : [b, a];
+  let i = 0;
+  while (i < short.length && short[i] === long[i]) i++;
+  return !/\d/.test(long[i] ?? "") && short.slice(i) === long.slice(i + 1);
 }
 
 /**
@@ -21,6 +36,8 @@ export function nameKey(url: string): string | undefined {
  * re-encoded, resized copy differs by a few bits; different pictures usually by 15 or more.
  */
 const MAX_DISTANCE = 8;
+/** The looser bound used only with a one-letter name match (#319): 0 false hints in the described set. */
+const NEAR_NAME_DISTANCE = 20;
 
 /** The described image whose dHash is closest to `dhash`, when it is close enough; never `self`. */
 export function findCopy(
@@ -36,4 +53,24 @@ export function findCopy(
     if (d <= MAX_DISTANCE && (!best || d < best.d)) best = { url, d };
   }
   return best?.url;
+}
+
+/**
+ * A described image whose name key is one letter apart from this one's and whose dHash is within
+ * `NEAR_NAME_DISTANCE` bits (#319): two weak signals that together picked only real copies. `hashes`
+ * pairs each dHash with its image URL, as for `findCopy`.
+ */
+export function nearCopy(
+  hashes: readonly (readonly [string, string])[],
+  dhash: string | undefined,
+  self: string,
+): string | undefined {
+  const key = nameKey(self);
+  if (!dhash || !key) return undefined;
+  for (const [h, url] of hashes) {
+    const other = nameKey(url);
+    if (url === self || !other || !oneLetterApart(key, other)) continue;
+    if (hashDistance(dhash, h) <= NEAR_NAME_DISTANCE) return url;
+  }
+  return undefined;
 }

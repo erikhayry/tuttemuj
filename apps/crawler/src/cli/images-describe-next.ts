@@ -37,10 +37,10 @@ import { loadConfig } from "../config.ts";
 import { canonicalName } from "../gazetteer/canonical.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 import { describeCandidates } from "../images/describe-candidates.ts";
-import { hintsColourised } from "../images/describe-hints.ts";
+import { hintsColourised, hintsColourisedByWords } from "../images/describe-hints.ts";
 import { describeOutput } from "../images/describe-output.ts";
 import { dHash } from "../images/dhash.ts";
-import { findCopy, nameKey } from "../images/find-copy.ts";
+import { findCopy, nameKey, nearCopy } from "../images/find-copy.ts";
 import { prepareImage } from "../images/prepare.ts";
 import { readJsonl } from "../jsonl.ts";
 import { acquireLock, heldMessage, LOCK_HELD_EXIT } from "../site-lock.ts";
@@ -99,8 +99,8 @@ const { candidates, queued } = describeCandidates({
 
 // Copies (#213): a byte-identical file (same SHA-1) is linked to the row already described, without
 // asking Claude again. A file with the same name, the same stem give or take one suffix letter
-// (#309), or (#273) a near-identical picture (dHash), is only pointed out (`maybeCopyOf`), for Claude
-// to compare by eye. Images handed out earlier in the same run count too.
+// (#309), (#273) a near-identical picture (dHash), or (#319) a stem one letter apart with a loosely
+// similar picture, is only pointed out (`maybeCopyOf`), for Claude to compare by eye. Images handed out earlier in the same run count too.
 const bySha1 = new Map(scenes.flatMap((s) => (s.fingerprint ? [[s.fingerprint.sha1, s.url]] : [])));
 const fileName = (url: string) => basename(new URL(url).pathname).toLowerCase();
 const byName = new Map(scenes.map((s) => [fileName(s.url), s.url]));
@@ -168,13 +168,20 @@ for (const c of candidates) {
   const maybeCopyOf =
     byName.get(fileName(c.image.url)) ??
     stemCopy(c.image.url) ??
-    findCopy(byHash, fingerprint?.dhash, c.image.url);
+    findCopy(byHash, fingerprint?.dhash, c.image.url) ??
+    nearCopy(byHash, fingerprint?.dhash, c.image.url);
   if (fingerprint?.dhash) byHash.push([fingerprint.dhash, c.image.url]);
   byName.set(fileName(c.image.url), byName.get(fileName(c.image.url)) ?? c.image.url);
   const key = nameKey(c.image.url);
   if (key && !byStem.has(key)) byStem.set(key, c.image.url);
   const colourHint = hintsColourised(c);
-  tasks.push({ ...task, ...(colourHint ? { colourHint: true as const } : {}) });
+  // Only the file name hints (#319): the save step notes it softly.
+  const hintByName = colourHint && !hintsColourisedByWords(c);
+  tasks.push({
+    ...task,
+    ...(colourHint ? { colourHint: true as const } : {}),
+    ...(hintByName ? { colourHintByName: true as const } : {}),
+  });
   out.push(
     describeOutput(c, {
       jpgPath,

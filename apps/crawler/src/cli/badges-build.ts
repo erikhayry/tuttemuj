@@ -15,6 +15,7 @@ import {
   PlaceEntity,
   type Theme,
   Viewpoints,
+  withSameAsCameras,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
@@ -58,7 +59,10 @@ const readThemes = async (): Promise<Inputs["themes"]> => {
   return byTheme;
 };
 
-const scenes = await readJsonl(join(DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene);
+// Rows linked by `sameAs` share a camera point (#319).
+const scenes = withSameAsCameras(
+  await readJsonl(join(DATA_DIR, "derived", "image-scenes.jsonl"), ImageScene),
+);
 const viewpoints = Schema.decodeUnknownSync(Viewpoints)(
   await readJson(join(DATA_DIR, "sources", "viewpoints.json")),
 );
