@@ -15,7 +15,8 @@
  * gazetteer main name (`factPlaces`, #314). `--brief` ends with one more line,
  * `{"landmarkLooks":[…]}` (#374): the names in data/derived/landmark-looks.json, the only ones a
  * `landmark looks:` place may use when the page and `nearby` do not list it. `--brief` also marks
- * `offsite: true` on images likely not of Nykarleby (ranked last in their tier, #397). Both forms
+ * `offsite: true` on images likely not of Nykarleby (ranked last in their tier, #397; every
+ * `vykort/ILL/` image, #410). Both forms
  * give a `maybeCopyOf` image `maybeCopyPlaces`: the described row's place names (#397).
  *
  * The closing count is images, not pages (#273): it drops by about one per image described.

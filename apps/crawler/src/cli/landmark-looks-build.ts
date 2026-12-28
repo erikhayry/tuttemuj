@@ -11,6 +11,7 @@ import { ImageScene, LandmarkLooks, latestScenes } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { loadConfig } from "../config.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
+import { distinguishingLooks } from "../images/landmark-distinct.ts";
 import { landmarkLooks } from "../images/landmark-looks.ts";
 import { readRedescribes } from "../images/redescribe.ts";
 import { readJsonl } from "../jsonl.ts";
@@ -32,8 +33,11 @@ await writeFile(
   join(config.DATA_DIR, "derived", "landmark-looks.json"),
   `${JSON.stringify(looks, null, 2)}\n`,
 );
-for (const l of looks)
+for (const l of looks) {
   console.log(`  ${l.name}: ${l.sightings} sightings, ${l.looks.length} looks`);
+  // The look kept to tell kyrkan from klockstapeln (#410): our own words, safe to print.
+  for (const d of distinguishingLooks(l.name, l.looks)) console.log(`    tells apart: ${d.look}`);
+}
 console.log(
   `landmark looks: ${looks.length} landmarks, ${looks.flatMap((l) => l.looks).length} looks.`,
 );
