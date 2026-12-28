@@ -1,6 +1,7 @@
 // Pick how key landmarks look from our own saved descriptions (#340). Pure, so the build is
 // deterministic: the same rows always give the same file.
 import type { ImageScene, LandmarkLooks } from "@tuttemuj/schema";
+import { withDistinguishingLook } from "./landmark-distinct.ts";
 import { isDistinctiveLook, withoutFramePosition } from "./landmark-look-words.ts";
 
 /** At most this many landmarks, and only ones recognised in at least `MIN_SIGHTINGS` pictures. */
@@ -75,14 +76,19 @@ export function landmarkLooks(
           (l) => l.look.length >= MIN_LOOK_LENGTH && isDistinctiveLook(l.look),
         ))
           if (!unique.has(l.look.toLowerCase())) unique.set(l.look.toLowerCase(), l);
-        const looks = [...unique.values()]
-          .sort(
-            (a, b) =>
-              lookScore(b.look) - lookScore(a.look) ||
-              b.look.length - a.look.length ||
-              a.imageUrl.localeCompare(b.imageUrl),
-          )
-          .slice(0, LOOKS_PER_LANDMARK);
+        const ranked = [...unique.values()].sort(
+          (a, b) =>
+            lookScore(b.look) - lookScore(a.look) ||
+            b.look.length - a.look.length ||
+            a.imageUrl.localeCompare(b.imageUrl),
+        );
+        // Kyrkan and klockstapeln look alike (#410): keep a look that tells them apart.
+        const looks = withDistinguishingLook(
+          name,
+          ranked.slice(0, LOOKS_PER_LANDMARK),
+          ranked,
+          LOOKS_PER_LANDMARK,
+        );
         return { name, sightings: seen.length, looks };
       })
       // A landmark with no distinctive look left gives the describer nothing to check against.

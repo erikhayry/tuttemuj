@@ -2,6 +2,9 @@
  * Images that are likely not of Nykarleby (#397). Batch 30 got about 11 of 60 images from Vasa,
  * Oregon, Kronstadt, Pedersöre…: pages about places the app does not cover. `images:describe-next`
  * ranks them last in their tier (describe-candidates.ts); it never drops them.
+ *
+ * `vykort/ILL/` images (#410) count as offsite too: story pages pull them into the queue, but of the
+ * 60 described by batch 34, 49 (82 %) got no Nykarleby place, against 8 % for other postcards.
  */
 import type { GeoPoint } from "@tuttemuj/schema";
 import type { DescribeCandidate } from "./describe-candidates.ts";
@@ -10,6 +13,8 @@ import type { DescribeCandidate } from "./describe-candidates.ts";
 const CENTRE = { lat: 63.5225, lng: 22.53 };
 /** Every gazetteer place lies within ~25 km of the centre (Jeppo, Munsala, the outer skerries). */
 const FAR_KM = 30;
+/** The postcard folder whose images mostly show other towns (#410). */
+const OFFSITE_FOLDER = "/vykort/ILL/";
 
 /** Great-circle distance in km (haversine). */
 const km = (a: GeoPoint, b: GeoPoint) => {
@@ -27,12 +32,14 @@ const km = (a: GeoPoint, b: GeoPoint) => {
  * when every place it names is `unmatched` (no coordinates, no gazetteer name, as `factPlaces` in
  * describe-output.ts shows it). An image whose facts name no place falls back to the page's places.
  * An image or page that names no place at all is not offsite: nothing says where it is.
+ * An image in `OFFSITE_FOLDER` is always offsite, whatever its page names (#410).
  *
  * `canonical` is `canonicalName` (gazetteer/canonical.ts), passed in so this file stays pure.
  */
 export const offsite =
   (canonical: (name: string) => string | undefined) =>
   (c: DescribeCandidate): boolean => {
+    if (c.image.url.includes(OFFSITE_FOLDER)) return true;
     if (c.located.length > 0) return c.located.every((p) => km(CENTRE, p) > FAR_KM);
     const factNames = c.fact?.places ?? [];
     const places =
