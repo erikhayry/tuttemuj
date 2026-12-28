@@ -93,7 +93,7 @@ const SERIES = 3;
 
 /**
  * Showable images not described yet, at most one per page, in `tier` order (#314). Within a tier,
- * indoor and modern photos go last (`lowered`, #327), then pages that are a series (`SERIES`) go last, then `subRank`, then pages with none described yet
+ * images likely not of Nykarleby go last (`offsite`, #397), then indoor and modern photos go last (`lowered`, #327), then pages that are a series (`SERIES`) go last, then `subRank`, then pages with none described yet
  * first (#273), then older photos (no year last), then a stable shuffled order. Last, `mixRuns`
  * interleaves site sections and places within each run of 10 (#309), inside one tier only.
  *
@@ -109,17 +109,21 @@ export function describeCandidates(opts: {
   describedPerPage?: ReadonlyMap<string, number>;
   /** Images to describe again (#340): handed out before every tier. Not in `done`. */
   redo?: ReadonlySet<string>;
+  /** Likely not of Nykarleby (#397, describe-offsite.ts): last in its tier, never dropped. */
+  offsite?: (c: DescribeCandidate) => boolean;
 }): { candidates: DescribeCandidate[]; queued: number } {
   const imagesByPage = new Map(opts.frontier.map((e) => [e.url, e.images ?? []]));
   const described = (c: DescribeCandidate) => opts.describedPerPage?.get(c.page.sourceUrl) ?? 0;
   const series = (c: DescribeCandidate) => (described(c) >= SERIES && !namesCameraSpot(c) ? 1 : 0);
   const tierOf = (c: DescribeCandidate) =>
     opts.redo?.has(c.image.url) ? -1 : tier(c, opts.classes.get(c.image.url));
+  const offOf = (c: DescribeCandidate) => (opts.offsite?.(c) ? 1 : 0);
   const subOf = (c: DescribeCandidate) => subRank(c, opts.classes.get(c.image.url));
   const lowOf = (c: DescribeCandidate) => lowered(c, opts.classes.get(c.image.url));
   const yearOf = (c: DescribeCandidate) => photoYear(c) ?? 9999;
   const order = (a: DescribeCandidate, b: DescribeCandidate) =>
     tierOf(a) - tierOf(b) ||
+    offOf(a) - offOf(b) ||
     lowOf(a) - lowOf(b) ||
     series(a) - series(b) ||
     subOf(a) - subOf(b) ||
@@ -151,6 +155,7 @@ export function describeCandidates(opts: {
     }
   }
   // Then interleave sections and places so a run of 10 is not one series (#309, describe-mix.ts),
-  // without pulling a later tier forward (#314).
-  return { candidates: mixRuns(out.sort(order), tierOf), queued: queued.size };
+  // without pulling a later tier forward (#314) or an offsite image ahead of a Nykarleby one (#397).
+  const runOf = (c: DescribeCandidate) => tierOf(c) * 2 + offOf(c);
+  return { candidates: mixRuns(out.sort(order), runOf), queued: queued.size };
 }

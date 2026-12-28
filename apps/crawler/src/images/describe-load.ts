@@ -20,6 +20,7 @@ import { canonicalName } from "../gazetteer/canonical.ts";
 import { readGazetteerEntries } from "../gazetteer/load.ts";
 import { readJsonl } from "../jsonl.ts";
 import { describeCandidates } from "./describe-candidates.ts";
+import { offsite } from "./describe-offsite.ts";
 import { applyImagePlaceExclusions } from "./image-place-exclusions.ts";
 import { readRedescribes } from "./redescribe.ts";
 
@@ -76,6 +77,7 @@ export async function loadDescribeQueue(config: Config) {
     done: new Set(scenes.map((s) => s.url).filter((u) => !redo.has(u))),
     describedPerPage,
     redo: new Set(redo.keys()),
+    offsite: offsite(canonical),
   });
   return { candidates, queued, classes, scenes, redo, entries, canonical, target, osmCentres };
 }

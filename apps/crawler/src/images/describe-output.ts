@@ -8,6 +8,7 @@
  * It also adds the image's queue `tier` and `lowered: true` when the image was ranked lower in its
  * tier (indoor or modern, #327), so a batch report can count camera points per tier (#335).
  * Under `--brief`, gazetteer names that share one point are one entry with an `aka` list (#350).
+ * A `maybeCopyOf` image also gets `maybeCopyPlaces` (#397): the place names of that described row.
  */
 import type { GazetteerEntry, GeoPoint, ImageClassification } from "@tuttemuj/schema";
 import type { PlaceTarget } from "../entities/place-target.ts";
@@ -25,6 +26,10 @@ export type DescribeOutputContext = {
   osmCentres: Readonly<Record<string, OsmCentre>>;
   colourHint: boolean;
   maybeCopyOf?: string;
+  /** The place names of the `maybeCopyOf` row (#397), so the describer need not look them up. */
+  copyPlaces?: readonly string[];
+  /** Likely not of Nykarleby (`offsite`, describe-offsite.ts, #397): ranked last in its tier. */
+  offsite?: boolean;
   brief: boolean;
   /** A name to its gazetteer main name, or undefined (`canonicalName`, gazetteer/canonical.ts). */
   canonical: (name: string) => string | undefined;
@@ -102,10 +107,17 @@ const nearbyFor = (
   return [...closest, ...tall.filter((p) => !seen.has(p.name))];
 };
 
-/** Where the image sat in the queue (#335): its `tier`, and `lowered` when indoor or modern (#327). */
-const queueRank = (c: DescribeCandidate, cls: ImageClassification | undefined) => ({
-  tier: tier(c, cls),
-  ...(lowered(c, cls) > 0 ? { lowered: true as const } : {}),
+/** At most this many `maybeCopyPlaces` names: enough to compare, short enough for `--brief`. */
+const COPY_PLACES = 8;
+
+/**
+ * Where the image sat in the queue (#335): its `tier`, `lowered` when indoor or modern (#327), and
+ * `offsite` when it is likely not of Nykarleby (#397).
+ */
+const queueRank = (c: DescribeCandidate, ctx: DescribeOutputContext) => ({
+  tier: tier(c, ctx.classification),
+  ...(lowered(c, ctx.classification) > 0 ? { lowered: true as const } : {}),
+  ...(ctx.offsite ? { offsite: true as const } : {}),
 });
 
 export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext) {
@@ -135,6 +147,9 @@ export function describeOutput(c: DescribeCandidate, ctx: DescribeOutputContext)
     namesSpot: namesCameraSpot(c),
     ...(ctx.colourHint ? { colourHint: true } : {}),
     ...(ctx.maybeCopyOf ? { maybeCopyOf: ctx.maybeCopyOf } : {}),
-    ...(ctx.brief ? queueRank(c, ctx.classification) : {}),
+    ...(ctx.maybeCopyOf && ctx.copyPlaces?.length
+      ? { maybeCopyPlaces: ctx.copyPlaces.slice(0, COPY_PLACES) }
+      : {}),
+    ...(ctx.brief ? queueRank(c, ctx) : {}),
   };
 }
