@@ -8,6 +8,7 @@ import {
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import type { ImageFactPlaceRow, ImageFactRow } from "./rows.ts";
+import { sceneNameIndex } from "./scene-names.ts";
 
 /**
  * One image tied to one place (`image_places`, #392): from page image facts, from our scene
@@ -33,24 +34,8 @@ export type ImagePlaceInput = {
   /** `latestScenes`: each row's own places, to tell a `sameAs` place from one the row names. */
   ownScenes?: readonly ImageScene[] | undefined;
   exclusions?: readonly ImagePlaceExclusion[] | undefined;
-};
-
-/**
- * A scene names gazetteer places. Name, alias or gazetteer name → place id. When a name fits several
- * places, a single located one wins (the button only uses located places); otherwise it is left out:
- * we never guess which one.
- */
-export const sceneNameIndex = (places: readonly PlaceEntity[]) => {
-  const byName = new Map<string, PlaceEntity[]>();
-  for (const p of places)
-    for (const name of new Set([p.name, ...p.aliases, ...p.gazetteerNames].map(normalizeName)))
-      byName.set(name, [...(byName.get(name) ?? []), p]);
-  return (name: string): string | undefined => {
-    const all = byName.get(normalizeName(name)) ?? [];
-    if (all.length === 1) return all[0]?.id;
-    const located = all.filter((p) => p.location !== undefined);
-    return located.length === 1 ? located[0]?.id : undefined;
-  };
+  /** `page_places` rows: lets an image's own pages break a tie between places that share a name (#396). */
+  pagePlaces?: readonly { page_url: string; place_id: string }[] | undefined;
 };
 
 /** Image→place rows from page facts and scene places, one per (image, place). */
@@ -75,13 +60,16 @@ export function imagePlaceRows(input: ImagePlaceInput): ImagePlaceRow[] {
     if (url !== undefined) at(url, link.place_id).fact = true;
   }
 
-  const placeId = sceneNameIndex(input.places);
+  const placeId = sceneNameIndex(input.places, {
+    frontier: input.frontier,
+    pagePlaces: input.pagePlaces ?? [],
+  });
   const exclusions = input.exclusions ?? [];
   const excludedName = imagePlaceExcluded(exclusions);
   // An exclusion names the place as the page writes it; the scene may use another of its names.
   const excludedIds = new Set(
     exclusions.flatMap((x) => {
-      const id = placeId(x.place);
+      const id = placeId(x.place, x.imageUrl);
       return id === undefined ? [] : [`${x.imageUrl}\n${id}`];
     }),
   );
@@ -96,7 +84,7 @@ export function imagePlaceRows(input: ImagePlaceInput): ImagePlaceRow[] {
     if (scene.aiGenerated) continue;
     const mine = own.get(scene.url);
     for (const p of scene.places) {
-      const id = placeId(p.name);
+      const id = placeId(p.name, scene.url);
       if (id === undefined || excludedName(scene.url, p.name)) continue;
       if (excludedIds.has(`${scene.url}\n${id}`)) continue;
       const via: ImagePlaceVia = mine && !mine.has(normalizeName(p.name)) ? "same_as" : p.via;

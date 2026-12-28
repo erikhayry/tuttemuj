@@ -430,6 +430,7 @@ export function buildRows(
       scenes: imageSources.scenes,
       ownScenes: imageSources.ownScenes,
       exclusions: imageSources.exclusions,
+      pagePlaces,
     }),
   };
 }
