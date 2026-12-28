@@ -1,4 +1,4 @@
-import { basename } from "node:path";
+import { basename, dirname } from "node:path";
 import { hashDistance } from "./dhash.ts";
 
 /**
@@ -33,9 +33,10 @@ export function oneLetterApart(a: string, b: string): boolean {
 
 /**
  * At most this many of 64 dHash bits may differ for a "maybe the same picture" hint (#273). A
- * re-encoded, resized copy differs by a few bits; different pictures usually by 15 or more.
+ * re-encoded, resized copy differs by a few bits; different pictures usually by 15 or more. Was 8
+ * until #406: on the described rows, 6 to 8 bits gave 1 real copy and 5 different pictures.
  */
-const MAX_DISTANCE = 8;
+const MAX_DISTANCE = 5;
 /** The looser bound used only with a one-letter name match (#319): 0 false hints in the described set. */
 const NEAR_NAME_DISTANCE = 20;
 
@@ -73,4 +74,31 @@ export function nearCopy(
     if (hashDistance(dhash, h) <= NEAR_NAME_DISTANCE) return url;
   }
   return undefined;
+}
+
+const folder = (url: string) => dirname(new URL(url).pathname).toLowerCase();
+const stemOf = (url: string) =>
+  basename(new URL(url).pathname)
+    .toLowerCase()
+    .replace(/\.[a-z0-9]+$/, "");
+
+/**
+ * May a same-name or same-stem match be pointed out (#406)? Alone, a name shared across folders
+ * (`turist59/kuddnas.jpg`, `carmen/kuddnas.jpg`) or a bare number (`andersson/09.jpg`,
+ * `socklotsk/09.jpg`) mostly paired different pictures, so those need a dHash within
+ * `NEAR_NAME_DISTANCE` bits too. A row described before dHash (#273) has none: then only a code-like
+ * stem (letters and digits, like the site's `lrav025`) still counts across folders. Matches in one
+ * folder are kept as before. `hash` and `otherHash` are the two images' dHashes, if any.
+ */
+export function nameMatchOk(
+  url: string,
+  hash: string | undefined,
+  other: string,
+  otherHash: string | undefined,
+): boolean {
+  const stem = stemOf(url);
+  const bareNumber = /^\d+$/.test(stem);
+  if (!bareNumber && folder(url) === folder(other)) return true;
+  if (hash && otherHash) return hashDistance(hash, otherHash) <= NEAR_NAME_DISTANCE;
+  return !bareNumber && /\d/.test(stem) && /[a-z]/.test(stem);
 }
