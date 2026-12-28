@@ -14,7 +14,9 @@
  * `lowered: true` when it was ranked lower in its tier (#335). Both forms map each `fact.places` name to its
  * gazetteer main name (`factPlaces`, #314). `--brief` ends with one more line,
  * `{"landmarkLooks":[…]}` (#374): the names in data/derived/landmark-looks.json, the only ones a
- * `landmark looks:` place may use when the page and `nearby` do not list it.
+ * `landmark looks:` place may use when the page and `nearby` do not list it. `--brief` also marks
+ * `offsite: true` on images likely not of Nykarleby (ranked last in their tier, #397). Both forms
+ * give a `maybeCopyOf` image `maybeCopyPlaces`: the described row's place names (#397).
  *
  * The closing count is images, not pages (#273): it drops by about one per image described.
  *
@@ -33,6 +35,7 @@ import { readLandmarkLookNames } from "../images/describe-evidence.ts";
 import { fetchForDescribe } from "../images/describe-fetch.ts";
 import { hintsColourised, hintsColourisedByWords } from "../images/describe-hints.ts";
 import { loadDescribeQueue } from "../images/describe-load.ts";
+import { offsite } from "../images/describe-offsite.ts";
 import { describeOutput } from "../images/describe-output.ts";
 import { acquireLock, heldMessage, LOCK_HELD_EXIT } from "../site-lock.ts";
 
@@ -52,6 +55,10 @@ if (heldBy) {
 const { candidates, queued, classes, scenes, redo, entries, canonical, target, osmCentres } =
   await loadDescribeQueue(config);
 const copiesIndex = copyIndex(scenes);
+// The places of each described row, for `maybeCopyPlaces` (#397). Our own derived names.
+const placesByUrl = new Map(scenes.map((s) => [s.url, s.places.map((p) => p.name)]));
+const copyPlaces = (url: string) => placesByUrl.get(url) ?? [];
+const isOffsite = offsite(canonical);
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 // A folder of our own under the system temp dir (TMPDIR), deleted by images:describe-save.
@@ -97,7 +104,8 @@ for (const c of candidates) {
       canonical,
       target,
       colourHint,
-      ...(maybeCopyOf ? { maybeCopyOf } : {}),
+      ...(maybeCopyOf ? { maybeCopyOf, copyPlaces: copyPlaces(maybeCopyOf) } : {}),
+      offsite: isOffsite(c),
       brief,
       classification: classes.get(c.image.url),
     }),
