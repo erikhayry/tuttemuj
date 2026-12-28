@@ -70,6 +70,8 @@ export const pickFixture = (rows: Rows, placeIds: ReadonlySet<string>): Rows => 
   const events = onKeptPage(rows.events);
   const keptEvents = new Set(events.map((e) => e.id));
   const keptImages = new Set(onKeptPage(rows.imageFacts).map((i) => i.id));
+  const pageImages = onKeptPage(rows.pageImages);
+  const keptImageUrls = new Set(pageImages.map((i) => i.url));
 
   return {
     pages,
@@ -86,6 +88,8 @@ export const pickFixture = (rows: Rows, placeIds: ReadonlySet<string>): Rows => 
     imageFactPlaces: rows.imageFactPlaces.filter(
       (l) => keptImages.has(l.image_id) && placeIds.has(l.place_id),
     ),
-    pageImages: onKeptPage(rows.pageImages),
+    pageImages,
+    // An image link is kept when its place is and the image is on a kept page.
+    imagePlaces: onKeptPlace(rows.imagePlaces).filter((l) => keptImageUrls.has(l.image_url)),
   };
 };

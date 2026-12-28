@@ -7,6 +7,7 @@ import {
   ImagePlaceExclusion,
   ImageReviews,
   ImageScene,
+  latestScenes,
   PageExtraction,
   PageGroup,
   PlaceEntity,
@@ -63,6 +64,7 @@ export async function readData(dataDir: string) {
       ),
     ),
   );
+  const sceneRows = await jsonl("derived/image-scenes.jsonl", ImageScene);
   return {
     // Where each page's large images are, and what Jev said about them.
     frontier,
@@ -73,7 +75,10 @@ export async function readData(dataDir: string) {
       () => [],
     ),
     // Our image descriptions, the latest row per image (#340); their era checks page years (#358).
-    imageScenes: currentScenes(await jsonl("derived/image-scenes.jsonl", ImageScene)),
+    imageScenes: currentScenes(sceneRows),
+    // The same rows before `sameAs` copies share places, so a shared place can be marked (#392).
+    ownScenes: latestScenes(sceneRows),
+    imagePlaceExclusions,
     // Image facts without those places, so `image_fact_places` skips them; page links stay.
     pages: withoutExcludedImagePlaces(pages, frontier, imagePlaceExclusions),
     places: await json("places.json", Schema.Array(PlaceEntity)),

@@ -52,13 +52,24 @@ console.log("Migrations applied to the empty local database.");
 
 await writeFile(`${root}.env.test`, `SUPABASE_URL=${url}\nSUPABASE_SECRET_KEY=${key}\n`);
 
-const { pages, places, groups, frontier, imageClasses, imageReviews, imageScenes } =
-  await readData(dataDir);
+const {
+  pages,
+  places,
+  groups,
+  frontier,
+  imageClasses,
+  imageReviews,
+  imageScenes,
+  ownScenes,
+  imagePlaceExclusions,
+} = await readData(dataDir);
 const full = buildRows(pages, places, groups, {
   frontier,
   classes: imageClasses,
   reviews: imageReviews,
   scenes: imageScenes,
+  ownScenes,
+  exclusions: imagePlaceExclusions,
 });
 const fixture = pickFixture(full, placesNearSpots(places));
 

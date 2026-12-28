@@ -112,6 +112,8 @@ export const OldImagesFromHere = result("old-images-from-here", {
   /** On nykarlebyvyer.nu. The app loads it from there and links it to `sourceUrl`; it is never rehosted. */
   imageUrl: SourceUrl,
   year: Schema.optionalKey(Schema.Int),
+  /** What ties the image to the place: a page's image fact, or only our description of it (#392). */
+  via: Schema.Literals(["page", "scene"]),
 });
 
 export const OldMaps = result("old-maps", {

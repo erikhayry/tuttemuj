@@ -17,13 +17,24 @@ import { syncRows } from "../sync.ts";
 const dataDir = process.env.DATA_DIR ?? fileURLToPath(new URL("../../../../data", import.meta.url));
 const dryRun = process.argv.includes("--dry-run");
 
-const { pages, places, groups, frontier, imageClasses, imageReviews, imageScenes } =
-  await readData(dataDir);
+const {
+  pages,
+  places,
+  groups,
+  frontier,
+  imageClasses,
+  imageReviews,
+  imageScenes,
+  ownScenes,
+  imagePlaceExclusions,
+} = await readData(dataDir);
 const rows = buildRows(pages, places, groups, {
   frontier,
   classes: imageClasses,
   reviews: imageReviews,
   scenes: imageScenes,
+  ownScenes,
+  exclusions: imagePlaceExclusions,
 });
 const duplicates = rows.pages.filter((p) => p.duplicate_of !== null).length;
 console.log(
@@ -33,6 +44,18 @@ console.log(
     `${rows.placeUses.length} place uses, ${rows.relations.length} person-place relations, ` +
     `${rows.imageFacts.length} image facts (${rows.imageFactPlaces.length} image-place links), ` +
     `${rows.pageImages.length} page images (${rows.pageImages.filter((i) => i.showable).length} showable).`,
+);
+// Image→place links by where they come from (#392): page facts, our scene descriptions, or both.
+const bySource = Object.groupBy(rows.imagePlaces, (r) =>
+  r.via ? `${r.source}/${r.via}` : r.source,
+);
+console.log(
+  `${rows.imagePlaces.length} image-place rows by source:`,
+  Object.fromEntries(
+    Object.entries(bySource)
+      .map(([k, v]) => [k, v?.length ?? 0])
+      .sort(),
+  ),
 );
 
 if (dryRun) {

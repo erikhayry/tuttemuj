@@ -71,6 +71,30 @@ test("As the app, I get answers for each of the 10 buttons, with links to nykarl
   }
 });
 
+test("As the app, I get old photos of Storbron that only our own picture descriptions tie to it", async ({
+  request,
+}) => {
+  // #392: a scene place (the bridge seen in the picture, or named by the page in our description)
+  // links an image to a place even when no page image fact does. `via: "scene"` marks those.
+  const storbron = FIXTURE_SPOTS.find((s) => s.name === "storbron");
+  const res = await request.get(
+    `/buttons/old-images-from-here?${queryString({ lat: storbron?.lat, lng: storbron?.lng, limit: 100 })}`,
+  );
+  expect(res.status()).toBe(200);
+
+  const { results } = Schema.decodeUnknownSync(ButtonResultsResponse)(await res.json());
+  const fromScenes = results.filter(
+    (r) => r.button === "old-images-from-here" && r.via === "scene",
+  );
+  expect(fromScenes.length).toBeGreaterThan(0);
+  for (const r of fromScenes) {
+    if (r.button !== "old-images-from-here") continue;
+    // Loaded from the site and linked to a page that shows it, like every other old photo.
+    expect(new URL(r.imageUrl).hostname).toBe(SOURCE_HOST);
+    expect(new URL(r.sourceUrl).hostname).toBe(SOURCE_HOST);
+  }
+});
+
 test("As the app, I get a 400 error when I ask something the service cannot answer", async ({
   request,
 }) => {

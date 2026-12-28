@@ -103,6 +103,14 @@ export async function syncRows(url: string, key: string, rows: Rows): Promise<Sy
     "place_id",
     rows.imageFactPlaces,
   );
+  // Per image URL, from page facts and scene places (#392). After places; no page key, so a stale
+  // row goes here, or with its place.
+  const staleImageLinks = await syncLinks(
+    "image_places",
+    "image_url",
+    "place_id",
+    rows.imagePlaces,
+  );
 
   // Pages and places that no longer exist (their links go with them).
   const removeMissing = async (table: string, column: string, keep: string[]) => {
@@ -160,6 +168,7 @@ export async function syncRows(url: string, key: string, rows: Rows): Promise<Sy
       image_facts: rows.imageFacts.length,
       image_fact_places: rows.imageFactPlaces.length,
       page_images: rows.pageImages.length,
+      image_places: rows.imagePlaces.length,
     },
     removed: {
       pages: removedPages,
@@ -173,6 +182,7 @@ export async function syncRows(url: string, key: string, rows: Rows): Promise<Sy
       image_facts: removedImages,
       image_fact_places: staleImagePlaces,
       page_images: stalePageImages,
+      image_places: staleImageLinks,
     },
   };
 }
