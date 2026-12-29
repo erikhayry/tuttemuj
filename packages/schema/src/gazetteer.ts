@@ -1,4 +1,5 @@
 import { Schema } from "effect";
+import { PlaceExtent } from "./place-extent.ts";
 import { PlaceKind } from "./place-kind.ts";
 
 /** WGS84 point, limited to the Nykarleby area (incl. the outer archipelago). */
@@ -31,6 +32,8 @@ export const GazetteerEntry = Schema.Struct({
   /** Lowercase, as in the source, e.g. "topeliusesplanaden 12". */
   name: Schema.NonEmptyString,
   kind: GazetteerKind,
+  /** Only when set by hand; `placeExtent` gives the one to use. */
+  extent: Schema.optionalKey(PlaceExtent),
   alternateNames: Schema.optionalKey(Schema.Array(Schema.String)),
   location: Schema.optionalKey(GeoPoint),
   missingLocation: Schema.optionalKey(MissingLocation),
@@ -45,6 +48,8 @@ export type GazetteerEntry = typeof GazetteerEntry.Type;
 export const ManualPlace = Schema.Struct({
   name: Schema.NonEmptyString,
   kind: Schema.optionalKey(GazetteerKind),
+  /** When the kind gives the wrong one: Torget is a district, but not a wide place (#412). */
+  extent: Schema.optionalKey(PlaceExtent),
   alternateNames: Schema.optionalKey(Schema.Array(Schema.String)),
   location: Schema.optionalKey(GeoPoint),
   note: Schema.optionalKey(Schema.String),

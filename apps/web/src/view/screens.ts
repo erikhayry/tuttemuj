@@ -1,4 +1,5 @@
 import { message as t } from "@tuttemuj/messages";
+import type { ButtonResult } from "@tuttemuj/schema";
 import { AsyncResult } from "effect/reactivity";
 import { AppDef } from "../definition.ts";
 import { gemOf } from "../game/gems.ts";
@@ -16,6 +17,34 @@ import { appButton, buttonKey, loading, locateButton, notice } from "./shared.ts
 
 const resultsView = AppDef.fragment((h, model: AppModel) => {
   const { lang } = model;
+  const cards = (results: readonly ButtonResult[]) =>
+    h.ul
+      .class("stack")
+      .children(
+        results.map((r) =>
+          resultView(
+            h,
+            lang,
+            r,
+            model.location._tag === "Located" && model.settings.showGame
+              ? gemOf(loadedGems(h.queries.game), r, model.location.position)
+              : undefined,
+          ),
+        ),
+      );
+  // The API sends answers about a whole village or district last (#412). They get a heading of
+  // their own, so the visitor can tell them from what happened on this spot.
+  const resultList = (results: readonly ButtonResult[]) => {
+    const here = results.filter((r) => r.extent !== "wide");
+    const wide = results.filter((r) => r.extent === "wide");
+    return h.div
+      .class("stack")
+      .children(
+        here.length > 0 && cards(here),
+        wide.length > 0 && h.h3.class("section-title").children(t(lang, "results.wide")),
+        wide.length > 0 && cards(wide),
+      );
+  };
   return h.section.class("stack").children(
     appButton(h, `← ${t(lang, "nav.back")}`, AppMessage.ClickedBack()).class("link-button"),
     h.h2.class("section-title").children(model.selected ? t(lang, buttonKey(model.selected)) : ""),
@@ -23,22 +52,7 @@ const resultsView = AppDef.fragment((h, model: AppModel) => {
       onInitial: () => loading(h, lang),
       onFailure: () => notice(h, lang, "status.error"),
       onSuccess: ({ value }) =>
-        value.results.length === 0
-          ? notice(h, lang, "results.empty")
-          : h.ul
-              .class("stack")
-              .children(
-                value.results.map((r) =>
-                  resultView(
-                    h,
-                    lang,
-                    r,
-                    model.location._tag === "Located" && model.settings.showGame
-                      ? gemOf(loadedGems(h.queries.game), r, model.location.position)
-                      : undefined,
-                  ),
-                ),
-              ),
+        value.results.length === 0 ? notice(h, lang, "results.empty") : resultList(value.results),
     }),
   );
 });

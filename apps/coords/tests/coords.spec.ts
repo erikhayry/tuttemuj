@@ -33,7 +33,8 @@ test("As the owner, I confirm a proposed point, skip a place and mark one as not
   await expect(page.getByText("Proposed from OpenStreetMap")).toBeVisible();
   await expect(input).toHaveValue("63.5231, 22.5301");
 
-  // Save: the point goes into manual-places.json, and the next place (most pages) is shown.
+  // Save: the point goes into manual-places.json. The street comes next: the island is on as many
+  // pages, but it is a wide place, so it waits until last (#412).
   await page.getByRole("button", { name: "Save" }).click();
   await expect(name).toHaveText("testgatan");
   await expect(page.getByText("Saved: 1 · Not in Nykarleby: 0")).toBeVisible();

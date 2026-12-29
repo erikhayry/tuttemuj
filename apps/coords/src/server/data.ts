@@ -27,7 +27,7 @@ const load = async (dataDir: string) => {
   ]);
   return {
     entries: new Map(entries.map((e) => [e.name, e])),
-    /** Most mentioned first. */
+    /** Exact places first, wide areas last; the most mentioned first within each. */
     ranked: rankUnlocated(entries, pages),
     pages: new Map(pages.map((p) => [p.sourceUrl, p])),
     images: new Map(frontier.map((f) => [f.url, f.images ?? []])),

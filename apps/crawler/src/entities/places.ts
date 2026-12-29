@@ -164,6 +164,7 @@ export function resolvePlaces(
         bySv(a.name, b.name),
     );
     const canon = sorted[0] as GazetteerEntry;
+    const extent = canon.extent ?? sorted.find((e) => e.extent)?.extent;
     const location = canon.location ?? sorted.find((e) => e.location)?.location;
     const aliases = [...new Set([...all, ...g.seenNames])]
       .filter((n) => n !== normalizeName(canon.name))
@@ -171,6 +172,7 @@ export function resolvePlaces(
     drafts.push({
       name: canon.name,
       kind: canon.kind,
+      ...(extent ? { extent } : {}),
       aliases,
       ...(location ? { location } : {}),
       gazetteerNames: g.entries.map((e) => e.name).sort(bySv),

@@ -1,5 +1,10 @@
 import { expect, test } from "@playwright/test";
-import { ButtonResultsResponse, ButtonsResponse, PlacesNearResponse } from "@tuttemuj/schema";
+import {
+  ButtonResultsResponse,
+  ButtonsResponse,
+  extentRank,
+  PlacesNearResponse,
+} from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { FIXTURE_SPOTS } from "../../../loader/src/fixture.ts";
 import { BUTTON_IDS, queryString, SOURCE_HOST, TORGET } from "./support.ts";
@@ -67,6 +72,30 @@ test("As the app, I get answers for each of the 10 buttons, with links to nykarl
       // `nearby` answers with places, not pages: it links to the place's main page instead (#176).
       const link = "sourceUrl" in result ? result.sourceUrl : result.mainPage;
       expect(new URL(link).hostname, id).toBe(SOURCE_HOST);
+    }
+  }
+});
+
+test("As the app, I get exact places before streets, and whole villages last, for each button at Torget", async ({
+  request,
+}) => {
+  // #412: Kyrkoby is a village whose single point is right by Torget. By distance alone it came
+  // before every building there.
+  for (const id of BUTTON_IDS) {
+    const res = await request.get(`/buttons/${id}?${queryString({ ...TORGET, limit: 100 })}`);
+    expect(res.status(), id).toBe(200);
+    const { results } = Schema.decodeUnknownSync(ButtonResultsResponse)(await res.json());
+
+    // The two date lists keep their years in order, so there only the wide places are set apart.
+    const byDate = id === "what-happened-here" || id === "on-this-day";
+    const ranks = results.map((r) => (byDate ? Number(r.extent === "wide") : extentRank(r.extent)));
+    expect(ranks, id).toEqual([...ranks].sort((a, b) => a - b));
+
+    if (id === "nearby") {
+      expect(results.find((r) => r.placeId === "kyrkoby")?.extent).toBe("wide");
+      // Districts by kind, but set by hand: the square is one spot, not an area.
+      expect(results.find((r) => r.placeId === "torget")?.extent).toBe("exact");
+      expect(results[0]?.extent).toBe("exact");
     }
   }
 });

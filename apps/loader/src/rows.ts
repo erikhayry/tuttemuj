@@ -15,7 +15,9 @@ import {
   normalizeName,
   PageType,
   PersonPlaceRelationKind,
+  PlaceExtent,
   pageYearClashes,
+  placeExtent,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 import { type ImagePlaceRow, imagePlaceRows } from "./image-places.ts";
@@ -43,6 +45,8 @@ export const PlaceRow = Schema.Struct({
   id: Schema.String.check(Schema.isPattern(/^[a-z0-9]+(-[a-z0-9]+)*$/)),
   name: Schema.NonEmptyString,
   kind: GazetteerKind,
+  /** How exact the point is: the button queries sort by it (#412). */
+  extent: PlaceExtent,
   aliases: Schema.Array(Schema.String),
   gazetteer_names: Schema.Array(Schema.String),
   /** EWKT for a PostGIS geography column, or null. */
@@ -240,6 +244,7 @@ export function buildRows(
       id: p.id,
       name: p.name,
       kind: p.kind,
+      extent: placeExtent(p),
       aliases: p.aliases,
       gazetteer_names: p.gazetteerNames,
       location: p.location ? toWkt(p.location) : null,

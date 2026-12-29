@@ -45,6 +45,8 @@ export const sv = {
   "status.nothing-here":
     "Vi har inget att berätta härifrån än. Gå närmare centrum eller försök på en annan plats.",
   "results.empty": "Inga träffar här.",
+  // Above the answers about a whole village or district, which come last.
+  "results.wide": "Om hela området",
   "nav.back": "Tillbaka",
 
   // Links to the original site. Every answer shows one.

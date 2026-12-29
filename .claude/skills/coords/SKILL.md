@@ -6,7 +6,7 @@ description: Add coordinates to unlocated places, most-mentioned first, in a loc
 
 # Coords
 
-Locate the places that still have no coordinates, most-mentioned first. The user works in a local web page (`apps/coords`) and supplies every coordinate. **Never guess or invent coordinates**, and don't use outside knowledge to fill them in.
+Locate the places that still have no coordinates: exact places first, then streets, then wide areas (villages, islands), the most-mentioned first within each. The user works in a local web page (`apps/coords`) and supplies every coordinate. **Never guess or invent coordinates**, and don't use outside knowledge to fill them in.
 
 Places with a proposal from `/coords-propose` (`data/sources/coord-proposals.json`) come first, with the proposed point already in the field and links to check it on a map. The user still confirms each one: Enter saves it, Skip leaves it.
 
