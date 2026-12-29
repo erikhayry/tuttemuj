@@ -4,11 +4,12 @@ import {
   type ButtonResult,
   GazetteerKind,
   PersonPlaceRelationKind,
+  PlaceExtent,
   SourceUrl,
 } from "@tuttemuj/schema";
 import { Schema } from "effect";
 
-// Each button is one Postgres function (supabase/migrations/20261124230000_button_queries.sql). This
+// Each button is one Postgres function (latest version in supabase/migrations/20261229120000_place_extent.sql). This
 // file says how to call it and how to turn its rows (snake_case, nulls) into API results
 // (camelCase, optional keys). The rows are checked with a Schema at this boundary, so a change in
 // the database that the API does not know about fails loudly instead of sending bad data.
@@ -21,17 +22,19 @@ const Place = {
   place_id: Schema.String,
   place_name: Schema.String,
   distance_m: Schema.Number,
+  extent: PlaceExtent,
 };
 const Source = { source_url: SourceUrl, page_title: Schema.String };
 const TitledSource = { source_url: SourceUrl, title: Schema.String };
 const NullInt = Schema.NullOr(Schema.Int);
 
-type Place = { place_id: string; place_name: string; distance_m: number };
+type Place = { place_id: string; place_name: string; distance_m: number; extent: PlaceExtent };
 type Source = { source_url: string; page_title: string };
 const place = (r: Place) => ({
   placeId: r.place_id,
   placeName: r.place_name,
   distanceM: Math.round(r.distance_m),
+  extent: r.extent,
 });
 const source = (r: Source) => ({ sourceUrl: r.source_url as SourceUrl, pageTitle: r.page_title });
 

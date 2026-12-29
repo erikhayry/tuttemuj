@@ -1,9 +1,16 @@
-import type { GazetteerEntry, PageExtraction } from "@tuttemuj/schema";
+import {
+  extentRank,
+  type GazetteerEntry,
+  type PageExtraction,
+  type PlaceExtent,
+  placeExtent,
+} from "@tuttemuj/schema";
 import { normalizeName } from "./build.ts";
 
 export type UnlocatedPlace = {
   name: string;
   kind: string;
+  extent: PlaceExtent;
   missingLocation?: string | undefined;
   /** Number of distinct pages that mention the place under any of its names. */
   pageCount: number;
@@ -13,7 +20,10 @@ export type UnlocatedPlace = {
 
 const SITE = /^https:\/\/www\.nykarlebyvyer\.nu\//;
 
-/** Gazetteer entries without coordinates, ranked by the number of pages that mention them. */
+/**
+ * Gazetteer entries without coordinates: exact places first, then streets, then wide areas (#412),
+ * each ranked by the number of pages that mention them.
+ */
 export function rankUnlocated(
   entries: GazetteerEntry[],
   pages: Pick<PageExtraction, "sourceUrl" | "places">[],
@@ -40,9 +50,15 @@ export function rankUnlocated(
     .map(([e, set]) => ({
       name: e.name,
       kind: e.kind,
+      extent: placeExtent(e),
       missingLocation: e.missingLocation,
       pageCount: set.size,
       pages: [...set].sort(),
     }))
-    .sort((a, b) => b.pageCount - a.pageCount || a.name.localeCompare(b.name, "sv"));
+    .sort(
+      (a, b) =>
+        extentRank(a.extent) - extentRank(b.extent) ||
+        b.pageCount - a.pageCount ||
+        a.name.localeCompare(b.name, "sv"),
+    );
 }

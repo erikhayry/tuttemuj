@@ -1,6 +1,7 @@
 import { Effect, Schema } from "effect";
 import { PersonPlaceRelationKind } from "./entities.ts";
 import { GazetteerKind } from "./gazetteer.ts";
+import { PlaceExtent } from "./place-extent.ts";
 import { SourceUrl } from "./source.ts";
 
 /**
@@ -61,6 +62,8 @@ const PlaceRef = {
   placeId: Schema.String,
   placeName: Schema.String,
   distanceM: Schema.Int,
+  /** Answers about `wide` places (a whole village) come last, and the app shows them apart (#412). */
+  extent: PlaceExtent,
 };
 
 /** The page a result comes from. Every result links to it. Our own title, never page text. */

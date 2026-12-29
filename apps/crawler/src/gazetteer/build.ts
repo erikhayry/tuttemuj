@@ -92,6 +92,7 @@ export function buildGazetteer(
   for (const m of manual) {
     const e = entry(normalizeName(m.name));
     if (m.kind) e.kind = m.kind;
+    if (m.extent) e.extent = m.extent;
     if (m.alternateNames?.length) e.alternateNames = m.alternateNames;
     if (m.note) e.note = m.note;
     if (m.location) {

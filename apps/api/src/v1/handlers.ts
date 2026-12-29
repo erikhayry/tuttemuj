@@ -29,7 +29,10 @@ export const PlacesHandlers = HttpApiBuilder.group(
     return handlers.handle("near", ({ query }) =>
       runButton(db, "nearby", { ...query, limit: 50 }).pipe(
         Effect.map((results) => ({
-          places: results.flatMap((r) => (r.button === "nearby" ? [r] : [])),
+          // The query puts exact places first (#412); this endpoint promises nearest first.
+          places: results
+            .flatMap((r) => (r.button === "nearby" ? [r] : []))
+            .sort((a, b) => a.distanceM - b.distanceM),
         })),
         Effect.orDie,
       ),

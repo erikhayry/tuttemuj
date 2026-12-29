@@ -98,6 +98,8 @@ Built with Effect's `HttpApi` (#58) in `apps/api/src/v1/`: `api.ts` defines the 
 
 `supabase/migrations/20261124230000_button_queries.sql`. One function per button, `button_<id with underscores>(lat, lng, radius_m, limit)`; `button_on_this_day` and `button_counts` also take the month and day (the caller sends today's date in Finnish time). Each row has the place (`place_id`, `place_name`, `distance_m`) and the `source_url` of the page it comes from. Pages that duplicate another page are left out.
 
+**Exact places first (#412).** Every place has an `extent`: `exact` (building, address, farm, landmark, other), `street` or `wide` (village, district, island, water). It follows from the kind (`placeExtent` in `packages/schema`); set `"extent"` in `data/sources/manual-places.json` when the kind gives the wrong one (Torget is a district, but one spot). Results sort by extent, then distance; `what-happened-here` and `on-this-day` keep their date order and only put wide places last. The app shows wide results under "Om hela området". `GET /places/near` still answers nearest first. The coords tool's queue uses the same order.
+
 `button_counts(lat, lng, radius_m, month, day)` returns one row per button that has results here, with the count (up to the limit). The API shows only those buttons.
 
 "Visa gamla bilder härifrån" returns image URLs from `page_images`, which the loader fills from the crawl's image list and Jev's answers (`data/images.jsonl`). Only images Jev marked as photos with a building or people (`showable`) are returned. The image stays on nykarlebyvyer.nu.

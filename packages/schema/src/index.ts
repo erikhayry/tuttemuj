@@ -34,6 +34,7 @@ export * from "./no-content.ts";
 export * from "./page-group.ts";
 export * from "./person-entity.ts";
 export * from "./place-entity.ts";
+export * from "./place-extent.ts";
 export * from "./place-kind.ts";
 export * from "./place-osm.ts";
 export * from "./progress.ts";

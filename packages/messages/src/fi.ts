@@ -33,6 +33,7 @@ export const fi: Record<MessageKey, string> = {
   "status.error": "",
   "status.nothing-here": "",
   "results.empty": "",
+  "results.wide": "",
   "nav.back": "",
   "source.read-more": "",
   "source.from": "",

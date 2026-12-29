@@ -2,6 +2,7 @@ import { Schema } from "effect";
 import { PlaceBuildingYears } from "./building-years.ts";
 import { ArrayWithDefault } from "./defaults.ts";
 import { GazetteerKind, GeoPoint } from "./gazetteer.ts";
+import { PlaceExtent } from "./place-extent.ts";
 import { SourceUrl } from "./source.ts";
 
 /**
@@ -13,6 +14,8 @@ export const PlaceEntity = Schema.Struct({
   id: Schema.String.check(Schema.isPattern(/^[a-z0-9]+(-[a-z0-9]+)*$/)),
   name: Schema.NonEmptyString,
   kind: GazetteerKind,
+  /** Only when set by hand; `placeExtent` gives the one to use. */
+  extent: Schema.optionalKey(PlaceExtent),
   /** Other names for the same place: gazetteer alternates, merged entries and names seen on pages. */
   aliases: ArrayWithDefault(Schema.String),
   location: Schema.optionalKey(GeoPoint),

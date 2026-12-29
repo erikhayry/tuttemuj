@@ -77,6 +77,23 @@ for (const id of ButtonId.literals) {
   });
 }
 
+test("As a visitor at Torget, I see the places around me first and whole villages under their own heading", async ({
+  page,
+}) => {
+  await open(page, "nearby");
+
+  // #412: Kyrkoby's point is right by Torget, but it is a whole village.
+  const heading = page.getByRole("heading", { name: text("results.wide"), exact: true });
+  await expect(heading).toHaveCount(1);
+  // `+` is the list right after the heading; the list before it is about this spot.
+  const wide = page.locator("h3.section-title + ul li.card");
+  const here = page.locator("ul:has(+ h3.section-title) li.card");
+  const kyrkoby = page.getByText("kyrkoby", { exact: true });
+  await expect(wide.filter({ has: kyrkoby })).toHaveCount(1);
+  await expect(here.filter({ has: kyrkoby })).toHaveCount(0);
+  expect(await here.count()).toBeGreaterThan(0);
+});
+
 test("As a visitor, I can tap an old photo to read more on nykarlebyvyer.nu", async ({ page }) => {
   await open(page, "old-images-from-here");
 
