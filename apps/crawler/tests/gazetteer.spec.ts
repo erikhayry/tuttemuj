@@ -147,15 +147,16 @@ test("gazetteer:build, places:geocode and places:unlocated turn sources into loc
       expect(geo(a, 5)).toMatchObject({ gazetteerName: "torsön" });
     });
 
-    await test.step("places:unlocated ranks names without coordinates by pages", async () => {
+    await test.step("places:unlocated ranks names without coordinates by extent, then pages", async () => {
       const result = await fx.run("places-unlocated", ["--json"]);
       expect(result.code, result.stderr).toBe(0);
       const rows = JSON.parse(result.stdout) as Array<{ name: string; pageCount: number }>;
       // Distinct pages, matched on name or alternate name; located names are left out.
       expect(rows.map((r) => [r.name, r.pageCount])).toEqual([
-        ["tornskär", 2],
         ["riksväg åtta", 1],
         ["storgatan", 1],
+        // An island is a wide place: last, even with the most pages (#412).
+        ["tornskär", 2],
       ]);
     });
   } finally {
